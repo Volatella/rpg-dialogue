@@ -319,6 +319,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    ab_fingers = {
+      lines = {
+        { id = "abf_default", narr = "He holds up his left hand, and the light shows only three fingers on it.", text = "Two, {g:lad|lass}, and I'll thank ye tae notice I kept the ones that matter for holdin' a mug. The first went tae a troll's axe in the Hinterlands, and the second I gave tae a cart wheel on the road tae Dun Algaz, which is no' a story I tell sober." },
+      },
+      choices = {
+        { text = "Tell me about the troll.", next = "ab_fi_troll" },
+        { text = "What happened with the cart wheel?", next = "ab_fi_cart" },
+        { text = "A soldier should wear his scars with pride.", next = "ab_fi_proud", fx = { align = { honor = 1 } } },
+        { text = "No war is worth a single finger, Aedis.", next = "ab_fi_waste", fx = { align = { honor = -1 } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    ab_fi_troll = {
+      lines = { { id = "abft_default", text = "A great Amani brute in the hills above Aerie Peak, wi' tusks like plough blades and paint all over his face. He took my finger and I took his axe, and I reckon I had the better o' the trade, for that axe hangs over my bed tae this day." } },
+      choices = {
+        { text = "A fair trade, by any measure.", next = "BACK", reply = "That's what I tell Christoph, and he says the axe snores less than I do.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ab_fi_cart = {
+      lines = { { id = "abfc_default", text = "Och, ye would ask. We were haulin' powder up tae the guns, and I'd had a wee drop o' something against the cold, and I put my hand right where the wheel was goin'. Christoph laughed so hard he fell in the ditch, and it's the only part o' the war he tells right." } },
+      choices = {
+        { text = "At least he remembers one story correctly.", next = "BACK", reply = "Aye, the one that shames me, and he's word-perfect on it." },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ab_fi_proud = {
+      lines = { { id = "abfp_default", text = "Aye, that's the way o' it! Every scar's a story, and every story's worth a round, so I've drunk on these two fingers for thirty years and hardly paid once. Ye'd make a fine dwarf, {g:lad|lass}, if ye grew the beard for it." } },
+      choices = {
+        { text = "I'll work on the beard.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ab_fi_waste = {
+      lines = { { id = "abfw_default", text = "Ye're young, or ye've been lucky, and I hope it's the second. I'd give the both o' them again tae keep the Horde out o' Khaz Modan, and a third for the lads who didnae come home. Still, I'll no' pretend I don't miss them when I'm tyin' my boots." } },
+      choices = {
+        { text = "Fair enough. I'll leave it there.", next = "BACK", reply = "Leave it there and buy me an ale, and we'll call it settled." },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Aedis Brom, late o' more campaigns than I've fingers left tae count them on. Christoph and I fought the Horde from Darrowmere tae the Black Morass, and now we fight over who buys the first round." },
@@ -329,6 +369,7 @@ P:NPC {
       },
       choices = {
         { text = "Where did the two of you fight?", next = "war" },
+        { text = "How many fingers did the wars cost you, Aedis?", next = "ab_fingers" },
         { text = "How did a dwarf end up in Stormwind?", next = "stormwind" },
         { text = "You two never seem to stop talking.", next = "christoph" },
         { text = "What do you make of the Defias on the roads?", next = "x_defias" },
@@ -594,6 +635,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    ad_home = {
+      lines = {
+        { id = "adh_default", narr = "She bounces up onto her toes, delighted to be asked.", text = "My dad's a lamplighter in Old Town, and he lets me carry the long pole sometimes if I hold it very straight. My mum sells ribbons in the Trade District, and she says I talk more than all her customers put together. Dad wants me to be a lamplighter like him, but I want to be a ranger first and a teacher after." },
+      },
+      choices = {
+        { text = "Is lamplighting fun?", next = "ad_ho_lamps" },
+        { text = "Do you get free ribbons?", next = "ad_ho_ribbon" },
+        { text = "You should do what your dad wants, Andi.", next = "ad_ho_listen", fx = { align = { order = 1 } } },
+        { text = "You should be whatever you want to be.", next = "ad_ho_choose", fx = { align = { order = -1 } } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    ad_ho_lamps = {
+      lines = { { id = "adhl_default", text = "It's the best, because you go out just when everyone else is going in, and the whole street turns gold one lamp at a time. Dad knows the name of every cat in Old Town, and there are twenty-six, and one of them is called Captain." } },
+      choices = {
+        { text = "Captain sounds like a good cat.", next = "BACK", reply = "He isn't, he bites, but he's very brave about it.", fx = { affinity = 1 } },
+        { text = "Let's talk about something else now.", next = "BACK" },
+      },
+    },
+    ad_ho_ribbon = {
+      lines = { { id = "adhr_default", text = "Only the ones that come out crooked, and Mum says that's most of mine because I wriggle. I gave a blue one to Pat for her birthday, and Geoff wanted one too, but he said it was for his sword, so it doesn't count." } },
+      choices = {
+        { text = "A ribbon on a sword is very knightly.", next = "BACK", reply = "Don't tell him that! He'll never stop going on about it." },
+        { text = "I've another question for you.", next = "BACK" },
+      },
+    },
+    ad_ho_listen = {
+      lines = { { id = "adhi_default", text = "That's what Miss Danna said too, only she said it nicer. I do listen to him, I just don't agree, and Mum says that's allowed as long as you're polite about it." } },
+      choices = {
+        { text = "Your mum sounds very wise.", next = "BACK", reply = "She is, except about bedtime." },
+        { text = "Let me ask you something different.", next = "BACK" },
+      },
+    },
+    ad_ho_choose = {
+      lines = { { id = "adhc_default", text = "Yes! I'm going to tell Dad a real grown-up hero said so, and then he'll have to let me. Well, he'll probably say heroes don't know anything about lamps, but I'll still have said it." } },
+      choices = {
+        { text = "Tell him I said so.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
     d6_cath = {
       lines = { { id = "d6_cath_a", text = "It's the tallest thing I've ever been inside, and the windows make colours on the floor that move when the clouds do. A priest let us stand in the middle and be quiet for a whole minute, and Geoff lasted almost all of it." } },
       choices = {
@@ -638,6 +719,7 @@ P:NPC {
       },
       choices = {
         { text = "What has Miss Danna taught you today?", next = "lesson" },
+        { text = "What do your mum and dad do, Andi?", next = "ad_home" },
         { text = "Which statue is your favourite?", next = "statue" },
         { text = "You seem to be the one asking the questions.", next = "questions" },
         { text = "Do you want to be a ranger, then?", next = "x_ranger" },

@@ -1562,6 +1562,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    ts_own = {
+      lines = {
+        { id = "tso_default", narr = "She is still for a long moment, and then one hand moves to her apron pocket.", text = "I have a button. It is brass, with a little ship on it, and I found it on the floor by the Apothecarium. Master Gerard did not give it to me, so I think it is mine. I have not told him about it." },
+      },
+      choices = {
+        { text = "Why a ship, do you think?", next = "ts_ow_ship" },
+        { text = "Why haven't you told Gerard?", next = "ts_ow_secret" },
+        { text = "Keep it. It's yours, whatever Gerard says.", next = "ts_ow_keep", fx = { align = { order = -1 } } },
+        { text = "Give it to Gerard. A servant shouldn't keep secrets.", next = "ts_ow_give", fx = { align = { order = 1 } } },
+        { text = "I had something else to ask you.", next = "BACK" },
+      },
+    },
+    ts_ow_ship = {
+      lines = { { id = "tsos_default", text = "I do not know. When I look at it, I think of water that is not green, and of a man who smelled of rope and tar. I think he was a man I knew, but a parcel always comes before I can think any further." } },
+      choices = {
+        { text = "Maybe he was your father.", next = "BACK", reply = "Father. That is a word I know. I will keep it next to the button.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    ts_ow_secret = {
+      lines = { { id = "tsoc_default", text = "I do not know that either. When I think of telling him, the pain behind my eyes comes, and when I do not tell him, it goes away. So I do not tell him, and that seems to be how it works." } },
+      choices = {
+        { text = "Perhaps the old you is protecting it.", next = "BACK", reply = "The old me. I did not know there was enough of her left to do that." },
+        { text = "I'd like to speak of other things.", next = "BACK" },
+      },
+    },
+    ts_ow_keep = {
+      lines = { { id = "tsok_default", text = "Mine. I will say that word to myself when I walk to Father Lankester. It is a small word, but it is heavier than the parcels." } },
+      choices = {
+        { text = "Carry it carefully, Theresa.", next = "BACK", reply = "I will. I am good at carrying things.", fx = { affinity = 1 } },
+        { text = "Let me turn to something else.", next = "BACK" },
+      },
+    },
+    ts_ow_give = {
+      lines = { { id = "tsog_default", text = "Yes. Master Gerard finds everything in the end. I will give it to him when he asks, and he will put it in a jar, and I will carry the jar to Father Lankester, because that is what I am for." } },
+      choices = {
+        { text = "I'm sorry I said anything.", next = "BACK", reply = "You do not have to be sorry. I am not able to be." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     d2_sleep = {
       lines = {
         { id = "d2_sleep_1", text = "On a mat by Master Gerard's door, where I can hear him call. I sleep when there are no parcels, and I wake when there is a parcel, and I do not dream, or if I do, I am not told about it." },
@@ -1620,6 +1660,7 @@ P:NPC {
       },
       choices = {
         { text = "What did Gerard do to you?", next = "gerard" },
+        { text = "Do you have anything of your own, Theresa?", next = "ts_own" },
         { text = "Do you remember your life before this?", next = "before" },
         { text = "What do you carry for them?", next = "parcels" },
         { text = "Who is Father Lankester?", next = "th_lankester" },

@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.45.0 (2026-12-17): Hearth and Hinterland
+- New branches for quieter NPCs.
+
 ## 1.44.0 (2026-12-17): Voices Under the Ruins
 - New branches for Crossroads vendors, a goblin tinker, a courier and an apothecary.
 

@@ -354,6 +354,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gd_brave = {
+      lines = {
+        { id = "gd_brave_l", narr = "He leans on his shovel, and for once the scowl softens.", text = "A young one from Bloodhoof named Teshka, who could not march in a straight line to save her life. She fell over her own spear for a month, and then she held the gate at Camp Taurajo against a Kolkar raid with three other braves. I shouted at her more than any brave I ever had, Private, and I was right to." },
+      },
+      choices = {
+        { text = "Where is she now?", next = "gd_br_now" },
+        { text = "Why shout at her more than the others?", next = "gd_br_shout" },
+        { text = "Drill makes a brave. You did right by her.", next = "gd_br_drill", fx = { align = { order = 1 } } },
+        { text = "Courage can't be drilled in. She had it already.", next = "gd_br_spirit", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else, Ghede.", next = "BACK" },
+      },
+    },
+    gd_br_now = {
+      lines = { { id = "gd_br_now_l", text = "Leading her own patrol out of Taurajo, and sending me a letter every spring to tell me how she shouts at her own braves. That's how you know you did the job, Private. They take the shouting with them and pass it down." } },
+      choices = {
+        { text = "That's a fine legacy.", next = "BACK", reply = "A loud one, anyway, which is the same thing in the army.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    gd_br_shout = {
+      lines = { { id = "gd_br_shout_l", text = "Because she was worth it. You don't waste breath on a brave who'll quit, Private; you save it for the ones who might be great if they're pushed. The day I stop shouting at you is the day you should start to worry." } },
+      choices = {
+        { text = "Then shout away.", next = "BACK", reply = "Oh, I intend to, Private. I've thirty years of it saved up.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    gd_br_drill = {
+      lines = { { id = "gd_br_drill_l", narr = "He thumps the shovel's handle against the ground in approval.", text = "Finally, a Private who listens! Drill is what keeps a brave standing when everything in them wants to run. Teshka didn't hold that gate on talent; she held it because she had done it a thousand times in the mud with me bellowing at her." } },
+      choices = {
+        { text = "Mud and bellowing. I'll remember that.", next = "BACK", reply = "See that you do. There will be a test, and it will involve dirt." },
+        { text = "Let me ask you another question.", next = "BACK" },
+      },
+    },
+    gd_br_spirit = {
+      lines = { { id = "gd_br_spirit_l", text = "Spirit! Every Private who ever fell over a spear thinks the Earth Mother will catch them. She had courage, aye, but courage without drill is only a brave dying bravely. I gave her a way to live through it." } },
+      choices = {
+        { text = "That's a fair point, Ghede.", next = "BACK", reply = "Of course it's a fair point. I've had thirty years to sharpen it." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Ghede, and I keep the Circle's soil on this rise, because somebody has to, and the druids are too busy thinking. Arch Druid Runetotem wants Un'Goro soil studied in large quantities, and large quantities need someone shouting at them." },
@@ -366,6 +406,7 @@ P:NPC {
       },
       choices = {
         { text = "Why does the Circle want dirt?", next = "soil" },
+        { text = "Who was the best brave you ever trained?", next = "gd_brave" },
         { text = "Why do you call me Private?", next = "private" },
         { text = "Do you want help with the piles?", next = "piles" },
         { text = "Hamuul's druids sent me to help.", next = "druids", when = { class = "DRUID" } },

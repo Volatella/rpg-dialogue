@@ -37,6 +37,46 @@ P:NPC {
       lines = { { id = "gkg_default", text = "Then ye ken how it feels to lose a thing ye loved, for ye lost a whole city. Keep the feast here wi' us, and ye'll find dwarves remember for those who cannae go home." } },
       choices = { { text = "Thank you, Goli. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
+    gw_gift = {
+      lines = {
+        { id = "gw_gift_l", narr = "His scowl wavers, and his hand goes to a lumpy sack at his belt.", text = "Aye, every year, and every one o' them carved by my own hand from good mountain pine. A wee ram for the bairns, a pipe for my brother, and a spoon for my wife that she pretends she doesnae need. The goblins sell painted tin by the cartload now, and the bairns want the tin." },
+      },
+      choices = {
+        { text = "What are you carving this year?", next = "gw_gi_carve" },
+        { text = "Do the children really prefer the tin?", next = "gw_gi_tin" },
+        { text = "A handmade gift keeps the old ways alive.", next = "gw_gi_old", fx = { align = { order = 1 } } },
+        { text = "Tin or pine, a gift is still a gift.", next = "gw_gi_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gw_gi_carve = {
+      lines = { { id = "gw_gi_carve_l", text = "A wee gryphon for my granddaughter, wi' its wings half spread, for she's set on flyin' one tae Menethil when she's grown. The left wing keeps crackin', and I've started it four times. It'll be done by the night itself, or I'll eat my own beard." } },
+      choices = {
+        { text = "She'll treasure it.", next = "BACK", reply = "She'll lose it under the bed by spring, and treasure it all over again when she finds it.", fx = { affinity = 1 } },
+        { text = "Let me ask something else, Goli.", next = "BACK" },
+      },
+    },
+    gw_gi_tin = {
+      lines = { { id = "gw_gi_tin_l", narr = "He sighs into his beard.", text = "They do, for a week, until the paint chips and the spring snaps. Then the tin goes in the fire-bucket, and the wee wooden ram comes out from under the bed again. I've learned tae be patient, {g:lad|lass}, for pine outlasts tin." } },
+      choices = {
+        { text = "Pine outlasts tin. I'll remember that.", next = "BACK", reply = "See that ye do, and tell yer own bairns someday." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gw_gi_old = {
+      lines = { { id = "gw_gi_old_l", text = "Aye, that's it exactly! A carved thing has hours in it, and a wee bit o' the carver, and Greatfather Winter never needed a price tag. Ye've the right of it, and ye can tell the goblins I said so." } },
+      choices = {
+        { text = "I'll tell them, if they'll listen.", next = "BACK", reply = "They'll nae listen, but tell them anyway. It'll do my heart good.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gw_gi_new = {
+      lines = { { id = "gw_gi_new_l", text = "Hmph. Spoken like someone who's never sat up till dawn sandin' a ram's horns smooth. A gift's a gift, aye, but a bought one cannae hold a grandfather's hours in it. Still, I'll grant ye the bairns smile either way." } },
+      choices = {
+        { text = "The smile's what matters.", next = "BACK", reply = "Aye, it is. I only wish it lasted longer than the paint." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Goli Krumn. I've kept the Feast of Winter Veil under this mountain all my life, and I never thought I'd see the day a goblin company told dwarves how to do it." },
@@ -47,6 +87,7 @@ P:NPC {
       },
       choices = {
         { text = "What have the goblins done wrong?", next = "goblins" },
+        { text = "Do you give Winter Veil gifts yourself?", next = "gw_gift" },
         { text = "What is the feast truly about?", next = "reason" },
         { text = "Presents and sweets seem harmless enough.", next = "harmless" },
         { text = "My grandmother told of Greatfather Winter walking the peaks.", next = "gk_dwarf", when = { race = "Dwarf" } },

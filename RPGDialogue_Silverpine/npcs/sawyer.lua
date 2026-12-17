@@ -30,6 +30,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ap_teach = {
+      lines = {
+        { id = "apt_default", narr = "She glances at a half-finished stave leaning against the rack.", text = "One, a deathguard named Corwin who came to me after a gnoll took two fingers off his left hand. He can't draw a bow any longer, but he can still tiller one, and he has more patience than I ever did. The trouble is that he wants to teach the next one himself, and I'm not sure he's ready." },
+      },
+      choices = {
+        { text = "What does a bowyer's apprentice learn first?", next = "ap_te_first" },
+        { text = "How does a man with eight fingers learn tillering?", next = "ap_te_hands" },
+        { text = "Keep the craft close. A master chooses who learns it.", next = "ap_te_close", fx = { align = { order = 1 } } },
+        { text = "Let him teach anyone willing. The Sepulcher needs bows.", next = "ap_te_open", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ap_te_first = {
+      lines = {
+        { id = "apte_first", text = "To split a stave along the grain and not across it, which takes most people a month and a dozen good billets of yew. My father made me watch for a whole winter before he let me hold the froe, and I thought him cruel. I've never ruined a stave since." },
+      },
+      choices = {
+        { text = "A winter of watching seems a long apprenticeship.", next = "BACK", reply = "It was, and it was worth every cold morning. I've told Corwin so, and he only laughed at me.", fx = { affinity = 1 } },
+        { text = "I'd like to turn to something else.", next = "BACK" },
+      },
+    },
+    ap_te_hands = {
+      lines = {
+        { id = "apte_hands", text = "Slowly, and by finding out that tillering is more about the eye than the hands. He sets the stave on the tree, pulls it a few inches with a cord, and stares at the curve until I want to throw something at him. His limbs come out more even than mine, which I'll deny if you repeat it." },
+      },
+      choices = {
+        { text = "Your secret is safe with me, Abigail.", next = "BACK", reply = "Good. He's insufferable enough already.", fx = { affinity = 1 } },
+        { text = "Can we speak of something else?", next = "BACK" },
+      },
+    },
+    ap_te_close = {
+      lines = {
+        { id = "apte_close", narr = "She nods once, sharply.", text = "That's how my father kept it, and his father before him, and nobody in Lordaeron ever bought a Sawyer bow that broke. A craft handed to anyone who asks gets handed on badly, and a bad bow kills its archer. I'll choose who Corwin teaches, at least until I trust his eye." },
+      },
+      choices = {
+        { text = "A careful master makes careful bows.", next = "BACK" },
+        { text = "Let me ask about another matter.", next = "BACK" },
+      },
+    },
+    ap_te_open = {
+      lines = {
+        { id = "apte_open", text = "You sound like Corwin, and you may both be right, which irritates me. Half the deathguards on the Ambermill road are shooting with bows they found in dead men's houses, and any bow of ours would be better than those. Perhaps I'll let him take one pupil, if he makes them split staves for a month first." },
+      },
+      choices = {
+        { text = "A month of splitting staves seems fair.", next = "BACK", reply = "It's more than fair. It's how I learned, and look how well I turned out." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     w3_rack = {
       lines = {
         { id = "w3_rack_1", text = "Staves from the lakeside yews, and they'll stay there till midsummer, because a stave that's hurried will twist on you in a year. The deathguards keep asking when they'll be ready, and I keep telling them when the wood says so." },
@@ -112,6 +160,7 @@ P:NPC {
       choices = {
         { text = "A bowyer should tell a buyer when a draw is too heavy.", next = "BACK", reply = "I always do, even when it costs me the sale. A torn shoulder never made anyone a better shot.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them the heavy bow anyway. Their shoulder is their problem.", next = "BACK", reply = "And then their arrow flies wide and the worgen have them, which makes it my problem too.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Have you ever taken on an apprentice?", next = "ap_teach" },
         { text = "Where does your wood come from?", next = "wood" },
         { text = "Can the dead still draw a bow?", next = "draw" },
         { text = "What should I use against the worgen?", next = "worgen", when = { class = "HUNTER" } },

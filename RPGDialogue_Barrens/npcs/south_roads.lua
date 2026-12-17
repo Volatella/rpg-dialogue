@@ -28,6 +28,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gf_guard = {
+      lines = {
+        { id = "gf_guard_l", narr = "He glances at the door and lowers his voice even further.", text = "One does, a young private with freckles and a Kul Tiran accent. He slips me the heel of the bread when the others aren't watching, and once he brought me a blanket that smelled of tar. I think he misses the sea nearly as much as I do." },
+      },
+      choices = {
+        { text = "Does he know you crewed for Brightsun?", next = "gf_gu_knows" },
+        { text = "What do the two of you talk about?", next = "gf_gu_talk" },
+        { text = "He's breaking his orders. A soldier shouldn't do that.", next = "gf_gu_orders", fx = { align = { order = 1 } } },
+        { text = "Kindness to a prisoner outweighs any order.", next = "gf_gu_kind", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gf_gu_knows = {
+      lines = { { id = "gf_gu_knows_l", text = "He knows, and he doesn't care, or he pretends not to. To him a sailor's a sailor, and it's the officers who decide who's an enemy. I hope Captain Fairmount never finds out, because I'd not see him flogged on my account." } },
+      choices = {
+        { text = "I'll keep it quiet.", next = "BACK", reply = "Thank you. Not a word, then, not even to the gulls.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    gf_gu_talk = {
+      lines = { { id = "gf_gu_talk_l", text = "Ships, mostly, and knots, and which ports pour the best ale. He's from a fishing family near Boralus and can name every rope on a brig. When he talks I can almost hear the water against the hull, and that's worth more to me than the bread." } },
+      choices = {
+        { text = "He sounds like a good friend.", next = "BACK", reply = "He's the closest thing to one I have on this side of the bars.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gf_gu_orders = {
+      lines = { { id = "gf_gu_orders_l", narr = "He winces, as if you've stepped on a sore foot.", text = "Perhaps you're right, and I've no business wishing him into trouble. But I'll not ask him to stop, either, because I'm too hungry to be that honourable. If his captain catches him, I'll tell her it was all my doing." } },
+      choices = {
+        { text = "That's decent of you.", next = "BACK", reply = "It's the least I can do, and the least is all I have in here." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gf_gu_kind = {
+      lines = { { id = "gf_gu_kind_l", text = "I think so too, though I'd never say it in front of his captain. Orders keep a fort standing, but a little bread in the dark keeps a prisoner sane. He'll make a better officer than any of them, if they let him." } },
+      choices = {
+        { text = "Let's hope they do.", next = "BACK", reply = "Let's hope he lives long enough to try. This coast is hard on kind men." },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Keep your voice down, please, because the guards don't like me talking. My name's Gilthares Firebough, and I crewed for Captain Brightsun out of Ratchet until Northwatch's guns put our ship on the rocks." },
@@ -42,6 +82,7 @@ P:NPC {
       },
       choices = {
         { text = "Why are they holding you?", next = "why" },
+        { text = "Do any of the guards treat you kindly?", next = "gf_guard" },
         { text = "What was your ship carrying?", next = "cargo" },
         { text = "Who is Captain Brightsun?", next = "captain" },
         { text = "I'll get you out of here.", next = "BUSINESS", when = { faction = "Horde" } },

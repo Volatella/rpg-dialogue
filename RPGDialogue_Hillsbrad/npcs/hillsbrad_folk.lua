@@ -208,6 +208,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    tm_apoth = {
+      lines = {
+        { id = "tm_apoth_d", narr = "His mouth thins, and he glances toward the far end of the town.", text = "I make very little of them, and I keep my animals well upwind. Whatever Apothecary Lydon brews in that house of his, the wolves won't go near the door, and a wolf will eat very nearly anything. They're brewing something for the Dark Lady, and I've learned not to ask what." },
+      },
+      choices = {
+        { text = "The wolves truly won't go near it?", next = "tm_ap_wolves" },
+        { text = "Do you know what they're brewing?", next = "tm_ap_brew" },
+        { text = "Brewing plague is beneath any decent people, living or dead.", next = "tm_ap_vile", fx = { align = { light = 1 } } },
+        { text = "The living would burn us all. Let the apothecaries work.", next = "tm_ap_need", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    tm_ap_wolves = {
+      lines = { { id = "tm_ap_wolves_d", text = "Not within a stone's throw. I walked a young one past it once, on a short lead, and it lay flat in the road and wouldn't rise until I'd carried it back to the stable. I took that as an answer, and I haven't asked the question twice." } },
+      choices = {
+        { text = "Animals know more than we credit.", next = "BACK", reply = "They do, and they've far better manners about it than the Apothecaries.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    tm_ap_brew = {
+      lines = { { id = "tm_ap_brew_d", text = "No, and I'd thank you not to find out on my account. I've seen them buy rats by the cage, and I've seen the cages come back empty and the rats not come back at all. That's all a stable master needs to know." } },
+      choices = {
+        { text = "I'll keep my distance, then.", next = "BACK", reply = "Wise of you. Keep your animal's distance too, if you'd be so kind.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else, Theodore.", next = "BACK" },
+      },
+    },
+    tm_ap_vile = {
+      lines = { { id = "tm_ap_vile_d", text = "Monstrous, yes, and I'd say so louder if I wished to keep my stable. I bred horses for Lordaeron, not poison for its grave. Still, I've no army behind me, only a few wolves who'd agree with you if they could." } },
+      choices = {
+        { text = "Then say it quietly, but say it.", next = "BACK", reply = "Quietly, then, and to you. It's more than I've said to anyone in Tarren Mill.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    tm_ap_need = {
+      lines = { { id = "tm_ap_need_d", text = "That's what the Deathguard say, and they may well be right. The living had their chance to be kind to us and they chose fire instead. I'd only ask that the apothecaries keep their work well away from my stalls." } },
+      choices = {
+        { text = "That's reasonable enough.", next = "BACK", reply = "I'm a reasonable man, whatever the Forsaken think of my manners.", fx = { affinity = 1 } },
+        { text = "Can we turn to another matter?", next = "BACK" },
+      },
+    },
     w3_ride = {
       lines = {
         { id = "w3_ride_1", text = "Never. I've sat a hundred living horses and broken a dozen, and I'll not climb onto something that doesn't know I'm there. The Forsaken think me a snob for it, and they're quite right." },
@@ -303,6 +343,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to stable my pet.", next = "BUSINESS" },
+        { text = "What do you make of the apothecaries in Tarren Mill?", next = "tm_apoth" },
         { text = "A better stable? Tell me.", next = "past" },
         { text = "Do the beasts fear the Forsaken?", next = "fear" },
         { text = "What beasts do you stable here?", next = "d2_beasts" },
@@ -559,6 +600,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    dh_news = {
+      lines = {
+        { id = "dh_news_d", narr = "She leans on the roost rail and lowers her voice, as though the birds might gossip.", text = "Everything that's too urgent for a cart, love. Letters from Refuge Pointe about the Syndicate and the ogres, Stromgarde's knights begging for arrows, and now and then a sealed packet for the Marshal that nobody's meant to ask about. The riders talk, of course, and a gryphon master hears the lot." },
+      },
+      choices = {
+        { text = "What's in the Marshal's sealed packets?", next = "dh_ne_seal" },
+        { text = "How bad are things in Arathi?", next = "dh_ne_arathi" },
+        { text = "A rider's letters are private. Best not to pry.", next = "dh_ne_quiet", fx = { align = { honor = 1 } } },
+        { text = "If it concerns Southshore, you've a right to read it.", next = "dh_ne_read", fx = { align = { honor = -1 } } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    dh_ne_seal = {
+      lines = { { id = "dh_ne_seal_d", text = "I don't know, and that's the honest truth. They're heavy, they're sealed in red wax with a lion pressed into it, and the Marshal takes them into his house and shuts the door. My guess is they're about Tarren Mill, because the guard doubles for a week after each one arrives." } },
+      choices = {
+        { text = "Then the Marshal's taking it seriously.", next = "BACK", reply = "He is, bless him, even if he never tells anyone what it is he's taking seriously.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dh_ne_arathi = {
+      lines = { { id = "dh_ne_arathi_d", text = "Bad enough that Stromgarde's knights write to Southshore for help, and they're far too proud to ask anyone for anything if they can help it. Ogres hold the hills, the Syndicate hold the old roads, and the orcs at Hammerfall raid whatever farms are left. The riders come back thin and quiet, and I give them the warm end of the roost." } },
+      choices = {
+        { text = "That's kind of you, Darla.", next = "BACK", reply = "Somebody has to be. The birds look after them in the air, and I look after them on the ground.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    dh_ne_quiet = {
+      lines = { { id = "dh_ne_quiet_d", text = "That's how I was taught, and it's how Gorran taught me. A gryphon master who reads the post won't be a gryphon master for long, because the Wildhammer would take their birds back the very same day." } },
+      choices = {
+        { text = "The birds are worth more than gossip.", next = "BACK", reply = "Every feather of them. Mind you, I'll still listen if a rider wants to talk.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    dh_ne_read = {
+      lines = { { id = "dh_ne_read_d", text = "And then what, love, hang for it? I'll hear what the riders let slip, the same as anyone, but I'll not crack a seal, not even for Southshore. Let the Marshal carry that weight, since he's paid to." } },
+      choices = {
+        { text = "Fair enough. It's his burden.", next = "BACK", reply = "It is, and he's welcome to it. I've enough to carry with twelve hungry birds.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     w3_refuse = {
       lines = {
         { id = "w3_refuse_1", text = "Once, flat out, a fellow in a good coat who swore he was a merchant from Lordamere. The bird took one sniff of him and shrieked fit to wake the dead, and Marshal Redpath's men found a Syndicate mask in his saddlebag." },
@@ -664,6 +745,7 @@ P:NPC {
       },
       choices = {
         { text = "I need a flight.", next = "BUSINESS" },
+        { text = "What news comes in with your riders?", next = "dh_news" },
         { text = "What do you watch for in the north?", next = "north" },
         { text = "How did a human get gryphons?", next = "birds" },
         { text = "Where do your gryphons fly?", next = "d2_routes" },
@@ -1091,6 +1173,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bsm_south = {
+      lines = {
+        { id = "bsm_south_d", narr = "He folds his hands behind his back and looks south down the road.", text = "When it can, and when Magistrate Maleb remembers we exist. Southshore has the docks, the militia and the gryphons, and we have the barley that feeds all three. I'd like to think that makes us partners, though some days it feels more like a larder they keep an eye on." },
+      },
+      choices = {
+        { text = "How long does their militia take to reach you?", next = "bsm_so_ride" },
+        { text = "What do you make of Magistrate Maleb?", next = "bsm_so_maleb" },
+        { text = "Southshore commands the militia. Hillsbrad should follow its lead.", next = "bsm_so_follow", fx = { align = { order = 1 } } },
+        { text = "Hillsbrad should raise its own guard and stop waiting.", next = "bsm_so_own", fx = { align = { order = -1 } } },
+        { text = "Let me ask about another matter.", next = "BACK" },
+      },
+    },
+    bsm_so_ride = {
+      lines = { { id = "bsm_so_ride_d", text = "Half a morning at a hard march, and longer when the road's wet, which in Hillsbrad is most of the year. The Forsaken can do a great deal in half a morning. Last spring we lost two barns and Farmer Getz's best plough horse before the first militiaman came over the hill." } },
+      choices = {
+        { text = "Half a morning is far too long.", next = "BACK", reply = "It is, and I've written to Southshore to say so three times this year. Horrace keeps copies, in case anyone ever asks who warned them.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bsm_so_maleb = {
+      lines = { { id = "bsm_so_maleb_d", text = "Henry Maleb is a careful man with a great many letters on his desk, and I'd guess a fair number of them are mine. He's not a bad magistrate, only a busy one, and a busy man forgets the town that doesn't shout." } },
+      choices = {
+        { text = "Then keep shouting, Magistrate.", next = "BACK", reply = "Oh, I intend to. I've a clerk who writes a very loud letter.", fx = { affinity = 1 } },
+        { text = "Let me turn to something else.", next = "BACK" },
+      },
+    },
+    bsm_so_follow = {
+      lines = { { id = "bsm_so_follow_d", text = "That's how it's always been, and there's sense in it. One militia under one command doesn't trip over itself in the dark, and I'd sooner wait for drilled men than lead farmers up into the hills at night." } },
+      choices = {
+        { text = "Discipline wins more fights than courage.", next = "BACK", reply = "So it does, and I've seen courage without it buried in our churchyard. I'll keep waiting, and keep writing letters while I wait.", fx = { affinity = 1 } },
+        { text = "Can we turn to another matter?", next = "BACK" },
+      },
+    },
+    bsm_so_own = {
+      lines = { { id = "bsm_so_own_d", text = "You sound like half the tavern on a feast night. We have a watch, and good men on it, but every lad I put on a wall is a lad I've taken out of the fields, and Southshore still wants its barley come autumn." } },
+      choices = {
+        { text = "Then pay the watch in barley.", next = "BACK", reply = "Ha! You'd make a fine clerk, and Horrace would be jealous. I may even try it, if the harvest is good.", fx = { affinity = 1 } },
+        { text = "I had something else to ask you.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Rutherford Burnside, magistrate of Hillsbrad. We grow barley and apples, we pay our dues to Southshore, and we keep a watch on the hills every night of the year." },
@@ -1099,6 +1221,7 @@ P:NPC {
       again = { { id = "h_again", text = "Was there something more? The town doesn't run itself, I'm afraid." } },
       choices = {
         { text = "Why does the watch never sleep here?", next = "tarren" },
+        { text = "Does Southshore send help when Tarren Mill strikes?", next = "bsm_south" },
         { text = "How did Hillsbrad fare in the war?", next = "war" },
         { text = "A town this close to the Forsaken should arm every farmer.", next = "BACK", reply = "I've thought of it, and I may yet come to it. But a farmer with a pike is a farmer who isn't bringing in the harvest, and we'd starve before they ever reached us.", fx = { align = { order = 1 } } },
         { text = "Fear of Tarren Mill will rot this town before the Forsaken do.", next = "BACK", reply = "Perhaps it will. But I've buried enough neighbours to know that fear has kept a good many of the rest alive.", fx = { align = { order = -1 } } },
@@ -1147,6 +1270,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hw_deeds = {
+      lines = {
+        { id = "hw_deeds_d", narr = "He pulls a thick, string-bound book from beneath the ledger and pats it fondly.", text = "By the deeds, most of these fields belong to families who are dead, and a few to families who are something worse than dead. I've also had men from Alterac turn up with parchment claiming the orchards were granted to some cousin of the Perenoldes before the Second War. The ink on those was rather fresher than the date, I noticed." },
+      },
+      choices = {
+        { text = "Men from Alterac? Who were they?", next = "hw_de_alterac" },
+        { text = "What becomes of a dead family's land?", next = "hw_de_dead" },
+        { text = "A deed's a deed. Let the law settle those claims.", next = "hw_de_law", fx = { align = { order = 1 } } },
+        { text = "Land belongs to whoever works it, whatever the paper says.", next = "hw_de_work", fx = { align = { order = -1 } } },
+        { text = "Let me ask about something else, Horrace.", next = "BACK" },
+      },
+    },
+    hw_de_alterac = {
+      lines = { { id = "hw_de_alterac_d", text = "They said they spoke for the old nobility of Alterac, and they wore very good cloaks over very poor manners. The magistrate had the guards walk them to the edge of town, and I've heard since that men of the same sort ride with the Syndicate in the hills. I kept their parchment, mind you, because one day it may be evidence." } },
+      choices = {
+        { text = "Keep it somewhere safe, then.", next = "BACK", reply = "In a strongbox, under the floor, beneath a sack of barley seed. Nobody ever steals barley seed.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hw_de_dead = {
+      lines = { { id = "hw_de_dead_d", text = "It goes to the town until a kinsman claims it, and I mark it in red. There's more red in this book than I ever thought I'd need, and most of it has never been claimed. The magistrate lets the neighbours farm those fields, so at least the apples don't rot on the branch." } },
+      choices = {
+        { text = "Better the apples feed someone.", next = "BACK", reply = "That's what the magistrate said, nearly word for word. I wrote it down, naturally.", fx = { affinity = 1 } },
+        { text = "Let's turn to another subject.", next = "BACK" },
+      },
+    },
+    hw_de_law = {
+      lines = { { id = "hw_de_law_d", text = "Thank you! If the law can't settle a field, then the biggest fist in Hillsbrad will, and I've seen what that looks like. I've sent copies of every doubtful claim to Southshore and on to Stormwind, though I doubt anyone in Stormwind has ever opened them." } },
+      choices = {
+        { text = "Someone will read them one day.", next = "BACK", reply = "I hope so, and I hope they admire the penmanship. I took great care over the margins.", fx = { affinity = 1 } },
+        { text = "Can we speak of something else?", next = "BACK" },
+      },
+    },
+    hw_de_work = {
+      lines = { { id = "hw_de_work_d", text = "That's a fine sentiment for a tavern and a dreadful one for a clerk. Still, I'll admit the families working the red fields have done more for this town than any piece of paper ever has. I only wish they'd come in and sign something." } },
+      choices = {
+        { text = "Perhaps they will, if you ask kindly.", next = "BACK", reply = "Kindly! I've asked kindly for four years. I suppose I could try asking with pie.", fx = { affinity = 1 } },
+        { text = "I had another question for you.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Horrace Whitesteed, clerk to the magistrate. Every bushel, every deed and every death in Hillsbrad goes through this desk, and I write all of it down." },
@@ -1154,6 +1317,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else? I've three more columns to tally before I can sleep." } },
       choices = {
         { text = "Every death? That must be a long list.", next = "deaths" },
+        { text = "Who owns the land around Hillsbrad, according to your deeds?", next = "hw_deeds" },
         { text = "Do you keep anything besides the ledgers?", next = "journal" },
         { text = "Records matter. Without them a town forgets itself.", next = "BACK", reply = "Exactly so! You'd be amazed how many folk think I'm only counting apples. I'm keeping Hillsbrad's memory, that's what.", fx = { align = { order = 1 } } },
         { text = "A town under threat needs swords more than clerks.", next = "BACK", reply = "Then it's lucky we've both, isn't it? Someone has to write down who paid for the swords.", fx = { align = { order = -1 } } },

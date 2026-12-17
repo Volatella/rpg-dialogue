@@ -651,6 +651,46 @@ P:NPC {
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
+    dk_leave = {
+      lines = {
+        { id = "dk_leave_l", narr = "He rubs his eyes and gives a short, tired laugh.", text = "Every night, round about the hour the scratchin' starts at the shutters. I went tae Ironforge once for my cousin's wedding, an' I slept like a stone in a room wi' no windows at all. But this is where the Blunderblasts have always been, an' Vrok would never let me hear the end o' it." },
+      },
+      choices = {
+        { text = "What was Ironforge like?", next = "dk_le_forge" },
+        { text = "Would Vrok really mind?", next = "dk_le_vrok" },
+        { text = "A dwarf's place is with his kin. Stay, Dakk.", next = "dk_le_stay", fx = { align = { order = 1 } } },
+        { text = "Go to Ironforge. Sleep matters more than family pride.", next = "dk_le_go", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    dk_le_forge = {
+      lines = { { id = "dk_le_forge_l", text = "Loud, an' hot, an' grand as ye like, wi' the Great Forge roarin' day an' night. Any other dwarf would lie awake for the noise, but tae me it was a lullaby, because nothin' wi' eight legs could get near it." } },
+      choices = {
+        { text = "Then you know where you'd sleep best.", next = "BACK", reply = "Aye, I ken it fine. Knowin' an' doin' are two different beasts, though." },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    dk_le_vrok = {
+      lines = { { id = "dk_le_vrok_l", text = "He'd mind for a week, an' then he'd be glad o' the spare room for his powder kegs. That's the trouble, really. Nobody would miss me half so much as they'd miss havin' somebody tae grumble at." } },
+      choices = {
+        { text = "I'd miss you, Dakk.", next = "BACK", reply = "Would ye? Well. That's a kind thing tae say tae a tired dwarf.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    dk_le_stay = {
+      lines = { { id = "dk_le_stay_l", text = "Aye, that's what my da said, an' his da before him. A Blunderblast stays where the Blunderblasts are buried. I'll stay, then, an' keep a lamp burnin', an' maybe the spiders will get bored before I do." } },
+      choices = {
+        { text = "Keep the lamp lit.", next = "BACK", reply = "Every night, an' a spare in the cupboard besides." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    dk_le_go = {
+      lines = { { id = "dk_le_go_l", narr = "He stares at you as if you've offered him a barrel of stout.", text = "Ye make it sound so simple, an' maybe it is. A Blunderblast in Ironforge, sleepin' all night an' wakin' wi' a clear head. I'd nae ken what tae do wi' myself, but I'd like the chance tae find out." } },
+      choices = {
+        { text = "Then think it over.", next = "BACK", reply = "I'll think on it, aye, if I can stay awake long enough." },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "Dakk Blunderblast, an' aye, I'm Vrok's kin, before ye ask. He got the shop an' the steady hands, an' I got a bedroom on the side o' the house that faces the woods." } },
       again = {
@@ -659,6 +699,7 @@ P:NPC {
       },
       choices = {
         { text = "What's wrong with facing the woods?", next = "woods" },
+        { text = "Have you ever thought of leaving Thelsamar?", next = "dk_leave" },
         { text = "You don't look like you've slept.", next = "sleep" },
         { text = "Tell me about Vrok.", next = "vrok" },
         { text = "Have you told the mountaineers about the spiders?", next = "db_told" },

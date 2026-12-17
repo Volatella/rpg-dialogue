@@ -540,6 +540,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    dn_cloak = {
+      lines = {
+        { id = "dnc_default", narr = "He sets his needle down with great care, as if the question deserves both hands.", text = "A cloak for my sister, Ilthara, when she took her oath as a Sentinel: grey wool lined with moonlight silver, every seam double-stitched, and a whole winter's work. She has worn it through Ashenvale ever since, and every few years she sends it back to me in tatters, as though I were a smith mending a sword." },
+      },
+      choices = {
+        { text = "What does she do to it?", next = "dn_cl_torn" },
+        { text = "Does she write to you?", next = "dn_cl_letters" },
+        { text = "Mend it again. Some things are worth keeping.", next = "dn_cl_mend", fx = { align = { order = 1 } } },
+        { text = "Sew her a new one. The old cloak has served.", next = "dn_cl_new", fx = { align = { order = -1 } } },
+        { text = "Let's talk about something else, Darnall.", next = "BACK" },
+      },
+    },
+    dn_cl_torn = {
+      lines = { { id = "dnct_default", text = "Arrows, mostly, and thorns, and once a set of teeth I'm told belonged to a worg. The last time it came back with a scorch along the hem from some burning orc camp, and I sat up all night with it and said several things I won't repeat to a customer." } },
+      choices = {
+        { text = "She's lucky to have you.", next = "BACK", reply = "She is, and I remind her so in every letter.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dn_cl_letters = {
+      lines = { { id = "dncl_default", text = "Short ones, about the weather in Astranaar and whether the moonwell runs clear. She never mentions the fighting, which is how I know there's been a great deal of it. I read the tears in the cloak instead, and they tell me more than she ever does." } },
+      choices = {
+        { text = "That's a sad way to read a letter.", next = "BACK", reply = "It is, but I'd rather a torn cloak than no cloak coming home at all." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    dn_cl_mend = {
+      lines = { { id = "dncm_default", text = "Exactly what I tell her every time, though she says it looks like a patchwork quilt by now. Every patch is a time she came home, and I'll not throw away a single one of them." } },
+      choices = {
+        { text = "Then it truly is your finest work.", next = "BACK", reply = "Yes. I suppose it is, at that.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    dn_cl_new = {
+      lines = { { id = "dncn_default", text = "I've offered, and she refuses, so I made her a new one anyway, and it sits folded in my back room. Perhaps one day she'll let me give it to her, but she's as stubborn as I am, and you've seen how stubborn I am." } },
+      choices = {
+        { text = "I have, yes.", next = "BACK" },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -553,6 +593,7 @@ P:NPC {
       },
       choices = {
         { text = "Which colours do the druids approve of?", next = "colours" },
+        { text = "What's the finest thing you've ever sewn?", next = "dn_cloak" },
         { text = "Why do druids need so many robes?", next = "robes" },
         { text = "Where does all this cloth come from?", next = "thread" },
         { text = "You and Geenia must work closely.", next = "geenia" },

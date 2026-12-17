@@ -1188,6 +1188,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    ko_brothers = {
+      lines = {
+        { id = "kob_default", narr = "The keeper lifts his head, and the vines on his antlers stir though there is no wind.", text = "Through the roots and through the Dream, little one, though more slowly than you speak with your kin. My brother Remulos keeps Moonglade, and he is the eldest and most patient of us. Others keep groves you will never find, and some have fallen silent, and I do not know whether they sleep or are gone." },
+      },
+      choices = {
+        { text = "Tell me of Remulos.", next = "ko_br_rem" },
+        { text = "Which of your brothers have fallen silent?", next = "ko_br_silent" },
+        { text = "The keepers should gather and drive the Horde out together.", next = "ko_br_unite", fx = { align = { order = 1 } } },
+        { text = "Each keeper must guard his own grove as he sees fit.", next = "ko_br_alone", fx = { align = { order = -1 } } },
+        { text = "I would ask of other things, Keeper.", next = "BACK" },
+      },
+    },
+    ko_br_rem = {
+      lines = { { id = "kobr_default", text = "He walks the moonlit glade and teaches the mortal druids, as our father once taught the first of the kaldorei. Each spring he sends word that I should come to Moonglade and rest, and each spring I send word back that the axes do not rest." } },
+      choices = {
+        { text = "Perhaps one day you will go.", next = "BACK", reply = "Perhaps, when the last axe has gone home. I do not expect it soon." },
+        { text = "I would hear of something else.", next = "BACK" },
+      },
+    },
+    ko_br_silent = {
+      lines = { { id = "kobs_default", text = "There was a brother who kept a grove in the north, near the borders of Felwood, and his voice in the roots grew bitter and then stopped. The corruption there runs deep. I listen for him still, though I fear what I would hear if he answered." } },
+      choices = {
+        { text = "I hope he is only sleeping.", next = "BACK", reply = "So do I, child. Hope is a seed, and I plant it every season.", fx = { affinity = 1 } },
+        { text = "Let us turn to other matters.", next = "BACK" },
+      },
+    },
+    ko_br_unite = {
+      lines = { { id = "kobu_default", text = "So the druids of the Circle tell me, and they are not wrong. But a keeper drawn from his grove leaves it open to the axe, and I have seen what remains when one of us marches away. I would sooner the young races came to us than that we went to war." } },
+      choices = {
+        { text = "Then I will help defend your grove.", next = "BACK", reply = "Then the Raynewood will remember your name.", fx = { affinity = 1 } },
+        { text = "Something else, Keeper.", next = "BACK" },
+      },
+    },
+    ko_br_alone = {
+      lines = { { id = "kobl_default", text = "Alone is how we were made, each bound to his own place as a tree is bound to its soil. Yet my father did not fight alone, and he fell all the same. I wonder sometimes whether there is any right way at all." } },
+      choices = {
+        { text = "There may not be.", next = "BACK", reply = "Then we guard what we can, for as long as we can." },
+        { text = "Let me ask of other matters.", next = "BACK" },
+      },
+    },
     xkeeper = {
       narr = "The keeper's voice comes slowly, like wind moving through high branches.",
       lines = { { id = "xkeeper_default", text = "We are the sons of Cenarius, born of the forest and bound to it. Each of us keeps a grove, and each grove keeps a little of our father's memory alive. When a grove falls, a little of that memory goes with it." } },
@@ -1234,6 +1274,7 @@ P:NPC {
       again = { { id = "h_again", text = "What else would you ask of a keeper?" } },
       choices = {
         { text = "What is a keeper of the grove?", next = "xkeeper" },
+        { text = "Do you speak with the other keepers of the grove?", next = "ko_brothers" },
         { text = "Who are the creatures who guard you?", next = "xguard" },
         { text = "What do you remember of the War of the Ancients?", next = "xancient" },
         { text = "Keeper, I am a druid of the Circle.", next = "xdruid", when = { class = "DRUID" } },
@@ -1560,6 +1601,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    fh_name = {
+      lines = {
+        { id = "fhn_default", narr = "He stops, a sprig of steelbloom pinched between two fingers.", text = "No, I haven't, and I see you've noticed. The apothecaries write me down as Gatherer Nine, which is more honest than the name my mother gave me, since the man who wore it is buried in the churchyard at Brill. I've half forgotten it myself, which is either a mercy or a warning." },
+      },
+      choices = {
+        { text = "What was the name?", next = "fh_na_old" },
+        { text = "Gatherer Nine? What became of the other eight?", next = "fh_na_nine" },
+        { text = "Keep your old name. It's still yours.", next = "fh_na_keep", fx = { align = { honor = 1 } } },
+        { text = "Leave it buried in Brill and choose a new one.", next = "fh_na_new", fx = { align = { honor = -1 } } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
+    fh_na_old = {
+      lines = { { id = "fhno_default", text = "Tobias, I think, or Tomas. It was something with a soft start, the sort of name a farmer's wife calls up the stairs at supper. When I say both aloud, neither one feels as if it belongs in my mouth." } },
+      choices = {
+        { text = "Either one suits you, I'd say.", next = "BACK", reply = "That's kind, and wrong, but kind.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    fh_na_nine = {
+      lines = { { id = "fhnn_default", text = "Two were taken by the elves, one walked into a bog and was never seen again, and one decided he'd rather serve the Scourge after all, which was a short and messy decision. The rest went home to Tirisfal, which is as close to retirement as the Apothecarium allows." } },
+      choices = {
+        { text = "So you're the stubborn one.", next = "BACK", reply = "I'm the one with good knees. Stubbornness is a side effect." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    fh_na_keep = {
+      lines = { { id = "fhnk_default", text = "Sentimental, for one of the living. But I suppose a name is like a root, and if you leave it in the ground, something might grow from it next season. I'll think on it, which is more than I promised the last one who asked." } },
+      choices = {
+        { text = "That's all I ask.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    fh_na_new = {
+      lines = { { id = "fhnw_default", text = "Now there's a practical sort. The Dark Lady gave us our freedom, and I don't see why I shouldn't take a new name to go with it. Nightshade, perhaps, though that's rather grand for a man in an apron." } },
+      choices = {
+        { text = "Nightshade suits you well.", next = "BACK", reply = "It's a poison, so I'll take that as a compliment.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     xbefore = {
       narr = "The herbalist pauses, a leaf halfway to the satchel.",
       lines = { { id = "xbefore_default", text = "An apothecary's apprentice in Brill, if you can believe it. I mixed tonics for farmers with bad backs. Then the grain went bad and so did I, and now I mix things for people with no backs left to hurt." } },
@@ -1606,6 +1687,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else? The light is fading, and I work better without it." } },
       choices = {
         { text = "What were you, before you died?", next = "xbefore" },
+        { text = "You've never told me your name.", next = "fh_name" },
         { text = "Which herbs are you after tonight?", next = "xtonight" },
         { text = "What do you make of the night elves?", next = "xelves" },
         { text = "Any advice for a fellow herbalist?", next = "xherbal", when = { profession = "Herbalism" } },

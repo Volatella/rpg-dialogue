@@ -446,6 +446,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gb_smith = {
+      lines = {
+        { id = "gb_smith_l", narr = "He leans in and lowers his voice, which for a goblin means almost normal volume.", text = "Trade secret, friend, but since you asked nice: an old dwarf smith in Gadgetzan who works cheap, because nobody else will hire him after the thing with the cannon. I put a Gibbert stamp on the hilt and a goblin price on the tag. He gets steady work, I get quality stock, and you get a sword that won't snap on a raptor." },
+      },
+      choices = {
+        { text = "What happened with the cannon?", next = "gb_sm_cannon" },
+        { text = "Does he ever come down here himself?", next = "gb_sm_visit" },
+        { text = "Customers deserve to know whose work they're buying.", next = "gb_sm_credit", fx = { align = { honor = 1 } } },
+        { text = "Your stamp, your stock. That's smart business.", next = "gb_sm_stamp", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gb_sm_cannon = {
+      lines = { { id = "gb_sm_cannon_l", text = "He built one for a Steamwheedle baron, tested it indoors, and moved the baron's vault about forty feet to the left. Nobody died, but nobody hired him again, either. Nobody except me, because I don't sell cannons." } },
+      choices = {
+        { text = "A wise policy.", next = "BACK", reply = "Swords don't explode, friend. That's the whole sales pitch right there.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    gb_sm_visit = {
+      lines = { { id = "gb_sm_visit_l", text = "Down the ramp, into a crater full of devilsaurs? He's a dwarf, pal, not an idiot. He sends the crates down on the supply run and I send the coin back up, and we both sleep fine." } },
+      choices = {
+        { text = "Sensible fellow.", next = "BACK", reply = "Sensible and cheap. My two favourite things in a supplier." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gb_sm_credit = {
+      lines = { { id = "gb_sm_credit_l", narr = "He winces like you've stepped on his foot.", text = "Put his name on the hilt, and half of Gadgetzan remembers the vault and buys nothing. The stamp's not a lie, exactly; it means Gibbert picked it, and Gibbert's got a good eye. Still, anybody who asks gets it straight, same as you just did." } },
+      choices = {
+        { text = "That's fair enough.", next = "BACK", reply = "Fair's my middle name. Well, my third name. It's a long story." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    gb_sm_stamp = {
+      lines = { { id = "gb_sm_stamp_l", text = "That's what I keep telling the old fella! A name's just a sales tool, and mine sells better than his. He gets paid, I get paid, and the raptors get the pointy end. Everybody wins except the raptors." } },
+      choices = {
+        { text = "And the raptors don't buy anything.", next = "BACK", reply = "Exactly, pal. Worst customers in the whole crater.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Gibbert's the name, weapons are the game, and in Un'Goro the game is staying alive, friend. Swords, axes, maces, a few staves, all hauled down the ramp from Gadgetzan at great personal expense, and that personal expense goes straight on the price tag." },
@@ -459,6 +499,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the best weapon for the crater?", next = "best" },
+        { text = "Who actually forges the blades you sell?", next = "gb_smith" },
         { text = "Business must be good down here.", next = "business" },
         { text = "Did you trade Shizzle a propeller?", next = "shizzle" },
         { text = "Let me see your weapons.", next = "BUSINESS" },

@@ -421,6 +421,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    brt_first = {
+      lines = {
+        { id = "brt_first_d", narr = "He smiles a little ruefully and scratches at the gate's rusted hinge.", text = "That they're welcome, first of all, because nobody's told them so since they woke. Then I show them where the bunks are and warn them that the Light will hurt the first time they call on it here. Most of them don't believe me until they try, and then they come and find me at the gate." },
+      },
+      choices = {
+        { text = "What do you say when they come to find you?", next = "brt_fi_after" },
+        { text = "Do any of them leave?", next = "brt_fi_leave" },
+        { text = "Tell them the whole truth from the start, burns and all.", next = "brt_fi_truth", fx = { align = { honor = 1 } } },
+        { text = "Let them believe a little longer. The truth can wait.", next = "brt_fi_spare", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    brt_fi_after = {
+      lines = { { id = "brt_fi_after_d", text = "I sit with them on the steps and tell them about my own first time, when I dropped my hammer in the courtyard and swore like a dockhand. It makes them laugh, usually, and a laugh is as good a place as any to begin a vigil." } },
+      choices = {
+        { text = "I'd have liked to see that.", next = "BACK", reply = "Ask Hilda. She saw it, and she's never once let me forget it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    brt_fi_leave = {
+      lines = { { id = "brt_fi_leave_d", text = "A few do. One lad went back to Brill after a week and joined the Deathguard, and he still waves when he passes on the road. I don't count that as losing him, only as him finding a different way to be useful." } },
+      choices = {
+        { text = "That's a generous way to see it.", next = "BACK", reply = "It's the only way I can see it and still sleep, so I'll keep it.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else, Breton.", next = "BACK" },
+      },
+    },
+    brt_fi_truth = {
+      lines = { { id = "brt_fi_truth_d", text = "That's Hilda's view as well, and she says it a good deal louder than you. I do tell them, you know, but I've found that a warm word before the hard one makes the hard one easier to hear." } },
+      choices = {
+        { text = "Warmth first, then the truth.", next = "BACK", reply = "Just so. You'd make a fair gatekeeper yourself, friend.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    brt_fi_spare = {
+      lines = { { id = "brt_fi_spare_d", text = "I'm tempted, every single time. But a recruit who's lied to on their first night won't trust me on their second, and trust is about the only thing we've plenty of up here." } },
+      choices = {
+        { text = "Then keep spending it wisely.", next = "BACK", reply = "I will. It's cheaper than murloc spears, and it lasts longer.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -451,6 +491,7 @@ P:NPC {
       },
       choices = {
         { text = "Why do the murlocs keep attacking?", next = "murlocs" },
+        { text = "What do you tell new recruits on their first night?", next = "brt_first" },
         { text = "What is this place, Breton?", next = "place" },
         { text = "How did you come to be here?", next = "self" },
         { text = "Who else should I meet here?", next = "who" },
@@ -981,6 +1022,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bd_guard = {
+      lines = {
+        { id = "bd_guard_d", narr = "He lowers his voice and nods toward the door.", text = "One of them, yes. The tall one on the night watch is Aldous, a cooper's son from my own village, and we threw stones at the same crows when we were boys. He hasn't looked me in the face once since they brought me in, and I can't decide whether that's shame or fear." },
+      },
+      choices = {
+        { text = "Have you tried speaking to him?", next = "bd_gu_spoke" },
+        { text = "What was your village like?", next = "bd_gu_home" },
+        { text = "Then he can still be reached. Try him once more.", next = "bd_gu_reach", fx = { align = { light = 1 } } },
+        { text = "He chose the Crusade. He's no friend of yours now.", next = "bd_gu_lost", fx = { align = { light = -1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    bd_gu_spoke = {
+      lines = { { id = "bd_gu_spoke_d", text = "Once, the first night, through the door. I asked after his mother, and he stopped walking for a breath, and then he walked on and said nothing at all. I think that silence is the only kindness he can afford while he wears that tabard." } },
+      choices = {
+        { text = "Silence can be a kindness too.", next = "BACK", reply = "It can. I've decided to take it as one, at any rate.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bd_gu_home = {
+      lines = { { id = "bd_gu_home_d", text = "A handful of houses north of Brill, with a mill, a chapel and a pond full of carp nobody could ever catch. It's ash and nettles now, and I walked straight past it on my way here without stopping, because I knew that if I stopped, I'd stay." } },
+      choices = {
+        { text = "Perhaps one day you'll go back.", next = "BACK", reply = "Perhaps, once I'm free and the keep can spare me. I'd like to try for those carp again.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else, Bareth.", next = "BACK" },
+      },
+    },
+    bd_gu_reach = {
+      lines = { { id = "bd_gu_reach_d", text = "You sound like my old knight, who said there was no heart so hard the Light couldn't find a crack in it. I'll try again tonight, if I'm still here, though I'll keep my hopes as small as I can manage." } },
+      choices = {
+        { text = "Small hopes still count.", next = "BACK", reply = "They do. Thank you for reminding a prisoner of it.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bd_gu_lost = {
+      lines = { { id = "bd_gu_lost_d", text = "Maybe so, and I'd be a fool to wait on him for a rescue. But I knew him when he was nine years old, and I'm not ready to call him an enemy just because he's decided that I'm one." } },
+      choices = {
+        { text = "That's more grace than he's shown you.", next = "BACK", reply = "Grace isn't a trade, friend. If it were, I'd have run out long ago.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     w3_prayers = {
       lines = {
         { id = "w3_prayers_1", text = "The same evening litany I learned as a squire, word for word, and it's the strangest thing, but I find myself saying it with them. They'd be horrified to know a dead man was praying alongside them through the wood, and I've half a mind to say the amen loudly to see what happens." },
@@ -1017,6 +1098,7 @@ P:NPC {
       },
       choices = {
         { text = "Why did the Crusade capture you?", next = "captured" },
+        { text = "Do you know any of these Crusaders from your old life?", next = "bd_guard" },
         { text = "Where were you headed?", next = "message" },
         { text = "Who are you, Bareth?", next = "self" },
         { text = "Can a dead man really hold the Light?", next = "light", when = { ["not"] = { class = "PALADIN" } } },
@@ -1689,6 +1771,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bm_life = {
+      lines = {
+        { id = "bm_life_d", narr = "He looks down at his hands as though they belonged to somebody else.", text = "I was a candlemaker's boy in Brill, would you believe it. I dipped tallow from dawn till supper and smelled of mutton fat for years. When I woke up dead, the first thing I noticed was that I couldn't smell it any more, and I've never decided whether I miss it." },
+      },
+      choices = {
+        { text = "Is the candle shop still standing?", next = "bm_li_shop" },
+        { text = "How did you end up in the Deathguard?", next = "bm_li_join" },
+        { text = "The old life's gone. Better to let it go and serve.", next = "bm_li_forget", fx = { align = { order = 1 } } },
+        { text = "Hold on to who you were. That's what makes you Forsaken.", next = "bm_li_keep", fx = { align = { order = -1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    bm_li_shop = {
+      lines = { { id = "bm_li_shop_d", text = "The building is, in the lane behind the Gallows' End, though someone keeps bat feed in it now. I walked in once on patrol and stood where the vats used to be, and Dillinger asked if I'd lost something. I said no, which wasn't quite true." } },
+      choices = {
+        { text = "I'm sorry, Billmuth.", next = "BACK", reply = "Don't be, really. It's only a room now, and I know where it is.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bm_li_join = {
+      lines = { { id = "bm_li_join_d", text = "A sergeant found me sitting in the road outside Brill in half a nightshirt and asked if I could hold a spear. I said I'd held a candle wick, which is nearly the same shape, and he put me in the line that very afternoon." } },
+      choices = {
+        { text = "He saw something in you.", next = "BACK", reply = "He saw a pair of legs, I think. Still, I've tried to be worth his trouble.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    bm_li_forget = {
+      lines = { { id = "bm_li_forget_d", text = "Maybe you're right, and it would make the rounds go quicker. The Executor would certainly like it if I stopped staring into shop windows. Only I'm not sure what would be left of me if I did." } },
+      choices = {
+        { text = "Something steadier, perhaps.", next = "BACK", reply = "Steadier, maybe. I'll think on it, though I'll probably still look in the windows.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bm_li_keep = {
+      lines = { { id = "bm_li_keep_d", text = "That's what Falgan says, more or less. He was a shepherd, and he still whistles for dogs he hasn't got any more. I suppose a candlemaker carrying a spear is still better than a spear that walks about on its own." } },
+      choices = {
+        { text = "Much better, I'd say.", next = "BACK", reply = "Thanks. I'll tell Falgan you said so, and he'll whistle about it all day.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     d2_brill = {
       lines = {
         { id = "d2_brill_1", text = "Busy and cold, and somebody's always shouting. Zygand has us walking the roads to the Bulwark and back, and Dillinger tells the new ones that if they're slow the Crusade will wear their bones as buttons, which isn't true, I think." },
@@ -1756,6 +1878,7 @@ P:NPC {
       },
       choices = {
         { text = "Why are you so nervous?", next = "nervous" },
+        { text = "What did you do before you were a Deathguard?", next = "bm_life" },
         { text = "What happened to your friend?", next = "falgan" },
         { text = "What do the Deathguard think of the paladins?", next = "deathguard" },
         { text = "Who was Garek Bandarion to the Deathguard?", next = "garek" },

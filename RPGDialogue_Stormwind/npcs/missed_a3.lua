@@ -724,6 +724,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    jn_home = {
+      lines = {
+        { id = "jnh_default", narr = "She pulls up a blade of grass and winds it round her finger.", text = "My mother keeps a candle shop in the Trade District, and she's terribly proud, though she tells everyone I'm training to be a court mage, which I'm not. My father would rather I'd stayed home and learned the wicks, because he says a candle never set fire to anyone's eyebrows. That isn't even true, since he's singed his own twice." },
+      },
+      choices = {
+        { text = "Why does your mother say court mage?", next = "jn_ho_court" },
+        { text = "Do you ever help in the shop?", next = "jn_ho_shop" },
+        { text = "Your parents' wishes should count for something.", next = "jn_ho_duty", fx = { align = { order = 1 } } },
+        { text = "Your gift is yours. Follow it wherever it leads.", next = "jn_ho_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    jn_ho_court = {
+      lines = { { id = "jnhc_default", text = "Because it sounds grand at the market, and because the woman in the next street has a son in the city guard, and Mother can't bear to be outdone. I've told her that court mages mostly copy out letters for nobles, but she only ever hears the word court." } },
+      choices = {
+        { text = "Copying letters for nobles sounds dull.", next = "BACK", reply = "It's dreadfully dull, and I'd still say yes if they asked, which is the worst part.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jn_ho_shop = {
+      lines = { { id = "jnhs_default", text = "Every year before the Feast of Winter Veil, when the whole city wants candles at once. Last winter I lit the wicks with a spell and did forty at a stroke, and then the forty-first turned out to be the curtain." } },
+      choices = {
+        { text = "Was anyone hurt?", next = "BACK", reply = "Only the curtain, and my pride, and a little of Father's moustache.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    jn_ho_duty = {
+      lines = { { id = "jnhd_default", text = "That's what Father says, almost word for word, and I do listen to him, truly. I send home a little of my stipend every month and I still help with the Winter Veil candles, and I hope that counts for something." } },
+      choices = {
+        { text = "It counts for a great deal.", next = "BACK", reply = "Thank you. I'll tell him a stranger said so, and he'll pretend not to be pleased." },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    jn_ho_free = {
+      lines = { { id = "jnhf_default", text = "Oh, I like you. Suzanne says the same, only more quietly, in case her own mother hears. I'm going to be the first in our family to make something nobody's made before, and then they'll have to put it in the shop window." } },
+      choices = {
+        { text = "I'd buy a candle from that window.", next = "BACK", reply = "Then you'll have the first one free, and I'll light it myself, very carefully.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I'm Janey, and these are Lisan Pierce and Suzanne, and we're going to make something no one at the Sanctum has made before. We haven't settled whether it's a spell or a potion, which is rather holding things up." },
@@ -734,6 +774,7 @@ P:NPC {
       },
       choices = {
         { text = "What do you want it to do?", next = "what" },
+        { text = "Does your family mind you studying magic?", next = "jn_home" },
         { text = "Do your teachers know about this?", next = "teachers" },
         { text = "I'd start with something small that works.", next = "advice", when = { class = { "MAGE", "WARLOCK", "PRIEST", "DRUID", "SHAMAN" } } },
         { text = "What would you name the spell?", next = "x_name" },

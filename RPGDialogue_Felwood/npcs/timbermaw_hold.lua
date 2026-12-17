@@ -490,6 +490,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    mg_goblins = {
+      lines = {
+        { id = "mgg_default", narr = "He snorts, and his ears flatten a little.", text = "Meilosh trades with the goblins, yes, because the hold needs salt and iron, and the goblins have both. But goblins smile with their mouths and count with their eyes, so Meilosh has learned to count faster. The last one tried to pay for a winter cloak with a bag of buttons." },
+      },
+      choices = {
+        { text = "What does the hold give them in return?", next = "mg_go_give" },
+        { text = "Did you take the buttons?", next = "mg_go_buttons" },
+        { text = "Trade fairly with them, even when they don't.", next = "mg_go_fair", fx = { align = { honor = 1 } } },
+        { text = "Cheat them back. Goblins expect it.", next = "mg_go_cheat", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else, Meilosh.", next = "BACK" },
+      },
+    },
+    mg_go_give = {
+      lines = {
+        { id = "mggg_default", text = "Furs, and honey from the high hives, and the healing moss that grows only near the hold's springs. The goblins sell the moss in Everlook for ten times what they pay Meilosh, and they think Meilosh does not know. Meilosh knows. He only needs the salt more than they need the moss." },
+      },
+      choices = {
+        { text = "Then you hold the better bargain.", next = "BACK", reply = "Meilosh thinks so too, but he does not tell them.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mg_go_buttons = {
+      lines = {
+        { id = "mggb_default", narr = "His ears lift, and something like a laugh rumbles in his chest.", text = "Meilosh took them. The cubs of the hold play with them now, and they have given every button a name. The goblin went away thinking he had cheated a furbolg, and Meilosh let him think it, because the cubs were happy and the cloak was an old one." },
+      },
+      choices = {
+        { text = "A good trade after all, then.", next = "BACK", reply = "Yes. Not every price is paid in gold.", fx = { affinity = 1 } },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
+    mg_go_fair = {
+      lines = {
+        { id = "mggf_default", text = "Yes. Meilosh's grandmother said that a furbolg who lies in trade has begun to rot, like a tree from its heart. The Deadwood lied to each other first, before the sickness took them. So Meilosh gives a fair weight, even to a goblin who does not deserve it." },
+      },
+      choices = {
+        { text = "Your grandmother was wise.", next = "BACK", reply = "She was. Meilosh still uses her scales." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mg_go_cheat = {
+      lines = {
+        { id = "mggc_default", narr = "His ears go flat again.", text = "Meilosh hears this from the furless often, and he does not like it. A goblin who cheats is still a goblin, because that is his nature. A Timbermaw who cheats is no longer quite a Timbermaw, and Meilosh will not become less of one to win a few grains of salt." },
+      },
+      choices = {
+        { text = "I meant no offense, Meilosh.", next = "BACK" },
+        { text = "I'll ask about something different.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Meilosh keeps the hold's finest work: patterns our elders cut, and gear sewn the way the Timbermaw have sewn it since before the trees were sick. He trades it only to proven friends, because the work was made for friends." },
@@ -505,6 +553,7 @@ P:NPC {
       choices = {
         { text = "The Timbermaw keep the old ways, and that is worth respect.", next = "BACK", reply = "Yes! The furless rarely understand. You are wiser than most of your kind.", fx = { align = { order = 1 } } },
         { text = "The old ways only keep the Timbermaw hiding in their tunnels.", next = "BACK", reply = "Hiding is how we survived when the others went mad. Meilosh does not like those words.", fx = { align = { order = -1 } } },
+        { text = "Do the Timbermaw trade with the goblins of Everlook?", next = "mg_goblins" },
         { text = "How do I prove myself loyal?", next = "loyal" },
         { text = "What makes Timbermaw work special?", next = "work" },
         { text = "Do you trade with the Deadwood?", next = "deadwood" },

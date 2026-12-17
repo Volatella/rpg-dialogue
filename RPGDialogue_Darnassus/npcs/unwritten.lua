@@ -202,6 +202,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    bs_kin = {
+      lines = {
+        { id = "bsk_default", narr = "He rubs the rim of his shield with a thumb, slow and thoughtful.", text = "My brother Hargan holds the wall at Dun Baldar, and his two lads run messages through the snow, quick as hares. The Stoneshields have made shields for the Stormpike for six generations, and every one o' them has a crack in it from some Frostwolf axe. I'd give my last mug o' Thunderbrew tae be standin' beside them instead o' this tree." },
+      },
+      choices = {
+        { text = "Why didn't you stay with them?", next = "bs_ki_why" },
+        { text = "Tell me about the Stoneshield shields.", next = "bs_ki_shield" },
+        { text = "A dwarf's place is beside his kin in battle.", next = "bs_ki_stand", fx = { align = { honor = 1 } } },
+        { text = "War is no place for your brother's young lads.", next = "bs_ki_young", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bs_ki_why = {
+      lines = { { id = "bskw_default", text = "Vanndar asked, and when Vanndar asks, it isnae really a question. He said I'd the loudest voice in Dun Baldar and the worst knees, and that both would do more good recruitin' than standin' on a wall." } },
+      choices = {
+        { text = "Your voice is certainly loud enough.", next = "BACK", reply = "Ha! Aye, they can hear me down in the roots o' this tree, I'd wager.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bs_ki_shield = {
+      lines = { { id = "bsks_default", text = "Oak heart, iron rim, and a stone set in the boss from the mountain where the smith was born. My grandfather made one that stopped an ogre's club at Thandol Span, and it hangs in the hall at Dun Baldar wi' the dent still in it." } },
+      choices = {
+        { text = "I'd like to see that one day.", next = "BACK", reply = "Go tae Alterac, then, and see it on yer way tae the fighting." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bs_ki_stand = {
+      lines = { { id = "bskt_default", text = "Aye, and that's what galls me most about this tree. Hargan writes that he keeps my place on the wall wi' an empty mug beside him, so the Frostwolves know I'm comin' back." } },
+      choices = {
+        { text = "You'll be back on that wall soon.", next = "BACK", reply = "From yer mouth tae Magni's ear, friend.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bs_ki_young = {
+      lines = { { id = "bsky_default", text = "They're Stormpike, {g:lad|lass}, and Stormpike are never too young tae carry a message. I said the same as ye tae Hargan, mind, and he told me I'd gone soft from drinkin' moonberry wine." } },
+      choices = {
+        { text = "Maybe you have, a little.", next = "BACK", reply = "Watch yer tongue, or I'll show ye how soft my shield arm is." },
+        { text = "Let's speak of other things.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Brogun Stoneshield, of the Stormpike Guard. Vanndar sent me all the way to this tree to find folk willin' to fight the Frostwolf clan in Alterac Valley, and I'll not go home empty-handed." },
@@ -211,6 +251,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, {g:lad|lass}, speak up." },
       },
       choices = {
+        { text = "Do you have kin fighting in Alterac?", next = "bs_kin" },
         { text = "The Stormpike Guard fights for Ironforge.", next = "BACK", reply = "Aye, we do! Join us!", fx = { align = { order = 1 } } },
         { text = "Alterac Valley isn't worth fighting for.", next = "BACK", reply = "It is to us, and to every dwarf buried in that snow.", fx = { align = { order = -1 } } },
         { text = "Why are the Stormpike fighting the Frostwolves?", next = "why" },

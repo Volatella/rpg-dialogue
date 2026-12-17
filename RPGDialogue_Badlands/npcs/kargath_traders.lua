@@ -34,6 +34,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gw_wolves = {
+      lines = {
+        { id = "gww_default", narr = "He nods toward a wolf with a bandaged foreleg, lying in the deepest shade.", text = "Some come back hurt, and some come back alone, carrying nobody. The Dark Irons at Angor fight with fire and black powder, and a wolf has no sense of what a bomb is until it's too late. That one came back with his rider across his back, and he wouldn't let anyone take the body off him for an hour." },
+      },
+      choices = {
+        { text = "How do you mend a wolf burned by powder?", next = "gw_wo_mend" },
+        { text = "What became of him after his rider died?", next = "gw_wo_rider" },
+        { text = "Wolves have always fought beside orcs. It's their honor too.", next = "gw_wo_old", fx = { align = { order = 1 } } },
+        { text = "Fire and black powder are no place for a wolf.", next = "gw_wo_spare", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else, Greth.", next = "BACK" },
+      },
+    },
+    gw_wo_mend = {
+      lines = {
+        { id = "gwwm_default", text = "Grease from the cook's pot, a clean wrap, and no water on the burn for the first day, though it breaks my heart to keep it from them in this heat. The fur grows back patchy and the wolf flinches at loud noises after, but most of them live. The ones that don't have usually lost too much blood before they reach me." },
+      },
+      choices = {
+        { text = "You save more than most would.", next = "BACK", reply = "Not enough. But more than none, aye.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    gw_wo_rider = {
+      lines = {
+        { id = "gwwr_default", text = "He belongs to nobody now, and he won't take another rider. The grunts call him Old Smoke, because he still smells of the powder, and he follows me around the pens as though I owe him something. Maybe I do, for I'm the one who sent him to that rider fit and strong." },
+      },
+      choices = {
+        { text = "Then he's yours now.", next = "BACK", reply = "Aye, I suppose he is. He decided that before I did.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    gw_wo_old = {
+      lines = {
+        { id = "gwwo_default", narr = "He stands a little straighter.", text = "Aye, that's the Frostwolf way, and the old way of the clans before that. A wolf runs into battle beside his orc because he chooses to, and a good one would be ashamed to be left behind. I only ask that the warriors bring them back, living or dead, so I can do right by them." },
+      },
+      choices = {
+        { text = "That's a fair thing to ask.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gw_wo_spare = {
+      lines = {
+        { id = "gwws_default", text = "Maybe not, and there are days I'd keep every wolf here in the shade if I could. But the Warlord fights with what he has, and a grunt on foot against a Dark Iron with a rifle is a dead grunt. So I mend them, and I send them back, and I don't pretend to like it." },
+      },
+      choices = {
+        { text = "Nobody should have to like it.", next = "BACK", reply = "No. Only the Dark Irons, and they like anything that burns." },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -48,6 +96,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, then, but stay in the shade." },
       },
       choices = {
+        { text = "Do the war wolves come back hurt from fighting the Dark Irons?", next = "gw_wolves" },
         { text = "I need to stable a beast.", next = "BUSINESS" },
         { text = "Where does Kargath get its water?", next = "water" },
         { text = "What's dangerous out there for a beast?", next = "wilds" },

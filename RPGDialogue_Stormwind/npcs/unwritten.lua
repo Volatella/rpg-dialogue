@@ -1863,6 +1863,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    pn_family = {
+      lines = {
+        { id = "pnf_default", narr = "Her mouth twitches, not quite into a smile.", text = "My mother believes I still copy ledgers for a magistrate in the Mage Quarter, and I let her believe it. She sews altar cloths for the Cathedral, and she'd take her needle to my eyes before she'd see me in this cellar. Once a week I eat her mutton and tell her the ledgers are very dull." },
+      },
+      choices = {
+        { text = "What would she do if she found out?", next = "pn_fa_found" },
+        { text = "Does she never ask about your work?", next = "pn_fa_ask" },
+        { text = "You owe her the truth, whatever it costs.", next = "pn_fa_truth", fx = { align = { honor = 1 } } },
+        { text = "Some lies are kinder than the truth.", next = "pn_fa_lie", fx = { align = { honor = -1 } } },
+        { text = "Let's leave your mother out of it.", next = "BACK" },
+      },
+    },
+    pn_fa_found = {
+      lines = { { id = "pnff_default", text = "Pray for me, I expect, loudly and in public, with half the Cathedral to help her. Then she'd go to Bishop Farthing and beg him to drive the shadow out of me, and he'd have to explain why the guards upstairs look the other way." } },
+      choices = {
+        { text = "That would be an awkward conversation.", next = "BACK", reply = "For everyone but me. I'd be locked in a vestry at the time." },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    pn_fa_ask = {
+      lines = { { id = "pnfa_default", text = "She asks whether I'm eating, and whether the magistrate has found me a husband yet. I tell her he hasn't, which is the one true thing I say to her all week." } },
+      choices = {
+        { text = "There's a dry wit in you, Porena.", next = "BACK", reply = "The cellar keeps it dry. Damp ruins a sense of humour.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    pn_fa_truth = {
+      lines = { { id = "pnft_default", text = "Spoken like someone who's never had to choose between a mother and a calling. Perhaps you're right, and one day I'll tell her, when I've done something with this power that she can't call wicked. I'm still waiting for that day." } },
+      choices = {
+        { text = "I hope it comes for you.", next = "BACK" },
+        { text = "Let me ask you about another matter.", next = "BACK" },
+      },
+    },
+    pn_fa_lie = {
+      lines = { { id = "pnfl_default", text = "Kinder for her, and easier for me, which I'll admit is half the reason. She has her Light and her altar cloths, and I have my circles, and neither of us needs to hold the other's in her hands." } },
+      choices = {
+        { text = "A sensible arrangement.", next = "BACK", reply = "Sensible is what we do best down here. Mostly.", fx = { affinity = 1 } },
+        { text = "I have another question.", next = "BACK" },
+      },
+    },
     d6_lamb = {
       lines = { { id = "d6_lamb_a", text = "They make nothing of us, which is the point of drinking at the Slaughtered Lamb. The barkeep pours and looks at the wall, and the patrons have their own reasons for not wanting to be seen, so nobody asks why the cellar door is warm." } },
       choices = {
@@ -1905,6 +1945,7 @@ P:NPC {
       },
       choices = {
         { text = "What does the circle study?", next = "study" },
+        { text = "Does your family know what you study down here?", next = "pn_family" },
         { text = "Isn't this dangerous?", next = "danger" },
         { text = "How did you join the circle?", next = "x_join" },
         { text = "I'm a warlock. I know the doors downstairs.", next = "x_lock", when = { class = "WARLOCK" } },

@@ -2,6 +2,49 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.123.0 (2026-12-17): Hearth and Hinterland
+- Magistrate Burnside wonders whether Southshore really helps when Tarren Mill strikes.
+- Clerk Horrace Whitesteed keeps the land deeds, and turns away forged Alterac claims.
+- Darla Harris passes on the news the gryphon riders bring.
+- Theodore Mont Claire talks about what Apothecary Lydon brews in Tarren Mill.
+- Bareth Dawnstone recognises a Crusader guard from his own village.
+- Breton Samuels says what he tells new recruits on their first night.
+- Deathguard Billmuth remembers being a candlemaker's boy in Brill.
+- Gharash trains two apprentices born in the internment camps.
+- Rartar knows exactly why rogues buy so many of his vials.
+- Abigail Sawyer talks about her apprentice, a Deathguard missing two fingers.
+- Alexandre Lefevre sews oiled gloves for the Apothecary Society, and doesn't like it.
+- Durik looks after beasts whose hunters never came back.
+- Exzhal speaks of his homeland, Zandalar.
+- Vinchaxa explains the rites for Zandalar who fall at Zul'Gurub.
+- Gereck found Venture Company cages below Windshear Crag.
+- Greth tends the war wolves hurt fighting the Dark Irons.
+- Fremal Doohickey has words for the quack selling tonic on Menethil's docks.
+- Lina Hearthstove lost a pony to a trogg snare on the dam road.
+- Meilosh tells how he traded a cloak to the goblins of Everlook for a bag of buttons.
+- Janey Anship talks about her family's candle shop, and the Winter Veil curtain she set alight.
+- Aedis Brom explains how he lost two fingers.
+- Andi tells you about her dad the lamplighter, who knows every cat in Old Town.
+- Acolyte Porena hasn't told her devout mother what she really does.
+- Theresa shows the one thing she owns, a brass button hidden from Gerard.
+- Alessandro Luca remembers his ribbon shop in Lordaeron before the plague.
+- Brogun Stoneshield worries about his brother and nephews at Dun Baldar.
+- Keeper Ordanus speaks of his brother keepers.
+- A Forsaken Herbalist has forgotten his living name.
+- Moren Riverbend remembers his first bear form, and Mylentha's cook-pot.
+- Darnall keeps mending the cloak his Sentinel sister sends home in tatters.
+- Archaeologist Hollee studies the great sea-creature bones washed up north of Auberdine.
+- Baker Masterson still keeps his sick apprentice's apron on the peg.
+- Banalash learned to haggle trading with the guards in the internment camps.
+- Dakk Blunderblast wonders whether to leave Thelsamar for Ironforge.
+- Gerard Abernathy suspects Theresa is keeping something from him.
+- Ghede remembers the best brave he ever drilled.
+- Gilthares Firebough tells of the kind young guard at Northwatch who slips him bread.
+- Goli Krumn's hand-carved Winter Veil gifts compete with goblin tin toys.
+- Gibbert admits who really forges his blades.
+- Halga Bloodeye's supply carts keep meeting Kolkar raiders.
+- Harnor once left a loaf for a hungry young centaur.
+
 ## 0.122.0 (2026-12-17): Voices Under the Ruins
 - Forever's "City of Dalaran" zone now counts as Dalaran, so Dalaran lines and pools fire there.
 - Forever's "Hillsbrad" zone counts as Hillsbrad Foothills; Magistrate Burnside and Clerk Whitesteed have conversations.

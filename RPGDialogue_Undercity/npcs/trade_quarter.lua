@@ -251,6 +251,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    lz_before = {
+      lines = {
+        { id = "lzb_default", narr = "He smooths a fold of blue cloth with long grey fingers.", text = "Ribbons, buttons and fine thread, my friend, from a narrow little shop off the market square in the Capital City, with a blue door I painted myself every spring. The great ladies of Lordaeron came to me for their trimmings, and a few great gentlemen who'd rather it wasn't mentioned. Then the grain came in from Andorhal, and that was the end of spring." },
+      },
+      choices = {
+        { text = "Is the shop still standing?", next = "lz_be_shop" },
+        { text = "Who was your best customer?", next = "lz_be_cust" },
+        { text = "Lordaeron's old ways deserve to be remembered.", next = "lz_be_keep", fx = { align = { order = 1 } } },
+        { text = "Lordaeron is gone. The Forsaken should leave it behind.", next = "lz_be_forget", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    lz_be_shop = {
+      lines = { { id = "lzbs_default", text = "The walls are, I'm told, up in the ruins above our heads. I climbed up once, the first winter after we woke, and the blue door was still there, peeling, with a Scourge footprint in the middle of it. I left it where it was, because some things should be remembered at their best." } },
+      choices = {
+        { text = "That must have been hard to see.", next = "BACK", reply = "Hard, yes, but I'd already lost my pulse, so a door seemed a small thing.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    lz_be_cust = {
+      lines = { { id = "lzbc_default", text = "A baroness from the Lordamere shore, who bought blue ribbon by the furlong and never once paid on time. I forgave her every debt, because she had the loveliest laugh in the Capital, and I've looked for her among the Forsaken ever since without much hope." } },
+      choices = {
+        { text = "Perhaps she's still out there somewhere.", next = "BACK", reply = "Perhaps, and if she is, there's a ribbon under my counter with her name on it." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lz_be_keep = {
+      lines = { { id = "lzbk_default", text = "My friend, that is why every shirt on this table is blue. The apothecaries can keep their grey and their green, and I'll keep a little of Lordaeron alive by the yard, at a very fair price." } },
+      choices = {
+        { text = "Long may it last, Luca.", next = "BACK", reply = "Long, yes, and a good deal longer than the shirts.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    lz_be_forget = {
+      lines = { { id = "lzbf_default", text = "Forget it! You sound like the apothecaries, who'd have us all in grey smocks with never a button out of place. Lordaeron may be dead, but I'll not pretend I never had a blue door, not for them or for anyone." } },
+      choices = {
+        { text = "Fair enough. Keep your blue door.", next = "BACK", reply = "I intend to, my friend, in here, where the Scourge can't scuff it." },
+        { text = "Let's change the subject.", next = "BACK" },
+      },
+    },
     fl = {
       lines = { { id = "fl_default", text = "Am I? Forgive me, but I've spent all day among faded grey and canal green, and then you walk in, and suddenly I remember what a summer sky over Lordaeron looked like. I'd wrap you in Capital blue myself, if it weren't so terrible for business." } },
       choices = {
@@ -297,6 +337,7 @@ P:NPC {
       },
       choices = {
         { text = "Why only blue?", next = "blue" },
+        { text = "What did you sell before the Plague, Luca?", next = "lz_before" },
         { text = "Isn't blue just blue?", next = "shades" },
         { text = "I'd not have guessed many folk buy this sort of thing.", next = "buyers" },
         { text = "I'm already blue, Luca.", next = "troll", when = { race = "Troll" } },

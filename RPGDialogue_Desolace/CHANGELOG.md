@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.47.0 (2026-12-17): Hearth and Hinterland
+- New branches for quieter NPCs.
+
 ## 1.46.0 (2026-12-01): Small Lives, Long Roads
 - New branches for quest NPCs.
 

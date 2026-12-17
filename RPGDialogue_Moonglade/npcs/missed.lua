@@ -172,6 +172,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mv_bear = {
+      lines = {
+        { id = "mvb_default", narr = "He laughs, a low rumble, and rubs the base of one horn.", text = "Frightening, and very loud, for I roared before I meant to and woke half of Nighthaven. A tauren is already large, you understand, and as a bear I was larger still, and I knocked Mylentha's cook-pot into the lake. The elves were very kind about it, which somehow made it worse." },
+      },
+      choices = {
+        { text = "Did you get the cook-pot back?", next = "mv_be_pot" },
+        { text = "What does the bear feel like, inside?", next = "mv_be_inside" },
+        { text = "A druid must keep the beast on a tight rein.", next = "mv_be_rein", fx = { align = { order = 1 } } },
+        { text = "Sometimes the beast should be let to run free.", next = "mv_be_free", fx = { align = { order = -1 } } },
+        { text = "Let us speak of other things, Moren.", next = "BACK" },
+      },
+    },
+    mv_be_pot = {
+      lines = { { id = "mvbp_default", text = "I did, in the end, though I had to swim for it, and a bear swims better than a tauren but not by very much. Mylentha has never let me forget it, and she still cooks in that same pot so that I remember it every evening." } },
+      choices = {
+        { text = "She sounds like a wise kinswoman.", next = "BACK", reply = "She is wise, and she knows it, which is the difficult part.", fx = { affinity = 1 } },
+        { text = "Tell me something else.", next = "BACK" },
+      },
+    },
+    mv_be_inside = {
+      lines = { { id = "mvbi_default", text = "Like a great hunger, with a great calm underneath it. The bear does not worry about tomorrow, or about what the elders think of his paws on their moss. I come back from it rested, as though I had slept a whole winter in an hour." } },
+      choices = {
+        { text = "That sounds like a kind of peace.", next = "BACK", reply = "It is. The Earth Mother gives her gifts in strange shapes.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    mv_be_rein = {
+      lines = { { id = "mvbr_default", text = "The elders say so, and they are right that the bear does not know when to stop. Hamuul taught me the same at Thunder Bluff, in a gentler voice. I hold the rein, but I try not to pull it so tight that the bear forgets it is me." } },
+      choices = {
+        { text = "A careful balance.", next = "BACK", reply = "All of druidry is a balance, and I am still learning to stand on it." },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    mv_be_free = {
+      lines = { { id = "mvbf_default", text = "Spoken like a child of the plains! I let him run sometimes, on the far side of the lake where no one is watching. But I always come home before moonset, because a bear who forgets his way home is only a bear." } },
+      choices = {
+        { text = "Then I hope he always finds it.", next = "BACK", fx = { affinity = 1 } },
+        { text = "Let us talk of something else.", next = "BACK" },
+      },
+    },
     d_kin = {
       big = true,
       lines = {
@@ -193,6 +233,7 @@ P:NPC {
       },
       choices = {
         { text = "What have the night elves taught you?", next = "taught" },
+        { text = "What was it like, the first time you took bear form?", next = "mv_bear" },
         { text = "Do you miss Mulgore?", next = "mulgore" },
         { text = "Mylentha is your kin?", next = "mylentha" },
         { text = "I walk the druid's path too, Moren.", next = "d_kin", when = { class = "DRUID" } },

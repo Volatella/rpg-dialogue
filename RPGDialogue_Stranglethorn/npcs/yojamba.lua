@@ -258,6 +258,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ez_home = {
+      lines = {
+        { id = "ezh_default", narr = "He lifts his chin, as though the island were visible across the sea.", text = "Zandalar is de first place, outsider, where de trolls were trolls before dere were any tribes to quarrel. De temples dere are older dan any city your people have built, and de priests still speak de old tongue in dem as dey did when de world was young. Every Zandalari who leaves carries it with him, and I carry it heavier dan most." },
+      },
+      choices = {
+        { text = "Did you leave family behind on Zandalar?", next = "ez_ho_kin" },
+        { text = "What do your temples hold?", next = "ez_ho_temple" },
+        { text = "The old ways kept your people whole. Keep them close.", next = "ez_ho_old", fx = { align = { order = 1 } } },
+        { text = "Ways that never change can leave a people behind.", next = "ez_ho_new", fx = { align = { order = -1 } } },
+        { text = "Let's speak of something else, Servitor.", next = "BACK" },
+      },
+    },
+    ez_ho_kin = {
+      lines = {
+        { id = "ezhk_default", text = "A mother who has buried three husbands, and a brother who carves masks for de priests and says I talk too much. Dat is all you need to know, for a servitor's family is de king's household now. Still, I bring my brother a mask from every land I visit, and he has never once admitted dat any of dem are good." },
+      },
+      choices = {
+        { text = "Bring him one from Stranglethorn.", next = "BACK", reply = "I have one already, carved by a Gurubashi before dey fell. He will hate it, and he will keep it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ez_ho_temple = {
+      lines = {
+        { id = "ezht_default", text = "Records, mostly, cut in stone and kept in de memory of de priests, of every tribe and every god and every war since de first. When de Gurubashi priests began bargaining with Hakkar, de Zandalar knew de shape of it before anyone, because it had happened before and our priests had written it down. Dat is why we came." },
+      },
+      choices = {
+        { text = "Memory is a weapon, then.", next = "BACK", reply = "De sharpest we have, outsider. Swords break, and records do not." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    ez_ho_old = {
+      lines = {
+        { id = "ezho_default", narr = "He nods slowly, approving.", text = "You speak sense, for an outsider. De Gurubashi forgot what our priests remembered, and now dey kneel to de Soulflayer in deir own city. A tribe dat keeps de old ways keeps its gods, and a tribe dat forgets dem will feed dem to whoever is hungriest." },
+      },
+      choices = {
+        { text = "Then remember well, Servitor.", next = "BACK", reply = "I forget nothing. It is why de king chose me." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ez_ho_new = {
+      lines = {
+        { id = "ezhn_default", text = "Behind, you say, as though de world were a race and de Zandalar were slow in it. Molthor would agree with you, I think, for he likes your people's quick new ways more dan I do. But tell me, outsider, which of your young kingdoms will still remember Hakkar's name in ten thousand years?" },
+      },
+      choices = {
+        { text = "Perhaps none of them. That's a fair point.", next = "BACK" },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
     w8_rep = {
       lines = { { id = "w8_rep_a", text = "Dat depends entirely on you, outsider, and on how many heads you bring me. So far I have written dat you are useful and dat you talk too much, and both are true." } },
       choices = {
@@ -322,6 +370,7 @@ P:NPC {
         { id = "h_again2", text = "What else? De prisoner is not going anywhere, and neither am I." },
       },
       choices = {
+        { text = "What is your homeland of Zandalar like?", next = "ez_home" },
         { text = "Who is the prisoner in the circle?", next = "prisoner" },
         { text = "Why collect the heads?", next = "heads" },
         { text = "What is King Rastakhan like?", next = "king" },
@@ -427,6 +476,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    vx_fallen = {
+      lines = {
+        { id = "vxf_default", narr = "He touches a string of small bone beads at his wrist.", text = "We burn dem on de shore at dusk, and I speak Zanza's words over de fire so dat deir spirits do not wander into de city by mistake. Hakkar is hungry for souls, traveller, even de souls of his enemies. I wear one bead on dis string for each one I have sent home, and de string grows long." },
+      },
+      choices = {
+        { text = "Why would their spirits wander into the city?", next = "vx_fa_wander" },
+        { text = "Do you remember every name on that string?", next = "vx_fa_beads" },
+        { text = "Their ashes belong on Zandalar, beside their ancestors.", next = "vx_fa_home", fx = { align = { order = 1 } } },
+        { text = "Let them rest here, where they fought and fell.", next = "vx_fa_here", fx = { align = { order = -1 } } },
+        { text = "I would ask you about something else.", next = "BACK" },
+      },
+    },
+    vx_fa_wander = {
+      lines = {
+        { id = "vxfw_default", text = "Because a spirit newly loosed is confused, like a man waking in a strange hut, and it goes toward de strongest voice it hears. In dis jungle de strongest voice is de Soulflayer's, and he would make a feast of a Zandalari warrior. De fire and de prayer give dem a louder voice to follow, and dat voice is Zanza's." },
+      },
+      choices = {
+        { text = "Then your prayers guard the dead as well.", next = "BACK", reply = "Dat is most of what a servitor does, mon. De living can guard demselves.", fx = { affinity = 1 } },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
+    vx_fa_beads = {
+      lines = {
+        { id = "vxfb_default", text = "Every one, and I say dem over when I cannot sleep. Dis one was Zen'tari, who laughed too loud and threw a spear better dan anyone on de isle, and dis one was his sister, who went into de city to find him and did not come back either. You see why I do not want more beads, traveller." },
+      },
+      choices = {
+        { text = "I'll try to keep your string short.", next = "BACK", reply = "Den Zanza will bless your road, and so will I.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    vx_fa_home = {
+      lines = {
+        { id = "vxfh_default", narr = "He bows his head, pleased.", text = "Dat is de old custom, and de elders would bless you for saying it. When Hakkar is gone we will gather every jar of ash on dis isle and carry dem across de sea, and de priests of Zandalar will sing dem into de ground beside deir grandmothers. Until den dey wait in de hut behind de altar, and I sweep it every morning." },
+      },
+      choices = {
+        { text = "Then they'll go home in the end.", next = "BACK", reply = "Dey will. Dat is a promise I made to each one." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    vx_fa_here = {
+      lines = {
+        { id = "vxfr_default", text = "Some of de young warriors say de same, dat a Zandalari who falls fighting de Blood God should lie where he fell, so de jungle remembers what he did. It is not de old way, and de elders do not like it. But when I look at dis isle, I think a spirit might be content anywhere Hakkar is not." },
+      },
+      choices = {
+        { text = "Anywhere Hakkar is not. I like that.", next = "BACK" },
+        { text = "Can we speak of something else?", next = "BACK" },
+      },
+    },
     w8_pray = {
       lines = { { id = "w8_pray_a", text = "Every night, mon, though Exzhal says I waste Zanza's ears on traitors. De Gurubashi in dat city are trolls, and dey were our children once, and many of dem did not choose de priests who now feed dem to a god." } },
       choices = {
@@ -500,6 +597,7 @@ P:NPC {
         { id = "h_again2", text = "Ask. Dere is time, here, even with de god stirring." },
       },
       choices = {
+        { text = "What becomes of the Zandalar who fall at Zul'Gurub?", next = "vx_fallen" },
         { text = "Who is Zanza?", next = "zanza" },
         { text = "Why do you want the old coins?", next = "coins" },
         { text = "What happens to a bijou on the altar?", next = "bijou" },

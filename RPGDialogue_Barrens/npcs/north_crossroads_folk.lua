@@ -878,6 +878,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    hc_raid = {
+      lines = {
+        { id = "hc_raid_l", narr = "Her bloodshot eye narrows.", text = "Twice this season, both times on the road up from Ratchet. The Kolkar took the salt and left the water skins, which tells you they're fools, because out here water is worth more than salt. Worse, I lost a good driver's nerve, and that's harder to replace than salt." },
+      },
+      choices = {
+        { text = "What happened to your driver?", next = "hc_ra_driver" },
+        { text = "Why not hire guards for the road?", next = "hc_ra_guards" },
+        { text = "Let the Kolkar keep the salt. Nobody died.", next = "hc_ra_spare", fx = { align = { light = 1 } } },
+        { text = "Hunt the raiders down and make an example of them.", next = "hc_ra_hunt", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hc_ra_driver = {
+      lines = { { id = "hc_ra_driver_l", text = "A young troll named Jin'tak, who's driven for me since the Crossroads had one wall. He ran when the centaur came and left the cart behind, and now he's too ashamed to show his face at my stall. I've told him a living driver is worth more than a cart, but he won't hear it from me." } },
+      choices = {
+        { text = "I'll tell him you said so.", next = "BACK", reply = "Do. He might hear it from a stranger.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    hc_ra_guards = {
+      lines = { { id = "hc_ra_guards_l", text = "Guards cost coin, and Sergra's grunts are busy holding the walls. I could hire mercenaries, but out here a mercenary is just a raider who's been paid first. I'd sooner gamble on the road than pay someone to rob me politely." } },
+      choices = {
+        { text = "That's a hard choice.", next = "BACK", reply = "It's the Barrens. Every choice is hard, and most of them are thirsty." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    hc_ra_spare = {
+      lines = { { id = "hc_ra_spare_l", text = "Nobody died, that's true, and I tell myself the same every night. Salt can be bought again. But a raider who wins once comes back, and I'm not sure mercy ever fed anyone at the Crossroads." } },
+      choices = {
+        { text = "Mercy kept your driver alive.", next = "BACK", reply = "It did. I'll remember that when I'm counting the losses.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hc_ra_hunt = {
+      lines = { { id = "hc_ra_hunt_l", narr = "She snorts.", text = "You sound like half the grunts on the wall. Sergra sends patrols, the Kolkar scatter, and they come back the moment the patrol turns round. I'll sell you arrows for the hunt, though, at a fair price." } },
+      choices = {
+        { text = "A fair price, you say.", next = "BACK", reply = "Fair. I'm always fair. Ask anyone at the Crossroads." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Halga Bloodeye. I trade at the Crossroads because this is where the roads meet, and where the roads meet, there's always someone who needs something they didn't pack." },
@@ -891,6 +931,7 @@ P:NPC {
         { text = "A fair trader is worth finding.", next = "BACK", reply = "You found one. Buy.", fx = { align = { honor = 1 } } },
         { text = "Every trader at the Crossroads cheats.", next = "BACK", reply = "Not me. Browsers to the left.", fx = { align = { honor = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
+        { text = "Do the centaur ever raid your supply carts?", next = "hc_raid" },
         { text = "What do you think of Sergra Darkthorn?", next = "sergra" },
         { text = "There must be a story behind your name.", next = "name" },
         { text = "Do you ever lose a haggle?", next = "haggle" },

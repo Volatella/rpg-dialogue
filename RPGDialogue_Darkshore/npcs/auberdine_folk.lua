@@ -49,6 +49,46 @@ P:NPC {
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
+    hb_bones = {
+      lines = {
+        { id = "hb_bones_l", narr = "Her eyes go bright, and she reaches for her notebook before she can stop herself.", text = "Sea creatures, or the bones of things big enough to be mistaken for giants, rolled up on the sand north of the village. The elves say the sea gave them up in grief, and the fisherfolk say something below is killing them. I say a beast that size doesn't die of grief, and I'd give my good trowel to measure one properly." },
+      },
+      choices = {
+        { text = "What's killing them, do you think?", next = "hb_bo_cause" },
+        { text = "Have you measured one yet?", next = "hb_bo_measure" },
+        { text = "The elves asked folk to leave those bones alone. You should too.", next = "hb_bo_leave", fx = { align = { order = 1 } } },
+        { text = "Bones on an open beach belong to whoever studies them.", next = "hb_bo_take", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hb_bo_cause = {
+      lines = { { id = "hb_bo_cause_l", text = "I'm no sailor, but I've seen the bite marks, and they're not from any shark. Something with a jaw as wide as a cart has been hunting in the deep water, or else the poor creatures were sick before they ever came ashore. Either way, I'd not swim off Auberdine at night for all the gold in Ironforge." } },
+      choices = {
+        { text = "Then I'll keep to the shallows.", next = "BACK", reply = "Keep to the shore, more like, and keep your boots dry while you're at it.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    hb_bo_measure = {
+      lines = { { id = "hb_bo_measure_l", text = "Twice, with a knotted rope and a very patient elf child holding the other end. The skull alone is longer than my cousin's ore cart, and he's terribly proud of that cart. I've sent the figures to the League, though I doubt anyone in Ironforge will believe a word of it." } },
+      choices = {
+        { text = "I believe you. That's a remarkable find.", next = "BACK", reply = "Remarkable and smelly, aye, but mostly remarkable. Thank ye kindly.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    hb_bo_leave = {
+      lines = { { id = "hb_bo_leave_l", text = "Aye, and I've done as they asked, mostly, which is to say I've looked and not touched. It's their shore and their grief, and I'm a guest here. Still, looking costs nothing, and a dwarf can look for a very long time." } },
+      choices = {
+        { text = "Looking is fair enough.", next = "BACK", reply = "That's all a good archaeologist does, if she's honest about it." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hb_bo_take = {
+      lines = { { id = "hb_bo_take_l", narr = "She laughs, then glances guiltily toward the Sentinels' post.", text = "That's the sort of talk that gets a dwarf walked to the boat by a Sentinel with a very sharp glaive. I'd love a jawbone for the Hall of Explorers, I'll not lie to you. But I'd love to keep my welcome in Auberdine more." } },
+      choices = {
+        { text = "Then sketch it instead. That's the next best thing.", next = "BACK", reply = "I've already filled half a notebook, and the other half is waiting." },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_dd_ameth", tags = { "news" }, when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") }, text = "Sentinel Tysha says you read the tablets at Ameth'Aran for her, and I have been sick with envy ever since! I've written to Greywhisker in Darnassus, and he'll want to hear every word you remember." },
@@ -69,6 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the tablets at Ameth'Aran mean to the League?", next = "dd_ameth", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } },
+        { text = "What do you make of the bones washed up on the beach?", next = "hb_bones" },
         { text = "What happened at the dig?", next = "dig" },
         { text = "Tell me about Prospector Remtravel.", next = "remtravel" },
         { text = "How does a dwarf end up in Darkshore?", next = "league" },

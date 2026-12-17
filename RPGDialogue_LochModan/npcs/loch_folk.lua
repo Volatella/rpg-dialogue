@@ -215,6 +215,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    lt_troggs = {
+      lines = {
+        { id = "ltt_default", narr = "She stops forking straw and leans on the handle.", text = "Aye, once, an' I've no' forgiven them for it. A wee pony called Barley, that I'd raised from a foal, wandered off the dam road one evenin', an' the troggs had him in a snare before I'd even missed him. The Mountaineers found the snare the next mornin', an' nothin' else." },
+      },
+      choices = {
+        { text = "Why do the troggs set snares along the road?", next = "lt_tr_snare" },
+        { text = "Have you raised another foal since?", next = "lt_tr_foal" },
+        { text = "Leave it to the Mountaineers. That's their duty.", next = "lt_tr_guard", fx = { align = { order = 1 } } },
+        { text = "Don't wait on the Mountaineers. Clear the snares yourselves.", next = "lt_tr_self", fx = { align = { order = -1 } } },
+        { text = "I'd like to ask about something else, Lina.", next = "BACK" },
+      },
+    },
+    lt_tr_snare = {
+      lines = {
+        { id = "ltts_default", text = "Because they'll eat anythin' that walks an' a good deal that doesnae, an' the road's where the walkin' is. They came boilin' up out o' the deep places when the digs went too far, an' nobody's ever taught them that a pony has a name. I walk the road every mornin' now wi' a lantern an' a big stick." },
+      },
+      choices = {
+        { text = "A lantern and a big stick. Very sensible.", next = "BACK", reply = "The stick's for the troggs. The lantern's so I can see where tae swing it.", fx = { affinity = 1 } },
+        { text = "Can we speak of something else?", next = "BACK" },
+      },
+    },
+    lt_tr_foal = {
+      lines = {
+        { id = "lttf_default", text = "No' yet. My brother says I should, an' Vidra keeps leavin' notes about a breeder in Dun Morogh pinned tae my stable door, which she thinks is subtle. I'll do it come spring, I suppose, an' this one willnae set a hoof past the gate without me." },
+      },
+      choices = {
+        { text = "Barley would want you to.", next = "BACK", reply = "Barley would want his supper, mostly. But aye, ye're kind tae say it.", fx = { affinity = 1 } },
+        { text = "I have another question for you, Lina.", next = "BACK" },
+      },
+    },
+    lt_tr_guard = {
+      lines = {
+        { id = "lttg_default", text = "Aye, an' they do their best, the Mountaineers, I'll no' say otherwise. Cobbleflint sends a patrol along the dam road twice a week now, an' they've cleared more snares than I can count. If everyone ran about wi' sticks, they'd be cleanin' up after us an' the troggs both." },
+      },
+      choices = {
+        { text = "Twice a week is a good start.", next = "BACK" },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
+    lt_tr_self = {
+      lines = {
+        { id = "ltty_default", narr = "A slow grin spreads across her face.", text = "Now ye're talkin' like a Hearthstove! The Mountaineers are good lads, but they cannae be everywhere, an' the troggs don't wait for patrols. Half the farmers along the loch come out at dawn wi' me now, an' we've pulled up a dozen snares since the thaw." },
+      },
+      choices = {
+        { text = "Count me in at the next dawn.", next = "BACK", reply = "Bring a big stick, then, an' wear boots ye don't love." },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
     w2_trouble = {
       lines = {
         { id = "w2_trouble_l0", text = "Old Stubbin, the grey one by the trough. He's broken the gate four times, eaten half o' Kali's herb garden, an' once got intae the inn's cellar, where my brother found him asleep on a barrel o' stout." },
@@ -246,6 +294,7 @@ P:NPC {
         { id = "h_again2", text = "Aye? Go on, the rams don't mind." },
       },
       choices = {
+        { text = "Have the troggs ever taken one of your animals?", next = "lt_troggs" },
         { text = "I'd like to stable an animal.", next = "BUSINESS" },
         { text = "So you're family to the innkeeper?", next = "family" },
         { text = "What are the rams like?", next = "rams" },

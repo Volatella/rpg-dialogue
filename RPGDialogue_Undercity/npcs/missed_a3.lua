@@ -411,6 +411,46 @@ P:NPC {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
+    ga_will = {
+      lines = {
+        { id = "ga_will_l", narr = "He smiles thinly, but his eyes slide toward Theresa's apron pocket.", text = "Never, and that is precisely the point of my work. Though I will admit she has lately taken to pausing by the Apothecarium on her errands, and to keeping one hand in her pocket when she stands idle. A tool that has begun to keep things is a tool I find myself watching." },
+      },
+      choices = {
+        { text = "What do you think she keeps?", next = "ga_wi_keep" },
+        { text = "Why not simply ask her?", next = "ga_wi_ask" },
+        { text = "Let her have one thing of her own.", next = "ga_wi_let", fx = { align = { light = 1 } } },
+        { text = "Search her pockets and take whatever it is.", next = "ga_wi_take", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ga_wi_keep = {
+      lines = { { id = "ga_wi_keep_l", text = "A pebble, a scrap of cloth, some bauble a living woman would think precious. It hardly matters what. What matters is that some small part of her has decided a thing is hers, and I did not put that part there." } },
+      choices = {
+        { text = "That troubles you.", next = "BACK", reply = "It interests me. There is a difference, though I grant you it is a narrow one." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ga_wi_ask = {
+      lines = { { id = "ga_wi_ask_l", text = "Because she would answer, and truthfully, and then I would know, and the experiment would be over. I prefer to watch the crack widen on its own. One learns more from a fault than from a confession." } },
+      choices = {
+        { text = "You're a cold one, Abernathy.", next = "BACK", reply = "I'm a dead one. The cold comes with the condition." },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ga_wi_let = {
+      lines = { { id = "ga_wi_let_l", narr = "He sighs as though you've tracked mud across his floor.", text = "How touchingly sentimental. Very well, I shall let her keep it, not for your sake, but because I am curious what she does next. If a trinket makes her remember her own name, I shall at least have learned where my method leaks." } },
+      choices = {
+        { text = "Whatever your reasons, let her keep it.", next = "BACK", reply = "Done, for now. Do not mistake my curiosity for mercy.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    ga_wi_take = {
+      lines = { { id = "ga_wi_take_l", text = "Spoken like someone who has never built anything delicate. If I tear it from her, I learn nothing except that I can tear things, which I knew already. No, I'll leave the pocket alone and watch, and I'll thank you not to meddle with my subject." } },
+      choices = {
+        { text = "Your subject, your choice.", next = "BACK", reply = "Quite so. Now stand back; she dislikes crowds, or she would, if she could." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Gerard Abernathy. The woman with the empty eyes is Theresa, and she is mine in a way that no spell of the ordinary sort could make her, because she will stay so whether I'm attending to her or not." },
@@ -421,6 +461,7 @@ P:NPC {
       },
       choices = {
         { text = "What did you do to her?", next = "method" },
+        { text = "Does Theresa ever do anything you didn't order?", next = "ga_will" },
         { text = "Who was she, before?", next = "who" },
         { text = "Father Lankester doesn't care for you.", next = "lankester" },
         { text = "A dominated mind always slips free. How?", next = "priest", when = { class = { "PRIEST", "WARLOCK" } } },

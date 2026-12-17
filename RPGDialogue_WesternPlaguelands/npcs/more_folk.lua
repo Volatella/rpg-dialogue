@@ -560,6 +560,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bm_lad = {
+      lines = {
+        { id = "bm_lad_l", narr = "He brightens, then glances at the empty stool by the flour bins.", text = "I do! Young Wat, a good lad from the farms across the water, though he's been poorly with this fever and hasn't come in for a while. I keep his apron on the peg so it's ready when he's well. He has the hands for dough, which you can't teach, dear, only find." },
+      },
+      choices = {
+        { text = "What's he like at the work?", next = "bm_la_work" },
+        { text = "When did you last see him?", next = "bm_la_last" },
+        { text = "He's bound to you. He ought to be back at his post.", next = "bm_la_duty", fx = { align = { order = 1 } } },
+        { text = "Perhaps he's found a different life. Let him go.", next = "bm_la_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bm_la_work = {
+      lines = { { id = "bm_la_work_l", text = "Clumsy with the peel and forever burning his thumbs, but he kneads like his grandmother did, slow and patient. Last spring he made a plaited loaf for the Barovs' table all by himself, and Lady Barov asked who had baked it. I told her the truth, and he went as red as a cherry." } },
+      choices = {
+        { text = "He sounds like a fine apprentice.", next = "BACK", reply = "The finest. Don't tell him I said so, dear, or it'll go to his head.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    bm_la_last = {
+      lines = { { id = "bm_la_last_l", narr = "He frowns, as if the answer is somewhere just out of reach.", text = "It was the week the grain came in from Andorhal, I think, or perhaps the week after. He said his head ached and he'd be in early tomorrow. Tomorrow is a funny thing on this island, dear; it never quite seems to come round." } },
+      choices = {
+        { text = "I'm sorry, Masterson.", next = "BACK", reply = "Sorry? Whatever for? He'll be in early, he said so himself." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bm_la_duty = {
+      lines = { { id = "bm_la_duty_l", text = "That's what my father would have said, and he'd have marched round to the farm with a switch. But a lad who's poorly is poorly, and an apprentice's indenture doesn't cover fevers. He'll come back to his post when he's well, and not a day before." } },
+      choices = {
+        { text = "Fair enough. Duty can wait on a fever.", next = "BACK", reply = "It can, and the dough can wait on him. I'll knead for two until then." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bm_la_free = {
+      lines = { { id = "bm_la_free_l", narr = "He laughs, a little too brightly.", text = "A different life? Wat? He's wanted the ovens since he was knee-high to a flour sack. No, he'll be back, dear, and I'll have his apron ready when he is." } },
+      choices = {
+        { text = "Keep the apron on its peg, then.", next = "BACK", reply = "I always do. I dust it every morning before the first batch.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -575,6 +615,7 @@ P:NPC {
         { text = "A baker should never short a customer's loaf.", next = "BACK", reply = "Never! My father would have boxed my ears, and Lord Barov would have done worse.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Use a bit less flour. Nobody in Caer Darrow would notice.", next = "BACK", reply = "They would, and Mother Darrow at the well would tell the whole town by supper.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your bread.", next = "BUSINESS" },
+        { text = "Do you have an apprentice to help with the ovens?", next = "bm_lad" },
         { text = "Who buys from you these days?", next = "customers" },
         { text = "You haven't noticed anything strange?", next = "strange" },
         { text = "How do you make your bread?", next = "bread" },

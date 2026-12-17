@@ -37,6 +37,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    du_left = {
+      lines = {
+        { id = "dul_default", narr = "He looks over at a scarred wolf dozing alone at the end of the pens.", text = "They stay with me, and they wait. That grey wolf belonged to a hunter from the Barrens who went toward Zul'Gurub in the spring, and he still lifts his head every time the gate opens. I have four like him now, and the jungle gives me another every season." },
+      },
+      choices = {
+        { text = "How long do you wait before you decide?", next = "du_le_wait" },
+        { text = "Does the grey wolf let you near him?", next = "du_le_grey" },
+        { text = "Give them to new hunters. The Horde needs every beast.", next = "du_le_horde", fx = { align = { order = 1 } } },
+        { text = "Set them free. They owe nobody anything now.", next = "du_le_free", fx = { align = { order = -1 } } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    du_le_wait = {
+      lines = {
+        { id = "dulw_default", text = "A season, which is longer than the commander likes, because they eat what the living hunters' beasts could eat. Some hunters come back from a long road thinner and older than when they left, and I would not want one of them to find his wolf given away." },
+      },
+      choices = {
+        { text = "A season is a fair wait.", next = "BACK", reply = "The commander does not think so. The wolves do.", fx = { affinity = 1 } },
+        { text = "Can we speak of something else, Durik?", next = "BACK" },
+      },
+    },
+    du_le_grey = {
+      lines = {
+        { id = "dulg_default", text = "Only to bring the food, and he waits until I have stepped back before he eats it. A wolf bonded to one hand does not take easily to another, and I would think less of him if he did. Some nights I sit by his pen and tell him his hunter was brave, though I do not know if it is true." },
+      },
+      choices = {
+        { text = "It's kind of you to tell him that.", next = "BACK", reply = "Kind or foolish. The wolf does not seem to mind which.", fx = { affinity = 1 } },
+        { text = "Let me turn to another matter.", next = "BACK" },
+      },
+    },
+    du_le_horde = {
+      lines = {
+        { id = "dulh_default", narr = "He grunts, and it sounds like agreement.", text = "That is what the commander says, and it is what I usually do in the end. A young hunter fresh off the zeppelin with no beast of his own gets a wolf who already knows the jungle, and the wolf gets something to do besides wait. It is not the bond they had, but it is a bond." },
+      },
+      choices = {
+        { text = "A wolf without work grows sad.", next = "BACK", reply = "It does. Work is how a beast forgets." },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
+    du_le_free = {
+      lines = {
+        { id = "dulf_default", text = "Free, here? A wolf from Durotar would last a week in this jungle before the panthers had him, and a tame raptor would only walk back to my gate. I understand the thought, and in the Barrens I might do it, but I will not set a beast loose to die and call it freedom." },
+      },
+      choices = {
+        { text = "Fair enough. The jungle isn't Durotar.", next = "BACK" },
+        { text = "Let me ask you about something different.", next = "BACK" },
+      },
+    },
     w8_wr = {
       lines = { { id = "w8_wr_a", text = "No, and I am glad of it. Thysta keeps the wind riders on the tower, and a wyvern in this damp is a sour beast, with a sting that weeps and wings that will not dry." } },
       choices = {
@@ -126,6 +174,7 @@ P:NPC {
         { id = "h_again2", text = "Ask what you want. The beasts are fed and I have a little time." },
       },
       choices = {
+        { text = "What happens to beasts whose hunters never come back?", next = "du_left" },
         { text = "Could you really have tamed Bangalash, Durik?", next = "dd_durik_b", when = { killed = { name = "Bangalash" } } },
 
         { text = "I need to stable a beast.", next = "BUSINESS", when = { class = "HUNTER" } },

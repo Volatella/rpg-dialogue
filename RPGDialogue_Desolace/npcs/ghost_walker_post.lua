@@ -267,6 +267,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hn_centaur = {
+      lines = {
+        { id = "hn_centaur_l", narr = "He stirs the pot slowly before answering.", text = "The Magram come close enough to shout, and the Gelkis close enough to watch, but neither come to my fire. Once, a young Gelkis stood at the edge of the light all night, too proud to ask and too hungry to leave. In the morning I left a loaf on a stone, and by noon it was gone." },
+      },
+      choices = {
+        { text = "Did he ever come back?", next = "hn_ce_back" },
+        { text = "What did the others at the post say?", next = "hn_ce_post" },
+        { text = "Feeding a hungry stranger is right, centaur or not.", next = "hn_ce_feed", fx = { align = { light = 1 } } },
+        { text = "That loaf will feed the warriors who raid us.", next = "hn_ce_refuse", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hn_ce_back = {
+      lines = { { id = "hn_ce_back_l", text = "Not to the fire. But three days later there was a bundle of desert sage on the same stone, tied with a strip of hide. I still use it in the stew, and it's the best seasoning I've had since Mulgore." } },
+      choices = {
+        { text = "That's a fair trade.", next = "BACK", reply = "The fairest I've made out here, and I've made a great many trades.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else, Harnor.", next = "BACK" },
+      },
+    },
+    hn_ce_post = {
+      lines = { { id = "hn_ce_post_l", text = "Gurda said nothing, which from her means she approved. Felgur said I'd be feeding our own killers, and he may be right. Takata only asked whether there was more bread, which is Takata's answer to everything." } },
+      choices = {
+        { text = "Takata has the right idea.", next = "BACK", reply = "He usually does, though he'd never say so aloud." },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    hn_ce_feed = {
+      lines = { { id = "hn_ce_feed_l", text = "So the Earth Mother teaches, and so my mother taught me before her. A hungry youngster is a hungry youngster, whatever their hooves. I'd do it again, though I won't be telling Felgur." } },
+      choices = {
+        { text = "Your secret is safe with me.", next = "BACK", reply = "Then there's a bowl for you, for keeping it.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hn_ce_refuse = {
+      lines = { { id = "hn_ce_refuse_l", narr = "He sets down the ladle and is quiet for a moment.", text = "Perhaps, and I've turned it over many a night. But a centaur who was fed remembers that a tauren once fed him. I would rather plant that memory than another grudge, even in this grey ground." } },
+      choices = {
+        { text = "I hope you're right.", next = "BACK", reply = "So do I, friend. Now eat, while it's warm." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -282,6 +322,7 @@ P:NPC {
         { text = "Keeping the post fed is a noble work.", next = "BACK", reply = "It's not glamorous, but it matters. Thank you for noticing.", fx = { align = { honor = 1 } } },
         { text = "Food's food. Doesn't matter where it comes from.", next = "BACK", reply = "It matters when it comes from a long way off and costs a fortune. Pay up.", fx = { align = { honor = -1 } } },
         { text = "How do you get food out here?", next = "supply" },
+        { text = "Do the centaur ever come near the post?", next = "hn_centaur" },
         { text = "Why does nothing grow here?", next = "grey" },
         { text = "Is it hard to stay cheerful here?", next = "cheer" },
         { text = "Let me see your food.", next = "BUSINESS" },

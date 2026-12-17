@@ -217,6 +217,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gv_cages = {
+      lines = {
+        { id = "gvc_default", narr = "His jaw tightens, and the wolf nearest him growls low.", text = "Not mine, because they know better than to come near Sun Rock. But the Venture Company has started trapping wolf pups and young cats on the slopes below Windshear, and keeping them in cages to sell as guard beasts to anyone with coin. I found one of their traps last week with a cub's leg still in it." },
+      },
+      choices = {
+        { text = "What happened to the cub?", next = "gv_ca_cub" },
+        { text = "Who buys beasts caught like that?", next = "gv_ca_buyers" },
+        { text = "Tell the officers at Sun Rock. Let the Horde deal with it.", next = "gv_ca_report", fx = { align = { order = 1 } } },
+        { text = "Break the cages yourself. Don't wait for anyone's word.", next = "gv_ca_break", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else, Gereck.", next = "BACK" },
+      },
+    },
+    gv_ca_cub = {
+      lines = {
+        { id = "gvcc_default", text = "I took her out and set the bone, and she bit me twice for my trouble, which I took as a good sign. She sleeps in the back pen now beside an old wolf who doesn't mind her. She'll limp all her life, but she'll live it, and she won't live it in a goblin's cage." },
+      },
+      choices = {
+        { text = "She landed in the right pen.", next = "BACK", reply = "She did. Don't tell her I said so, or she'll bite me again.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gv_ca_buyers = {
+      lines = {
+        { id = "gvcb_default", text = "Anyone with gold and a gate to guard: the smugglers in Ratchet, the miners' camps, and a few nobles across the sea, I'd wager. A beast that has been starved and beaten in a cage will guard anything you like, because it hates everything. I know that road, {class}, because I walked it on two legs in the camps." },
+      },
+      choices = {
+        { text = "Then you know exactly what it costs.", next = "BACK", reply = "I do. That's why I set traps for their traps now." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gv_ca_report = {
+      lines = {
+        { id = "gvcr_default", narr = "He grunts, unconvinced, but he doesn't dismiss it.", text = "I have told them, and they wrote it down, and they said the Venture Company is a matter for warriors with more pressing orders than a few cages. The Horde has a long list of enemies in these mountains, and I understand that. I'll tell them again, louder, and I'll keep my own eyes open while I wait." },
+      },
+      choices = {
+        { text = "Keep telling them until they listen.", next = "BACK", reply = "I will. Orcs are good at being loud." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    gv_ca_break = {
+      lines = {
+        { id = "gvck_default", text = "That's what my hands want to do, every time I find a trap. I broke out of a cage myself once, long ago, and nobody gave me leave to do it. If I find their pens in the woods, I won't ask Sun Rock's permission and I won't be sorry, and the beasts won't care whose word I had." },
+      },
+      choices = {
+        { text = "The beasts won't care, and neither will I.", next = "BACK" },
+        { text = "I'll ask about something different.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_dd_deepmoss", when = { killed = { name = "Deepmoss", min = 15 } },
@@ -231,6 +279,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, then. The beasts don't mind talk, so long as nobody shouts." },
       },
       choices = {
+        { text = "Do the goblins at Windshear Crag trouble the beasts here?", next = "gv_cages" },
         { text = "I need the stable.", next = "BUSINESS" },
         { text = "What beasts come through here?", next = "beasts" },
         { text = "Did the fires in the vale reach the animals?", next = "fire" },

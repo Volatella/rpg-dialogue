@@ -210,6 +210,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    fq_potions = {
+      lines = {
+        { id = "fqp_default", narr = "He sniffs, and his spectacles slide down his nose.", text = "Potions are splendid when they're made by someone who's read a book, and dreadful when they're sold off a crate on the docks by a fellow who can't spell tincture. I spend half my week undoing sailors' purchases of Doctor Mudwick's Miracle Tonic, which is mostly rum. The other half I spend admitting that a proper healing potion works faster than my linen." },
+      },
+      choices = {
+        { text = "Who's selling the bad ones on the docks?", next = "fq_po_quack" },
+        { text = "Then why bother with bandages at all?", next = "fq_po_why" },
+        { text = "Stick to proven remedies. Untested brews kill people.", next = "fq_po_proven", fx = { align = { order = 1 } } },
+        { text = "Try the new brews. That's how medicine moves forward.", next = "fq_po_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask about something else, Fremal.", next = "BACK" },
+      },
+    },
+    fq_po_quack = {
+      lines = {
+        { id = "fqpq_default", text = "A human with a very good hat, who sets up by the ships on market days and moves along before the guards can find him. His tonic turns your tongue green and does nothing else at all, except make you feel cheerful, which is the rum. I've written to Captain Stoutfist about it twice, and both times the hat had already sailed for Theramore." },
+      },
+      choices = {
+        { text = "I'll keep an eye out for the hat.", next = "BACK", reply = "Do, and if you catch him, bring me a bottle for testing!", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fq_po_why = {
+      lines = {
+        { id = "fqpw_default", text = "Because a potion lasts a moment and a bandage lasts nine hours, and because a healing potion costs silver while linen costs copper. Most sailors have copper. Also, a bandage has never once exploded in anyone's pack, which is more than I can say for some of the flasks I've seen." },
+      },
+      choices = {
+        { text = "Fair points, all of them.", next = "BACK", reply = "They usually are. I measure them first." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fq_po_proven = {
+      lines = {
+        { id = "fqpp_default", narr = "He beams and taps the notebook in his apron pocket.", text = "Exactly, exactly! Every method I teach has been tried on at least two hundred patients, and written down, and tried again. A new brew may be wonderful, but I'd like someone to test it on a crocolisk before a sailor drinks it, and preferably not a crocolisk I'm fond of." },
+      },
+      choices = {
+        { text = "Two hundred patients. Those are impressive notes.", next = "BACK", reply = "Two hundred and eleven, actually. I round down out of modesty." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fq_po_new = {
+      lines = {
+        { id = "fqpn_default", text = "Hmm, yes, and I can hardly argue, since I once built a mechanical splint that nobody else trusted either. Gnomeregan was full of brilliant ideas that worked on the third try. I only ask that the first two tries happen to someone who volunteered, rather than to a sailor who couldn't read the label." },
+      },
+      choices = {
+        { text = "Volunteers first. That seems fair.", next = "BACK" },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     w8_wst = {
       lines = { { id = "w8_wst_a", text = "A guard with a crocolisk's tooth broken off in his calf, still in there, an inch and a half long, and he'd walked from the marsh on it! I extracted it with a pair of pliers I'd adjusted for the angle, and he kept the tooth on a string, which was a much better outcome than he deserved." } },
       choices = {
@@ -245,6 +293,7 @@ P:NPC {
       choices = {
         { text = "A healer should tend anyone who's hurt, whoever they are.", next = "BACK", reply = "Exactly so, and I'd bandage a Dark Iron if he stumbled in bleeding, though I'd watch his hands.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Healers should treat those who can pay first, and the rest after.", next = "BACK", reply = "Then you'd let half this harbor rot of swamp fever while you counted coins, and I won't.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "What do you make of potions and alchemists' remedies?", next = "fq_potions" },
         { text = "Teach me first aid.", next = "BUSINESS" },
         { text = "How does a gnome end up in Menethil?", next = "past" },
         { text = "What wounds do you see here?", next = "wounds" },

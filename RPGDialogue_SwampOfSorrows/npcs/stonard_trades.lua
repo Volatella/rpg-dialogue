@@ -221,6 +221,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    rt_pois = {
+      lines = {
+        { id = "rt_pois_d", narr = "He straightens a vial that was already perfectly straight.", text = "Every week, and I tell them all the same thing: I sell the bottle, not what goes into it. The rogues buy my thinnest vials, and I know very well what they fill them with in the back of the inn. So long as it isn't done on my shelf, it's none of my business." },
+      },
+      choices = {
+        { text = "Why do the rogues want the thin vials?", next = "rt_po_thin" },
+        { text = "Has anyone ever been poisoned by mistake?", next = "rt_po_mistake" },
+        { text = "Poison is a coward's weapon. You shouldn't sell to them.", next = "rt_po_coward", fx = { align = { honor = 1 } } },
+        { text = "A blade's a blade. Sell them whatever they want.", next = "rt_po_sell", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    rt_po_thin = {
+      lines = { { id = "rt_po_thin_d", text = "Because a narrow neck lets them coat a blade quickly without wasting a drop, or so I'm told. I don't ask for details. I only order more from the caravans and charge a little extra for the trouble." } },
+      choices = {
+        { text = "A sensible way to stay out of it.", next = "BACK", reply = "It is, and it's kept me out of a good deal more than poison.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    rt_po_mistake = {
+      lines = { { id = "rt_po_mistake_d", text = "Once, in the camps, when a guard mixed up a tonic and a rat bane because the labels had washed off in the rain. He lived, but only just, and he never trusted anything I handed him again. That's why I wax my labels now, and why I'll shout at you if you touch them." } },
+      choices = {
+        { text = "Then I'll keep my hands off the labels.", next = "BACK", reply = "Good. Your elbows too, while you're at it.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    rt_po_coward = {
+      lines = { { id = "rt_po_coward_d", text = "Some of the old warriors in the hall say the same, and they say it loudly. But the Horde has fewer of us than it has enemies, and I'd sooner a rogue came home with a coward's dagger than didn't come home at all. I'll keep selling the bottles." } },
+      choices = {
+        { text = "That's a fair answer, Rartar.", next = "BACK", reply = "It's a practical one, which is the only kind I keep on this shelf.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    rt_po_sell = {
+      lines = { { id = "rt_po_sell_d", text = "Whatever they want, so long as they pay and they label it. I'll not have an unmarked vial leave this shelf, whatever's in it. A rogue who forgets which flask is which has a very short career." } },
+      choices = {
+        { text = "Labels first, then.", next = "BACK", reply = "Always labels first. You're learning, and I'm almost pleased.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hall = {
       lines = {
         { id = "hl_default", text = "Rogvar brews at the back, Thultazor sells reagents two tables down, and Banalash has the trade goods by the door. Kartosh the warlock comes by for things I'd rather not name, and he always pays in exact coin, which I appreciate." },
@@ -293,6 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your stock.", next = "BUSINESS" },
+        { text = "Do folk ever come to you asking for poisons?", next = "rt_pois" },
         { text = "Why does the order of the shelf matter so much?", next = "order" },
         { text = "What's Rogvar like to work beside?", next = "rogvar" },
         { text = "What does the swamp do to reagents?", next = "damp" },
@@ -445,6 +486,46 @@ P:NPC {
         { text = "That's a fair price for fear. Something else.", next = "BACK" },
       },
     },
+    bn_learn = {
+      lines = {
+        { id = "bn_learn_l", narr = "He sets down his tally-board and gives you a long, flat look.", text = "In the internment camps, when the humans kept us penned like livestock. A guard would sell you a blanket for a carved bone, or for a straight answer about who was planning what. I learned what a thing was worth to the one who didn't have it, and I've been learning it ever since." },
+      },
+      choices = {
+        { text = "What did you trade, in the camps?", next = "bn_le_camp" },
+        { text = "Do you still deal with humans?", next = "bn_le_humans" },
+        { text = "Selling secrets to camp guards was no honest trade.", next = "bn_le_shame", fx = { align = { honor = 1 } } },
+        { text = "You did what kept you alive. Nothing else matters.", next = "bn_le_alive", fx = { align = { honor = -1 } } },
+        { text = "I'd like to talk about something else, Banalash.", next = "BACK" },
+      },
+    },
+    bn_le_camp = {
+      lines = { { id = "bn_le_camp_l", text = "Carvings, mostly, and the odd rabbit snared under the fence. I never sold out another orc, whatever the others whispered. The guards wanted names, so I sold them gossip about their own sergeants instead, and they paid better for that." } },
+      choices = {
+        { text = "Clever. Their own sergeants.", next = "BACK", reply = "Guards hate sergeants more than they hate orcs. That was the first lesson of the camps.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    bn_le_humans = {
+      lines = { { id = "bn_le_humans_l", text = "When the price is right, through the goblins, who will sell anything to anyone. A bolt of linen doesn't remember what flag it was woven under. I do, though, and I charge them double for the memory." } },
+      choices = {
+        { text = "Double seems fair.", next = "BACK", reply = "Thralosh says it should be triple. I'm the soft one, apparently." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    bn_le_shame = {
+      lines = { { id = "bn_le_shame_l", narr = "His jaw tightens, but his voice stays level.", text = "Easy words from a full belly. When the Warchief broke the camps, every orc walked out with nothing but what they had kept, and I had kept my wits. I've never told a lie over this counter, and that is my honour, whatever you think of the rest." } },
+      choices = {
+        { text = "Fair enough. Your counter is honest.", next = "BACK", reply = "It is. Check the scales yourself, if you like." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    bn_le_alive = {
+      lines = { { id = "bn_le_alive_l", text = "Nothing else? There is always something else, or we'd be no better than the humans who penned us. I kept myself alive and I kept my word to my own, and that line mattered. Remember it, if you ever have to bargain from a cage." } },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", reply = "Good. It's the only free advice I give." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -462,6 +543,7 @@ P:NPC {
         { text = "Goods carried this far deserve a fair price, not a gouging one.", next = "BACK", reply = "That's the balance I try to strike, and it's harder than it sounds out here.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Nobody else out here sells thread, so name your price.", next = "BACK", reply = "I could, and then the caravans would stop coming, and nobody would sell anything at all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What have you got?", next = "BUSINESS" },
+        { text = "Where did an orc learn to haggle like you do?", next = "bn_learn" },
         { text = "Where do your goods come from?", next = "goods" },
         { text = "Who owes you the most in Stonard?", next = "ledger" },
         { text = "Why are your prices so high?", next = "prices" },
@@ -553,6 +635,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gh_appr = {
+      lines = {
+        { id = "gh_appr_d", narr = "He sets his hammer down and wipes his brow with a sooty wrist.", text = "Two of them at the moment, and both were born in the internment camps. They'd never held anything heavier than a camp shovel until they came here, and they swing a hammer as though someone might still take it from them. I like them both, though I'll not tell them so." },
+      },
+      choices = {
+        { text = "What are their names?", next = "gh_ap_names" },
+        { text = "Are they any good yet?", next = "gh_ap_good" },
+        { text = "Teach them the old clan ways of the forge.", next = "gh_ap_old", fx = { align = { order = 1 } } },
+        { text = "Teach them what works. Old ways nearly ruined our people.", next = "gh_ap_new", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gh_ap_names = {
+      lines = { { id = "gh_ap_names_d", text = "Murg and Tagga, brother and sister, and they argue over the bellows like two crows over a fish. Tagga has the better eye and Murg the stronger arm, and if they ever stop arguing long enough to work together, they'll outdo me." } },
+      choices = {
+        { text = "You sound proud of them.", next = "BACK", reply = "Proud enough. Don't repeat it near the forge, or I'll never get any work out of them.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gh_ap_good = {
+      lines = { { id = "gh_ap_good_d", text = "Not yet, and there's no shame in that. Murg cracked a whole bar last week by quenching it too fast, and he sulked for a day. I told him I've cracked a hundred, and he looked at me as though I'd confessed to a murder." } },
+      choices = {
+        { text = "Every smith has cracked a bar.", next = "BACK", reply = "Every smith worth the name, aye. The ones who say otherwise are lying or idle.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    gh_ap_old = {
+      lines = { { id = "gh_ap_old_d", text = "Some of them, aye. My father's clan sang at the anvil to keep time, and I've taught them the songs, because the rhythm matters more than the words. But I'll not teach them the blood marks my grandfather cut into his blades, and we're well rid of that part." } },
+      choices = {
+        { text = "The songs are worth keeping.", next = "BACK", reply = "They are. Tagga sings flat, mind you, but she keeps the beat.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gh_ap_new = {
+      lines = { { id = "gh_ap_new_d", text = "There's truth in that, and I'll not pretend otherwise. They learn what keeps steel sound in a swamp, and if that isn't how a clan forge did it, so be it. Still, a smith with no songs is a lonely smith, and I'd not wish that on them." } },
+      choices = {
+        { text = "Then give them a few new songs.", next = "BACK", reply = "Ha! I've no voice for making songs, but perhaps they'll make their own.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     stonard = {
       lines = {
         { id = "sn_default", text = "It does, for an outpost. Hartash makes the weapons and Grimnal sells the mail and plate, and both of them need coal, flux and whetstones every day. Thralosh has the cloth and leather, so he needs nothing from me and says so often." },
@@ -635,6 +757,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see the supplies.", next = "BUSINESS" },
+        { text = "Do you take on apprentices at the forge?", next = "gh_appr" },
         { text = "Why is the swamp a bad place to work iron?", next = "swamp" },
         { text = "Where does your ore come from?", next = "ore" },
         { text = "Do you work with Hartash, the weaponsmith?", next = "hartash" },

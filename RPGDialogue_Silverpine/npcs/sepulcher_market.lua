@@ -28,6 +28,54 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    lfg_gloves = {
+      lines = {
+        { id = "lfg_default", narr = "He holds up a long glove of black, oiled leather and turns it to the light.", text = "Gloves, aprons and hoods, all oiled three times and sealed at every seam, because the Royal Apothecary Society spills things that would eat through ordinary hide in an afternoon. It's the best-paid work in the Sepulcher, and the only work I'm not proud of. I make them well regardless, since a careless stitch there kills the one wearing it." },
+      },
+      choices = {
+        { text = "Why aren't you proud of it?", next = "lfg_gl_proud" },
+        { text = "What happens when one of those gloves tears?", next = "lfg_gl_tear" },
+        { text = "The plague is our weapon now. Make their gloves gladly.", next = "lfg_gl_glad", fx = { align = { light = -1 } } },
+        { text = "Nothing good comes out of a plague, whoever brews it.", next = "lfg_gl_wary", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    lfg_gl_proud = {
+      lines = {
+        { id = "lfgp_default", text = "Because I can guess what they carry in those gloves, and I lived through the last plague that came to Lordaeron in a grain cart. I made saddles for living men then. Now I make gloves for the people brewing something worse, and I tell myself the Scourge will be the ones to drink it." },
+      },
+      choices = {
+        { text = "You can't choose your customers here.", next = "BACK", reply = "No, but I can choose how I spend my nights, since none of us sleep. I spend them stitching." },
+        { text = "I'd rather talk about something else.", next = "BACK" },
+      },
+    },
+    lfg_gl_tear = {
+      lines = {
+        { id = "lfgt_default", text = "The apothecary dies, usually, or wishes he had. One came back to me with the left glove split at the thumb and his hand gone grey to the wrist, and he wanted to know whether the seam had failed or the leather had. It was the seam, and it was mine, and I've sewn every thumb twice since." },
+      },
+      choices = {
+        { text = "Doubled thumbs. A lesson learned the hard way.", next = "BACK", reply = "Harder for him than for me. He still sends his gloves to me, which is either forgiveness or a test.", fx = { affinity = 1 } },
+        { text = "Let us talk of something else.", next = "BACK" },
+      },
+    },
+    lfg_gl_glad = {
+      lines = {
+        { id = "lfgg_default", text = "Gladly is a strong word, but I take your meaning, and the Dark Lady would agree with you. If what they brew in those vats falls on the Scourge, then I'll have sewn some small part of the victory. I only hope the apothecaries remember who it was meant for." },
+      },
+      choices = {
+        { text = "They'll remember. The Scourge took everything from us.", next = "BACK" },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lfg_gl_wary = {
+      lines = {
+        { id = "lfgw_default", narr = "He lays the glove down very carefully.", text = "That's the thought I keep at the back of my mind while I sew, and I'm glad to hear someone else say it aloud. A plague doesn't read the banner of the man it falls on, and neither does a glove. I'll keep making them properly, and I'll keep hoping nobody ever needs them." },
+      },
+      choices = {
+        { text = "Let's hope nobody does.", next = "BACK" },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
     d2_cold = {
       lines = {
         { id = "d2_cold_1", text = "More than the living do, because they don't notice when it's wearing through. A deathguard will walk his boots to rags and his feet to bone and only find out when he's leaving pieces of himself on the Pyrewood road." },
@@ -87,6 +135,7 @@ P:NPC {
       choices = {
         { text = "A good leatherworker tells you when the stitching won't last.", next = "BACK", reply = "I did for thirty years in Lordaeron, and I lost a sale or two for it, but I never lost a rider.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hide the weak stitching. Soldiers who can't feel won't notice.", next = "BACK", reply = "They notice when the strap gives way in a fight, I assure you, and then they come back to me with an axe.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Do the apothecaries buy their gloves from you?", next = "lfg_gloves" },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "Where do your hides come from?", next = "hides" },
         { text = "What was Lordaeron like for a saddler?", next = "saddles" },
