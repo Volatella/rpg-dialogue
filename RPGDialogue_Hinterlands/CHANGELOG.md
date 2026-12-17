@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.46.0 (2026-12-17): Tales by the Fire
+- New branches for quieter NPCs.
+
 ## 1.45.0 (2026-12-17): Voices Under the Ruins
 - New branches for the folk of Aerie Peak and Wildhammer Keep.
 

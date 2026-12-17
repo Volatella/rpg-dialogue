@@ -175,10 +175,51 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mh_orc = {
+      lines = {
+        { id = "mht_default", narr = "She sets her hammer down, which she hasn't done all day.", text = "I already have, once, and half the garrison won't let me forget it. One of the Horde envoys came to see Lady Proudmoore last spring, and his guard's axe had a crack along the bit wide enough to lose a copper in. The Lady wants peace, and a man with a broken axe makes a poor guest." },
+      },
+      choices = {
+        { text = "What did the garrison say?", next = "mh_or_garrison" },
+        { text = "Was the orc grateful?", next = "mh_or_orc" },
+        { text = "Honest work for an honest guest. You did right.", next = "mh_or_right", fx = { align = { honor = 1 } } },
+        { text = "A sharp orc axe is a danger, peace or not.", next = "mh_or_wrong", fx = { align = { honor = -1 } } },
+        { text = "I'd rather talk about something else.", next = "BACK" },
+      },
+    },
+    mh_or_garrison = {
+      lines = { { id = "mhorgarrison_default", text = "The young ones grumbled, and the old sailors from Kul Tiras grumbled louder, and one of them asked whether I'd be fletching Horde arrows next. I told him I'd sharpen his tongue if he liked, and he went quiet after that." } },
+      choices = {
+        { text = "That shut him up, then.", next = "BACK", reply = "For a week. Sailors hold their silence about as well as their ale.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mh_or_orc = {
+      lines = { { id = "mhororc_default", text = "He didn't say much, since orcs rarely do with a human, but he ran a thumb along the edge and nodded the way my father used to. Then he paid in good silver and left a strip of boar jerky on the anvil, which I took for a compliment." } },
+      choices = {
+        { text = "Was it any good, the jerky?", next = "BACK", reply = "Tough as harness leather and twice as salty. I ate every bite.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mh_or_right = {
+      lines = { { id = "mhorright_default", text = "That's how I see it. A smith who picks her customers by their colours isn't a smith any more, she's a quartermaster, and I've no head for that work." } },
+      choices = {
+        { text = "Your father would have agreed, I think.", next = "BACK", reply = "He'd have charged the orc double and then given him a discount. That was his way." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mh_or_wrong = {
+      lines = { { id = "mhorwrong_default", text = "Maybe so, and I'll not pretend I didn't think it while the iron was heating. But if the peace ever breaks, one axe won't be what breaks it, and I'd sooner they remembered that we treated them fair." } },
+      choices = {
+        { text = "Fair enough. I hope you're right.", next = "BACK", reply = "So do I, every time I hear a horn from the harbour." },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I came over with Lady Proudmoore's fleet and I've kept the garrison armed ever since. The damp here eats steel faster than any orc, so most of my day is fighting rust." } },
       again = { { id = "h_again", text = "Something else? Say it quick, the iron's cooling and I'll have to heat the whole thing again if it goes grey." } },
       choices = {
+        { text = "Would you ever mend an orc's blade?", next = "mh_orc" },
         { text = "Keeping the garrison armed is hard work.", next = "BACK", reply = "It is. Lady Proudmoore relies on it.", fx = { align = { order = 1 } } },
         { text = "The garrison could buy cheaper blades.", next = "BACK", reply = "Then they'd break. Mind the sparks.", fx = { align = { order = -1 } } },
         { text = "How do you fight rust?", next = "rust" },
@@ -714,10 +755,51 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    hl_desert = {
+      lines = {
+        { id = "hlt_default", narr = "She glances at the door before she answers, and lowers her voice.", text = "I already have, though I'll thank you to keep it to yourself. A lad from the garrison came in one night with marsh fever, half out of his head, and I knew his face from the notices by the gate. He'd run off to the deserters hiding on the coast, and he came back because none of them knew how to break a fever." },
+      },
+      choices = {
+        { text = "What happened to him?", next = "hl_de_after" },
+        { text = "Why do soldiers desert out here?", next = "hl_de_why" },
+        { text = "You should have reported him. The law is the law.", next = "hl_de_law", fx = { align = { order = 1 } } },
+        { text = "A healer owes the sick, not the stockade.", next = "hl_de_heal", fx = { align = { order = -1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    hl_de_after = {
+      lines = { { id = "hldeafter_default", text = "I broke the fever by morning, gave him dry socks and a day's bread, and he went back out the window he came in by. I don't know whether he went back to them or somewhere else entirely, and I've decided not to wonder." } },
+      choices = {
+        { text = "Dry socks, even for a deserter?", next = "BACK", reply = "Especially for a deserter. Rot doesn't care which side of the gate you sleep on.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    hl_de_why = {
+      lines = { { id = "hldewhy_default", text = "Fever, mostly, and fear of the dragons, and letters from home saying the farm needs hands. The marsh wears a soldier down long before any enemy does, and some of them simply stop being able to bear it." } },
+      choices = {
+        { text = "Then the marsh is the real enemy.", next = "BACK", reply = "That's what I've always said, and nobody ever listens to the medic." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hl_de_law = {
+      lines = { { id = "hldelaw_default", text = "I know, and I've lain awake over it more than once. But if I'd called the guard, he'd have died in the stockade of a fever I could break in a night, and I don't believe Captain Vimes would have wanted that either." } },
+      choices = {
+        { text = "Then perhaps you report him now, after the fact.", next = "BACK", reply = "Perhaps. I'll think on it, and I'll likely still be thinking on it next year." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hl_de_heal = {
+      lines = { { id = "hldeheal_default", text = "That's what my mother taught me in Southshore: you treat whoever is bleeding on your floor, and let the magistrates sort out the rest. I'm glad to hear someone else say it plainly." } },
+      choices = {
+        { text = "Your mother sounds wise.", next = "BACK", reply = "She is, and stubborn as a mule, and I'm told I take after her in both.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I keep the garrison patched up and teach first aid to anyone who'll learn. In this marsh it's fever as often as swords, and fever doesn't care how brave you are." } },
       again = { { id = "h_again", text = "Anything else? Quickly, please, I've a soldier with marsh rot on the cot and he will not stop picking at it." } },
       choices = {
+        { text = "Would you ever treat a deserter?", next = "hl_desert" },
         { text = "First aid saves more lives than swords.", next = "BACK", reply = "It does. Thank you for saying so.", fx = { align = { light = 1 } } },
         { text = "First aid is for those who can't fight.", next = "BACK", reply = "Then you'll bleed when it matters. Sit.", fx = { align = { light = -1 } } },
         { text = "What's the worst you see here?", next = "worst" },
@@ -1568,10 +1650,51 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    tb_ship = {
+      lines = {
+        { id = "tbt_default", narr = "She flushes and turns back to her linen, too late to pretend she wasn't looking.", text = "There's a Kul Tiran ship in, the Gull's Cry, and her surgeon has offered to take me on as his mate when she sails. He says I'd learn more in one season at sea than in three years here. But I promised Doctor VanHowzen I'd finish my training, and I've never broken a promise in my life." },
+      },
+      choices = {
+        { text = "What would you do aboard a ship?", next = "tb_sh_work" },
+        { text = "What does the doctor think of it?", next = "tb_sh_doctor" },
+        { text = "You gave your word. Finish your training first.", next = "tb_sh_stay", fx = { align = { honor = 1 } } },
+        { text = "Promises can bend. Chances like this rarely come twice.", next = "tb_sh_go", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    tb_sh_work = {
+      lines = { { id = "tbshwork_default", text = "Everything! Splinters and rope burns and arms broken in the rigging, and scurvy, which I've only ever read about. And I'd see Kul Tiras and Menethil and maybe even Booty Bay, when I've never been farther than the end of the Theramore docks." } },
+      choices = {
+        { text = "That's a great many splinters.", next = "BACK", reply = "I know! I've been practising on Sergeant Linen, though he hasn't got any.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    tb_sh_doctor = {
+      lines = { { id = "tbshdoctor_default", text = "I haven't told him yet. He'd only look at me over his spectacles and say nothing, which is worse than shouting, and then I'd stay because of the look." } },
+      choices = {
+        { text = "You'll have to tell him eventually.", next = "BACK", reply = "I know. I've written him three letters about it, and I've burned all three." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    tb_sh_stay = {
+      lines = { { id = "tbshstay_default", text = "That's what I keep telling myself, and it sounds right every time I say it. There will be other ships, won't there? Theramore is nothing but ships." } },
+      choices = {
+        { text = "There will, and you'll be a better medic by then.", next = "BACK", reply = "Thank you. I think I needed someone to say it out loud.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    tb_sh_go = {
+      lines = { { id = "tbshgo_default", text = "Oh, don't say that, because it's exactly what I wanted to hear, and now I'll be thinking about it all night. I suppose the doctor might understand, if I asked him properly." } },
+      choices = {
+        { text = "Ask him, then. He might surprise you.", next = "BACK", reply = "He might. Or he might give me the look. I'll tell you which." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I'm Tamberlyn, and I'm learning field medicine here at Theramore, though I'm still a neophyte, so mostly I roll bandages and fetch water. My teacher says every medic starts that way, and I hope he's right." } },
       again = { { id = "h_again", text = "Anything else? I've a basket of linen to cut, but I can talk while I do it." } },
       choices = {
+        { text = "You keep glancing at the harbour. Is something on your mind?", next = "tb_ship" },
         { text = "Practice makes a good medic.", next = "BACK", reply = "It does! I practice every day.", fx = { align = { order = 1 } } },
         { text = "A medic is born, not made.", next = "BACK", reply = "Oh. I hope that's not true.", fx = { align = { order = -1 } } },
         { text = "Why become a medic?", next = "why" },

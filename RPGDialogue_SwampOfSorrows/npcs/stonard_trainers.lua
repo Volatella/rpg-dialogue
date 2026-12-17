@@ -895,6 +895,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hm_totem = {
+      lines = {
+        { id = "hmt_default", narr = "He lifts a stone totem from his belt and turns it so the carved face looks at you.", text = "I carved them myself, as every shaman must, and it took me most of a winter. The wood of this swamp is soft and full of rot, so I asked the earth for stone instead, from the hills above Stonard. Each face is a spirit I have spoken with, and each crack is a lesson I learned too slowly." },
+      },
+      choices = {
+        { text = "What lesson made that crack?", next = "hm_crack" },
+        { text = "Could you carve a totem for me?", next = "hm_mine" },
+        { text = "A totem should be carved the old way, by the shaman's hand.", next = "hm_old", fx = { align = { order = 1 } } },
+        { text = "Any well-made totem serves. The maker hardly matters.", next = "hm_new", fx = { align = { order = -1 } } },
+        { text = "There's something else I wanted to ask.", next = "BACK" },
+      },
+    },
+    hm_crack = {
+      lines = { { id = "hmcrack_default", text = "I once struck the earth totem down in anger, when swamp jaguars had cornered one of our scouts, and I demanded that the earth hold them. It held them, and then it cracked the stone to show me what it thought of being ordered. I have never needed to be told twice." } },
+      choices = {
+        { text = "The earth has a long memory.", next = "BACK", reply = "It does. Longer than any orc's, and kinder, if you let it be.", fx = { affinity = 1 } },
+        { text = "Let's turn to another matter.", next = "BACK" },
+      },
+    },
+    hm_mine = {
+      lines = { { id = "hmmine_default", text = "No, and no honest shaman would. A totem carved by another hand speaks with another voice, and the spirits would hear me and not you. But I will sit with you while you carve your own, if you are patient." } },
+      choices = {
+        { text = "Then I'll look for a stone worth carving.", next = "BACK", reply = "Let the stone find you. It usually does.", fx = { affinity = 1 } },
+        { text = "I'll ask about something else now.", next = "BACK" },
+      },
+    },
+    hm_old = {
+      lines = { { id = "hmold_default", text = "Yes. The old ways were nearly lost to us when the Horde forgot the spirits, and Thrall has given them back. I will not be the one who lets them slip again for the sake of a few hours' work." } },
+      choices = {
+        { text = "Then the old ways are in good hands.", next = "BACK", reply = "In many hands now, which is better than in mine alone.", fx = { affinity = 1 } },
+        { text = "Back to my other questions, then.", next = "BACK" },
+      },
+    },
+    hm_new = {
+      lines = { { id = "hmnew_default", text = "You speak as a goblin speaks of a gear. But the spirits are not gears, and they know whose hands have held the stone, and they answer accordingly. Still, I will not quarrel with you, for the water here dislikes quarrels." } },
+      choices = {
+        { text = "I'll think on what you've said, Haromm.", next = "BACK", reply = "That is all a teacher can ask of anyone.", fx = { affinity = 1 } },
+        { text = "Let's talk about something different.", next = "BACK" },
+      },
+    },
     w8_came = {
       lines = { { id = "w8_came_a", text = "I asked the Warchief where shamans were most needed and least wanted, and he smiled and said Stonard. The orcs here held this fortress through the camps, and many of them still do not trust the spirits, because they remember the warlocks." } },
       choices = {
@@ -973,6 +1013,7 @@ P:NPC {
         { text = "The elements answer those who honour them with patience.", next = "BACK", reply = "They do. The water remembers kindness, even here, where it has known so little of it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Spirits are tools; bend them and they will serve.", next = "BACK", reply = "Bend them and they will break, and a broken spirit has a very long memory.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me, Haromm.", next = "BUSINESS", when = { class = "SHAMAN" } },
+        { text = "Who carved the totems you carry?", next = "hm_totem" },
         { text = "Why does the water grieve?", next = "water" },
         { text = "Who is Bath'rah?", next = "bathrah", when = { class = "SHAMAN", minLevel = 50 } },
         { text = "Must the elements always be asked?", next = "asked" },

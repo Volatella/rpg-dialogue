@@ -258,6 +258,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    kt_name = {
+      lines = {
+        { id = "kt_name_l", narr = "She wipes her hands on her apron and laughs.", text = "My grandmother earned it, settin' bones in the Ironforge mines wi' nothin' but splints an' a poultice. I've the same knack, so when a miner cuts himself on the rock, it's me they come runnin' tae, no' the priest. A priest from Ironforge passed through last spring an' told me herbs were a poor cousin tae the Light, an' I've been chewin' on that ever since." },
+      },
+      choices = {
+        { text = "What can a poultice do that a prayer can't?", next = "kt_na_poult" },
+        { text = "Did your grandmother teach you herself?", next = "kt_na_gran" },
+        { text = "The Light heals deepest. Herbs are best kept for small cuts.", next = "kt_na_light", fx = { align = { light = 1 } } },
+        { text = "Herbs ask for no faith. Trust what grows over what's prayed for.", next = "kt_na_herb", fx = { align = { light = -1 } } },
+        { text = "Let me ask about something else, Kali.", next = "BACK" },
+      },
+    },
+    kt_na_poult = {
+      lines = { { id = "kt_na_poult_l", text = "It works when the priest is three days' ride away, for one thing, an' it works on folk the priest doesnae like. A dwarf wi' a gashed leg cannae wait for a sermon. The Light's a fine thing, but it's no' always in Thelsamar when ye need it." } },
+      choices = {
+        { text = "Fair point. Practical as ever.", next = "BACK", reply = "Practical's the only way tae be, out here." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    kt_na_gran = {
+      lines = { { id = "kt_na_gran_l", text = "She did, in a kitchen that smelled o' mud an' mint, wi' a cat that ate the catnip faster than we could dry it. She'd slap my hand if I pulled a root without thankin' the ground first. I still do it, an' Ghak laughs at me every time." } },
+      choices = {
+        { text = "Your grandmother sounds wonderful.", next = "BACK", reply = "She was a terror, an' I miss her every spring.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    kt_na_light = {
+      lines = { { id = "kt_na_light_l", text = "Maybe so, an' I'd never stand between a dyin' dwarf an' a priest. But I've seen the Light close a wound an' leave a fever behind it, an' I've seen my poultices draw that fever out. Ye'll want both, if ye're wise." } },
+      choices = {
+        { text = "Both, then. I'll remember.", next = "BACK", reply = "Good. An' pick some peacebloom on yer way out." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    kt_na_herb = {
+      lines = { { id = "kt_na_herb_l", text = "Ye'd have pleased my grandmother wi' that, for she never trusted a cure she couldnae grow. But I'll no' sneer at the Light, for I've seen it work when nothin' else would. Herbs are honest, an' that's all I'll say for them." } },
+      choices = {
+        { text = "Honest is a good word for them.", next = "BACK", reply = "Aye, an' for the folk who pick them, I hope." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     w2_refuse = {
       lines = {
         { id = "w2_refuse_l0", text = "Fadeleaf, unless I've seen what he means tae do wi' it. He once brewed a draught that made him invisible for an hour, an' spent it hidin' in the kitchen eatin' the pie I'd made for the Mountaineers." },
@@ -293,6 +333,7 @@ P:NPC {
       choices = {
         { text = "Pick herbs with care, and leave enough for them to grow back.", next = "BACK", reply = "Aye, that's the right way, an' ye'll find silverleaf on these hills for years if ye do.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strip the whole patch. Someone else will if I don't.", next = "BACK", reply = "Then there'll be none next year, for ye or for anyone else.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Why do they call you Healtouch?", next = "kt_name" },
         { text = "What grows around the loch?", next = "herbs" },
         { text = "How do you pick properly?", next = "picking" },
         { text = "What's Ghak like to live with?", next = "ghak" },

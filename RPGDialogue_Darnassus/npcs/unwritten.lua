@@ -719,7 +719,7 @@ P:NPC {
   role = "soldier", tier = "quest",
   communities = { "darnassus" }, temper = { "brisk", "stern" }, values = { "duty", "order" },
   impression = {
-    first = "He counts supplies the way other elves count stars.",
+    first = "She counts supplies the way other elves count stars.",
     third = "{name} met Master Sergeant Moonshadow, who gathers supplies in Darnassus for the Alliance war effort.",
   },
   greetings = {
@@ -730,6 +730,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mo_alliance = {
+      lines = {
+        { id = "mot_default", narr = "The sergeant pauses with a quill above the ledger, as if weighing the answer by the ounce.", text = "Uneasy, if I am honest. For ten thousand years we kept our own counsel, and now we count copper bars beside dwarves and send our Sentinels to fight for human cities. Some of the elders say Darnassus was foolish to join, and some say we would have been fools not to." },
+      },
+      choices = {
+        { text = "What do the elders who object say?", next = "mo_al_elders" },
+        { text = "How do you find the dwarves?", next = "mo_al_dwarves" },
+        { text = "An alliance is a promise. Darnassus should keep it wholly.", next = "mo_al_keep", fx = { align = { honor = 1 } } },
+        { text = "Give what's owed, but keep your own counsel.", next = "mo_al_counsel", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mo_al_elders = {
+      lines = { { id = "moalelders_default", text = "That the humans burn forests and the dwarves dig up the bones of the world, and that neither will be here in a thousand years to answer for it. They are not wrong about the digging; the dwarves in Darkshore have turned up things best left buried." } },
+      choices = {
+        { text = "And what do you think yourself?", next = "BACK", reply = "I think a thousand years is a long time to stand alone, and we have tried it.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mo_al_dwarves = {
+      lines = { { id = "moaldwarves_default", text = "Loud, stubborn and honest to a fault. Their collectors in Ironforge send me letters about my numbers, and the letters are rude, and their numbers are always right. I have come to respect them more than I expected to." } },
+      choices = {
+        { text = "High praise, from a kaldorei.", next = "BACK", reply = "Do not tell them I said so. They would never let me forget it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mo_al_keep = {
+      lines = { { id = "moalkeep_default", text = "So I believe. We gave our word after Hyjal, and a promise made in that fire should not be kept by halves. If the qiraji wake, it will not matter whose city stands closest, because they will come for all of us." } },
+      choices = {
+        { text = "Then the stockpiles had better fill.", next = "BACK", reply = "They will, {name}. I count them every dawn to be sure of it." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    mo_al_counsel = {
+      lines = { { id = "moalcounsel_default", text = "That is the elders' view, and I understand it, for allies change and kaldorei memory is long. But a sergeant who holds back half the crates is no ally at all. I will give the full measure, and let the elders keep the counsel." } },
+      choices = {
+        { text = "Fair enough. The elders can do the brooding.", next = "BACK", reply = "They have had ten thousand years of practice, and they are very good at it.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     yafter = {
       lines = {
         { id = "ybdarmoonshadow1", text = "Return to Ashenvale, and walk the forest with my sister, and not count a single thing for a hundred years. That is my dream. I suspect the Sentinels will find more for me to count." },
@@ -776,6 +816,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, {name}. The lists won't wait long." },
       },
       choices = {
+        { text = "How do your people feel about being in the Alliance?", next = "mo_alliance" },
         { text = "What's happening in Silithus?", next = "silithus" },
         { text = "What does the war effort need?", next = "needs" },
         { text = "Who decides where the supplies go?", next = "who" },

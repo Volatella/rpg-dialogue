@@ -233,6 +233,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    dk_whole = {
+      lines = {
+        { id = "dkt_default", narr = "She wipes her cleaver on her apron and grins wide enough to show both tusks.", text = "Every part, mon, or de loa get angry and de hunt goes bad. De meat go to de pot, de hide go to de tanners, and de bones, well, Denni'ka got plans for de bones. Only a fool cut de best steak and leave de rest for de vultures." },
+      },
+      choices = {
+        { text = "What do you do with the bones?", next = "dk_bones" },
+        { text = "Do you make an offering before you cut?", next = "dk_loa" },
+        { text = "Using the whole beast honours the hunt.", next = "dk_honour", fx = { align = { honor = 1 } } },
+        { text = "Take the choice cuts. The rest is just weight to carry.", next = "dk_waste", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    dk_bones = {
+      lines = { { id = "dkbones_default", text = "Some I boil for broth, thick enough to stand a spoon in, and de hunters drink it before dey go up de mountain. De big ones I give to Jin'Zil for his work. He no tell me what he does with dem, and Denni'ka no ask twice." } },
+      choices = {
+        { text = "Wise not to ask a witch doctor too many questions.", next = "BACK", reply = "Ya, mon, you learnin'. Curious people end up in de broth demselves, maybe.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dk_loa = {
+      lines = { { id = "dkloa_default", text = "Ya, always. I put de heart on a flat stone for de loa, and I thank de beast for walkin' into Xen'Zilla's arrows. My mother did it, and her mother, all de way back to de islands. De spiders eat it sometimes, but de loa know I meant it." } },
+      choices = {
+        { text = "Your mother would be proud of how you keep it.", next = "BACK", reply = "She'd say my cuts too thick, mon. But ya, she'd be proud.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    dk_honour = {
+      lines = { { id = "dkhonour_default", text = "Ya, now you talk like a Darkspear! A beast give everything it got, so we take it all and we waste nothin'. Dat's de bargain, and de bargain keep de hunt good." } },
+      choices = {
+        { text = "Then I'll remember the bargain on my next hunt.", next = "BACK", reply = "Good, mon. And bring de bones to me, not to de vultures.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    dk_waste = {
+      lines = { { id = "dkwaste_default", text = "Hah! Dat's how de spiders get so fat, mon, eatin' what lazy hunters leave behind. You go on and travel light, but don't come cryin' to Denni'ka when de hunt turn on you." } },
+      choices = {
+        { text = "Maybe I'll carry a little more next time.", next = "BACK", reply = "Maybe you will, mon. Denni'ka can hope.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I be Denni'ka, and I butcher for Malaka'jin. Xen'Zilla's hunters bring me the meat, I cut it, and everybody eats, so long as de spiders don't steal it first." },
@@ -244,6 +284,7 @@ P:NPC {
       },
       choices = {
         { text = "Show me your meat.", next = "BUSINESS" },
+        { text = "Do you use every part of the beast you butcher?", next = "dk_whole" },
         { text = "The spiders steal your meat?", next = "spiders" },
         { text = "What's the best meat in Stonetalon?", next = "best" },
         { text = "Who else lives at Malaka'jin?", next = "camp" },

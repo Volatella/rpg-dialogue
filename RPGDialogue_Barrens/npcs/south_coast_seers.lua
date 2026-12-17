@@ -176,6 +176,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ms_shore = {
+      lines = {
+        { id = "mst_default", narr = "She plants the butt of her spear in the wet sand and leans on it.", text = "Because the first time I saw it, as a calf following my father to the coast, I could not stop looking. The plains are wide, but the sea is deep, and I wanted to know what lived at the bottom of it. Some of the elders still think I was kicked in the head by a kodo as a child." },
+      },
+      choices = {
+        { text = "What do the elders say about it?", next = "ms_sh_elders" },
+        { text = "What lives at the bottom, then?", next = "ms_sh_deep" },
+        { text = "A tauren's place is with her tribe, on the plains.", next = "ms_sh_tribe", fx = { align = { order = 1 } } },
+        { text = "Go where your heart leads. The Earth Mother made the sea too.", next = "ms_sh_heart", fx = { align = { order = -1 } } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    ms_sh_elders = {
+      lines = { { id = "msshelders_default", text = "That the Earth Mother gave our people the grass and the open sky, and that the sea belongs to other spirits who do not know us. An elder of my clan told my mother I would come home smelling of fish and talking to murlocs, and only half of that has come true." } },
+      choices = {
+        { text = "Which half came true?", next = "BACK", reply = "The fish, {class}. I have never once spoken to a murloc, though they shriek at me often enough.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ms_sh_deep = {
+      lines = { { id = "msshdeep_default", text = "I have never reached it, and I never will, because a tauren sinks like a stone. But Isha Awak rises from it, and the makrura, and sometimes the nets bring up shells in colours no plainswalker has ever seen. That is enough to keep me wondering." } },
+      choices = {
+        { text = "Wondering suits a hunter.", next = "BACK", reply = "It does. The hunter who stops wondering stops seeing, and then the prey finds her first.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ms_sh_tribe = {
+      lines = { { id = "msshtribe_default", text = "Jorn would clap you on the back for saying it. I have not forgotten my tribe, and I send meat and hides to Camp Taurajo every season, but a hunter who stays only where she is told is just a herder with a spear." } },
+      choices = {
+        { text = "Even so, they must miss you.", next = "BACK", reply = "They do, and I miss them, and the sea does not care about either. That is the bargain I made." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ms_sh_heart = {
+      lines = { { id = "msshheart_default", text = "That is what I tell the elders, though not so gently. I think the Earth Mother's arms reach all the way down into the water, or Isha Awak would not have a heart worth hearing." } },
+      choices = {
+        { text = "Then the sea is as sacred as the plains.", next = "BACK", reply = "To me it is. Say so at Thunder Bluff, and watch the elders' ears go flat.", fx = { affinity = 1 } },
+        { text = "I have another question for you, Mahren.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Mahren Skyseer, and I hunt where the land ends and the deep water begins. My brother Jorn teaches the young hunters at Camp Taurajo, and I teach the few who are willing to get wet." },
@@ -189,6 +229,7 @@ P:NPC {
         { id = "h_again2", text = "What else, {class}? The tide is patient." },
       },
       choices = {
+        { text = "Why does a tauren hunt the sea instead of the plains?", next = "ms_shore" },
         { text = "Who is Isha Awak?", next = "isha" },
         { text = "Tell me about your brother.", next = "jorn" },
         { text = "How does anyone hunt in the sea?", next = "sea" },

@@ -221,6 +221,7 @@ P:NPC {
       choices = {
         { text = "A good trader sells to both sides at the same fair price.", next = "BACK", reply = "Smart, pal! Neutral and fair, that's how a Smokywood branch stays alive.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the orcs double. They eat too much to notice.", next = "BACK", reply = "They notice everything, pal, especially when it's their gold, and they've got big axes.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Does Smokywood Pastures send you anything for Winter Veil?", next = "kc_veil" },
         { text = "What do orcs order most?", next = "xorder" },
         { text = "Who robs the supply wagons?", next = "xrob" },
         { text = "A goblin feeding Hammerfall. Does Orgrimmar know?", next = "xorg", when = { faction = "Horde" } },
@@ -229,6 +230,46 @@ P:NPC {
         { text = "Where do you get your stock out here?", next = "w2_stock" },
         { text = "How do you get on with the orcs?", next = "w2_orcs" },
         { text = "Farewell.", next = "END" },
+      },
+    },
+    kc_veil = {
+      lines = {
+        { id = "kc_veil_l1", narr = "He groans and slaps the side of the cart.", text = "Every year, pal! Head office ships me crates of gingerbread and candy canes and a big green hat I'm contractually obliged to wear. Then I spend a month tryin' to sell holiday cheer to orcs who'd rather have a leg of boar than a candy cane any day of the week." },
+      },
+      choices = {
+        { text = "Does anyone here buy the gingerbread?", next = "kc_ve_buy" },
+        { text = "What happens to the stock you don't sell?", next = "kc_ve_left" },
+        { text = "Give the grunts a free cookie. Everyone deserves a holiday.", next = "kc_ve_free", fx = { align = { light = 1 } } },
+        { text = "Nobody gets anything free. Kindness is how traders go broke.", next = "kc_ve_none", fx = { align = { light = -1 } } },
+        { text = "Let's change the subject.", next = "BACK" },
+      },
+    },
+    kc_ve_buy = {
+      lines = { { id = "kc_ve_buy_l1", text = "The trolls do, bless 'em, they eat the little gingerbread orcs head first and laugh about it. The orcs won't touch the gingerbread orcs at all, which tells ya somethin' about orcs, though I ain't figured out what yet." } },
+      choices = {
+        { text = "Try making gingerbread humans instead.", next = "BACK", reply = "Pal, that's genius. Stromgarde-shaped cookies, I'm writin' that down.", fx = { affinity = 1 } },
+        { text = "Something else, Kosco.", next = "BACK" },
+      },
+    },
+    kc_ve_left = {
+      lines = { { id = "kc_ve_left_l1", text = "It goes in the back of the cart, and come spring it comes out again as aged mountain biscuits, a genuine Highland delicacy. Nobody's complained yet, mostly 'cause nobody's managed to bite through one." } },
+      choices = {
+        { text = "That's shameless, Kosco.", next = "BACK", reply = "That's business, pal. Shameless is what my cousin does in Booty Bay.", fx = { affinity = 1 } },
+        { text = "Different question.", next = "BACK" },
+      },
+    },
+    kc_ve_free = {
+      lines = { { id = "kc_ve_free_l1", narr = "He squints at you as if you've asked to borrow money.", text = "Free? You're talkin' about inventory, pal, and inventory's got a number on it. But all right, I'll put out one plate on the feast day, and if anybody asks, some big hero made me do it." } },
+      choices = {
+        { text = "I'll take the blame gladly.", next = "BACK", reply = "Good, 'cause head office is gonna want a name.", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    kc_ve_none = {
+      lines = { { id = "kc_ve_none_l1", text = "Now you're speakin' goblin! Generosity is just a slow way to go broke, and I've watched it happen to better merchants than me. Mind you, the orcs have very big axes, so I keep a few broken cookies handy for emergencies." } },
+      choices = {
+        { text = "Broken cookies for big axes. Sensible.", next = "BACK", reply = "That's the Copperpinch way, buddy: cheap, and still breathin'.", fx = { affinity = 1 } },
+        { text = "On to other things.", next = "BACK" },
       },
     },
     why = {

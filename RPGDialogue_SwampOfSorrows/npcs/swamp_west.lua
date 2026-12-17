@@ -297,6 +297,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    mt_child = {
+      lines = {
+        { id = "mtt_default", narr = "His gaze drifts toward a small hut at the edge of the high ground.", text = "One, a girl called Iridaa, born two winters ago in the hut beside the crystals. She has never seen the sky of our old home, and she believes this swamp is the whole of the world. Some days I envy her for it, and some days I grieve." },
+      },
+      choices = {
+        { text = "What does she know of your old home?", next = "mt_ch_home" },
+        { text = "Is the swamp any place for a child?", next = "mt_ch_safe" },
+        { text = "Spare her the worst of it. Let her grow up unafraid.", next = "mt_ch_spare", fx = { align = { light = 1 } } },
+        { text = "Tell her everything. She must know what took her people.", next = "mt_ch_truth", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mt_ch_home = {
+      lines = { { id = "mtchhome_default", text = "Only what we tell her by the fire, and we tell her the beautiful parts: the crystal spires, the singing at dawn, the light that came through every window. She draws them in the mud with a stick, and she draws them wrong, and none of us has the heart to correct her." } },
+      choices = {
+        { text = "Let her draw them wrong. They're hers now.", next = "BACK", reply = "Perhaps you are right. A home she imagines may serve her better than the one we lost.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mt_ch_safe = {
+      lines = { { id = "mtchsafe_default", text = "Nothing in this swamp is safe, but she is safer here than anywhere else I know. Masat has taught her to hide in the reeds without a sound, and she does it better than any hunter, which frightens me more than it comforts me." } },
+      choices = {
+        { text = "She'll make a fine scout one day.", next = "BACK", reply = "That is what Masat says, and I wish he would not say it where she can hear.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mt_ch_spare = {
+      lines = { { id = "mtchspare_default", text = "That is my own heart's answer, and most of the Harborage agrees with it. But I wonder what will happen on the day she wanders east and sees a Lost One wearing her grandfather's face, and nobody has told her why." } },
+      choices = {
+        { text = "Then tell her gently, when she's ready.", next = "BACK", reply = "Gently, and when she asks. That much I can promise, and I will keep it.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    mt_ch_truth = {
+      lines = { { id = "mtchtruth_default", text = "You speak like our elders, and they may be right, though it is a hard thing to put into such a small head. If she knows what the road did to us, perhaps she will guard her own mind more fiercely than we guarded ours." } },
+      choices = {
+        { text = "Knowing is a shield. Give it to her.", next = "BACK", reply = "A heavy shield for so small an arm. Still, I will think on what you have said." },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_before", when = { questBefore = TODO_QUEST("Draenethyst Crystals") },
@@ -313,6 +353,7 @@ P:NPC {
         { id = "h_again2", text = "There is more you would know? Speak." },
       },
       choices = {
+        { text = "Have any of your people been born here, in this world?", next = "mt_child" },
         { text = "Who are the Lost Ones?", next = "lostones" },
         { text = "Why do the crystals matter so much?", next = "crystals" },
         { text = "How did your people come to this world?", next = "journey" },

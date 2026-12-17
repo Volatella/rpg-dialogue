@@ -232,6 +232,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gn_scouts = {
+      lines = {
+        { id = "gnt_default", narr = "She sets down the dough and wipes her hands slowly on her apron.", text = "Every one of them gets a hard loaf from me before they go up toward the Spire, baked twice so it keeps for a month. I count the loaves I give out, and I count the scouts who come back to tell me it was too hard to chew. The numbers are never the same." },
+      },
+      choices = {
+        { text = "How do you bake bread that lasts a month?", next = "gn_bake" },
+        { text = "Who was the last scout who didn't come back?", next = "gn_last" },
+        { text = "Every scout deserves a full pack, whether they return or not.", next = "gn_full", fx = { align = { honor = 1 } } },
+        { text = "Feed the ones who come back. The rest is wasted flour.", next = "gn_waste", fx = { align = { honor = -1 } } },
+        { text = "Let's talk about something different.", next = "BACK" },
+      },
+    },
+    gn_bake = {
+      lines = { { id = "gnbake_default", text = "Bake it once on the hot rocks, cut it thick, then bake it again until it rings when you knock on it. Add salt and a little fat, and it will outlast the scout's boots. It tastes like a wall, but a wall you can eat." } },
+      choices = {
+        { text = "I'd take a wall over an empty belly.", next = "BACK", reply = "Good. Then I'll knock one off for you before you go.", fx = { affinity = 1 } },
+        { text = "I've another thing to ask you.", next = "BACK" },
+      },
+    },
+    gn_last = {
+      lines = { { id = "gnlast_default", text = "A young one called Rakka, who laughed at my bread and took two loaves anyway. That was three weeks ago. I keep a loaf on the shelf for her, because I am a stubborn old orc and I haven't decided yet." } },
+      choices = {
+        { text = "Keep it a while longer. She may surprise you.", next = "BACK", reply = "Hmph. She'd better. She still owes me for the second loaf.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gn_full = {
+      lines = { { id = "gnfull_default", text = "That's how I see it. They go up that mountain for all of us, and they shouldn't go hungry while they do it. If a scout dies up there, she'll die with my bread in her belly, and that counts for something." } },
+      choices = {
+        { text = "Your bread goes farther than most warriors.", next = "BACK", reply = "Ha! It goes up the mountain, at least. Most warriors only talk about going.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gn_waste = {
+      lines = { { id = "gnwaste_default", text = "Wasted flour. Hmph, you sound like the goblins, counting every crumb. And how would I know who comes back before they go? Eat your words or eat a loaf, and one of them is softer." } },
+      choices = {
+        { text = "Fair enough. I'll eat the loaf.", next = "BACK", reply = "Good choice. Better than the words, though not by much.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -247,6 +287,7 @@ P:NPC {
         { text = "Bread is for any hungry orc, even a Blackrock one.", next = "BACK", reply = "Even a Blackrock? Hmph. You have a bigger heart than me, but I won't call it a weak one.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Starve the Blackrock out. Let them eat ash down there.", next = "BACK", reply = "Ha! They chose Rend and the dragon over Thrall, and the dragon can feed them.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What have you got?", next = "BUSINESS" },
+        { text = "Do you bake for the scouts who go up the mountain?", next = "gn_scouts" },
         { text = "What do you think of the Blackrock orcs?", next = "blackrock" },
         { text = "Where does the flour come from?", next = "flour" },
         { text = "How do you get on with the goblins here?", next = "goblins" },

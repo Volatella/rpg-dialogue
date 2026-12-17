@@ -43,6 +43,7 @@ P:NPC {
         { id = "h_again2", text = "Ask. Fire doesn't wait, but I can." },
       },
       choices = {
+        { text = "What do you make of the Burning Blade?", next = "kf_blade" },
         { text = "What is fire to a shaman?", next = "fire" },
         { text = "Where do I go for the fire sapta?", next = "telf", when = { class = "SHAMAN" } },
         { text = "Why live out here, alone in the hills?", next = "hills" },
@@ -51,6 +52,46 @@ P:NPC {
         { text = "What happens to the young ones who fail the fire?", next = "fail" },
         { text = "Your children run wild around the homestead.", next = "w5_kids" },
         { text = "I'll leave you to your fire.", next = "END" },
+      },
+    },
+    kf_blade = {
+      lines = {
+        { id = "kf_blade_l1", narr = "The fire beside him flares, then sinks low.", text = "The Burning Blade play at fire, but what they hold isn't fire at all. It's the same green rot the warlocks fed us before we ever crossed the Dark Portal, wearing fire's colours like a stolen cloak. True fire burns and then gives back its warmth, and theirs only takes." },
+      },
+      choices = {
+        { text = "How can you tell their fire from yours?", next = "kf_bl_tell" },
+        { text = "Why do orcs still join them?", next = "kf_bl_join" },
+        { text = "Some of them could still be brought back to the spirits.", next = "kf_bl_save", fx = { align = { light = 1 } } },
+        { text = "No mercy. Burn every last one of them out.", next = "kf_bl_burn", fx = { align = { light = -1 } } },
+        { text = "I'd like to speak of something else.", next = "BACK" },
+      },
+    },
+    kf_bl_tell = {
+      lines = { { id = "kf_bl_tell_l1", text = "Hold your hand near mine, and it warms you. Hold it near theirs, and it aches in the bones like the cold before a sickness. The spirits won't come anywhere near it, and neither should you." } },
+      choices = {
+        { text = "I'll trust the ache.", next = "BACK", reply = "Good. It's the wisest thing your body knows.", fx = { affinity = 1 } },
+        { text = "Something else, Kranal.", next = "BACK" },
+      },
+    },
+    kf_bl_join = {
+      lines = { { id = "kf_bl_join_l1", text = "Because power is quick and the spirits are slow, and an orc in a hurry hears only the first voice that answers him. I understand the hunger, {class}, believe me. I only chose to wait for a better voice." } },
+      choices = {
+        { text = "I'm glad you waited.", next = "BACK", reply = "So is the fire.", fx = { affinity = 1 } },
+        { text = "Let's move on.", next = "BACK" },
+      },
+    },
+    kf_bl_save = {
+      lines = { { id = "kf_bl_save_l1", text = "Thrall would say so, and I've seen it done once. A young one from Dustwind Cave came to my fire half-starved, with the green still in his eyes, and he sits with the earth shaman at the Crossroads now. Once in all these years, but once is not never." } },
+      choices = {
+        { text = "Once is worth the trying.", next = "BACK", reply = "It is. Keep one hand open, and keep the other on your weapon.", fx = { affinity = 1 } },
+        { text = "Another question.", next = "BACK" },
+      },
+    },
+    kf_bl_burn = {
+      lines = { { id = "kf_bl_burn_l1", narr = "He nods slowly, and the flames rise with him.", text = "There's a part of me that agrees, and fire listens to that part a little too eagerly. Hunt them if you must, {class}, but don't let your fire learn to enjoy it, or you'll end where they began." } },
+      choices = {
+        { text = "I'll keep my fire clean.", next = "BACK", reply = "See that you do, because I'll know if you don't.", fx = { affinity = 1 } },
+        { text = "I wanted to ask about something else.", next = "BACK" },
       },
     },
     w5_kids = {

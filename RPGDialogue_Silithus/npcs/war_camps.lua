@@ -33,6 +33,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bw_snow = {
+      lines = {
+        { id = "bwt_default", narr = "He wipes the grit out of his beard with the back of a gauntlet.", text = "Every blessed hour, soldier. A dwarf was made for cold stone and a good fire, not for sand that gets into places I'll not mention in polite company. Half my lads have burnt noses and the other half have stopped sleeping, and not one of them has said a word of complaint to me." },
+      },
+      choices = {
+        { text = "How do the lads cope with it?", next = "bw_sn_cope" },
+        { text = "What would you give for a snowball right now?", next = "bw_sn_ball" },
+        { text = "A soldier stays until the work is done. That's duty.", next = "bw_sn_duty", fx = { align = { honor = 1 } } },
+        { text = "Send the worn ones home quietly. Bend the rules.", next = "bw_sn_bend", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else, Marshal.", next = "BACK" },
+      },
+    },
+    bw_sn_cope = {
+      lines = { { id = "bwsncope_default", text = "They sing about the snow, mostly, loud and badly. One of them keeps a jar of meltwater he carried all the way from Kharanos, and he'll let nobody drink it; some nights he just opens it and smells it. I've not the heart to tell him it's gone stale." } },
+      choices = {
+        { text = "Let him keep his jar.", next = "BACK", reply = "Aye, I will. A soldier needs something to hold on to out here, even if it's only a smell.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    bw_sn_ball = {
+      lines = { { id = "bwsnball_default", text = "My second-best rifle, and I'd throw it straight at Captain Blackanvil's head. He'd laugh, and then he'd have me face down in the sand before I'd taken two steps, but it would be worth every grain." } },
+      choices = {
+        { text = "I'd pay to see that.", next = "BACK", reply = "Ye'd not be the only one. Half the camp would sell tickets.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bw_sn_duty = {
+      lines = { { id = "bwsnduty_default", text = "That it is, and I'd say the same to any dwarf in this camp. We came here to beat the Horde to the silithyst, and we go home when that's done and not a day before. The snow will keep." } },
+      choices = {
+        { text = "And so will the ale.", next = "BACK", reply = "Aye, and it'll be cold for once. That's what keeps me going." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bw_sn_bend = {
+      lines = { { id = "bwsnbend_default", text = "Ye've a soft heart for a soldier, and I'll not shout at ye for it. I've sent two home already on urgent family business that I may have invented myself, and I'd do it again. Just don't say so in front of the captain." } },
+      choices = {
+        { text = "Your secret's safe with me, Marshal.", next = "BACK", reply = "It had better be, recruit. I've a long memory and a short temper.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -47,6 +87,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up. The wind's loud out here." },
       },
       choices = {
+        { text = "Do you miss the snows of Dun Morogh?", next = "bw_snow" },
         { text = "What is silithyst?", next = "silithyst" },
         { text = "How did the Horde get ahead?", next = "late" },
         { text = "What happens to the silithyst we gather?", next = "extractor" },

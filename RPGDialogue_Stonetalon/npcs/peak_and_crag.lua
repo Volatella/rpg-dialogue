@@ -212,6 +212,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, then. The light's still good for sewing." },
       },
       choices = {
+        { text = "Is that soot on your white cloth?", next = "il_soot" },
         { text = "Which pieces did you make?", next = "made" },
         { text = "Does cloth really stop a blade?", next = "blade" },
         { text = "Why sell up here?", next = "why" },
@@ -220,6 +221,46 @@ P:NPC {
         { text = "Darnassus sends cloth this far?", next = "darnassus" },
         { text = "What's the hardest piece you've ever sewn?", next = "w5_hardest" },
         { text = "Farewell, Illyanie.", next = "END" },
+      },
+    },
+    il_soot = {
+      lines = {
+        { id = "il_soot_l1", narr = "She holds a pale robe up to the light and frowns at the hem.", text = "It is, and it comes up from Windshear Crag every time the wind turns west. The goblins burn the old trees to feed their machines, and the smoke climbs all the way up here to settle on my whitest silk. I wash it out each morning, and each evening it is grey again." },
+      },
+      choices = {
+        { text = "How do you get soot out of silk?", next = "il_so_wash" },
+        { text = "Does the soot trouble the priestesses?", next = "il_so_priest" },
+        { text = "The Sentinels should march down and face the goblins openly.", next = "il_so_open", fx = { align = { honor = 1 } } },
+        { text = "Someone should slip down and wreck those machines at night.", next = "il_so_wreck", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    il_so_wash = {
+      lines = { { id = "il_so_wash_l1", text = "Cold water from the moonwell, a little crushed soapwort, and a great deal of patience, because you must never rub it. Rub soot into silk and it becomes part of the weave, and then you have a grey robe and a long sulk." } },
+      choices = {
+        { text = "Never rub it. I'll remember that.", next = "BACK", reply = "Then you've learned more than most of my customers ever do.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    il_so_priest = {
+      lines = { { id = "il_so_priest_l1", text = "They say nothing, which is how priestesses complain. One of them wore a robe I had washed three times to the evening prayers, and she simply stood at the back where the lamps are dim. I understood her perfectly." } },
+      choices = {
+        { text = "That's a very polite sort of complaint.", next = "BACK", reply = "Elune's servants are always polite. It is far worse than shouting.", fx = { affinity = 1 } },
+        { text = "Let's speak of other things.", next = "BACK" },
+      },
+    },
+    il_so_open = {
+      lines = { { id = "il_so_open_l1", text = "You sound like the captain of the Peak, and perhaps you're both right. If the Sentinels go down in daylight with their glaives drawn, the goblins will at least know who came for them and why. I only wish they would go before my stock turns the colour of ash." } },
+      choices = {
+        { text = "Your silk will be white again.", next = "BACK", reply = "From your mouth to Elune's ear, then.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    il_so_wreck = {
+      lines = { { id = "il_so_wreck_l1", narr = "She lowers her voice and glances toward the guards.", text = "Hush, or someone will think I put you up to it. I won't pretend I've never imagined it, a goblin shredder with its gears full of sand. But if you're caught, I never sold you so much as a sash." } },
+      choices = {
+        { text = "You've never met me, then.", next = "BACK", reply = "I've already forgotten your face. Your sleeves, I'll remember.", fx = { affinity = 1 } },
+        { text = "I had another question.", next = "BACK" },
       },
     },
 

@@ -38,6 +38,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    fs_garb = {
+      lines = {
+        { id = "fst_default", narr = "She holds up a dress stitched with silver crescents and turns it so it catches the moonlight.", text = "I do, every stitch, from one festival to the next. Valadar thinks I spend the year in quiet contemplation, when really I'm hunched over a lamp with a needle in my mouth. Each moon on the hem is an elder I've honoured, so the older dresses are very crowded." },
+      },
+      choices = {
+        { text = "Which elders are on this dress?", next = "fs_elder" },
+        { text = "Do you ever sell your oldest dresses?", next = "fs_old" },
+        { text = "Festival garb should keep to the old patterns.", next = "fs_trad", fx = { align = { order = 1 } } },
+        { text = "Every festival deserves something new.", next = "fs_new", fx = { align = { order = -1 } } },
+        { text = "Something else is on my mind.", next = "BACK" },
+      },
+    },
+    fs_elder = {
+      lines = { { id = "fselder_default", text = "This crescent is Elder Bladeleaf, whose spirit waits near Dolanaar, and this one is Elder Starweave. That little lopsided one is the first moon I ever stitched, when I was very young and very impatient." } },
+      choices = {
+        { text = "The lopsided one is my favourite.", next = "BACK", reply = "Mine too, though I'd never tell Valadar so.", fx = { affinity = 1 } },
+        { text = "Let me change the subject.", next = "BACK" },
+      },
+    },
+    fs_old = {
+      lines = { { id = "fsold_default", text = "Never those. On the last night I hang them along the paths of Nighthaven, so the elders can see how many of them we still remember. A few have blown into the lake over the years, and I like to think the elders kept them." } },
+      choices = {
+        { text = "That's a lovely thing to do.", next = "BACK", reply = "Don't say it too loudly, or Valadar will start calling it a rite.", fx = { affinity = 1 } },
+        { text = "There's something else I wanted to ask.", next = "BACK" },
+      },
+    },
+    fs_trad = {
+      lines = { { id = "fstrad_default", text = "Valadar would embrace you for saying that. The old patterns are beautiful, I'll grant you, and I keep the crescents because they belong to the elders. But I do sneak a little colour into the sleeves when nobody's looking." } },
+      choices = {
+        { text = "A little colour won't offend the elders.", next = "BACK", reply = "That's exactly what I keep telling my brother!", fx = { affinity = 1 } },
+        { text = "Let's turn to another matter.", next = "BACK" },
+      },
+    },
+    fs_new = {
+      lines = { { id = "fsnew_default", text = "Yes! I've been saying so for centuries. This year I've stitched tiny rockets on the cuffs, and a young druid asked me whether they really go off. They don't, but I'm working on it." } },
+      choices = {
+        { text = "Let me know when they do.", next = "BACK", reply = "Oh, you'll hear it. All of Moonglade will.", fx = { affinity = 1 } },
+        { text = "I'll ask about something else now.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Fariel Starsong, Valadar's sister, and while he talks about the elders I sell everything you need to make them notice you: rockets, Elune's candles, festive clothes and a great many cakes. Ask me anything, so long as it isn't how many cakes I've eaten." },
@@ -52,6 +92,7 @@ P:NPC {
       },
       choices = {
         { text = "Let me see your wares.", next = "BUSINESS" },
+        { text = "Who sews the festive clothes you sell?", next = "fs_garb" },
         { text = "What are the rockets for, really?", next = "rockets" },
         { text = "What are Elune's candles?", next = "candles" },
         { text = "You and Valadar seem very different.", next = "brother" },

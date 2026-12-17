@@ -555,6 +555,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    kp_price = {
+      lines = {
+        { id = "kp_price_l", narr = "He sets a vial down very carefully before he answers.", text = "No, and Yelmak scolds me for it. A grunt bound for the Barrens with a cut on his arm pays what the glass cost me, and a goblin trader buying in bulk pays what the shelf says. I keep it written in a little book, so it is not soft-heartedness. It is a rule, only a rule of my own making." },
+      },
+      choices = {
+        { text = "What does Yelmak say about it?", next = "kp_pr_yelmak" },
+        { text = "Has anyone ever tried to cheat your rule?", next = "kp_pr_cheat" },
+        { text = "Helping grunts at cost is the honorable thing. Keep the rule.", next = "kp_pr_keep", fx = { align = { honor = 1 } } },
+        { text = "Charge everyone full price. A shop isn't a charity.", next = "kp_pr_full", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    kp_pr_yelmak = {
+      lines = { { id = "kp_pr_yelmak_l", text = "He says the Drag will think I am an easy mark, and that one day a warlock will wrap a bandage round his arm to save four coppers. Then he borrows my ladder and does not bring it back, so I do not listen to him on matters of fairness." } },
+      choices = {
+        { text = "The ladder settles it.", next = "BACK", reply = "It does. It always does." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    kp_pr_cheat = {
+      lines = { { id = "kp_pr_cheat_l", text = "Once, a young orc with red paint on his arm where the blood should have been. I sold him the vials at cost anyway and told him that next time the cut had better be real, because I would know. He came back a month later and paid full price without being asked." } },
+      choices = {
+        { text = "You taught him something there.", next = "BACK", reply = "I hope so. Glass teaches patience, but that day I was teaching shame.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    kp_pr_keep = {
+      lines = { { id = "kp_pr_keep_l", text = "Good, then I am not the only orc in the Drag who thinks so. The Horde bleeds for every one of us, and a vial is a small thing to give back. My ledger stays honest, and my sleep stays easy." } },
+      choices = {
+        { text = "Both are worth a few coppers.", next = "BACK", reply = "More than a few. Mind the shelf on your way out." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    kp_pr_full = {
+      lines = { { id = "kp_pr_full_l", text = "That is how Ratchet thinks, and Ratchet is very rich and very lonely. I am not a charity, {class}; the goblins pay for the grunts and never notice. Run your own shop the other way if you like, but you will not find a grunt who remembers your name." } },
+      choices = {
+        { text = "Maybe there's sense in your way.", next = "BACK", reply = "There is. It is written in a book, so it must be." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     w2vial = {
       lines = { { id = "w2v_default", text = "A goblin glassblower in Ratchet makes them from the sand of the coast, and they come up by wagon packed in straw. I pay her well, because a vial that cracks on the road costs me nothing, but one that cracks in an alchemist's hand costs a customer his fingers." } },
       choices = {
@@ -618,6 +658,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, but keep clear of the top shelf while you talk." },
       },
       choices = {
+        { text = "Do you charge every customer the same price?", next = "kp_price" },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What is Yelmak like to work beside?", next = "yelmak" },
         { text = "It's strange to see an orc selling glass.", next = "glass" },
@@ -692,6 +733,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    jw_road = {
+      lines = {
+        { id = "jw_road_l", narr = "He glances toward Godan's back and lowers his voice.", text = "I have thought about it every night this season. A caravan driver told me there are tauren in Thunder Bluff who carve runes into totems, and Forsaken in the Undercity who study magic older than any orc's. Godan says I should finish what he teaches before I go chasing what others teach, and he is probably right, but my feet itch all the same." },
+      },
+      choices = {
+        { text = "What would you hope to learn out there?", next = "jw_ro_learn" },
+        { text = "Have you told Godan you want to go?", next = "jw_ro_godan" },
+        { text = "Finish your lessons first. A craft needs one master before many.", next = "jw_ro_stay", fx = { align = { order = 1 } } },
+        { text = "Go now. You'll learn more on the road than at one bench.", next = "jw_ro_go", fx = { align = { order = -1 } } },
+        { text = "I'd like to ask about something else, Jhag.", next = "BACK" },
+      },
+    },
+    jw_ro_learn = {
+      lines = { { id = "jw_ro_learn_l", text = "Everything! But mostly why the dust comes out a different colour in different hands. Godan says it is the material, and I think it is the enchanter, and I would like to find someone old enough to tell us which of us is wrong." } },
+      choices = {
+        { text = "I hope you find them.", next = "BACK", reply = "So do I! And if it is me who is wrong, I will tell Godan very quietly.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    jw_ro_godan = {
+      lines = { { id = "jw_ro_godan_l", text = "Not in so many words. I asked him once whether the Forsaken enchant the way we do, and he looked at me for a long time and told me to draw the rune for minor stamina a hundred more times. I think that was an answer." } },
+      choices = {
+        { text = "That sounds like a no.", next = "BACK", reply = "I hope it sounds like a not yet." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jw_ro_stay = {
+      lines = { { id = "jw_ro_stay_l", text = "That is exactly what Godan says, almost to the word. I suppose if two people tell me the same thing, I should listen to at least one of them. The road will still be there when my runes stop wobbling." } },
+      choices = {
+        { text = "It will, Jhag.", next = "BACK", reply = "Then I will finish the hundred runes, and maybe a hundred more." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jw_ro_go = {
+      lines = { { id = "jw_ro_go_l", text = "You think so? My father left the Valley of Honor at my age to fight centaur, and he says he learned more in one season than in five years at the forge. But he also came back with half an ear, so I am not sure he is the best example." } },
+      choices = {
+        { text = "Keep both ears. Go carefully.", next = "BACK", reply = "I will try! Godan would never forgive me for losing one." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w2dream = {
       lines = { { id = "w2d_default", text = "Fiery weapon! Godan put it on a warrior's axe last month, and the edge glowed like a forge coal when she swung it. I have read the formula nine times, but he says I am not to try it until my hands stop shaking when I hold an essence." } },
       choices = {
@@ -755,6 +836,7 @@ P:NPC {
         { id = "h_again2", text = "Ask anything, and if I do not know it, Godan will." },
       },
       choices = {
+        { text = "Would you ever leave Orgrimmar to study enchanting elsewhere?", next = "jw_road" },
         { text = "Teach me what you can.", next = "BUSINESS" },
         { text = "I was sent about a camp.", next = "camp", when = { questActive = TODO_QUEST("Camping 101: Enchanting") } },
         { text = "How does enchanting work?", next = "works" },

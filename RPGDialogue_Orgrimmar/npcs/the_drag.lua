@@ -354,6 +354,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, but slowly, because a hurried question gets a hurried answer, and those come apart at the seams." },
       },
       choices = {
+        { text = "Whose are those stained tabards on the shelf?", next = "mg_pile" },
         { text = "Why would an orc learn to sew?", next = "why" },
         { text = "Does Rashona work for you?", next = "rashona" },
         { text = "Why do you keep looking at my sleeves?", next = "seams" },
@@ -361,6 +362,46 @@ P:NPC {
         { text = "I wore human cloth too. I was human.", next = "forsaken_cloth", when = { race = "Scourge" } },
         { text = "Teach me tailoring.", next = "BUSINESS" },
         { text = "Farewell, Magar.", next = "END" },
+      },
+    },
+    mg_pile = {
+      lines = {
+        { id = "mg_pile_l1", narr = "Magar lays a palm flat on the stack of folded, stained tabards.", text = "These came back from Ashenvale on the last wagon, and the grunts who wore them did not. I wash them, I mend the arrow holes, and the next recruit who comes through my door gets a tabard with a story sewn up inside it." },
+      },
+      choices = {
+        { text = "Do the recruits know whose they were?", next = "mg_pi_know" },
+        { text = "How many came back on that wagon?", next = "mg_pi_many" },
+        { text = "Their gear belongs on the pyre with them. That's honour.", next = "mg_pi_pyre", fx = { align = { honor = 1 } } },
+        { text = "The dead don't need cloth. The living do.", next = "mg_pi_use", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    mg_pi_know = {
+      lines = { { id = "mg_pi_know_l1", text = "Only if they ask, and the good ones always ask. I keep the names in a ledger under the counter, so I can tell a young orc that the last one to wear his tabard held the line at Splintertree Post for three days." } },
+      choices = {
+        { text = "That's a heavy thing to hand a recruit.", next = "BACK", reply = "It's meant to be heavy. A tabard should weigh something.", fx = { affinity = 1 } },
+        { text = "Something else, Magar.", next = "BACK" },
+      },
+    },
+    mg_pi_many = {
+      lines = { { id = "mg_pi_many_l1", text = "Eleven, this time. That's fewer than last season, which the warlords call good news, and I suppose it is, if you aren't the one holding the needle." } },
+      choices = {
+        { text = "I'm sorry, Magar.", next = "BACK", reply = "So am I. Then I thread the needle again.", fx = { affinity = 1 } },
+        { text = "Let's speak of other matters.", next = "BACK" },
+      },
+    },
+    mg_pi_pyre = {
+      lines = { { id = "mg_pi_pyre_l1", text = "Many on the Drag would agree with you, and I don't call them wrong. But the pyre already takes the warrior, and I'd rather the cloth went on fighting than turned to smoke beside him. We each honour them as we can." } },
+      choices = {
+        { text = "Then we honour them differently.", next = "BACK", reply = "So long as we honour them, I've no quarrel with you.", fx = { affinity = 1 } },
+        { text = "Another question, then.", next = "BACK" },
+      },
+    },
+    mg_pi_use = {
+      lines = { { id = "mg_pi_use_l1", text = "That's how I see it, though I'd say it more gently to a widow. Nothing in Orgrimmar comes easily, cloth least of all, and I won't see good wool burned while young orcs shiver through the Barrens nights." } },
+      choices = {
+        { text = "Sensible, Magar.", next = "BACK", reply = "Sensible is all a tailor needs to be.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     why = {
@@ -659,12 +700,53 @@ P:NPC {
         { id = "h_again2", text = "Ask, then, but I'm stitching while you talk." },
       },
       choices = {
+        { text = "What's in that barrel with the goblin stamp?", next = "kl_salts" },
         { text = "What makes good leather?", next = "good" },
         { text = "Where do you get your hides?", next = "where" },
         { text = "Why are you staring at my boots?", next = "boots" },
         { text = "What's the worst hide anyone's brought you?", next = "worst" },
         { text = "Teach me leatherworking.", next = "BUSINESS" },
         { text = "Farewell, Karolek.", next = "END" },
+      },
+    },
+    kl_salts = {
+      lines = {
+        { id = "kl_salts_l1", narr = "He kicks a small barrel with a goblin trade mark burned into its lid.", text = "Tanning salts. A goblin from Ratchet sold me that, and swore it would tan a hide in three days instead of thirty. It does, too, and the leather cracks the first time a grunt bends his knee in it. I keep the barrel to remind me what a bargain costs." },
+      },
+      choices = {
+        { text = "Why does the quick leather crack?", next = "kl_sa_crack" },
+        { text = "Did you ever get your gold back?", next = "kl_sa_gold" },
+        { text = "Thirty days in the bark pits, then. The old way is right.", next = "kl_sa_old", fx = { align = { order = 1 } } },
+        { text = "The salts just need work. Don't throw out a new method.", next = "kl_sa_new", fx = { align = { order = -1 } } },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    kl_sa_crack = {
+      lines = { { id = "kl_sa_crack_l1", text = "Because the salts burn the hide from the outside, and the inside never learns to bend. Bark and water go through slowly and teach the whole hide at once, the same way you teach a whelp, by repeating yourself until it stops arguing." } },
+      choices = {
+        { text = "Leather, whelps and recruits, all the same.", next = "BACK", reply = "Mostly. Leather complains less.", fx = { affinity = 1 } },
+        { text = "I've another question.", next = "BACK" },
+      },
+    },
+    kl_sa_gold = {
+      lines = { { id = "kl_sa_gold_l1", text = "From a goblin? I walked all the way to Ratchet with the cracked jerkin and laid it on his counter. He looked at it, then at me, and offered to sell me a second barrel that would fix the first." } },
+      choices = {
+        { text = "I hope you didn't buy it.", next = "BACK", reply = "I told him what I'd do with it, and he stopped smiling.", fx = { affinity = 1 } },
+        { text = "Let's move on.", next = "BACK" },
+      },
+    },
+    kl_sa_old = {
+      lines = { { id = "kl_sa_old_l1", text = "Good. Either you've the patience of a tanner, or you're telling me what I want to hear, and both are useful in this trade. Thirty days in the pits, and the leather lasts thirty years." } },
+      choices = {
+        { text = "I meant it.", next = "BACK", reply = "Then come back in thirty days, and I'll show you.", fx = { affinity = 1 } },
+        { text = "Something else, Karolek.", next = "BACK" },
+      },
+    },
+    kl_sa_new = {
+      lines = { { id = "kl_sa_new_l1", narr = "He grunts, but he doesn't argue straight away.", text = "Maybe. My father said the same of goblin steel, and he was wrong about it, until he was right. If you find a way to make those salts work without ruining the hide, bring it to me, and I'll be the first to say I was stubborn." } },
+      choices = {
+        { text = "I'll see what I can find.", next = "BACK", reply = "Don't buy anything from that goblin while you're looking.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     good = {

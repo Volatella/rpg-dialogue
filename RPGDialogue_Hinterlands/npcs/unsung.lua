@@ -476,6 +476,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gz_stock = {
+      lines = {
+        { id = "gzt_default", narr = "She pulls a stub of pencil from behind her ear and flips open a very thick ledger.", text = "Carefully, and with a great deal of arithmetic! Every second week the mule and I go down the old road to Hillsbrad for thread and dye, and a goblin skiff puts in along the Revantusk coast once a month with whatever Booty Bay has too much of. Between the two I'm never fully stocked, but I'm never empty either." },
+      },
+      choices = {
+        { text = "Isn't the road to Hillsbrad dangerous?", next = "gz_road" },
+        { text = "What does the goblin skiff bring you?", next = "gz_skiff" },
+        { text = "Trade should follow the law, even out here.", next = "gz_law", fx = { align = { order = 1 } } },
+        { text = "Borders are for maps. Sell wherever the coin is.", next = "gz_free", fx = { align = { order = -1 } } },
+        { text = "Back to my other questions, then.", next = "BACK" },
+      },
+    },
+    gz_road = {
+      lines = { { id = "gzroad_default", text = "Seventeen point four percent, by my reckoning, mostly from Witherbark trolls and one very bad-tempered bear near the pass. I've brought it down to eleven by travelling at dawn and singing loudly. Bears dislike gnomish harmony, it turns out." } },
+      choices = {
+        { text = "I'll sing loudly on that road myself.", next = "BACK", reply = "Do! Off-key works best, I've found.", fx = { affinity = 1 } },
+        { text = "Let's talk about something different.", next = "BACK" },
+      },
+    },
+    gz_skiff = {
+      lines = { { id = "gzskiff_default", text = "Salt, mostly, and spices, and once a crate the captain swore was fireworks that turned out to be very angry crabs. I sold the crabs to the Revantusk anyway, and they were delighted, which tells you something about trolls." } },
+      choices = {
+        { text = "Turning crabs into profit takes real talent.", next = "BACK", reply = "Thank you! I filed it in the ledger under miscellaneous triumphs.", fx = { affinity = 1 } },
+        { text = "I've another thing to ask you.", next = "BACK" },
+      },
+    },
+    gz_law = {
+      lines = { { id = "gzlaw_default", text = "Oh, I agree completely, and I keep every receipt in triplicate in case anyone from Ironforge ever asks. The trouble is that out here the law is a gryphon rider and a troll chief who disagree on everything. I try to follow both, and it's terribly tiring." } },
+      choices = {
+        { text = "Triplicate receipts. Of course you do.", next = "BACK", reply = "Quadruplicate, for the crabs.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gz_free = {
+      lines = { { id = "gzfree_default", text = "Well, that is more or less my business model, though I'd never write it down that way. Coin is coin and thread is thread, and a crafter on either side needs both. Just don't tell the Thane at Aerie Peak I said so." } },
+      choices = {
+        { text = "Your secret is safe with me.", next = "BACK", reply = "Good! There's a discount for discretion, though it's a small one.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     w2_mule = {
       lines = {
         { id = "w2_mule_l", text = "Probability! Because she's usually going to do what I expect, and sometimes, statistically, she doesn't. She carried my whole stock up from the Wetlands without complaint and then refused to cross a puddle." },
@@ -511,6 +551,7 @@ P:NPC {
         { text = "Honest measures matter, right down to the last thread.", next = "BACK", reply = "Oh, they do! I measure every spool to the inch, and then again to be sure.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Short the thread an inch; nobody counts the spool.", next = "BACK", reply = "I count the spool, and I keep a list of who's asked me to short them. You're on it now.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
+        { text = "How do you keep a shop this remote stocked?", next = "gz_stock" },
         { text = "This is a dangerous place for a shop.", next = "danger" },
         { text = "You sell to the Horde and the Alliance alike?", next = "sides" },
         { text = "Who are your neighbours out here?", next = "neighbours" },

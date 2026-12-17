@@ -32,6 +32,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    dr_kin = {
+      lines = {
+        { id = "drt_default", narr = "He is quiet for a long breath, and his chained hands close slowly into fists.", text = "My mate, Shagra, who carries a spear for the garrison at Razor Hill, and our son, Grokk, who is too young yet for anything heavier than a stick. They will have heard by now that I was taken. I do not know which shames me more, that they wait or that they may stop." },
+      },
+      choices = {
+        { text = "Tell me about your son.", next = "dr_son" },
+        { text = "Does Shagra know where you are?", next = "dr_mate" },
+        { text = "They should be proud you were taken fighting, not fleeing.", next = "dr_proud", fx = { align = { honor = 1 } } },
+        { text = "Pride won't feed your son. Live, whatever it costs.", next = "dr_live", fx = { align = { honor = -1 } } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    dr_son = {
+      lines = { { id = "drson_default", text = "He is small and loud and fearless, like every orcling born free under Thrall. He has never seen a pen or a chain, and when I left he asked me to bring him a human's helmet to wear. I would rather he never saw this place than see his father in it." } },
+      choices = {
+        { text = "You'll bring him home a better story than a helmet.", next = "BACK", reply = "Ha. Perhaps I will, {class}. A story is lighter to carry, at least.", fx = { affinity = 1 } },
+        { text = "Something else is on my mind.", next = "BACK" },
+      },
+    },
+    dr_mate = {
+      lines = { { id = "drmate_default", text = "Krusk will have told her, if he reached home alive. Shagra will want to come here herself with her spear, and the garrison commander will have to sit on her to stop her. I pray to the ancestors that he is heavy enough." } },
+      choices = {
+        { text = "She sounds like a fierce match for you.", next = "BACK", reply = "Fiercer than me, and all of Razor Hill knows it. I have never won an argument with her.", fx = { affinity = 1 } },
+        { text = "Let me change the subject.", next = "BACK" },
+      },
+    },
+    dr_proud = {
+      lines = { { id = "drproud_default", text = "That is what I tell myself in the dark, and on good nights I believe it. A warrior who stands his ground gives his family a name they can carry. Thank you for saying it aloud, because I am tired of being the only one who does." } },
+      choices = {
+        { text = "Say it as often as you need, Drull.", next = "BACK", reply = "I will. And I will say your name to Shagra, when I see her again.", fx = { affinity = 1 } },
+        { text = "There's something else I wanted to ask.", next = "BACK" },
+      },
+    },
+    dr_live = {
+      lines = { { id = "drlive_default", text = "You speak like a peon who has never held an axe. And yet my father said much the same after the Horde fell, and he lived long enough to see me born. Perhaps there is more than one kind of strength." } },
+      choices = {
+        { text = "Your son needs a father more than a legend.", next = "BACK", reply = "Perhaps. I will try to give him both, if these walls allow it.", fx = { affinity = 1 } },
+        { text = "Let's turn to another matter.", next = "BACK" },
+      },
+    },
     w3_goldir = {
       lines = {
         { id = "w3_goldir_1", text = "Our leader, the wisest of us, who walked into Durnholde first because he would not send younger orcs ahead of him. The Syndicate took him somewhere else, deeper into the mountains, to make him dig, and I have not seen him since the day we were chained." },
@@ -118,6 +158,7 @@ P:NPC {
       choices = {
         { text = "A warrior keeps his word even to his jailors.", next = "BACK", reply = "Then you are a truer orc than most I have known, {class}. Even here, a word given is a blade we still carry.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Lie to the jailors, and smile while you do it.", next = "BACK", reply = "Perhaps that frees a body, but it does not free the spirit. I will escape these walls with my honour, or not at all.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Is anyone waiting for you at home, Drull?", next = "dr_kin" },
         { text = "Who holds you here?", next = "jailor", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
         { text = "What was your party sent to find?", next = "sent" },
         { text = "This keep was an internment camp once.", next = "camp" },
@@ -496,6 +537,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    vk_regret = {
+      lines = {
+        { id = "vkt_default", narr = "He laughs, and it turns into a cough that he takes a long time to finish.", text = "A Syndicate man with only one regret would be a saint, friend. But there's one I keep coming back to, lying here. A farm on the edge of Hillsbrad Fields three winters back, a widow who wouldn't sell, and a locket I took off her table while the others lit the barn." },
+      },
+      choices = {
+        { text = "Why does the locket trouble you most?", next = "vk_locket" },
+        { text = "Who gave the order to burn the barn?", next = "vk_order" },
+        { text = "It's never too late to make amends.", next = "vk_amend", fx = { align = { honor = 1 } } },
+        { text = "Regret's wasted breath. You did what paid.", next = "vk_paid", fx = { align = { honor = -1 } } },
+        { text = "I'll ask about something else now.", next = "BACK" },
+      },
+    },
+    vk_locket = {
+      lines = { { id = "vklocket_default", text = "Because it was the only thing I took for myself. The barn was orders and the threats were orders, but that locket was just me being greedy. It's in my pack still, with a little painting of a lad inside, and I never even sold it." } },
+      choices = {
+        { text = "Then perhaps it can still go back to her.", next = "BACK", reply = "Perhaps. Take it, if you're ever out that way, and don't tell her who had it.", fx = { affinity = 1 } },
+        { text = "Back to my other questions, then.", next = "BACK" },
+      },
+    },
+    vk_order = {
+      lines = { { id = "vkorder_default", text = "A man in a fine coat who called himself a steward of Alterac. He never got soot on his boots, mind, not once. That's the Syndicate for you; the nobles keep their hands clean and the likes of me do the rest." } },
+      choices = {
+        { text = "You were the tool, not the hand.", next = "BACK", reply = "Kind of you to say. It doesn't feel that way from down here.", fx = { affinity = 1 } },
+        { text = "Let's talk about something different.", next = "BACK" },
+      },
+    },
+    vk_amend = {
+      lines = { { id = "vkamend_default", text = "You'd have made a fine priest in Southshore, you know that? I haven't the legs left to make amends myself, but I can tell you where that steward sleeps. That's a start, maybe." } },
+      choices = {
+        { text = "A start is more than most men manage.", next = "BACK", reply = "Then I'll take it, and maybe I'll sleep easier tonight.", fx = { affinity = 1 } },
+        { text = "I've another thing to ask you.", next = "BACK" },
+      },
+    },
+    vk_paid = {
+      lines = { { id = "vkpaid_default", text = "Spoken like a true Syndicate man, and I'd have nodded along a month ago. It's funny how a hole in your belly changes what you think is worth the coin. Still, you're right that it paid, and look where it got me." } },
+      choices = {
+        { text = "Fair enough. Rest easy, Valik.", next = "BACK", reply = "Easy's a strong word. But thank you all the same.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     d2_naze = {
       lines = {
         { id = "d2_naze_1", text = "Watching the road from Southshore to the Mill, and robbing whatever goes along it, from either side. It's a good spot, high and dry, and we'd have held it for years if the militia hadn't found us and the Forsaken hadn't found the militia." },
@@ -554,6 +635,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away. Talking takes my mind off the hole in me." },
       },
       choices = {
+        { text = "Is there anything you regret, Valik?", next = "vk_regret" },
         { text = "Why Southshore Stout, of all things?", next = "stout" },
         { text = "How did you come by that wound?", next = "wound" },
         { text = "Why does a man join the Syndicate?", next = "join" },

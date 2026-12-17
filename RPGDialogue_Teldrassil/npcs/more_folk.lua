@@ -381,6 +381,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    kv_hunt = {
+      lines = {
+        { id = "kv_hunt_l", narr = "He considers the question as though turning a smooth stone over in his hand.", text = "We do, little sapling, though not as often as the Gnarlpine would have you believe. The cat hunts because it is a cat, and when I wear its shape, I hunt too. But I thank each deer before it falls, and I take nothing the forest cannot spare, because the balance is not a law. It is a debt." },
+      },
+      choices = {
+        { text = "How do you know what the forest can spare?", next = "kv_hu_spare" },
+        { text = "Do the Sentinels hunt the same way?", next = "kv_hu_sent" },
+        { text = "Take only what's needed, and give thanks. That's the right way.", next = "kv_hu_thank", fx = { align = { light = 1 } } },
+        { text = "The forest is food and nothing more. Thanks won't fill a belly.", next = "kv_hu_food", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else, Kal.", next = "BACK" },
+      },
+    },
+    kv_hu_spare = {
+      lines = { { id = "kv_hu_spare_l", text = "By listening, which I know is an unsatisfying answer. When the deer grow thin, I hunt less, and when the nightsabers grow bold near the moonwell, there are too many deer. The forest tells you, if you are quiet long enough to hear it." } },
+      choices = {
+        { text = "I'll try to listen more.", next = "BACK", reply = "Then you've already begun the first lesson.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    kv_hu_sent = {
+      lines = { { id = "kv_hu_sent_l", text = "They hunt as soldiers hunt, quickly and well, and they waste nothing. The Sentinels and the druids have argued over the forest since long before Teldrassil was a seed, and we will argue over it long after. It is a friendly argument, mostly." } },
+      choices = {
+        { text = "Mostly friendly. I see.", next = "BACK", reply = "They have glaives, and we have bears. It keeps everyone polite." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    kv_hu_thank = {
+      lines = { { id = "kv_hu_thank_l", text = "Then you understand more than many who wear the shapes. The Gnarlpine took more than they were given, toward the end, and look at them now. Remember the debt, and the forest will remember you." } },
+      choices = {
+        { text = "I'll remember.", next = "BACK", reply = "Good. Go gently." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    kv_hu_food = {
+      lines = { { id = "kv_hu_food_l", text = "A belly is filled either way, that is true. But a forest treated as a larder empties like one, and then you are hungry and alone in a dead wood. I have seen it happen on the mainland, little sapling, long before you were born." } },
+      choices = {
+        { text = "Perhaps thanks costs nothing, then.", next = "BACK", reply = "It costs a moment. That is all the forest asks." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -395,6 +435,7 @@ P:NPC {
         { id = "h_again2", text = "Speak; there's time." },
       },
       choices = {
+        { text = "Do druids hunt, or eat meat at all?", next = "kv_hunt" },
         { text = "Train me.", next = "BUSINESS", when = { class = "DRUID" } },
         { text = "Who is Mathrengyl Bearwalker?", next = "mathrengyl" },
         { text = "What happens when I meet him?", next = "bear", when = { class = "DRUID" } },

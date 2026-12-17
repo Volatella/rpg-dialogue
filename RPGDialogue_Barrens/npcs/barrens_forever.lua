@@ -1032,6 +1032,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    gm_prentice = {
+      lines = {
+        { id = "gmt_default", narr = "He brings the hammer down once more, harder than he needs to.", text = "One. A young troll from Sen'jin named Zan'jo, who had good arms and no patience. He lasted two winters at my anvil before he went to a smith in Orgrimmar who pays better and shouts less." },
+      },
+      choices = {
+        { text = "Was Zan'jo any good?", next = "gm_good" },
+        { text = "Would you take on another apprentice?", next = "gm_another" },
+        { text = "An apprentice should obey the master without question.", next = "gm_obey", fx = { align = { order = 1 } } },
+        { text = "A good apprentice should challenge his master.", next = "gm_challenge", fx = { align = { order = -1 } } },
+        { text = "Let me change the subject.", next = "BACK" },
+      },
+    },
+    gm_good = {
+      lines = { { id = "gmgood_default", text = "Better than he knew. His welds were ugly, but they held, and that is the part that matters when an axe meets a centaur's skull. I never told him so. Perhaps I should have." } },
+      choices = {
+        { text = "It isn't too late to send him word.", next = "BACK", reply = "Hm. The kodo go to Orgrimmar every week. Perhaps.", fx = { affinity = 1 } },
+        { text = "There's something else I wanted to ask.", next = "BACK" },
+      },
+    },
+    gm_another = {
+      lines = { { id = "gmanother_default", text = "Only one who sweeps my floor for a month without complaint. Most quit by the second week, because they came to make swords, not to tidy sparks. The one who stays is the one I will teach." } },
+      choices = {
+        { text = "Patience before steel. I understand.", next = "BACK", reply = "Then you're already ahead of Zan'jo.", fx = { affinity = 1 } },
+        { text = "Let's turn to another matter.", next = "BACK" },
+      },
+    },
+    gm_obey = {
+      lines = { { id = "gmobey_default", text = "Yes. The forge does not forgive a careless hand, and neither do I. Zan'jo questioned everything, and twice it nearly cost him an eye." } },
+      choices = {
+        { text = "Discipline keeps the smith alive.", next = "BACK", reply = "It does. And it keeps alive the grunt who carries his work.", fx = { affinity = 1 } },
+        { text = "I'll ask about something else now.", next = "BACK" },
+      },
+    },
+    gm_challenge = {
+      lines = { { id = "gmchallenge_default", text = "Hmph. Zan'jo would agree with you. He once told me my axe hafts were too heavy, and I threw him out of the camp for a day. He was right, and I changed them, and I still haven't told him that either." } },
+      choices = {
+        { text = "You owe him more than one message, Gor'mak.", next = "BACK", reply = "Hm. Maybe I do. Don't tell him I said so.", fx = { affinity = 1 } },
+        { text = "Back to my other questions, then.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -1042,6 +1082,7 @@ P:NPC {
         { id = "h_again2", text = "Still here. Ask, then." },
       },
       choices = {
+        { text = "Have you ever taken an apprentice?", next = "gm_prentice" },
         { text = "Where did you learn your trade?", next = "past" },
         { text = "Why guard your plans so closely?", next = "plans" },
         { text = "The enchanter says you're fond of him.", next = "beneris" },

@@ -553,6 +553,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    lv_craft = {
+      lines = {
+        { id = "lvt_default", narr = "She runs a grey thumb along the edge of the jar shelf, checking the joints.", text = "A joiner, in Brill, before the plague. Doors and window frames, mostly, and a staircase for the inn that I was rather proud of. I know exactly where a building wants to fall down, because I spent twenty years making sure mine didn't." },
+      },
+      choices = {
+        { text = "Is the staircase still there?", next = "lv_cr_stairs" },
+        { text = "Can you still work wood, after everything?", next = "lv_cr_hands" },
+        { text = "Build again. Your hands could still make something good.", next = "lv_cr_build", fx = { align = { light = 1 } } },
+        { text = "Tearing down suits you now. Leave the building behind.", next = "lv_cr_tear", fx = { align = { light = -1 } } },
+        { text = "I'd rather ask about something else.", next = "BACK" },
+      },
+    },
+    lv_cr_stairs = {
+      lines = { { id = "lvcrstairs_default", text = "It is, in the Gallows' End, and the Forsaken tramp up and down it every night without a thought. The third step still creaks, because I never did fix it, and every time I hear it I think of the living Mickey, leaving a job half done." } },
+      choices = {
+        { text = "Maybe you'll fix it one day.", next = "BACK", reply = "Maybe. Time is the one thing dying gave me plenty of.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    lv_cr_hands = {
+      lines = { { id = "lvcrhands_default", text = "Slower than before, and I can't feel the grain any more, which is like trying to sing without hearing yourself. But the eye still knows a true line from a crooked one. The Deathguard brought me a split gate post last week, and I set it straighter than it was." } },
+      choices = {
+        { text = "Then the skill is still yours.", next = "BACK", reply = "The skill is. The joy of it, I'm less sure about." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    lv_cr_build = {
+      lines = { { id = "lvcrbuild_default", text = "Kind of you, and I've thought about it on the quiet nights. Maybe when the Crusade's mill is dust, I'll build something at the Bulwark that doesn't have a lid and a termite in it." } },
+      choices = {
+        { text = "I'd like to see that.", next = "BACK", reply = "Come back when Northridge falls, then, and I'll show you whatever I've made.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lv_cr_tear = {
+      lines = { { id = "lvcrtear_default", text = "Ha. That's honest, and maybe true. A joiner knows how to build a thing, which means she knows better than anyone how to ruin one, and the Crusade has a great deal that wants ruining." } },
+      choices = {
+        { text = "Then put that knowledge to work.", next = "BACK", reply = "I am, with every jar on that shelf." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     x3_enemy = {
       lines = {
         { id = "x3_enemy_1", text = "Tell that to my sister's ashes, {class}. Oh, I know the Scourge are worse in any honest reckoning, and I stand the Bulwark wall against them most nights, but the Scourge never pretended to be anything but monsters, and the Crusade burned her with a prayer." },
@@ -606,6 +646,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, ask. It's not often anyone here wants to talk to me." },
       },
       choices = {
+        { text = "You know a lot about beams. Were you a carpenter?", next = "lv_craft" },
         { text = "Why termites?", next = "plan" },
         { text = "What did the Crusade do to you?", next = "grudge" },
         { text = "What's it like, living at the Bulwark?", next = "bulwark" },

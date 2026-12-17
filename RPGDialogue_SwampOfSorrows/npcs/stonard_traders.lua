@@ -396,6 +396,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ht_spoils = {
+      lines = {
+        { id = "htt_default", narr = "He thumbs a notched human sword on the rack and grins.", text = "When they're worth the steel, aye. Half this rack came off dead Dreadmaul and Alliance men who wandered too close from Nethergarde. A good blade doesn't care whose hand it was in yesterday; it only cares whose hand it's in today." },
+      },
+      choices = {
+        { text = "What's the best blade you ever took in?", next = "ht_best" },
+        { text = "What do you do with the ogre clubs?", next = "ht_clubs" },
+        { text = "Carrying a fallen foe's weapon honours the fight.", next = "ht_honour", fx = { align = { honor = 1 } } },
+        { text = "A dead man's blade is just steel. Melt it down.", next = "ht_melt", fx = { align = { honor = -1 } } },
+        { text = "I've another thing to ask you.", next = "BACK" },
+      },
+    },
+    ht_best = {
+      lines = { { id = "htbest_default", text = "A dwarven axe off a Nethergarde mountaineer, heavy as sin and balanced like a dancer. I meant to sell it and couldn't, so it hangs behind the counter, and I tell people it's cursed so they won't ask. It isn't. I just like it." } },
+      choices = {
+        { text = "Your secret's safe. It is a fine axe.", next = "BACK", reply = "It is. Don't touch it, though.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ht_clubs = {
+      lines = { { id = "htclubs_default", text = "Burn the clubs and keep the nails. An ogre drives iron spikes through a tree branch and calls it a weapon, so I pull the spikes out and make arrowheads that sell better than the club ever would. Waste nothing, as the peons say." } },
+      choices = {
+        { text = "Arrowheads from ogre nails. Clever work.", next = "BACK", reply = "Clever and cheap, which is the best kind of work.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ht_honour = {
+      lines = { { id = "hthonour_default", text = "Spoken like a proper warrior. I always tell a buyer where the blade came from, so he knows what kind of foe he's carrying. An axe with a story hits harder, and don't let anyone tell you different." } },
+      choices = {
+        { text = "Then tell me the story with every sale.", next = "BACK", reply = "Every sale, and twice for the good ones.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ht_melt = {
+      lines = { { id = "htmelt_default", text = "Melt it! You'd melt a good blade for the sake of a few bars? Steel remembers its forging, and a fine edge can't be poured back into a mould. Go on, then, buy a new one, and pay me twice for the privilege." } },
+      choices = {
+        { text = "All right, I'll take the old one after all.", next = "BACK", reply = "Good. You'll thank me after your first fight.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     w8_frg = {
       lines = { { id = "w8_frg_a", text = "In the internment camps, if you'll believe it, mending the humans' tools when they weren't looking and making knives from the scraps when they were asleep. When Thrall broke the gates, I walked out with a hammer I'd made myself, and I've carried it ever since." } },
       choices = {
@@ -480,6 +520,7 @@ P:NPC {
         { text = "A blade should be sold oiled, sharp and honest.", next = "BACK", reply = "Every one on my rack is, and I'll stand behind each of them.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Polish the rust off and sell it as new.", next = "BACK", reply = "The swamp will show the rust in a week, and then the grunt will show me his axe.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your weapons.", next = "BUSINESS" },
+        { text = "Do you buy weapons taken off fallen enemies?", next = "ht_spoils" },
         { text = "Does the rust really get that bad?", next = "rust" },
         { text = "Who are you arming against out here?", next = "ogres" },
         { text = "Do the warrior recruits buy from you?", next = "recruits" },

@@ -40,6 +40,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    mb_forge = {
+      lines = {
+        { id = "mbt_default", narr = "She slaps the counter hard enough to rattle the mugs.", text = "Oh, I've tried, {g:lad|lass}, believe me I've tried. I hauled six casks up the road on a cart last spring, an' every tavernkeeper in the Commons told me the same thing: they've a contract wi' the Thunderbrews, signed an' stamped by the brewers' guild. Six casks, an' I sold two o' them tae a gnome who thought it was cough syrup." },
+      },
+      choices = {
+        { text = "Who sits on this brewers' guild?", next = "mb_fo_guild" },
+        { text = "Why did the gnome think it was cough syrup?", next = "mb_fo_gnome" },
+        { text = "Petition the guild properly. Do it by the rules.", next = "mb_fo_rules", fx = { align = { order = 1 } } },
+        { text = "Forget the guild. Sell from a cart by the gate.", next = "mb_fo_cart", fx = { align = { order = -1 } } },
+        { text = "Never mind the guild. Something else.", next = "BACK" },
+      },
+    },
+    mb_fo_guild = {
+      lines = { { id = "mbfoguild_default", text = "Three old beards who've drunk nothin' but Thunder Ale since the Second War, an' one o' them's married tae a Thunderbrew cousin. I asked for a hearin', an' they put me down for one in two years' time, which in guild years means never." } },
+      choices = {
+        { text = "Two years? That's barely a dwarf's afternoon.", next = "BACK", reply = "Ha! Aye, but it's a long afternoon when ye're sittin' on full casks.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mb_fo_gnome = {
+      lines = { { id = "mbfognome_default", text = "Because it's dark an' sweet an' burns goin' down, an' the gnomes have been coughin' ever since they came up out o' Gnomeregan. He came back a week later wantin' a whole barrel, an' swore it cured his wheeze. I didnae argue wi' him." } },
+      choices = {
+        { text = "Barleybrew Scalder, sold as medicine. Clever.", next = "BACK", reply = "Dinnae say it so loud, or the priests in the Mystic Ward will want a cut.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mb_fo_rules = {
+      lines = { { id = "mbforules_default", text = "Ye sound like my da, an' he's been sayin' it for forty years, an' we've still no' got a tap in Ironforge. Still, I'll grant ye a guild seal would make the Thunderbrews choke on their own foam, an' I'd pay good silver tae see that." } },
+      choices = {
+        { text = "Then wait your two years and choke them properly.", next = "BACK", reply = "Two years o' patience. My grandmother would be proud, an' I'd be miserable." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mb_fo_cart = {
+      lines = { { id = "mbfocart_default", text = "Now ye're talkin' my language! A wee cart by the gate, a free sip for anyone comin' in out o' the snow, an' by the time they reach the Commons they'll be askin' for Scalder by name. The guards might have somethin' tae say about it, mind." } },
+      choices = {
+        { text = "Give the guards a free sip too.", next = "BACK", reply = "Ha! Diplomacy in a mug. I knew I liked ye.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     q4_jarven = {
       lines = {
         { id = "q4_jarven_l", text = "Jarven? He's the youngest o' that lot, so they stuck him on the cellar door, where he stands all day starin' at the casks like a hound at a butcher's window. Hand him a mug o' Thunder Ale an' he forgets the whole world, which is the only reason my plan works at all." },
@@ -114,6 +154,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, ask. I've time, an' I've ale, an' neither one's got Thunderbrew on the barrel." },
       },
       choices = {
+        { text = "Why not sell your Scalder in Ironforge itself?", next = "mb_forge" },
         { text = "Why the feud with the Thunderbrews?", next = "feud" },
         { text = "What's in Barleybrew Scalder?", next = "scalder" },
         { text = "Isn't swapping their barrel a bit low?", next = "prank" },

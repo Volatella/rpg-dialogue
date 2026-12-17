@@ -661,6 +661,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    rt_name = {
+      lines = {
+        { id = "rt_name_l", narr = "He shifts the spear on his shoulder without slowing his stride.", text = "The Ragetotem were the fiercest hunters on the plains when the centaur drove our people from place to place, and we were proud of the name. Our elders still teach every calf the war chants before the planting songs. Some of the young ones say Cairne's peace has made the name old-fashioned, and that a tauren should be free to choose a gentler path." },
+      },
+      choices = {
+        { text = "Do the other tribes respect the Ragetotem?", next = "rt_na_tribes" },
+        { text = "Did you choose the hunt, or were you raised to it?", next = "rt_na_choose" },
+        { text = "A tribe's ways keep it whole. The young should keep them.", next = "rt_na_keep", fx = { align = { order = 1 } } },
+        { text = "Let each tauren choose their own path, whatever the tribe says.", next = "rt_na_free", fx = { align = { order = -1 } } },
+        { text = "I'll ask about something else as we walk.", next = "BACK" },
+      },
+    },
+    rt_na_tribes = {
+      lines = { { id = "rt_na_tribes_l", text = "They respect us when the centaur ride, and they step around us when the centaur are quiet. The Bloodhoof elders call us useful, which is a polite word. I do not mind, because a spear does not need to be loved to be carried." } },
+      choices = {
+        { text = "Useful is no small thing.", next = "BACK", reply = "No, and it is better than being ornamental." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    rt_na_choose = {
+      lines = { { id = "rt_na_choose_l", text = "Both, I think. My father put a spear in my hand before I could walk straight, but I could have set it down, and I did not. My sister set hers down and became a herbalist in Bloodhoof Village, and she is the happiest of all of us." } },
+      choices = {
+        { text = "Then the choice was yours, in the end.", next = "BACK", reply = "Mine, and Cairne's, who sends me to walk bridges with it.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    rt_na_keep = {
+      lines = { { id = "rt_na_keep_l", text = "So say the elders, and so say I, most days. A tribe that forgets its chants forgets why it survived, and the plains are never as peaceful as they look from this bridge. The calves can be gentle once the centaur are gone." } },
+      choices = {
+        { text = "The plains will need your spears a while yet.", next = "BACK", reply = "They will, and I will be ready when this turn of the season ends." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    rt_na_free = {
+      lines = { { id = "rt_na_free_l", text = "My sister would agree with you, and she would brew me a tea for my temper while she said it. Perhaps you are both right. But someone must still hold the spear, and if every calf chooses the herb pouch, the centaur will thank you for it." } },
+      choices = {
+        { text = "Some will always choose the spear.", next = "BACK", reply = "Yes, I suppose they will. I did." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am a hunter of the Ragetotem, and this turn of the season my hunting ground is the bank and the bridges. It is duller game than centaur, but Cairne asks it, so I walk." },
@@ -671,6 +711,7 @@ P:NPC {
         { id = "h_again2", text = "Speak while we walk." },
       },
       choices = {
+        { text = "What does it mean to be a Ragetotem?", next = "rt_name" },
         { text = "Does anyone ever trouble the bank?", next = "bank" },
         { text = "Why do hunters stand guard here?", next = "hunters" },
         { text = "An apprentice smith thinks you carry his spearhead.", next = "spear", when = { heardLine = "thrag_stonehoof.b_default" } },

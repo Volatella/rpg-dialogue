@@ -641,6 +641,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    jl_names = {
+      lines = {
+        { id = "jl_names_l", narr = "He turns the ledger over to show a second set of pages bound in at the back.", text = "Names. Everyone who has come to Bandarion Keep since Danitha raised the banner, and where they went after, whether to the Undercity or the Crusade's pyres or simply away. Nobody asked me to keep it. A clerk can't help himself, I suppose, and somebody ought to remember who stood on these walls." },
+      },
+      choices = {
+        { text = "How many names are in it?", next = "jl_na_count" },
+        { text = "Is your own name written there?", next = "jl_na_own" },
+        { text = "Records matter. Someone should keep account of the dead.", next = "jl_na_keep", fx = { align = { order = 1 } } },
+        { text = "Burn it. The Forsaken shouldn't chain themselves to old lists.", next = "jl_na_burn", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else, Jorin.", next = "BACK" },
+      },
+    },
+    jl_na_count = {
+      lines = { { id = "jl_na_count_l", text = "Forty-one, and nine of those with a line through them. I don't write how they fell, only the day, because the how is never as tidy as a ledger would like. The ink up here is thin, so I write small." } },
+      choices = {
+        { text = "Forty-one is more than I expected.", next = "BACK", reply = "More than the Undercity expected, too, which is partly why I keep count." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jl_na_own = {
+      lines = { { id = "jl_na_own_l", text = "On the first line, in my own hand, which felt very strange to write. In life I filled ledgers with other men's barrels and never once thought to put myself in one. Now I suppose I'm stores like everything else, and I've counted myself twice." } },
+      choices = {
+        { text = "Did you tally the same both times?", next = "BACK", reply = "Near enough. I'm a little lighter than I was in life.", fx = { affinity = 1 } },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
+    jl_na_keep = {
+      lines = { { id = "jl_na_keep_l", text = "That's how I see it. The Scourge took our names along with everything else, and the Crusade would burn the rest, so a list in a dry box is a small kind of defiance. Danitha has never said a word about it, but she reads it when she thinks I'm not looking." } },
+      choices = {
+        { text = "Then keep writing, Jorin.", next = "BACK", reply = "I will, so long as the ink lasts and the nails don't wander off." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jl_na_burn = {
+      lines = { { id = "jl_na_burn_l", text = "You sound like half the Undercity, who'd sooner forget every name they ever answered to. I understand it, truly. But a keep that can't account for its own people is just a ruin with a garrison, and I've no wish to run one of those." } },
+      choices = {
+        { text = "Perhaps you're right.", next = "BACK", reply = "I usually am, about stores. People are harder to tally." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     w3_nails = {
       lines = {
         { id = "w3_nails_1", text = "Into Ephram's horseshoes, I'd wager, though he'll swear on every saint in Lordaeron that he's never touched my stores. A dead horse doesn't need shoes, I've told him, and he looks at me as if I'd insulted his mother." },
@@ -682,6 +722,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then. Talking is the one thing up here we have plenty of." },
       },
       choices = {
+        { text = "Do you keep anything in that ledger besides nails?", next = "jl_names" },
         { text = "What is it you do here at the keep?", next = "work" },
         { text = "Why build a keep so far from anywhere?", next = "location" },
         { text = "What do you need most?", next = "needs" },
@@ -1230,6 +1271,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hz_pray = {
+      lines = {
+        { id = "hz_pray_l", narr = "She rubs the back of her hand, where the grey skin has blistered.", text = "Every night, recruit, in the old chapel after the trainees have gone to rot in their bunks. It burns like lye in a cut, and I keep at it anyway, because the alternative is admitting the Light was only ever a habit. Some nights I think it answers, and some nights I think I'm talking to a wall." },
+      },
+      choices = {
+        { text = "Why does it hurt you so much?", next = "hz_pr_hurt" },
+        { text = "What do you pray for?", next = "hz_pr_for" },
+        { text = "The Light hasn't forsaken us. Keep praying, burns and all.", next = "hz_pr_keep", fx = { align = { light = 1 } } },
+        { text = "If the Light burns you, trust your mace instead.", next = "hz_pr_mace", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else, Hilda.", next = "BACK" },
+      },
+    },
+    hz_pr_hurt = {
+      lines = { { id = "hz_pr_hurt_l", text = "Danitha says it's the plague in us fighting back, like a fever fighting a cure. I say it's the Light checking whether we mean it. Either way, the ones who flinch never learn to hold it, so I don't flinch." } },
+      choices = {
+        { text = "That sounds like you.", next = "BACK", reply = "It sounds like a paladin, recruit. Get used to it." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hz_pr_for = {
+      lines = { { id = "hz_pr_for_l", text = "Not for myself, if that's what you're asking. I pray the trainees stand up when they fall, and that Danitha's knees hold out, and that I never meet a Crusader I knew in life. That last one, I don't think the Light is listening to." } },
+      choices = {
+        { text = "I hope it is.", next = "BACK", reply = "So do I, recruit. Don't tell anyone I said so.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    hz_pr_keep = {
+      lines = { { id = "hz_pr_keep_l", text = "Burns and all, aye. You'd make a decent paladin with that stubbornness, whatever you are now. The Light didn't ask whether we were breathing when it answered us, so I won't ask it why it hurts." } },
+      choices = {
+        { text = "Stubbornness is half the battle.", next = "BACK", reply = "It's most of it, recruit. The rest is footwork." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hz_pr_mace = {
+      lines = { { id = "hz_pr_mace_l", text = "A mace never burned me, I'll grant you that. But a mace doesn't close a wound or steady a frightened trainee, and the Scarlets have maces too. If we give up the Light, recruit, we're just the dead in better armour." } },
+      choices = {
+        { text = "Fair point. I'll think on it.", next = "BACK", reply = "Think on the dummies. You'll get your answer faster." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     x3_dummy = {
       lines = {
         { id = "x3_dummy_1", text = "They're Scarlet tabards stuffed with straw from the old keep's mattresses, and the trainees hit harder once they know whose colours they're hitting. Angus stitches them back together every evening, grumbling that it's the worst use of a smith he's ever heard of." },
@@ -1308,6 +1389,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, and be quick about it. I've three trainees out there who think a mace is for leaning on." },
       },
       choices = {
+        { text = "Do you still pray, Hilda?", next = "hz_pray" },
         { text = "What do you do here, Hilda?", next = "work" },
         { text = "Why do they call you the Breaker?", next = "breaker" },
         { text = "What's wrong with the cellars under Shadowvale?", next = "cellars" },

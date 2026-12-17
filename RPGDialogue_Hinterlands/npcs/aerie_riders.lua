@@ -308,6 +308,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? Ask, an' I'll keep one eye on ye an' one on the road." },
       },
       choices = {
+        { text = "How do you warn the Aerie when something's coming?", next = "ke_signal" },
         { text = "What have you seen lately?", next = "seen" },
         { text = "How did you get your name?", next = "name" },
         { text = "Do the passes ever stay quiet?", next = "quiet" },
@@ -318,6 +319,46 @@ P:NPC {
         { text = "What would a hunter look for in these hills?", next = "xhunter", when = { class = "HUNTER" } },
         { text = "What's the strangest thing you've seen come up the pass?", next = "w2_strange" },
         { text = "Keep watching, Kerr.", next = "END" },
+      },
+    },
+    ke_signal = {
+      lines = {
+        { id = "ke_signal_l1", narr = "She taps a battered horn hanging from her belt.", text = "Three short blasts for trolls, one long one for a stranger, an' a gryphon sent screamin' back tae the Aerie if it's worse than either. The Thane's riders can be in the air before the echo's done. We used tae light signal fires as well, but the Witherbark learned tae read them." },
+      },
+      choices = {
+        { text = "The trolls learned to read your fires?", next = "ke_si_read" },
+        { text = "What counts as worse than trolls?", next = "ke_si_worse" },
+        { text = "Signals should be sent by the book, every time.", next = "ke_si_book", fx = { align = { order = 1 } } },
+        { text = "A good watcher trusts her gut over any signal book.", next = "ke_si_gut", fx = { align = { order = -1 } } },
+        { text = "Something else caught my eye.", next = "BACK" },
+      },
+    },
+    ke_si_read = {
+      lines = { { id = "ke_si_read_l1", text = "Aye, an' they're no' as daft as the Bronzebeards like tae think. One night they lit a fire o' their own on the north ridge, an' half the riders flew off tae chase smoke while a war party came up the south side. We use horns now, an' nobody's lit a fire since." } },
+      choices = {
+        { text = "Clever trolls. Dangerous ones.", next = "BACK", reply = "Clever enough tae respect, aye. I never said I didnae.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    ke_si_worse = {
+      lines = { { id = "ke_si_worse_l1", text = "A rider in black, once, on a horse that never seemed tae tire, comin' up the pass in the dark. He turned back the moment I raised the horn, an' nobody at the Aerie could tell me who he was or where he'd come from." } },
+      choices = {
+        { text = "Did you ever learn who he was?", next = "BACK", reply = "No, an' that's the bit that keeps me up at night.", fx = { affinity = 1 } },
+        { text = "Let's leave it there.", next = "BACK" },
+      },
+    },
+    ke_si_book = {
+      lines = { { id = "ke_si_book_l1", text = "The Thane would like ye. The book's written in other watchers' blood, an' I follow it most days. Most days." } },
+      choices = {
+        { text = "And the other days?", next = "BACK", reply = "Those days, I'm still alive tae tell ye about it.", fx = { affinity = 1 } },
+        { text = "I've another question.", next = "BACK" },
+      },
+    },
+    ke_si_gut = {
+      lines = { { id = "ke_si_gut_l1", narr = "One corner of her mouth twitches.", text = "Dinnae say that tae the Thane, but aye. The book tells ye what tae do once ye've seen a thing, an' the gut tells ye when tae look. I'd sooner stand a watch beside someone wi' a good gut than someone wi' a good memory." } },
+      choices = {
+        { text = "Your gut's kept you alive this long.", next = "BACK", reply = "That, an' a sharp eye, an' a sharper axe.", fx = { affinity = 1 } },
+        { text = "Let's move on.", next = "BACK" },
       },
     },
 
@@ -610,6 +651,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hk_fly = {
+      lines = {
+        { id = "hkt_default", narr = "He stops mid-step, which may be the first time today, and scratches his beard.", text = "Once, an' only the once! Claira took me up on Windsong when we were courtin', tae show me the Peak from the sky. I held on so tight the poor bird had feathers missin' for a week, an' I've kept both feet on the stones ever since." },
+      },
+      choices = {
+        { text = "What did the Peak look like from up there?", next = "hk_view" },
+        { text = "What did Windsong think of you?", next = "hk_wind" },
+        { text = "Every Wildhammer ought to learn to ride. It's the clan's way.", next = "hk_way", fx = { align = { order = 1 } } },
+        { text = "Let a dwarf keep his feet down if he likes.", next = "hk_ground", fx = { align = { order = -1 } } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    hk_view = {
+      lines = { { id = "hkview_default", text = "Like a toy keep on a toy mountain, an' I could see every door I'd ever said hello at. That was the only good bit, mind. The rest was wind in my teeth an' Claira laughin' so hard she nearly fell off herself." } },
+      choices = {
+        { text = "It sounds like a fine memory, all the same.", next = "BACK", reply = "It is now! It wasnae at the time.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    hk_wind = {
+      lines = { { id = "hkwind_default", text = "She thought I was a sack o' turnips that had learned tae scream, an' she wasnae wrong. After that she'd hiss at me every time I walked past the roost. I brought her a fish every mornin' for a month before she forgave me." } },
+      choices = {
+        { text = "A fish a day is a fair apology.", next = "BACK", reply = "It is for a gryphon! Claira wanted flowers, which was harder up here.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    hk_way = {
+      lines = { { id = "hkway_default", text = "Aye, Talonaxe says the same, usually while lookin' straight at me. I'll grant ye the clan was built on wings. But a keep needs someone on the ground who knows where everyone's gone, an' that's my way." } },
+      choices = {
+        { text = "Then the ground is lucky to have you.", next = "BACK", reply = "Tell Talonaxe that, would ye? Loudly.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    hk_ground = {
+      lines = { { id = "hkground_default", text = "Thank ye! That's what I told my father, an' he didnae speak tae me for a season. Claira flies for the both of us in her stories, an' I walk for the both of us in the halls. It's a fair trade." } },
+      choices = {
+        { text = "It sounds like a good marriage, Howin.", next = "BACK", reply = "The best in the keep, an' I've met everyone in it.", fx = { affinity = 1 } },
+        { text = "Something else is on my mind.", next = "BACK" },
+      },
+    },
     w2_claira = {
       lines = {
         { id = "w2_claira_l", text = "On the roost ladder, forty years back! I was climbin' up, she was climbin' down, an' neither of us would give way, so we stood on the same rung an' talked till the gryphons got hungry an' complained." },
@@ -695,6 +776,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, then. Claira says I never run out, an' she's right." },
       },
       choices = {
+        { text = "Did you ever learn to fly a gryphon yourself?", next = "hk_fly" },
         { text = "Why do you walk the keep all day?", next = "walk" },
         { text = "Do you know all the gryphons?", next = "gryphons" },
         { text = "What's new at the Peak?", next = "news" },

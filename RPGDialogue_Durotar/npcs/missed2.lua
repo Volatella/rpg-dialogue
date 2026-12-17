@@ -344,6 +344,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    jr_others = {
+      lines = {
+        { id = "jr_others_l", narr = "He sets a full cup at the end of the table and does not drink from it.", text = "My brother Durgash, who held a ridge on Mount Hyjal so that our wounded could be carried down. No song names him and no monument stands for him, so I set this cup at the end of the table each year. Every orc at this feast carries a Durgash of their own, {class}." },
+      },
+      choices = {
+        { text = "What was your brother like?", next = "jr_ot_brother" },
+        { text = "Does anyone else set out a cup?", next = "jr_ot_cups" },
+        { text = "Every grunt who fell deserves the same honor as Grom.", next = "jr_ot_all", fx = { align = { honor = 1 } } },
+        { text = "The songs are for heroes. Most of the dead are simply dead.", next = "jr_ot_heroes", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else, Javnir.", next = "BACK" },
+      },
+    },
+    jr_ot_brother = {
+      lines = { { id = "jr_ot_brother_l", text = "Loud, and terrible at the drums, and always the first to share his water in the camps. He used to say he would be a farmer when the Horde was free, and then laugh at himself for saying it. I think of him every time the grain comes up from the Barrens." } },
+      choices = {
+        { text = "He'd be glad of this harvest.", next = "BACK", reply = "He would, and he would eat more than his share of it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jr_ot_cups = {
+      lines = { { id = "jr_ot_cups_l", text = "More every year. At the first festival there was only mine, and last year there were thirty cups at the end of the table, and a tauren set one down for a son lost to the centaur. Nobody asked them to, and nobody asked me either." } },
+      choices = {
+        { text = "That's a remembrance worth keeping.", next = "BACK", reply = "It is, and it keeps itself now, which is the best kind." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jr_ot_all = {
+      lines = { { id = "jr_ot_all_l", text = "Yes, though Grom would bellow at me for saying it at his own feast. He fought for the grunts beside him, not for his statue. A Horde that remembers only its chieftains will forget why the chieftains needed grunts at all." } },
+      choices = {
+        { text = "Then I'll remember Durgash too.", next = "BACK", reply = "Then raise your cup to him before you eat. That is all I ask.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    jr_ot_heroes = {
+      lines = { { id = "jr_ot_heroes_l", text = "Perhaps the songs are, but the feast is not. The dead do not care what we sing about them, {class}. We remember them for the living, so the young know what was paid for this table, and it was not paid by heroes alone." } },
+      choices = {
+        { text = "Fair. I spoke too quickly.", next = "BACK", reply = "You spoke honestly, and that's no crime at a feast. Eat." },
+        { text = "There's something else I'd like to ask.", next = "BACK" },
+      },
+    },
     w2dish = {
       lines = { { id = "w2ds_default", text = "Roast boar glazed with Mulgore honey, which the tauren bring up the road every year in great clay jars. The first year, the grunts didn't know what honey was, and now they queue for it before the fireworks start." } },
       choices = {
@@ -403,6 +443,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, and eat while you ask." },
       },
       choices = {
+        { text = "Who else do you remember at the feast, besides Grom?", next = "jr_others" },
         { text = "Which hero does the Horde remember here?", next = "grom" },
         { text = "Orcs holding a harvest feast seems a new thing.", next = "feast" },
         { text = "Fireworks, at a remembrance?", next = "fireworks" },

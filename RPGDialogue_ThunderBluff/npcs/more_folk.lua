@@ -230,6 +230,7 @@ P:NPC {
         { id = "h_again2", text = "Ask what you will. I have no hurry in me." },
       },
       choices = {
+        { text = "Must some herbs be picked at a certain hour?", next = "ko_time" },
         { text = "Teach me herbalism.", next = "BUSINESS" },
         { text = "Where do the best herbs grow in Mulgore?", next = "grows" },
         { text = "You thank every leaf you pick up.", next = "thanks" },
@@ -240,6 +241,46 @@ P:NPC {
         { text = "Druids gather without needing a trainer.", next = "druid_herb", when = { class = "DRUID" } },
         { text = "Is there an herb you would never sell?", next = "w5_never" },
         { text = "Walk with the Earth Mother.", next = "END" },
+      },
+    },
+    ko_time = {
+      lines = {
+        { id = "ko_time_l1", narr = "He smiles, as though you've asked the right question at last.", text = "Many must, and the elders taught me every one. Mageroyal is gathered at dawn while the dew is on it, and Grave Moss only when the moon is thin. Pick them at the wrong hour and the leaves look the same, but the healing in them is weaker, and a patient will feel the difference." },
+      },
+      choices = {
+        { text = "Is that really true, or only tradition?", next = "ko_ti_true" },
+        { text = "Which herb keeps the strangest hours?", next = "ko_ti_strange" },
+        { text = "The elders knew best. I'll gather by their hours.", next = "ko_ti_elders", fx = { align = { order = 1 } } },
+        { text = "A leaf is a leaf. I'll pick it when I find it.", next = "ko_ti_leaf", fx = { align = { order = -1 } } },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
+    ko_ti_true = {
+      lines = { { id = "ko_ti_true_l1", text = "I tested it once, when I was young and proud. I made two poultices, one from dawn leaves and one from noon leaves, and gave them to two hunters with the same wound. The dawn hunter walked home, and the other limped for a week and has never let me forget it." } },
+      choices = {
+        { text = "A hard way to learn.", next = "BACK", reply = "The Earth Mother teaches gently, but she does not repeat herself.", fx = { affinity = 1 } },
+        { text = "Something else, Komin.", next = "BACK" },
+      },
+    },
+    ko_ti_strange = {
+      lines = { { id = "ko_ti_strange_l1", text = "Wild Steelbloom, which the old ones say should be cut only during a storm. I have never understood why, and I have stood in the rain in the Stonetalon foothills more times than I like to admit, trying to find out." } },
+      choices = {
+        { text = "Did you ever find out?", next = "BACK", reply = "Only that I catch cold more easily than the steelbloom does.", fx = { affinity = 1 } },
+        { text = "Let's speak of another thing.", next = "BACK" },
+      },
+    },
+    ko_ti_elders = {
+      lines = { { id = "ko_ti_elders_l1", text = "Then you will be a fine herbalist, and an early riser. The elders' ways are slow to learn, but they were learned over many lifetimes, and that is worth a little lost sleep." } },
+      choices = {
+        { text = "I'll get up with the dew.", next = "BACK", reply = "Bring a cloak. The dew is colder than it looks.", fx = { affinity = 1 } },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    ko_ti_leaf = {
+      lines = { { id = "ko_ti_leaf_l1", narr = "He does not frown, but his ears flick back a little.", text = "You may, and the plants will not stop you. But one day you will find that a poultice made in haste does less than it should, and on that day I hope the wound is your own and not a friend's." } },
+      choices = {
+        { text = "I'll keep that in mind.", next = "BACK", reply = "That is all I ask, little one.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
       },
     },
     w5_never = {

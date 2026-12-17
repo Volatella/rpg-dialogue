@@ -264,6 +264,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    mq_charms = {
+      lines = {
+        { id = "mqt_default", narr = "She reaches up and taps a bundle of feathers and fishbones, setting it swaying.", text = "Ward charms, mon, de old way from de Echo Isles. Bone to keep de dead quiet, shell to keep de sea out of your dreams, and a feather so de loa know where to look for you. My grandmother tie de first ones for me before I leave, and I tie new ones every full moon." },
+      },
+      choices = {
+        { text = "Do they work against the naga?", next = "mq_ch_naga" },
+        { text = "Which loa do you ask for help?", next = "mq_ch_loa" },
+        { text = "Leave the curses. Fight them with spears, not shadows.", next = "mq_ch_spear", fx = { align = { light = 1 } } },
+        { text = "Hex the naga back. They'd do worse to you.", next = "mq_ch_hex", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else, Marukai.", next = "BACK" },
+      },
+    },
+    mq_ch_naga = {
+      lines = { { id = "mqchnaga_default", text = "Not against a spear in de belly, no. But since I hang de shell charm I stop dreamin' of drownin', and before dat I dream it every night we been on dis beach. So maybe dey work on de part of me de naga can't reach." } },
+      choices = {
+        { text = "That's worth something.", next = "BACK", reply = "It be worth plenty, mon. A troll who sleep can count heads in de mornin'.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mq_ch_loa = {
+      lines = { { id = "mqchloa_default", text = "I don't be namin' dem out loud on a strange shore, mon, not with de sea listenin'. One be a loa of hunters and one be a loa of de deep, and dey both like rum, and I don't got any, so maybe dat be why de naga keep comin'." } },
+      choices = {
+        { text = "I'll bring rum next time.", next = "BACK", reply = "Den you be my favourite, and maybe de loa's favourite too. Don't drink it on de way.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mq_ch_spear = {
+      lines = { { id = "mqchspear_default", text = "Maybe you be right, mon. A hex come back on de one who send it more often dan not, and I don't need de sea any angrier wit' me dan it already be. A spear be simple, and simple don't bite back." } },
+      choices = {
+        { text = "Simple is good on a beach like this.", next = "BACK", reply = "Simple keep you alive, mon. Clever get you drowned.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    mq_ch_hex = {
+      lines = { { id = "mqchhex_default", text = "Ha! You talk like my grandmother, mon. I got a naga scale in my pouch dat I been savin' for exactly dat. Je'neu say a hex in de water might foul it for everybody, and he be Earthen Ring, so I listen to him, most days." } },
+      choices = {
+        { text = "Most days is enough.", next = "BACK", reply = "Dat be what I tell him too. He don't laugh." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     watch = {
       lines = { { id = "wt_default", text = "Dat be my whole job, mon. I count the heads that come up at dusk and I count the ones that go back down at dawn, and when the two numbers don't match I go wake Karang. Last week they didn't match three nights runnin'." } },
       choices = {
@@ -310,6 +350,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, mon. I got nothing better to do but glare." },
       },
       choices = {
+        { text = "What are those charms hanging over your tent?", next = "mq_charms" },
         { text = "What do the naga want here?", next = "naga" },
         { text = "How does Zoram'gar hold out?", next = "outpost" },
         { text = "You and Mitsuwa are kin?", next = "mitsuwa" },

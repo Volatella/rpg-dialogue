@@ -2,6 +2,57 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.124.0 (2026-12-17): Tales by the Fire
+- Denni'ka uses every part of the beast, and offers the heart to the loa.
+- Drull misses his mate and young son at Razor Hill.
+- Henchman Valik confesses his one regret: a locket stolen from a Hillsbrad widow.
+- Evonice Sootsmoker explains where her family name comes from.
+- Fariel Starsong sews the festival dresses herself, a crescent moon for every elder honoured.
+- Gigget Zipcoil explains how she keeps the shop stocked so far from anywhere.
+- Howin Kindfeather remembers his one and only flight, on Claira's gryphon.
+- Gor'mak talks about his one apprentice, who left for Orgrimmar.
+- Gruna bakes loaves for the scouts heading up the mountain.
+- Harlown Darkweave guards his family's black-oak dye.
+- Haromm carves his own totems, and learned not to give the earth orders.
+- Hartash sells weapons taken from the fallen, all but one dwarven axe.
+- Grunt Gargal explains what passes for rations in the Badlands.
+- Hgarth keeps an old warlock-bound dagger he has never dared to disenchant.
+- Hilda the Breaker still prays every night, though the Light burns her.
+- Jorin Croge keeps a second ledger of everyone who has served at the keep.
+- Hunter Ragetotem explains what his name means, and why his sister set down her spear.
+- Javnir Nashak sets out a cup at the feast for his brother, who fell at Hyjal.
+- Kor'geld sells to wounded grunts at cost, and charges goblins full price.
+- Jhag itches to study enchanting with the tauren and the Forsaken.
+- Justin went outside the walls on a turnip cart, and a murloc waved at him.
+- Kal explains whether druids hunt.
+- Kali Healtouch got her name from her grandmother, who set bones.
+- Kelm Hargunth remembers the one Sentinel the Outriders ever captured.
+- Illyanie's white silk keeps going grey from the Venture Company's fires.
+- Jun'ha stitches a hidden Darkspear mark inside every tabard.
+- Kosco Copperpinch is stuck with Winter Veil stock no orc will buy.
+- Karolek won't use goblin tanning salts.
+- Magar mends the tabards of grunts who fell in Ashenvale and passes them on.
+- Kildar keeps an old wolf in the yard, long past running.
+- Kerr Ironsight explains the horn signals at the passes, and the black rider no one identified.
+- Khara Deepwater tells of Old Brassjaw, the mudfish nobody has caught.
+- Kharedon's cloaks keep catching Lunar Festival fireworks.
+- Komin Winterhoof picks his herbs at set hours.
+- Kranal Fiss knows the Burning Blade's fire is no true fire.
+- Lairn's one ledger error was a druid's painted acorn.
+- Landria fletches with owl feathers fallen from Teldrassil's boughs.
+- Magtoor wonders whether to spare Iridaa, the one child born in this world, the truth.
+- Mahren Skyseer explains why a tauren hunts the sea.
+- Malygen sells Talonbranch's only clean water by the jar.
+- Marie Holdston once mended a Horde envoy's guard's axe, and the garrison noticed.
+- Medic Helaina secretly treated a deserter's fever.
+- Medic Tamberlyn has been offered a berth on a Kul Tiran ship.
+- Marleth Barleybrew tried to sell Scalder in Ironforge's Commons.
+- Marshal Bluewall misses Dun Morogh's snow, and quietly sends his worn-out soldiers home.
+- Marukai carves ward charms in the Echo Isles way.
+- Master Sergeant Maclure suspects a leak behind the Defias raids on war-effort wagons.
+- Master Sergeant Moonshadow speaks plainly about the kaldorei and the Alliance (and is now correctly a she).
+- Mickey Levine built the stairs in Brill's inn, back when she was a joiner.
+
 ## 0.123.0 (2026-12-17): Hearth and Hinterland
 - Magistrate Burnside wonders whether Southshore really helps when Tarren Mill strikes.
 - Clerk Horrace Whitesteed keeps the land deeds, and turns away forged Alterac claims.

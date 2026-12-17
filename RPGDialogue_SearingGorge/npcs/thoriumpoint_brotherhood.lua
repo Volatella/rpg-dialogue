@@ -39,6 +39,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ev_name = {
+      lines = {
+        { id = "evt_default", narr = "She taps the side of her nose and leaves a black smudge there.", text = "From the vents, o' course! My family's tended the smoke shafts above Shadowforge City for six generations, keepin' the Black Forge's fumes from chokin' everyone below. Ye learn tae read smoke like a ledger, an' I can tell ye what a forge is burnin' from a mile off." },
+      },
+      choices = {
+        { text = "What can you tell from a forge's smoke?", next = "ev_read" },
+        { text = "Do you miss tending the vents?", next = "ev_miss" },
+        { text = "A family trade ought to pass down the line.", next = "ev_keep", fx = { align = { order = 1 } } },
+        { text = "Name or no name, you choose your own trade.", next = "ev_choose", fx = { align = { order = -1 } } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ev_read = {
+      lines = { { id = "evread_default", text = "Grey an' thin means honest coal, black an' oily means someone's cuttin' corners, an' green means run. From here I watch the smoke comin' off the Spire, an' I can tell ye it's no' honest coal they're burnin' up there." } },
+      choices = {
+        { text = "Remind me never to ignore green smoke.", next = "BACK", reply = "Ha! Ye'd be surprised how many do, an' how few o' them I see again.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ev_miss = {
+      lines = { { id = "evmiss_default", text = "I miss the view, if ye can believe it, for ye could see the whole city glowin' from the shafts. I dinnae miss the Emperor's overseers countin' our coughs, though. A Sootsmoker's lungs belonged tae Thaurissan once, an' now they're mine." } },
+      choices = {
+        { text = "They suit you better out here, I think.", next = "BACK", reply = "They do, aye, though they still wheeze when the wind's cold.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    ev_keep = {
+      lines = { { id = "evkeep_default", text = "Spoken like my granny, bless her soot-black heart. She'd have chained me tae a vent if she'd known I'd go off explorin'. Still, I keep the trick o' it, an' maybe I'll teach it tae someone worth the trouble." } },
+      choices = {
+        { text = "Teach me sometime, and I'll pay the fee.", next = "BACK", reply = "A fee! Now ye're speakin' my language, friend.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    ev_choose = {
+      lines = { { id = "evchoose_default", text = "That's the Brotherhood's creed in a sentence. We walked out o' the Depths because we were tired o' bein' told who we were by an emperor an' his fire lord. Mind, I'll still charge ye for smoke readin', choice or no." } },
+      choices = {
+        { text = "I'd expect nothing less from you, Evonice.", next = "BACK", reply = "Good, because ye'll get nothin' less, an' nothin' free.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
 
     es_oil = {
       lines = { { id = "eso_1", text = "Oilfist runs Thorium Point, an' he runs it like a forge, hot an' loud an' everybody sweatin'. He made the rules: no blades drawn in camp, no slaves kept, an' no sellin' a Brotherhood seam tae anyone but the Brotherhood, which is the one that pinches me." } },
@@ -93,6 +133,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, I've time. The slag's no' goin' anywhere." },
       },
       choices = {
+        { text = "Where does a name like Sootsmoker come from?", next = "ev_name" },
         { text = "Is the Brotherhood here to explore, or to exploit?", next = "slip" },
         { text = "What's it like out of the Depths?", next = "outside" },
         { text = "What are you working on?", next = "work" },

@@ -242,6 +242,7 @@ P:NPC {
       choices = {
         { text = "I'd sooner pay full price than cheat a busy shopkeeper.", next = "BACK", reply = "Bless ye for that, for I've a long list o' chores an' nae time tae count twice.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If you miscount the change, that's your loss, not mine.", next = "BACK", reply = "Is it now? Then I'll count it twice for ye, an' slowly, while ye stand there.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Is there a fish in the loch nobody's ever caught?", next = "dw_brass" },
         { text = "Let me see your stock.", next = "BUSINESS" },
         { text = "How did you lose your hair clip?", next = "clip", when = { any = { { questActive = TODO_QUEST("Silver of the Waves") }, { questDone = TODO_QUEST("Silver of the Waves") } } } },
         { text = "What sells best?", next = "sells" },
@@ -251,6 +252,46 @@ P:NPC {
         { text = "Do you fish yourself?", next = "kd_fish" },
         { text = "Who else lives along the western bank?", next = "w2_bank" },
         { text = "Good day, Khara.", next = "END" },
+      },
+    },
+    dw_brass = {
+      lines = {
+        { id = "dw_brass_l1", narr = "Her eyes light up, and she leans across the counter.", text = "Old Brassjaw! He's a mudfish near as long as a pony, wi' a lip full o' hooks from every fisher who's ever tried for him. My grandda swore he had him once, right up tae the side o' the boat, an' then the line snapped an' Grandda went in after it." },
+      },
+      choices = {
+        { text = "Have you ever seen him yourself?", next = "dw_br_seen" },
+        { text = "What bait would you use for him?", next = "dw_br_bait" },
+        { text = "I'd catch him fair, with a rod and patience.", next = "dw_br_fair", fx = { align = { honor = 1 } } },
+        { text = "A bit of blasting powder would bring him up quick.", next = "dw_br_blast", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    dw_br_seen = {
+      lines = { { id = "dw_br_seen_l1", text = "Once, early in the mornin', when the mist was still on the water. Somethin' big rolled out by the islands an' went back down, an' the whole boat rocked. Warg says it was a log, but logs dinnae have whiskers." } },
+      choices = {
+        { text = "I believe you, Khara.", next = "BACK", reply = "Then ye're a better soul than my brother.", fx = { affinity = 1 } },
+        { text = "I'd like to ask something else.", next = "BACK" },
+      },
+    },
+    dw_br_bait = {
+      lines = { { id = "dw_br_bait_l1", text = "No' worms, for he's eaten a thousand o' them an' laughed at every one. I'd try a whole trout on a steel line, an' I'd tie myself tae the boat first." } },
+      choices = {
+        { text = "Sound advice. Especially the tying.", next = "BACK", reply = "Learned from Grandda, that one, an' the hard way.", fx = { affinity = 1 } },
+        { text = "Let's talk about other things.", next = "BACK" },
+      },
+    },
+    dw_br_fair = {
+      lines = { { id = "dw_br_fair_l1", text = "That's the proper way, an' the only way that counts at the inn. Catch him fair an' bring me the hook out o' his lip, an' I'll stand ye a drink every night for a month." } },
+      choices = {
+        { text = "I'll hold you to that.", next = "BACK", reply = "Ye'll no' need tae, for I'll be too busy braggin' about ye.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    dw_br_blast = {
+      lines = { { id = "dw_br_blast_l1", narr = "She laughs, then stops laughing rather quickly.", text = "Ye'd no' be the first tae think o' it, nor the first the Mountaineers hauled off the shore by the ear. Blast the loch an' ye'll kill every fish in it for a mile, an' then I'll have nothin' tae sell but worms." } },
+      choices = {
+        { text = "Fine. No blasting powder.", next = "BACK", reply = "Good, an' I'll be watchin' yer pockets all the same.", fx = { affinity = 1 } },
+        { text = "Another question.", next = "BACK" },
       },
     },
     kd_buy = {

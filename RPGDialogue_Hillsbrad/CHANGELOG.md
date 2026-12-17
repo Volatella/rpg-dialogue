@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.51.0 (2026-12-17): Tales by the Fire
+- New branches for quieter NPCs.
+
 ## 1.50.0 (2026-12-17): Hearth and Hinterland
 - New branches for Burnside, Whitesteed, Darla Harris and Theodore Mont Claire.
 

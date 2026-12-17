@@ -34,6 +34,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    mn_water = {
+      lines = {
+        { id = "mnt_default", narr = "He taps a sealed clay jar on the counter as though it were a treasure chest.", text = "From the moonwell, friend, and nowhere else, because every stream in this forest runs green with Jaedenar's filth. We draw a few barrels each dawn with the Sentinels' leave, and I seal it in clay and sell it by the jar. I've seen a Sentinel weep over a single cup of it after a week in the woods." },
+      },
+      choices = {
+        { text = "Does the moonwell ever run low?", next = "mn_wa_low" },
+        { text = "Why sell it by the jar?", next = "mn_wa_jar" },
+        { text = "Clean water should be given freely to anyone who asks.", next = "mn_wa_free", fx = { align = { light = 1 } } },
+        { text = "Charge what it's worth. Charity won't pay for the carts.", next = "mn_wa_sell", fx = { align = { light = -1 } } },
+        { text = "Let's turn to something else.", next = "BACK" },
+      },
+    },
+    mn_wa_low = {
+      lines = { { id = "mnwalow_default", text = "Not yet, Elune be thanked, but last summer the water dropped a hand's width and nobody could tell me why. I didn't sleep for a week. If that well fails, Talonbranch empties within a month, and Felwood forgets us for good." } },
+      choices = {
+        { text = "Then I'll drink sparingly while I'm here.", next = "BACK", reply = "Bless you for it. Most travellers wash their boots in it, and I have to bite my tongue.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mn_wa_jar = {
+      lines = { { id = "mnwajar_default", text = "Because when I filled waterskins, people took more than they needed and poured the rest out on the ground, and I couldn't stand to watch it. A jar makes them think. The coin pays the potter in Astranaar who makes the jars, so it all comes out even." } },
+      choices = {
+        { text = "Clever, and a little stern.", next = "BACK", reply = "Felwood makes everyone a little stern, friend. I used to be the soft one in my family." },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    mn_wa_free = {
+      lines = { { id = "mnwafree_default", text = "I give it free to the Sentinels and to anyone who comes in sick from the woods, and I've never charged a druid. But if I gave it to every passing traveller, the well would be low by autumn, and I'd have nothing left for the ones who truly need it." } },
+      choices = {
+        { text = "Then keep giving where it matters most.", next = "BACK", reply = "That's all I try to do. It's good to hear someone else say it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mn_wa_sell = {
+      lines = { { id = "mnwasell_default", text = "Spoken like a goblin, friend, though I'll admit the goblins wouldn't be wrong. Still, I'll not grow rich on the one clean thing left in Felwood, or my grandmother would come back from Elune's side to scold me." } },
+      choices = {
+        { text = "A fair price isn't getting rich.", next = "BACK", reply = "No, it isn't, and a fair price is what I charge. Not a copper over." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Malygen, and I keep the stores for Talonbranch Glade: bread, water, bags, flint and tinder, and a few recipes for anyone who can cook. It all comes up the road from Ashenvale or across from Darkshore, because nothing that grows in Felwood is fit to put in your mouth." },
@@ -45,6 +85,7 @@ P:NPC {
         { id = "h_again2", text = "Ask away. Customers are rare enough up here." },
       },
       choices = {
+        { text = "Where does Talonbranch get its clean water?", next = "mn_water" },
         { text = "It's good of you to keep the glade supplied.", next = "BACK", reply = "Someone must, and the Sentinels would starve if they had to cook for themselves.", fx = { align = { honor = 1 } } },
         { text = "I'd sooner forage than pay these prices.", next = "BACK", reply = "Forage in Felwood, then, and come back when the berries have made you sick.", fx = { align = { honor = -1 } } },
         { text = "What's Talonbranch Glade like?", next = "glade" },

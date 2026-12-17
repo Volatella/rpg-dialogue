@@ -747,6 +747,7 @@ P:NPC {
         { id = "h_again3", text = "Take your time. I'll finish this column while you think." },
       },
       choices = {
+        { text = "Have you ever made a mistake in your ledger?", next = "ln_err" },
         { text = "I'd like to see my vault.", next = "BUSINESS" },
         { text = "What do the kaldorei keep in vaults?", next = "keep" },
         { text = "Is anything in the vaults ever trouble?", next = "name" },
@@ -756,6 +757,46 @@ P:NPC {
         { text = "Do you deal with the banks of Ironforge?", next = "ironforge", when = { race = { "Dwarf", "Gnome" } } },
         { text = "What is the oldest thing in the vaults?", next = "w_oldest" },
         { text = "Thank you.", next = "END" },
+      },
+    },
+    ln_err = {
+      lines = {
+        { id = "ln_err_l1", narr = "He sets his quill down very carefully.", text = "Once, in my first season in these vaults. The column was off by a single copper, and I sat with it for three nights before I found the cause: a druid had paid me with an acorn he had painted brown. I keep the acorn still." },
+      },
+      choices = {
+        { text = "Why keep the acorn?", next = "ln_er_acorn" },
+        { text = "Did the druid ever pay the copper?", next = "ln_er_paid" },
+        { text = "Three nights well spent. A ledger must be exact.", next = "ln_er_exact", fx = { align = { order = 1 } } },
+        { text = "One copper isn't worth three nights' sleep.", next = "ln_er_sleep", fx = { align = { order = -1 } } },
+        { text = "There's another matter I'd ask about.", next = "BACK" },
+      },
+    },
+    ln_er_acorn = {
+      lines = { { id = "ln_er_acorn_l1", text = "To remind me that the error is never where you are looking, and that it is usually painted to look like something else. It sits in my drawer beside the inkwell, and I look at it every morning before I open the ledger." } },
+      choices = {
+        { text = "A wise reminder.", next = "BACK", reply = "A humbling one, which is better.", fx = { affinity = 1 } },
+        { text = "Let's speak of other things.", next = "BACK" },
+      },
+    },
+    ln_er_paid = {
+      lines = { { id = "ln_er_paid_l1", text = "He did, a year later, with a real copper and a very sincere apology. He had spent most of that year in bear form and had quite forgotten. I wrote that in the ledger as well, under remarks." } },
+      choices = {
+        { text = "Your ledgers must make good reading.", next = "BACK", reply = "They are not meant to, but some pages do.", fx = { affinity = 1 } },
+        { text = "Something else, Lairn.", next = "BACK" },
+      },
+    },
+    ln_er_exact = {
+      lines = { { id = "ln_er_exact_l1", text = "Thank you. People think a copper is nothing, but a vault is trusted only because nothing in it is ever wrong. If I let one copper go, I have told every depositor that their gold is only nearly safe." } },
+      choices = {
+        { text = "Nearly safe isn't safe at all.", next = "BACK", reply = "Exactly so. You would make a decent banker.", fx = { affinity = 1 } },
+        { text = "I have another question.", next = "BACK" },
+      },
+    },
+    ln_er_sleep = {
+      lines = { { id = "ln_er_sleep_l1", narr = "He considers this with every sign of patience.", text = "Idriana said the same, and she was very kind about it. Perhaps you are both right, and I value sleep less than I should. But I slept very well on the fourth night, and I would not trade that night for the other three." } },
+      choices = {
+        { text = "Then it was worth it, for you.", next = "BACK", reply = "For me, yes. I would not ask it of you.", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
       },
     },
     keep = {
@@ -888,6 +929,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, and string that one properly while you ask." },
       },
       choices = {
+        { text = "Where do you get the feathers for your arrows?", next = "ld_feather" },
         { text = "Show me your bows.", next = "BUSINESS" },
         { text = "Wood the forest gave up freely?", next = "wood" },
         { text = "Bow or gun, which is better?", next = "guns" },
@@ -897,6 +939,46 @@ P:NPC {
         { text = "I'll keep my gun, thanks.", next = "dwarf", when = { race = { "Dwarf", "Gnome" } } },
         { text = "What's the best bow you ever made?", next = "w_best" },
         { text = "Thank you.", next = "END" },
+      },
+    },
+    ld_feather = {
+      lines = {
+        { id = "ld_feather_l1", narr = "She fans out a handful of grey and white feathers.", text = "Owl feathers, from the great owls that nest in the high boughs of Teldrassil. I only take the ones the birds let fall, and I climb for them myself every morning, which is why my knees feel older than the rest of me." },
+      },
+      choices = {
+        { text = "Why owl feathers and not hawk?", next = "ld_fe_owl" },
+        { text = "Don't the owls mind you climbing about?", next = "ld_fe_mind" },
+        { text = "Only the fallen ones. That's the right way to do it.", next = "ld_fe_fallen", fx = { align = { light = 1 } } },
+        { text = "It'd be quicker to shoot a few owls and pluck them.", next = "ld_fe_shoot", fx = { align = { light = -1 } } },
+        { text = "I'd like to ask about something different.", next = "BACK" },
+      },
+    },
+    ld_fe_owl = {
+      lines = { { id = "ld_fe_owl_l1", text = "An owl's feather is made to be silent, so an arrow fletched with it barely whispers on the way to its mark. A hawk feather sings, and a nightsaber hears it singing long before it arrives." } },
+      choices = {
+        { text = "A silent arrow. I like that.", next = "BACK", reply = "So does every hunter in Darnassus, which is why I'm never short of customers.", fx = { affinity = 1 } },
+        { text = "Something else, Landria.", next = "BACK" },
+      },
+    },
+    ld_fe_mind = {
+      lines = { { id = "ld_fe_mind_l1", text = "One of them does, a great grey matron in the bough above the Cenarion Enclave. She has knocked me off my branch twice with a wing, and I've decided we have an understanding: I stay away from her nest, and she lets me live." } },
+      choices = {
+        { text = "That sounds like a fair bargain.", next = "BACK", reply = "It is, though she drives a harder one than any merchant.", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    ld_fe_fallen = {
+      lines = { { id = "ld_fe_fallen_l1", text = "I'm glad you see it. The forest gave us everything we have here, and I'd like to think a bow fletched with stolen feathers would shoot crooked out of pure shame. Perhaps it wouldn't, but I'd know, and I'd never sell it." } },
+      choices = {
+        { text = "Your bows shoot true for a reason.", next = "BACK", reply = "Several reasons, but that one's my favourite.", fx = { affinity = 1 } },
+        { text = "Another question, then.", next = "BACK" },
+      },
+    },
+    ld_fe_shoot = {
+      lines = { { id = "ld_fe_shoot_l1", narr = "Her cheerful face goes very still.", text = "Say that a little louder and a Sentinel will gladly show you how it feels to be fletched. The owls watch over Teldrassil as we do, and anyone who shoots one for its feathers will never buy a bow in this city again." } },
+      choices = {
+        { text = "It was only a thought. Forget it.", next = "BACK", reply = "I'll try. The owls may not.", fx = { affinity = 1 } },
+        { text = "Let's talk about something else.", next = "BACK" },
       },
     },
     wood = {

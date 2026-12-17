@@ -629,6 +629,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gr_rations = {
+      lines = {
+        { id = "gr_rations_l", narr = "He thumps the empty pot hanging from his belt.", text = "Whatever the wagons bring from Orgrimmar, and whatever we can catch on the rocks, which is mostly buzzard and sometimes coyote. Nothing grows in the Badlands except trouble. When the wagons are late, we share what is left, and some grunts like that rule less than others." },
+      },
+      choices = {
+        { text = "What does buzzard taste like?", next = "gr_ra_buzz" },
+        { text = "Who decides how the food is shared?", next = "gr_ra_share" },
+        { text = "Every grunt eats the same, from the Warlord down. That's honor.", next = "gr_ra_even", fx = { align = { honor = 1 } } },
+        { text = "The strongest fighters should eat first. Hungry grunts fight poorly.", next = "gr_ra_strong", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gr_ra_buzz = {
+      lines = { { id = "gr_ra_buzz_l", text = "Like an old boot that has been angry its whole life. You chew it until your jaw hurts, and then you swallow it anyway, because the ridge does not care if you are hungry. Amakkar says it is good with salt, but Amakkar is a liar." } },
+      choices = {
+        { text = "I'll bring you something better next time.", next = "BACK", reply = "Bring boar. For boar, I will stand in front of you for a whole day.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gr_ra_share = {
+      lines = { { id = "gr_ra_share_l", text = "The Warlord does, and he eats from the same pot as the rest of us, which is why nobody argues with him. Last winter the wagons were nine days late, and he gave his own share to the wounded. He was thinner than me by the end, and I am not thin." } },
+      choices = {
+        { text = "That's a leader worth following.", next = "BACK", reply = "He is. That is why I stand here." },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
+    gr_ra_even = {
+      lines = { { id = "gr_ra_even_l", text = "Yes. A grunt who eats while his brother starves is no brother, and I would not want him at my side when the Dark Irons come. Hunger is lighter when everyone carries a piece of it." } },
+      choices = {
+        { text = "Well said, Gargal.", next = "BACK", reply = "I say little, so I try to make it count.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gr_ra_strong = {
+      lines = { { id = "gr_ra_strong_l", text = "Then who eats last? The wounded, who cannot fight, or the shaman, who keeps them breathing? I knew grunts who thought like you in the old Horde, and they grew fat while the rest of us grew bitter. Eat with your brothers, or eat alone." } },
+      choices = {
+        { text = "Maybe I spoke too quickly.", next = "BACK", reply = "Maybe. Think on it the next time you are hungry." },
+        { text = "There's something else I'd like to ask.", next = "BACK" },
+      },
+    },
     dd_gg_kos = {
       lines = {
         { id = "dd_gg_kos1", text = "Not much one at a time, maybe. But they come at night with blasting powder and fire, and they don't stop when they bleed, and I've put four friends in the dirt behind this wall. Don't get easy with them." },
@@ -653,6 +693,7 @@ P:NPC {
         { id = "h_again2", text = "Speak. I'm listening, but my shield's facing the ridge." },
       },
       choices = {
+        { text = "What do grunts eat out here in the Badlands?", next = "gr_rations" },
         { text = "The Dark Irons weren't much, Gargal.", next = "dd_gg_kos", when = { questDone = TODO_QUEST("KILL ON SIGHT: Dark Iron Dwarves") } },
         { text = "Tell me about your shield.", next = "shield" },
         { text = "What do you fight for, Gargal?", next = "fight" },

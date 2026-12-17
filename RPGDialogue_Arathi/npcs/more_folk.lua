@@ -2935,6 +2935,7 @@ P:NPC {
       choices = {
         { text = "A good tailor should mend what's torn, not just sell new.", next = "BACK", reply = "Ya, mon, dat be true. A good stitch saves more den it costs, and dat be wisdom.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell them new cloth every time. Mending earns nothing.", next = "BACK", reply = "Ha! You be thinkin' like a goblin, mon, but Jun'ha got more pride dan dat.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "What pattern are you stitching inside that hem?", next = "jn_marks" },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "You mend the fort's banners yourself?", next = "banners" },
         { text = "Where does good cloth come from, out here?", next = "cloth" },
@@ -2945,6 +2946,46 @@ P:NPC {
         { text = "Where does Hammerfall's cloth come from?", next = "jh_whence" },
         { text = "Do you sew for yourself at all?", next = "w2_own" },
         { text = "Good day, Jun'ha.", next = "END" },
+      },
+    },
+    jn_marks = {
+      lines = {
+        { id = "jn_marks_l1", narr = "She turns the tabard so the inside of the hem faces you.", text = "Darkspear marks, the same ones my mother cut into her hunting spears on the Echo Isles. No one sees them under the armour, but whoever wears this tabard carries them all the same. Every tabard that leaves my table has one, whatever the warrior's race." },
+      },
+      choices = {
+        { text = "What does that mark mean?", next = "jn_ma_mean" },
+        { text = "Do the orcs know you do this?", next = "jn_ma_orcs" },
+        { text = "A Horde tabard should look the same on everyone. Those are the rules.", next = "jn_ma_same", fx = { align = { order = 1 } } },
+        { text = "Good. Every warrior should carry their own people's marks.", next = "jn_ma_own", fx = { align = { order = -1 } } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    jn_ma_mean = {
+      lines = { { id = "jn_ma_mean_l1", text = "This one is a wave breaking on a rock, and it means you are still standing after the sea has done its worst. We had need of that mark when Zalazane drove us off the islands, and a fort like this one has need of it still." } },
+      choices = {
+        { text = "A good mark for a fort under siege.", next = "BACK", reply = "Ya, mon, I thought so too, and that is why I chose it.", fx = { affinity = 1 } },
+        { text = "Tell me something else.", next = "BACK" },
+      },
+    },
+    jn_ma_orcs = {
+      lines = { { id = "jn_ma_orcs_l1", text = "Drum Fel asked me once, and I told him it was a charm against moths. He nodded very wisely and never asked again, because an orc will not argue with a troll about charms." } },
+      choices = {
+        { text = "And is it a charm against moths?", next = "BACK", reply = "It is now, since I said so.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    jn_ma_same = {
+      lines = { { id = "jn_ma_same_l1", text = "Then you will never see the difference, and you have nothing to fear from my needle. The tabard is Horde red outside and Horde all the way through, and the little wave inside does no harm to anyone." } },
+      choices = {
+        { text = "As long as the outside is right.", next = "BACK", reply = "It always is. I am a tailor, not a rebel.", fx = { affinity = 1 } },
+        { text = "I wanted to ask about something else.", next = "BACK" },
+      },
+    },
+    jn_ma_own = {
+      lines = { { id = "jn_ma_own_l1", text = "Now you talk like a troll, mon. The Horde is strong because it is many peoples standing together, not because it is one people wearing the same shirt. Bring me your tabard some time, and I will stitch you a wave." } },
+      choices = {
+        { text = "I might take you up on that.", next = "BACK", reply = "Bring it clean, and I will do it for nothing.", fx = { affinity = 1 } },
+        { text = "Another question, if I may.", next = "BACK" },
       },
     },
     jh_banner = {

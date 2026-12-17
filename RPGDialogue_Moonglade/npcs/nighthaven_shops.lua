@@ -47,6 +47,7 @@ P:NPC {
         { id = "h_again3", text = "Something more? Hold this seam flat while you think, would you." },
       },
       choices = {
+        { text = "Why is that cloak covered in little burn holes?", next = "kh_fest" },
         { text = "Why stock armor for the young?", next = "young" },
         { text = "What happens to armor when a druid shifts?", next = "shift" },
         { text = "What are these trials the young druids face?", next = "trials" },
@@ -56,6 +57,46 @@ P:NPC {
         { text = "Nothing on your shelves fits me now, does it?", next = "high", when = { minLevel = 50 } },
         { text = "Can you repair my gear?", next = "BUSINESS" },
         { text = "Farewell, Kharedon.", next = "END" },
+      },
+    },
+    kh_fest = {
+      lines = {
+        { id = "kh_fest_l1", narr = "He sighs and pulls a scorched cloak from under the counter.", text = "This is what the Lunar Festival does to my stock. Every winter Nighthaven fills with pilgrims come to honour the Elders, and every winter someone brings goblin fireworks. I spend the month after stitching patches over little burn holes." },
+      },
+      choices = {
+        { text = "Who brings the fireworks?", next = "kh_fe_who" },
+        { text = "What do the druids think of all the noise?", next = "kh_fe_druids" },
+        { text = "The festival should be quiet prayer, as it once was.", next = "kh_fe_quiet", fx = { align = { order = 1 } } },
+        { text = "Let them have their fireworks. Joy honours the Elders too.", next = "kh_fe_joy", fx = { align = { order = -1 } } },
+        { text = "There's something else I wanted to ask.", next = "BACK" },
+      },
+    },
+    kh_fe_who = {
+      lines = { { id = "kh_fe_who_l1", text = "Everyone swears it was someone else. I've had a dwarf blame a gnome, a gnome blame a goblin, and the goblin sell me a patching kit. I bought it, too, which tells you how tired I was." } },
+      choices = {
+        { text = "A goblin selling the cure to his own trouble.", next = "BACK", reply = "That's every goblin I've ever met, and I like them anyway.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    kh_fe_druids = {
+      lines = { { id = "kh_fe_druids_l1", text = "The older ones grumble about the noise, and then I find them on the bridge at midnight, watching the sky with their mouths open like children. Keeper Remulos says nothing at all, which I've decided means he enjoys it." } },
+      choices = {
+        { text = "Even a Keeper deserves a little wonder.", next = "BACK", reply = "I'd never say so to his face, but I agree.", fx = { affinity = 1 } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
+    kh_fe_quiet = {
+      lines = { { id = "kh_fe_quiet_l1", text = "There's something in that. When I was young the festival was only candles and silence, and the Elders' names spoken softly by the lake. I miss it some years, though not so much as I miss my unburned cloaks." } },
+      choices = {
+        { text = "Candles don't burn holes in cloth.", next = "BACK", reply = "You'd be surprised, but they're kinder about it.", fx = { affinity = 1 } },
+        { text = "I had another question.", next = "BACK" },
+      },
+    },
+    kh_fe_joy = {
+      lines = { { id = "kh_fe_joy_l1", text = "Perhaps you're right. Our people have mourned a great deal in ten thousand years, and the Elders may be glad to hear us laugh. Only stand upwind of the rockets, and bring me your cloak afterwards." } },
+      choices = {
+        { text = "I'll bring it singed but happy.", next = "BACK", reply = "That's how most of them come in.", fx = { affinity = 1 } },
+        { text = "Can we speak of other things?", next = "BACK" },
       },
     },
     young = {

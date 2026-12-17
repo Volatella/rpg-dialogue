@@ -33,6 +33,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hb_box = {
+      lines = {
+        { id = "hb_box_l", narr = "His eyes go to a small iron box wedged beneath a stone.", text = "One thing. A dagger from the old Horde, bound by a warlock I once called teacher, with something inside it that does not want to come out. I have held my rod over it a dozen times and put it back each time. Some nights I think the right answer is the sea, and some nights I think it is patience." },
+      },
+      choices = {
+        { text = "What is bound inside it?", next = "hb_bx_what" },
+        { text = "Why not give it to the shamans in Orgrimmar?", next = "hb_bx_shaman" },
+        { text = "Throw it into the sea. Some power should never be touched.", next = "hb_bx_sea", fx = { align = { light = 1 } } },
+        { text = "Unmake it and study what comes out. Knowledge has its price.", next = "hb_bx_study", fx = { align = { light = -1 } } },
+        { text = "I'd rather speak of something else.", next = "BACK" },
+      },
+    },
+    hb_bx_what = {
+      lines = { { id = "hb_bx_what_l", text = "A scrap of something that fed on fear, I think, a small demon's hunger caught in steel. When the wind drops on this ledge, I can hear it scratching at the iron. It has not grown louder in twenty years, and I mean to keep it that way." } },
+      choices = {
+        { text = "Then keep the box shut, Hgarth.", next = "BACK", reply = "It is shut. It was shut before you climbed, and it will be shut after you leave." },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hb_bx_shaman = {
+      lines = { { id = "hb_bx_shaman_l", text = "Because they would ask where I learned to recognise such a thing, and the answer is not one a shaman wishes to hear. The spirits might forgive me, but their keepers have longer memories. I would rather carry my own mistakes than hand them to someone else." } },
+      choices = {
+        { text = "That's a heavy thing to carry alone.", next = "BACK", reply = "It is light, in truth. Only the scratching is heavy.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hb_bx_sea = {
+      lines = { { id = "hb_bx_sea_l", text = "The sea, then. The sea keeps what it is given, mostly, though I have seen what the tides bring back to Ratchet. Perhaps you are right, and I have only been afraid of the waste, because an enchanter hates to throw anything away." } },
+      choices = {
+        { text = "Some things are worth wasting.", next = "BACK", reply = "Hm. That is the first wise thing a visitor has said up here this year.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hb_bx_study = {
+      lines = { { id = "hb_bx_study_l", text = "That is what my old teacher said, almost word for word, before he took the power he wanted and gave up the rest of himself for it. You are not wrong that it would teach me something. I am only certain I would not like what I learned." } },
+      choices = {
+        { text = "Then perhaps I'm the one who should be careful.", next = "BACK", reply = "Perhaps. Climb back down slowly, and think on it." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -45,6 +85,7 @@ P:NPC {
         { id = "h_again2", text = "Another question. You climbed for them, so ask." },
       },
       choices = {
+        { text = "Is there anything you have refused to unmake?", next = "hb_box" },
         { text = "Why teach up here, where no one can find you?", next = "ledge" },
         { text = "What is enchanting, truly?", next = "art" },
         { text = "Where did an orc learn this?", next = "learned" },

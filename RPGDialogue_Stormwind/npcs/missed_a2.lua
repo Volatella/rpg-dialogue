@@ -172,6 +172,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    jt_walls = {
+      lines = {
+        { id = "jt_walls_l", narr = "He leans in to whisper and nearly drops his fishing rod.", text = "Once, on Mister Corbin's turnip cart to Goldshire, and I saw a murloc in the lake, a real one, and it waved at me. Brandon and me are going to hide in the cart again next week and go all the way to the farms, maybe even to Westfall. Only don't tell my mum, because she thinks the farthest I go is the canal." },
+      },
+      choices = {
+        { text = "A murloc waved at you?", next = "jt_wa_murloc" },
+        { text = "What do you want to see out there?", next = "jt_wa_see" },
+        { text = "Ask your mum first, Justin. Sneaking off isn't right.", next = "jt_wa_ask", fx = { align = { order = 1 } } },
+        { text = "Every adventurer starts by slipping out somewhere. Go and see it.", next = "jt_wa_go", fx = { align = { order = -1 } } },
+        { text = "Tell me something else, Justin.", next = "BACK" },
+      },
+    },
+    jt_wa_murloc = {
+      lines = { { id = "jt_wa_murloc_l", text = "Well, it lifted its arm up, and it made a noise like mrglglgl, which is murloc for hello, my cousin says. Roman says it was probably throwing a fish at me. But it missed, so it was probably waving." } },
+      choices = {
+        { text = "Probably waving. Definitely.", next = "BACK", reply = "See? I told Roman, and he never listens!", fx = { affinity = 1 } },
+        { text = "I'd like to hear about something else.", next = "BACK" },
+      },
+    },
+    jt_wa_see = {
+      lines = { { id = "jt_wa_see_l", text = "The Westfall windmills, because my cousin says they're as tall as the Cathedral, and a gnoll, from very far away, and the sea. I've never seen the sea properly, only the harbour, and the harbour doesn't count because it's got ships in it." } },
+      choices = {
+        { text = "The open sea is worth the wait.", next = "BACK", reply = "That's what grown-ups always say about everything." },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    jt_wa_ask = {
+      lines = { { id = "jt_wa_ask_l", text = "She'll say no, though, she always says no. My cousin says the roads are full of Defias and kobolds and worse. I suppose I could ask him to take me on his day off, if he ever gets one." } },
+      choices = {
+        { text = "That's a good idea, Justin.", next = "BACK", reply = "It's a better idea than the turnip cart, I suppose. They were very lumpy turnips.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    jt_wa_go = {
+      lines = { { id = "jt_wa_go_l", text = "That's what I said! Brandon's scared of the wolves, but I'll carry a big stick, and I know how to whistle for a guard. Only, if we get caught, you mustn't tell anyone it was your idea, and I won't either." } },
+      choices = {
+        { text = "On second thought, maybe ask your cousin first.", next = "BACK", reply = "Hmm. Maybe. He does have a sword." },
+        { text = "Tell me something else instead.", next = "BACK" },
+      },
+    },
     d6_catch = {
       lines = { { id = "d6_catch_a", text = "Fish, mostly little ones, and a boot, and once Brandon caught a whole sword, except it was only the handle part. Roman says the fish taste like the canal, and my mum says not to eat them at all, so we throw them back and pretend we're giving them a second chance." } },
       choices = {
@@ -215,6 +255,7 @@ P:NPC {
         { id = "h_again2", text = "I know more, loads more. Ask me!" },
       },
       choices = {
+        { text = "Have you ever been outside the city walls?", next = "jt_walls" },
         { text = "Crocolisks, in the canal?", next = "crocs" },
         { text = "Tell me about Lothar and the orcs.", next = "lothar" },
         { text = "Your friend Brandon doesn't seem convinced.", next = "brandon" },

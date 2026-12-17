@@ -168,6 +168,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    hd_dye = {
+      lines = {
+        { id = "hdt_default", narr = "Harlown holds up a strip of hide so dark it seems to drink the light.", text = "With bark from the old black oaks near the lake, boiled for three days with iron filings and a little moonwell water. My mother made the colour first, and our name came after it. Darkweave leather doesn't shine, which is why a scout wearing it can't be seen among the trees." },
+      },
+      choices = {
+        { text = "Where do you find moonwell water out here?", next = "hd_well" },
+        { text = "Do the Sentinels know about your leather?", next = "hd_sent" },
+        { text = "A craft's secrets belong to the family that made them.", next = "hd_keep", fx = { align = { order = 1 } } },
+        { text = "Share it. A good recipe shouldn't die with one elf.", next = "hd_share", fx = { align = { order = -1 } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    hd_well = {
+      lines = { { id = "hdwell_default", text = "There is a small well, half-buried, on the north side of these hills, that the Sentinels have forgotten. I take a single flask each season and leave something in thanks. Bolyun keeps watch while I do, because he says I talk to the water, and I suppose I do." } },
+      choices = {
+        { text = "I won't tell anyone where it is.", next = "BACK", reply = "Good. Then I'll tell you which hides take the colour best.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    hd_sent = {
+      lines = { { id = "hdsent_default", text = "They do, and that is the trouble. They wanted it for their scouts, and when I refused, they found a tanner in Astranaar who promised them the same colour. It came out brown, and they blame me for that too." } },
+      choices = {
+        { text = "Brown is a poor colour for a forest at night.", next = "BACK", reply = "It is. Some good came of it, though: they stopped asking.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    hd_keep = {
+      lines = { { id = "hdkeep_default", text = "So my mother believed, and so do I. The recipe lives in my hands and nowhere else, not on paper and not in anyone's ear. When I am gone, perhaps it goes with me, and perhaps that is right." } },
+      choices = {
+        { text = "Some things are better kept close.", next = "BACK", reply = "Yes. You understand more than most who climb this hill.", fx = { affinity = 1 } },
+        { text = "Something else is on my mind.", next = "BACK" },
+      },
+    },
+    hd_share = {
+      lines = { { id = "hdshare_default", text = "You sound like Bolyun, who tells me the same at least once a moon. Perhaps one day I'll teach it to someone who wants to make something, and not someone who wants to make war. I haven't met them yet." } },
+      choices = {
+        { text = "I hope you meet them soon, Harlown.", next = "BACK", reply = "So do I. I'm not as patient as I used to be.", fx = { affinity = 1 } },
+        { text = "Let me change the subject.", next = "BACK" },
+      },
+    },
     xbolyun = {
       narr = "Harlown sets down his awl and looks toward the path.",
       lines = { { id = "xbolyun_default", text = "The one who keeps the path to this camp, and the one who decides who walks it. He's slow to trust and slower to forget, and I've never seen him wrong about anybody yet." } },
@@ -214,6 +254,7 @@ P:NPC {
         { id = "h_again2", text = "Speak your mind." },
       },
       choices = {
+        { text = "Your leather is darker than most. How do you dye it?", next = "hd_dye" },
         { text = "How did you and Bolyun meet?", next = "yhar_meet" },
         { text = "A night elf asks: why hide from the Sentinels?", next = "yhar_elf", when = { race = "NightElf" } },
         { text = "Who is Bolyun?", next = "xbolyun" },

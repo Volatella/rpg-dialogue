@@ -37,6 +37,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    kz_prisoner = {
+      lines = {
+        { id = "kz_prisoner_l", narr = "He snorts and taps his ledger against a wagon wheel.", text = "Once, while I was still riding. A young Sentinel fell from her nightsaber at the river ford, and we dragged her back to camp before her sisters could reach her. She ate our bread for a week and spat at me every morning, and then we traded her back for three of our own grunts." },
+      },
+      choices = {
+        { text = "How did you arrange a trade with the night elves?", next = "kz_pr_trade" },
+        { text = "Did she ever stop spitting?", next = "kz_pr_spit" },
+        { text = "A fair exchange of prisoners does both sides credit.", next = "kz_pr_fair", fx = { align = { honor = 1 } } },
+        { text = "You should have kept her and squeezed the elves for more.", next = "kz_pr_more", fx = { align = { honor = -1 } } },
+        { text = "Let's speak of something else, Kelm.", next = "BACK" },
+      },
+    },
+    kz_pr_trade = {
+      lines = { { id = "kz_pr_trade_l", text = "A white cloth on a spear and a great deal of shouting across the water. Their captain spoke a little Orcish and I speak no Darnassian at all, so we counted it out on our hands. Three grunts for one Sentinel was their offer, not mine, which tells you how much they value their own." } },
+      choices = {
+        { text = "Or how little they thought of ours.", next = "BACK", reply = "Aye, I thought of that too, later. I still took the deal." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    kz_pr_spit = {
+      lines = { { id = "kz_pr_spit_l", text = "On the last morning, she didn't. She looked at me and said something in her own tongue, and their captain told me at the ford that it meant you fed me. I don't know whether it was thanks or an insult, and I've decided it was thanks." } },
+      choices = {
+        { text = "I'd take it as thanks too.", next = "BACK", reply = "Good. Then we're both soft, and nobody needs to know.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    kz_pr_fair = {
+      lines = { { id = "kz_pr_fair_l", text = "It does, and Grom would have done the same. We fight them for the gulch, not to make them crawl. Three grunts came home and ate at my wagons that night, and that was worth more than any ransom." } },
+      choices = {
+        { text = "Three lives well bought.", next = "BACK", reply = "Well bought and well fed, which is my whole job." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    kz_pr_more = {
+      lines = { { id = "kz_pr_more_l", text = "And then they'd have taken one of ours to bargain back, and the gulch would be all hostages and no fighting. I've seen where that road goes, soldier, and it ends with nobody trading anything. Fight them hard, and give back what you take." } },
+      choices = {
+        { text = "Maybe you're right.", next = "BACK", reply = "I'm a quartermaster. I'm right about what things cost." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Kelm Hargunth, supply officer to the Warsong Outriders. Bring me the marks you earn in Warsong Gulch, and I'll send you back out with the supplies to earn more." },
@@ -50,6 +90,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up, the supply wagons don't load themselves." },
       },
       choices = {
+        { text = "Do the Outriders ever take Sentinels prisoner?", next = "kz_prisoner" },
         { text = "What's in these care packages?", next = "packages" },
         { text = "Why fight over Warsong Gulch?", next = "gulch" },
         { text = "Tell me about the Warsong clan.", next = "clan" },

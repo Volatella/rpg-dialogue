@@ -698,6 +698,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mc_defias = {
+      lines = {
+        { id = "mct_default", narr = "Her jaw tightens, and she flips the ledger to a page full of crossed-out lines.", text = "Three times this season, twice on the Westfall road and once at the bridge out of Elwynn. Three wagons of linen and copper gone, and the drivers left tied to a fence post with red bandanas stuffed in their mouths. The Brotherhood knows exactly what the war effort carries, which tells me somebody in this city is talking." },
+      },
+      choices = {
+        { text = "Who do you think is talking?", next = "mc_de_leak" },
+        { text = "Why would the Defias want linen?", next = "mc_de_linen" },
+        { text = "Hang the thieves. A war effort can't tolerate looters.", next = "mc_de_hang", fx = { align = { order = 1 } } },
+        { text = "Pay the stonemasons what they're owed, and the thefts stop.", next = "mc_de_masons", fx = { align = { order = -1 } } },
+        { text = "Let's talk about something else, Sergeant.", next = "BACK" },
+      },
+    },
+    mc_de_leak = {
+      lines = { { id = "mcdeleak_default", text = "Someone with access to the manifests, which is a short list of clerks and a long list of people who drink with them. I've started writing the wagon routes in a cipher my old drill sergeant taught me, and so far nobody's cracked it but me." } },
+      choices = {
+        { text = "Clever. Your drill sergeant taught you well.", next = "BACK", reply = "She taught me to trust nobody with a quill. It's served me better than my sword.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    mc_de_linen = {
+      lines = { { id = "mcdelinen_default", text = "For the same reason everyone wants it: bandages. The Defias up in the Westfall hills bleed like anyone else, and they've no medics but the ones they kidnap. I'd almost feel sorry for them, if it weren't my linen." } },
+      choices = {
+        { text = "So you almost feel sorry for them?", next = "BACK", reply = "Almost, soldier. Then I remember the quota, and the feeling passes." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    mc_de_hang = {
+      lines = { { id = "mcdehang_default", text = "The Westfall magistrates would agree with you, if there were any left who weren't too frightened to sit. I'd settle for catching them first, because a hanged thief doesn't give me back my linen." } },
+      choices = {
+        { text = "Catch them first, then hang them.", next = "BACK", reply = "In that order, aye. You'd make a decent provost, soldier." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mc_de_masons = {
+      lines = { { id = "mcdemasons_default", text = "Careful, soldier, that's a dangerous thing to say in the Trade District. But I'll not pretend you're wrong. The House of Nobles cheated those men after they rebuilt this city, and now we're all paying the bill, one wagon at a time." } },
+      choices = {
+        { text = "Someone should say it louder.", next = "BACK", reply = "Someone did. His name was VanCleef, and look where that got us all.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     d6_push = {
       lines = { { id = "d6_push_a", text = "South, soldier, past Tanaris and into Silithus, where the Cenarion Circle says something is stirring under the sand. I'm not told more than that, and I don't need to be, because an army that's fed and armed can march anywhere it's sent." } },
       choices = {
@@ -739,6 +779,7 @@ P:NPC {
         { id = "h_again2", text = "Ask what you need to, then get to work." },
       },
       choices = {
+        { text = "Do the Defias trouble the war effort's wagons?", next = "mc_defias" },
         { text = "What does the war effort need?", next = "need" },
         { text = "Maclure? Any kin to the Elwynn Maclures?", next = "kin" },
         { text = "Why should I give up my goods?", next = "why" },

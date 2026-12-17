@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.41.0 (2026-12-17): Tales by the Fire
+- New branches for quieter NPCs.
+
 ## 1.40.0 (2026-12-17): Hearth and Hinterland
 - New branches for Bandarion Keep's prisoners and guard.
 

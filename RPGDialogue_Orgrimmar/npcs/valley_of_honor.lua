@@ -246,6 +246,7 @@ P:NPC {
         { id = "h_again2", text = "Speak up, and don't mind the growling; it's the black one in the end pen, and he growls at me too." },
       },
       choices = {
+        { text = "What happens to a wolf too old to ride?", next = "ki_old" },
         { text = "Why do orcs ride wolves?", next = "wolves" },
         { text = "What does it take to learn riding?", next = "learn" },
         { text = "I'd like a wolf of my own someday.", next = "buy" },
@@ -255,6 +256,46 @@ P:NPC {
         { text = "What's the hardest part of riding a wolf?", next = "kd_hard" },
         { text = "Do you have a wolf of your own?", next = "w2mywolf" },
         { text = "Farewell, Kildar.", next = "END" },
+      },
+    },
+    ki_old = {
+      lines = {
+        { id = "ki_old_l1", narr = "He glances toward a grey-muzzled wolf asleep in the sun.", text = "That's Ashka, and she carried riders from this yard to the Crossroads for eleven years. Her hips have stiffened and her runs are over, but she still eats her share and sleeps in the best spot in the yard, and nobody argues with her about it." },
+      },
+      choices = {
+        { text = "Does she miss running?", next = "ki_ol_miss" },
+        { text = "Who pays for her keep now?", next = "ki_ol_keep" },
+        { text = "She earned her rest. You owe her that much.", next = "ki_ol_rest", fx = { align = { honor = 1 } } },
+        { text = "A wolf that can't run is meat the yard can't spare.", next = "ki_ol_cull", fx = { align = { honor = -1 } } },
+        { text = "Tell me about something else.", next = "BACK" },
+      },
+    },
+    ki_ol_miss = {
+      lines = { { id = "ki_ol_miss_l1", text = "Every time the young ones go out the gate, she lifts her head and watches until the dust settles. Then she lies down again and sighs like an old grunt hearing about a war he missed." } },
+      choices = {
+        { text = "Take her out for a slow walk.", next = "BACK", reply = "I do, every evening, and she pretends she's leading.", fx = { affinity = 1 } },
+        { text = "Something else, Kildar.", next = "BACK" },
+      },
+    },
+    ki_ol_keep = {
+      lines = { { id = "ki_ol_keep_l1", text = "I do, out of my own purse, and the warlords pretend not to know. A few of the riders she carried bring her bones when they pass through, which tells you more about them than their medals ever could." } },
+      choices = {
+        { text = "That's good of them.", next = "BACK", reply = "It's what a rider owes. Remember it when you have a wolf of your own.", fx = { affinity = 1 } },
+        { text = "Let's talk of other things.", next = "BACK" },
+      },
+    },
+    ki_ol_rest = {
+      lines = { { id = "ki_ol_rest_l1", text = "That's the first thing you've said that tells me you'd make a rider. A wolf gives you its legs and its loyalty, and when it has nothing left to give, you give back." } },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", reply = "Do. The wolves will know if you don't.", fx = { affinity = 1 } },
+        { text = "Another question.", next = "BACK" },
+      },
+    },
+    ki_ol_cull = {
+      lines = { { id = "ki_ol_cull_l1", narr = "His hand drops to the old wolf's ruff, and his voice goes very quiet.", text = "Say that in my yard again and you'll be learning to ride from someone else. I know there are orcs who think like you, and I know the wolves they ride never quite trust them, so mind that if you ever want one to carry you." } },
+      choices = {
+        { text = "Fair enough. I spoke too quickly.", next = "BACK", reply = "Most do, the first time.", fx = { affinity = 1 } },
+        { text = "I'd like to ask something else.", next = "BACK" },
       },
     },
     wolves = {

@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.50.0 (2026-12-17): Tales by the Fire
+- New branches for quieter NPCs.
+
 ## 1.49.0 (2026-12-17): Voices Under the Ruins
 - New branches for Orgrimmar's trainers and vendors.
 
