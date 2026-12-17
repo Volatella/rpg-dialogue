@@ -97,6 +97,46 @@ P:NPC {
         { text = "I have another question for you.", next = "BACK" },
       },
     },
+    tb_brawl = {
+      lines = {
+        { id = "tb_brawl_l", narr = "He leans on the bar an' grins like a man who's been waitin' all night tae be asked.", text = "Och, that'd be the night a party o' Ironforge mountaineers told the riders that gryphons were just big chickens wi' bad manners. Somebody threw a mug, somebody else threw a stool, an' by the end the Thane himself was standin' on a table shoutin' for order wi' a ham in his hand. I've still got the dent in the bar tae prove it." },
+      },
+      choices = {
+        { text = "Why was the Thane holding a ham?", next = "tb_br_ham" },
+        { text = "So who won the fight in the end?", next = "tb_br_won" },
+        { text = "A brawl between cousins shames the whole keep.", next = "tb_br_shame", fx = { align = { order = 1 } } },
+        { text = "A good brawl clears the air between cousins.", next = "tb_br_air", fx = { align = { order = -1 } } },
+        { text = "Let's leave the brawlin' be for now.", next = "BACK" },
+      },
+    },
+    tb_br_ham = {
+      lines = { { id = "tb_br_ham_l", text = "He'd been eatin' it when the fightin' started, an' he wasnae about tae put down a perfectly good ham for a few Ironforge lads. He swung it once, mind, an' a mountaineer went down like a sack o' grain. We call it the Thane's Ham now, an' what's left o' it hangs over the fire." } },
+      choices = {
+        { text = "I'll raise a mug to the Thane's Ham.", next = "BACK", reply = "Ye an' every rider in the keep, friend. It's a fine tradition.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    tb_br_won = {
+      lines = { { id = "tb_br_won_l", text = "Nobody, which is how ye know it was a proper brawl. The riders said they'd won, the mountaineers said they'd won, an' I said they'd all pay for the stools, which was the only victory that mattered tae me. They left the next mornin' the best o' friends, wi' black eyes tae match." } },
+      choices = {
+        { text = "And did they pay for the stools?", next = "BACK", reply = "Every copper, an' a round besides. Nae dwarf leaves a debt at Truk's bar.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    tb_br_shame = {
+      lines = { { id = "tb_br_shame_l", text = "Aye, ye sound like Thulfram, an' I'll admit he was sweepin' up broken crockery for a week. A keep's meant tae stand together, an' cousins swingin' stools at each other isnae what our fathers bled for in the Second War. I'll no' let it go that far again, if I can help it." } },
+      choices = {
+        { text = "Water the ale when tempers start to rise.", next = "BACK", reply = "Water the ale? Never! I'll water the riders instead, wi' a bucket.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    tb_br_air = {
+      lines = { { id = "tb_br_air_l", text = "That's the Wildhammer way, friend! Ye knock each other about, ye share a drink after, an' nobody holds a grudge past breakfast. Ironforge folk will sulk a year over one harsh word, but we settle it wi' fists an' forget it wi' ale." } },
+      choices = {
+        { text = "Fists, then ale. Sounds healthy enough.", next = "BACK", reply = "Healthiest folk in the Hinterlands, an' the loudest besides.", fx = { affinity = 1 } },
+        { text = "Something else, Truk.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -112,6 +152,7 @@ P:NPC {
         { id = "h_again3", text = "Ask away, an' lean on the bar while ye do, it likes the company." },
       },
       choices = {
+        { text = "What's the worst brawl this bar has ever seen?", next = "tb_brawl" },
         { text = "Pour me something.", next = "BUSINESS" },
         { text = "What's the gossip in the keep?", next = "gossip" },
         { text = "Who drinks the most here?", next = "drinkers" },
@@ -268,6 +309,46 @@ P:NPC {
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
+    dw_troll = {
+      lines = {
+        { id = "dw_troll_l", narr = "He turns a scrap o' dark hide over in his fingers, frownin' at it.", text = "Aye, the Witherbark do, an' I hate tae say it, but they're no' bad at it. A rider brought me a troll's bracer off a raid last spring, an' the stitchin' was tighter than half the apprentices in Ironforge could manage. They cure their hides wi' smoke an' somethin' foul from the swamps, an' it lasts forever." },
+      },
+      choices = {
+        { text = "What did you do with the bracer?", next = "dw_tr_bracer" },
+        { text = "Could you learn their curing method?", next = "dw_tr_learn" },
+        { text = "A good crafter respects skill, even an enemy's.", next = "dw_tr_respect", fx = { align = { honor = 1 } } },
+        { text = "Nothing a troll makes deserves a dwarf's praise.", next = "dw_tr_scorn", fx = { align = { honor = -1 } } },
+        { text = "Let's talk about something other than trolls.", next = "BACK" },
+      },
+    },
+    dw_tr_bracer = {
+      lines = { { id = "dw_tr_bracer_l", text = "Took it apart, seam by seam, tae see how they'd done it. Then I put it back together, better, an' gave it tae the rider who'd found it. He wears it on patrol, an' he says it makes the trolls fair furious when they spot it." } },
+      choices = {
+        { text = "That's a fine revenge on the Witherbark.", next = "BACK", reply = "Best revenge there is, a better stitch than theirs.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    dw_tr_learn = {
+      lines = { { id = "dw_tr_learn_l", text = "I've tried, an' my workshop smelled like a dead owlbeast for a fortnight, so Nioma made me stop. Whatever they use, it doesnae grow anywhere near the Peak. If ye ever find a troll's tannin' pit out in the hills, bring me a jar o' the muck, an' I'll pay ye well an' work outdoors." } },
+      choices = {
+        { text = "I'll keep an eye out for that muck.", next = "BACK", reply = "Good, an' hold yer nose when ye find it. I'm warnin' ye now.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    dw_tr_respect = {
+      lines = { { id = "dw_tr_respect_l", text = "Aye, that's how I see it too, though there's riders in this keep would spit tae hear it. I'll fight the Witherbark as quick as any Wildhammer, but a fine seam's a fine seam, whoever pulled the thread. A crafter who cannae admit that will never get any better." } },
+      choices = {
+        { text = "That's the mark of a real master.", next = "BACK", reply = "Flattery'll get ye a discount, mind. A small one.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    dw_tr_scorn = {
+      lines = { { id = "dw_tr_scorn_l", text = "Ha! Ye'd fit right in wi' the riders, for they say the same over every mug. I'll no' argue wi' ye where they can hear, mind, for they've earned their hatred o' the trolls. But between us, a seam doesnae know who stitched it." } },
+      choices = {
+        { text = "Maybe so, but I'll keep my opinion.", next = "BACK", reply = "Keep it, then, an' keep bringin' me hides.", fx = { affinity = 1 } },
+        { text = "Something else, Drakk.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -279,6 +360,7 @@ P:NPC {
         { id = "h_again3", text = "Go on. I've a seam tae finish, but my ears are free." },
       },
       choices = {
+        { text = "Do the trolls in these hills work leather too?", next = "dw_troll" },
         { text = "Train me.", next = "BUSINESS", when = { profession = "Leatherworking" } },
         { text = "What creatures are you talking about?", next = "beasts" },
         { text = "Why do you want tall tales?", next = "tales" },
@@ -436,6 +518,46 @@ P:NPC {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
+    nd_credit = {
+      lines = {
+        { id = "nd_credit_l", narr = "She stops countin' an' gives ye a long, flat look.", text = "Credit? Aye, tae riders, an' only because they cannae carry coin on patrol without droppin' it off a cliff. I keep a ledger o' who owes what, an' most pay the day they land. One didnae, last winter, an' it wasnae for want o' honesty; his gryphon came home without him." },
+      },
+      choices = {
+        { text = "What did you do about his debt?", next = "nd_cr_debt" },
+        { text = "Who owes you the most right now?", next = "nd_cr_most" },
+        { text = "A debt is a debt. His family should settle it.", next = "nd_cr_settle", fx = { align = { order = 1 } } },
+        { text = "Forgive it. He's paid enough already.", next = "nd_cr_forgive", fx = { align = { order = -1 } } },
+        { text = "Let's talk about somethin' cheerier.", next = "BACK" },
+      },
+    },
+    nd_cr_debt = {
+      lines = { { id = "nd_cr_debt_l", text = "I crossed it out, an' I gave the page tae his sister so she'd know he never cheated anyone. She keeps it in a chest wi' his rider's badge. It was only salt an' thread, but it was his last order, an' I couldnae bring myself tae burn it." } },
+      choices = {
+        { text = "That was a kind thing to do, Nioma.", next = "BACK", reply = "Dinnae spread it about. I've a reputation tae keep.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    nd_cr_most = {
+      lines = { { id = "nd_cr_most_l", text = "Drakk, by a long way, though he'd swear blind it's the other way round. He trades me finished goods against raw stock, an' we've been arguin' over the sums for eleven years. I suspect we'll both be buried before the ledger balances, an' I'm fine wi' that." } },
+      choices = {
+        { text = "Sounds like neither of you wants it settled.", next = "BACK", reply = "Settled? Then what would we talk about?", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    nd_cr_settle = {
+      lines = { { id = "nd_cr_settle_l", text = "That's how my mother ran this stall, an' I'd have said the same once, for a ledger that forgives is a ledger that empties. But his sister's got two bairns an' nae rider's wage comin' in. I'll keep my sums tight wi' the livin' an' let the dead rest." } },
+      choices = {
+        { text = "Fair enough. The living can pay their way.", next = "BACK", reply = "They can, an' they will, or they'll hear from me.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    nd_cr_forgive = {
+      lines = { { id = "nd_cr_forgive_l", text = "Aye, he did, an' that's what I decided in the end. A rider gives the Peak everythin' he has, an' I'll no' be the one tae ask for more after. Mind, I'll still chase the livin' ones up an' down the keep for every copper." } },
+      choices = {
+        { text = "That seems a fair balance to me.", next = "BACK", reply = "It's the only kind o' balance I keep.", fx = { affinity = 1 } },
+        { text = "Something else, Nioma.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -447,6 +569,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, then, but dinnae lean on the salt barrels." },
       },
       choices = {
+        { text = "Do you ever sell on credit to the riders?", next = "nd_credit" },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "You and Drakk work together?", next = "drakk" },
         { text = "Where does your stock come from?", next = "stock" },
@@ -602,6 +725,46 @@ P:NPC {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
+    kl_left = {
+      lines = {
+        { id = "kl_left_l", narr = "He scratches a sleepin' cat behind the ears before he answers.", text = "They stay wi' me, for a while. A hunter rides out tae Jintha'Alor or the Overlook Cliffs, leaves his beast in my stall, an' sometimes he doesnae come home. The beast waits by the gate every mornin' for weeks, an' that's the hardest part o' this job, harder than any bite." },
+      },
+      choices = {
+        { text = "How many are waiting now?", next = "kl_le_now" },
+        { text = "Do they ever stop waiting?", next = "kl_le_stop" },
+        { text = "Keep them fed and safe for as long as it takes.", next = "kl_le_keep", fx = { align = { light = 1 } } },
+        { text = "Set them loose in the hills. They're wild beasts.", next = "kl_le_free", fx = { align = { light = -1 } } },
+        { text = "Let's talk about something happier.", next = "BACK" },
+      },
+    },
+    kl_le_now = {
+      lines = { { id = "kl_le_now_l", text = "Two. A grey wolf from down Ironforge way, an' an old bear who's too slow tae hunt for himself any more. The wolf's master went after the trolls a month ago, an' I've stopped askin' the riders if they've seen him, because I can read it in their faces." } },
+      choices = {
+        { text = "I'll keep an eye out for him in the hills.", next = "BACK", reply = "Do that, an' if ye find him, tell him his wolf's waitin'.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    kl_le_stop = {
+      lines = { { id = "kl_le_stop_l", text = "Some do. They take tae a new keeper, a young hunter who comes through an' just fits, an' then I let them go wi' a full belly an' a good word. Others never stop, an' they grow old in my stalls, an' I'm glad tae have them." } },
+      choices = {
+        { text = "They're lucky to have you, Killium.", next = "BACK", reply = "It's the other way about, friend, but thank ye.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    kl_le_keep = {
+      lines = { { id = "kl_le_keep_l", text = "Aye, that's what I do, an' the Thane pays for the feed without askin' many questions. A beast gave its trust tae one o' us, an' I'll no' be the one tae break it. They'll have a stall here for as long as they want one." } },
+      choices = {
+        { text = "Then the keep owes you thanks.", next = "BACK", reply = "Thanks doesnae feed a bear, but I'll take it.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    kl_le_free = {
+      lines = { { id = "kl_le_free_l", text = "I've tried, an' they come back tae the gate by nightfall. A beast that's lived wi' folk forgets how tae be wild, or decides it doesnae want tae be. The hills are full o' trolls an' owlbeasts besides, an' I'll no' send an old bear out tae be somebody's supper." } },
+      choices = {
+        { text = "I see your point. The stall it is.", next = "BACK", reply = "The stall it is, an' a bucket o' fish besides.", fx = { affinity = 1 } },
+        { text = "Something else, Killium.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -613,6 +776,7 @@ P:NPC {
         { id = "h_again3", text = "Go on. The feed can wait a moment, if no' two." },
       },
       choices = {
+        { text = "What happens to beasts whose owners never come back?", next = "kl_left" },
         { text = "I need the stables.", next = "BUSINESS" },
         { text = "How do beasts cope with the gryphons?", next = "gryphons" },
         { text = "What's the strangest animal you've stabled?", next = "strange" },

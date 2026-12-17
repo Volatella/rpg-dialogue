@@ -209,6 +209,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    fz_funeral = {
+      lines = {
+        { id = "fzf_default", narr = "He folds his hands, and a knuckle clicks loudly.", text = "We do, child, though there's rarely a body left that the Scourge or the apothecaries haven't claimed first. More often than not I say the old words over an empty bier, and I've learned to say them to whoever turns up, which is sometimes only the rat." },
+      },
+      choices = {
+        { text = "What happens to the bodies the apothecaries claim?", next = "fz_fu_apoth" },
+        { text = "Which of the old words do you still say?", next = "fz_fu_words" },
+        { text = "The Light should still see our dead off properly.", next = "fz_fu_light", fx = { align = { light = 1 } } },
+        { text = "Rites are for the living, Father. The dead don't care.", next = "fz_fu_dark", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    fz_fu_apoth = {
+      lines = {
+        { id = "fzfa_default", text = "I try not to ask, and they try not to tell me, and between us we keep a very civil silence. I bless the cart as it goes past, which annoys them enormously, so I suppose it does some good." },
+      },
+      choices = {
+        { text = "Bless it twice, then.", next = "BACK", reply = "Three times on a holy day, child, if they've been rude to me.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fz_fu_words = {
+      lines = {
+        { id = "fzfw_default", text = "Most of them, though I've changed 'rest' to 'peace', since rest seems a cruel thing to promise anyone down here. And I leave out the line about returning to the earth, because they always laugh at that part." },
+      },
+      choices = {
+        { text = "That's a fair edit, Father.", next = "BACK", reply = "The Light has never complained about my editing. Lankester has, at length." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    fz_fu_light = {
+      lines = {
+        { id = "fzfl_default", text = "So I tell myself, and so I do it, even when the bier is empty and my voice is the only thing in the chapel. If the Light is listening, it hears the names, and if it isn't, well, I've had worse audiences." },
+      },
+      choices = {
+        { text = "It's listening, Father.", next = "BACK", reply = "Then I hope it's taking notes, because some of those names are hard to spell.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fz_fu_dark = {
+      lines = {
+        { id = "fzfd_default", text = "Perhaps they don't, child, but I do, and I'm one of the dead, so you're wrong at least once. Somebody has to say that they were here, and I've a voice that carries." },
+      },
+      choices = {
+        { text = "Fair enough, Father.", next = "BACK", reply = "It usually is, with me. Fairness is my only vice, besides the cursing." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     w3_heal = {
       lines = {
         { id = "w3_heal_1", text = "Carefully, child, and with thread as well as prayer. The Light still answers me, but it stings the dead the way salt stings a cut, so I use a little of it and a great deal of needlework, and I hum hymns so the patient won't hear me cursing." },
@@ -239,6 +287,7 @@ P:NPC {
       choices = {
         { text = "The Light still answers us, and we ought to keep faith with it.", next = "BACK", reply = "It answers, slowly and with complaint, much like me. I keep the faith.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "The Light abandoned Lordaeron. Shadow serves the dead far better.", next = "BACK", reply = "Perhaps. But I've had two lives without the shadow, and I'm not starting now.", fx = { align = { light = -1 } } }, -- dp_stance
+        { text = "Do the Forsaken still hold funerals, Father?", next = "fz_funeral" },
         { text = "Do you still believe, Father?", next = "believe" },
         { text = "Do you keep anything from your old church, Father?", next = "collar" },
         { text = "What's in that little box by the altar?", next = "box" },
@@ -344,6 +393,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    lk_scarlet = {
+      lines = {
+        { id = "lks_default", narr = "His jaw tightens.", text = "They are what I would have become, had the plague not found me first, and that is the hardest thing I know. They kneel at the altars I knelt at and speak the prayers I spoke, and they burn my parishioners in the name of the Light I still serve." },
+      },
+      choices = {
+        { text = "Does the Light still answer them?", next = "lk_sc_answer" },
+        { text = "Did you know any of them in life?", next = "lk_sc_knew" },
+        { text = "Some of them might still be reached, Father.", next = "lk_sc_reach", fx = { align = { light = 1 } } },
+        { text = "Burn them as they burn us. They chose their side.", next = "lk_sc_burn", fx = { align = { light = -1 } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    lk_sc_answer = {
+      lines = {
+        { id = "lksa_default", text = "It does, and that troubled me for a long time, until I understood that the Light was never a prize for the righteous. It answers those who ask, and it leaves the judging to us, which is the cruellest gift it gives." },
+      },
+      choices = {
+        { text = "That's a hard faith, Father.", next = "BACK", reply = "There is no other kind worth keeping.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    lk_sc_knew = {
+      lines = {
+        { id = "lksk_default", text = "One of them. We were novices together in the capital, and he sang the evening office better than any of us. I'm told he serves at the monastery now, and I pray each night that we never meet across a doorway." },
+      },
+      choices = {
+        { text = "I hope you never do.", next = "BACK", reply = "As do I, though I suspect the Light is fond of a hard lesson." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    lk_sc_reach = {
+      lines = {
+        { id = "lksr_default", text = "I believed that once, and I sent a letter to the monastery to say so, with my name and my seal. They returned the seal and nothing else, but I still believe a few of them lie awake wondering." },
+      },
+      choices = {
+        { text = "Keep believing, Father.", next = "BACK", reply = "I intend to. It is a discipline like any other.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    lk_sc_burn = {
+      lines = {
+        { id = "lksb_default", text = "You speak as a soldier, and the Dark Lady has need of soldiers. But a priest who learns to answer fire with fire soon forgets which side lit the first one, and I will not forget." },
+      },
+      choices = {
+        { text = "As you say, Father.", next = "BACK", reply = "Not as I say, child. As the Light asks." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     w3_abernathy = {
       lines = {
         { id = "w3_abernathy_1", text = "He sends them by that poor enslaved woman, which is the whole of the insult, and I return each one unopened with a blessing pinned to it. He laughs, and I've no doubt he means me to see him laughing, but the blessing is not for him." },
@@ -376,6 +473,7 @@ P:NPC {
       choices = {
         { text = "The Light asks for discipline, and I'll give it gladly.", next = "BACK", reply = "Good. Kneel straighter tomorrow and I'll believe you a little more.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "The Light's discipline is for the living. Shadow asks nothing.", next = "BACK", reply = "Shadow asks everything, eventually. It simply doesn't tell you first.", fx = { align = { light = -1 } } }, -- dp_stance
+        { text = "What do you make of the Scarlet Crusade's priests?", next = "lk_scarlet" },
         { text = "The plague must have been a hard test.", next = "tested" },
         { text = "What do you think of the Dark Lady?", next = "lady" },
         { text = "Is there a sermon you've never finished, Father Lankester?", next = "sermon" },
@@ -488,6 +586,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ac_guard = {
+      lines = {
+        { id = "acd_default", text = "Half of them were watchmen with me once, and the other half are farm lads from Tirisfal who'd never held a halberd before they died. They hold Brill and the Sepulcher with whatever they've got, and what they've got is mostly stubbornness and old boots." },
+      },
+      choices = {
+        { text = "Do any of your old watchmates still serve?", next = "ac_gu_mates" },
+        { text = "Are farm lads really fit for it?", next = "ac_gu_farm" },
+        { text = "The Deathguard hold the line. Every recruit should serve a season.", next = "ac_gu_serve", fx = { align = { order = 1 } } },
+        { text = "Standing guard in Brill is a waste of a good fighter.", next = "ac_gu_waste", fx = { align = { order = -1 } } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ac_gu_mates = {
+      lines = {
+        { id = "acdm_default", text = "Three that I know of. Holt's a sergeant in Brill now and still salutes me, which I've told him to stop, and Edda guards the road to the Sepulcher and writes me a letter every month to say that nothing has happened." },
+      },
+      choices = {
+        { text = "Nothing happening sounds like good news.", next = "BACK", reply = "It's the best news a gatekeeper ever gets.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ac_gu_farm = {
+      lines = {
+        { id = "acdf_default", text = "Fitter than you'd think. A man who's spent his life walking behind a plough knows how to keep his feet when the ground is bad, and that's half of standing in a line. I'd take ten of them over one knight who's never been hungry." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", reply = "Do, and mind your feet while you're at it." },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ac_gu_serve = {
+      lines = {
+        { id = "acds_default", text = "That's the watch talking, and I like to hear it. A season on the walls at Brill teaches you more about holding than a year in this hall, and you'll learn what the dark sounds like when something's in it." },
+      },
+      choices = {
+        { text = "Then I'll stand a watch.", next = "BACK", reply = "Good. Tell Holt I sent you, and ignore the saluting.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    ac_gu_waste = {
+      lines = {
+        { id = "acdw_default", text = "A waste? Somebody stands on that wall every night so the rest of you can rest easy. Go and do your glorious fighting, then, but don't you sneer at the ones who keep the gate shut behind you." },
+      },
+      choices = {
+        { text = "Fair enough, Angela.", next = "BACK", reply = "It's fair, and it's true, and those don't always come together." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Angela Curthas. I teach warriors in the War Quarter, and before that I held the palace gate for the city watch, which is to say I've been fighting in this same city for longer than most of you have been dead." },
@@ -505,6 +651,7 @@ P:NPC {
       choices = {
         { text = "A warrior keeps the shield up for the one beside them.", next = "BACK", reply = "Exactly. The shield isn't for you. It's for whoever stands next to you.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Look after your own hide first. The line can manage.", next = "BACK", reply = "Then you'll be standing alone in the line, and not for long.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "What do you think of the Deathguard, Angela?", next = "ac_guard" },
         { text = "So you held a gate here, in life.", next = "gate" },
         { text = "What makes a good warrior?", next = "good" },
         { text = "Why do you look at shields before faces?", next = "shield" },
@@ -635,6 +782,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    cw_camps = {
+      lines = {
+        { id = "cwc_default", narr = "He is quiet for a long moment.", text = "For two years after the war, at a camp in the hills below Durnholde. We were told they were beasts, and for a while they fought like beasts, and then the fight went out of them and they sat in the mud and stared. That was worse." },
+      },
+      choices = {
+        { text = "What was it like, guarding them?", next = "cw_ca_duty" },
+        { text = "Did you hear of the orc who escaped Durnholde?", next = "cw_ca_thrall" },
+        { text = "The camps kept the peace. Someone had to hold them.", next = "cw_ca_order", fx = { align = { order = 1 } } },
+        { text = "Penning a whole people in the mud was never going to last.", next = "cw_ca_chaos", fx = { align = { order = -1 } } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    cw_ca_duty = {
+      lines = {
+        { id = "cwcd_default", text = "Cold, and dull, and quiet in a way that got into your bones. I learned a few words of their tongue from an old one who carved little wooden wolves, and I've one of them still, on the shelf behind me." },
+      },
+      choices = {
+        { text = "You kept it, through everything?", next = "BACK", reply = "Through the plague and the grave. Wood lasts better than men do.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    cw_ca_thrall = {
+      lines = {
+        { id = "cwct_default", text = "The whole of Lordaeron heard of him, the one Blackmoore kept as a pet and lost. He came back for the rest of them, camp by camp, and I was glad I'd been sent home the spring before. Now he's the Warchief, and I'm told he never forgets a face." },
+      },
+      choices = {
+        { text = "Let's hope he's forgotten yours.", next = "BACK", reply = "I was one of hundreds in a grey helm. I'm counting on it." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    cw_ca_order = {
+      lines = {
+        { id = "cwco_default", text = "They did, for a while, and I won't pretend we had a better answer in those years. But a wall around a people is only a wall until the people decide otherwise, and they decided." },
+      },
+      choices = {
+        { text = "Walls don't hold forever.", next = "BACK", reply = "Nothing does. That's why you keep training." },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    cw_ca_chaos = {
+      lines = {
+        { id = "cwcc_default", text = "No, it wasn't, and a few of us knew it even then, though we said it quietly. The orcs I stand beside now are the sons and daughters of the ones I kept in the mud, and I try to earn the shoulder they give me." },
+      },
+      choices = {
+        { text = "That's an honest thing to say.", next = "BACK", reply = "Honest is all I've got left that's worth giving.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Christoph Walker. I teach the blade in the War Quarter, and I learned it in Lordaeron's army back when the orcs were the enemy, which is a thing I try not to mention in front of the orcs." },
@@ -650,6 +845,7 @@ P:NPC {
       choices = {
         { text = "An enemy who keeps his word deserves your respect, even an orc.", next = "BACK", reply = "Thrall's orcs kept theirs with us. I didn't expect that, and I respect it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Trust no orc's oath. Old enemies only wait for their chance.", next = "BACK", reply = "I fought them for years. They've earned more trust than you've given them.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Did you ever guard the orc internment camps?", next = "cw_camps" },
         { text = "So you fought the orcs.", next = "orcs" },
         { text = "What's the first thing you teach?", next = "first" },
         { text = "Why keep a pike on the wall, if you teach the sword?", next = "pike" },
@@ -781,6 +977,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bf_fairs = {
+      lines = {
+        { id = "bff_default", narr = "He throws his head back and laughs.", text = "I fought at fairs, mate! Every harvest fair from Brill to Stratholme, a copper a go and a silver if you put me down, and I never paid out more than twice a season. I've the cauliflower ears to prove it, though they've gone a bit greener since." },
+      },
+      choices = {
+        { text = "Who were the two who put you down?", next = "bf_fa_two" },
+        { text = "Did the fairs pay well?", next = "bf_fa_pay" },
+        { text = "Prize fighting is honest work. You earned every coin.", next = "bf_fa_honest", fx = { align = { honor = 1 } } },
+        { text = "A clever fighter takes a dive when the odds pay better.", next = "bf_fa_dive", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bf_fa_two = {
+      lines = {
+        { id = "bfft_default", text = "A blacksmith's wife from Stratholme with arms like hams, and a quiet monk from Tyr's Hand who kept apologising the whole time he was flattening me. I paid them both gladly, mate, because they'd earned it." },
+      },
+      choices = {
+        { text = "I'd have paid to see that.", next = "BACK", reply = "Everyone did! That was the trouble.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    bf_fa_pay = {
+      lines = {
+        { id = "bffp_default", text = "Not a bit, but there was ale and pies and a whole village shouting my name, and what more does a man need? I can't eat the pies now, mind, which is the one real tragedy of being dead." },
+      },
+      choices = {
+        { text = "It sounds like a good life.", next = "BACK", reply = "It was, mate, and so's this one, mostly." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bf_fa_honest = {
+      lines = {
+        { id = "bffh_default", text = "Every coin and every bruise! You stood in the ring and they hit you, and you hit them back, and nobody lied about any of it. That's why I like warriors, mate; it's the most honest trade there is." },
+      },
+      choices = {
+        { text = "To honest bruises, then.", next = "BACK", reply = "Ha! To honest bruises, and plenty of them!", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    bf_fa_dive = {
+      lines = {
+        { id = "bffd_default", text = "A fellow offered me five silver to go down at Andorhal once, and I knocked him into the pie stall instead. I'm not saying you're wrong, mate, I'm saying I'd never have looked myself in the eye again." },
+      },
+      choices = {
+        { text = "That was five silver lost, Baltus.", next = "BACK", reply = "Five silver for a clear conscience? I'd make the same trade twice!" },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Baltus Fowler! I teach warriors to hit things, and I'm very good at it, because I've been hit by everything in Lordaeron and some of it twice." },
@@ -798,6 +1042,7 @@ P:NPC {
       choices = {
         { text = "A fair fight is the only kind worth winning.", next = "BACK", reply = "Ha! Aye, and every dent in this shield was earned fairly.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Kick a man when he's down. That's how you stay standing.", next = "BACK", reply = "You'll stand, I'm sure, but nobody will stand beside you.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "What did you do before the plague, Baltus?", next = "bf_fairs" },
         { text = "You look like you've taken some hard hits.", next = "worst" },
         { text = "Why are you so cheerful?", next = "cheer" },
         { text = "Why does every dent in your shield have a name?", next = "dents" },

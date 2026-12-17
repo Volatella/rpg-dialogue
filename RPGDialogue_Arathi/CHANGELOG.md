@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.45.0 (2026-12-17): Voices Under the Ruins
+- New branches for the vendors, trainers and healers of Refuge Pointe and Hammerfall.
+
 ## 1.44.0 (2026-12-01): Small Lives, Long Roads
 - New branches for quest NPCs.
 

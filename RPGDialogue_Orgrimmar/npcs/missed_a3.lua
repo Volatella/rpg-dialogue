@@ -196,6 +196,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mn_ask = {
+      lines = {
+        { id = "mn_ask_l", narr = "He taps a thick ledger bound in kodo hide that sits beside his scales.", text = "Because I cannot cast, and asking is the nearest I will ever come to it. I write every answer in this ledger: what a frost bolt feels like leaving the hand, what an ankh sounds like when it cracks, how a priest's prayer tastes in the mouth. It is three years of other people's magic, and I read it in the evenings the way some orcs read old war stories." },
+      },
+      choices = {
+        { text = "Which answer surprised you the most?", next = "mn_as_strange" },
+        { text = "Do you ever read the ledger to anyone?", next = "mn_as_read" },
+        { text = "The Warchief's advisors should read it. Knowledge should serve the Horde.", next = "mn_as_horde", fx = { align = { order = 1 } } },
+        { text = "What a customer tells you should stay between you two.", next = "mn_as_private", fx = { align = { order = -1 } } },
+        { text = "Close the ledger for now. Something else.", next = "BACK" },
+      },
+    },
+    mn_as_strange = {
+      lines = { { id = "mn_as_strange_l", text = "A Forsaken warlock, who told me that summoning his imp felt like remembering a name he had forgotten while he was alive. I wrote it down, and then I sat with it for a long while, and I did not sell anything else that day." } },
+      choices = {
+        { text = "That sounds unsettling to write down.", next = "BACK", reply = "It was, and I am glad I asked all the same. A thing you are afraid to write down is a thing you do not yet understand.", fx = { affinity = 1 } },
+        { text = "I'd rather hear about something else.", next = "BACK" },
+      },
+    },
+    mn_as_read = {
+      lines = { { id = "mn_as_read_l", text = "Only to the young ones who come in wanting to be shaman, as I once did, and who have not yet heard the elements answer. I read them what the spirits feel like to those who hear them, so they know what to listen for, and so they know there is no shame if it never comes." } },
+      choices = {
+        { text = "That's a generous thing to do for them.", next = "BACK", reply = "It is the thing I wished someone had done for me. The pots can wait while I do it.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    mn_as_horde = {
+      lines = { { id = "mn_as_horde_l", text = "Perhaps, and if the Warchief's people ever ask, I will not refuse them. But I would tell every customer first, because a ledger nobody trusts soon becomes a ledger of lies." } },
+      choices = {
+        { text = "That seems an honest way to do it.", next = "BACK", reply = "It is the only way I know to keep both the Warchief and my customers." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    mn_as_private = {
+      lines = { { id = "mn_as_private_l", text = "That is how I have always kept it, and it is why they tell me the truth. A mage who fears his words will reach the throne room says nothing worth writing down." } },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     mg_asoran = {
       lines = { { id = "mg_asoran_l", text = "It does, and I have told him so, and he has never once offered me a loaf for the compliment. We share a roof because the rent in the Drag is high, and because a customer who forgets his reagents usually forgets his supper too." } },
       choices = {
@@ -242,6 +281,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, {class}. I enjoy questions more than most traders do." },
       },
       choices = {
+        { text = "Why do you ask every customer what they mean to cast?", next = "mn_ask" },
         { text = "Show me your reagents.", next = "BUSINESS" },
         { text = "Do you cast anything yourself?", next = "cast" },
         { text = "Who buys the most from you?", next = "buys" },

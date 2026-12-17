@@ -29,6 +29,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    uk_rites = {
+      lines = {
+        { id = "uk_rites_l", narr = "He sets a hand on the rim of his offering bowl.", text = "I do, mon, more often than you would think, because every people in this city die a little differently. The orcs want a pyre, the tauren want the earth, my Darkspear want the sea, and the Forsaken mostly want to be left alone. I learned all four rites, and the spirits don't seem to mind me borrowing." },
+      },
+      choices = {
+        { text = "Which rite is the hardest for you to perform?", next = "uk_ri_hard" },
+        { text = "What do the Forsaken want when they fall for good?", next = "uk_ri_dead" },
+        { text = "One Horde should mean one rite. It would bind us closer.", next = "uk_ri_one", fx = { align = { order = 1 } } },
+        { text = "Let every people keep its own rites for its dead.", next = "uk_ri_own", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    uk_ri_hard = {
+      lines = { { id = "uk_ri_hard_l", text = "The tauren rite, mon, because it be so quiet. The orcs shout and my people sing, but the tauren sit with the body all night without a word, and a troll who can't keep his mouth shut for one night learns a great deal about himself." } },
+      choices = {
+        { text = "Did you manage to stay silent the whole night?", next = "BACK", reply = "Almost, mon. I hummed a little near dawn, and the old shaman beside me pretended not to hear.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    uk_ri_dead = {
+      lines = { { id = "uk_ri_dead_l", text = "That be the strange one, mon. A Forsaken who falls for good asks for nothing at all, no prayer and no fire, so I say the words anyway, very quietly, and let the Light decide if it wants to listen." } },
+      choices = {
+        { text = "That's a kindness, even if they never asked for it.", next = "BACK", reply = "Maybe, mon, or maybe it be for me. A priest who stops praying over the dead soon stops praying over the living.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    uk_ri_one = {
+      lines = { { id = "uk_ri_one_l", text = "One rite, mon? Thrall did make one Horde out of many peoples, that be true, and maybe one day the dead will share a fire too. But I think that day be a long way off, and the tauren will want it to be very quiet." } },
+      choices = {
+        { text = "Then I hope I live to see it.", next = "BACK", reply = "Live long, then, mon, and come and tell me when it happens." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    uk_ri_own = {
+      lines = { { id = "uk_ri_own_l", text = "That be what I believe, mon, and the loa agree with me for once. A grieving orc wants his own fire, and nobody should make him stand by the sea instead just to keep things tidy." } },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Ur'kyo, and I teach priests, mon, whatever they be praying to. The Light, the shadow, the loa, they all answer if you ask properly, and they all want something back." },
@@ -39,6 +78,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, mon, ask. The loa be terrible gossips, and they love a good question." },
       },
       choices = {
+        { text = "Who sees to the dead in a city of so many peoples?", next = "uk_rites" },
         { text = "Do the loa and the Light get along?", next = "loa" },
         { text = "What do the spirits want back?", next = "want" },
         { text = "What's that bowl by your feet?", next = "bowl" },
@@ -292,6 +332,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    sf_first = {
+      lines = {
+        { id = "sf_first_l", narr = "He stares into the brazier for a long moment before he answers.", text = "In an internment camp, of all places, over a cookfire the humans let us keep for boiling their scraps. I was half asleep with the lethargy like everyone else, and the coals said my name as clearly as you could. I told nobody for three years, because there was nobody left who knew what it meant." },
+      },
+      choices = {
+        { text = "What was the lethargy like?", next = "sf_fi_sick" },
+        { text = "Who finally told you what it meant?", next = "sf_fi_teach" },
+        { text = "Thrall chose peace. The camps belong to the past now.", next = "sf_fi_peace", fx = { align = { order = 1 } } },
+        { text = "The humans who ran those camps should answer for it.", next = "sf_fi_debt", fx = { align = { order = -1 } } },
+        { text = "Let's leave the camps behind for now.", next = "BACK" },
+      },
+    },
+    sf_fi_sick = {
+      lines = { { id = "sf_fi_sick_l", text = "Like being tired in your bones, all day and every day, with no reason you could name. We know now it was the demon blood leaving us, but back then we thought we were finished, and so did the guards." } },
+      choices = {
+        { text = "And the fire pulled you out of it?", next = "BACK", reply = "It gave me a reason to stand up in the morning, and that was enough to begin with. The rest took years.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    sf_fi_teach = {
+      lines = { { id = "sf_fi_teach_l", text = "Thrall did, when he came through the camps breaking locks, with Drek'Thar's teaching still fresh in him. He looked at the burns on my hands and laughed, and told me the fire had only been waiting for me to stop being stubborn." } },
+      choices = {
+        { text = "The Warchief laughed at you?", next = "BACK", reply = "He did, and I deserved it. I had been burning my hands for three years rather than ask anyone what was happening.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sf_fi_peace = {
+      lines = { { id = "sf_fi_peace_l", text = "So the Warchief says, and so I teach my students, even when the fire flares at the memory. A shaman who can't let a coal cool will end up burning everything he owns." } },
+      choices = {
+        { text = "Then I'll let my own coals cool too.", next = "BACK", reply = "Good. Feed the fire, but never let it feed on you." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    sf_fi_debt = {
+      lines = { { id = "sf_fi_debt_l", text = "Plenty of them already have, at Durnholde and elsewhere, when Thrall came through. I won't pretend the fire in me disagrees with you, but the Warchief decides where the Horde's anger goes, and I keep mine in the brazier." } },
+      choices = {
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     xorig_lapsed = {
       lines = { { id = "xlp_default", text = "Fire forgives nothing, but it does forget, if you feed it honestly for long enough. When your anger reaches for the fel, give it to the flame instead, because fire answers anger too. Do you feel the itch often?" } },
       choices = {
@@ -309,6 +388,7 @@ P:NPC {
         { id = "h_again2", text = "Speak, then, and keep it short, because the coals are settling." },
       },
       choices = {
+        { text = "When did the fire first speak to you?", next = "sf_first" },
         { text = "Why fire, of all the elements?", next = "fire" },
         { text = "What happened when the orcs forgot the spirits?", next = "forgot" },
         { text = "Why does that brazier matter so much?", next = "brazier" },
@@ -420,6 +500,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    ak_barrens = {
+      lines = {
+        { id = "ak_barrens_l", narr = "He taps a crowded cluster of chalk marks near the door.", text = "Centaur arrows, raptor bites and scorpid stings, mostly, and every one of them wants a different hand. A centaur arrow you push through rather than pull out, a raptor bite you clean twice, and a scorpid sting you had better hurry about. The adventurers come in proud of their wounds, and they leave knowing how close they came." },
+      },
+      choices = {
+        { text = "Why push an arrow through instead of pulling it out?", next = "ak_ba_arrow" },
+        { text = "How fast does scorpid venom work?", next = "ak_ba_sting" },
+        { text = "Treat the worst wound first, whoever is carrying it.", next = "ak_ba_worst", fx = { align = { honor = 1 } } },
+        { text = "Treat whoever pays best first. Healers have to eat too.", next = "ak_ba_pay", fx = { align = { honor = -1 } } },
+        { text = "I have another question, Arnok.", next = "BACK" },
+      },
+    },
+    ak_ba_arrow = {
+      lines = { { id = "ak_ba_arrow_l", text = "Because the centaur file their arrowheads backward like a fishhook, so pulling one out tears twice the flesh that went in. Snap the shaft, push it through clean, and bandage both holes." } },
+      choices = {
+        { text = "I'll remember that the next time I'm shot.", next = "BACK", reply = "Better to remember it before you're shot, because afterward you'll mostly be busy screaming.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ak_ba_sting = {
+      lines = { { id = "ak_ba_sting_l", text = "Fast enough that I keep the antivenom on the shelf nearest the door, and slow enough that a sensible grunt can still walk here. The fools run, and running drives the venom to the heart." } },
+      choices = {
+        { text = "So I should walk, not run. I understand.", next = "BACK", reply = "Walk, and swear as much as you like on the way, because swearing never stopped anybody's heart.", fx = { affinity = 1 } },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
+    ak_ba_worst = {
+      lines = { { id = "ak_ba_worst_l", text = "That's the only rule I keep on this bench, and I've made a captain wait behind a peon for it. He shouted, and the peon lived, and I would do it again tomorrow." } },
+      choices = {
+        { text = "The captain will live with the shouting.", next = "BACK", reply = "He did, and he brought me his wounds the next week all the same." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    ak_ba_pay = {
+      lines = { { id = "ak_ba_pay_l", text = "Healers do have to eat, but I would rather eat less than watch somebody bleed out waiting behind a richer customer. Keep that rule in your own pack if you like, just don't bring it to my bench." } },
+      choices = {
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Arnok, and I teach first aid to anyone who wants to keep their friends alive. Most of my days go to patching up grunts from the Valley of Honor, so if you're here to learn, you'll have plenty of practice." },
@@ -429,6 +548,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, but if you start bleeding while we talk, say so before you sit on anything." },
       },
       choices = {
+        { text = "What sort of wounds come back to you from the Barrens?", next = "ak_barrens" },
         { text = "What's the worst wound you've treated?", next = "worst" },
         { text = "Why should anyone learn first aid?", next = "why" },
         { text = "What are all those chalk marks?", next = "tally" },
@@ -535,6 +655,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    jd_caverns = {
+      lines = {
+        { id = "jd_caverns_l", narr = "She stops watering and sets the jug down very carefully.", text = "I have, mon, and I wish I hadn't. Druids went down there to make the Barrens green again, and now the plants that grow around that place be wrong, twisted and angry, with thorns where no thorns should be. Somebody brought me a cutting once, and it strangled two of my seedlings in the night." },
+      },
+      choices = {
+        { text = "What did you do with the cutting?", next = "jd_ca_cutting" },
+        { text = "Can plants like that ever be healed?", next = "jd_ca_heal" },
+        { text = "Those druids meant well. They deserve help, not punishment.", next = "jd_ca_help", fx = { align = { light = 1 } } },
+        { text = "Burn the whole place out, druids and all.", next = "jd_ca_burn", fx = { align = { light = -1 } } },
+        { text = "Let's talk of gentler plants, Jandi.", next = "BACK" },
+      },
+    },
+    jd_ca_cutting = {
+      lines = { { id = "jd_ca_cutting_l", text = "I burned it, mon, out in the yard, and I said sorry to it first, because it never chose to be twisted. Then I said sorry to my seedlings for bringing it home in the first place." } },
+      choices = {
+        { text = "You apologized to both of them?", next = "BACK", reply = "Of course, mon. One be a victim and the others be my family, and both deserve good manners.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    jd_ca_heal = {
+      lines = { { id = "jd_ca_heal_l", text = "Maybe, mon, if somebody wakes whatever be dreaming down there and makes it stop. The tauren say a druid lies sleeping in the deep, and the plants grow out of his bad dreams." } },
+      choices = {
+        { text = "Then someone should go down and wake the dreamer.", next = "BACK", reply = "Somebody brave, mon, and somebody who doesn't mind snakes. Bring me a clean cutting afterward, and I'll grow it gladly.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jd_ca_help = {
+      lines = { { id = "jd_ca_help_l", text = "That be the kind way, mon, and my grandmother would say the same. They went down to heal the land and the land bit them, and that be a sad thing more than a wicked one." } },
+      choices = {
+        { text = "Then I hope someone helps them soon.", next = "BACK", reply = "So do I, mon. I leave a little water by the door for them every night, which be silly, but it be what I can do." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    jd_ca_burn = {
+      lines = { { id = "jd_ca_burn_l", text = "Fire be quick, mon, but it never asks what it be killing. Burn the druids and you burn the only ones who might know how to fix it." } },
+      choices = {
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Jandi, and I teach herbalism, mon. Durotar be a hard land for plants, so every one that grows here be stubborn, and the stubborn ones make the strongest medicine." },
@@ -544,6 +703,7 @@ P:NPC {
         { id = "h_again2", text = "Ask, mon, but softly, because the silverleaf be sleeping." },
       },
       choices = {
+        { text = "Have you heard about the Wailing Caverns in the Barrens?", next = "jd_caverns" },
         { text = "What grows in Durotar?", next = "durotar" },
         { text = "Do you sell to the alchemists?", next = "alchemists" },
         { text = "Do those seedlings have names?", next = "names" },

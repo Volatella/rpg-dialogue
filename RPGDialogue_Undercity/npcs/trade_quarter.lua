@@ -403,6 +403,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    om_heirs = {
+      lines = {
+        { id = "omh_default", text = "It waits, as everything here does. I keep it sealed for a year and a day, which is the old Lordaeron custom, and then I open it with William as witness and read whatever instructions the owner left. Most leave none, which tells you a great deal about how the dead expect to fare." },
+      },
+      choices = {
+        { text = "And if they left no instructions?", next = "om_he_none" },
+        { text = "Has anyone ever come back for a sealed vault?", next = "om_he_back" },
+        { text = "Custom matters. The year and a day should be honoured.", next = "om_he_custom", fx = { align = { order = 1 } } },
+        { text = "A year is too long. Give it to whoever needs it now.", next = "om_he_now", fx = { align = { order = -1 } } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    om_he_none = {
+      lines = {
+        { id = "omhn_default", text = "Then the contents go to the Dark Lady's treasury, all but the letters, which I burn unread. I decided long ago that a stranger's last words aren't mine to keep, even for a banker." },
+      },
+      choices = {
+        { text = "That's a kindness, Ophelia.", next = "BACK", reply = "Don't tell anyone, darling. It would ruin me.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    om_he_back = {
+      lines = {
+        { id = "omhb_default", text = "Once, a Deathguard I'd entered in the ledger as fallen at Andorhal, who walked in after eleven months looking very much the worse for wear. He'd been taken by the Scourge and broken free again, and the first thing he asked for was his pipe." },
+      },
+      choices = {
+        { text = "I hope you'd kept his pipe safe.", next = "BACK", reply = "Polished, even. William insisted.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    om_he_custom = {
+      lines = {
+        { id = "omhc_default", text = "Quite right, and I'm glad someone still says so. The plague took our kings and our churches and our names, but it didn't take the year and a day, and I intend to keep it until the vaults fall in." },
+      },
+      choices = {
+        { text = "Keep it, then.", next = "BACK", reply = "Oh, I shall, with the same stubbornness I keep everything else." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    om_he_now = {
+      lines = {
+        { id = "omhw_default", text = "Spoken like someone who has never been mistaken for dead. You'd change your mind quickly enough if you came back from Andorhal and found your pipe in somebody else's mouth." },
+      },
+      choices = {
+        { text = "That's a fair point, Ophelia.", next = "BACK", reply = "I'm a banker, darling. All my points are fair, and most of them are sharp." },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
     w3_fees = {
       lines = {
         { id = "w3_fees_1", text = "We pay none and we charge none, only a fee for the space, since every box in these vaults takes a slice of what used to be a crypt. You'd be surprised how many Forsaken pay a year in advance, as if they've lost the habit of expecting to be here next month." },
@@ -432,6 +480,7 @@ P:NPC {
         { id = "h_again2", text = "Go on. Whatever you ask, I'll keep as carefully as the vaults, and twice as quietly." },
       },
       choices = {
+        { text = "What happens to a vault when its owner dies for good?", next = "om_heirs" },
         { text = "Are you and William related?", next = "william" },
         { text = "Your vaults must hold some strange things.", next = "strange" },
         { text = "What do the dead bother to keep?", next = "keep" },
@@ -537,6 +586,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gv_apoth = {
+      lines = {
+        { id = "gva_default", narr = "His grin falters for the first time.", text = "They did, once. A fellow from the Apothecary Society wanted a brass sprayer that would throw a fine mist forty yards on a still day, and I built it, because it was a lovely problem. It was only afterwards that I wondered what they meant to put in the tank." },
+      },
+      choices = {
+        { text = "Did you ever find out?", next = "gv_ap_found" },
+        { text = "What made it such a lovely problem?", next = "gv_ap_problem" },
+        { text = "Some weapons shouldn't be built, Graham, however clever they are.", next = "gv_ap_light", fx = { align = { light = 1 } } },
+        { text = "Plague is just another weapon. The Scourge used it first.", next = "gv_ap_dark", fx = { align = { light = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    gv_ap_found = {
+      lines = {
+        { id = "gvaf_default", text = "I asked, and the apothecary smiled at me in a way I didn't care for, and said it was for the Scourge. I'm choosing to believe him, mostly because I don't know what I'd do if I didn't." },
+      },
+      choices = {
+        { text = "Let's hope he told the truth.", next = "BACK", reply = "Let's. I've gone back to dragonlings, which only ever hurt me." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gv_ap_problem = {
+      lines = {
+        { id = "gvap_default", text = "A mist wants to be a cloud, and a cloud wants to drift, so keeping it low and even over forty yards means fighting the very air. I solved it with a spinning baffle and a bellows the size of a pig, and I'm still proud of it, which is the troubling part." },
+      },
+      choices = {
+        { text = "It does sound ingenious.", next = "BACK", reply = "It was! It is. I only wish it had been for watering crops.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    gv_ap_light = {
+      lines = {
+        { id = "gval_default", text = "You sound like Franklin, and Franklin is usually right, which is the most irritating thing about him. I've told the Society I'm far too busy for any more of their commissions, and so far they've believed me." },
+      },
+      choices = {
+        { text = "Stay too busy, Graham.", next = "BACK", reply = "I'll build something enormous and noisy to prove it!", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gv_ap_dark = {
+      lines = {
+        { id = "gvad_default", text = "That's what the apothecary said, nearly word for word, and it sounded more convincing coming from him. Still, the Scourge doesn't breathe, and I can't help noticing that a mist only troubles things that do." },
+      },
+      choices = {
+        { text = "Then let them aim it at the Scarlets.", next = "BACK", reply = "I'll leave the aiming to the Society. I only make the nozzles." },
+        { text = "I'd rather talk about something else.", next = "BACK" },
+      },
+    },
     w3_students = {
       lines = {
         { id = "w3_students_1", text = "Forsaken, mostly, and they're wonderful, because they've usually lost a finger already and so they aren't frightened of losing another. Now and then an orc comes down from the zeppelin wanting to know how to make a bigger bomb, and I always say yes, and then we talk about fuses for three hours." },
@@ -569,6 +666,7 @@ P:NPC {
       choices = {
         { text = "An engineer should test his own devices before selling them.", next = "BACK", reply = "That's how I lost the fingers, and I'd do it again. Mostly.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Let the customer test it. That's what the warranty's for.", next = "BACK", reply = "We don't offer a warranty down here, friend, for exactly that reason.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Do the Royal Apothecaries ever ask you to build things?", next = "gv_apoth" },
         { text = "Have you ever had an accident at that bench?", next = "fingers" },
         { text = "Why do the dead need engineers?", next = "dead" },
         { text = "What does Franklin next door think of you?", next = "franklin" },
@@ -673,6 +771,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    fy_thief = {
+      lines = {
+        { id = "fyt_default", text = "Twice, and both times from the Rogues' Quarter, which you'd think would teach them better manners. The first lad grabbed a sack of blasting powder in each hand and ran, and the second one took the sacks I'd filled with sawdust for exactly that sort of lad." },
+      },
+      choices = {
+        { text = "What happened to the first thief?", next = "fy_th_first" },
+        { text = "You keep sacks of sawdust for thieves?", next = "fy_th_decoy" },
+        { text = "You should have handed them both to the Deathstalkers.", next = "fy_th_law", fx = { align = { order = 1 } } },
+        { text = "A shopkeeper settles his own scores. Good for you.", next = "fy_th_self", fx = { align = { order = -1 } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    fy_th_first = {
+      lines = {
+        { id = "fytf_default", text = "He ran straight past Graham's bench while Graham was testing a fuse, and I'll leave you to imagine the rest. I put a mark on the wall for him, though I'm still not sure he counts as a customer." },
+      },
+      choices = {
+        { text = "That's one way to stop a thief.", next = "BACK", reply = "It's the only way Graham's ever stopped anything.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fy_th_decoy = {
+      lines = {
+        { id = "fytd_default", text = "Two of them, on the bottom shelf by the door, where a man in a hurry reaches first. They're labelled in very large letters, because a thief who can read deserves a little warning, and one who can't deserves the sawdust." },
+      },
+      choices = {
+        { text = "That's clever, Franklin.", next = "BACK", reply = "Careful is all it is. Clever is Graham's department, and look at his hands.", fx = { affinity = 1 } },
+        { text = "I'd rather talk about something else.", next = "BACK" },
+      },
+    },
+    fy_th_law = {
+      lines = {
+        { id = "fytl_default", text = "I did, the second time, and they were very polite and very thorough, and I never saw the fellow again. I've wondered since whether that was justice or something worse, but my powder's still on the shelf, so I suppose I've decided." },
+      },
+      choices = {
+        { text = "The law is the law, Franklin.", next = "BACK", reply = "So it is, and down here the law doesn't blink." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    fy_th_self = {
+      lines = {
+        { id = "fyts_default", text = "Well, I didn't settle anything; the sawdust did. But I'll grant you there's a satisfaction in watching a man open a stolen sack and find out exactly what you thought of him." },
+      },
+      choices = {
+        { text = "That's the sweetest sort of revenge.", next = "BACK", reply = "And the cheapest, which matters to a merchant.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     w3_leftover = {
       lines = {
         { id = "w3_leftover_1", text = "Their kin bring it back, sometimes, in the same sack I sold it in, and I buy it back for half, because I'd rather it sat on my shelf than in somebody's cellar. Then I rub out their mark on the wall and make a new one, slightly larger, and that's the end of it." },
@@ -703,6 +849,7 @@ P:NPC {
       choices = {
         { text = "Sell good powder, even if cheaper stuff would turn more profit.", next = "BACK", reply = "Bad powder kills the customer, and dead customers don't come back. Well, rarely.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cut the powder with sand. Nobody can tell until it's lit.", next = "BACK", reply = "They can tell when it doesn't go off, and they come looking for me after.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Has anyone ever tried to rob your shop?", next = "fy_thief" },
         { text = "Does Graham worry you?", next = "graham" },
         { text = "Your supplies must come from a long way off.", next = "supplies" },
         { text = "What are those chalk marks on the wall?", next = "tally" },
@@ -976,6 +1123,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    bb_livery = {
+      lines = {
+        { id = "bbl_default", narr = "He presses a hand to his chest, deeply flattered.", text = "I did, my dear, every one of them, and the Dark Lady chose the colours herself. Purple for royalty, she said, and green for the plague that made us, and I've never stitched a sadder pair of colours in my life. The first banner took me a month, because I kept unpicking the hem." },
+      },
+      choices = {
+        { text = "Did the Dark Lady ever see your work?", next = "bb_li_lady" },
+        { text = "Why did the first one take a month?", next = "bb_li_hem" },
+        { text = "Banners matter. A people should march under proper colours.", next = "bb_li_proud", fx = { align = { order = 1 } } },
+        { text = "They're only rags on poles, Bowen. Nobody fights for cloth.", next = "bb_li_rags", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    bb_li_lady = {
+      lines = {
+        { id = "bbll_default", text = "Once, when the first banner was hung in the Royal Quarter, and she looked at it for a very long while without saying a word. I've decided that silence from a banshee is the highest praise there is, because the alternative doesn't bear thinking about." },
+      },
+      choices = {
+        { text = "Silence from her sounds like praise indeed.", next = "BACK", reply = "That's what I keep telling Arthur Moore, and he keeps laughing at me.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    bb_li_hem = {
+      lines = {
+        { id = "bblh_default", text = "Because it wouldn't hang straight, and a crooked banner over a throne room is a sort of insult, isn't it? In the end I sewed lead shot into the hem, the way we used to weight the old king's curtains, and it has hung like a plumb line ever since." },
+      },
+      choices = {
+        { text = "You really do think of everything.", next = "BACK", reply = "Not everything, my dear, only the hems. Hems are where everyone else stops thinking.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    bb_li_proud = {
+      lines = {
+        { id = "bblp_default", text = "Exactly so! A soldier who marches under a frayed banner begins to feel frayed himself, and I'll not have that happen to the Forsaken on my account. I check the stitching on every one of them each spring, and I scold the guards who lean on the poles." },
+      },
+      choices = {
+        { text = "Scold them hard, Bowen.", next = "BACK", reply = "Oh, I do. One of them cried, or he would have, if he still could.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    bb_li_rags = {
+      lines = {
+        { id = "bblr_default", narr = "He clutches his measuring tape as though you'd struck him.", text = "Rags! My dear, men have died for less than a good bolt of cloth, and a great many for a banner. You'll see it one day, when you're far from home and you catch a glimpse of purple over a wall, and you'll feel something, and you'll think of me." },
+      },
+      choices = {
+        { text = "Perhaps I will, Bowen.", next = "BACK", reply = "You will, and I shall be insufferable about it." },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
     w3_fingers = {
       lines = {
         { id = "w3_fingers_1", text = "By eye, my dear, and by a thimble on every finger, which makes me look like a very small knight. I used to feel a bad stitch before I saw it, and now I hold each seam up to the lamp and squint at it like an old woman reading a letter." },
@@ -1007,6 +1202,7 @@ P:NPC {
       choices = {
         { text = "A tailor should take pride in every hidden seam.", next = "BACK", reply = "Exactly, exactly. Nobody sees the lining, but the lining knows.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If the seams don't show, stitch them as fast as you like.", next = "BACK", reply = "Oh dear. Oh dear, no. I shall have to sit down a moment.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Who sewed the purple banners hanging all over the city?", next = "bb_livery" },
         { text = "So you made coats for the court.", next = "court" },
         { text = "Why do the dead need tailors?", next = "dead" },
         { text = "Does it matter what cloth I wear?", next = "cloth" },

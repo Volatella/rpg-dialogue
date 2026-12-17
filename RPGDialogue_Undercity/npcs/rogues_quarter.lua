@@ -179,6 +179,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    gc_synd = {
+      lines = {
+        { id = "gcs_default", text = "I knew their sort before they had a name: the younger sons of Alterac's nobility, hiring knives to settle what their fathers lost. They are thieves who believe themselves lords, and in my experience that is the most dangerous kind of thief there is." },
+      },
+      choices = {
+        { text = "Did they ever come for your lord?", next = "gc_sy_lord" },
+        { text = "Why are they the most dangerous kind?", next = "gc_sy_danger" },
+        { text = "They sold out their own kingdom. There's no honour left in them.", next = "gc_sy_honor", fx = { align = { honor = 1 } } },
+        { text = "Alterac lost everything. Can you blame them for clawing it back?", next = "gc_sy_claw", fx = { align = { honor = -1 } } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    gc_sy_lord = {
+      lines = {
+        { id = "gcsl_default", text = "Once, at a hunting lodge in the hills, two men with Perenolde's old colours sewn inside their cloaks. I counted the doors, as I always do, and they did not, and that was the whole of the evening." },
+      },
+      choices = {
+        { text = "That's a short story, Charles.", next = "BACK", reply = "The good ones always are.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    gc_sy_danger = {
+      lines = {
+        { id = "gcsd_default", text = "Because a common thief wants your purse and will leave when he has it, but a thief who thinks himself a lord wants your respect, and he will never have enough of it. That is a debt you cannot pay, so you must end it instead." },
+      },
+      choices = {
+        { text = "I'll remember that.", next = "BACK", reply = "Remember it in Hillsbrad, where they will be watching you." },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    gc_sy_honor = {
+      lines = {
+        { id = "gcsh_default", text = "Quite so. Perenolde sold his kingdom to the orcs, and his heirs sell whatever is left to anyone who'll pay. The Deathstalkers have standing orders concerning them, and I teach my students to carry those orders out cleanly." },
+      },
+      choices = {
+        { text = "Cleanly, then.", next = "BACK", reply = "Always cleanly. A messy death is an advertisement.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    gc_sy_claw = {
+      lines = {
+        { id = "gcsc_default", text = "Blame them? No, I suppose not, any more than I blame the plague. But I lost a lord too, and a kingdom with him, and I did not take up a knife against the farmers of Hillsbrad because of it." },
+      },
+      choices = {
+        { text = "That's a fair point, Charles.", next = "BACK", reply = "It is not a point. It's a line, and I'd ask you to stay on my side of it." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     w3_lesson = {
       lines = {
         { id = "w3_lesson_1", text = "To stand perfectly still in a lit room and not be noticed, which is harder than any shadow. Most of them fidget, or they look at the person they're hiding from, and a guard can feel a look on the back of his neck before he can hear a footstep." },
@@ -219,6 +267,7 @@ P:NPC {
       choices = {
         { text = "An assassin keeps a contract once he's taken the coin.", next = "BACK", reply = "Quite so. A broken contract is a mark on the man who broke it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If a better offer comes along, the first contract can wait.", next = "BACK", reply = "Then you'll find your name on someone's contract before long.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "What do you make of the Syndicate in Alterac?", next = "gc_synd" },
         { text = "Who was the nobleman?", next = "noble" },
         { text = "The Dark Lady must have work for rogues.", next = "service" },
         { text = "Why do you keep looking at the doors?", next = "doors" },

@@ -2,6 +2,56 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.122.0 (2026-12-17): Voices Under the Ruins
+- Forever's "City of Dalaran" zone now counts as Dalaran, so Dalaran lines and pools fire there.
+- Forever's "Hillsbrad" zone counts as Hillsbrad Foothills; Magistrate Burnside and Clerk Whitesteed have conversations.
+- Dalaran's Arcane Sentry speaks as a construct instead of a human guard.
+- Bowen Brisboise tells of sewing the Dark Lady's banners.
+- Franklin Lloyd explains how he keeps the Rogues' Quarter's thieves at bay.
+- Graham Van Talen wonders what the Apothecary Society means to put in his mist-sprayer.
+- Ophelia Montague explains what becomes of a vault when its owner dies for good.
+- Father Lazarus speaks of funerals for the Forsaken, held mostly over empty biers.
+- Father Lankester sees in the Scarlet priests what he might have become.
+- Angela Curthas talks about the Deathguard and the farm lads holding Brill.
+- Christoph Walker remembers guarding an internment camp below Durnholde.
+- Baltus Fowler recalls his prize-fighting days at the harvest fairs.
+- Josef Gregorian studies the runes on a Scourge blade.
+- Gregory Charles has opinions on the Syndicate of Alterac.
+- Ur'kyo explains how four peoples of the Horde bury their dead.
+- Searn Firewarder tells how the fire first spoke to him in an internment camp.
+- Arnok talks about the wounds the Barrens leave.
+- Jandi studies the twisted plants of the Wailing Caverns.
+- Hagrus warns about what climbs out of Ragefire Chasm.
+- Felika explains where her supplies come from.
+- Yelmak studies poisons so he can brew their cures.
+- Hanashi teaches the Forsaken, whose old Lordaeron swords grieve.
+- Jin'sora tests her bows on hunts in the Barrens.
+- Sayoc talks about shields, and what Alliance footmen taught the orcs.
+- Magenius keeps a ledger of how other people's magic feels.
+- Samuel Hawke explains what happens to the kit of soldiers who don't come back.
+- Drovnar Strongbrew tells of the swiftness potion that sent a lad halfway to Hammerfall.
+- Graud says what he makes of the Forsaken who share Hammerfall.
+- Hammon Karwn talks about his old mule, Bramble.
+- Rutherford Twing logs every crumb taken from the League.
+- Slagg despairs of his apprentice, Grubnak.
+- Androd Fadran misses his wife and daughters in Southshore.
+- Keena remembers her grandmother, who traded with the camp guards.
+- Narj Deepslice shows his grandfather's cleaver from the Second War.
+- Tharlidun cares for beasts whose hunters never came back.
+- Doctor Gregory Victor remembers the wounded League footman he once treated.
+- Jahan Hawkwing remembers his first hunt.
+- Wrahk mends the Crossroads guards' sun-faded tabards.
+- Moorane Hearthgrain feeds travellers who can't pay.
+- Lizzarik does custom engraving, spelling not guaranteed.
+- Fizzlefuse shows off his newest caravan-guarding invention.
+- A Steamwheedle Courier talks about the letters from his mother.
+- Apothecary Durelle trades remedies with an old tauren herbalist.
+- Truk Wildbeard tells of the worst brawl his bar has seen.
+- Drakk Stonehand has opinions on Witherbark leathercraft.
+- Nioma explains selling on credit to gryphon riders.
+- Killium Bouldertoe cares for beasts whose owners never came back.
+- Claira Kindfeather remembers her own flying days.
+
 ## 0.121.0 (2026-12-01): Small Lives, Long Roads
 - Jarven Thunderbrew answers Rejold's boast about the winter vote.
 - A Forest Wisp in Teldrassil describes what it is to be a wisp.

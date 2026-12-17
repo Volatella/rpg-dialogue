@@ -819,6 +819,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hs_fallen = {
+      lines = {
+        { id = "hs_fallen_l", narr = "He sets down his quill and is quiet for a moment.", text = "It comes back to me, mostly, on a litter beside the man who wore it or in a sack with his name chalked on the side. I clean it, I mend it and I put it on the shelf again, because the League cannot afford to bury good steel. I try not to think too hard about whose it was." },
+      },
+      choices = {
+        { text = "Do you keep a record of who wore it?", next = "hs_fa_record" },
+        { text = "Do the families ever ask for it back?", next = "hs_fa_family" },
+        { text = "Regulations say reissue it, and regulations keep an army standing.", next = "hs_fa_rules", fx = { align = { order = 1 } } },
+        { text = "Send it home to the family, and bend the rules for that.", next = "hs_fa_home", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hs_fa_record = {
+      lines = { { id = "hs_fa_record_l", text = "Every piece. There's a column in my book for the first owner and a column for the next, and some helms have four names against them now. A Stromgarde lad named Corwin Bray carried the shield at the end of that rack, and he held the stables alone for a quarter of an hour." } },
+      choices = {
+        { text = "Then his name is worth remembering.", next = "BACK", reply = "It is, and I say it aloud to whoever takes that shield next.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hs_fa_family = {
+      lines = { { id = "hs_fa_family_l", text = "Some do, by letter, from Southshore or Stormwind or wherever Stromgarde's refugees have washed up. I send back a ring or a locket when there is one, and I tell them the armour went on to guard another mother's son, which is the truth, if not much of a comfort." } },
+      choices = {
+        { text = "That's the truth, told as kindly as it can be.", next = "BACK", reply = "It's the only kind of truth I'm any good at, soldier.", fx = { affinity = 1 } },
+        { text = "Let's turn to another matter.", next = "BACK" },
+      },
+    },
+    hs_fa_rules = {
+      lines = { { id = "hs_fa_rules_l", text = "Aye, they do, and I've seen what becomes of a camp where every man keeps what he likes. The kit belongs to the League, and the League gives it to whoever stands in the gap next. It's cold, but it keeps the line armoured." } },
+      choices = {
+        { text = "Cold, but somebody has to keep the count.", next = "BACK", reply = "Somebody does, and it seems that somebody is me.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    hs_fa_home = {
+      lines = { { id = "hs_fa_home_l", text = "I've done it, once or twice, and written it down as lost in the Basin. A widow in Southshore has her husband's sword over her hearth because of me, and I'll answer for it if the Field Marshal ever asks. I don't think he will, mind you." } },
+      choices = {
+        { text = "Your secret is safe with me.", next = "BACK", reply = "I'd hoped it would be. Thank you, soldier.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
     pointe = {
       lines = {
         { id = "pt_default", text = "It's a ring of tents under a cliff, with Captain Nials holding the line and Field Marshal Oslight planning the Basin from a camp table. We've been pushed out of Stromgarde itself, so this is what's left of Arathor until we take the rest back." },
@@ -911,6 +951,7 @@ P:NPC {
         { id = "h_again3", text = "Ask what you like, though I'll keep counting while you do." },
       },
       choices = {
+        { text = "What happens to the kit of soldiers who don't come back?", next = "hs_fallen" },
         { text = "Show me what the League offers.", next = "BUSINESS" },
         { text = "How does a soldier earn your gear?", next = "earn" },
         { text = "Where does all this come from?", next = "source" },
@@ -999,6 +1040,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    tw_plunder = {
+      lines = {
+        { id = "tw_plunder_l", narr = "He opens a second, thinner ledger with evident pleasure.", text = "They come to me, as everything does eventually. Deathstalker Mortis brings back grain, lumber and the occasional crate of League rations, and I enter each item under 'acquisitions', which sounds rather better than 'theft'. Most of it goes to the orcs' kitchens, and the rest is shipped to the Undercity." },
+      },
+      choices = {
+        { text = "What's the strangest thing in that ledger?", next = "tw_pl_odd" },
+        { text = "Do the soldiers try to keep any for themselves?", next = "tw_pl_keep" },
+        { text = "All of it belongs to the Dark Lady. Log every last crumb.", next = "tw_pl_log", fx = { align = { order = 1 } } },
+        { text = "Let the soldiers keep what they take. They bled for it.", next = "tw_pl_spoils", fx = { align = { order = -1 } } },
+        { text = "Close the ledger. I have another question.", next = "BACK" },
+      },
+    },
+    tw_pl_odd = {
+      lines = { { id = "tw_pl_odd_l", text = "A child's wooden horse, packed in a farmer's crate of turnips from the Basin. I entered it as 'one horse, wooden, unfit for cavalry', and it sits on my shelf still, because I could not find a column for it." } },
+      choices = {
+        { text = "Some things don't fit in columns.", next = "BACK", reply = "So I am learning, rather late in my career.", fx = { affinity = 1 } },
+        { text = "Let's leave the horse on its shelf.", next = "BACK" },
+      },
+    },
+    tw_pl_keep = {
+      lines = { { id = "tw_pl_keep_l", text = "Constantly. A troll once tried to carry out a ham under his tunic, and he would have managed it if the ham had not been larger than he was. I fined him one mark and let him keep the bone, which I thought very generous of me." } },
+      choices = {
+        { text = "Generous, for you.", next = "BACK", reply = "I shall take that as the compliment it very nearly is.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    tw_pl_log = {
+      lines = { { id = "tw_pl_log_l", text = "My view precisely. The Dark Lady feeds the Defilers, the Defilers feed her, and the ledger stands between them like a well-dressed bridge. A soldier who pockets a turnip is stealing from his queen, whether he knows it or not." } },
+      choices = {
+        { text = "A well-dressed bridge. I'll remember that.", next = "BACK", reply = "Please do. I have very few admirers.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    tw_pl_spoils = {
+      lines = { { id = "tw_pl_spoils_l", text = "They did bleed, I grant you, and some of them leaked rather badly. But spoils taken privately are spoils I cannot count, and an army that cannot count its bread soon finds it has none. I shall pretend you did not say that." } },
+      choices = {
+        { text = "Pretend away. I meant every word.", next = "BACK", reply = "I know you did. That is precisely why I am pretending.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     w2_stock = {
       lines = {
         { id = "w2_stock_l", text = "The orcs wear out boots, the trolls wear out bowstrings, and the Forsaken wear out bandages, though not, perhaps, in the way you'd expect. I issue linen by the bolt to keep certain of our soldiers in one piece." },
@@ -1097,6 +1178,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? I am listening, and I am also adding." },
       },
       choices = {
+        { text = "What happens to the goods taken from the League?", next = "tw_plunder" },
         { text = "Show me what the Defilers offer.", next = "BUSINESS" },
         { text = "You keep a careful ledger.", next = "ledger" },
         { text = "What were you, before?", next = "before" },
@@ -1178,6 +1260,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    sg_apprentice = {
+      lines = {
+        { id = "sg_apprentice_l", narr = "He jerks his chin toward a young orc scrubbing pots behind the fire.", text = "That is Grubnak, and he is my apprentice because nobody else would take him. He burns the wings, oversalts the stew and eats more than he cooks. But he came to me from the Barrens hungry and with nothing, so I keep him." },
+      },
+      choices = {
+        { text = "Is he any good at all?", next = "sg_ap_good" },
+        { text = "Who taught you, when you were young?", next = "sg_ap_teacher" },
+        { text = "Work him hard. Discipline is what makes a cook.", next = "sg_ap_hard", fx = { align = { order = 1 } } },
+        { text = "Let him find his own way. He'll learn by burning.", next = "sg_ap_free", fx = { align = { order = -1 } } },
+        { text = "Leave the boy to his pots. Something else.", next = "BACK" },
+      },
+    },
+    sg_ap_good = {
+      lines = { { id = "sg_ap_good_l", text = "He has a good nose, and a nose cannot be taught. Last week he tasted my sauce and said it wanted more pepper, and he was right, and I did not speak to him until supper." } },
+      choices = {
+        { text = "Then he'll surpass you one day.", next = "BACK", reply = "One day. Not this one, and not soon.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    sg_ap_teacher = {
+      lines = { { id = "sg_ap_teacher_l", text = "Nobody. In the camps there was nothing to cook, and after Thrall freed us I learned by burning things until I stopped. Every buzzard wing I serve has a hundred bad ones behind it, and I remember each of them." } },
+      choices = {
+        { text = "Then Grubnak has a better start than you did.", next = "BACK", reply = "He does, and I tell him so every time he complains.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sg_ap_hard = {
+      lines = { { id = "sg_ap_hard_l", text = "Yes. I make him turn the spit from dawn, and he hates me for it, and his wings are better every week. A cook who is coddled cooks like a human, all bread and no fire." } },
+      choices = {
+        { text = "Hard words, but I've tasted human bread.", next = "BACK", reply = "Then you understand me.", fx = { affinity = 1 } },
+        { text = "Something else, Slagg.", next = "BACK" },
+      },
+    },
+    sg_ap_free = {
+      lines = { { id = "sg_ap_free_l", text = "Hm. That is how I learned, and it took me ten years and a burned hand. I will give him a little more room, perhaps, but if he burns the wings for Drum Fel's table, it is his hide." } },
+      choices = {
+        { text = "Fair enough. Room, and a watchful eye.", next = "BACK", reply = "An eye, and a ladle within reach.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
     w2_feast = {
       lines = {
         { id = "w2_feast_l", text = "Boar, roasted whole over a pit, with the fat basted back on every hour until the skin cracks. We did it once, when the first wind rider landed here, and Drum Fel ate until he had to sit down." },
@@ -1274,6 +1396,7 @@ P:NPC {
         { id = "h_again3", text = "Ask, then. The wings need turning soon." },
       },
       choices = {
+        { text = "Do you have an apprentice, Slagg?", next = "sg_apprentice" },
         { text = "Teach me what you know.", next = "BUSINESS" },
         { text = "Buzzard? People eat buzzard?", next = "buzzard" },
         { text = "Why should a warrior learn to cook?", next = "warrior" },
@@ -1719,6 +1842,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    hk_mule = {
+      lines = {
+        { id = "hk_mule_l", narr = "His face softens at once, which it does for nothing else in the camp.", text = "Her name is Bramble, and she has carried every spool and sack in this tent over the Thandol Span and up the Highland road. She bites soldiers, kicks gnomes and has never once lost a load to the wind. She's the only partner I've ever had who didn't ask for a share." },
+      },
+      choices = {
+        { text = "Where did you find a mule that tough?", next = "hk_mu_where" },
+        { text = "Has she ever been in real danger out here?", next = "hk_mu_danger" },
+        { text = "A mule that loyal deserves an easy pasture when she's old.", next = "hk_mu_pasture", fx = { align = { light = 1 } } },
+        { text = "Sell her when she slows down. Sentiment doesn't pay the tolls.", next = "hk_mu_sell", fx = { align = { light = -1 } } },
+        { text = "Can we talk about something besides the mule?", next = "BACK" },
+      },
+    },
+    hk_mu_where = {
+      lines = { { id = "hk_mu_where_l", text = "From a farmer outside Menethil who swore she was the worst-tempered beast in the Wetlands. He sold her to me for a silver and a jar of pickled eggs, and I've never made a better bargain, though I'd not tell him so." } },
+      choices = {
+        { text = "A superior tradesman spots a superior mule.", next = "BACK", reply = "Just so, friend! You've the makings of a tradesman yourself.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    hk_mu_danger = {
+      lines = { { id = "hk_mu_danger_l", text = "A pair of Highland raptors came at us on the road north of the Span last spring. Bramble kicked the first one into a ditch and the second thought better of it, and I'm told the Captain's scouts still tell the story to recruits." } },
+      choices = {
+        { text = "Remind me never to stand behind her.", next = "BACK", reply = "Nobody does, friend, and that's how we've both lived so long.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    hk_mu_pasture = {
+      lines = { { id = "hk_mu_pasture_l", text = "She'll have one, and I've picked it already: a little field above Southshore with a stream through it and no hills worth the name. I'll stand her there with a sack of oats and tell her she's retired, and she'll bite me for it, I expect." } },
+      choices = {
+        { text = "She'll have earned the bite.", next = "BACK", reply = "She's earned a dozen, and she's taken most of them already.", fx = { affinity = 1 } },
+        { text = "Let's leave Bramble to her oats.", next = "BACK" },
+      },
+    },
+    hk_mu_sell = {
+      lines = { { id = "hk_mu_sell_l", text = "Spoken like someone who's never been carried out of an ambush by one. I'm a tradesman, friend, not a knacker, and there are some things a superior sort of man doesn't put a price on." } },
+      choices = {
+        { text = "Perhaps I spoke too quickly.", next = "BACK", reply = "Perhaps you did. Bramble forgives faster than I do, mind.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     w2_odd = {
       lines = {
         { id = "w2_odd_l", text = "A gentleman from Dalaran wanted a pound of owlbeast feathers, plucked by moonlight. I sold him a pound of buzzard feathers plucked at noon, and he seemed perfectly happy with them." },
@@ -1768,6 +1931,7 @@ P:NPC {
         { id = "h_again3", text = "Yes? I've the afternoon, and you've the look of a customer." },
       },
       choices = {
+        { text = "Tell me about this mule of yours.", next = "hk_mule" },
         { text = "A trader should sell dry goods honestly, and say when they're damp.", next = "BACK", reply = "Exactly, friend, and that's why my mule carries a tarpaulin and my name carries weight.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the damp flux at full price. Nobody else is selling here.", next = "BACK", reply = "They'd buy it once, and then they'd hang my mule from the wall, and rightly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -1894,6 +2058,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    fr_home = {
+      lines = {
+        { id = "fr_home_l", narr = "He wipes his hands slowly on his apron before he answers.", text = "My wife, Merren, in Southshore, with our two girls and a roof that leaks over the kitchen. She writes every fortnight by Cedrik's gryphons, and every letter asks when I'm coming home. I came here for the hides and the League's coin, and I tell myself I'm staying for the same reasons." },
+      },
+      choices = {
+        { text = "Why not bring them here to the Pointe?", next = "fr_ho_bring" },
+        { text = "What does she write to you about?", next = "fr_ho_letters" },
+        { text = "Stay. The camp needs your hands more than Southshore does.", next = "fr_ho_stay", fx = { align = { order = 1 } } },
+        { text = "Go home to them. No camp is worth missing your girls.", next = "fr_ho_go", fx = { align = { order = -1 } } },
+        { text = "I'll leave you to your thoughts. Something else.", next = "BACK" },
+      },
+    },
+    fr_ho_bring = {
+      lines = { { id = "fr_ho_bring_l", text = "To a camp under a cliff, with ogres to the west and trolls to the east? No, Southshore has a wall and a garrison, and the worst it faces is the Forsaken at Tarren Mill. That's bad enough, mind you." } },
+      choices = {
+        { text = "A wall is a fair reason.", next = "BACK", reply = "It's the reason I give myself on cold nights.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    fr_ho_letters = {
+      lines = { { id = "fr_ho_letters_l", text = "The girls, mostly, and the roof, and the price of fish. The younger one has started drawing raptors in the margins, because I told her about them, and Merren says she won't sleep without one under her pillow." } },
+      choices = {
+        { text = "Send her a raptor tooth, then.", next = "BACK", reply = "I already have, wrapped in a scrap of good leather.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    fr_ho_stay = {
+      lines = { { id = "fr_ho_stay_l", text = "That's what the Captain says, more or less, and it's what I write to Merren. A camp that can't mend its straps can't hold its wall. I only wish it sounded as true at night as it does in the day." } },
+      choices = {
+        { text = "It's true either way.", next = "BACK", reply = "I'll hold on to that, then.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    fr_ho_go = {
+      lines = { { id = "fr_ho_go_l", text = "You sound like Merren, and you're both likely right. One more season, I keep saying, until the League holds the Basin. After that I'll take my racks home and cure hides on my own roof, leaks and all." } },
+      choices = {
+        { text = "Hold yourself to that season.", next = "BACK", reply = "I'll try, though I've promised it twice already.", fx = { affinity = 1 } },
+        { text = "Something else, Androd.", next = "BACK" },
+      },
+    },
     w2_cure = {
       lines = {
         { id = "w2_cure_l", text = "Under canvas, with the flaps tied down and a stone on every corner. The wind here dries a hide too fast, and a hide dried too fast cracks like old bark. You want it to take its time, like good cheese." },
@@ -1924,6 +2128,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? Ask away." },
       },
       choices = {
+        { text = "Is anyone waiting for you back home, Androd?", next = "fr_home" },
         { text = "A tanner should be honest about how well a hide was cured.", next = "BACK", reply = "Aye. A badly cured hide will rot on your back, and I'll not sell such a thing.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rush the curing and sell the hides fast. Profit's profit.", next = "BACK", reply = "Then you'll sell a rotten jerkin once, and nobody will buy from you again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -2079,6 +2284,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ds_mishap = {
+      lines = {
+        { id = "ds_mishap_l", narr = "He winces and rubs the back of his neck.", text = "Aye, an' I'll no' forget it. A lad from the Pointe drank what he thought was a healin' draught he'd brewed in his helmet, an' it turned out tae be a swiftness potion he'd bought off a gryphon rider. He ran halfway tae Hammerfall afore he could stop, an' the orcs were that surprised they let him run back." },
+      },
+      choices = {
+        { text = "What became of the lad afterwards?", next = "ds_mi_lad" },
+        { text = "How do you keep the vials straight now?", next = "ds_mi_labels" },
+        { text = "Only trained alchemists should brew. Stop the helmet brewing.", next = "ds_mi_ban", fx = { align = { order = 1 } } },
+        { text = "Let soldiers brew what they can. Rules won't keep them alive.", next = "ds_mi_free", fx = { align = { order = -1 } } },
+        { text = "I'd sooner hear about something else.", next = "BACK" },
+      },
+    },
+    ds_mi_lad = {
+      lines = { { id = "ds_mi_lad_l", text = "Sergeant Maclear gave him a week o' latrine duty, an' the whole camp calls him Swiftboots now. He's taken it well, mostly, an' he's the first one they send runnin' wi' a message when the gryphons are grounded." } },
+      choices = {
+        { text = "Every camp needs a fast runner.", next = "BACK", reply = "Aye, an' this one's the fastest fool in Arathi.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    ds_mi_labels = {
+      lines = { { id = "ds_mi_labels_l", text = "Wax seals, {g:lad|lass}. Red for healin', blue for mana, an' black for anythin' ye'd no' want tae drink by mistake. I press my own thumb intae every seal, so if there's no' a dwarf's thumbprint on it, it's no' from Drovnar." } },
+      choices = {
+        { text = "A thumbprint seal. That's clever.", next = "BACK", reply = "My father did the same wi' his kegs, an' nobody ever passed off a false Strongbrew stout.", fx = { affinity = 1 } },
+        { text = "Let's leave the vials for now.", next = "BACK" },
+      },
+    },
+    ds_mi_ban = {
+      lines = { { id = "ds_mi_ban_l", text = "I said as much tae the Captain, an' she agreed wi' me on paper. But the Basin doesnae wait for an alchemist tae finish his nap, so now I teach the lads tae brew properly instead o' lettin' them guess." } },
+      choices = {
+        { text = "Teaching them is better than forbidding them.", next = "BACK", reply = "That's what I tell myself when I'm scrubbin' helmets.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    ds_mi_free = {
+      lines = { { id = "ds_mi_free_l", text = "There's sense in that, an' I'll no' pretend otherwise. A soldier wi' a bad potion has a chance, an' a soldier wi' nae potion has none, so I sell them the vials an' I beg them tae label the blasted things." } },
+      choices = {
+        { text = "And to keep them out of their helmets.", next = "BACK", reply = "Hah! Aye, that too, though I've given up hope o' that one.", fx = { affinity = 1 } },
+        { text = "Let's turn to something else.", next = "BACK" },
+      },
+    },
     w2_brew = {
       lines = {
         { id = "w2_brew_l", text = "A wee batch behind the tent, in a keg I carried up on my own back. It's made wi' Highland barley an' rainwater, an' it's terrible, but it's mine, an' it's the only ale for thirty miles." },
@@ -2128,6 +2373,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? Speak up over the wind." },
       },
       choices = {
+        { text = "Has a potion ever gone wrong in this camp?", next = "ds_mishap" },
         { text = "An alchemist should sell sound glass, without hidden cracks.", next = "BACK", reply = "Aye, for a cracked vial's worse than nae vial, an' it'll leak on yer best boots.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the cracked vials cheap. Let the buyer beware.", next = "BACK", reply = "Let the buyer beware o' ye, more like, for I'll no' have that in my shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -2253,6 +2499,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ga_dead = {
+      lines = {
+        { id = "ga_dead_l", narr = "He grunts and looks toward the corner where the Forsaken keep their tents.", text = "They are quiet, they pay, and they do not eat my bread, so they are easy customers. But they buy rope and lamp oil and sacks in strange amounts, and none of them tells me what for. Drum Fel says they are Horde, and so I sell to them as Horde." },
+      },
+      choices = {
+        { text = "What do they buy the most?", next = "ga_de_buy" },
+        { text = "Has one of them ever done you a kindness?", next = "ga_de_kind" },
+        { text = "They are Horde. Trust them as you would any orc.", next = "ga_de_trust", fx = { align = { honor = 1 } } },
+        { text = "Watch them closely. The dead serve only their own queen.", next = "ga_de_watch", fx = { align = { honor = -1 } } },
+        { text = "I have a different question.", next = "BACK" },
+      },
+    },
+    ga_de_buy = {
+      lines = { { id = "ga_de_buy_l", text = "Empty sacks, which I sell them by the dozen, and Keena sells them salt by the barrel. One of Twing's clerks told me the sacks are for the Basin, for carrying off the League's grain, and I chose to believe him." } },
+      choices = {
+        { text = "A wise choice, in this fort.", next = "BACK", reply = "It is the choice that lets me sleep, warrior.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    ga_de_kind = {
+      lines = { { id = "ga_de_kind_l", text = "Once. The surgeon, Victor, found a grunt of mine with a fever the shaman could not break, and he sat with him through the night. He did not want thanks, and when I brought him bread, he gave it to the grunt." } },
+      choices = {
+        { text = "Then he has earned some trust.", next = "BACK", reply = "Some. I give it to him in small pieces, like bread to the sick.", fx = { affinity = 1 } },
+        { text = "Something else, Graud.", next = "BACK" },
+      },
+    },
+    ga_de_trust = {
+      lines = { { id = "ga_de_trust_l", text = "That is what the Warchief asks of us, and I will not argue with Thrall. They bleed in the Basin beside our warriors, and a corpse that fights for the Horde is still fighting for the Horde." } },
+      choices = {
+        { text = "Then we stand together.", next = "BACK", reply = "We do. Now buy something, and stand a little closer to my counter.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    ga_de_watch = {
+      lines = { { id = "ga_de_watch_l", text = "I watch everyone who walks through my door, warrior, living or dead. But I have seen what happens when the Horde turns on itself, and I will not be the one to begin it over sacks and lamp oil." } },
+      choices = {
+        { text = "Fair. Watching is not the same as turning.", next = "BACK", reply = "No. It is only being old, and still alive.", fx = { affinity = 1 } },
+        { text = "I'd rather talk about something else.", next = "BACK" },
+      },
+    },
     w2_march = {
       lines = {
         { id = "w2_march_l", text = "That the wagons win more battles than the warriors will admit. We left the camps with nothing, and Thrall's army ate because old orcs like me knew how to find grain the humans had hidden." },
@@ -2302,6 +2588,7 @@ P:NPC {
         { id = "h_again3", text = "More questions? Good, a warrior who asks lives longer." },
       },
       choices = {
+        { text = "How do you find the Forsaken who share this fort?", next = "ga_dead" },
         { text = "A trader of the Horde sells fair to every warrior.", next = "BACK", reply = "Yes. That is the way of the Horde, and that is my way.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell high to the humans who wander in. They deserve it.", next = "BACK", reply = "Humans do not wander into Hammerfall, and if they do, they do not live to shop.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your goods.", next = "BUSINESS" },

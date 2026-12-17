@@ -186,6 +186,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    jw_first = {
+      lines = {
+        { id = "jw_first_l", narr = "He sets down his awl and smiles slowly.", text = "I do, as every tauren does. In Mulgore a young brave goes out alone at dawn to bring back a single beast, and the tribe will not call him grown until he returns with it. I carried a spear taller than I was, and I came back with a plainstrider and a cut on my chin that my mother never let me forget." },
+      },
+      choices = {
+        { text = "What became of that plainstrider?", next = "jw_fi_strider" },
+        { text = "Who taught you to hunt?", next = "jw_fi_teacher" },
+        { text = "The rite should be hard. That's what gives it meaning.", next = "jw_fi_hard", fx = { align = { honor = 1 } } },
+        { text = "Sending children out alone is a needless risk.", next = "jw_fi_soft", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    jw_fi_strider = {
+      lines = { { id = "jw_fi_strider_l", text = "My mother tanned its hide, and I wore the bracers until my wrists grew too big for them. The feathers went on my father's totem, and the meat fed our whole lodge for a night, which felt like the greatest feast in Mulgore. I still keep one of those bracers, hanging there behind the counter." } },
+      choices = {
+        { text = "Keep it there. It's a fine reminder.", next = "BACK", reply = "It is. Every customer who asks about it hears the story, and you are no exception, friend.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jw_fi_teacher = {
+      lines = { { id = "jw_fi_teacher_l", text = "My father, a Hawkwing before me, who could track a zhevra across bare stone. He taught me to wait more than he taught me to throw, because a patient hunter needs only one spear. I was not a patient calf, and he told me so often." } },
+      choices = {
+        { text = "Patience is a hard lesson for the young.", next = "BACK", reply = "And harder still for the old, who think they have already learned it.", fx = { affinity = 1 } },
+        { text = "There's something else I'd ask you.", next = "BACK" },
+      },
+    },
+    jw_fi_hard = {
+      lines = { { id = "jw_fi_hard_l", text = "Yes. The Earth Mother does not make the plains easy, and a brave who has never been afraid on them has not truly walked them. I was afraid that morning, and I am glad of it now, because fear taught me to listen." } },
+      choices = {
+        { text = "Fear is a good teacher, if you listen.", next = "BACK", reply = "Spoken like one who has listened. Walk well, friend.", fx = { affinity = 1 } },
+        { text = "I'd like to change the subject.", next = "BACK" },
+      },
+    },
+    jw_fi_soft = {
+      lines = { { id = "jw_fi_soft_l", text = "Some of the younger tauren say the same, and since the Horde came I hear it more. But the braves never go out unwatched, whatever they believe; an elder always follows at a distance. We simply never tell them until they return." } },
+      choices = {
+        { text = "So the elders watch in secret. That's kind.", next = "BACK", reply = "It is the oldest kindness we have. Only don't tell the calves.", fx = { affinity = 1 } },
+        { text = "Let's talk about something else, Jahan.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I am Jahan Hawkwing. I sell leather armor cut from the beasts of the Barrens and Mulgore, and every piece was hunted with respect, so wear it with respect." },
@@ -196,6 +236,7 @@ P:NPC {
         { id = "h_again3", text = "Take your time. The leather isn't going anywhere, and neither am I." },
       },
       choices = {
+        { text = "Do you remember your own first hunt?", next = "jw_first" },
         { text = "Leather suits the Barrens better than plate.", next = "BACK", reply = "In this heat? Aye. A grunt in plate cooks before the centaur ever reach him.", fx = { align = { order = 1 } } },
         { text = "Plate beats leather every time.", next = "BACK", reply = "Then sweat in plate.", fx = { align = { order = -1 } } },
         { text = "Let me see your armor.", next = "BUSINESS" },
@@ -321,6 +362,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    wt_tabard = {
+      lines = {
+        { id = "wt_tabard_l", narr = "The counter gets a sharp brush before the answer comes.", text = "Mend them? I practically live inside them. Every grunt on that wall comes to me with a tabard torn, scorched or stained with something I refuse to name, and the Horde's red fades to pink in this sun unless somebody re-dyes it. A guard in a pink tabard frightens nobody, believe me." },
+      },
+      choices = {
+        { text = "What's the worst tabard anyone has brought you?", next = "wt_ta_worst" },
+        { text = "Who pays for all that mending?", next = "wt_ta_pay" },
+        { text = "A soldier should keep his uniform proper.", next = "wt_ta_proper", fx = { align = { order = 1 } } },
+        { text = "Nobody cares what a grunt wears in a fight.", next = "wt_ta_fight", fx = { align = { order = -1 } } },
+        { text = "Let's turn to something else.", next = "BACK" },
+      },
+    },
+    wt_ta_worst = {
+      lines = { { id = "wt_ta_worst_l", text = "One came back from the Kolkar with three spear holes in it and half a centaur's dinner down the front. The grunt inside it was fine, which I'll admit is the important part, but I scrubbed that cloth for two days and it still smells of burnt zhevra." } },
+      choices = {
+        { text = "You saved it, though. That's dedication.", next = "BACK", reply = "Of course I saved it. I don't throw away good wool.", fx = { affinity = 1 } },
+        { text = "I'll ask about something else.", next = "BACK" },
+      },
+    },
+    wt_ta_pay = {
+      lines = { { id = "wt_ta_pay_l", text = "The quartermaster, in theory, and in practice the grunts themselves, in coin or in favours. One of them fetched water for me for a week to pay for a sleeve. I'd rather have had the coin, but I'll say this for him, the water was very clean." } },
+      choices = {
+        { text = "Clean water's worth more than coin out here.", next = "BACK", reply = "Out here almost everything is worth more than coin, except the dust.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    wt_ta_proper = {
+      lines = { { id = "wt_ta_proper_l", text = "Thank you! A guard in a clean tabard tells every raider on the road that the Crossroads is watched by people who care. A guard in a rag tells them the opposite, and they notice, whatever the grunts like to think." } },
+      choices = {
+        { text = "Then keep stitching. The wall needs you.", next = "BACK", reply = "It does, though nobody on that wall will ever admit it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    wt_ta_fight = {
+      lines = { { id = "wt_ta_fight_l", text = "That's what every grunt says, right up until a messenger from Orgrimmar rides in and they all come running to me for a clean one. Nobody cares what they wear in a fight, perhaps, but everyone cares what they wear in front of the Warchief's people." } },
+      choices = {
+        { text = "Fair point. Vanity wins out in the end.", next = "BACK", reply = "It always does, and it pays for my thread.", fx = { affinity = 1 } },
+        { text = "Can we speak of other things?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Wrahk, and yes, I sell thread, dye and bolts of cloth here, of all places. The Crossroads gets plenty of tailors passing through, because everyone's clothes come apart on the road." },
@@ -331,6 +412,7 @@ P:NPC {
         { id = "h_again3", text = "What else? And mind your sleeve on the dye pots." },
       },
       choices = {
+        { text = "Do you mend the Crossroads guards' tabards?", next = "wt_tabard" },
         { text = "Clean cloth makes fine clothing.", next = "BACK", reply = "It does! Finally, someone listens.", fx = { align = { order = 1 } } },
         { text = "A little dust never hurt cloth.", next = "BACK", reply = "It does! Wipe your hands.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -466,6 +548,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mh_coin = {
+      lines = {
+        { id = "mh_coin_l", narr = "She laughs softly and dusts the flour from her hands.", text = "Then the traveller eats anyway, little one, and pays me when the road is kinder. The Earth Mother didn't grow the wheat for coin, and I won't let a hungry child walk past my oven. Mind you, the grunts have learned this, and some of them have been short of coin for three weeks running." },
+      },
+      choices = {
+        { text = "Who owes you the most, then?", next = "mh_co_owes" },
+        { text = "Doesn't giving bread away hurt your trade?", next = "mh_co_trade" },
+        { text = "Anyone hungry should be fed, coin or no coin.", next = "mh_co_feed", fx = { align = { light = 1 } } },
+        { text = "Those grunts are cheating you. Make them pay.", next = "mh_co_pay", fx = { align = { light = -1 } } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    mh_co_owes = {
+      lines = { { id = "mh_co_owes_l", text = "A grunt named Torvak, who eats two loaves every morning and promises me the coin after payday. Payday has come and gone four times now, but he carries my flour sacks in from the caravans without being asked, so I think we're even, though he doesn't know it." } },
+      choices = {
+        { text = "Don't tell him. He'll keep carrying the sacks.", next = "BACK", reply = "I wasn't going to, little one. Let him think he's in my debt.", fx = { affinity = 1 } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
+    mh_co_trade = {
+      lines = { { id = "mh_co_trade_l", text = "A little, I suppose, but bread is cheap to make and kindness is cheap to give, and both come back to you. The caravans hear about a baker who feeds the hungry, and they bring their grain to me first, before the orc cooks can bid for it." } },
+      choices = {
+        { text = "So generosity is good business after all.", next = "BACK", reply = "It is good everything, little one. Business is only part of it.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    mh_co_feed = {
+      lines = { { id = "mh_co_feed_l", text = "Yes, little one, that is what my grandmother taught me in Mulgore, and her grandmother taught her. A full belly makes a gentle heart, and the Barrens has few enough of those." } },
+      choices = {
+        { text = "Your grandmother sounds very wise.", next = "BACK", reply = "She was, and she baked better than I ever will.", fx = { affinity = 1 } },
+        { text = "I'd like to turn to another subject.", next = "BACK" },
+      },
+    },
+    mh_co_pay = {
+      lines = { { id = "mh_co_pay_l", text = "Make them pay with what, their spears? Those young ones stand on the wall all night so that I can bake in peace, and if a loaf is all I can give back, then a loaf is what they'll have." } },
+      choices = {
+        { text = "I suppose that's a fair trade, really.", next = "BACK", reply = "It's the fairest trade in the Crossroads, little one.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Moorane Hearthgrain, and I bake for the Crossroads, which means a great many hungry grunts and very little grain. Back home the wheat stands taller than a calf; here I make do. Buy a loaf, and eat it while it's warm." },
@@ -477,6 +599,7 @@ P:NPC {
         { id = "h_again3", text = "Go on, but don't let the bread go cold while you think." },
       },
       choices = {
+        { text = "What happens when a traveller can't pay for bread?", next = "mh_coin" },
         { text = "Mulgore grain makes the best bread.", next = "BACK", reply = "It does! The Earth Mother blesses it.", fx = { align = { light = 1 } } },
         { text = "Bread is bread, wherever it comes from.", next = "BACK", reply = "It is not. Pay, please.", fx = { align = { light = -1 } } },
         { text = "I'll buy some bread.", next = "BUSINESS" },
@@ -900,6 +1023,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    le_engrave = {
+      lines = {
+        { id = "le_engrave_l", narr = "He rubs his hands together so fast they nearly squeak.", text = "Custom orders, pal? Now you're talkin' my language, which is the language of the surcharge. Names, runes, little skulls, a portrait of your mother, I've got a fella in Ratchet who'll carve anything on anything, and I take a modest cut for the delivery. Modest by goblin standards, which is to say not very." },
+      },
+      choices = {
+        { text = "What's the strangest engraving you've ever sold?", next = "le_en_odd" },
+        { text = "Does a name make a blade any better?", next = "le_en_better" },
+        { text = "A blade should earn its name in battle.", next = "le_en_earn", fx = { align = { honor = 1 } } },
+        { text = "If I'm paying, I'll name it whatever I please.", next = "le_en_buy", fx = { align = { honor = -1 } } },
+        { text = "Let's get back to the other stuff.", next = "BACK" },
+      },
+    },
+    le_en_odd = {
+      lines = { { id = "le_en_odd_l", text = "An orc wanted 'Gutripper' on his axe, and my fella in Ratchet spelled it wrong, so now there's an orc out there swingin' 'Gutnipper' at the centaur. He came back to complain, and I told him the mistake was a rare collector's feature and charged him for the appraisal." } },
+      choices = {
+        { text = "You charged him more? That's impressive.", next = "BACK", reply = "Impressive's my middle name, pal, and my last name's Paid In Full.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    le_en_better = {
+      lines = { { id = "le_en_better_l", text = "Between you and me, pal, no, not one bit, because steel's steel. But a fella who's named his sword fights like he's got somethin' to live up to, and a fella who fights like that comes back alive to buy another one. So yes, in the way that matters to my ledger." } },
+      choices = {
+        { text = "So you're really selling confidence.", next = "BACK", reply = "Confidence, pal, is the one product that never runs out of stock.", fx = { affinity = 1 } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
+    le_en_earn = {
+      lines = { { id = "le_en_earn_l", text = "Ha! You sound like the old orc veterans, and they're good customers, so I won't argue. Tell you what: you go earn the name, you come back, and I'll engrave it at the hero's rate, which is the regular rate with a smile." } },
+      choices = {
+        { text = "Deal. I'll bring you a name worth carving.", next = "BACK", reply = "That's what I like to hear, pal. Heroes always come back to pay.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    le_en_buy = {
+      lines = { { id = "le_en_buy_l", text = "Now that's a customer after my own heart! Coin talks and the blade listens, that's what I always say. You want 'Destroyer of Worlds' on a copper dagger, pal, then you get it on a copper dagger, and I won't even laugh until you've gone." } },
+      choices = {
+        { text = "I'll take that as a compliment, I think.", next = "BACK", reply = "Take it however you like, pal, so long as you take it to the counter.", fx = { affinity = 1 } },
+        { text = "Something else, Lizzarik.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Lizzarik, weapons and armaments, by appointment or on the road. I go where the customers go and charge for the convenience, and my two friends here make sure the convenience is mine." },
@@ -911,6 +1074,7 @@ P:NPC {
         { id = "h_again3", text = "Still here? Good, standin' near the cart is free, for now." },
       },
       choices = {
+        { text = "Do you take custom orders, or engrave names on blades?", next = "le_engrave" },
         { text = "A good weapon is worth the price.", next = "BACK", reply = "Ha! Words to warm a peddler's heart, friend. Coin's even warmer.", fx = { align = { honor = 1 } } },
         { text = "Your weapons are overpriced junk.", next = "BACK", reply = "Jorb, show this one the road.", fx = { align = { honor = -1 } } },
         { text = "Show me what you've got.", next = "BUSINESS" },

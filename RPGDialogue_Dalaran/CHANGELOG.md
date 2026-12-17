@@ -2,6 +2,10 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.25.0 (2026-12-17): Voices Under the Ruins
+- The Arcane Sentry speaks as a construct, not a human guard.
+- Bankers have a Dalaran hello line.
+
 ## 1.24.0 (2026-11-30): Old Names, New Tales
 - Back replies that named the speaker are whole sentences now.
 

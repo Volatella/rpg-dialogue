@@ -1106,6 +1106,54 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    jg_runes = {
+      lines = {
+        { id = "jgr_default", narr = "He sets down his rod very carefully.", text = "Once, on a blade a Deathguard brought back from the Plaguelands, and it has troubled me ever since. The work was exquisite, and that is precisely what I cannot forgive it." },
+      },
+      choices = {
+        { text = "What made the work so exquisite?", next = "jg_ru_work" },
+        { text = "What became of the blade?", next = "jg_ru_blade" },
+        { text = "Some craft should be left unlearned, however fine it is.", next = "jg_ru_leave", fx = { align = { light = 1 } } },
+        { text = "Study it. If it's useful, it belongs to us now.", next = "jg_ru_learn", fx = { align = { light = -1 } } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    jg_ru_work = {
+      lines = {
+        { id = "jgrw_default", text = "Every rune fed the next, like links in a chain, so that the blade drank a little from whatever it cut and passed it on to its bearer. No enchanter of Lordaeron ever managed that, and I suspect the cost was paid by someone who did not agree to it." },
+      },
+      choices = {
+        { text = "A dreadful sort of genius.", next = "BACK", reply = "Precisely, and the dreadful part is the only part I refused to admire.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
+    jg_ru_blade = {
+      lines = {
+        { id = "jgrb_default", text = "I ground it to dust myself, and the dust came out black and cold and would not settle in the bowl. I sealed it in a lead jar and gave it to the apothecaries, who were far too pleased to have it." },
+      },
+      choices = {
+        { text = "I hope they handled it carefully.", next = "BACK", reply = "They handle everything carefully. It's what they do afterwards that concerns me." },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    jg_ru_leave = {
+      lines = {
+        { id = "jgrl_default", text = "I tell myself so every time I open my notebook to the page where I copied them. An artisan who can't resist a beautiful thing is no artisan at all, only a magpie with a rod." },
+      },
+      choices = {
+        { text = "Then close the notebook.", next = "BACK", reply = "I do, every time. The trouble is that I keep opening it.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    jg_ru_learn = {
+      lines = {
+        { id = "jgrn_default", text = "A soldier's logic, and not a stupid one. I copied three of the runes before I ground the blade, and I've never once drawn them on steel, but I know exactly where the notebook is, and that is a kind of answer." },
+      },
+      choices = {
+        { text = "Keep it close, then.", next = "BACK", reply = "Closer than you'd think, and under a lock even Ophelia Montague would admire." },
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
     w3_finest = {
       lines = {
         { id = "w3_finest_1", text = "A longsword in the palace armoury, worked by my master's master, that rang like a bell when it was drawn and held its edge through a whole campaign. It went north with the prince's expedition to Northrend, and nothing that went north with him came home as it left." },
@@ -1136,6 +1184,7 @@ P:NPC {
       choices = {
         { text = "An enchanter should tell the buyer exactly what the rune does.", next = "BACK", reply = "Always. An enchantment misunderstood is an enchantment wasted.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell them it's a greater enchantment. They'll never know the difference.", next = "BACK", reply = "They'll know when the sword stops glowing in the middle of a fight.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Have you ever studied the runes the Scourge carve on their blades?", next = "jg_runes" },
         { text = "What separates an artisan from the rest?", next = "artisan" },
         { text = "You learned your craft somewhere fine, by the look of it.", next = "learned" },
         { text = "Isn't dust just dust?", next = "dust" },

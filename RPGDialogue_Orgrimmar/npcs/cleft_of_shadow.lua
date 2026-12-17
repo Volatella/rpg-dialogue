@@ -740,6 +740,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    hg_chasm = {
+      lines = {
+        { id = "hg_chasm_l", narr = "He jerks a thumb toward the glowing cave mouth without looking up.", text = "Troggs, mostly, and fire elementals when the deep is restless, and lately cultists in black and red who call themselves the Searing Blade. They walk up past my stall as if I'm not here, and twice now they've tried to pay me in stolen coin. I count that too, before I throw it back at them." },
+      },
+      choices = {
+        { text = "Why doesn't the Warchief simply seal it up?", next = "hg_ch_seal" },
+        { text = "Have the cultists ever threatened you?", next = "hg_ch_threat" },
+        { text = "Send the guards down there and clear it out properly.", next = "hg_ch_guards", fx = { align = { order = 1 } } },
+        { text = "Leave it to adventurers. They'll clear it for the loot.", next = "hg_ch_adv", fx = { align = { order = -1 } } },
+        { text = "Never mind the chasm. Something else.", next = "BACK" },
+      },
+    },
+    hg_ch_seal = {
+      lines = { { id = "hg_ch_seal_l", text = "Because Orgrimmar sits on top of a great hole full of fire, and nobody can seal a mountain. The Warchief says it's watched, and it is, by me mostly, because I'm the one sitting next to it." } },
+      choices = {
+        { text = "So you're the Horde's guard on the chasm, then.", next = "BACK", reply = "For no pay and a bad back, aye. Buy some candles, and I'll call that a wage.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hg_ch_threat = {
+      lines = { { id = "hg_ch_threat_l", text = "Once, with a dagger and a great deal of talk about fire and purity. I told him my sulfur would burn hotter than his little blade, and he believed me, which is lucky, because it won't." } },
+      choices = {
+        { text = "That's a bold bluff to make.", next = "BACK", reply = "It's not a bluff if nobody calls it. Remember that, and you'll do well in the Cleft.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    hg_ch_guards = {
+      lines = { { id = "hg_ch_guards_l", text = "That's what I've told every captain who walks past, and they all nod and none of them go. When they finally do it, I'll sell them torches at cost, and I've never said that to anyone before." } },
+      choices = {
+        { text = "I'll hold you to that price.", next = "BACK", reply = "You won't, because you're not a captain. Nice try, though." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    hg_ch_adv = {
+      lines = { { id = "hg_ch_adv_l", text = "Adventurers, aye, the ones who come back up singed and want burn salve from a reagent stall. They do clear it out now and then, I'll grant you, but it never stays empty for long." } },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Hagrus, and I sell reagents. Mages want powder, shamans want ankhs, warlocks want soul shards they think I keep under the counter, and I sell what I've got and argue about the rest like any honest orc." },
@@ -751,6 +790,7 @@ P:NPC {
         { id = "h_again2", text = "Still here? Then ask, and be quick about it, because my powder doesn't count itself." },
       },
       choices = {
+        { text = "What crawls up out of Ragefire Chasm?", next = "hg_chasm" },
         { text = "Why sell reagents down here in the Cleft?", next = "cleft" },
         { text = "Who's your worst customer?", next = "worst" },
         { text = "Why are you always counting?", next = "count" },

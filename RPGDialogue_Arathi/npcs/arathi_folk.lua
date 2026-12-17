@@ -422,6 +422,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    dv_enemy = {
+      lines = {
+        { id = "dv_enemy_l", narr = "He pauses with a scalpel half wiped, and his jaw clicks.", text = "I have, once, and I would again, though the Deathmaster would rather I did not mention it. A League footman was left behind at the Basin's farm with an arrow in his thigh, and Mortis brought him to me for questioning. He could not answer questions while he was bleeding to death, so I stopped him bleeding first." },
+      },
+      choices = {
+        { text = "What became of him afterwards?", next = "dv_en_after" },
+        { text = "Did the Deathmaster punish you for it?", next = "dv_en_dwire" },
+        { text = "A healer's duty is to every wounded body, friend or foe.", next = "dv_en_duty", fx = { align = { light = 1 } } },
+        { text = "Let the enemy bleed. Our own wounded come first, always.", next = "dv_en_ours", fx = { align = { light = -1 } } },
+        { text = "Let's leave the footman there. Something else.", next = "BACK" },
+      },
+    },
+    dv_en_after = {
+      lines = { { id = "dv_en_after_l", text = "He was exchanged for two of ours, which Twing tells me was a very good rate. He thanked me on the way out, then saw my face properly and was sick on my boots, which I have decided to count as a review." } },
+      choices = {
+        { text = "A mixed review, then.", next = "BACK", reply = "The best I have had from the living in years.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    dv_en_dwire = {
+      lines = { { id = "dv_en_dwire_l", text = "Dwire called it a waste of thread, and I told her thread is cheaper than ignorance. A dead prisoner tells you nothing, while a living one told Mortis which roads the League's wagons use, and the Defilers ate well that week." } },
+      choices = {
+        { text = "So mercy paid for itself.", next = "BACK", reply = "It usually does, though nobody ever believes it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    dv_en_duty = {
+      lines = { { id = "dv_en_duty_l", text = "Spoken like a surgeon, and I wish more of the living thought so. Flesh is flesh on my table, whatever colours it wore that morning, and I swore an oath in Lordaeron that the plague did not unswear." } },
+      choices = {
+        { text = "Then the oath outlived you.", next = "BACK", reply = "Quite a few things did. That one I am glad of.", fx = { affinity = 1 } },
+        { text = "Something else, Doctor.", next = "BACK" },
+      },
+    },
+    dv_en_ours = {
+      lines = { { id = "dv_en_ours_l", text = "Our own do come first, and if the tent is full, the footman waits outside with the crows. But an empty cot and a bleeding man is a sum even a grunt can do, and I am rather better at sums than most grunts." } },
+      choices = {
+        { text = "Fair. First our own, then the rest.", next = "BACK", reply = "That is triage, and you have just passed the first lesson.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
     w2_tools = {
       lines = {
         { id = "w2_tools_l", text = "Boiling water, strong spirits and a great deal of shouting at grunts who touch them. The Highlands are filthy, and a wound that festers kills more slowly but more surely than any ogre club." },
@@ -456,6 +496,7 @@ P:NPC {
         { id = "h_again", text = "What else? Speak while I sterilise these tools." },
       },
       choices = {
+        { text = "Would you treat a wounded soldier of the League?", next = "dv_enemy" },
         { text = "What's the examination?", next = "exam", when = { questBefore = Q_TRIAGE } },
         { text = "A Forsaken doctor? Who were you before?", next = "past" },
         { text = "Why does the Horde need you?", next = "need" },
@@ -581,6 +622,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    nj_cleaver = {
+      lines = {
+        { id = "nj_cleaver_l", narr = "He holds it up to the light, and the edge winks.", text = "Older than my da, even. My grandda forged it in Kharanos for butcherin' rams, an' then the Horde came over the mountains in the Second War, an' he found it took an orc's arm off near as clean. It's been in the family since, an' it's cut more mutton than any blade in Khaz Modan." },
+      },
+      choices = {
+        { text = "Who taught you to use it?", next = "nj_cl_taught" },
+        { text = "How do you keep the edge so fine?", next = "nj_cl_edge" },
+        { text = "An heirloom like that belongs on a wall, not a chopping block.", next = "nj_cl_wall", fx = { align = { order = 1 } } },
+        { text = "A blade's meant to work. Your grandda would agree.", next = "nj_cl_work", fx = { align = { order = -1 } } },
+        { text = "Put the cleaver down. I've another question.", next = "BACK" },
+      },
+    },
+    nj_cl_taught = {
+      lines = { { id = "nj_cl_taught_l", text = "My da, wi' a whole ram an' a great deal o' shoutin'. He'd make me cut a joint, then cook it an' eat it, so I'd learn what a bad cut tasted like. I learned fast, for I was a hungry lad." } },
+      choices = {
+        { text = "Hunger's a fine teacher.", next = "BACK", reply = "The finest, an' the cheapest.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    nj_cl_edge = {
+      lines = { { id = "nj_cl_edge_l", text = "A whetstone from Loch Modan an' an hour every night after the camp's eaten. Jannos offered tae grind it on his wheel once, an' I near took his hand off, so now he asks first." } },
+      choices = {
+        { text = "A wise smith, Jannos.", next = "BACK", reply = "Wise enough tae keep both hands, anyway.", fx = { affinity = 1 } },
+        { text = "Something else, Narj.", next = "BACK" },
+      },
+    },
+    nj_cl_wall = {
+      lines = { { id = "nj_cl_wall_l", text = "My mam said the same, an' she hung it over the hearth for three years after Grandda passed. Then the meat went bad for want o' a proper cut, an' she took it down herself. Still, I'll hang it up when I'm done, an' no' a day before." } },
+      choices = {
+        { text = "That seems a fair bargain.", next = "BACK", reply = "It is, an' the cleaver hasnae complained yet.", fx = { affinity = 1 } },
+        { text = "Let's leave it there. Something else.", next = "BACK" },
+      },
+    },
+    nj_cl_work = {
+      lines = { { id = "nj_cl_work_l", text = "He would, an' he'd box my ears for keepin' it idle. A blade that sits on a wall is a decoration, an' a dwarf who keeps decorations should've been born an elf." } },
+      choices = {
+        { text = "Spoken like a true dwarf.", next = "BACK", reply = "There's nae other kind worth speakin' like.", fx = { affinity = 1 } },
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
     w2_fresh = {
       lines = {
         { id = "w2_fresh_l", text = "Salt, smoke an' the wind, which is the one thing the Highlands give for free. I hang the haunches on the north side o' the cliff, where the cold comes off the sea, an' they keep a fortnight." },
@@ -626,6 +707,7 @@ P:NPC {
         { id = "h_again", text = "What else? I've a carcass waitin' on me, so quick now." },
       },
       choices = {
+        { text = "That cleaver looks older than you, Narj.", next = "nj_cleaver" },
         { text = "Food in a hungry camp should be shared out fairly.", next = "BACK", reply = "Aye, an' that's how I ration it, a fair portion each, soldier or refugee.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the best cuts to whoever pays most, and let the rest go hungry.", next = "BACK", reply = "Then ye'd have a riot by supper, an' I'd be the first one they'd come for.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your meat.", next = "BUSINESS" },
@@ -741,6 +823,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    tl_orphans = {
+      lines = {
+        { id = "tl_orphans_l", narr = "He looks along the kennels and is silent for a long breath.", text = "They wait. A wolf will wait at the gate for a moon or more, and a cat will stop eating until I coax it with blood from Uttnar's block. I have three such beasts now, and I feed them first, because grief makes them weak." },
+      },
+      choices = {
+        { text = "How long do you keep them?", next = "tl_or_long" },
+        { text = "Do they ever take to a new master?", next = "tl_or_new" },
+        { text = "Give them to young hunters who need a beast.", next = "tl_or_give", fx = { align = { order = 1 } } },
+        { text = "Set them loose in the hills. They were wild once.", next = "tl_or_free", fx = { align = { order = -1 } } },
+        { text = "Let them rest. I had another question.", next = "BACK" },
+      },
+    },
+    tl_or_long = {
+      lines = { { id = "tl_or_long_l", text = "Until they decide. One old wolf waited at the gate for two winters, and then one morning he walked out to the hills and did not come back. I did not stop him, for it was his choice to make." } },
+      choices = {
+        { text = "That was a kindness.", next = "BACK", reply = "It was what he asked of me, in the way wolves ask.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    tl_or_new = {
+      lines = { { id = "tl_or_new_l", text = "Some do, if the new hunter is patient and does not try to be the old one. A beast knows its master's smell, and it will not be fooled by a borrowed saddle. It must agree again, from the beginning." } },
+      choices = {
+        { text = "Trust must be earned twice, then.", next = "BACK", reply = "Twice, and the second time is harder.", fx = { affinity = 1 } },
+        { text = "Something else, Tharlidun.", next = "BACK" },
+      },
+    },
+    tl_or_give = {
+      lines = { { id = "tl_or_give_l", text = "That is what I do, when a beast is ready. A young hunter needs a beast that knows the hills, and a grieving beast needs work, and the Horde needs both. It is a good trade, and nobody is cheated." } },
+      choices = {
+        { text = "A good trade for all of them.", next = "BACK", reply = "Yes. Even the beast thinks so, after a while.", fx = { affinity = 1 } },
+        { text = "I have another question.", next = "BACK" },
+      },
+    },
+    tl_or_free = {
+      lines = { { id = "tl_or_free_l", text = "Some I do, the ones who will eat from no hand but the dead one's. The hills are hard, but they are free, and a wolf who chooses them is not lost to the Horde. He is only going home." } },
+      choices = {
+        { text = "Freedom is something every orc understands.", next = "BACK", reply = "It is. We were caged on this ground once, as you know.", fx = { affinity = 1 } },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
     w2_hard = {
       lines = {
         { id = "w2_hard_l", text = "A raptor a troll hunter left with me before he went east. It eats twice what a wolf eats and bites twice as often, and it has not forgiven me for taking its saddle off. I like it very much." },
@@ -787,6 +909,7 @@ P:NPC {
         { id = "h_again", text = "Something more? Speak plainly, and slowly. The grey one bites strangers who wave their hands about." },
       },
       choices = {
+        { text = "What becomes of beasts whose masters never return?", next = "tl_orphans" },
         { text = "I need to stable my pet.", next = "BUSINESS" },
         { text = "How did you get those bites?", next = "bites" },
         { text = "Does Hammerfall mean anything to you?", next = "hammerfall" },
@@ -902,6 +1025,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    kg_gran = {
+      lines = {
+        { id = "kg_gran_l", narr = "She stops counting, which she does for very little.", text = "My grandmother, Gasha. In the internment camps she traded bone carvings and scraps of cloth with the human guards for salt and extra bread, and half our barracks lived through the winters on her bargains. She never lifted an axe, and she kept more orcs alive than any warrior I know." },
+      },
+      choices = {
+        { text = "Did the guards ever cheat her?", next = "kg_gr_cheat" },
+        { text = "Is she still living?", next = "kg_gr_alive" },
+        { text = "Bargaining with jailers is beneath an orc. She should have fought.", next = "kg_gr_fight", fx = { align = { honor = 1 } } },
+        { text = "She did right. A living people can take back its pride.", next = "kg_gr_right", fx = { align = { honor = -1 } } },
+        { text = "Back to business. I had another question.", next = "BACK" },
+      },
+    },
+    kg_gr_cheat = {
+      lines = { { id = "kg_gr_cheat_l", text = "Always, and she let them, a little, so they would come back. A guard who thinks he is cheating you trades twice as often, she said, and you take your profit on the second trade." } },
+      choices = {
+        { text = "She sounds shrewder than the guards.", next = "BACK", reply = "She was shrewder than everyone. I am only fast.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    kg_gr_alive = {
+      lines = { { id = "kg_gr_alive_l", text = "She lives in Orgrimmar, in the Valley of Honor, and she sells nothing now but advice, which she charges for. Every caravan I send east carries a sack of Highland salt for her, and every one comes back with a letter telling me my prices are too low." } },
+      choices = {
+        { text = "Then your prices are her fault.", next = "BACK", reply = "Everything good about me is her fault. Tell no one.", fx = { affinity = 1 } },
+        { text = "Something else, Keena.", next = "BACK" },
+      },
+    },
+    kg_gr_fight = {
+      lines = { { id = "kg_gr_fight_l", text = "Fight with what? Bare hands against human steel, while the lethargy sat on us like a sickness? Warriors said what you say, and many of them are buried by the camp walls. She chose to keep children fed, and I was one of them." } },
+      choices = {
+        { text = "I spoke too quickly. Forgive me.", next = "BACK", reply = "Hm. You are not the first, and at least you know it.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    kg_gr_right = {
+      lines = { { id = "kg_gr_right_l", text = "That is what she said when the warriors spat at her, and then Thrall came, and the walls fell, and she was alive to see it. Pride can wait. Bread does not." } },
+      choices = {
+        { text = "Pride can wait. Bread does not. I'll remember it.", next = "BACK", reply = "Good. It is the only free thing I will ever sell you.", fx = { affinity = 1 } },
+        { text = "Let me take this another way.", next = "BACK" },
+      },
+    },
     w2_late = {
       lines = {
         { id = "w2_late_l", text = "I raise my prices on what's left, and I write to Orgrimmar, and I complain to Drum Fel. In that order, because the first one's the only one that does me any good." },
@@ -945,6 +1108,7 @@ P:NPC {
         { id = "h_again", text = "What else? Be quick, the line's growing, and every one of them owes me money." },
       },
       choices = {
+        { text = "Was there a trader in your family before you?", next = "kg_gran" },
         { text = "A trader of the Horde keeps fair weights for her people.", next = "BACK", reply = "Good. The Horde is family, and a trader who cheats family is no orc of mine.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cheat the travellers. Hammerfall's warriors won't care.", next = "BACK", reply = "They would care, and so would I, for a cheat brings shame on the whole fort.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your goods.", next = "BUSINESS" },

@@ -466,6 +466,46 @@ P:NPC {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
+    ck_flew = {
+      lines = {
+        { id = "ck_flew_l", narr = "Her eyes go bright, an' she glances over tae see if Howin's listenin'.", text = "Did I ever! I was the fastest lass at the Peak once, dear, an' I flew a grey hen called Windsong over every hill between here an' the sea. That's how I met Howin, as it happens; he was a lad on foot at the bottom o' the cliffs, an' I very nearly landed on him." },
+      },
+      choices = {
+        { text = "You nearly landed on Howin?", next = "ck_fl_howin" },
+        { text = "What became of Windsong?", next = "ck_fl_wind" },
+        { text = "The Peak needs its young folk at home.", next = "ck_fl_home", fx = { align = { order = 1 } } },
+        { text = "Young folk should fly far while they can.", next = "ck_fl_far", fx = { align = { order = -1 } } },
+        { text = "Let's talk about something else, Claira.", next = "BACK" },
+      },
+    },
+    ck_fl_howin = {
+      lines = { { id = "ck_fl_howin_l", text = "Flat on his back in the heather, dear, wi' a basket o' eggs he'd been sent tae fetch. Every egg broken, an' he looked up at me an' said I was the best thing that ever fell out o' the sky. I married him the next spring, an' he still tells the story at every feast." } },
+      choices = {
+        { text = "He sounds like he meant every word.", next = "BACK", reply = "He did, the old charmer, an' he still does.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    ck_fl_wind = {
+      lines = { { id = "ck_fl_wind_l", text = "She lived a long life an' a good one, an' when she grew too old tae fly, she sat on the high ledge an' watched the young ones go. Her granddaughter's in the aviary now, a cheeky thing wi' the same grey feathers, an' I bring her scraps when Talonaxe isnae lookin'." } },
+      choices = {
+        { text = "Your secret's safe from Talonaxe with me.", next = "BACK", reply = "Bless ye, dear. He'd scold me for a week.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    ck_fl_home = {
+      lines = { { id = "ck_fl_home_l", text = "Aye, there's sense in that, an' my mother said the same tae me every time I flew off. Somebody has tae mind the nests an' feed the riders an' remember the old songs. I did my wanderin', then I came home an' did my mindin', an' I'm glad o' both." } },
+      choices = {
+        { text = "There's room in a life for both.", next = "BACK", reply = "There is, dear, if ye live long enough.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    ck_fl_far = {
+      lines = { { id = "ck_fl_far_l", text = "That's what I'd have said at yer age, an' I did say it, loudly. See every hill an' every sea, dear, an' then come home an' tell the old folk all about it. The Peak will still be here; it always is." } },
+      choices = {
+        { text = "I'll come back and tell you, then.", next = "BACK", reply = "Ye'd better, dear. I'll have the kettle on.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -477,6 +517,7 @@ P:NPC {
         { id = "h_again3", text = "Aye? Ask away, I like the company." },
       },
       choices = {
+        { text = "Did you ever ride a gryphon yourself, Claira?", next = "ck_flew" },
         { text = "Tell me about the gryphons.", next = "gryphons" },
         { text = "How long have you lived here?", next = "long" },
         { text = "What does Howin do all day?", next = "howin" },

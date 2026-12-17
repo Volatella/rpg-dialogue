@@ -475,6 +475,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    ym_poison = {
+      lines = {
+        { id = "ym_poison_l", narr = "He lowers his voice and glances toward the door.", text = "Not to sell, because the rogues get their poisons from their own trainers and they're very particular about it. But I study them, because every antidote starts as somebody else's poison. Last month a grunt came in green from a Venture Company dart, and I had him on his feet by supper, because I'd brewed that very poison myself the week before." },
+      },
+      choices = {
+        { text = "How do you test a poison safely?", next = "ym_po_test" },
+        { text = "Who taught you about poisons?", next = "ym_po_teach" },
+        { text = "Poison is a coward's weapon. No orc should use it.", next = "ym_po_coward", fx = { align = { honor = 1 } } },
+        { text = "A dead enemy is dead, however you managed it.", next = "ym_po_dead", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something less deadly.", next = "BACK" },
+      },
+    },
+    ym_po_test = {
+      lines = { { id = "ym_po_test_l", text = "Safely? On rats, mostly, and on myself once, which I don't recommend. I lost the feeling in my tongue for three days, and Whuut says it was the quietest week this shop has ever had." } },
+      choices = {
+        { text = "Whuut must have enjoyed that week.", next = "BACK", reply = "Far too much. He kept offering me peppers to see if I'd notice.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    ym_po_teach = {
+      lines = { { id = "ym_po_teach_l", text = "An old Forsaken apothecary who came over on the zeppelin, stayed a week, and asked me endless questions about Durotar's scorpids. I learned more from his questions than from anyone's answers, though I counted my vials after he left." } },
+      choices = {
+        { text = "Did any of them go missing?", next = "BACK", reply = "Two, and he left a recipe in their place, which I suppose is fair.", fx = { affinity = 1 } },
+        { text = "I had something else on my mind.", next = "BACK" },
+      },
+    },
+    ym_po_coward = {
+      lines = { { id = "ym_po_coward_l", text = "Plenty of grunts agree with you, and they say it loudly, right up until a Venture Company dart is sticking out of them. I'll keep studying poisons so I can keep curing them, and leave the using to others." } },
+      choices = {
+        { text = "That seems a fair place to stand.", next = "BACK", reply = "It's the only place I can stand without falling over, which is good enough for me." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    ym_po_dead = {
+      lines = { { id = "ym_po_dead_l", text = "Spoken like a rogue, or like someone who's never had to clean up after one. I won't argue with you, but I'll keep an antidote handy whenever you're in the shop." } },
+      choices = {
+        { text = "I would rather hear about something else.", next = "BACK" },
+      },
+    },
     w2batch = {
       lines = { { id = "w2bt_default", text = "Fire oil, a whole barrel of it, for the Warsong in Ashenvale, who want something that will light a wet tree on the first try. It's meant to be stable, mostly, which is why Whuut is stirring it and not me." } },
       choices = {
@@ -500,6 +539,7 @@ P:NPC {
         { id = "h_again2", text = "Quick, quick, ask me something before this boils over, because it will, it always does." },
       },
       choices = {
+        { text = "Do you ever brew poisons?", next = "ym_poison" },
         { text = "What's the strangest potion you've made?", next = "strange" },
         { text = "Who buys the most potions?", next = "who" },
         { text = "Why do you keep sniffing everything?", next = "nose" },
@@ -742,6 +782,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    fk_supply = {
+      lines = {
+        { id = "fk_supply_l", narr = "She pulls a crumpled bill of lading from her apron and scowls at it.", text = "Ratchet, mostly, by caravan through the Barrens, and every goblin between here and the coast takes his cut along the way. The thread comes from the tauren, the salt from the coast, and the flux from wherever a smith has any to spare. If a caravan is late, I know before the Warchief does, because half the Drag comes asking me why." },
+      },
+      choices = {
+        { text = "What happens when a caravan doesn't arrive?", next = "fk_su_late" },
+        { text = "Do the goblins ever try to cheat you?", next = "fk_su_cheat" },
+        { text = "The Horde should guard those roads and make its own goods.", next = "fk_su_own", fx = { align = { order = 1 } } },
+        { text = "Let the goblins haggle. Free trade keeps your stalls full.", next = "fk_su_free", fx = { align = { order = -1 } } },
+        { text = "Enough about caravans. Something else, Felika.", next = "BACK" },
+      },
+    },
+    fk_su_late = {
+      lines = { { id = "fk_su_late_l", text = "Then I ration, and I hate rationing, because it means selling people one of something. The last time the Kolkar hit a caravan near the Crossroads, I had crafters queued round the corner, and I sold vials two at a time instead of five." } },
+      choices = {
+        { text = "Two at a time? You must have suffered.", next = "BACK", reply = "I did, and I made sure everyone in the queue heard about it. Never again, if I can help it.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    fk_su_cheat = {
+      lines = { { id = "fk_su_cheat_l", text = "Every one of them tries, so I weigh every sack in front of them and let them watch me catch it. A goblin doesn't mind being caught, I've found, as long as you're polite about it and buy from him again." } },
+      choices = {
+        { text = "So you keep buying from the cheats?", next = "BACK", reply = "Everyone's a cheat in Ratchet. At least these ones know I'll notice.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    fk_su_own = {
+      lines = { { id = "fk_su_own_l", text = "I'd like that, and so would every crafter on the Drag, but the Horde has wars to fight before it has spinning wheels to turn. Until then I'll take the goblins and their prices." } },
+      choices = {
+        { text = "One day, perhaps.", next = "BACK", reply = "One day, and I'll still be here selling it by the crate." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    fk_su_free = {
+      lines = { { id = "fk_su_free_l", text = "Grumbling's free, so I'll keep doing it, but you're not wrong. A full stall and a lighter purse beats an empty stall and a full one." } },
+      choices = {
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
     w2one = {
       lines = { { id = "w2on_default", text = "Because I buy it in crates of fifty, and every single one I sell means a crate with a gap in it. A crafter who buys one vial comes back for the second at sundown, and the third tomorrow, and I've counted that crate three times instead of once." } },
       choices = {
@@ -763,6 +842,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then, but if you're about to buy just one of something, I'll want a reason." },
       },
       choices = {
+        { text = "Where do all your supplies come from?", next = "fk_supply" },
         { text = "Who are your best customers?", next = "best" },
         { text = "What do people always forget?", next = "forget" },
         { text = "What do you make of the Droffers?", next = "droffers" },

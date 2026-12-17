@@ -546,6 +546,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    sy_shield = {
+      lines = {
+        { id = "sy_shield_l", narr = "He knocks his knuckles on a battered round shield hanging by the rack.", text = "When I was young, most grunts thought a shield was for humans and cowards, and the Alliance footmen taught us otherwise one battle at a time. A line of footmen with good shields stopped more orc charges than any wall of stone. Now I make every warrior who comes here carry one for a week, and they all hate me for it." },
+      },
+      choices = {
+        { text = "Why make them carry it for a whole week?", next = "sy_sh_week" },
+        { text = "What makes a good shield, then?", next = "sy_sh_good" },
+        { text = "A shield guards the warrior beside you. Hold the line.", next = "sy_sh_line", fx = { align = { order = 1 } } },
+        { text = "A shield slows you down. Strike first and strike hard.", next = "sy_sh_first", fx = { align = { order = -1 } } },
+        { text = "Put the shield down. Something else, Sayoc.", next = "BACK" },
+      },
+    },
+    sy_sh_week = {
+      lines = { { id = "sy_sh_week_l", text = "Because by the third day they stop thinking about it, and by the seventh they reach for it without looking. That's the only way to learn anything properly, and it's how I learned every weapon on that rack." } },
+      choices = {
+        { text = "And do they keep it after the week?", next = "BACK", reply = "Half of them do, and the other half come back with a dent somewhere they'd rather not show me.", fx = { affinity = 1 } },
+        { text = "There's something else I wanted to ask.", next = "BACK" },
+      },
+    },
+    sy_sh_good = {
+      lines = { { id = "sy_sh_good_l", text = "One you can lift all day, with straps that won't snap and a rim of iron, because the wood always splits first at the edge. The pretty ones with wolves painted on them are for parades, and Orgrimmar doesn't hold many parades." } },
+      choices = {
+        { text = "Plain and heavy, like the rest of your advice.", next = "BACK", reply = "Plain and heavy keeps you alive. Pretty puts you on Arnok's chalk wall.", fx = { affinity = 1 } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
+    sy_sh_line = {
+      lines = { { id = "sy_sh_line_l", text = "That's the lesson the footmen taught us, and it cost us dearly to learn it. A Horde that holds together can take a beating and still be standing at sundown." } },
+      choices = {
+        { text = "Then I'll carry one for my week.", next = "BACK", reply = "You'll carry it for two, since you volunteered. Off you go." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    sy_sh_first = {
+      lines = { { id = "sy_sh_first_l", text = "That's how we fought in the First War, and it worked until it didn't. Strike first by all means, but carry something to hide behind when the other fool strikes back." } },
+      choices = {
+        { text = "I have another question for you.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Sayoc, the weapon master, and I teach anyone how to use a weapon they don't know yet, for a fee. In the camps we fought with whatever the guards dropped, and if you've only ever swung one kind of blade, you've been fighting with one hand tied." },
@@ -558,6 +597,7 @@ P:NPC {
         { id = "h_again2", text = "What else? And loosen that grip, you're strangling the poor thing." },
       },
       choices = {
+        { text = "What do you think of shields?", next = "sy_shield" },
         { text = "Why learn more than one weapon?", next = "why" },
         { text = "What's the best weapon?", next = "best" },
         { text = "What's the worst weapon you've ever seen?", next = "show" },
@@ -669,6 +709,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    hn_forsaken = {
+      lines = {
+        { id = "hn_forsaken_l", narr = "Hanashi runs a thumb slowly along the shaft of a spear.", text = "They do, mon, and they bring the swords they carried when they were alive in Lordaeron. Those blades be the saddest spirits I ever met, because they remember a different hand holding them. So I teach the Forsaken the staff first, and let them learn something new with a weapon that never knew them before." },
+      },
+      choices = {
+        { text = "Why are their old swords so sad?", next = "hn_fo_sad" },
+        { text = "Do the Forsaken learn quickly?", next = "hn_fo_learn" },
+        { text = "Keep the old blades. A soldier should carry the past.", next = "hn_fo_keep", fx = { align = { order = 1 } } },
+        { text = "Melt them down. A new life deserves a new blade.", next = "hn_fo_melt", fx = { align = { order = -1 } } },
+        { text = "Let's speak of other weapons, Hanashi.", next = "BACK" },
+      },
+    },
+    hn_fo_sad = {
+      lines = { { id = "hn_fo_sad_l", text = "Because the sword knew the hand when it be warm, mon, and now the hand be cold and it don't understand why. One Forsaken girl carried her father's blade, and it wept rust every morning until she gave it a new name." } },
+      choices = {
+        { text = "What name did she give it?", next = "BACK", reply = "She never told me, mon, and that be how I knew she got it right.", fx = { affinity = 1 } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    hn_fo_learn = {
+      lines = { { id = "hn_fo_learn_l", text = "Faster than the orcs, slower than my Darkspear, and they never complain when they get hit, which be very strange to teach. I have to remind them to step back from a blow, because they forget it be supposed to hurt." } },
+      choices = {
+        { text = "That sounds useful in a real fight.", next = "BACK", reply = "Useful, mon, until one loses an arm and don't notice till supper. I teach them to look down now and then.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    hn_fo_keep = {
+      lines = { { id = "hn_fo_keep_l", text = "That be what I tell them, mon, if the blade be willing. A weapon that remembers the old life can teach the new one a great deal, once it stop grieving." } },
+      choices = {
+        { text = "Then I hope the blades stop grieving soon.", next = "BACK", reply = "Dey will, mon, slowly, the way the Forsaken do." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    hn_fo_melt = {
+      lines = { { id = "hn_fo_melt_l", text = "Some of them do, mon, and I help them light the forge. A spirit set free from old iron can go into a new blade, and sometimes it be happier there." } },
+      choices = {
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I be Hanashi, weapon master, and I teach the weapons the orcs forget about. A staff or a thrown blade saved more Darkspear on the islands than any axe ever did." },
@@ -680,6 +759,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, I got time. A staff teach you patience, if it teach you nothing else." },
       },
       choices = {
+        { text = "Do the Forsaken ever come to learn from you?", next = "hn_forsaken" },
         { text = "I've never heard of a weapon with a spirit.", next = "spirits" },
         { text = "What was it like on the islands?", next = "islands" },
         { text = "Do you name your weapons?", next = "names" },
@@ -1127,6 +1207,45 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    js_hunt = {
+      lines = {
+        { id = "js_hunt_l", narr = "She plucks a string and listens to it hum before she answers.", text = "Every month, mon, out in the Barrens where the thunder lizards come down to drink. A bowyer who doesn't hunt be like a cook who doesn't eat, so I test every new bow on something that might bite back. Last season a lizard knocked me flat into the riverbed, and I made a very good bow from it afterward." },
+      },
+      choices = {
+        { text = "What did you make from the lizard?", next = "js_hu_lizard" },
+        { text = "What's the hardest beast to bring down?", next = "js_hu_hard" },
+        { text = "Take only what you need, and thank the beast after.", next = "js_hu_need", fx = { align = { light = 1 } } },
+        { text = "Trophies prove skill. I'll hunt whatever I please.", next = "js_hu_trophy", fx = { align = { light = -1 } } },
+        { text = "Enough about hunting. Something else.", next = "BACK" },
+      },
+    },
+    js_hu_lizard = {
+      lines = { { id = "js_hu_lizard_l", text = "A bow with a lizard-sinew string, mon, that sings a little lower than the rest. I sold it to a tauren hunter who said it sounded like thunder far away, and Kaja be jealous of it to this day." } },
+      choices = {
+        { text = "Kaja, jealous of a bow? Truly?", next = "BACK", reply = "She never say so, mon, but she asked the price twice, and that be enough for me.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    js_hu_hard = {
+      lines = { { id = "js_hu_hard_l", text = "A kodo, mon, because it be too big to fall where you shoot it and too stubborn to know it should. Put three arrows in a kodo and it just walks away from you, offended, and you follow it for a whole day." } },
+      choices = {
+        { text = "Did you ever manage to bring one down?", next = "BACK", reply = "Once, with tauren helping, and they made me apologize to it after. I didn't mind, mon.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else for a moment.", next = "BACK" },
+      },
+    },
+    js_hu_need = {
+      lines = { { id = "js_hu_need_l", text = "Dat be the jungle way, mon, and the tauren way too. A hunter who takes too much soon finds the hills empty and his bow gathering dust." } },
+      choices = {
+        { text = "I'll hunt that way, then.", next = "BACK", reply = "Good, mon, and come buy your arrows from me when you do." },
+        { text = "There's another matter I'd like to raise.", next = "BACK" },
+      },
+    },
+    js_hu_trophy = {
+      lines = { { id = "js_hu_trophy_l", text = "Proof of skill, mon, or proof you got more arrows than sense. I sell to trophy hunters, because gold be gold, but I don't hunt with dem." } },
+      choices = {
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Jin'sora, and I sell bows and arrows, the best you'll find in the Valley of Honor. Kaja will tell you a gun be better, but a gun scares off everything in the forest for a mile, and a bow lets you take two shots before anyone knows you're there." },
@@ -1137,6 +1256,7 @@ P:NPC {
         { id = "h_again2", text = "Ask quick, mon, before Kaja fire off another one and I forget what I was sayin'." },
       },
       choices = {
+        { text = "Do you still hunt with your own bows?", next = "js_hunt" },
         { text = "Most hunters I've met seem to favor guns.", next = "guns" },
         { text = "Where does your wood come from?", next = "wood" },
         { text = "What makes a good bowstring?", next = "strings" },

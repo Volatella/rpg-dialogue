@@ -868,6 +868,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    dh_tauren = {
+      lines = {
+        { id = "dh_tauren_l", narr = "She sets down a flask and very nearly smiles.", text = "Some of them do, which surprised me more than anything else in this wretched place. An old tauren herbalist comes up with the Mulgore caravans, and she trades me her root poultices for my antivenom, recipe for recipe. Her methods are crude, all prayers and smoke and a great deal of humming, but her patients live, which is more than I can say for some of the Society's." },
+      },
+      choices = {
+        { text = "What has she taught you?", next = "dh_ta_taught" },
+        { text = "What does she make of you?", next = "dh_ta_think" },
+        { text = "Healing should be shared with whoever needs it.", next = "dh_ta_share", fx = { align = { light = 1 } } },
+        { text = "Keep the Society's secrets. Trade her nothing of value.", next = "dh_ta_keep", fx = { align = { light = -1 } } },
+        { text = "Let's discuss something else.", next = "BACK" },
+      },
+    },
+    dh_ta_taught = {
+      lines = { { id = "dh_ta_taught_l", text = "That earthroot works better chewed than boiled, which offended me deeply as a chemist, and that a poultice of mageroyal draws a scorpid's venom out before it sets. I've tested both on the caravan drivers, with their permission, mostly, and she was right on both counts." } },
+      choices = {
+        { text = "You sound almost impressed.", next = "BACK", reply = "I am impressed. Don't repeat that, especially to her.", fx = { affinity = 1 } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
+    dh_ta_think = {
+      lines = { { id = "dh_ta_think_l", text = "She asked me once whether it hurt, being what I am, and then she laid a hand on my arm and hummed at me for a while. I told her it did nothing, which was true. I didn't tell her I've thought about it every day since, which is also true." } },
+      choices = {
+        { text = "Perhaps it did more than you think.", next = "BACK", reply = "Perhaps. I'll let you know if I start humming.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    dh_ta_share = {
+      lines = { { id = "dh_ta_share_l", text = "A generous view, and a living one. I'll admit the trade has made me better at my work and the caravans healthier, and the Dark Lady loses nothing by it. If the Society disagrees, they're welcome to come out here and argue with me in the dust." } },
+      choices = {
+        { text = "I doubt they'd last a day out here.", next = "BACK", reply = "Neither do I, which is why I'm so confident.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    dh_ta_keep = {
+      lines = { { id = "dh_ta_keep_l", text = "That's what the Society would say, and in the Undercity I'd have said it too. But out here a secret doesn't stop a snakebite, and she has given me more than I've given her. I'll keep the cellar recipes to myself, if that comforts you, and trade her the rest." } },
+      choices = {
+        { text = "Fair enough. The cellar recipes stay buried.", next = "BACK", reply = "Buried is a word we use carefully, but yes.", fx = { affinity = 1 } },
+        { text = "Something else, Apothecary.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -878,6 +918,7 @@ P:NPC {
         { id = "h_again2", text = "Go on, then. I have all the time in the world, unfortunately." },
       },
       choices = {
+        { text = "Do the tauren healers share their remedies with you?", next = "dh_tauren" },
         { text = "Why would the Society send you here?", next = "society" },
         { text = "What do the caravans need most?", next = "caravans" },
         { text = "You don't seem to like the living much.", next = "living" },
@@ -1866,6 +1907,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    cm_home = {
+      lines = {
+        { id = "cm_home_l", narr = "He freezes halfway through sorting a sack, then grins sheepishly.", text = "Me? Yeah, actually, every week, from my ma in Booty Bay, and it's always the same three things: eat more, stand up straight, and when am I gettin' a real job. She thinks carryin' mail is a hobby, pal, and I've given up tryin' to explain the Cartel to her." },
+      },
+      choices = {
+        { text = "What do you write back to her?", next = "cm_ho_write" },
+        { text = "Have you been home to see her lately?", next = "cm_ho_visit" },
+        { text = "The job comes first. She'll understand.", next = "cm_ho_job", fx = { align = { order = 1 } } },
+        { text = "Family first. Go and see her, whatever the boss says.", next = "cm_ho_family", fx = { align = { order = -1 } } },
+        { text = "Let's get back to business.", next = "BACK" },
+      },
+    },
+    cm_ho_write = {
+      lines = { { id = "cm_ho_write_l", text = "I tell her the Barrens is lovely this time of year, which it isn't, and that I'm practically runnin' the Crossroads office, which I'm not. Last letter, I said I'd been made Senior Courier. There's no such thing as a Senior Courier, pal, so if she ever visits, I'm a dead goblin." } },
+      choices = {
+        { text = "Your secret's safe. Senior Courier suits you.", next = "BACK", reply = "Thanks, pal. I'm gonna start signin' my letters that way.", fx = { affinity = 1 } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
+    cm_ho_visit = {
+      lines = { { id = "cm_ho_visit_l", text = "Not in two years. Zeppelin to Grom'gol, then down through Stranglethorn on foot, and that's most of a week each way, and the boss counts my days off on one finger. I send her a little coin instead, and she sends back socks, and somehow the socks always fit." } },
+      choices = {
+        { text = "Socks that fit are a mother's magic.", next = "BACK", reply = "Must be, pal, 'cause I never once told her my size.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    cm_ho_job = {
+      lines = { { id = "cm_ho_job_l", text = "Yeah, that's what I keep tellin' myself, and the Cartel tells me too, every payday. She understands, mostly, 'cause she raised a goblin after all. I just wish the letters didn't always end with 'come home soon, sweetie.'" } },
+      choices = {
+        { text = "Then write her a longer letter this week.", next = "BACK", reply = "Good idea, pal, and I won't even charge myself postage.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    cm_ho_family = {
+      lines = { { id = "cm_ho_family_l", text = "Whoa, easy, you'll get me fired just sayin' that near the mail sack. But yeah, you're right, she ain't gettin' any younger, and neither am I. Maybe after the rush I'll ask the boss for a week, real polite, with a lawyer standin' behind me." } },
+      choices = {
+        { text = "Bring her something nice from the Barrens.", next = "BACK", reply = "Like what, pal, a bag of dust? Actually, she'd probably frame it.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -1875,6 +1956,7 @@ P:NPC {
         { id = "h_again", text = "Anything else? I got a bag full of somebody's socks to deliver." },
       },
       choices = {
+        { text = "Does anyone ever send you mail?", next = "cm_home" },
         { text = "Does the mail ever blow up?", next = "boom" },
         { text = "I'll send something.", next = "BUSINESS" },
         { text = "Where does the mail actually go?", next = "routes" },
@@ -1997,6 +2079,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    fv_invent = {
+      lines = {
+        { id = "fv_invent_l", narr = "He yanks a canvas sheet off a lumpy shape, and something underneath it twitches.", text = "Am I ever, pal! Feast your eyes on the Fizzlefuse Kodo-Guard Mark Three: a clockwork kodo head on a pole that bellows, flashes and spits sparks at anything that sneaks up on a caravan. Hyenas hate it, raptors hate it, and the real kodo hate it most of all, which is a design problem I'm still workin' on." },
+      },
+      choices = {
+        { text = "What happened to Marks One and Two?", next = "fv_in_marks" },
+        { text = "Have you actually tested it on a caravan?", next = "fv_in_test" },
+        { text = "Test it properly before you sell a single one.", next = "fv_in_safe", fx = { align = { honor = 1 } } },
+        { text = "Sell it now. Let the buyers find the flaws.", next = "fv_in_sell", fx = { align = { honor = -1 } } },
+        { text = "Let's talk about something less explosive.", next = "BACK" },
+      },
+    },
+    fv_in_marks = {
+      lines = { { id = "fv_in_marks_l", text = "Mark One caught fire, which, fair enough, early days. Mark Two worked perfectly, right up until a plainstrider fell in love with it and followed the caravan all the way to Ratchet. The drivers still send me letters about that bird, pal, and not one of 'em is friendly." } },
+      choices = {
+        { text = "A plainstrider in love? That's almost sweet.", next = "BACK", reply = "Sweet for the bird, pal, but the drivers didn't see it that way.", fx = { affinity = 1 } },
+        { text = "Can we turn to something else?", next = "BACK" },
+      },
+    },
+    fv_in_test = {
+      lines = { { id = "fv_in_test_l", text = "Once, on a supply cart behind the camp. It scared off two hyenas, a vulture and the cart driver, and the driver hasn't come back yet. I'm countin' that as three successes and one unexpected feature." } },
+      choices = {
+        { text = "Bold of you to call that a success.", next = "BACK", reply = "Every engineer's an optimist, pal, or he'd be a farmer.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    fv_in_safe = {
+      lines = { { id = "fv_in_safe_l", text = "Ugh, you sound like my old teacher Nixxrax. Fine, fine, I'll run it on a few more carts before I hang a price tag on it, but every day I spend testin' is a day some other goblin could be stealin' my idea. That's the real danger out here, buddy, not the sparks." } },
+      choices = {
+        { text = "Better late and safe than early and on fire.", next = "BACK", reply = "That's goin' on a sign above my workbench, pal, if the sign doesn't burn.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    fv_in_sell = {
+      lines = { { id = "fv_in_sell_l", text = "Now that's the spirit of goblin engineering! Ship it, sell it, and fix it in the Mark Four. Every customer who complains is just a tester who paid me for the privilege, and that's the best kind of tester there is." } },
+      choices = {
+        { text = "Just don't put my name on the warranty.", next = "BACK", reply = "Warranty? Pal, I've never even heard the word.", fx = { affinity = 1 } },
+        { text = "Something else, Fizzlefuse.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Fizzlefuse, opportunist engineer, and the opportunity right now is the Barrens, buddy, because every grunt on this road needs bullets and every tinkerer needs parts. I set up next to the supply camp so the Crossroads crowd could find me, and the margins have been beautiful." },
@@ -2007,6 +2129,7 @@ P:NPC {
         { id = "h_again2", text = "Anything more? Clock's ticking, and that clock cost me twelve silver." },
       },
       choices = {
+        { text = "Working on any new inventions?", next = "fv_invent" },
         { text = "Engineering takes guts and brains.", next = "BACK", reply = "Ha! You get it, pal.", fx = { align = { honor = 1 } } },
         { text = "Goblin engineering is a disaster waiting to happen.", next = "BACK", reply = "Then stand back, pal.", fx = { align = { honor = -1 } } },
         { text = "Why set up out here, of all places?", next = "why" },
