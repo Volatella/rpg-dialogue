@@ -429,7 +429,7 @@ P:NPC {
     },
     xlost = {
       narr = "He touches a battered notebook tucked into his belt.",
-      lines = { { id = "xxlost_d", text = "More than I'll say aloud with the lads listening. Every name goes in my book, though, and when this is done someone in Ironforge will read every one of them." } },
+      lines = { { id = "xxlost_d", text = "Too many to say aloud with the lads listening. Every name goes in my book, though, and when this is done someone in Ironforge will read every one of them." } },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -542,7 +542,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xwhy = {
-      lines = { { id = "xxwhy_d", text = "Because nobody else would, and because I've always wanted to know who made the things that outlast us. Silithus is full of the past, and most of it wants to stay buried." } },
+      lines = { { id = "xxwhy_d", text = "Who made the things that outlast us? I've always wanted to know, and nobody else would come. Silithus is full of the past, and most of it wants to stay buried." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -590,10 +590,10 @@ P:NPC {
       },
     },
     y_dreams = {
-      lines = { { id = "y_dreams_d", text = "Because a journal is evidence, and if the Hold read it, they'd send me home. Should a scholar record everything, even what might end her work?" } },
+      lines = { { id = "y_dreams_d", text = "They'd send me home if the Hold ever read it; a journal is evidence. Should a scholar record everything, even what might end her work?" } },
       choices = {
         { text = "Record everything. That's the scholar's duty.", next = "BACK", reply = "You're right. I'll start again tonight, and be honest.", fx = { align = { order = 1 } } },
-        { text = "Keep your work. Leave the dreams out.", next = "BACK", reply = "That's what I've been telling myself. Thank you.", fx = { align = { order = -1 } } },
+        { text = "Keep your work. Leave the dreams out.", next = "BACK", reply = "I've been telling myself the same. Thank you.", fx = { align = { order = -1 } } },
       },
     },
   },
@@ -664,7 +664,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I study the Colossus of Ashi, the north one, with gauges and resonators and a great deal of patience. The stone hums at night, and I'm nearly certain it's not my imagination." } },
-      again = { { id = "h_again", text = "What else? My resonator's warming up." } },
+      again = { { id = "h_again", text = "My resonator's warming up, so ask while it hums." } },
       choices = {
         { text = "The stone hums?", next = "hum" },
         { text = "Is it dangerous out here?", next = "danger" },
@@ -837,7 +837,7 @@ P:NPC {
     },
     xleave = {
       narr = "He looks away toward the mountains in the north, though there's nothing to see there but haze.",
-      lines = { { id = "xxleave_d", text = "Because Ragnaros came and the Emperor bowed, and I'd nae bow to a lump of fire. Some of us left, quiet-like, and some of us didnae make it out." } },
+      lines = { { id = "xxleave_d", text = "Bow tae a lump o' fire? Nae me. Ragnaros came an' the Emperor bowed, an' some of us left, quiet-like. Some of us didnae make it out." } },
       choices = {
         { text = "Was leaving the right thing?", next = "xright" },
         { text = "I have another question for you.", next = "BACK" },
@@ -876,7 +876,7 @@ P:NPC {
       lines = { { id = "y_bring_d", text = "If I try and fail, he burns. If I leave him, he lives as a slave to a fire lord. Which would ye choose for yer own kin?" } },
       choices = {
         { text = "Try. Freedom is worth the risk.", next = "BACK", reply = "Aye. Bold words. I'll think on them.", fx = { align = { order = -1 } } },
-        { text = "Leave him. He's alive, at least.", next = "BACK", reply = "That's what I tell myself, and it never sits right.", fx = { align = { order = 1 } } },
+        { text = "Leave him. He's alive, at least.", next = "BACK", reply = "I tell myself so, and it never sits right.", fx = { align = { order = 1 } } },
       },
     },
     y_rag = {
@@ -915,7 +915,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Warden Haro. The qiraji leave their treasures in the ruins, and I make those treasures into weapons that can be turned against them." } },
-      again = { { id = "h_again", text = "Ask, young one. The forge will hold its heat while we speak, and so will I." } },
+      again = { { id = "h_again", text = "The forge will hold its heat while we talk, young one, and so will I." } },
       choices = {
         { text = "Is it safe to use qiraji things?", next = "safe" },
         { text = "What do you need from me?", next = "need" },
@@ -1041,7 +1041,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I make cloaks from qiraji relics and silks, blessed by the Circle. The insects weave stronger cloth than any loom I know of, and it seems a waste not to use it." } },
-      again = { { id = "h_again", text = "Speak, then, but let me finish this seam first. The silk does not forgive a needle left idle." } },
+      again = { { id = "h_again", text = "Let me finish this seam first, for the silk does not forgive a needle left idle." } },
       choices = {
         { text = "Qiraji silk?", next = "silk" },
         { text = "Do you work with Warden Haro?", next = "haro" },
@@ -1066,7 +1066,7 @@ P:NPC {
     },
 
     w9_needle2 = {
-      lines = { { id = "w9_needle2_d", text = "Because the silk was made by living things, and I think it yields more readily to something that was once alive. Haro laughs at that and says it is only good antler, but he has never offered to lend me his hammer for the work, either." } },
+      lines = { { id = "w9_needle2_d", text = "Haro laughs at me for it and says it is only good antler. I think silk, made by living things, yields more readily to something that was once alive. He has never offered to lend me his hammer for the work, either." } },
       choices = {
         { text = "Perhaps you're both right.", next = "BACK", reply = "Perhaps. Do not tell him I said so." },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1407,7 +1407,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I throw axes for de Legion, at bugs, mostly. De bugs be big and slow and dey make a good target, so dis be de best job I ever had." } },
-      again = { { id = "h_again", text = "What else, mon? Ask quick, de bugs don't take a break for talkin'." } },
+      again = { { id = "h_again", text = "Be quick, mon, de bugs don't take a break for talkin'." } },
       choices = {
         { text = "How many have you hit?", next = "count" },
         { text = "Why are trolls here?", next = "why" },
@@ -1722,7 +1722,7 @@ P:NPC {
       },
     },
     xpaladin = {
-      lines = { { id = "xxpaladin_d", text = "Then you know the trouble, the hooves sink and the heat drains them. Water your charger twice what you'd think, and keep a cloth over its nose when the wind picks up." } },
+      lines = { { id = "xxpaladin_d", text = "You know the trouble, the hooves sink and the heat drains them. Water your charger twice what you'd think, and keep a cloth over its nose when the wind picks up." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1781,7 +1781,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I call on the land's strength, and turn it against those who would poison it. This desert is sick to its roots, and the hives are the sickness." } },
-      again = { { id = "h_again", text = "Speak, young one. The earth here is quiet, and I can spare it my ears a while." } },
+      again = { { id = "h_again", text = "Here the earth is quiet, young one, and I can spare it my ears a while." } },
       choices = {
         { text = "Can the land heal?", next = "heal" },
         { text = "Why did the tribes come?", next = "why" },
@@ -1949,7 +1949,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I am Bladesing, an elder of the Kaldorei. In life I fought on these sands; at the festival, I return to remember it." } },
-      again = { { id = "h_again", text = "Ask, child. The desert wind has plenty of time." } },
+      again = { { id = "h_again", text = "Take your time, child; the desert wind has plenty." } },
       choices = {
         { text = "You fought here? Against whom?", next = "war" },
         { text = "What does the festival mean to you?", next = "festival" },
@@ -2064,11 +2064,52 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    kj_thief = {
+      lines = {
+        { id = "kj_thief_d", narr = "Her eyes narrow, and her tusks shift as she chews on the question.", text = "Once, mon, a young grunt, skinny as a raptor's leg. I count de dried meat three nights runnin' and three nights it come up short, so I sit up in de crates wit' my spear and wait. He come in at moonrise, eatin' wit' both hands, and he cry when he see me." },
+      },
+      choices = {
+        { text = "Why was he stealing?", next = "kj_why" },
+        { text = "How do you keep count of so many crates?", next = "kj_count" },
+        { text = "Feed the boy and forgive him. He was hungry.", next = "kj_mercy", fx = { align = { light = 1 } } },
+        { text = "Punish him where the whole camp can watch.", next = "kj_harsh", fx = { align = { light = -1 } } },
+        { text = "I'd like to ask you about something else.", next = "BACK" },
+      },
+    },
+    kj_why = {
+      lines = { { id = "kj_why_d", text = "He been givin' his own rations to de wolves in de kennels, mon, 'cause de handlers be shortin' dem and he can't stand hearin' dem whine all night. So he starve himself for de wolves, and den he steal for himself. Dat be de softest crime I ever catch." } },
+      choices = {
+        { text = "A soft heart in a hungry body.", next = "BACK", reply = "Ya, mon, and both of dem be on my list now.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    kj_count = {
+      lines = { { id = "kj_count_d", text = "Knots, mon, on a long cord, de way my grandmother count fish in Stranglethorn. Every crate dat come in get a knot, every crate dat leave get one untied, and de cord never lie to me. Gorchuk want it all in ink, so I write it too, but I trust de cord." } },
+      choices = {
+        { text = "The cord sounds more honest than the ink.", next = "BACK", reply = "Ink can be scratched out, mon. A knot, you got to work to undo." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    kj_mercy = {
+      lines = { { id = "kj_mercy_d", text = "Dat be what I did, mon, and don't you go tellin' de warlord. I give him a full ration and a job countin' crates next to me, where I can see his hands. He be de best counter I got now, and he never steal again, 'cause now it be his own count he'd be cheatin'." } },
+      choices = {
+        { text = "Clever and kind at once.", next = "BACK", reply = "De loa like both, mon. Dey just don't see dem together very often.", fx = { affinity = 1 } },
+        { text = "I want to ask about something else.", next = "BACK" },
+      },
+    },
+    kj_harsh = {
+      lines = { { id = "kj_harsh_d", text = "Dat be de orc way, and Gorchuk would have done it, mon, loud and in front of everybody. Maybe it keep de next thief away. But a grunt you shame before de whole camp fight for you a little less after, and I need every one of dem fightin' at de gates." } },
+      choices = {
+        { text = "Fear keeps the crates full, though.", next = "BACK", reply = "Ya, mon, and it keep de grunts thin. Dat be de trouble." },
+        { text = "Let me ask about something different.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I be Kai'jin, senior sergeant of da Horde's war effort. Da gates of Ahn'Qiraj need an army, and armies need supplies." } },
-      again = { { id = "h_again", text = "What else, mon? Quick now." } },
+      again = { { id = "h_again", text = "Quick now, mon. What you need?" } },
       choices = {
         { text = "What does the Horde need?", next = "need" },
+        { text = "Does anybody ever steal from the war supplies?", next = "kj_thief" },
         { text = "Why fight the qiraji at all?", next = "why" },
         { text = "Who is Warlord Gorchuk?", next = "gorchuk" },
         { text = "I want to help the Horde.", next = "task", when = { faction = "Horde" } },
@@ -2403,7 +2444,7 @@ P:NPC {
     xstrike = {
       lines = { { id = "xxstrike_d", text = "The Circle argues about that every night. Some want to burn the hives now, and some say we'd only make it angry." } },
       choices = {
-        { text = "Strike now, before it grows stronger.", next = "BACK", reply = "That's what I'd say to the Circle, if they'd listen to a scout.", fx = { align = { light = 1 } } },
+        { text = "Strike now, before it grows stronger.", next = "BACK", reply = "I'd say the same to the Circle, if they'd listen to a scout.", fx = { align = { light = 1 } } },
         { text = "Wait and watch. A blind strike is suicide.", next = "BACK", reply = "Cautious. Maybe wiser. I'll keep watching, then.", fx = { align = { light = -1 } } },
       },
     },
@@ -2495,12 +2536,12 @@ P:NPC {
       choices = {
         { text = "Never. I've always used a blade.", next = "BACK", reply = "Then stay wi' the blade for now, an' leave the bugs at range tae me.", fx = { trait = { practical = 1 } } },
         { text = "Plenty. I could teach you a thing or two.", next = "BACK", reply = "Ha! Cheek. I like it. Meet me at the range after supper, an' bring yer own powder.", fx = { trait = { witty = 1 } } },
-        { text = "Why never pull?", next = "x8_teach2" },
+        { text = "What's wrong with pulling the trigger?", next = "x8_teach2" },
       },
     },
     x8_teach2 = {
       lines = {
-        { id = "x8_teach2_1", text = "Because pullin' drags the barrel, an' a barrel that's moved a hair here misses by a yard at three hundred paces. My grandfather used tae say a rifle's a stubborn beast that only obeys a gentle hand." },
+        { id = "x8_teach2_1", text = "My grandfather used tae say a rifle's a stubborn beast that only obeys a gentle hand. Pull, an' ye drag the barrel, an' a barrel that's moved a hair here misses by a yard at three hundred paces." },
       },
       choices = {
         { text = "A gentle hand on a stubborn beast. I'll remember.", next = "BACK" },
@@ -2532,14 +2573,14 @@ P:NPC {
         { id = "w9_song_v1", when = { race = "Dwarf" }, text = "Ye know it, surely! \"The Thane's Last Barrel,\" the one about the thane who drank his keep dry before the trolls could have it. I've only been allowed the first four verses in camp, which ye'll agree is a crime." },
       },
       choices = {
-        { text = "Why only four?", next = "w9_song2" },
+        { text = "Only four verses? Surely there are more.", next = "w9_song2" },
         { text = "Sing me the fifth.", next = "w9_song2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
 
     w9_song2 = {
-      lines = { { id = "w9_song2_d", text = "Because Lieutenant Stouthammer is a paladin of the Silver Hand, and the fifth verse rhymes \"Light\" with something no paladin should hear before supper. Come find me after the war, in a tavern with a door that shuts, and ye'll get all thirty." } },
+      lines = { { id = "w9_song2_d", text = "Thirty verses, an' the fifth rhymes the Light wi' somethin' no paladin should hear before supper. Lieutenant Stouthammer's a paladin o' the Silver Hand. Come find me after the war, in a tavern with a door that shuts, an' ye'll get all thirty." } },
       choices = {
         { text = "I'll hold you to it.", next = "BACK", reply = "Aye, and bring a full barrel. It's a thirsty song." },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2667,7 +2708,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Duke August Foehammer, warrior o' Ironforge an' commander in the Might o' Kalimdor. I've come to Cenarion Hold because the Qiraji are stirrin' behind that wall, an' somebody has to be ready when it opens." } },
-      again = { { id = "h_again", text = "Anythin' else? Out with it, then." }, { id = "h_again2", text = "Speak up, {g:lad|lass}. Me ears are full o' war drums." } },
+      again = { { id = "h_again", text = "Anythin' else? Out with it, then." }, { id = "h_again2", text = "Louder, {g:lad|lass}. Me ears are full o' war drums." } },
       choices = {
         { text = "How did a dwarf become a duke?", next = "duke" },
         { text = "What brings you to Silithus?", next = "why" },

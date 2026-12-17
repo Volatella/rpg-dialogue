@@ -39,8 +39,8 @@ P:NPC {
           text = "A tauren! Your people's hide-work was the only rival to ours, in my day, and I will not tell you which I thought better." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have nothing but time." },
-        { id = "h_again2", text = "Ask, then. The dead are good listeners and better talkers." },
+        { id = "h_again", text = "Time is something I have in plenty. What would you know?" },
+        { id = "h_again2", text = "The dead are good listeners and better talkers." },
       },
       choices = {
         { text = "Why did you come back?", next = "why" },
@@ -72,7 +72,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because every craft dies a little with each crafter, and I had too much left in my hands to let it go. Elune allowed it, or at least did not forbid it, and here I am." } },
+      lines = { { id = "w_default", text = "Too much was left in my hands to let it go. A craft dies a little with each crafter who sets it down. Elune allowed my return, or at least did not forbid it, and here I am." } },
       choices = {
         { text = "It must be lonely out here.", next = "why_lonely" },
         { text = "Can we turn to something else?", next = "BACK" },

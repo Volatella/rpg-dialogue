@@ -49,8 +49,8 @@ P:NPC {
           text = "Whatever you've come for, you'll not have the Hall. Ask your questions and go back to your corpses in the Den." },
       },
       again = {
-        { id = "h_again", text = "What else, then? The Defilers won't wait on us." },
-        { id = "h_again2", text = "Go on, I'm listening, though I'm watching the road while I do it." },
+        { id = "h_again", text = "Make it quick. The Defilers won't wait on us." },
+        { id = "h_again2", text = "I'm listening, though I'm watching the road while I do it." },
       },
       choices = {
         { text = "Why is it called Trollbane Hall?", next = "hall" },
@@ -170,7 +170,7 @@ P:NPC {
 
     lordaeron = {
       lines = {
-        { id = "lo_default", text = "Then you know what the Forsaken are better than any recruit from Goldshire. I had cousins in Hillsbrad, and when the Defilers come over the rise I look at every face, and I pray I don't know one." },
+        { id = "lo_default", text = "You know what the Forsaken are better than any recruit from Goldshire. I had cousins in Hillsbrad, and when the Defilers come over the rise I look at every face, and I pray I don't know one." },
       },
       choices = {
         { text = "Have you ever recognized one?", next = "lordaeron_face" },
@@ -237,7 +237,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I have all the time in the world, as it happens." },
-        { id = "h_again2", text = "Go on. The dead are patient listeners." },
+        { id = "h_again2", text = "Continue. The dead are patient listeners." },
       },
       choices = {
         { text = "Who commands the Defilers?", next = "command" },
@@ -332,7 +332,7 @@ P:NPC {
 
     before = {
       lines = {
-        { id = "bf_default", text = "Then you know the smell of the Farm in harvest, and how little it means to us now. I tilled fields in Tirisfal myself, and I came back to find the Scarlets had burned them and called it cleansing." },
+        { id = "bf_default", text = "You know the smell of the Farm in harvest, and how little it means to us now. I tilled fields in Tirisfal myself, and I came back to find the Scarlets had burned them and called it cleansing." },
       },
       choices = {
         { text = "Do you miss it?", next = "before_miss" },
@@ -486,7 +486,7 @@ P:NPC {
     },
   },
   topics = {
-    stromgarde = { { id = "xtp_strom", text = "That's what we're fighting for, when it comes down to it. Every flag we hold puts us a little nearer home." } },
+    stromgarde = { { id = "xtp_strom", text = "It's what we're fighting for, when it comes down to it. Every flag we hold puts us a little nearer home." } },
     defilers = { { id = "xtp_def", text = "The Dark Lady's lot, all rot and resentment. They fight well for corpses, I'll give them that." } },
     _none = { { id = "xtp_none", text = "Not in my ledger, {class}. Ask at the Stables, they hear everything." } },
   },
@@ -797,7 +797,7 @@ P:NPC {
         { id = "xh_again2", text = "Oh, you're back. Mind the grey, she bites, though only people she likes." },
       },
       choices = {
-        { text = "Why fight for a stable?", next = "why" },
+        { text = "It's only a stable. Is it worth the blood?", next = "why" },
         { text = "Are you a soldier?", next = "soldier" },
         { text = "Which horse is your favourite?", next = "xfav" },
         { text = "Do the Defilers ride horses too?", next = "xdead" },
@@ -810,7 +810,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because horses win wars, my father always said, and he rode with Trollbane's cavalry. Whoever holds the Stables holds the fastest way to every other point in the basin." } },
+      lines = { { id = "w_default", text = "My father rode with Trollbane's cavalry, and he always said horses win wars. Whoever holds the Stables holds the fastest way to every other point in the basin." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     soldier = {
@@ -829,7 +829,7 @@ P:NPC {
     xdead = {
       lines = { { id = "xde_default", text = "Dead ones, all bones and stitches, and they don't even whinny. I saw one up close at the Stables after the Defilers took it, and I couldn't sleep for two nights afterwards." } },
       choices = {
-        { text = "Their horses deserve pity too, poor things.", next = "BACK", reply = "That's what I thought, and nobody here would listen. Thank you.", fx = { align = { light = 1 } } },
+        { text = "Their horses deserve pity too, poor things.", next = "BACK", reply = "I thought so too, and nobody here would listen. Thank you.", fx = { align = { light = 1 } } },
         { text = "Burn every one of them. They're abominations.", next = "BACK", reply = "I suppose you're right, though I'd rather someone else did the burning.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -921,7 +921,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I was a smith in Lordaeron before the Plague, and I am a smith in Arathi now, for the Dark Lady and the Defilers. The fire doesn't care whether my hands are warm, and neither does the iron." } },
       again = {
-        { id = "h_again", text = "What else? I've blades to finish, and the Den's orcs don't wait politely for them." },
+        { id = "h_again", text = "Talk while I work. I've blades to finish, and the Den's orcs don't wait politely for them." },
         { id = "xh_again2", text = "Back again. The forge doesn't mind company, and neither do I, much." },
       },
       choices = {
@@ -934,7 +934,7 @@ P:NPC {
         { text = "For the Dark Lady.", next = "END", when = { faction = "Horde" } },
         { text = "Tell me about your tools.", next = "y_tools" },
         { text = "What do you think of the League's smiths?", next = "y_league" },
-        { text = "I worked a forge in life too.", next = "BACK", when = { race = "Scourge" }, reply = "Then you know the iron remembers what the hand forgets. Mine certainly does." },
+        { text = "I worked a forge in life too.", next = "BACK", when = { race = "Scourge" }, reply = "You know the iron remembers what the hand forgets. Mine certainly does." },
         { text = "Do you still sleep, or eat, or rest?", next = "w2_rest" },
         { text = "I'll go.", next = "END" },
       },

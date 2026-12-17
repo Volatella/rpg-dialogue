@@ -105,8 +105,8 @@ P:NPC {
           text = "Word from the valley is ye've put a good many Frostwolves an' their friends in the snow, an' Vanndar likes that sort o' tally. Keep it up, an' mind ye come back for yer insignia." },
       },
       again = {
-        { id = "h_again", text = "What else, soldier? The valley's waitin'." },
-        { id = "h_again2", text = "Ask, then get in there." },
+        { id = "h_again", text = "The valley's waitin', soldier." },
+        { id = "h_again2", text = "Make it quick, then get in there." },
       },
       choices = {
         { text = "There's a war on in Alterac Valley, I hear.", next = "why" },
@@ -343,7 +343,7 @@ P:NPC {
           text = "Your rank has risen, {rank}, and the Stormpike have started to learn your face. That is how respect is earned on this field, and you are earning it." },
       },
       again = {
-        { id = "h_again", text = "What else? The drums do not wait." },
+        { id = "h_again", text = "Be brief. The drums do not wait." },
         { id = "h_again2", text = "Speak, and then take your axe to Dun Baldar. The Frostwolves are not won by talking." },
       },
       choices = {
@@ -360,7 +360,7 @@ P:NPC {
 
     valley = {
       lines = {
-        { id = "va_default", text = "Because it is home. Gul'dan exiled the Frostwolves here before the Second War, and Durotan led us through the snow and made it ours, and his son is now the Warchief." },
+        { id = "va_default", text = "Durotan led us through the snow and made it ours, after Gul'dan exiled the Frostwolves here before the Second War, and his son is now the Warchief. It is home, and an orc needs no better reason." },
       },
       choices = {
         { text = "Thrall was born a Frostwolf?", next = "valley_thrall" },

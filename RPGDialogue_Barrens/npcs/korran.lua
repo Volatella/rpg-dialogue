@@ -84,8 +84,8 @@ P:NPC {
           text = "The parts you brought from Thousand Needles match the ones from the Field of Giants, mon. Same creatures, two places, far apart, and that mean they be spreading, or they be everywhere already." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? The bugs don't mind waiting." },
-        { id = "h_again2", text = "Ask, ask. I talk better than I sleep dese days, with de beetles crawlin' in my hammock." },
+        { id = "h_again", text = "De bugs don't mind waitin', mon, so neither do I." },
+        { id = "h_again2", text = "I talk better than I sleep dese days, wit' de beetles crawlin' in my hammock." },
       },
       choices = {
         { text = "These insects look like nothing else in the Barrens.", next = "insects" },

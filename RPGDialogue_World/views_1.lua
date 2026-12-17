@@ -72,7 +72,7 @@ P:Views { topic = "hogger", views = {
 
 P:Views { topic = "murlocs_east", views = {
   { id = "real", text = "If folk hear gurgling in the reeds, it's murlocs. Simple as that.", fx = { opinion = { murlocs_east = "believe" }, trait = { practical = 1 } }, replies = {
-    { id = "a", text = "That's what I keep saying. Nothing else in Elwynn makes a noise like that, and nothing else chews nets." },
+    { id = "a", text = "I keep saying so. Nothing else in Elwynn makes a noise like that, and nothing else chews nets." },
     { id = "b", text = "Most likely. They're thick down on the Westfall coast, so why not up the rivers too." },
   } },
   { id = "rumor", text = "Sounds like Remy's gossip to me. I'll believe it when I see one.", fx = { align = { order = -1 }, opinion = { murlocs_east = "doubt" }, trait = { skeptical = 1 } }, replies = {
@@ -87,7 +87,7 @@ P:Views { topic = "murlocs_east", views = {
 
 P:Views { topic = "the_collector", views = {
   { id = "catch", text = "Anyone running gold for the Defias deserves a blade, not a whisper.", fx = { align = { honor = 1 }, opinion = { the_collector = "hunt" }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "Then you'd best find him before he finds out you're asking. The schedule's the only lead anyone's had." },
+    { id = "a", text = "Best find him before he finds out you're asking. The schedule's the only lead anyone's had." },
     { id = "b", text = "Keep your voice down when you say it, at least. Goldshire has more ears than it lets on." },
   } },
   { id = "careful", text = "I'd rather not end up on the wrong side of whoever he answers to.", fx = { align = { honor = -1 }, opinion = { the_collector = "fear" }, trait = { cautious = 1 } }, replies = {
@@ -147,7 +147,7 @@ P:Views { topic = "lions_pride", views = {
 
 P:Views { topic = "maybell_tommy", views = {
   { id = "love", text = "Let them marry. Love shouldn't answer to an old family feud.", fx = { opinion = { maybell_tommy = "support" }, align = { order = -1 }, trait = { kind = 1 } }, replies = {
-    { id = "a", text = "That's what I'd say too, if I didn't have to live next to either family. Still, you're right.", fx = { affinity = 1 } },
+    { id = "a", text = "Love usually wins, if you don't have to live next to either family. Still, you're right.", fx = { affinity = 1 } },
     { id = "b", text = "You've never had to share a fence with a Stonefield, then, or a Maclure either." },
   } },
   { id = "parents", text = "They should respect their parents' wishes. The feud isn't theirs to break.", fx = { opinion = { maybell_tommy = "disapprove" }, align = { order = 1 }, trait = { stern = 1 } }, replies = {
@@ -177,7 +177,7 @@ P:Views { topic = "seven_kingdoms", views = {
 
 P:Views { topic = "tome_of_divinity", views = {
   { id = "holy", when = { class = "PALADIN" }, text = "I mean to earn that book's wisdom, and to live up to it.", fx = { opinion = { tome_of_divinity = "devotion" }, align = { light = 2 }, trait = { pious = 1 } }, replies = {
-    { id = "a", text = "Then you've got the right of it already. The Tome asks for a life, not a reading.", fx = { affinity = 1 } },
+    { id = "a", text = "You've got the right of it already. The Tome asks for a life, not a reading.", fx = { affinity = 1 } },
     { id = "b", text = "Many young paladins say so. Brother Wilhelm can tell you which ones meant it, and the list is shorter." },
   } },
   { id = "respect", text = "A book that can steady a paladin's faith is a real treasure.", fx = { opinion = { tome_of_divinity = "respect" }, align = { light = 1 }, trait = { pious = 1 } }, replies = {
@@ -267,7 +267,7 @@ P:Views { topic = "everstill_bridge", views = {
     { id = "b", text = "Grit, aye, and a lot of swearing. You can hear Oslow from the far bank on a calm day." },
   } },
   { id = "waste", text = "I don't see the point in rebuilding it. It'll just get knocked down again.", fx = { align = { order = -1 }, opinion = { everstill_bridge = "doubt" }, trait = { skeptical = 1 } }, replies = {
-    { id = "a", text = "Because without it, Lakeshire is cut in half and the supply carts can't cross. You don't stop living because the orcs might come back.", fx = { affinity = -1 } },
+    { id = "a", text = "Lakeshire would be cut in half without it, and the supply carts couldn't cross. You don't stop living just because the orcs might come back.", fx = { affinity = -1 } },
     { id = "b", text = "Maybe it will. Then they'll build it a fourth time, and that's Redridge for you." },
   } },
   { id = "help", text = "Somebody should guard those workers so they can finish it.", fx = { opinion = { everstill_bridge = "protect" }, trait = { brave = 1 } }, replies = {
@@ -293,7 +293,7 @@ P:Views { topic = "redridge_gnolls", views = {
 
 P:Views { topic = "stonewatch_keep", views = {
   { id = "retake", text = "Stonewatch has to be retaken. A kingdom can't leave its keeps to orcs.", fx = { opinion = { stonewatch_keep = "retake" }, align = { order = 1 }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "That's what Marris says, every morning, to anyone who'll listen. He'd say it to you twice if you let him.", fx = { affinity = 1 } },
+    { id = "a", text = "Marris says so every morning, to anyone who'll listen. He'd say it to you twice if you let him.", fx = { affinity = 1 } },
     { id = "b", text = "Retaken with what? Stormwind's sent no army, and the militia couldn't take back a henhouse.", fx = { affinity = -1 } },
   } },
   { id = "crown", text = "Stormwind should've sent soldiers. Redridge was left to fend for itself.", fx = { opinion = { stonewatch_keep = "abandoned" }, align = { order = -1 }, trait = { honest = 1 } }, replies = {
@@ -382,7 +382,7 @@ P:Views { topic = "riverpaw", views = {
     { id = "b", text = "Don't lump them together in front of a farmer. The Defias were neighbors once; the gnolls never were." },
   } },
   { id = "careful", text = "They hit hard for gnolls. I've seen their brutes up close.", fx = { opinion = { riverpaw = "respect" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "Then you've been lucky. Their taskmasters are worse, and they never come alone." },
+    { id = "a", text = "Lucky you. Their taskmasters are worse, and they never come alone." },
     { id = "b", text = "They do, so go in pairs and keep an eye on the ridgelines, because that's where the archers like to sit." },
   } },
 } }
@@ -429,7 +429,7 @@ P:Views { topic = "al_aketh", views = {
     { id = "b", text = "Frightened people grab the nearest strength. It's an old story, and it never ends well." },
   } },
   { id = "fear", text = "If Al'Akir ever answers their call, we'll all regret it.", fx = { opinion = { al_aketh = "fear" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "That's what the High Elder thinks too, though she believes it might take years. I'd not count on years." },
+    { id = "a", text = "The High Elder thinks so too, though she believes it might take years. I'd not count on years." },
     { id = "b", text = "Then let's make sure he never hears it. The Kirin Tor and the Earthen Ring both stood against the cult once." },
   } },
 } }
@@ -491,7 +491,7 @@ P:Views { topic = "night_watch", views = {
     { id = "b", text = "Brave, aye, and badly outnumbered, and most of them have buried someone they used to patrol with." },
   } },
   { id = "useless", text = "Waiting behind lamps won't win anything. Somebody has to hunt the evil down.", fx = { opinion = { night_watch = "doubt" }, align = { order = -1 }, trait = { brave = 1 } }, replies = {
-    { id = "a", text = "That's what Calor and the Carevins say in Darkshire. Maybe you're right, but someone has to keep the lamps lit while the hunters hunt.", fx = { affinity = -1 } },
+    { id = "a", text = "Calor and the Carevins say as much in Darkshire. Maybe you're right, but someone has to keep the lamps lit while the hunters hunt.", fx = { affinity = -1 } },
     { id = "b", text = "Hunting's fine, if you come back. The Watch is still here every morning, which is more than the hunters can say." },
   } },
   { id = "join", text = "They need more blades. I'll stand a watch with them.", fx = { opinion = { night_watch = "support" }, align = { order = 1 }, trait = { generous = 1 } }, replies = {

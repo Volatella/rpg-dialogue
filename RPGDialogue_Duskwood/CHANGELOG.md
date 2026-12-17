@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.41.0 (2026-12-17): Small Hours
+- Many NPCs answer in their own voice instead of the same "Because..." cadence.
+
 ## 1.40.0 (2026-11-30): Old Names, New Tales
 - Back replies that named the speaker are whole sentences now.
 

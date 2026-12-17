@@ -65,8 +65,8 @@ P:NPC {
           text = "Oh, ye're Horde. Well, I've no axe handy an' nowhere tae run, so we'd best be friendly, hadn't we?" },
       },
       again = {
-        { id = "h_again", text = "What else? I've nowhere tae be, as ye can see, an' a jug that's gettin' lighter by the hour." },
-        { id = "h_again2", text = "Go on, then. Talkin's better than lookin' down." },
+        { id = "h_again", text = "I've nowhere tae be, as ye can see, an' a jug that's gettin' lighter by the hour." },
+        { id = "h_again2", text = "Talkin's better than lookin' down, so ask away." },
       },
       choices = {
         { text = "You look like you've been stranded up here a while.", next = "stranded" },

@@ -43,12 +43,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? My needle's waiting." },
-        { id = "h_again2", text = "Go on. I can stitch and talk at once." },
+        { id = "h_again2", text = "I can stitch and talk at once." },
         { id = "h_again3", text = "Something more? Hold this seam flat while you think, would you." },
       },
       choices = {
         { text = "Why is that cloak covered in little burn holes?", next = "kh_fest" },
-        { text = "Why stock armor for the young?", next = "young" },
+        { text = "You stock armor for the young, mostly?", next = "young" },
         { text = "What happens to armor when a druid shifts?", next = "shift" },
         { text = "What are these trials the young druids face?", next = "trials" },
         { text = "You ask everyone how their armor got torn.", next = "tears" },
@@ -101,7 +101,7 @@ P:NPC {
     },
     young = {
       lines = {
-        { id = "y_default", text = "Because they're the ones who climb the path from Darnassus and Thunder Bluff, wide-eyed and badly dressed for the weather. The old druids come here too, but they've worn the same robes for three hundred years and won't hear of new ones." },
+        { id = "y_default", text = "Young druids, mostly, climbing the path from Darnassus and Thunder Bluff wide-eyed and badly dressed for the weather. The old druids come too, but they've worn the same robes for three hundred years and won't hear of new ones." },
       },
       choices = {
         { text = "Do the young ones do well here?", next = "young_well" },
@@ -245,7 +245,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The forge doesn't watch itself." },
-        { id = "h_again2", text = "Ask, then, while the iron heats." },
+        { id = "h_again2", text = "The iron's heating, so there's time." },
         { id = "h_again3", text = "More questions? Pass me that file while you ask them." },
       },
       choices = {
@@ -295,7 +295,7 @@ P:NPC {
         { id = "b_default", text = "Sometimes, when I see a blade I made leave with someone I wouldn't trust with a kitchen knife. But a sword at someone's side keeps a good many fights from starting, and I've decided I'm in the business of keeping the peace, from a distance." },
       },
       choices = {
-        { text = "A good blade in good hands keeps the peace.", next = "BACK", reply = "That's what I tell myself, and on most days I believe it. The rest of the time I hope the Keeper is watching.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A good blade in good hands keeps the peace.", next = "BACK", reply = "I tell myself so, and on most days I believe it. The rest of the time I hope the Keeper is watching.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Blades make fights. Don't fool yourself.", next = "BACK", reply = "Maybe so, but a fight will start whether I sell the blade or not. At least mine are well made, and they end things quickly.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -412,7 +412,7 @@ P:NPC {
   nodes = {
     dd_timbermaw = {
       lines = {
-        { id = "ddt_default", text = "Then you've done more than most. The Timbermaw bring honey and herbs down to Nighthaven and take bread and cloth home again, and they are the gentlest traders I know, so long as nobody forgets the tunnel is theirs." },
+        { id = "ddt_default", text = "Few have done as much. The Timbermaw bring honey and herbs down to Nighthaven and take bread and cloth home again, and they are the gentlest traders I know, so long as nobody forgets the tunnel is theirs." },
       },
       choices = {
         { text = "Do you ever go up into the hold yourself?", next = "BACK", reply = "Once, by invitation, and I was made to eat something I still can't name. It was delicious, and I didn't ask." },
@@ -428,7 +428,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? There's more bread if you're still hungry." },
-        { id = "h_again2", text = "Ask away, dear, and take a roll while you do." },
+        { id = "h_again2", text = "Take a roll while you think, dear." },
         { id = "h_again3", text = "More? Good; talking makes people hungry, and I like a hungry customer." },
       },
       choices = {
@@ -660,7 +660,7 @@ P:NPC {
         { id = "r_default", text = "He wore it anyway, all through his trials, and passed each one, and now the young druids all want red. I don't know whether I've done the Circle a great service or a great wrong, but I've sold a lot of red dye." },
       },
       choices = {
-        { text = "Good for him. The young should find their own colours.", next = "BACK", reply = "That's what I told myself when I sold him the cloth. Still, I'll not be dyeing anything purple, no matter who asks.", fx = { align = { order = -1 } } },
+        { text = "Good for him. The young should find their own colours.", next = "BACK", reply = "I told myself so when I sold him the cloth. Still, I'll not be dyeing anything purple, no matter who asks.", fx = { align = { order = -1 } } },
         { text = "Traditions exist for reasons. Green suits a druid.", next = "BACK", reply = "They do, and I've no quarrel with green, it's served the Circle well for ten thousand years. But the young never listen to tradition until they're old themselves.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

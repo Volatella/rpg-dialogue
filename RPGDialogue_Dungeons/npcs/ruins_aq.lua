@@ -99,8 +99,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Andorov, Lieutenant General, and these are the last of the Kaldorei Elite who held the line at the Scarab Wall. We were sealed in with the enemy for longer than you can imagine. Now the gong has rung, and we fight again." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, because the Qiraji do not wait for us to finish talking." },
-        { id = "h_again2", text = "Speak, but keep watch while you do." },
+        { id = "h_again", text = "Be quick about it, because the Qiraji do not wait for us to finish talking." },
+        { id = "h_again2", text = "Keep watch while we talk." },
       },
       choices = {
         { text = "How did you survive in here?", next = "survive" },

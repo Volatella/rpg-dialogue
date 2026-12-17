@@ -79,7 +79,7 @@ P:NPC {
     },
     op_grimtotem_r4 = {
       lines = {
-        { id = "op_grimtotem_r4", text = "Then you'll be the proof of it, young one, and my braves will watch you closer than they'd ever admit." },
+        { id = "op_grimtotem_r4", text = "Be the proof of it, young one, and my braves will watch you closer than they'd ever admit." },
       },
       choices = {
         { text = "Let's speak of something else, Chief.", next = "BACK" },
@@ -180,8 +180,8 @@ P:NPC {
         { text = "I'll do what's asked.", next = "END", fx = { affinity = 2, standing = { narache = 1 } } },
       },
       again = {
-        { id = "h_again", text = "What else? The fire is warm, and I can spare a little of it." },
-        { id = "h_again2", text = "Speak, young one. A chief listens before he sends." },
+        { id = "h_again", text = "The fire is warm, and I can spare a little of it." },
+        { id = "h_again2", text = "A chief listens before he sends, young one." },
       },
     },
     hk_age = {
@@ -255,7 +255,7 @@ P:NPC {
     grimtotem = {
       lines = { { id = "gt_default", text = "I know. The braves told me before you'd reached the fire. Your birth isn't your fault, and your choice is to your credit, but the Grimtotem don't forgive those who leave them, so watch your back on the bluffs." } },
       choices = {
-        { text = "My tribe is the Bloodhoof now.", next = "BACK", reply = "Then you have chosen well, and the Bloodhoof will stand by you. Still, keep watching your back, because the Grimtotem remember.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "My tribe is the Bloodhoof now.", next = "BACK", reply = "You have chosen well, and the Bloodhoof will stand by you. Still, keep watching your back, because the Grimtotem remember.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "The Grimtotem aren't all wrong, Chief.", next = "BACK", reply = "Some of what they say rings true, I'll grant, and that is what makes them dangerous. Listen to their words if you must, but watch their spears more closely.", fx = { affinity = -2, align = { order = -1 } } },
       },
     },
@@ -498,7 +498,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "He doesn't trust anything that might bite the hand that feeds it, and your demon is watching my braves like it wonders how they'd taste. I'm curious, though, so if you and {pet} hunt the Bristleback with us, I'll judge you both by what you bring home." },
       },
       choices = {
-        { text = "Then I'll hunt beside your braves and honor your father's camp.", next = "BACK", reply = "Then you'll eat with us, and my father will see what kind of hunter you are. I'm curious, as I said, and I'm patient.", fx = { align = { order = 1 } } },
+        { text = "Then I'll hunt beside your braves and honor your father's camp.", next = "BACK", reply = "My father will like hearing that. Eat with us, and he will see what kind of hunter you are. I'm curious, as I said, and I'm patient.", fx = { align = { order = 1 } } },
         { text = "Your father's trust isn't something I need. Or want.", next = "BACK", reply = "Maybe not, but you'll find it easier to hunt here with it. I'll judge you myself, then, and he'll listen to me eventually.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -543,7 +543,7 @@ P:NPC {
         { text = "Good hunting, Grull.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, the plainstriders won't stand still for long, and An'she won't either." },
+        { id = "h_again", text = "Quickly, the plainstriders won't stand still for long, and An'she won't either." },
       },
     },
     dd_sharptusk = {

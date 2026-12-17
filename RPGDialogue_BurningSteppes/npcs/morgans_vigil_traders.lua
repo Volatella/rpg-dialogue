@@ -78,9 +78,9 @@ P:NPC {
         { id = "dd_gc_party1", text = "A Firegut helmet, and he swears it improves the flavour. The whole Vigil had the first proper night off since I got here, singing and burning ogre banners, and Marshal Maxwell even pretended not to notice. You ought to have stayed for it." },
       },
       choices = {
-        { text = "Every soldier at the Vigil should eat, whether they can pay or not.", next = "BACK", reply = "That's what I tell Marshal Maxwell, and he grumbles, but he hasn't stopped me yet.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Every soldier at the Vigil should eat, whether they can pay or not.", next = "BACK", reply = "I tell Marshal Maxwell so, and he grumbles, but he hasn't stopped me yet.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the soldiers double. Where else will they drink out here?", next = "BACK", reply = "I could, and they'd pay it, and then they'd stop coming back. I'd rather keep my customers alive.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Let them celebrate. They've earned a night off.", next = "BACK", reply = "That's what I said, and the marshal didn't argue, which is as near as he comes to agreeing.", fx = { align = { order = -1 } } },
+        { text = "Let them celebrate. They've earned a night off.", next = "BACK", reply = "Just what I said, and the marshal didn't argue, which is as near as he comes to agreeing.", fx = { align = { order = -1 } } },
         { text = "One night is fine. The Blackrock orcs won't rest.", next = "BACK", reply = "No, they won't, and the watch knew it. They drank in shifts, if you can believe it.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, Gabrielle.", next = "BACK" },
       },
@@ -101,8 +101,8 @@ P:NPC {
           text = "Jalinda came down from her maps smiling for once, saying you'd put out that great burning thing at the mouth of the Depths. I gave her a cheese to celebrate, which she ate standing up, still working." },
       },
       again = {
-        { id = "h_again", text = "What else, love? The kettle's on." },
-        { id = "h_again2", text = "Go on, I've nothing to do but listen and stir." },
+        { id = "h_again", text = "The kettle's on, love, so stay and talk." },
+        { id = "h_again2", text = "I've nothing to do but listen and stir." },
       },
       choices = {
         { text = "Oralius is drinking out of a helmet?", next = "dd_gc_party", when = { questDone = TODO_QUEST("Ogre Head On A Stick = Party") } },
@@ -139,7 +139,7 @@ P:NPC {
     },
 
     stay = {
-      lines = { { id = "st_default", text = "Because the soldiers stay, and soldiers need feeding, and someone has to haul the cheese up from Lakeshire. I came up with my brother's company two seasons ago, and he went into the mountain with Morgan's lot, and I stayed to wait." } },
+      lines = { { id = "st_default", text = "Somebody has to haul the cheese up from Lakeshire, and soldiers need feeding. Truthfully, I came up with my brother's company two seasons ago, and he went into the mountain with Morgan's lot, and I stayed to wait." } },
       choices = {
         { text = "Your brother went into Blackrock?", next = "stay_brother" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -170,7 +170,7 @@ P:NPC {
       },
     },
     town_wall = {
-      lines = { { id = "tow_default", text = "Because it's the last bit that's still standing, and old Oralius at the supply tent says a wall that's survived that much has earned its place. I hang my washing on it, which I think the wall would like." } },
+      lines = { { id = "tow_default", text = "Oh, I couldn't! It's the last bit that's still standing, and old Oralius at the supply tent says a wall that's survived that much has earned its place. I hang my washing on it, which I think the wall would like." } },
       choices = { { text = "I'm sure it does. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
 

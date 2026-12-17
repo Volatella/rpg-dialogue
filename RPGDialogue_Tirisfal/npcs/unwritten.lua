@@ -45,7 +45,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the hardest thing you've mended?", next = "x3_sew2" },
-        { text = "I sew too. Tailoring keeps me fed.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you'll know what damp does to thread. Wax it, and keep the spool in your coat, not your pack." },
+        { text = "I sew too. Tailoring keeps me fed.", next = "BACK", when = { profession = "Tailoring" }, reply = "Do you? You'll know what damp does to thread, then. Wax it, and keep the spool in your coat, not your pack." },
         { text = "A needle's good company. Something else?", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've nowhere to be." },
-        { id = "h_again2", text = "Go on. The dead are poor listeners." },
+        { id = "h_again2", text = "The dead are poor listeners, so I'm glad of you." },
       },
       choices = {
         { text = { normal = "Whose graves are these?", polite = "If I may ask, whose graves are these?", blunt = "Who's buried here?" }, next = "graves" },
@@ -140,7 +140,7 @@ P:NPC {
       lines = { { id = "rt_default", text = "One or two, and they don't visit their own graves. I can't say I blame them, because it's a strange thing to read your name carved in stone and know the mason spelled it wrong." } },
       choices = {
         { text = "Better to be free than to rot in the ground.", next = "BACK", reply = "Spoken like someone who hasn't tried both. I'll grant you freedom suits me better than the Scourge did.", fx = { align = { order = -1 } } },
-        { text = "The dead should stay buried.", next = "BACK", reply = "Then you're standing on the wrong side of the soil to say so, but I take your meaning.", fx = { align = { order = 1 } } },
+        { text = "The dead should stay buried.", next = "BACK", reply = "You're standing on the wrong side of the soil to say so, but I take your meaning.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -184,7 +184,7 @@ P:NPC {
   nodes = {
     x3_dye = {
       lines = {
-        { id = "x3_dye_1", text = "Because those are the dyes I can get, and because the Forsaken have decided they suit us, which saves me a great deal of argument. Black comes from oak galls and iron, and purple from a lichen the apothecaries sell me by the sack, though I've stopped asking where they scrape it from." },
+        { id = "x3_dye_1", text = "Black from oak galls and iron, and purple from a lichen the apothecaries sell me by the sack, though I've stopped asking where they scrape it from. Those are the dyes I can get, and the Forsaken have decided they suit us, which saves me a great deal of argument." },
       },
       choices = {
         { text = "Does anyone ask for brighter colours?", next = "x3_dye2" },
@@ -205,7 +205,7 @@ P:NPC {
         { id = "x3_sleeves_1", text = "I am, and I'll be honest, because nobody else will: that left cuff was mended by someone who learned from a book and gave up halfway through. Who did it, if you don't mind my asking, so I'll know whom to blame?" },
       },
       choices = {
-        { text = "I did it myself, in a hurry.", next = "BACK", reply = "Then you're forgiven, because a hurried mend is still a mend. Bring it here before it tears again and I'll show you a proper stitch.", fx = { trait = { honest = 1 } } },
+        { text = "I did it myself, in a hurry.", next = "BACK", reply = "Forgiven, then, because a hurried mend is still a mend. Bring it here before it tears again and I'll show you a proper stitch.", fx = { trait = { honest = 1 } } },
         { text = "A tailor in the city, and they charged plenty.", next = "BACK", reply = "Then they owe you an apology and part of the fee, and if it was Bowen, tell him I said so." },
         { text = "Does a cuff really matter that much?", next = "x3_sleeves2" },
       },
@@ -239,7 +239,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Constance Brisboise, apprentice clothier, though the master I apprenticed under is two years dead and not the useful kind of dead. I sell robes and gloves that will keep the rain off, and very little else." } },
-      again = { { id = "h_again", text = "Anything else? I've hems to finish, and the light is going." }, { id = "h_again2", text = "Go on, then." } },
+      again = { { id = "h_again", text = "Anything else? I've hems to finish, and the light is going." }, { id = "h_again2", text = "Well? The hems won't wait forever, and neither will I." } },
       choices = {
         { text = "A clothier should cut her cloth to fit the customer, not the price.", next = "BACK", reply = "Just so. My master taught me that before he died, and I mean the useful kind of teaching.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Cut the robes short and charge for the full length.", next = "BACK", reply = "And have them flap about the ankles of every mage in Brill? No, I'll cut them true.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -396,7 +396,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Jamie Nore. I don't have a post, exactly; I make myself useful by knowing things before the people who ought to know them." } },
-      again = { { id = "h_again", text = "What else would you like to hear? I've a little of everything this week." }, { id = "h_again2", text = "Ask away, quietly." } },
+      again = { { id = "h_again", text = "I've a little of everything this week." }, { id = "h_again2", text = "Keep it quiet, and I'll tell you." } },
       choices = {
         { text = "What does the magistrate want?", next = "xmag" },
         { text = "Who do you sell your news to?", next = "xsell" },
@@ -420,7 +420,7 @@ P:NPC {
     corpses = {
       lines = { { id = "co_default", text = "Down into the Apothecarium, in carts with blankets over them. I'd not lose sleep over it, except I don't sleep and so I think about it rather a lot." } },
       choices = {
-        { text = "The Society serves the Dark Lady. That's enough for me.", next = "BACK", reply = "Then you'll go far in the Undercity, and I mean that as a warning as much as praise.", fx = { align = { order = 1 } } },
+        { text = "The Society serves the Dark Lady. That's enough for me.", next = "BACK", reply = "You'll go far in the Undercity, and I mean that as a warning as much as praise.", fx = { align = { order = 1 } } },
         { text = "Someone should be watching the Society.", next = "BACK", reply = "Someone is, {class}. Just don't say so in front of an apothecary.", fx = { align = { order = -1 } } },
       },
     },
@@ -526,7 +526,7 @@ P:NPC {
       },
     },
     yrise = {
-      lines = { { id = "yrise_x", text = "Because it's the last place she was mine. The Deathguard want the plot for the newly risen, and they've asked me twice to give it up. Should I let it go, or keep it waiting for her?" } },
+      lines = { { id = "yrise_x", text = "The Deathguard have asked me twice to give it up for the newly risen. It's the last place she was mine. Should I let it go, or keep it waiting for her?" } },
       choices = {
         { text = "Give it up. The living dead need it more.", next = "BACK", reply = "Aye. That's the sensible answer, and the Executor's too. I'll think on it.", fx = { align = { order = 1 } } },
         { text = "Keep it. No order should take that from you.", next = "BACK", reply = "Then I'll keep it, and they can ask a third time.", fx = { align = { order = -1 } } },
@@ -548,7 +548,7 @@ P:NPC {
         { text = "Why walk so much?", next = "xwalkwhy" },
         { text = "I lost someone to the Scourge too.", next = "xlost", when = { race = "Scourge" } },
         { text = "You stop at the same grave every time.", next = "grave" },
-        { text = "Why do you walk the town like this?", next = "walk" },
+        { text = "You seem to walk the whole town, over and over.", next = "walk" },
         { text = "What did you do in life?", next = "ylife" },
         { text = "Does anyone else keep watch at the graves?", next = "yvisit" },
         { text = "What became of your flock?", next = "w3_flock" },
@@ -570,7 +570,7 @@ P:NPC {
       },
     },
     walk = {
-      lines = { { id = "w_default", text = "Because a man who stands still in Tirisfal starts to hear things. I walk the square, the inn, the stables and the yard, and the Deathguard have stopped asking me to stop." } },
+      lines = { { id = "w_default", text = "Things whisper to a man who stands still in Tirisfal. So I walk the square, the inn, the stables and the yard, and the Deathguard have stopped asking me to stop." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xname = {
@@ -593,7 +593,7 @@ P:NPC {
     },
     xwalkwhy = {
       lines = {
-        { id = "xw1", text = "Because when I stand still, I think, and thinking leads me back to the empty grave. Walking keeps the feet busy and the mind quiet, and I've worn out three pairs of boots this year." },
+        { id = "xw1", text = "Three pairs of boots this year, and I'd wear out a fourth before I'd stand still. Stillness means thinking, and thinking leads me back to the empty grave, so I keep the feet busy and the mind quiet." },
       },
       choices = {
         { text = "Where do you walk to?", next = "xwhere" },
@@ -610,7 +610,7 @@ P:NPC {
     },
     xlost = {
       lines = {
-        { id = "xl1", text = "Then you know the hole it leaves, and that the hole doesn't close just because the heart stopped beating. Walk with me some time, if you like, and we needn't talk." },
+        { id = "xl1", text = "You know the hole it leaves, and that the hole doesn't close just because the heart stopped beating. Walk with me some time, if you like, and we needn't talk." },
       },
       choices = {
         { text = "I'd like that.", next = "BACK" },
@@ -856,7 +856,7 @@ P:NPC {
     },
     xwhy = {
       lines = {
-        { id = "xwy1", text = "Because I woke in Deathknell myself, with dirt in my mouth and no notion of what I'd become, and the first person who spoke kindly to me was a Deathguard who'd been dead a week longer. I owe that debt forward. Some come up from the crypts angry and some come up weeping, and both kinds need to know where the inn is." },
+        { id = "xwy1", text = "I owe a debt forward, that's all. I woke in Deathknell myself, with dirt in my mouth and no notion of what I'd become, and the first person who spoke kindly to me was a Deathguard who'd been dead a week longer. Some come up from the crypts angry and some come up weeping, and both kinds need to know where the inn is." },
       },
       choices = {
         { text = "Kindness is wasted on the dead.", next = "BACK", reply = "Perhaps, but we have so little else to spend our time on.", fx = { align = { light = -1 } } },
@@ -987,7 +987,7 @@ P:NPC {
     },
     xwhy = {
       lines = {
-        { id = "xw1", text = "Because the plague doesn't stop at borders, and neither do the dead. If the Scourge breaks through here, Brill falls, and then the Undercity, and then whatever's left of the north is theirs." },
+        { id = "xw1", text = "Picture it: the Scourge breaks through here, Brill falls, then the Undercity, and whatever's left of the north is theirs. The plague doesn't stop at borders, and neither do the dead." },
       },
       choices = {
         { text = "Do the Forsaken want you here?", next = "xwant" },
@@ -1119,7 +1119,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because the Scourge made us burn the living, and now we choose what burns. It is a small thing, a heap of straw and sticks, but the choosing is everything." } },
+      lines = { { id = "wh_default", text = "Look at it: a heap of straw and sticks, a small thing. The Scourge made us burn the living, and now we choose what burns, and the choosing is everything." } },
       choices = {
         { text = "Then let it burn high.", next = "BACK", reply = "Spoken well. Stay for the lighting.", fx = { align = { order = -1 } } },
         { text = "A festival won't undo what the Forsaken have done.", next = "BACK", reply = "No. Nor was it meant to. It's for us, not for you.", fx = { align = { order = 1 } } },

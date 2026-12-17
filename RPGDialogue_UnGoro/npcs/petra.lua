@@ -45,7 +45,7 @@ P:NPC {
     },
     op_warchief_r1 = {
       lines = {
-        { id = "op_warchief_r1", text = "That's what I tell Dadanga on the long roads, and she's never once disagreed. Thank you for saying it." },
+        { id = "op_warchief_r1", text = "I tell Dadanga so on the long roads, and she's never once disagreed. Thank you for saying it." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -90,7 +90,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Dadanga's in no hurry, and neither am I; an orc learns patience at the end of a lead rope." },
-        { id = "h_again2", text = "Go on. She likes the sound of talking, as long as nobody shouts." },
+        { id = "h_again2", text = "She likes the sound of talking, as long as nobody shouts." },
       },
       choices = {
         { text = "Why does Dadanga dislike smoke?", next = "smoke" },
@@ -161,7 +161,7 @@ P:NPC {
     },
     calf_why = {
       lines = {
-        { id = "cw_default", text = "Because I'd seen enough left behind, I suppose, after the camps. Somebody had come for me once, and it seemed only right to do the same for something that couldn't ask." },
+        { id = "cw_default", text = "Somebody had come for me once, after the camps, and I'd seen enough left behind, I suppose. It seemed only right to do the same for something that couldn't ask." },
         { id = "cw_orc", when = { race = "Orc" }, text = "You'll know what the camps were, so I'll not explain them. Somebody came for me once, and it seemed only right to do the same for her." },
       },
       choices = { { text = "She was lucky you found her.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },

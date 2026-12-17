@@ -44,7 +44,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because every magic they've met in Felwood has been the fel kind, and they can't tell one from another. They've seen the Jadefire satyrs burn the trees and the cultists of Jaedenar call down green fire, so to them a mage is just another bright danger, at least until you've flown with them a while." } },
+      lines = { { id = "xmage_default", text = "Every magic they've met in Felwood has been the fel kind, and they can't tell one from another. They've watched the Jadefire satyrs burn the trees and the cultists of Jaedenar call down green fire. To them a mage is one more bright danger, until you've flown with them a while." } },
       choices = {
         { text = "I'll be patient. They've seen enough of this forest's horrors.", next = "BACK", reply = "Thank you. Talk to them low as you mount, and keep your hands where they can see them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "My magic is nothing like the fel. They'll learn the difference.", next = "BACK", reply = "They may, in time, but not tonight, and not over this forest. Please, keep your hands still in the saddle.", fx = { align = { light = -1 } } },
@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Someone to walk the road to the Emerald Sanctuary and keep it open, mostly, because the Deadwood and the satyrs close it every time we turn our backs. I fly over it every day and count the fires, and there are more each season." } },
       choices = {
-        { text = "Then I'll keep the road open, however long it takes.", next = "BACK", reply = "Then you'll have my thanks every time I fly over it. Without that road, the Sanctuary would starve in a month.", fx = { align = { order = 1 } } },
+        { text = "Then I'll keep the road open, however long it takes.", next = "BACK", reply = "You'll have my thanks every time I fly over it. Without that road, the Sanctuary would starve in a month.", fx = { align = { order = 1 } } },
         { text = "Roads are for patrols. I'd rather burn the satyrs out of their camps.", next = "BACK", reply = "Burn them if you can, and I'll not mourn a single satyr. But someone still has to keep the road.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Mishellena.", next = "BACK" },
       },
@@ -144,7 +144,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more you would ask? The birds are patient, but the light is fading." },
-        { id = "h_again2", text = "Speak, then, and I will listen, as the kaldorei have learned to listen to grief." },
+        { id = "h_again2", text = "I will listen, as the kaldorei have learned to listen to grief." },
       },
       choices = {
         { text = "Felwood can be healed, given time and care.", next = "BACK", reply = "I pray you are right. The birds still nest here, and that gives me some hope.", fx = { align = { light = 1 } } },
@@ -232,7 +232,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "You count as strange, and you smell like the forest, so close enough. My beasts don't care whose Light you carry, only that you sit still in the saddle and don't glow in their eyes." } },
       choices = {
         { text = "I'll sit still and follow your rules, Brakkar.", next = "BACK", reply = "Good. That's all I ask of anybody in my saddles, living or dead.", fx = { align = { order = 1 } } },
-        { text = "I'll fly as I please, rules or none.", next = "BACK", reply = "Then you'll walk, and the satyrs will be glad of the company. My beasts, my rules.", fx = { align = { order = -1 } } },
+        { text = "I'll fly as I please, rules or none.", next = "BACK", reply = "You'll walk, and the satyrs will be glad of the company. My beasts, my rules.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Once, south of Jaedenar, when a bolt of fel came up out of the trees and singed a wing. The rider walked back to the post with three cultists on her heels, and the beast limped home on its own, and I've hated that place ever since." } },
       choices = {
-        { text = "Then I'll walk into Jaedenar and face them openly.", next = "BACK", reply = "Then you're braver than the rider was, and I hope luckier. Lok'tar, and watch the trees.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll walk into Jaedenar and face them openly.", next = "BACK", reply = "Braver than the rider was, and I hope luckier. Lok'tar, and watch the trees.", fx = { align = { honor = 1 } } },
         { text = "Then I'll find their camp and burn it while they sleep.", next = "BACK", reply = "That's how the Horde used to fight, and some days I miss it. Just come back with your wings whole.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Brakkar.", next = "BACK" },
       },
@@ -257,12 +257,12 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than they trust me, some days, because a beast knows when another beast is well fed and well treated. They won't go near anything that's grazed in Felwood, though, and they'll scream at a corrupted bear from a mile up." },
+        { id = "xhuntcl_default", text = "Some days they trust a beast more than me, because a beast knows when another beast is well fed and well treated. They won't go near anything that's grazed in Felwood, though, and they'll scream at a corrupted bear from a mile up." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than they trust me, some days, because a beast knows when another beast is well fed and well treated. Let {pet} stay by the perch while you're here, if you like. My riders will sniff it, and then they'll decide whether to like you." },
       },
       choices = {
         { text = "I treat my beast as kin. It's the only right way.", next = "BACK", reply = "Then my beasts will trust you, and so will I. They can smell it on you, you know.", fx = { align = { light = 1 } } },
-        { text = "A beast is a tool. I feed it so it fights.", next = "BACK", reply = "Then your beast will fight, but it'll never fly for you the way it would for a friend. Mine won't.", fx = { align = { light = -1 } } },
+        { text = "A beast is a tool. I feed it so it fights.", next = "BACK", reply = "Your beast will fight, but it'll never fly for you the way it would for a friend. Mine won't.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "That's what Gul'dan's people said, and the Horde paid for it with its whole spirit until Thrall pulled us out. I'll fly you where you need to go, but you'll not summon anything on my landing, and that's not a request." },
+        { id = "xlock_default", text = "Gul'dan's people said the same, and the Horde paid for it with its whole spirit until Thrall pulled us out. I'll fly you where you need to go, but you'll not summon anything on my landing, and that's not a request." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's what Gul'dan's people said, and the Horde paid for it with its whole spirit until Thrall pulled us out, and the sight of {pet} on my landing brings it back. I'll fly you where you need to go, but that thing goes back where it came from before you mount, and that's not a request." },
       },
       choices = {
@@ -339,15 +339,15 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I've no patience for this forest, and none for anything strange that crawls out of it, so tell me where you're flying and let's be done." },
       },
       again = {
-        { id = "h_again", text = "What else? The beasts are waiting, and so is the Horde." },
-        { id = "h_again2", text = "Speak. I've time, but not much patience." },
+        { id = "h_again", text = "The beasts are waiting, and so is the Horde." },
+        { id = "h_again2", text = "I've time, but not much patience." },
       },
       choices = {
         { text = "Every orc can pay off the blood debt, given time.", next = "BACK", reply = "Aye. Some of us are still paying. It's good to hear someone believe it.", fx = { align = { light = 1 } } },
         { text = "The blood made us strong. No shame in that.", next = "BACK", reply = "Strong, and slaves to demons. Get on the wind rider before I lose my temper.", fx = { align = { light = -1 } } },
         { text = "Do the winds over Felwood trouble your riders, Brakkar?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Where can I fly?", next = "BUSINESS", when = { faction = "Horde" } },
-        { text = "Why keep a post in this forest at all?", next = "post" },
+        { text = "What's a post worth, out in this forest?", next = "post" },
         { text = "Your wind riders don't look happy here.", next = "riders" },
         { text = "The power's the same. It depends who holds the leash.", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "Does anyone try to steal your wind riders?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
@@ -361,7 +361,7 @@ P:NPC {
       },
     },
     post = {
-      lines = { { id = "p_default", text = "Because the demons' leavings are still in this forest, and Orgrimmar wants eyes on them. Trull Failbane does the watching, and I make sure he can get word home quickly when he sees something." } },
+      lines = { { id = "p_default", text = "The demons left their leavings in this forest, and Orgrimmar wants eyes on them. Trull Failbane does the watching. I make sure that when he sees something, the word is home before the trouble is." } },
       choices = {
         { text = "Trull seems to be watching for something.", next = "post_trull" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -529,11 +529,11 @@ P:NPC {
       },
       choices = {
         { text = "Paying a fair price keeps the cart coming.", next = "BACK", reply = "Just so. The road from Thunder Bluff is long, and the drivers must eat too.", fx = { align = { honor = 1 } } },
-        { text = "I'd take what I need if the price ran high.", next = "BACK", reply = "Then you would find the cart stops coming, and you would go hungry with the rest of us.", fx = { align = { honor = -1 } } },
+        { text = "I'd take what I need if the price ran high.", next = "BACK", reply = "The cart would stop coming, and you would go hungry with the rest of us.", fx = { align = { honor = -1 } } },
         { text = "Can the earth of Felwood ever heal, Bale?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "Nothing here is fit to eat?", next = "food" },
-        { text = "Why is a tauren out here?", next = "why" },
+        { text = "A tauren is a long way from the plains out here.", next = "why" },
         { text = "You'd sell to someone like me, knowing what was done here?", next = "xlock", when = { class = "WARLOCK", faction = "Horde" } },
         { text = "You carry all the water in, when the springs could be cleansed.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
         { text = "Can Felwood's soil be healed at all, Bale?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -561,7 +561,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the Horde needed someone to keep the stores, and an orc would rather be fighting than counting bread. I don't mind the counting, but I do mind the forest." } },
+      lines = { { id = "w_default", text = "Someone had to keep the stores, and an orc would rather be fighting than counting bread. The counting I don't mind. The forest I mind very much; nothing here smells the way the Earth Mother meant it to." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
   },

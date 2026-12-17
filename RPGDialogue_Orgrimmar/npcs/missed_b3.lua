@@ -86,8 +86,8 @@ P:NPC {
         { id = "h_default", text = "I am Shankys. Lumak teaches the fishing and I sell what it takes, and between us we have put a pole in the hands of more grunts than you would believe." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? The fish will wait." },
-        { id = "h_again2", text = "Go on. Nothing in this shop is in a hurry." },
+        { id = "h_again", text = "The fish will wait, {class}. They always do." },
+        { id = "h_again2", text = "Nothing in this shop is in a hurry, least of all me." },
       },
       choices = {
         { text = "Do orcs really fish?", next = "orcs" },
@@ -103,7 +103,7 @@ P:NPC {
       },
     },
     orcs = {
-      lines = { { id = "or_default", text = "More than will admit it. Durotar gives us boar, scorpid and more boar, and after a season of that even a proud warrior will sit quietly on a rock for a fish." } },
+      lines = { { id = "or_default", text = "Most of them, though few will admit it. Durotar gives us boar, scorpid and more boar, and after a season of that even a proud warrior will sit quietly on a rock for a fish." } },
       choices = {
         { text = "Who are your best customers?", next = "customers" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -247,8 +247,8 @@ P:NPC {
         { id = "h_default", text = "I am Tharl Stonebleeder. Zas'Tysh and I keep the small beasts here, the ones too little for war and too stubborn to die, and if you laugh I will put you in the pond." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak softly, some of them are sleeping." },
-        { id = "h_again2", text = "Ask, {class}, and mind where you stand." },
+        { id = "h_again", text = "Softly, {class}. Some of them are sleeping." },
+        { id = "h_again2", text = "Mind where you stand, {class}, and tell me what you need." },
       },
       choices = {
         { text = "Why would a warrior keep small beasts?", next = "why" },
@@ -265,7 +265,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because a warrior far from home wants something living to come back to at the fire, and a wolf is not always to be had. I have seen grunts who feared nothing weep over a lost lizard, and I do not mock them for it." } },
+      lines = { { id = "wy_default", text = "Something living to come back to at the fire, that is what a warrior far from home wants, and a wolf is not always to be had. I have seen grunts who feared nothing weep over a lost lizard, and I do not mock them for it." } },
       choices = {
         { text = "Did you have one, on campaign?", next = "campaign" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -284,7 +284,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hunter = {
-      lines = { { id = "hn_default", text = "Then you understand better than most of this valley. Yours fights beside you and mine only eat and sleep, but the bond is the same thing in a smaller skin." } },
+      lines = { { id = "hn_default", text = "You understand better than most of this valley. Yours fights beside you and mine only eat and sleep, but the bond is the same thing in a smaller skin." } },
       choices = { { text = "It is. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     y_walls = {
@@ -403,7 +403,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Wonderful! Ask away, and if one of the little ones climbs your leg while you do, just stand still and smile." },
-        { id = "h_again2", text = "Ask away, {class}." },
+        { id = "h_again2", text = "There's more on your mind, {class}. Let's have it." },
       },
       choices = {
         { text = "What is the strangest creature you keep?", next = "strange" },
@@ -557,8 +557,8 @@ P:NPC {
         { id = "h_default", text = "I be Xan'tish, and I sell snakes: the black, the brown and the crimson. I track them and catch them myself and I teach them manners, which is more than anyone ever did for me." },
       },
       again = {
-        { id = "h_again", text = "Ask, mon, but slow an' quiet. De crimson one don't like a fast question." },
-        { id = "h_again2", text = "Ask. The snakes don't mind waiting, they be good at it." },
+        { id = "h_again", text = "Slow an' quiet, mon. De crimson one don't like a fast question." },
+        { id = "h_again2", text = "De snakes don't mind waiting. Dey be good at it." },
       },
       choices = {
         { text = "Teaching even a snake manners is worthy work.", next = "BACK", reply = "Ha! You get it, mon. Discipline be good for snakes and for people.", fx = { align = { order = 1 } } },
@@ -695,7 +695,7 @@ P:NPC {
         { id = "h_default", text = "Scout Stronghand. The grunts hold the gates, and we scouts walk everything between them, because an enemy who gets past a gate will not stay near it." },
       },
       again = {
-        { id = "h_again", text = "What else? I have half the city still to walk." },
+        { id = "h_again", text = "I have half the city still to walk, so ask as we go." },
         { id = "h_again2", text = "Quickly, {class}." },
       },
       choices = {
@@ -828,11 +828,11 @@ P:NPC {
     },
     x4_troll2 = {
       lines = {
-        { id = "x4_troll2_1", text = "Because the trolls hang shrunken heads over their doors and burn things that smell of swamp, and an orc does not like what he does not understand. Some of the grunts say the voodoo should be kept out of the city altogether." },
+        { id = "x4_troll2_1", text = "Have you seen the shrunken heads over their doors? The trolls burn things that smell of swamp, too, and an orc does not like what he does not understand. Some of the grunts say the voodoo should be kept out of the city altogether." },
       },
       choices = {
         { text = "The Darkspear are Horde. Their ways belong here.", next = "BACK", reply = "The Warchief would say the same, and he is the one who invited them.", fx = { align = { order = -1 } } },
-        { text = "A city needs one law, not every people's customs.", next = "BACK", reply = "Then you would have a quiet city and an angry ally. I do not envy whoever chooses.", fx = { align = { order = 1 } } },
+        { text = "A city needs one law, not every people's customs.", next = "BACK", reply = "A quiet city and an angry ally, that would make. I do not envy whoever chooses.", fx = { align = { order = 1 } } },
         { text = "I'll keep out of it.", next = "BACK" },
       },
     },
@@ -854,7 +854,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more? My round does not walk itself." },
-        { id = "h_again2", text = "Ask it, and briefly." },
+        { id = "h_again2", text = "If there's more, keep it brief." },
       },
       choices = {
         { text = "I am lost. Where is everything?", next = "lost" },
@@ -977,8 +977,8 @@ P:NPC {
         { id = "h_default", text = "I am Warcaller Gorlach, and I carry word from every front the Horde holds. The Warchief cannot send a rider to each of you, so he sends me to shout it in the streets until somebody listens." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear, {class}? I have news from every wind." },
-        { id = "h_again2", text = "Speak up! I have been shouting since dawn and my ears ring." },
+        { id = "h_again", text = "I have news from every wind, {class}. Which one would you hear?" },
+        { id = "h_again2", text = "Louder, please! I have been shouting since dawn, and my ears ring." },
       },
       choices = {
         { text = "Where is the Horde hardest pressed?", next = "fronts" },
@@ -1036,7 +1036,7 @@ P:NPC {
     forsaken = {
       lines = {
         { id = "fk_scourge", when = { race = "Scourge" }, text = "You hear that asked in this city, and I answer it the same way to your face as behind your back. The Lich King would make corpses of us all, and your people stand between him and us." },
-        { id = "fk_default", text = "Because the Lich King does not care whose corpse he raises, {class}. Every ghoul the Forsaken cut down at the Bulwark is one that will never cross the sea to Durotar, and I would sooner fight that war on their soil than ours." },
+        { id = "fk_default", text = "Better their soil than ours, {class}. The Lich King does not care whose corpse he raises, and every ghoul the Forsaken cut down at the Bulwark is one that will never cross the sea to Durotar." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

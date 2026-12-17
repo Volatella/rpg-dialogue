@@ -101,7 +101,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because every word said in this chamber is weighed by people hoping to find it light. The Church's voice here is small enough already, and a paladin who loses his temper with a noble makes it smaller." } },
+      lines = { { id = "xapala_default", text = "Watch the nobles' faces when anyone speaks. Every word said in this chamber is weighed by people hoping to find it light. The Church's voice here is small enough already, and a paladin who loses his temper with a noble makes it smaller." } },
       choices = {
         { text = "Then I'll keep my peace and let the Church speak for me.", next = "BACK", reply = "That's wiser than many knights I've known. The Church will speak, and you'll be its arm when words fail.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If a noble's wrong, I'll say so, whatever the chamber thinks.", next = "BACK", reply = "Then say it once, plainly, and make sure you're right. A paladin's word weighs more here than you'd think.", fx = { align = { order = -1 } } },
@@ -133,7 +133,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Speak softly." },
-        { id = "h_again2", text = "Go on. The petitioners can wait a little longer; they're used to it." },
+        { id = "h_again2", text = "The petitioners can wait a little longer; they're used to it." },
       },
       choices = {
         { text = "This missing diplomat must be someone important.", next = "diplomat", when = { any = { { questActive = TODO_QUEST("The Missing Diplomat") }, { questDone = TODO_QUEST("The Missing Diplomat") } } } },
@@ -163,7 +163,7 @@ P:NPC {
       },
     },
     diplomat_defias = {
-      lines = { { id = "dd_default", text = "Because they have friends on the roads, friends in the city, and a grudge against the crown that's older than their masks. Whoever took the diplomat knew the route, and few people did.",
+      lines = { { id = "dd_default", text = "Friends on the roads, friends in the city, and a grudge against the crown that's older than their masks. Whoever took the diplomat knew the route, and few people did.",
         fx = { learn = { "defias" } } } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -174,7 +174,7 @@ P:NPC {
         { id = "dm_warm", when = { disposition = { min = 70 } }, text = "I am, and I'm sorry for it, because you've earned better. I'll tell you this much: if I'm right about who is missing, the whole kingdom will feel it when it's known, so I pray it never needs to be." },
       },
       choices = {
-        { text = "Secrets have their place, and I'll keep yours.", next = "BACK", reply = "Then you're welcome in my confidence, and I'll trust you with more as you earn it.", fx = { affinity = 2, align = { order = 1 } } },
+        { text = "Secrets have their place, and I'll keep yours.", next = "BACK", reply = "You're welcome in my confidence, and I'll trust you with more as you earn it.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "People deserve the truth, Your Grace.", next = "BACK", reply = "They do, and they'll have it, in time. I'd only ask that you let me choose the time, for their sake as much as mine.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
@@ -199,7 +199,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     contacts = {
-      lines = { { id = "co_default", text = "Because the guard reports to the court, and the court talks. Jorgen fishes by the gate and sees everyone who comes and goes, and Elling Trias sells cheese and hears everything else. Neither of them has ever repeated a word of mine." } },
+      lines = { { id = "co_default", text = "Not the guard, certainly. The guard reports to the court, and the court talks. Jorgen fishes by the gate and sees everyone who comes and goes, and Elling Trias sells cheese and hears everything else. Neither of them has ever repeated a word of mine." } },
       choices = {
         { text = "A bishop with spies?", next = "contacts_spies" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -231,7 +231,7 @@ P:NPC {
       },
     },
     noble = {
-      lines = { { id = "n_default", text = "Then you'll know the House is three parts gossip and one part business, and that the business is usually done over dinner. If your family ever needs the Church's ear, come to me before you go to the floor; it saves embarrassment on all sides." } },
+      lines = { { id = "n_default", text = "You'll know the House is three parts gossip and one part business, and that the business is usually done over dinner. If your family ever needs the Church's ear, come to me before you go to the floor; it saves embarrassment on all sides." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 2 } },
         { text = "My family can speak for itself.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -453,8 +453,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! How exotic. Do your spirits know where treasure lies? My collection lacks something earthy and old." },
       },
       again = {
-        { id = "h_again", text = "What else, what else? I do so love a little company." },
-        { id = "h_again2", text = "Go on, then. My next appointment is only the Duke, and he's always late." },
+        { id = "h_again", text = "Oh, do stay, I do so love a little company." },
+        { id = "h_again2", text = "By all means, continue. My next appointment is only the Duke, and he's always late." },
       },
       choices = {
         { text = "Tell me about your museum.", next = "museum" },
@@ -700,7 +700,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Better than the warlocks under the Slaughtered Lamb, I'll give you that. At least your sort fights in daylight." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick; I've a speech to polish." },
+        { id = "h_again", text = "Be quick; I've a speech to polish." },
         { id = "h_again2", text = "Well? Out with it." },
       },
       choices = {

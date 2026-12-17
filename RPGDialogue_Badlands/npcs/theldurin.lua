@@ -62,8 +62,8 @@ P:NPC {
           text = "A warlock, and I've met your kind in the cult, where they'd bargain with anything that answered. Keep your little friend back from me and we'll get along." },
       },
       again = {
-        { id = "h_again", text = "What else, what else? Ask quickly, {g:lad|lass}, before the stone starts humming again." },
-        { id = "h_again2", text = "Go on, I'm listening, though I'm also listening to the rocks, so speak up." },
+        { id = "h_again", text = "Quickly, {g:lad|lass}, before the stone starts humming again!" },
+        { id = "h_again2", text = "I'm listening, but I'm also listening to the rocks." },
         { id = "h_again3", text = "Anything else? I've plenty of fears to share, so don't be shy." },
       },
       choices = {
@@ -81,7 +81,7 @@ P:NPC {
 
     lost = {
       lines = {
-        { id = "lo_default", text = "Because I ran with the Twilight's Hammer when I was young and stupid, and they promised me the end of the world as if it were a gift. I believed them, friend, for longer than I like to admit." },
+        { id = "lo_default", text = "When I was young and stupid, I ran with the Twilight's Hammer. They promised me the end of the world as if it were a gift, and I believed them, friend, for longer than I like to admit." },
       },
       choices = {
         { text = "Something must have turned you against them.", next = "lost_why" },
@@ -165,7 +165,7 @@ P:NPC {
     },
     scroll_elem = {
       lines = {
-        { id = "se_default", text = "Because she's of the earth, and they can feel her in it the way you'd feel a storm in your knees. The scroll calls to her and the earth answers, and the poor stupid stones go mad listening to it." },
+        { id = "se_default", text = "Ever felt a storm coming in your knees? That's how they feel her in the earth. The scroll calls, the earth answers, and the poor stupid stones go mad from listening." },
       },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
@@ -210,7 +210,7 @@ P:NPC {
     xshaman = {
       big = true,
       lines = {
-        { id = "xs_default", text = "Then you know it doesn't sound like the earth should, all slow and patient, but sick and whispering, like it's been taught a new word. Don't listen too long, shaman, for that's how I lost the first half of my mind." },
+        { id = "xs_default", text = "You know it doesn't sound like the earth should, all slow and patient, but sick and whispering, like it's been taught a new word. Don't listen too long, shaman, for that's how I lost the first half of my mind." },
       },
       choices = {
         { text = "The earth can be healed. It must be.", next = "BACK", reply = "It must, aye, an' I hope ye're the one tae do it. I've no' the strength left, nor the sense.", fx = { align = { order = 1 } } },

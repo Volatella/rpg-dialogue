@@ -52,7 +52,7 @@ P:NPC {
         { id = "h_default", text = "Adlin Pridedrift, an' this is the only general store between here an' Kharanos. Every recruit in Coldridge comes through my door sooner or later, mostly after they've found out what they forgot." },
       },
       again = {
-        { id = "h_again", text = "What else can I do fer ye, {class}?" },
+        { id = "h_again", text = "Forget anythin', {class}? Rope, torches, a question?" },
         { id = "h_again2", text = "Aye, go on, I'm no' busy till the next cart comes in, an' Nori's mule is always late." },
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Need somethin' off the high shelf, friend? Say the word an' I'll fetch the ladder." },
       },
@@ -172,7 +172,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more? I have calculations waiting, and they're better company than most." },
-        { id = "h_again2", text = "Go on, then. I've nowhere to be, which is rather the problem." },
+        { id = "h_again2", text = "I've nowhere to be, which is rather the problem, so you may as well talk." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "Ask what you need to ask, apprentice, because I'd rather answer it now than read about it in a casualty list." },
       },
       choices = {
@@ -236,7 +236,7 @@ P:NPC {
       choices = { { text = "Then you're braver than they are.", next = "BACK", reply = "I'm more desperate than they are, which looks the same from a distance.", fx = { trait = { kind = 1 } } }, { text = "Let me take this another way, then.", next = "BACK" } },
     },
     post = {
-      lines = { { id = "p_default", text = "Because this is where the young ones start, and a young warlock with nobody to teach them is a danger to everyone within thirty yards. I'd rather be in a proper laboratory, but I'd rather still that nobody's apprentice gets eaten." } },
+      lines = { { id = "p_default", text = "Have you ever seen an untaught warlock's first summoning? Everyone within thirty yards has. This is where the young ones start, and I'd rather be in a proper laboratory, but I'd rather still that nobody's apprentice gets eaten." } },
       choices = { { text = "That's almost kind of you.", next = "BACK", reply = "Don't spread it about, because I've a reputation to keep." } },
     },
     lessons = {
@@ -302,7 +302,7 @@ P:NPC {
       lines = { { id = "hy_default", text = "I keep an imp the size of a cat in a corner of a hall that the troggs would overrun in a week without us. You may tell me it's a stain on Anvilmar, and I'll tell you how many recruits it's kept alive, and we'll both go to bed believing ourselves." } },
       choices = {
         { text = "It's a stain all the same. The Light would find another way.", next = "BACK", reply = "The Light had a long while to find one in Gnomeregan, and it was busy.", fx = { align = { light = 1 } } },
-        { text = "If it keeps recruits alive, I won't judge you.", next = "BACK", reply = "Then you're a rarer sort of priest than Branstock, and he's the rarest I know.", fx = { align = { light = -1 } } },
+        { text = "If it keeps recruits alive, I won't judge you.", next = "BACK", reply = "A rarer sort of priest than Branstock, then, and he's the rarest I know.", fx = { align = { light = -1 } } },
         { text = "Let's leave that for now.", next = "BACK" },
       },
     },
@@ -347,7 +347,7 @@ P:NPC {
   nodes = {
     q4_polish = {
       lines = {
-        { id = "q4_polish_l", text = "Because clean today is rust tomorrow in Anvilmar. The caves breathe damp all winter, an' a rivet that's wet for a week is a rivet that snaps when a trogg leans on it, so I rub every ring wi' ram's grease from the Amberstills until it shines." },
+        { id = "q4_polish_l", text = "Ram's grease from the Amberstills, rubbed intae every ring until it shines! Clean today is rust tomorrow in Anvilmar. The caves breathe damp all winter, an' a rivet that's wet for a week is a rivet that snaps when a trogg leans on it." },
       },
       choices = {
         { text = "Ram's grease? Does it smell?", next = "q4_polish2" },
@@ -405,7 +405,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' more? The mail willnae polish itself." },
-        { id = "h_again2", text = "Speak up, then, {class}." },
+        { id = "h_again2", text = "Out wi' it, {class}, an' straighten that buckle while ye're at it." },
         { id = "h_again_x0", when = { class = { "WARRIOR", "PALADIN" } }, text = "Back fer a new buckle, are ye? Let me see the dents first, {class}." },
       },
       choices = {
@@ -450,7 +450,7 @@ P:NPC {
       },
     },
     left = {
-      lines = { { id = "xleft_default", text = "Because the recruits come here first, before they've ever seen the city, an' somebody has tae fit them before the valley does. A smith at the Great Forge makes armor fer heroes, an' I make it fer the lads who'll become them." } },
+      lines = { { id = "xleft_default", text = "A smith at the Great Forge makes armor fer heroes, an' I make it fer the lads who'll become them. The recruits come here first, before they've ever seen the city, an' somebody has tae fit them before the valley does." } },
       choices = {
         { text = "Some recruits want to rush off to the city.", next = "rush" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -460,7 +460,7 @@ P:NPC {
       narr = "He sets down the polishing rag and folds his arms over his apron.",
       lines = { { id = "xrush_default", text = "Aye, every season, an' half o' them leave before Sten Stoutarm's done wi' them. They think the city's where the glory is, an' they forget a dwarf has tae live long enough tae reach it. What say ye?" } },
       choices = {
-        { text = "They should finish their training first. Discipline keeps them alive.", next = "BACK", reply = "That's what I tell them, an' it's nice tae hear it from somebody who isnae me. Mail on the body an' sense in the head, in that order.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "They should finish their training first. Discipline keeps them alive.", next = "BACK", reply = "I tell them so, an' it's nice tae hear it from somebody who isnae me. Mail on the body an' sense in the head, in that order.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Let them go when they feel ready. Nobody learns caged.", next = "BACK", reply = "Hmph. Ye'd have been one o' the ones climbin' out the window, I'd wager. Well, I'll fit ye anyway, an' hope the valley's gentle wi' ye.", fx = { align = { order = -1 } } },
       },
     },
@@ -568,8 +568,8 @@ P:NPC {
         { id = "h_default", text = "Rybrad Coldbank, an' these are the first weapons most o' Ironforge's soldiers ever paid fer. They're plain, an' they're honest, an' they'll outlast yer first three mistakes." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? I could talk steel till the thaw." },
-        { id = "h_again2", text = "Go on, then, I'm listenin', an' I'll hand ye an axe tae hold while ye talk." },
+        { id = "h_again", text = "I could talk steel till the thaw, {class}!" },
+        { id = "h_again2", text = "I'm listenin', an' I'll hand ye an axe tae hold while ye talk." },
         { id = "h_again_x0", when = { class = "WARRIOR" }, text = "Back tae heft somethin' heavier, are ye? Good, I've a new hammer that wants a strong arm." },
       },
       choices = {
@@ -688,7 +688,7 @@ P:NPC {
       },
       choices = {
         { text = "Twenty years over a pie?", next = "BACK", reply = "Eh? Aye, a pie. Ye'd understand if ye'd smelled it." },
-        { text = "You two deserve each other.", next = "BACK", reply = "That's what the captain says, an' he doesnae mean it kindly either." },
+        { text = "You two deserve each other.", next = "BACK", reply = "The captain says so too, an' he doesnae mean it kindly either." },
       },
     },
     q4_rifles = {
@@ -732,7 +732,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Eh? Say it again, an' louder this time." },
-        { id = "h_again2", text = "What else, {class}? We're due another volley soon." },
+        { id = "h_again2", text = "We're due another volley soon, {class}, so be quick." },
         { id = "h_again_x0", when = { race = "Dwarf" }, text = "Eh? Speak intae the right ear, {g:lad|lass}, the left's been useless since that wager." },
       },
       choices = {
@@ -891,7 +891,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Quick, now, before Angus gets bored an' fires wi'out me." },
-        { id = "h_again2", text = "What else? Mind the mortar, it's loaded, an' I'd sooner it went off at troggs than at you." },
+        { id = "h_again2", text = "Mind the mortar, it's loaded, an' I'd sooner it went off at troggs than at you." },
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Still no improvements, mind. What else, wee one?" },
       },
       choices = {
@@ -924,7 +924,7 @@ P:NPC {
       choices = { { text = "That's a hard way to treat a friend.", next = "BACK", reply = "He put snow in my boots last winter, so I'd say we're about even. It's a wee practice charge, an' he bounces." } },
     },
     angus = {
-      lines = { { id = "xangus_default", text = "Because naebody else would have him, an' I've a soft heart under all this soot. He's deaf, he's daft an' he cannae count, but he's never once left me standin' alone in a fight." } },
+      lines = { { id = "xangus_default", text = "Och, I've a soft heart under all this soot, an' naebody else would have him. He's deaf, he's daft an' he cannae count, but he's never once left me standin' alone in a fight." } },
       choices = {
         { text = "What would you do without the mortar?", next = "without" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1045,7 +1045,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye, what else? Keep an ear out while we talk." },
-        { id = "h_again2", text = "Go on. I've one eye on the glass an' one ear on you, an' that's the best I can do." },
+        { id = "h_again2", text = "One eye on the glass an' one ear on you, an' that's the best I can do." },
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Ye're back, {class}. Ye've changed yer mind about spottin'? Nae, I thought not." },
       },
       choices = {
@@ -1070,7 +1070,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because when it matters they've never once dropped a shell short, an' I've stood closer tae the enemy than this wi' those two firin' over my head. A crew that jokes wi' ye is a crew that'll no' leave ye." } },
+      lines = { { id = "w_default", text = "I've stood closer tae the enemy than this wi' those two firin' over my head, an' they've never once dropped a shell short when it mattered. A crew that jokes wi' ye is a crew that'll no' leave ye." } },
       choices = { { text = "That's worth a sooty beard. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     watch = {
@@ -1096,7 +1096,7 @@ P:NPC {
       lines = { { id = "xreport_default", text = "I've thought on it, every time I pick myself up out o' the snow. The rules say a crew doesnae fire near its own spotter, practice charge or no, but I'm no' sure the rules ken those two like I do. What would ye do?" } },
       choices = {
         { text = "Report them. Rules are there for a reason.", next = "BACK", reply = "Aye, ye're likely right, an' some day a practice charge will be a real one by mistake. I'll think on it, though I'll be unpopular.", fx = { align = { order = 1 } } },
-        { text = "Keep it among the crew. A good crew settles its own.", next = "BACK", reply = "That's what my heart says too. An' I've a bucket o' snow waitin' fer Shorty's boots, so we'll settle it the old way.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Keep it among the crew. A good crew settles its own.", next = "BACK", reply = "My heart says the same. An' I've a bucket o' snow waitin' fer Shorty's boots, so we'll settle it the old way.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     lately = {
@@ -1202,7 +1202,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Be brief, I'm next on the line." },
-        { id = "h_again2", text = "What else, {class}? Quietly, mind; Wheeler's on the line." },
+        { id = "h_again2", text = "Quietly, {class}; Wheeler's on the line." },
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Back again, shooter? Mind yer breath while ye talk, it's good practice." },
       },
       choices = {
@@ -1253,7 +1253,7 @@ P:NPC {
       narr = "He looks at his rifle for a long moment before he answers.",
       lines = { { id = "xwish_default", text = "Aye, an' I've never said that out loud before. But I swore my oath tae the mountaineers, an' a dwarf who leaves his post fer a dream isnae worth the beard on his face. Or is he?" } },
       choices = {
-        { text = "Your post comes first. The League will still be there.", next = "BACK", reply = "That's what I tell myself, an' it's good tae hear it from somebody else. Perhaps when my years are up.", fx = { align = { order = 1 } } },
+        { text = "Your post comes first. The League will still be there.", next = "BACK", reply = "I tell myself so, an' it's good tae hear it from somebody else. Perhaps when my years are up.", fx = { align = { order = 1 } } },
         { text = "Life's short. Go and dig, if that's your heart.", next = "BACK", reply = "Ye'll have me packin' my bags, ye will. I'll think on it, I promise, but no' till the pass is quiet.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
@@ -1358,7 +1358,7 @@ P:NPC {
         { id = "h_default", text = "Rifleman Wheeler, an' if ye need somethin' shot, I'm the dwarf fer it. We mind the Coldridge Pass from this camp, an' between watches I take Middlecamp's pride off him ten rounds at a time." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've a minute before my turn." },
+        { id = "h_again", text = "Got a minute before my turn, friend, so let's hear it." },
         { id = "h_again2", text = "Aye, go on! Talk quick, I'm up after Middlecamp an' I mean tae beat him." },
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Back already? Shot anythin' grand yet, {class}? I'll still have done better." },
       },

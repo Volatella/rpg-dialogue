@@ -59,7 +59,7 @@ P:NPC {
     },
     w2_help2 = {
       lines = {
-        { id = "w2_help2_l", text = "Because the Society reads every request, and the ones who ask for too much are remembered. I would rather work alone on a quiet farm than be remembered in the Undercity. You may draw your own conclusions." },
+        { id = "w2_help2_l", text = "Draw your own conclusions; I will only lay out the facts. The Society reads every request, and those who ask for too much are remembered. I would rather work alone on a quiet farm than be remembered in the Undercity." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Apothecary Jorell, of the Royal Apothecary Society. The farm supplies what my work requires, which is quiet, livestock, and a great distance from anyone who would ask questions." } },
       again = {
         { id = "h_again", text = "Yes? My solutions are cooling while you think." },
-        { id = "h_again2", text = "Ask, and keep it short. The vials are cooling, and so, I am told, is my temper." },
+        { id = "h_again2", text = "Keep it short. The vials are cooling, and so, I am told, is my temper." },
       },
       choices = {
         { text = "What are you working on?", next = "work" },
@@ -212,7 +212,7 @@ P:NPC {
       },
       choices = {
         { text = "The old laws of Stromgarde must be kept, even in ruin.", next = "BACK", reply = "Well said. A kingdom lives in its laws, long after its walls have fallen.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Stromgarde has fallen. Its old laws mean nothing now.", next = "BACK", reply = "Then you understand nothing of loyalty, and I will thank you to leave this tomb.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Stromgarde has fallen. Its old laws mean nothing now.", next = "BACK", reply = "You understand nothing of loyalty, and I will thank you to leave this tomb.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Alaric, caretaker of this crypt. Nevlin, Weston and I keep the tomb of Thoras Trollbane, and the blade Trol'kalar that lies with him, and we shall keep them while one of us draws breath." } },
       again = {
         { id = "h_again", text = "What more would you know? Speak softly; the stone carries every word to him." },
-        { id = "h_again2", text = "Ask, {class}, and then leave him his peace." },
+        { id = "h_again2", text = "One more question, {class}, and then leave him his peace." },
       },
       choices = {
         { text = "Who was Thoras Trollbane?", next = "thoras" },
@@ -383,7 +383,7 @@ P:NPC {
       },
       choices = {
         { text = "Handed them over. Let the law judge them.", next = "BACK", reply = "Law. Aye, that's what Alaric said. I'll try it next time, if there is one.", fx = { align = { order = 1 } } },
-        { text = "Done the same. Thieves in a king's tomb get no mercy.", next = "BACK", reply = "That's what I told Alaric. He prayed for them anyway, the soft old fool.", fx = { align = { order = -1 } } },
+        { text = "Done the same. Thieves in a king's tomb get no mercy.", next = "BACK", reply = "I told Alaric the same. He prayed for them anyway, the soft old fool.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -391,7 +391,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Nevlin, caretaker. Alaric does the reverence and Weston does the sweeping, and I do the watching, because there's a sword in that tomb that every thief in Arathi would like to sell." } },
       again = {
         { id = "h_again", text = "Well? What else? Out with it, and keep your hands where I can see them." },
-        { id = "h_again2", text = "Ask it, and keep your hands still." },
+        { id = "h_again2", text = "Hold your hands still while we talk." },
       },
       choices = {
         { text = "Who would steal from a king's tomb?", next = "thieves" },
@@ -510,7 +510,7 @@ P:NPC {
         { id = "ybarcaretakerweston2", when = { race = "Dwarf" }, text = "Your masons would admire the carvings, I think, even if they'd grumble about the joins." },
       },
       choices = {
-        { text = "Tending a king's tomb is the highest duty a man can have.", next = "BACK", reply = "That's what Alaric says, and I believe it, even on the long days with the wicks.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "Tending a king's tomb is the highest duty a man can have.", next = "BACK", reply = "Aye, I believe it, even on the long days with the wicks. Alaric would be glad to hear you say it.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Leave the tomb to the dust. Living folk need you more.", next = "BACK", reply = "Sometimes I think so too, but Lord Trollbane deserves his rest, and someone must keep it.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -689,15 +689,15 @@ P:NPC {
       },
       choices = {
         { text = "Stick it out. A contract's a contract.", next = "BACK", reply = "Yeah, yeah, that's what Nilzlix says. Fine. Another week.", fx = { align = { order = 1 } } },
-        { text = "Row for it. They broke the deal first.", next = "BACK", reply = "That's what I'm sayin'! You'd make a great pirate, pal.", fx = { align = { order = -1 } } },
+        { text = "Row for it. They broke the deal first.", next = "BACK", reply = "Ha! Now you're talkin'! You'd make a great pirate, pal.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
       lines = { { id = "h_default", text = "Deckhand Moishe, Blackwater Raiders. I signed on for a quick salvage run and a share of the take, and what I got was a reef, two sunk ships and a beach fulla naga, so you could say the contract ain't workin' out." } },
       again = {
-        { id = "h_again", text = "What else? Clock's runnin', friend, and the delay's costin' me a silver a day I ain't got." },
-        { id = "h_again2", text = "Go on, I'm scrubbin' and listenin'." },
+        { id = "h_again", text = "Clock's runnin', friend, and the delay's costin' me a silver a day I ain't got." },
+        { id = "h_again2", text = "I'm scrubbin' and listenin', so ask away." },
       },
       choices = {
         { text = "What were you sent to salvage?", next = "salvage" },
@@ -818,7 +818,7 @@ P:NPC {
       },
       choices = {
         { text = "A healer's potions should go first to whoever needs them most.", next = "BACK", reply = "Aye, and I do try, though there are more wounded than potions in this city.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Sell to the highest bidder. Soldiers can buy their own salves.", next = "BACK", reply = "Then you'd see good men bleed out at the gate while the rich ones drank, and I won't have it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Sell to the highest bidder. Soldiers can buy their own salves.", next = "BACK", reply = "And let good men bleed out at the gate while the rich ones drink? Not from my table, I won't.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -853,7 +853,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Deneb Walker. I sell what keeps a soldier on his feet, which is to say potions, scrolls and books on how to sew a man shut. In a city under siege from the inside, those are the only trades left worth following." } },
       again = {
         { id = "h_again", text = "Anything else, while you're here? Mind the shelves, they're held up with a broken pike." },
-        { id = "h_again2", text = "Go on. I've no queue, as you can see." },
+        { id = "h_again2", text = "I've no queue, as you can see." },
       },
       choices = {
         { text = "Why keep a shop in a ruined city?", next = "why" },
@@ -870,7 +870,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because it was my city before it was a ruin, and the men on that wall need bandages more than Stormwind needs another shopkeeper. If I leave, it's one more door the Syndicate gets to kick in." } },
+      lines = { { id = "w_default", text = "It was my city before it was a ruin, and the men on that wall need bandages more than Stormwind needs another shopkeeper. Leave, and it's one more door the Syndicate gets to kick in." } },
       choices = {
         { text = "How much of Stromgarde is still yours?", next = "yours" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -973,8 +973,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Lieutenant Valorcall, of the cavalry of Stromgarde. We ride from the keep to the Dabyrie farm and back, so that the farmers may see our banner and the Syndicate may see our lances." } },
       again = {
-        { id = "h_again", text = "What else, {class}? Be quick, for the road is long." },
-        { id = "h_again2", text = "Speak, and keep pace." },
+        { id = "h_again", text = "Be quick, {class}, for the road is long." },
+        { id = "h_again2", text = "Walk and talk, {class}, and keep pace." },
       },
       choices = {
         { text = "What threatens the road?", next = "threat" },

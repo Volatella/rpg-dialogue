@@ -58,7 +58,7 @@ P:NPC {
     },
     x8_orik2 = {
       lines = {
-        { id = "x8_orik2_1", text = "Because he walks everywhere, every day, around the camp and down to the river and back, watching. I asked him why once, and he said a troll who stops walking starts thinking, and that thinking is bad for his sleep." },
+        { id = "x8_orik2_1", text = "He told me once that a troll who stops walking starts thinking, and thinking is bad for his sleep. So he walks everywhere, every day, around the camp and down to the river and back, watching." },
       },
       choices = {
         { text = "I suspect he thinks a great deal anyway.", next = "BACK", reply = "So do I. He only hides it better than most." },
@@ -210,8 +210,8 @@ P:NPC {
         { id = "h_default", text = "I am called Sage Palerunner, and I have been old for longer than most here have been alive. The braves hunt and the chiefs decide, and I remember, which is the only work left to me and perhaps the most needed." },
       },
       again = {
-        { id = "h_again", text = "Ask again, young one. Remembering is slow, but it comes." },
-        { id = "h_again2", text = "What else would you draw out of an old bull? Pull gently; some memories come up with their roots still on." },
+        { id = "h_again", text = "Remembering is slow, young one, but it comes. Try me again." },
+        { id = "h_again2", text = "Pull gently on an old bull; some memories come up with their roots still on." },
       },
       choices = {
         { text = "The old ways must be remembered.", next = "BACK", reply = "Yes. Someone must remember, when the young forget.", fx = { align = { order = 1 } } },
@@ -310,7 +310,7 @@ P:NPC {
     },
     ysag_tauren = {
       lines = {
-        { id = "yysag_tauren_d", text = "Then you will understand the weight of the sky, young one, and how strange it is to live without it. Walk with the Earth Mother, and when you go home to Mulgore, stand in the open grass for an old bull who cannot." },
+        { id = "yysag_tauren_d", text = "You will understand the weight of the sky, young one, and how strange it is to live without it. Walk with the Earth Mother, and when you go home to Mulgore, stand in the open grass for an old bull who cannot." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -393,8 +393,8 @@ P:NPC {
         { id = "h_default", text = "I be Orik'ando, of de Darkspear. I came down from Durotar to see dis jungle everyone talks about, and I been here longer dan I planned, because it reminds me of a home we don't have no more." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask quick, before de rain starts again and I go back under my leaf." },
-        { id = "h_again2", text = "Go on, mon, I got nowhere to be." },
+        { id = "h_again", text = "Quick, mon, before de rain starts again and I go back under my leaf." },
+        { id = "h_again2", text = "Talk on, mon, I got nowhere to be." },
       },
       choices = {
         { text = "The jungle is worth seeing.", next = "BACK", reply = "It be! Dat's why I stay so long.", fx = { align = { light = 1 } } },
@@ -679,8 +679,8 @@ P:NPC {
         { id = "h_default", text = "Griniblix, pal, and they call me the Spectator because watchin' is the only job here with no overhead. Best seat in the Maul, free blood sport every day, and the ogres never think to charge admission." },
       },
       again = {
-        { id = "h_again", text = "What else ya got? Talk fast, I don't want to miss a bout." },
-        { id = "h_again2", text = "Go on, go on, I'm listening with one ear." },
+        { id = "h_again", text = "Talk fast, I don't want to miss a bout." },
+        { id = "h_again2", text = "Yeah, yeah, I'm listening with one ear." },
       },
       choices = {
         { text = "A fair fight's the best show in the world.", next = "BACK", reply = "Ha! Pal, you get it. Fair fights draw the biggest crowds.", fx = { align = { honor = 1 } } },
@@ -773,7 +773,7 @@ P:NPC {
       },
       choices = {
         { text = "Then stop cheering. Don't profit from slaves.", next = "BACK", reply = "Whoa, slaves is a strong word, pal. But yeah, okay, you got a point. I'll think about it.", fx = { align = { light = 1 } } },
-        { text = "It's a fight pit. That's how it works.", next = "BACK", reply = "That's what I tell myself, friend. Every night, right before I don't sleep.", fx = { align = { light = -1 } } },
+        { text = "It's a fight pit. That's how it works.", next = "BACK", reply = "Every night I tell myself that, friend, right before I don't sleep.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

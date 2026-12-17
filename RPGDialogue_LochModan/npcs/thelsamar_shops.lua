@@ -146,8 +146,8 @@ P:NPC {
           text = "Ye've the look o' someone who took the short way down a tall cliff. If ye want tae come down from a height, friend, my gryphons'll do it gentler, an' for a few coppers." },
       },
       again = {
-        { id = "h_again", text = "What else? The birds are restless, so I'll keep one eye on the roost." },
-        { id = "h_again2", text = "Ask away, friend, but stand clear o' the roost, for the big grey's been eatin' trout all week." },
+        { id = "h_again", text = "The birds are restless, so I'll keep one eye on the roost while ye ask." },
+        { id = "h_again2", text = "Stand clear o' the roost while ye ask, for the big grey's been eatin' trout all week." },
       },
       choices = {
         { text = "I fell off a cliff, yes. How did you know?", next = "dd_tg_fall", when = { deathCause = "falling" } },
@@ -346,8 +346,8 @@ P:NPC {
           text = "Bluntnose finally paid out on those ogre mercenaries, an' it was you that earned it, I hear. Half the town's mail was dented by them, so ye've done my trade a kindness an' a disservice both." },
       },
       again = {
-        { id = "h_again", text = "What else can I talk ye intae, friend?" },
-        { id = "h_again2", text = "Go on, I'm listenin', an' I've a fine coat behind me." },
+        { id = "h_again", text = "Is there somethin' more I can talk ye intae, friend?" },
+        { id = "h_again2", text = "I'm listenin', an' I've a fine coat behind me if ye're buyin'." },
       },
       choices = {
         { text = "Show me your mail.", next = "BUSINESS" },
@@ -544,7 +544,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else, love?" },
-        { id = "h_again2", text = "Ask away, while the oven warms. If ye see a cat wi' a sausage, the cat's no' mine, but the sausage is." },
+        { id = "h_again2", text = "The oven's warmin', so we've time. If ye see a cat wi' a sausage, the cat's no' mine, but the sausage is." },
       },
       choices = {
         { text = "Let me buy some bread.", next = "BUSINESS" },
@@ -740,8 +740,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Ye'll no' need my picks, I suppose, for ye'll just ask the rock tae open." },
       },
       again = {
-        { id = "h_again", text = "What else?" },
-        { id = "h_again2", text = "Go on, then, but keep yer pipe away from the powder, for I've lost one set o' eyebrows already." },
+        { id = "h_again", text = "Somethin' more on yer mind?" },
+        { id = "h_again2", text = "Keep yer pipe away from the powder while ye talk, for I've lost one set o' eyebrows already." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },

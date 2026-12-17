@@ -52,7 +52,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever send work back?", next = "x3_sewers2" },
-        { text = "I sew a little myself.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you know the difference between a seam and a promise. Show me a hem sometime, and I shall tell you which yours is." },
+        { text = "I sew a little myself.", next = "BACK", when = { profession = "Tailoring" }, reply = "A tailor! You'll know the difference between a seam and a promise. Show me a hem sometime, and I shall tell you which yours is." },
         { text = "Inspected twice, I'd imagine. Something else.", next = "BACK" },
       },
     },
@@ -72,7 +72,7 @@ P:NPC {
       },
       choices = {
         { text = "Camphor? Where do you find that in the Undercity?", next = "w3_camphor" },
-        { text = "I've lost a bolt or two to mildew myself.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you have my sympathy, which I do not hand out freely. Mildew is the only thief I cannot have hanged." },
+        { text = "I've lost a bolt or two to mildew myself.", next = "BACK", when = { profession = "Tailoring" }, reply = "You have my sympathy, which I do not hand out freely. Mildew is the only thief I cannot have hanged." },
         { text = "I'd like to talk about something else, quartermaster.", next = "BACK" },
       },
     },
@@ -127,14 +127,14 @@ P:NPC {
       choices = { { text = "Regard will do. Something else.", next = "BACK" } },
     },
     quarter = {
-      lines = { { id = "q_default", text = "Because it is the driest corner of a city built in a sewer, and because the mages and warlocks next door are my most particular customers. They ruin a robe a week between them, and they are never the ones who come to replace it." } },
+      lines = { { id = "q_default", text = "It is the driest corner of a city built in a sewer, and the mages and warlocks next door are my most particular customers. They ruin a robe a week between them, and they are never the ones who come to replace it." } },
       choices = { { text = "I had something else on my mind, quartermaster.", next = "BACK" } },
     },
     rf_store = {
       lines = { { id = "rf_s_default", text = "In the royal stores by the river gate, where I kept the garrison's woollens and the court's silks on separate floors, as was proper. I knew every bolt by touch. When the prince came home, I was counting linen for his welcome banners." } },
       choices = {
         { text = "What became of the banners?", next = "rf_banners" },
-        { text = "I sew for my living too.", next = "BACK", when = { profession = "Tailoring" }, reply = "Then you'll understand why I flinch at a crooked seam. Bring me good work and I'll know it." },
+        { text = "I sew for my living too.", next = "BACK", when = { profession = "Tailoring" }, reply = "Ah, a colleague. You'll understand why I flinch at a crooked seam. Bring me good work and I'll know it." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

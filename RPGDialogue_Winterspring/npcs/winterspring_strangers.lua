@@ -45,8 +45,8 @@ P:NPC {
           text = "A priest! Your sort usually wants the dead sent onward, and I usually want them to stay a little longer and talk. I hope we can be friends regardless." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I've tea, if you're cold." },
-        { id = "h_again2", text = "Go on. The spirits are quiet tonight, so I'm all yours." },
+        { id = "h_again", text = "Something more you'd like to know? I've tea, if you're cold." },
+        { id = "h_again2", text = "The spirits are quiet tonight, so I'm all yours." },
         { id = "h_again_b1", text = "Was there something more? Do ask; the kettle hasn't boiled yet." },
       },
       choices = {
@@ -109,11 +109,11 @@ P:NPC {
     },
 
     alone = {
-      lines = { { id = "al_default", text = "Because Everlook is very loud, and the dead are very quiet, and it's hard to hear one over the other. The yetis in the hills leave me be, and the goblins only come when they want something, which suits me well." } },
+      lines = { { id = "al_default", text = "Have you ever tried to hear a whisper in a tavern? Everlook is very loud, and the dead are very quiet. The yetis in the hills leave me be, and the goblins only come when they want something, which suits me well." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     crossed = {
-      lines = { { id = "cr_default", text = "Then you've seen the grey country, and you came back from it. Tell me, when you walked there, did the other spirits speak to you, or only look? I've always wondered whether the newly dead can hear each other." } },
+      lines = { { id = "cr_default", text = "You've seen the grey country, and you came back from it. Tell me, when you walked there, did the other spirits speak to you, or only look? I've always wondered whether the newly dead can hear each other." } },
       choices = {
         { text = "They only looked at me.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I'd rather not talk about it.", next = "BACK", fx = { trait = { discreet = 1 } } },
@@ -232,7 +232,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The kettle's nearly boiled." },
-        { id = "h_again2", text = "Go on, sit a while longer. The fire's the only thing in Winterspring that's free." },
+        { id = "h_again2", text = "Sit a while longer. The fire's the only thing in Winterspring that's free." },
       },
       choices = {
         { text = "Show me your goods.", next = "BUSINESS" },
@@ -385,7 +385,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I have all the time in the world, quite literally." },
-        { id = "h_again2", text = "Go on, go on. I do love a conversation." },
+        { id = "h_again2", text = "Oh, do keep talking. I do love a conversation." },
       },
       choices = {
         { text = "What brings you to Winterspring?", next = "why" },

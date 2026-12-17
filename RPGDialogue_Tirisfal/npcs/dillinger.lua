@@ -58,8 +58,8 @@ P:NPC {
           text = "Coleman's Agamands are back in the ground, and the mills feel lighter for it. I watched the road while you did the work, and I didn't envy you any of it." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, because my eyes belong on that road." },
-        { id = "h_again2", text = "Go on, then. The Scourge aren't in a hurry tonight, so I can spare a moment." },
+        { id = "h_again", text = "Be quick, because my eyes belong on that road." },
+        { id = "h_again2", text = "The Scourge aren't in a hurry tonight, so I can spare a moment." },
       },
       choices = {
         { text = "The Scourge seem to be after something out west.", next = "west" },
@@ -92,7 +92,7 @@ P:NPC {
     },
 
     post = {
-      lines = { { id = "po_default", text = "Because I was ordered to stand here, and a Deathguard who leaves his post because he's bored is a Deathguard who gets Brill burned. Don't mistake that for liking it." } },
+      lines = { { id = "po_default", text = "Orders. A Deathguard who leaves his post because he's bored is a Deathguard who gets Brill burned, so here I stand. Don't mistake that for liking it." } },
       choices = {
         { text = "You must miss the fighting.", next = "post_miss" },
         { text = "Orders keep the town standing. That's worth something.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },

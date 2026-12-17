@@ -44,7 +44,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you'll want to talk to Fanorran or Eleyna, depending on which, and I'll walk you over myself if you like. Most people don't know what they want until someone asks them." },
+        { id = "x5_ask2_default", text = "You'll want to talk to Fanorran or Eleyna, depending on which, and I'll walk you over myself if you like. Most people don't know what they want until someone asks them." },
       },
       choices = {
         { text = "Thank you, Sylassa. That helps.", next = "BACK" },
@@ -61,7 +61,7 @@ P:NPC {
     },
     x5_pressed2 = {
       lines = {
-        { id = "x5_pressed2_default", text = "Because it was the first one I ever picked, and I still have it, pressed in the front of my book. It's almost grey now, but I can still see the silver in it if I hold it to the light." },
+        { id = "x5_pressed2_default", text = "Here, look in the front of my book: the first one I ever picked, pressed flat. It's almost grey now, but I can still see the silver in it if I hold it to the light." },
       },
       choices = {
         { text = "Simple things are worth remembering.", next = "BACK" },
@@ -74,7 +74,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Sylassa Moonglow, and I'd be happy to answer any questions you have about the crafts, or point you to the trainers here at Aldrassil. If it all feels like too much at once, that's all right; you can always come back, or find trainers in Darnassus later." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I don't mind at all." },
+        { id = "h_again", text = "I don't mind at all, so tell me what you'd like to know." },
         { id = "h_again2", text = "Another question? Good, that's what I'm here for." },
       },
       choices = {
@@ -128,7 +128,7 @@ P:NPC {
       },
       choices = {
         { text = "Mastery takes focus. You're right.", next = "BACK", reply = "It does, and I am glad you see it, for most of the young ones do not. Choose well, and give your two crafts your whole heart.", fx = { align = { order = 1 } } },
-        { text = "I'd rather learn a little of everything.", next = "BACK", reply = "Then you will know a little of everything and master nothing, which is a choice many humans make. I would rather you mastered something.", fx = { align = { order = -1 } } },
+        { text = "I'd rather learn a little of everything.", next = "BACK", reply = "A little of everything, and mastery of nothing; many humans make that choice. I would rather you mastered something.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -154,8 +154,8 @@ P:NPC {
         { id = "ch_default", text = "Herbalism and alchemy, I think, for there's something lovely about a flower becoming a cure. But I'm not the one who'll be carrying the satchel, so choose what makes your own hands happy." },
       },
       choices = {
-        { text = "I want whatever pays best.", next = "BACK", reply = "Then you will find plenty that does, though the best crafts pay in more than coin. Choose what you will not tire of.", fx = { align = { honor = -1 } } },
-        { text = "I want whatever helps others most.", next = "BACK", reply = "Then you have a healer's heart, and herbalism will suit you well. The flowers will thank you for it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I want whatever pays best.", next = "BACK", reply = "Plenty of crafts pay well, though the best pay in more than coin. Choose what you will not tire of.", fx = { align = { honor = -1 } } },
+        { text = "I want whatever helps others most.", next = "BACK", reply = "Herbalism will suit a healer's heart well. The flowers will thank you for it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -232,7 +232,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anything else? I could talk about plants all night, and often do." },
         { id = "h_again2", text = "Is there another leaf you want to know the name of? I have learned most of them now." },
-        { id = "h_again3", text = "Go on, ask me another. The silverleaf won't mind waiting." },
+        { id = "h_again3", text = "Another question? The silverleaf won't mind waiting." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS" },
@@ -279,7 +279,7 @@ P:NPC {
         { id = "ha_default", text = "Not if you take only what you need and leave the roots, which is what I'll teach you. Teldrassil is young, and everything on it is still learning how to grow, so we must be gentle with it." },
       },
       choices = {
-        { text = "Then I'll pick only what I need.", next = "BACK", reply = "Then you will be welcome in every grove on Teldrassil, and the plants will grow back stronger. Come, and I will show you how.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll pick only what I need.", next = "BACK", reply = "Every grove on Teldrassil will welcome you for that, and the plants will grow back stronger. Come, and I will show you how.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Plants grow back. I'll take what I find.", next = "BACK", reply = "They do, if you leave the roots, and they do not if you do not. Teldrassil is still young, and every plant counts.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "What do you mean, still learning how to grow?", next = "harm_young" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -398,7 +398,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anything else, before I go back to sharpening picks for a forest with no ore?" },
         { id = "h_again2", text = "What more can I tell you?" },
-        { id = "h_again3", text = "Go on. I've nothing to dig today." },
+        { id = "h_again3", text = "I've nothing to dig today, so talk as long as you like." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS" },
@@ -443,7 +443,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because a Sentinel's glaive is made of metal, and someone has to find the metal. Many of my people think digging into the earth is a wound, and I understand them, but I think a careful wound can be a kind of respect." },
+        { id = "wy_default", text = "A Sentinel's glaive is made of metal, and someone has to find the metal. Many of my people think digging into the earth is a wound. I understand them, but I think a careful wound can be a kind of respect." },
       },
       choices = {
         { text = "The earth's gifts are there to be used.", next = "BACK", reply = "They are, and I am glad someone says it without blushing. A Sentinel cannot fight with a bare hand.", fx = { align = { light = -1 } } },
@@ -570,8 +570,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'll keep my knife still while you ask." },
-        { id = "h_again2", text = "Ask, and I'll answer as best I can." },
-        { id = "h_again3", text = "Go on. The knife can wait." },
+        { id = "h_again2", text = "I'll answer as best I can." },
+        { id = "h_again3", text = "The knife can wait." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS" },

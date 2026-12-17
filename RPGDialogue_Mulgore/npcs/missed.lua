@@ -68,7 +68,7 @@ P:NPC {
         { id = "h_default", text = "I am Brave Greathoof, and my watch is the south of Red Cloud Mesa, where the great bones lie. The plainstriders and the cougars keep me company, and neither is much for talk." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, for the watch is long and the plain is quiet." },
+        { id = "h_again", text = "The watch is long and the plain is quiet, so take your time." },
         { id = "h_again2", text = "Was there something more you wished to know? Ask it slowly; the plain is quiet, and loud questions carry to the cougars." },
       },
       choices = {
@@ -246,8 +246,8 @@ P:NPC {
         { id = "h_default", text = "Brave Lightninghorn, and this road is mine from the edge of the camp to the pass that leads down off the mesa. Everyone who leaves Camp Narache for Bloodhoof Village passes me, and I like to know their faces." },
       },
       again = {
-        { id = "h_again", text = "Speak as we walk, if you would, because I do not like to stand still on a watch." },
-        { id = "h_again2", text = "What else, then? Ask while we walk; the pass is only half a mile on, and I mean to reach it before the sun does." },
+        { id = "h_again", text = "Talk as we walk, if you would, because I do not like to stand still on a watch." },
+        { id = "h_again2", text = "Keep pace, then; the pass is only half a mile on, and I mean to reach it before the sun does." },
       },
       choices = {
         { text = "Where does this road lead?", next = "road" },
@@ -421,7 +421,7 @@ P:NPC {
         { id = "h_default", text = "I am Brave Proudsnout, and I stand watch over the burial ground. The ancestors do not need guarding from much, but the battleboars root where they please, and I will not have them rooting here." },
       },
       again = {
-        { id = "h_again", text = "Ask, and I will answer as quietly as I can." },
+        { id = "h_again", text = "I will answer as quietly as I can." },
         { id = "h_again2", text = "The ancestors are patient, and so am I." },
       },
       choices = {
@@ -593,7 +593,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bristleback", min = 10 } }, text = "I hear the ravine is quieter since you went into it, and I will not pretend I am not envious. Brave Running Wolf holds this corner, and he would rather have been beside you." },
       },
       again = {
-        { id = "h_again", text = "Speak, but forgive me if I keep my eyes on the east." },
+        { id = "h_again", text = "Forgive me if I keep my eyes on the east while you talk." },
         { id = "h_again2", text = "What more would you ask? Ask it fast, while the ravine is quiet; when the Bristleback stir, I stop talking." },
       },
       choices = {
@@ -659,7 +659,7 @@ P:NPC {
       },
     },
     bloodied = {
-      lines = { { id = "bl_default", text = "Then you have done what I am not allowed to do, and the camp sleeps better for it. Tell me one day how they fight when they are cornered, because I mean to be ready." } },
+      lines = { { id = "bl_default", text = "You have done what I am not allowed to do, and the camp sleeps better for it. Tell me one day how they fight when they are cornered, because I mean to be ready." } },
       choices = { { text = "They fight dirty. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   
@@ -773,8 +773,8 @@ P:NPC {
         { id = "h_default", text = "I am Brave Cloudmane, and I keep the bridge on the north side of the village. If you are looking for someone in Bloodhoof, I can likely point you to the right tent." },
       },
       again = {
-        { id = "h_again", text = "What else can I point you toward?" },
-        { id = "h_again2", text = "Ask freely, for the road is empty just now." },
+        { id = "h_again", text = "Where else can I point you?" },
+        { id = "h_again2", text = "Road's empty just now, so take your time." },
       },
       choices = {
         { text = "Where does the north road go?", next = "north" },
@@ -836,7 +836,7 @@ P:NPC {
       lines = { { id = "s_default", text = "It is a habit of my family, and the reason for our name. The clouds over the bluffs tell you by midday whether the evening will bring rain, and a guard who knows the rain is coming can warn the kodo herders in time." } },
       choices = {
         { text = "What does the sky say today?", next = "BACK", reply = "It says dry until dusk and a wind after, so tie down anything you care about." },
-        { text = "The elements say the same to me.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "Then you hear in a moment what I read in an hour, and I will trust your word over my own eyes.", fx = { affinity = 1 } },
+        { text = "The elements say the same to me.", next = "BACK", when = { class = { "SHAMAN", "DRUID" } }, reply = "You hear in a moment what I read in an hour, and I will trust your word over my own eyes.", fx = { affinity = 1 } },
       },
     },
   
@@ -919,11 +919,11 @@ P:NPC {
         { id = "h_default", text = "I am Brave Darksky. I hold the east side of the village, which is the side that faces the Venture Company's mine, and I do not trust anything that comes from that direction until I have looked at it twice.", fx = { learn = { "venture_company" } } },
       },
       again = {
-        { id = "h_again", text = "Go on, then, but I am listening to the road as well as to you." },
-        { id = "h_again2", text = "Ask it quickly, and keep your voice low; the goblins' machines go quiet at night, and then I can hear everything." },
+        { id = "h_again", text = "Half my ears are on the road, but the other half are yours." },
+        { id = "h_again2", text = "Quickly, and keep your voice low; the goblins' machines go quiet at night, and then I can hear everything." },
       },
       choices = {
-        { text = "Looking twice is wise. A watch is only as good as its doubt.", next = "BACK", reply = "Then you will live long, {class}, and so will the village behind me.", fx = { align = { order = 1 } } },
+        { text = "Looking twice is wise. A watch is only as good as its doubt.", next = "BACK", reply = "You will live long, {class}, and so will the village behind me.", fx = { align = { order = 1 } } },
         { text = "You see enemies in every shadow, Darksky.", next = "BACK", reply = "Perhaps. But I have yet to be wrong about the mine.", fx = { align = { order = -1 } } },
         { text = "What have the goblins done?", next = "goblins" },
         { text = "Why do you prefer the night?", next = "night" },
@@ -996,7 +996,7 @@ P:NPC {
     scout = {
       lines = { { id = "scout_d", text = "I would not refuse the help, though I would not ask it either. Go quietly, look at what they have built near the entrance, and come back to tell me how many guards they post after dark." } },
       choices = {
-        { text = "I'll be quieter than the wind.", next = "BACK", reply = "Then you are quieter than most of us. Go carefully." },
+        { text = "I'll be quieter than the wind.", next = "BACK", reply = "Quieter than most of us, then. Go carefully." },
         { text = "Another time, perhaps.", next = "BACK" },
       },
     },
@@ -1061,11 +1061,11 @@ P:NPC {
         { id = "h_default", text = "I am Brave Dawneagle. I was standing a watch for the Bloodhoof before there was a village here to stand it in, and I expect to be standing it when the young ones beside me have gone grey." },
       },
       again = {
-        { id = "h_again", text = "Ask, child, for I have answered every question this village has."  },
-        { id = "h_again2", text = "What else would you know, child? Ask; I have stood this watch since before your mother was a calf, and I have answers enough." },
+        { id = "h_again", text = "Child, I have answered every question this village has."  },
+        { id = "h_again2", text = "More, child? I have stood this watch since before your mother was a calf, and I have answers enough." },
       },
       choices = {
-        { text = "A long watch kept faithfully deserves respect.", next = "BACK", reply = "Then you understand the Bloodhoof, and you are welcome among us.", fx = { align = { order = 1 } } },
+        { text = "A long watch kept faithfully deserves respect.", next = "BACK", reply = "You understand the Bloodhoof, and you are welcome among us.", fx = { align = { order = 1 } } },
         { text = "Watches are for those with nothing better to do.", next = "BACK", reply = "Then go and do better things, child, and I will keep the watch for you.", fx = { align = { order = -1 } } },
         { text = "What was it like before the village?", next = "before" },
         { text = "Where can I find things here?", next = "find" },
@@ -1227,7 +1227,7 @@ P:NPC {
       },
     },
     x7_inspect2 = {
-      lines = { { id = "x7_inspect2_l", text = "Then you know your weakness, which puts you ahead of half the young ones in these lodges. Dawneagle taught me that every warrior has one thing that goes first, and the ones who live long are the ones who know which." } },
+      lines = { { id = "x7_inspect2_l", text = "Honest. Knowing your weakness puts you ahead of half the young ones in these lodges. Dawneagle taught me that every warrior has one thing that goes first, and the ones who live long are the ones who know which." } },
       choices = {
         { text = "I'll mind it, Ironhorn.", next = "BACK", fx = { affinity = 1 } },
         { text = "Fine advice. Something else.", next = "BACK" },
@@ -1238,8 +1238,8 @@ P:NPC {
         { id = "h_default", text = "Brave Ironhorn. My post is here by the lodges where the young are taught, and I see to it that what they learn inside is not forgotten the moment they step outside." },
       },
       again = {
-        { id = "h_again", text = "Speak plainly, as a brave should." },
-        { id = "h_again2", text = "What else? Speak it plainly; I have no patience for a question that hides behind its own tail." },
+        { id = "h_again", text = "Say it plainly, as a brave should." },
+        { id = "h_again2", text = "Out with the question; I have no patience for one that hides behind its own tail." },
       },
       choices = {
         { text = "Who teaches in these lodges?", next = "trainers" },
@@ -1300,7 +1300,7 @@ P:NPC {
     brave = {
       lines = { { id = "br_default", text = "By completing the rites the elders set, and then by standing a watch without complaint until the village forgets that you were ever a calf. The first part takes a season, and the second takes the rest of your life." } },
       choices = {
-        { text = "I walked those rites at Narache.", next = "BACK", when = { race = "Tauren" }, reply = "Then you know the beginning of it, and the plains will teach you the remainder. Stand straight while they do.", fx = { affinity = 1 } },
+        { text = "I walked those rites at Narache.", next = "BACK", when = { race = "Tauren" }, reply = "Narache is the beginning of it, and the plains will teach you the remainder. Stand straight while they do.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1420,8 +1420,8 @@ P:NPC {
         { id = "h_default", text = "I am Brave Leaping Deer, and I have the lake shore, which the others call the easy post. They have never had to chase a swoop off a calf who only wanted to wade." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? I do like the company." },
-        { id = "h_again2", text = "Go on, I am listening with one ear and watching the sky with both eyes." },
+        { id = "h_again", text = "I do like the company, so stay and ask what you will." },
+        { id = "h_again2", text = "I am listening with one ear and watching the sky with both eyes." },
       },
       choices = {
         { text = "Are the swoops truly that bold?", next = "swoops" },
@@ -1603,8 +1603,8 @@ P:NPC {
         { id = "h_default", text = "I am Brave Rainchaser, and I watch the west, where the Palemane gnolls keep their rock. They creep close to the village after dark to see what they might steal, and they leave me a tidy record of it in the mud." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? I have time, for tracks do not run away." },
-        { id = "h_again2", text = "Speak, friend, but softly; there are fresh Palemane prints by the west fence, and I am still reading them." },
+        { id = "h_again", text = "Tracks do not run away, so I have time." },
+        { id = "h_again2", text = "Softly, friend; there are fresh Palemane prints by the west fence, and I am still reading them." },
       },
       choices = {
         { text = "Tell me about the Palemane.", next = "gnolls" },
@@ -1657,7 +1657,7 @@ P:NPC {
     gnolls_waste = {
       lines = { { id = "gw_default", text = "A thief at least wants what he takes. A hunter who kills and leaves the kill to rot has insulted the beast and the Earth Mother both, and that is the kind of neighbour who will never learn to live beside you.", fx = { learn = { "earth_mother" } } } },
       choices = {
-        { text = "I use everything I kill.", next = "BACK", when = { any = { { profession = "Skinning" }, { class = "HUNTER" } } }, reply = "Then you hunt as we do, and the plains will not grudge you what you take.", fx = { affinity = 1 } },
+        { text = "I use everything I kill.", next = "BACK", when = { any = { { profession = "Skinning" }, { class = "HUNTER" } } }, reply = "As we do. The plains will not grudge you what you take.", fx = { affinity = 1 } },
         { text = "I see it. Something else.", next = "BACK" },
       },
     },
@@ -1747,7 +1747,7 @@ P:NPC {
         { id = "h_default", text = "I am Brave Rockhorn. I walk the south road between the village and the pass up to Red Cloud Mesa, and I see the young ones in when they come down from Camp Narache." },
       },
       again = {
-        { id = "h_again", text = "Ask, and I will think on it. I am a slow answerer, but I have never had to take an answer back." },
+        { id = "h_again", text = "Give me a moment to think on it. I am a slow answerer, but I have never had to take an answer back." },
         { id = "h_again2", text = "There is no hurry, so say what you wish." },
       },
       choices = {
@@ -1925,8 +1925,8 @@ P:NPC {
         { id = "h_default", text = "I am Brave Strongbash, and I keep the peace at the inn, which is mostly a matter of standing where people can see me. Nobody has started a quarrel at Kauth's fire in three seasons, and I admit that I find it a little dull." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I am glad of the talk." },
-        { id = "h_again2", text = "Ask away, for I am planted here like the inn post, and about as easy to move." },
+        { id = "h_again", text = "Good to have the talk, friend." },
+        { id = "h_again2", text = "Like the inn post, I am planted here, and about as easy to move." },
       },
       choices = {
         { text = "Who's inside the inn today?", next = "inn" },
@@ -2101,8 +2101,8 @@ P:NPC {
         { id = "h_default", text = "I am Brave Swiftwind, and the eastern road is my watch. Everything that comes to Mulgore from the Barrens and from Orgrimmar comes along it, and so does every piece of news, good or ill." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear? I have the whole road's worth." },
-        { id = "h_again2", text = "Ask, and then tell me something in return if you can." },
+        { id = "h_again", text = "Which would you hear next? I have the whole road's worth." },
+        { id = "h_again2", text = "Tell me something in return when you're done, if you can." },
       },
       choices = {
         { text = "What news from the road?", next = "news" },

@@ -145,7 +145,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "It means much to me, because I watched Uther hold Lordaeron together with nothing but faith and stubbornness. I also watched what became of Arthas, and I learned that the Light does not keep anyone safe from his own choices." } },
       choices = {
-        { text = "Then I'll guard my choices as carefully as my oath.", next = "BACK", reply = "Then you've learned what took me far too long. Guard them well, and the oath will follow.", fx = { align = { light = 1 } } },
+        { text = "Then I'll guard my choices as carefully as my oath.", next = "BACK", reply = "You've learned what took me far too long. Guard them well, and the oath will follow.", fx = { align = { light = 1 } } },
         { text = "The Light failed Arthas. Faith alone isn't enough.", next = "BACK", reply = "It isn't, and I learned that the hardest way possible. Faith needs good choices beside it, or it's only words.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else.", next = "BACK" },
       },
@@ -170,7 +170,7 @@ P:NPC {
     hu_jai = {
       lines = {
         { id = "huja_default", key = true,
-          text = "Because the ones who stayed were dying, and because I asked them to, and I think some of them simply had nowhere else to go. They weren't soldiers, most of them; they were farmers and clerks and apprentices from Dalaran who got onto ships because a young mage told them the east was lost." },
+          text = "The ones who stayed were dying. I asked them to come, and I think some of them simply had nowhere else to go. They weren't soldiers, most of them; they were farmers and clerks and apprentices from Dalaran who got onto ships because a young mage told them the east was lost." },
         { id = "huja_dal", when = { origin = "human_dalaran_stray" },
           text = "Some of them were apprentices from Dalaran, like you, who got onto ships because a young mage told them the east was lost. The rest were farmers and clerks, and I think a few simply had nowhere else to go." },
       },
@@ -188,7 +188,7 @@ P:NPC {
       },
       choices = {
         { text = "Theramore should welcome everyone who came west.", next = "BACK",
-          reply = "That's what I'm trying to build here, a place where nobody has to stand behind a wall of their own kind to feel safe. Some days it even works.",
+          reply = "I'm trying to build exactly that here, a place where nobody has to stand behind a wall of their own kind to feel safe. Some days it even works.",
           fx = { align = { light = 1 }, opinion = { peace = "for" } } },
         { text = "Humans built Theramore. It should stay a human city first.", next = "BACK",
           reply = "Humans built a good deal of it, and dwarves and quel'dorei built the rest. I'd rather not decide whose city it is by counting stones.",
@@ -243,8 +243,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. I studied at Dalaran with dwarves who swore the stone remembered everything, and I'm beginning to think they were right." },
       },
       again = {
-        { id = "h_again", text = "What else? I have a few minutes before the next dispatch." },
-        { id = "h_again2", text = "Go on. I have a stack of dispatches from Orgrimmar and Stormwind both, but they can wait a moment for you." },
+        { id = "h_again", text = "I have a few minutes before the next dispatch. What else can I help with?" },
+        { id = "h_again2", text = "I have a stack of dispatches from Orgrimmar and Stormwind both, but they can wait a moment for you." },
       },
       choices = {
         { text = "What was Archmage Antonidas like as a teacher?", next = "jp_antonidas" },
@@ -328,10 +328,10 @@ P:NPC {
     peace = {
       big = true,
       lines = {
-        { id = "p_default", text = "Because I fought beside them at Hyjal, and I saw what they are when no one is using them. Peace is harder than war, but it's also worth more." },
+        { id = "p_default", text = "Peace is harder than war, but it's also worth more. I fought beside the Horde at Hyjal, and I saw what they are when no one is using them." },
       },
       choices = {
-        { text = "I agree.", next = "BACK", reply = "Then you understand why I fight so hard for it. Thank you, truly.", fx = { affinity = 2, align = { honor = 1 }, standing = { theramore = 1 }, opinion = { peace = "for" } } },
+        { text = "I agree.", next = "BACK", reply = "Thank you, truly. You understand why I fight so hard for it.", fx = { affinity = 2, align = { honor = 1 }, standing = { theramore = 1 }, opinion = { peace = "for" } } },
         { text = "I'd break that treaty the day it stopped serving us.", next = "BACK", reply = "Then I hope it never stops serving us, for both our sakes. I've spent too many nights at that table to see it torn up over one bad season.", fx = { affinity = -2, align = { honor = -1 } } },
         { text = "I'm not sure they'd do the same.", next = "doubt" },
       },
@@ -490,8 +490,8 @@ P:NPC {
         { id = "xw_guard", when = { origin = "human_city_guard" }, text = "You've stood a gate in Stormwind, I can tell from the way you watch the door. Theramore's gates are smaller, but I promise the visitors are far more interesting." },
       },
       choices = {
-        { text = "I can keep my sword sheathed when peace asks it.", next = "BACK", reply = "Then you're exactly what Captain Vimes needs. Speak to him, and tell him I sent you.", fx = { affinity = 2, align = { order = 1 }, standing = { theramore = 1 } } },
-        { text = "If the Horde comes armed, I'll draw first.", next = "BACK", reply = "Then you'll start a war I spent years ending. I need soldiers who can wait, and I hope you'll learn to be one.", fx = { affinity = -2, align = { order = -1 } } },
+        { text = "I can keep my sword sheathed when peace asks it.", next = "BACK", reply = "Captain Vimes needs exactly that. Speak to him, and tell him I sent you.", fx = { affinity = 2, align = { order = 1 }, standing = { theramore = 1 } } },
+        { text = "If the Horde comes armed, I'll draw first.", next = "BACK", reply = "And you'd start a war I spent years ending. I need soldiers who can wait, and I hope you'll learn to be one.", fx = { affinity = -2, align = { order = -1 } } },
         { text = "I have another question for you, my lady.", next = "BACK" },
       },
     },
@@ -532,8 +532,8 @@ P:NPC {
         { id = "jdp_warm", when = { disposition = { min = 70 } }, text = "Ask whatever you like. You've earned straight answers in this tower, and I find I'd rather give them to you than to another courier." },
       },
       again = {
-        { id = "jdp_again", text = "What else weighs on you? It can't be heavier than the stack on my desk." },
-        { id = "jdp_again2", text = "Go on. I'd rather hear the hard ones from you than read them in Stormwind's letters." },
+        { id = "jdp_again", text = "Whatever weighs on you can't be heavier than the stack on my desk." },
+        { id = "jdp_again2", text = "I'd rather hear the hard ones from you than read them in Stormwind's letters." },
         { id = "jdp_again3", when = { timeOfDay = "night" }, text = "Another? The candle's still good for an hour, and so am I." },
       },
       choices = {
@@ -729,8 +729,8 @@ P:NPC {
         { id = "jte_default", text = "Let me turn it around and ask you, because I've had to decide this more than once. Suppose one of my father's old sailors spits on a Horde envoy on the docks tomorrow, in front of half the city: what would you have me do with him?" },
       },
       choices = {
-        { text = "Punish him openly. The envoy was under your protection.", next = "BACK", reply = "That's what I did, and the city grumbled for a week. It was still right, and I'm glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let it pass quietly. Grief isn't a crime, my lady.", next = "BACK", reply = "That's what half my council wanted, and I understand why. But the envoy was under my protection, and grief doesn't excuse breaking that.", fx = { align = { order = -1 } } },
+        { text = "Punish him openly. The envoy was under your protection.", next = "BACK", reply = "I did, and the city grumbled for a week. It was still right, and I'm glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Let it pass quietly. Grief isn't a crime, my lady.", next = "BACK", reply = "Half my council wanted the same, and I understand why. But the envoy was under my protection, and grief doesn't excuse breaking that.", fx = { align = { order = -1 } } },
         { text = "What did you do, when it happened?", next = "jd_test2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -959,7 +959,7 @@ P:NPC {
       big = true,
       lines = { { id = "tvl_default", text = "That we'll keep the peace with the Horde even when it would be easier and far more satisfying not to, and that we'll use the arcane to build rather than burn. Half of Theramore thinks she's naive for it, and I think she's the only one of us who has actually seen the alternative." } },
       choices = {
-        { text = "Peace with the Horde is worth whatever it costs.", next = "BACK", reply = "Then you'll be very welcome in this tower, and very unpopular in the barracks, which is the usual price.", fx = { align = { honor = 1 } } },
+        { text = "Peace with the Horde is worth whatever it costs.", next = "BACK", reply = "You'll be very welcome in this tower, and very unpopular in the barracks, which is the usual price.", fx = { align = { honor = 1 } } },
         { text = "Peace with orcs is a gamble Theramore will lose.", next = "BACK", reply = "Perhaps, and I've lost sleep over it, but I've seen the alternative too, and I'd rather lose the gamble than win that.", fx = { align = { honor = -1 } } },
         { text = "What alternative has she seen?", next = "tv_lady2" },
       },
@@ -985,7 +985,7 @@ P:NPC {
       },
     },
     tv_human = {
-      lines = { { id = "tvh_default", text = "Then you'll find us smaller and wetter and far less fond of ceremony than the Sanctum, and you'll be the better mage for it within a month. The last mage Stormwind sent us stopped wearing the hat in a week, and I count that as her education beginning." } },
+      lines = { { id = "tvh_default", text = "Theramore's smaller and wetter and far less fond of ceremony than the Sanctum, and you'll be the better mage for it within a month. The last mage Stormwind sent us stopped wearing the hat in a week, and I count that as her education beginning." } },
       choices = {
         { text = "I'll leave the hat at home.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else, Archmage?", next = "BACK" },
@@ -1078,7 +1078,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "The marsh water, mostly, which is brackish one week and sweet the next, so the roots can't decide whether to drown or go thirsty. I'd ask the Circle, but I suspect they'd tell me to stop forcing Lordaeron flowers into Kalimdor mud." } },
       choices = {
         { text = "Keep tending them. A garden is a choice, not an accident.", next = "BACK", reply = "It is, and I'll keep choosing it, however stubborn the roots. Lordaeron flowers in Kalimdor mud is a small victory, but it's mine.", fx = { align = { order = 1 } } },
-        { text = "Let the marsh decide, and plant what grows wild.", next = "BACK", reply = "That's what the Circle would say, and I suspect they'd be right. I'll think about it, though I make no promises.", fx = { align = { order = -1 } } },
+        { text = "Let the marsh decide, and plant what grows wild.", next = "BACK", reply = "Spoken like the Circle, and I suspect they'd be right. I'll think about it, though I make no promises.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1117,14 +1117,14 @@ P:NPC {
       lines = { { id = "xapala_default", text = "On both, and on the Lady's patience, which is greater than anyone else's in Kalimdor. Thrall keeps his word and she keeps hers, but there are hotheads on both sides who'd tear it up tomorrow, so the walls stay manned all the same." } },
       choices = {
         { text = "Our word is our wall. It must be kept, even with the Horde.", next = "BACK", reply = "It is, and it's the only wall that's ever held. Thank you, I needed to hear that today.", fx = { align = { honor = 1 } } },
-        { text = "Smile at the Horde and keep a blade ready. That's real peace.", next = "BACK", reply = "That's what half the garrison thinks, and maybe they're right. Still, I'd rather the blade stayed in its sheath.", fx = { align = { honor = -1 } } },
+        { text = "Smile at the Horde and keep a blade ready. That's real peace.", next = "BACK", reply = "Half the garrison thinks so, and maybe they're right. Still, I'd rather the blade stayed in its sheath.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xcl_ony = {
       big = true,
       lines = {
-        { id = "xcl_ony_default", text = "Then you've seen something the Kirin Tor would trade a library to see, and I'd ask you to describe every scale if I thought you'd stand for it. A dragon of her rank doesn't die often, and when one does, the lesser ones scatter or squabble over the lair, so the marsh will be noisy for a season." },
+        { id = "xcl_ony_default", text = "You've seen something the Kirin Tor would trade a library to see, and I'd ask you to describe every scale if I thought you'd stand for it. A dragon of her rank doesn't die often, and when one does, the lesser ones scatter or squabble over the lair, so the marsh will be noisy for a season." },
       },
       choices = {
         { text = "Her lair should be burned out, not studied.", next = "BACK", reply = "There's sense in that, and Theramore would sleep easier. But a burned lair teaches us nothing for the next one.", fx = { align = { light = 1 } } },
@@ -1361,7 +1361,7 @@ P:NPC {
       lines = { { id = "xpt_vimes_default", text = "Companies are useful, and I've borrowed a few in my time for work the garrison couldn't spare men for. The trouble is the ones who answer to nobody, because the deserters out past the Shady Rest started as a company too, before they decided Theramore's peace wasn't theirs to keep." } },
       choices = {
         { text = "A company working here should answer to Theramore, Captain.", next = "BACK", reply = "That's how I'd want it, and how the Lady would too. Sign the roll at the gate, and you'll have no trouble from my men.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "We answer to each other, Captain, and to no one else.", next = "BACK", reply = "That's what the deserters said, before they burned bridges. Watch yourselves, then, and don't make me come looking.", fx = { align = { order = -1 } } },
+        { text = "We answer to each other, Captain, and to no one else.", next = "BACK", reply = "The deserters said the same, before they burned bridges. Watch yourselves, then, and don't make me come looking.", fx = { align = { order = -1 } } },
         { text = "What became of those deserters, Captain?", next = "xpt_vimes2" },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1376,7 +1376,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I'd take evidence from a spirit if it would stand up in front of the Lady. Everyone wants to blame the Horde, and if the marsh itself saw who set that fire, I want to hear what it says." } },
       choices = {
-        { text = "I'll follow the truth, Captain, wherever it points.", next = "BACK", reply = "That's what I need, and more than I usually get. Bring me what you find, whatever it says.", fx = { align = { honor = 1 } } },
+        { text = "I'll follow the truth, Captain, wherever it points.", next = "BACK", reply = "I need exactly that, and seldom get it. Bring me what you find, whatever it says.", fx = { align = { honor = 1 } } },
         { text = "Does it matter who did it? Blame the Horde and move on.", next = "BACK", reply = "It matters to James Hyal, and to the Lady, and to me. Blame without proof is how wars start.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1554,7 +1554,7 @@ P:NPC {
         { id = "h_dd_soup", when = { questDone = TODO_QUEST("Mudrock Soup and Bugs") }, text = "Morgan Stern tells everyone I had two bowls of the tortoise soup you helped him make, and I'd like it known I had three. Don't spread that around the barracks, mind." },
         { id = "h_dd_diplomat", tags = { "news" }, when = { questDone = TODO_QUEST("The Missing Diplomat") }, text = "Hendel wore our tabard and stood our watch, and you're the one who pulled the rot out. I've been through every soldier's record since, twice, and I'm still not sleeping well." },
       },
-      again = { { id = "h_again", text = "Next question, then; I've a case on." }, { id = "h_again2", text = "Go on." } },
+      again = { { id = "h_again", text = "Next question, then; I've a case on." }, { id = "h_again2", text = "Carry on, then." } },
       choices = {
         { text = "Why don't you think it was the Horde?", next = "why" },
         { text = "Who were the Hyals?", next = "hyal" },
@@ -1575,7 +1575,7 @@ P:NPC {
         { text = "You don't trust my people, Captain.", next = "vi_xnelf", when = { race = "NightElf" } },
         { text = "How does a Theramore guard turn traitor, Captain?", next = "dd_hendel", when = { questDone = TODO_QUEST("The Missing Diplomat") } },
         { text = "Why look twice at a human, Captain? We're your own.", next = "hu_vim", when = { race = "Human", ["not"] = { npcFlag = "vimes_hu_soft" } } },
-        { text = "It was the Horde, and everyone knows it.", next = "END", reply = "Then you're no use to me, and you can go. I don't need someone who already knows the answer.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "It was the Horde, and everyone knows it.", next = "END", reply = "You're no use to me, and you can go. I don't need someone who already knows the answer.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
     dd_hendel = {
@@ -1591,7 +1591,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "w_default", text = "Because it's too convenient, and because the Lady and the Warchief have a peace that someone would dearly like to break. I've been a soldier long enough to know a setup when I see one." },
+        { id = "w_default", text = "Convenient, isn't it? Far too convenient. The Lady and the Warchief have a peace that someone would dearly like to break, and I've been a soldier long enough to know a setup when I see one." },
       },
       choices = {
         { text = "Then who benefits?", next = "why_who" },
@@ -1614,7 +1614,7 @@ P:NPC {
     hyal = {
       lines = { { id = "hy_default", text = "James Hyal kept the Shady Rest, with good ale at honest prices. He came home to ash and two graves, and he hasn't said a word to me since, and I don't blame him." } },
       choices = {
-        { text = "Then let's give him an answer.", next = "BACK", reply = "That's what I mean to do. Help me, and maybe he'll speak again.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Then let's give him an answer.", next = "BACK", reply = "My intent exactly. Help me, and maybe he'll speak again.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "An answer won't bring his family back.", next = "BACK", reply = "No, it won't, but it might let him sleep. That's worth something, I think.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1655,7 +1655,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll follow your orders, Captain.", next = "BACK", reply = "Good, that's all I ask. Hold the line, and we'll keep the peace together.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If an orc swings at me, I swing back.", next = "BACK", reply = "Then you'll swing back, and I'll understand. Just make sure he swung first.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "If an orc swings at me, I swing back.", next = "BACK", reply = "Swing back, then, and I'll understand. Just make sure he swung first.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1957,7 +1957,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Some grumble, but they grumble about the soup too, and they eat that. In my inn, anyone who keeps the peace gets a bowl, and I'll throw out anyone who says otherwise." } },
       choices = {
         { text = "I'll keep the peace in your inn, Janene.", next = "BACK", reply = "Good, that's all I ask of anyone under my roof. Sit down, and I'll bring you a bowl.", fx = { align = { light = 1 } } },
-        { text = "If they grumble at me, they'll hear about it.", next = "BACK", reply = "Then you'll hear about it from me, love, and so will they. Nobody fights in my inn, whoever started it.", fx = { align = { light = -1 } } },
+        { text = "If they grumble at me, they'll hear about it.", next = "BACK", reply = "And they'll hear about it from me, love, and so will you. Nobody fights in my inn, whoever started it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1986,7 +1986,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "They notice the dragons, dear, and little else. The young ones come back talking about whelps in the south as if they were bedtime stories, and I've stopped correcting them, because what good would it do?" } },
       choices = {
         { text = "You should correct them. A wary soldier lives longer.", next = "BACK", reply = "Maybe I should, and maybe I'll try. But they never listen to an old innkeeper anyway.", fx = { align = { honor = 1 } } },
-        { text = "Let them have their stories. Fear never won a fight.", next = "BACK", reply = "That's what I tell myself. Fear doesn't help anyone sleep, and they need their sleep.", fx = { align = { honor = -1 } } },
+        { text = "Let them have their stories. Fear never won a fight.", next = "BACK", reply = "Bless you for it. Fear doesn't help anyone sleep, and they need their sleep.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -2025,7 +2025,7 @@ P:NPC {
       },
       choices = {
         { text = "Then he waits outside, and the gulls can stare at him.", next = "BACK", reply = "That'd suit me, and the sailors too. Thank you, love.", fx = { align = { order = 1 } } },
-        { text = "Superstition's their problem. He stays where I stay.", next = "BACK", reply = "Then you'll both be sleeping at the docks, love. My inn, my rules.", fx = { align = { order = -1 } } },
+        { text = "Superstition's their problem. He stays where I stay.", next = "BACK", reply = "You'll both be sleeping at the docks, love. My inn, my rules.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

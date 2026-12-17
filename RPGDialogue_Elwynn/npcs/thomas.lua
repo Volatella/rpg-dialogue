@@ -208,7 +208,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything further, citizen?" },
-        { id = "h_again2", text = "Go on, I'm listening, though I'll be watching the treeline while you talk." },
+        { id = "h_again2", text = "Say your piece, citizen. I'll be watching the treeline while you talk." },
       },
       choices = {
         { text = "The murlocs at Stone Cairn Lake are thinner now.", next = "dd_murloc_t", when = { killed = { name = "Murloc", min = 30 } } },

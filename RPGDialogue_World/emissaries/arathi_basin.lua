@@ -53,9 +53,9 @@ P:NPC {
           text = "You're a long way from your own side, and I'd ask you to keep your hands where I can see them. Say your piece and go." },
       },
       again = {
-        { id = "h_again", text = "Go on, then. I've time until the next caravan north." },
-        { id = "h_again2", text = "What else do you want to know about Arathi?" },
-        { id = "h_again3", text = "Ask away. Every soldier I talk to here is one more for the Hall." },
+        { id = "h_again", text = "I've time until the next caravan north. Ask." },
+        { id = "h_again2", text = "There's more to tell about Arathi, if you want it." },
+        { id = "h_again3", text = "Every soldier I talk to here is one more for the Hall." },
       },
       choices = {
         { text = "What's actually in the Arathi Basin worth fighting for?", next = "basin" },
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "Then they've as much right to mourn it as you.", next = "BACK", reply = "Perhaps they have, and that's the cruel part of it, because the fields remember them too. I'll still fight them for every row, but I'll not pretend they never loved the place.", fx = { opinion = { forsaken = "pity" }, align = { light = 1 }, trait = { kind = 1 } } },
-        { text = "They gave up that right when they died and came back.", next = "BACK", reply = "That's what the Highlands tell themselves, and maybe it's true, because the dead have no business in a living field. Fight them hard, then, and let the Farm grow wheat for the living again.", fx = { opinion = { forsaken = "hate" }, align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "They gave up that right when they died and came back.", next = "BACK", reply = "The Highlands tell themselves so, and maybe it's true, because the dead have no business in a living field. Fight them hard, then, and let the Farm grow wheat for the living again.", fx = { opinion = { forsaken = "hate" }, align = { light = -1 }, trait = { stern = 1 } } },
         { text = "That must make the fighting there very strange.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -174,7 +174,7 @@ P:NPC {
     strom_why = {
       big = true,
       lines = {
-        { id = "sw_default", text = "Because a city can be taken back with stone and swords, but not without bread and iron, and the basin is where both come from. If we lose Arathi's fields to the Horde, Stromgarde stays a ruin forever." },
+        { id = "sw_default", text = "You can take a city back with stone and swords, but not without bread and iron, and the basin grows the one and digs the other. Lose Arathi's fields to the Horde, and Stromgarde stays a ruin forever." },
       },
       choices = {
         { text = "Then the basin comes first. That's sound soldiering.", next = "BACK", reply = "It is, and it's what Stromgarde's generals have said since the Plague took Lordaeron. Hold the basin, feed the men, and the old walls will be ours again in time.", fx = { opinion = { stromgarde = "patience" }, align = { honor = 1 } } },
@@ -281,7 +281,7 @@ P:NPC {
         { id = "xp_default", text = "It goes with the paladins of the League, and some of them are Stromgarde men who never left the Highlands. Remember, though, many of the Forsaken knelt in Lordaeron's chapels once, and that makes the Light a heavy thing to carry into the basin." },
       },
       choices = {
-        { text = "The Light shows them mercy. I can do no less.", next = "BACK", reply = "Then you're a better paladin than many I've known, and the Light will see it. I hope the Forsaken you spare know what it cost you, though I doubt they'll thank you for it.", fx = { opinion = { undeath = "mercy" }, align = { light = 1 } } },
+        { text = "The Light shows them mercy. I can do no less.", next = "BACK", reply = "A better paladin than many I've known, and the Light will see it. I hope the Forsaken you spare know what it cost you, though I doubt they'll thank you for it.", fx = { opinion = { undeath = "mercy" }, align = { light = 1 } } },
         { text = "The dead belong in the ground. I'll put them back.", next = "BACK", reply = "There's a grim mercy in that too, and many of the League's paladins would agree with you. Do it cleanly, then, because the dead were our own folk once, whatever they are now.", fx = { opinion = { undeath = "put_down" }, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -373,7 +373,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Continue. I don't tire, so you may as well." },
         { id = "h_again2", text = "Is there more? The dead have nothing but time." },
-        { id = "h_again3", text = "Go on, then, ask. I'll answer what I'm allowed to." },
+        { id = "h_again3", text = "I'll answer what I'm allowed to. What is it?" },
       },
       choices = {
         { text = "What do the Defilers want with Arathi?", next = "basin" },
@@ -546,7 +546,7 @@ P:NPC {
     k_orc = {
       big = true,
       lines = {
-        { id = "ko_default", text = "Because the League marches under the same Alliance banner that built the camps your people rotted in. I'd have thought that was reason enough to come to Arathi, orc." },
+        { id = "ko_default", text = "Short memory for an orc, haven't you? The League marches under the same Alliance banner that built the camps your people rotted in, and I'd have thought that was reason enough to come to Arathi." },
       },
       choices = {
         { text = "Then the camps will be avenged in Arathi.", next = "BACK", reply = "Good, because the League will not apologize for those camps, and nor will they stop building them if they win. Bring that anger to Arathi, orc, and point it where it will do some good.", fx = { opinion = { peace = "against" }, align = { honor = -1 } } },
@@ -575,7 +575,7 @@ P:NPC {
     k_forsaken = {
       big = true,
       lines = {
-        { id = "kf_default", text = "Then you know what's down there as well as I do: the farm with the red door, the old millrace, and the graves of people we both buried once. Do you mean to take it back for the Dark Lady, or only to see it again?" },
+        { id = "kf_default", text = "You know what's down there as well as I do: the farm with the red door, the old millrace, and the graves of people we both buried once. Do you mean to take it back for the Dark Lady, or only to see it again?" },
       },
       choices = {
         { text = "For the Dark Lady. What I was is buried with them.", next = "BACK", reply = "Spoken like one of the Dark Lady's own, and she will be glad to hear it. Bury what you were, then, and come take the basin back with nothing soft left in you.", fx = { opinion = { sylvanas = "loyal" }, align = { order = 1 } } },

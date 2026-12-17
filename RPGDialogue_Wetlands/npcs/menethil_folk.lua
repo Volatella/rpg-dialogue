@@ -71,14 +71,14 @@ P:NPC {
           text = "Stormwind by the accent, aren't you? I was too, once, till the city got too honest for a man of my talents." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice down, the walls in this place have ears and some of them have knives." },
-        { id = "h_again2", text = "Go on, but sit with your back to the wall, it's only polite." },
+        { id = "h_again", text = "Keep your voice down; the walls in this place have ears, and some of them have knives." },
+        { id = "h_again2", text = "Sit with your back to the wall while you ask, it's only polite." },
       },
       choices = {
         { text = "What do you know about the Defias?", next = "defias", when = { questActive = Q_DIPLOMAT } },
         { text = "Tell me again what they paid you for.", next = "confess", when = { questDone = Q_DIPLOMAT } },
         { text = "What brings you to Menethil?", next = "menethil" },
-        { text = "Why do you sit by the door?", next = "door" },
+        { text = "You always sit right by the door, I notice.", next = "door" },
         { text = "How does a rogue earn a living here?", next = "trade", when = { class = "ROGUE" } },
         { text = "Who's the most dangerous person in this tavern?", next = "w8_dng" },
         { text = "Enjoy your drink, Slim.", next = "END" },
@@ -149,7 +149,7 @@ P:NPC {
     },
 
     door = {
-      lines = { { id = "do_default", text = "Because the door is where the air is freshest, the light is best, and the distance to the docks is shortest. Purely matters of health, I assure you." } },
+      lines = { { id = "do_default", text = "Purely matters of health, I assure you: the air is freshest by the door, the light is best, and the distance to the docks is shortest. Nothing to do with leaving in a hurry." } },
       choices = {
         { text = "And if somebody comes through it looking for you?", next = "door_run" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -233,7 +233,7 @@ P:NPC {
     },
     fq_po_why = {
       lines = {
-        { id = "fqpw_default", text = "Because a potion lasts a moment and a bandage lasts nine hours, and because a healing potion costs silver while linen costs copper. Most sailors have copper. Also, a bandage has never once exploded in anyone's pack, which is more than I can say for some of the flasks I've seen." },
+        { id = "fqpw_default", text = "A potion lasts a moment and a bandage lasts nine hours! A healing potion costs silver, linen costs copper, and most sailors have copper. Also, no bandage has ever once exploded in anyone's pack, which is more than I can say for some of the flasks I've seen." },
       },
       choices = {
         { text = "Fair points, all of them.", next = "BACK", reply = "They usually are. I measure them first." },
@@ -288,11 +288,11 @@ P:NPC {
           text = "A healer, and you still want bandages? Good, because the Light gets tired and the linen never does." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, I've a sailor upstairs with a fishhook in his thumb and a very precise plan for getting it out." },
+        { id = "h_again", text = "Quickly, please, I've a sailor upstairs with a fishhook in his thumb and a very precise plan for getting it out." },
       },
       choices = {
         { text = "A healer should tend anyone who's hurt, whoever they are.", next = "BACK", reply = "Exactly so, and I'd bandage a Dark Iron if he stumbled in bleeding, though I'd watch his hands.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Healers should treat those who can pay first, and the rest after.", next = "BACK", reply = "Then you'd let half this harbor rot of swamp fever while you counted coins, and I won't.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Healers should treat those who can pay first, and the rest after.", next = "BACK", reply = "You'd let half this harbor rot of swamp fever while you counted coins, and I won't.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do you make of potions and alchemists' remedies?", next = "fq_potions" },
         { text = "Teach me first aid.", next = "BUSINESS" },
         { text = "How does a gnome end up in Menethil?", next = "past" },
@@ -334,7 +334,7 @@ P:NPC {
     },
     fd_engine = {
       lines = {
-        { id = "fd_engine_1", text = "Because it is engineering, really, just with softer materials and a much less forgiving test subject. Tension, pressure, layering, drainage, and the bandage has to hold for nine hours while the patient insists on walking about on it." },
+        { id = "fd_engine_1", text = "Oh, but it is engineering, just with softer materials and a much less forgiving test subject. Tension, pressure, layering, drainage! And it has to hold for nine hours while the patient insists on walking about on it." },
       },
       choices = {
         { text = "Drainage? I hadn't thought of that.", next = "fd_drain" },
@@ -451,7 +451,7 @@ P:NPC {
     },
     x6_gather2 = {
       lines = {
-        { id = "x6_gather2_l0", text = "Then you have been taught well, or you have taught yourself well, which is rarer. Come back after the floods and walk the banks toward Thelgen Rock with me sometime, and I will show you where the old roots run." },
+        { id = "x6_gather2_l0", text = "You have been taught well, or you have taught yourself well, which is rarer. Come back after the floods and walk the banks toward Thelgen Rock with me sometime, and I will show you where the old roots run." },
       },
       choices = {
         { text = "I'd like that. Thank you, Telurinon.", next = "BACK", fx = { affinity = 1 } },
@@ -476,7 +476,7 @@ P:NPC {
     },
     w8_tch2 = {
       lines = {
-        { id = "w8_tch2_a", text = "Because in the moment of waiting you see the root, the seed head and the young shoot beside it, and you take the one that can be spared. A hasty hand takes all three and comes back next season to an empty bank." },
+        { id = "w8_tch2_a", text = "A hasty hand takes all three and returns next season to an empty bank. Wait a moment, and you see the root, the seed head and the young shoot beside it, and you take the one that can be spared." },
         { id = "w8_tch2_dr", when = { class = "DRUID" }, text = "Then you have little to learn from me, and much to remind my other students of. Come and kneel beside them one morning, druid, and they will believe you sooner than they believe an old elf." },
       },
       choices = {
@@ -682,7 +682,7 @@ P:NPC {
           text = "A hunter! Bring yer beast in, an' tell me if it's been near the murlocs, for I'll no' have that smell in my barn." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, for the hay's gettin' damp just listenin' tae us, an' I'll no' pay for more." },
+        { id = "h_again", text = "Make it quick, for the hay's gettin' damp just listenin' tae us, an' I'll no' pay for more." },
       },
       choices = {
         { text = "I need to stable a pet.", next = "BUSINESS" },
@@ -725,7 +725,7 @@ P:NPC {
     },
     bf_owners = {
       lines = {
-        { id = "bf_owners_1", text = "Because the owner's the one who left the beast wet an' unfed for three days in the marsh, an' then wonders why it's coughin'. I've never met an animal that neglected itself, but I've met a great many owners who did." },
+        { id = "bf_owners_1", text = "The owner's the one who left the beast wet an' unfed three days in the marsh, an' then wonders why it's coughin'. I've never met an animal that neglected itself. Owners, though? I've met a great many." },
       },
       choices = {
         { text = "That's harsh, but probably fair.", next = "bf_fair" },
@@ -760,7 +760,7 @@ P:NPC {
     },
     dry_stay = {
       big = true,
-      lines = { { id = "ds_default", text = "Because the harbor needs a stable, an' nobody else wanted it. Somebody has tae do the work that nobody thanks ye for, an' I'd rather it was someone who knows what she's doin'." } },
+      lines = { { id = "ds_default", text = "Somebody has tae do the work nobody thanks ye for, {g:lad|lass}, an' it may as well be someone who knows what she's doin'. The harbour needed a stable, an' nobody else wanted it." } },
       choices = {
         { text = "Somebody has to. Good on you.", next = "BACK", reply = "Thank ye kindly, that's more than most say on their way past. Now mind that ram's back end, for he kicks harder than he looks.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Charge more. Nobody else will do it.", next = "BACK", reply = "Ha! An' have the guard ridin' mules tae save a copper? Nae, I'll charge what's fair an' sleep easy, an' ye can keep yer clever advice.", fx = { align = { honor = -1 } } },
@@ -818,7 +818,7 @@ P:NPC {
     },
     x6_bait2 = {
       lines = {
-        { id = "x6_bait2_l0", text = "Then you want the bright spinners and a short line, and you want to be done before the gulls are, for they'll steal off your hook faster than any murloc. As for the wreck, you can laugh, but you'll not see me with a line in the water out there." },
+        { id = "x6_bait2_l0", text = "You want the bright spinners and a short line, and you want to be done before the gulls are, for they'll steal off your hook faster than any murloc. As for the wreck, you can laugh, but you'll not see me with a line in the water out there." },
       },
       choices = {
         { text = "Bright spinners, short line, beat the gulls.", next = "BACK" },
@@ -844,7 +844,7 @@ P:NPC {
     },
     x6_story3 = {
       lines = {
-        { id = "x6_story3_l0", text = "Then you're the only honest angler I've met in this harbor, and that's a stranger thing than any fish my father ever lost. Come out to the dock at dawn and I'll show you how to hold the rod, and we'll see if we can't get you a lie of your own." },
+        { id = "x6_story3_l0", text = "The only honest angler I've met in this harbor, and that's a stranger thing than any fish my father ever lost. Come out to the dock at dawn and I'll show you how to hold the rod, and we'll see if we can't get you a lie of your own." },
       },
       choices = {
         { text = "A lie of my own. I'd like that.", next = "BACK", fx = { affinity = 1 } },
@@ -1073,7 +1073,7 @@ P:NPC {
           text = "Heavy armour on ye, an' some o' it's been through the wars, I'd say. Off wi' it, let me see the straps." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm oilin' this mail either way, so talk while I work." },
+        { id = "h_again", text = "I'm oilin' this mail either way, so talk while I work." },
       },
       choices = {
         { text = "A smith should tell you plainly when a blade's past saving.", next = "BACK", reply = "Aye, an' I'll tell ye even if it costs me a sale, for rust doesnae lie.", fx = { align = { honor = 1 } } }, -- dp_stance

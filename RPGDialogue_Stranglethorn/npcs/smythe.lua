@@ -63,9 +63,9 @@ P:NPC {
           text = "The rain comes sideways up here in the afternoons, and I've stopped noticing, which my mother would say is how Stranglethorn eats a man. Still, it's better than paying rent in Old Town." },
       },
       again = {
-        { id = "h_again", text = "Go on, then, I'm listening. Listening is most of what I do for a living." },
-        { id = "h_again2", text = "What else? I've nowhere to be until somebody starts a wager." },
-        { id = "h_again3", text = "Ask away. Nobody will need a witness until the evening ships come in." },
+        { id = "h_again", text = "I'm listening. Listening is most of what I do for a living." },
+        { id = "h_again2", text = "I've nowhere to be until somebody starts a wager, so pull up a crate." },
+        { id = "h_again3", text = "Nobody will need a witness until the evening ships come in, so I'm yours till then." },
       },
       choices = {
         { text = "A witness should tell what he saw, even when the Baron frowns.", next = "BACK", reply = "That's the whole of my trade, friend, an honest pair of eyes. The day I lie for the Baron is the day nobody needs me.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "svf_default", text = "The Blackwater Raiders took the hulk, and the Baron ruled that any crew aboard a captured ship was salvage, at so much a head. I couldn't pay my own price, so I spent three years tallying crates for the Cartel until I'd bought myself back, and by then I had a room, a trade and no reason to leave." } },
       choices = {
-        { text = "A debt's a debt, even a strange one. You were right to pay it.", next = "BACK", reply = "That's what I told myself, every coin of the way, and I think it's why the Baron trusted me after. A witness who'd skip on his own debt wouldn't be worth much.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
+        { text = "A debt's a debt, even a strange one. You were right to pay it.", next = "BACK", reply = "I told myself the same, every coin of the way, and I think it's why the Baron trusted me after. A witness who'd skip on his own debt wouldn't be worth much.", fx = { align = { order = 1 }, learn = { "steamwheedle" } } },
         { text = "I'd have slipped aboard the first ship north and owed nobody.", next = "BACK", reply = "Plenty tried, and the Bruisers fished most of them out of the harbour. The ones they didn't fish out, well, the sharks hold the receipts for those.", fx = { align = { order = -1 }, learn = { "steamwheedle" } } },
         { text = "Charged for your own rescue? That's very goblin.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
       },
@@ -165,7 +165,7 @@ P:NPC {
       lines = { { id = "ar_default", text = "From this landing I can see the Baron's balcony, the Salty Sailor's door and most of the pier, and I know everybody's business, which is my trade. Who did you want to hear about?" } },
       again = {
         { id = "ar_again", text = "Who else? I know them all, and most of them owe somebody money." },
-        { id = "ar_again2", text = "Go on, name another. I've an opinion for every door on this landing." },
+        { id = "ar_again2", text = "Name another, then. I've an opinion for every door on this landing." },
       },
       choices = {
         { text = "What do you make of Baron Revilgaz?", next = "baron" },
@@ -302,7 +302,7 @@ P:NPC {
       },
     },
     k_forsaken = {
-      lines = { { id = "kf_default", text = "Because I've been declared dead myself, friend, by the clerks of Stormwind fourteen years ago. You and I are two people the world has already finished mourning, and I find that makes for very plain talk." } },
+      lines = { { id = "kf_default", text = "Fourteen years ago the clerks of Stormwind declared me dead, friend. You and I are two people the world has already finished mourning, and I find that makes for very plain talk." } },
       choices = {
         { text = "Ha. Then we're both dead men walking, Markel.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
         { text = "Being dead on paper isn't the same thing.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -338,7 +338,7 @@ P:NPC {
       lines = { { id = "xw_default", text = "Every week, near enough, out at the end of the pier where the Bruisers can watch and nobody bleeds on the cargo. First blood or first one in the water, that's the rule, and I've seen a big man lose to a small one because the big one forgot to agree on which." } },
       choices = {
         { text = "Rules make a duel worth winning.", next = "BACK", reply = "They do, because a win that's witnessed is a win that sticks. Half the men I've watched on that pier wanted the story more than the purse.", fx = { align = { order = 1 } } },
-        { text = "Rules are for people who can't win without them.", next = "BACK", reply = "Then you've never seen the Bruisers enforce them, I'd wager. Rules are for anyone who wants to walk off the pier instead of floating off it.", fx = { align = { order = -1 } } },
+        { text = "Rules are for people who can't win without them.", next = "BACK", reply = "I'd wager you've never seen the Bruisers enforce them. Rules are for anyone who wants to walk off the pier instead of floating off it.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -347,7 +347,7 @@ P:NPC {
       lines = { { id = "xp_default", text = "On the Cartel's book, for the goblins' sake, and on my mother's name for my own. I was raised to swear by the Light like every Stormwind boy, but I've been in this port long enough that I'm not sure the Light still knows my face." } },
       choices = {
         { text = "The Light remembers you, Markel. Swear by it again.", next = "BACK", reply = "Maybe it does, though I'd have to remember the words first. You're kind to say it, and I'll think on it next time I'm alone with the candle.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your mother's name is enough. Leave the Light out.", next = "BACK", reply = "That's what I've settled on, and it's good to hear someone say it isn't a sin. My mother kept her promises better than most priests I knew anyway.", fx = { align = { light = -1 } } },
+        { text = "Your mother's name is enough. Leave the Light out.", next = "BACK", reply = "I've settled on the same, and it's good to hear someone say it isn't a sin. My mother kept her promises better than most priests I knew anyway.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

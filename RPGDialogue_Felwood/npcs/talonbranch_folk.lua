@@ -50,8 +50,8 @@ P:NPC {
         { id = "h_active", when = { questActive = TODO_QUEST("Verifying the Corruption") }, text = "The craters lie in Shatter Scar Vale, to the north, where the infernals fell. Look at the water and at the beasts near it, and tell me if even one spring there runs clean." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have time, and the fire is warm." },
-        { id = "h_again2", text = "Ask, friend. The elves here are kind, but they do not often sit and talk." },
+        { id = "h_again", text = "I have time, and the fire is warm." },
+        { id = "h_again2", text = "The elves here are kind, friend, but they do not often sit and talk." },
       },
       choices = {
         { text = "I've had to kill a lot of Deadwood furbolgs.", next = "dd_deadwood", when = { killed = { name = "Deadwood", min = 30 } } },
@@ -256,7 +256,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Shi'alune is asleep, so speak quietly." },
-        { id = "h_again2", text = "Ask. I have the time while the glade is quiet." },
+        { id = "h_again2", text = "While the glade is quiet, I have the time." },
       },
       choices = {
         { text = "A hunter guards the glade before chasing the glory.", next = "BACK", reply = "Spoken like a Sentinel. That is how we have kept Talonbranch alive.", fx = { align = { order = 1 } } },
@@ -345,7 +345,7 @@ P:NPC {
     },
     kal_born = {
       big = true,
-      lines = { { id = "kbo_d", text = "Then you have more right to grieve here than I do, for I only came north when the Sentinels raised this glade. Tell me, was it the demons at Hyjal who did it, or what came after, the cults and the satyrs who stayed and fed on what the Legion left behind? I have heard it told both ways." } },
+      lines = { { id = "kbo_d", text = "You have more right to grieve here than I do, for I only came north when the Sentinels raised this glade. Tell me, was it the demons at Hyjal who did it, or what came after, the cults and the satyrs who stayed and fed on what the Legion left behind? I have heard it told both ways." } },
       choices = {
         { text = "The Legion broke it. The cults only keep it broken.", next = "BACK", reply = "Then we fight the keepers, since the breakers are gone. That is what Talonbranch is for.", fx = { learn = { "burning_legion" } } },
         { text = "We let it happen. We should have cleansed it sooner.", next = "BACK", reply = "Perhaps, and that is a bitter thing to say aloud. Darnassus had its own wounds to tend, and Felwood was left to wait.", fx = { align = { order = -1 } } },
@@ -367,7 +367,7 @@ P:NPC {
       lines = { { id = "hva_d", text = "He asks a great deal of everyone, and more of hunters, because he believes we can bear it. I have never earned his stave myself, and I am not ashamed of that, but I have trained three who did, and every one came back quieter than they left, and better." } },
       choices = {
         { text = "Then I'll come back quieter too.", next = "BACK", reply = "Come back at all, and I will count it a good season.", fx = { affinity = 1 } },
-        { text = "I mean to come back louder.", next = "BACK", reply = "Then you have not met Artorius yet. Go and meet him, and we will talk again.", fx = { trait = { brave = 1 } } },
+        { text = "I mean to come back louder.", next = "BACK", reply = "Louder? You have not met Artorius yet. Go and meet him, and we will talk again.", fx = { trait = { brave = 1 } } },
       },
     },
   },

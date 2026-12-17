@@ -32,7 +32,7 @@ P:NPC {
     hello = {
       big = true,
       lines = { { id = "h_default", text = "I am Azj'Tordin, once of the Shen'dralar. I fled the city you call Dire Maul, and in fleeing I gave up the magic that kept me young, so every day I live now is a day I chose." } },
-      again = { { id = "h_again", text = "Ask, then. I have time, though each hour of it costs me now, and I find I do not mind the price." } },
+      again = { { id = "h_again", text = "I have time, though each hour of it costs me now, and I find I do not mind the price." } },
       choices = {
         { text = "What will you do with the years you have left?", next = "az_years" },
         { text = "Why did you flee Eldre'Thalas?", next = "flee" },
@@ -204,7 +204,7 @@ P:NPC {
       lines = { { id = "h_default", text = "We sailed over from Stormwind to see the world while we're young enough to enjoy it. The elves at Feathermoon think we're mad, and they may be right." } },
       again = { { id = "h_again", text = "Anything else? Ask away, friend; Paige keeps the map and I keep the tall tales, and only one of us ever gets lost." } },
       choices = {
-        { text = "Seeing the world while you're young is wise.", next = "BACK", reply = "That's what I keep telling Paige! Thank you!", fx = { align = { light = 1 } } },
+        { text = "Seeing the world while you're young is wise.", next = "BACK", reply = "Yes! I keep telling Paige! Thank you!", fx = { align = { light = 1 } } },
         { text = "You should go home before something eats you.", next = "BACK", reply = "Paige says the same. Perhaps you're both right.", fx = { align = { light = -1 } } },
         { text = "Do you ever miss home?", next = "yeri_home" },
         { text = "Why Feralas, of all places?", next = "why" },
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "d_default", text = "So everyone tells us, and I'm sure they're right. I keep a sword, and Paige keeps me from using it, and between us we've done all right so far." } },
       choices = {
         { text = "Go home before your luck runs out.", next = "BACK", reply = "You sound like my mother. She'd like you.", fx = { align = { order = 1 } } },
-        { text = "Good for you. See it while you can.", next = "BACK", reply = "That's what I keep saying!", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good for you. See it while you can.", next = "BACK", reply = "I keep saying so!", fx = { affinity = 1, align = { order = -1 } } },
       },
     },
     xbest = {
@@ -280,7 +280,7 @@ P:NPC {
     xargue = {
       lines = { { id = "xxargue_d", text = "All the time! She wants to settle down, and I want to see the next hill. What would you do?" } },
       choices = {
-        { text = "Settle down. Paige deserves a home.", next = "BACK", reply = "That's what my mother says, and Paige, and now you. I'm outnumbered.", fx = { align = { order = 1 } } },
+        { text = "Settle down. Paige deserves a home.", next = "BACK", reply = "My mother says so, and Paige, and now you. I'm outnumbered.", fx = { align = { order = 1 } } },
         { text = "Keep travelling. The world's too big to sit still.", next = "BACK", reply = "Ha! Finally someone on my side. Don't tell Paige.", fx = { align = { order = -1 } } },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Erik wanted adventure, so here we are, sleeping under a tree the size of a cathedral. I wanted a cottage in Goldshire, but I lost that argument on the ship." } },
-      again = { { id = "h_again", text = "What else, dear? Ask before Erik wanders off after another butterfly; I've learned to talk quickly." } },
+      again = { { id = "h_again", text = "Quickly, dear, before Erik wanders off after another butterfly; I've learned to talk quickly." } },
       choices = {
         { text = "A cottage in Goldshire sounds like a fine life.", next = "BACK", reply = "It does, doesn't it? Someday, perhaps.", fx = { align = { order = 1 } } },
         { text = "Adventure beats a cottage any day.", next = "BACK", reply = "Erik says that too. Look where it got us.", fx = { align = { order = -1 } } },
@@ -420,7 +420,7 @@ P:NPC {
     xtrust = {
       lines = { { id = "xxtrust_d", text = "Some days, and some days I'd rather trust a goblin's map. Should a wife follow her husband, or the other way round?" } },
       choices = {
-        { text = "Go where Erik goes. That's marriage.", next = "BACK", reply = "That's what my mother would say. I'm not sure I agree.", fx = { align = { order = 1 } } },
+        { text = "Go where Erik goes. That's marriage.", next = "BACK", reply = "My mother would say that. I'm not sure I agree.", fx = { align = { order = 1 } } },
         { text = "He should follow you. You're the one with sense.", next = "BACK", reply = "Thank you! I'll tell him you said so.", fx = { align = { order = -1 } } },
       },
     },
@@ -583,7 +583,7 @@ P:NPC {
       choices = { { text = "I will. Something else.", next = "BACK" } },
     },
     skinner = {
-      lines = { { id = "sk_default", text = "Then you're worth three of the hackers who usually turn up here, so long as your knife's sharp and your patience is longer. Take the belly whole and leave the back unmarked, and I'll know you did it right." } },
+      lines = { { id = "sk_default", text = "You're worth three of the hackers who usually turn up here, so long as your knife's sharp and your patience is longer. Take the belly whole and leave the back unmarked, and I'll know you did it right." } },
       choices = { { text = "Belly whole, back unmarked. Something else.", next = "BACK" } },
     },
     ykri_how = {
@@ -790,7 +790,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I'm Shay, and I like flowers, and Rockbiter likes sitting very still. That's why I keep getting lost, which isn't really getting lost, it's exploring." } },
-      again = { { id = "h_again", text = "What else? I want to go see the purple ones by the ruins." } },
+      again = { { id = "h_again", text = "I want to go see the purple ones by the ruins! But you can ask first." } },
       choices = {
         { text = "What do you want to be when you're grown?", next = "sh_grown" },
         { text = "Do you miss your mother when she's away?", next = "ysha_miss" },
@@ -866,7 +866,7 @@ P:NPC {
       },
     },
     safe = {
-      lines = { { id = "s_default", text = "That's what everyone says. There are harpies and gnolls and things, I know, but I'm quick and I'm small and I hide very well." } },
+      lines = { { id = "s_default", text = "Everyone says that. There are harpies and gnolls and things, I know, but I'm quick and I'm small and I hide very well." } },
       choices = {
         { text = "Then stay close to Rockbiter.", next = "BACK", reply = "Fine, but only because you asked nicely.", fx = { align = { order = 1 } } },
         { text = "A little exploring never hurt anyone.", next = "BACK", reply = "Exactly! You're the best grown-up I've met today.", fx = { affinity = 1, align = { order = -1 } } },
@@ -964,10 +964,10 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Tribal leatherworking is the old way, honouring the beast in what is made from it. Our druids and hunters wore such things before your kingdoms had names." } },
-      again = { { id = "h_again", text = "Ask what you would, traveller. My hands are on the hide, but my ears are yours." } },
+      again = { { id = "h_again", text = "My hands are on the hide, traveller, but my ears are yours." } },
       choices = {
         { text = "Honouring the beast is the heart of tribal leathercraft.", next = "BACK", reply = "It is. You understand the old way.", fx = { align = { honor = 1 } } },
-        { text = "Old crafts don't matter now. Only what works.", next = "BACK", reply = "Then you will make nothing that lasts.", fx = { align = { honor = -1 } } },
+        { text = "Old crafts don't matter now. Only what works.", next = "BACK", reply = "Nothing you make will last.", fx = { align = { honor = -1 } } },
         { text = "What happens to a crafter who dishonours the beast?", next = "ycar_dishonour" },
         { text = "How is it different from other leatherworking?", next = "diff" },
         { text = "Why teach here at Thalanaar?", next = "here" },
@@ -1050,7 +1050,7 @@ P:NPC {
       },
     },
     xhunter = {
-      lines = { { id = "xxhunter_d", text = "Then you understand the bond between hunter and beast. Bring your companion to me sometime, and I will show you how the old crafters made armor for their pets." } },
+      lines = { { id = "xxhunter_d", text = "You understand the bond between hunter and beast. Bring your companion to me sometime, and I will show you how the old crafters made armor for their pets." } },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1259,7 +1259,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I keep the outpost in thread and dye, and I tend the moonwell when the others are on patrol. It is quiet work, and I am glad of it." } },
-      again = { { id = "h_again", text = "What else, traveller? Speak softly, if you would; the moonwell is still, and I like to keep it so." } },
+      again = { { id = "h_again", text = "Softly, if you would, traveller; the moonwell is still, and I like to keep it so." } },
       choices = {
         { text = "Tending the moonwell is sacred work.", next = "BACK", reply = "It is. Thank you for honouring it.", fx = { align = { light = 1 } } },
         { text = "A moonwell is only water.", next = "BACK", reply = "It is not. Please, take your thread and go.", fx = { align = { light = -1 } } },
@@ -1341,7 +1341,7 @@ P:NPC {
       },
     },
     xpriest = {
-      lines = { { id = "xxpriest_d", text = "Then you will know the moonwell's songs. Come and sing one with me tonight, and Elune will listen to us both." } },
+      lines = { { id = "xxpriest_d", text = "You will know the moonwell's songs. Come and sing one with me tonight, and Elune will listen to us both." } },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1543,7 +1543,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Grimtotem, an elder of the tauren. I lived long before my clan turned to hatred, and I mourn what they have become." } },
-      again = { { id = "h_again", text = "Speak, young one. The dead have patience, but they also have very good hearing." } },
+      again = { { id = "h_again", text = "The dead have patience, young one, but they also have very good hearing." } },
       choices = {
         { text = "Why is a Grimtotem honored, when the living tribe hates Thunder Bluff?", next = "gt_why" },
         { text = "How long ago did you walk among the living?", next = "ygri_long" },
@@ -1558,7 +1558,7 @@ P:NPC {
     },
     gt_why = {
       lines = {
-        { id = "gtw_default", narr = "The old spirit is quiet for a long moment, and his gaze drifts east, toward Thousand Needles.", text = "Because I died before Magatha was born. In my day, the Grimtotem hunted beside the Bloodhoof and sang the same songs. The ancestors do not belong to one tribe's quarrel. We belong to all the shu'halo, even the ones who forget it." },
+        { id = "gtw_default", narr = "The old spirit is quiet for a long moment, and his gaze drifts east, toward Thousand Needles.", text = "The ancestors do not belong to one tribe's quarrel. In my day the Grimtotem hunted beside the Bloodhoof and sang the same songs, and I died before Magatha was born. We belong to all the shu'halo, even the ones who forget it." },
       },
       choices = {
         { text = "What do you think of Magatha?", next = "gt_wh_magatha" },

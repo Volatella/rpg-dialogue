@@ -108,8 +108,8 @@ P:NPC {
           text = "A troll who walks with the Horde. My people would call you lost, and perhaps I would have, once, but now I am the lost one." },
       },
       again = {
-        { id = "h_again", text = "What else? The Witherbark are watching us, and their witch doctors are watching hardest, with one eye on the spirits." },
-        { id = "h_again2", text = "Ask, if you must. An exile has much time and little else, and neither the Witherbark nor the loa ask me anything now." },
+        { id = "h_again", text = "Quickly. The Witherbark are watching us, and their witch doctors are watching hardest, with one eye on the spirits." },
+        { id = "h_again2", text = "An exile has much time and little else, and neither the Witherbark nor the loa ask me anything now." },
       },
       choices = {
         { text = "Why were you exiled?", next = "exile" },
@@ -165,7 +165,7 @@ P:NPC {
     },
     prophecy_why = {
       lines = {
-        { id = "pw_default", text = "Because gods who demand blood rarely pay what they promise, and Hakkar has demanded a great deal of blood. My ancestors learned that once before, and it cost them their place in the empire and the favour of the older loa." },
+        { id = "pw_default", text = "Gods who demand blood rarely pay what they promise, and Hakkar has demanded a great deal of blood. My ancestors learned that once already. It cost them their place in the empire and the favour of the older loa." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },

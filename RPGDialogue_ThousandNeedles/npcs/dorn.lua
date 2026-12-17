@@ -65,7 +65,7 @@ P:NPC {
     },
     x8_facet2 = {
       lines = {
-        { id = "x8_facet2_1", text = "Then you are either very wise or very young, and the Needles will tell us which. Come back when one of them has failed you, {class}, and we will talk again, more honestly." },
+        { id = "x8_facet2_1", text = "Very wise or very young, and the Needles will tell us which. Come back when one of them has failed you, {class}, and we will talk again, more honestly." },
       },
       choices = {
         { text = "I'll come back when I'm humbler.", next = "BACK" },
@@ -97,8 +97,8 @@ P:NPC {
           text = "Spirit, body and mind, all tested and all found sound. You don't need me anymore, though I'll still be here, watching the Needles." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask carefully, young one, because the questions you choose are a test too." },
-        { id = "h_again2", text = "Go on. The Nook is quiet, and so am I, and the wind in the Needles is in no hurry either." },
+        { id = "h_again", text = "Be careful, young one, for the questions you pick are a test too." },
+        { id = "h_again2", text = "The Nook is quiet, and so am I, and the wind in the Needles is in no hurry either." },
       },
       choices = {
         { text = "I fell and died, Dorn. What does that mean?", next = "dd_falling", when = { deathCause = "falling" } },
@@ -116,7 +116,7 @@ P:NPC {
     },
     w7_nook = {
       lines = {
-        { id = "w7_nook_l1", text = "Because the Needles speak more clearly when no one else is talking. At Freewind they ask me questions all day, and here only the wind asks, and the wind is happy to wait for the answer." },
+        { id = "w7_nook_l1", text = "At Freewind they ask me questions all day. Here only the wind asks, and the wind is happy to wait for the answer; the Needles speak more clearly when no one else is talking." },
       },
       choices = {
         { text = "What do the Needles say to you?", next = "w7_nook2" },
@@ -184,7 +184,7 @@ P:NPC {
       },
     },
     lived = {
-      lines = { { id = "li_default", text = "Because you leapt. Your mind is open, and your spirit is ready for what is to come, and that's all I'll tell you about it." } },
+      lines = { { id = "li_default", text = "Did you think the test was the landing? You leapt, and that was the whole of it. Your mind is open, and your spirit is ready for what is to come, and that's all I'll tell you about it." } },
       choices = { { text = "Then test me further.", next = "BACK", fx = { affinity = 2 } } },
     },
   },

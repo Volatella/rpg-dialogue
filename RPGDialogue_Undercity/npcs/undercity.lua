@@ -107,7 +107,7 @@ P:NPC {
       big = true,
       lines = { { id = "xcl_strat_default", text = "Then the Baron has rejoined his master's servants in the only way left to him, and the city where Arthas began has one less of his creatures in it. I take no joy in ruins, but I take a cold satisfaction in seeing his work undone, one stone at a time." } },
       choices = {
-        { text = "I serve your vengeance, my lady, and I'll serve it again.", next = "BACK", reply = "Then you will have the chance soon enough. Arthas left a great many servants behind him, and I want every one of them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I serve your vengeance, my lady, and I'll serve it again.", next = "BACK", reply = "You will have the chance soon enough. Arthas left a great many servants behind him, and I want every one of them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I did it for my own reasons, not for your vengeance.", next = "BACK", reply = "Your reasons are your own, so long as they end with the Scourge in ashes. I will take the result and leave you the reasons.", fx = { align = { order = -1 } } },
         { text = "Did you ever see Stratholme, before the plague?", next = "xcl_strat2" },
       },
@@ -122,7 +122,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That they hold when the Scourge comes, and hold again when it comes back, because Arthas never tires and neither may we. Loyalty I expect, {class}, but endurance is what I will remember." } },
       choices = {
-        { text = "I will hold, my lady, for as long as it takes.", next = "BACK", reply = "Then you will be remembered, {class}, which is more than most of my soldiers can say.", fx = { align = { order = 1 } } },
+        { text = "I will hold, my lady, for as long as it takes.", next = "BACK", reply = "Hold, and you will be remembered, {class}, which is more than most of my soldiers can say.", fx = { align = { order = 1 } } },
         { text = "I'll hold for the Forsaken, my lady, not for orders.", next = "BACK", reply = "For the Forsaken, then, and I am one of them. We want the same thing, whatever you call it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -160,7 +160,7 @@ P:NPC {
       },
       choices = {
         { text = "The living abandoned you. They deserve nothing in return.", next = "BACK",
-          reply = "Then you understand the Forsaken better than most of the Horde does. Remember it when Thrall speaks of peace with Theramore.",
+          reply = "Good. You understand the Forsaken better than most of the Horde does. Remember it when Thrall speaks of peace with Theramore.",
           fx = { affinity = 1, align = { light = -1 }, opinion = { humans = "hate" } } },
         { text = "Not every human is Arthas, my lady.", next = "BACK",
           reply = "No, most of them are smaller than he was, and more frightened. I'll keep your mercy in mind, and I'll keep the Deathguard on the walls all the same.",
@@ -226,7 +226,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "You have more to say. Say it." },
-        { id = "h_again2", text = "Go on. I'll tell you when I've heard enough." },
+        { id = "h_again2", text = "I'll tell you when I've heard enough." },
       },
     },
     sy_sisters = {
@@ -312,7 +312,7 @@ P:NPC {
     },
     cult = {
       big = true,
-      lines = { { id = "cu_default", text = "Then you knelt to Kel'Thuzad, and you helped spread the plague that made us all. Many of my people would hang you in the Apothecarium for that, and I'm not certain they'd be wrong. Tell me why I shouldn't." } },
+      lines = { { id = "cu_default", text = "So you knelt to Kel'Thuzad, and you helped spread the plague that made us all. Many of my people would hang you in the Apothecarium for that, and I'm not certain they'd be wrong. Tell me why I shouldn't." } },
       choices = {
         { text = "I know how the Scourge thinks. Use that, and use me.", next = "BACK", reply = "A practical answer, and the only one that would have saved you. Serve me well, and the Apothecarium will wait a while longer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I apologize to no one, my lady. Least of all the dead.", next = "BACK", reply = "Bold, and foolish, and very nearly worth admiring. Watch your back in my city, cultist.", fx = { affinity = -2, align = { order = -1 } } },
@@ -412,8 +412,8 @@ P:NPC {
       hub = true,
       lines = { { id = "kg_default", text = "A kingdom of the dead beneath the ruins of a kingdom of the living, and I find the arrangement suits us. Ask what you need to know, though I warn you that I will decide how much of it you need." } },
       again = {
-        { id = "kg_again", text = "What else of my kingdom? Be quick about it." },
-        { id = "kg_again2", text = "Go on. My kingdom runs well past these walls, and I watch all of it." },
+        { id = "kg_again", text = "There is more to my kingdom. Be quick about it." },
+        { id = "kg_again2", text = "My kingdom runs well past these walls, and I watch all of it." },
       },
       choices = {
         { text = "Varimathras seems an odd servant for you.", next = "varimathras" },
@@ -492,7 +492,7 @@ P:NPC {
       },
     },
     hillsbrad = {
-      lines = { { id = "hb_default", text = "Because Hillsbrad sits on Lordaeron's land and sends its militia north to hunt my scouts, and because the Alliance would gladly use it as a door into my kingdom. They are not innocent simply because they are alive, and those farms once belonged to people who are now my subjects." } },
+      lines = { { id = "hb_default", text = "Innocent? They are not innocent simply because they are alive. Hillsbrad sits on Lordaeron's land, sends its militia north to hunt my scouts, and would gladly serve the Alliance as a door into my kingdom. Those farms once belonged to people who are now my subjects." } },
       choices = {
         { text = "They're still people, my lady.", next = "BACK", fx = { affinity = -1, trait = { kind = 1 } } },
         { text = "Then take the land back.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
@@ -513,7 +513,7 @@ P:NPC {
       hub = true,
       lines = { { id = "ps_default", text = "I served Arthas as a banshee, bound to him and wailing at his heel, until the day his hold on us faltered and I found I could think my own thoughts again. Ask about it if you like, though some of my answers will be shorter than others." } },
       again = {
-        { id = "ps_again", text = "What else of those days? Choose carefully." },
+        { id = "ps_again", text = "Those days hold more than you think. Choose carefully." },
         { id = "ps_again2", text = "Ask, then. I may even answer." },
       },
       choices = {
@@ -641,7 +641,7 @@ P:NPC {
       },
       choices = {
         { text = "You're the enemy of my enemy, my lady.", next = "ask_me2", fx = { trait = { practical = 1 } } },
-        { text = "Because the Scourge must be destroyed.", next = "ask_me2", fx = { affinity = 1, trait = { stern = 1 } } },
+        { text = "The Scourge must be destroyed, my lady.", next = "ask_me2", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "I remember everything, my lady, and miss none of it.", next = "ask_me_life", when = { race = "Scourge" }, fx = { trait = { stern = 1 } } },
         { text = "I miss the sun, my lady, and my family.", next = "ask_me_life", when = { race = "Scourge" }, fx = { trait = { kind = 1 } } },
         { text = "I remember my barley outside Brill, and feel nothing.", next = "brill", when = { origin = "forsaken_brill_farmer" } },
@@ -664,7 +664,7 @@ P:NPC {
       choices = { { text = "I'll remember it, my lady.", next = "BACK", fx = { affinity = 1 } } },
     },
     brill = {
-      lines = { { id = "br_default", text = "Then you've learned what most of my people take years to understand, that feeling nothing is not the same as being nothing. The fields around Brill are full of the Scourge's leavings now, and one day they'll be ours again, and I'd like someone who remembers what grew there to see it." } },
+      lines = { { id = "br_default", text = "You've learned what most of my people take years to understand, that feeling nothing is not the same as being nothing. The fields around Brill are full of the Scourge's leavings now, and one day they'll be ours again, and I'd like someone who remembers what grew there to see it." } },
       choices = { { text = "I'd like that too, my lady.", next = "BACK", fx = { affinity = 1 } } },
     },
     dalaran = {
@@ -1033,7 +1033,7 @@ P:NPC {
     paladin = {
       lines = { { id = "pa_default", text = "Trouble me? It offends me, which is not the same thing. The Light is so very loud, and it insists on itself everywhere. Do keep it sheathed in my presence, and we'll get along as well as anyone does with me." } },
       choices = {
-        { text = "The Light goes where I go, dreadlord.", next = "BACK", reply = "Then you go noisily, paladin, and I'll hear you coming from three halls away. How convenient.", fx = { affinity = -2, align = { light = 1 } } },
+        { text = "The Light goes where I go, dreadlord.", next = "BACK", reply = "Noisily, then, paladin, and I'll hear you coming from three halls away. How convenient.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "As you wish. I'll keep it sheathed.", next = "BACK", reply = "A gracious answer. We shall get along splendidly, you and I.", fx = { affinity = 1, align = { light = -1 } } },
       },
     },
@@ -1535,7 +1535,7 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "More than you'd guess, though fewer than I'd like. A warrior with a few of my tonics fights longer and heals faster, and if the plague we're brewing works, the Scourge won't be fighting at all." } },
+      lines = { { id = "xhwar_default", text = "A good many, though fewer than I'd like. A warrior with a few of my tonics fights longer and heals faster, and if the plague we're brewing works, the Scourge won't be fighting at all." } },
       choices = {
         { text = "A plague is a coward's weapon. I'll keep my axe.", next = "BACK", reply = "Cowardly or clever, it's all the same to the Scourge. Keep your axe, warrior, and I'll keep my vials.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your plague will end the Scourge. I'll fight beside it.", next = "BACK", reply = "Splendid! The plague and the axe, side by side, how very poetic.", fx = { align = { light = -1 } } },
@@ -1723,7 +1723,7 @@ P:NPC {
       },
     },
     op_kirin_tor_r1 = {
-      lines = { { id = "opkt_r1", text = "That's what I tell myself at night, and it helps less than you'd hope. Still, it's good to hear it from someone who wasn't there." } },
+      lines = { { id = "opkt_r1", text = "Kind of you. It helps less than you'd hope, at night, but it's good to hear from someone who wasn't there." } },
       choices = { { text = "Let me take this another way, Bethor.", next = "BACK" } },
     },
     op_kirin_tor_r2 = {
@@ -1751,7 +1751,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "My oath didn't keep faith with me, and Thule certainly didn't, so I have reason to be cold about it. But if the Light still answers you after everything Lordaeron's dead have suffered, then perhaps loyalty is something we choose, rather than something we're owed." } },
       choices = {
-        { text = "Loyalty is a choice. I chose the Light again.", next = "BACK", reply = "Then you chose more bravely than I did. I'll think about that tonight.", fx = { align = { light = 1 } } },
+        { text = "Loyalty is a choice. I chose the Light again.", next = "BACK", reply = "More bravely than I did, then. I'll think about that tonight.", fx = { align = { light = 1 } } },
         { text = "Nothing keeps faith. I hold the Light because it's useful.", next = "BACK", reply = "Useful is honest, at least. Thule called it useful too, at the start.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1843,7 +1843,7 @@ P:NPC {
         { text = "Farewell.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else? The Quarter is quiet, so ask what you like." },
+        { id = "h_again", text = "The Quarter is quiet, so ask what you like." },
       },
     },
     mage = {
@@ -2101,7 +2101,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The chairs aren't going to fill themselves." },
-        { id = "h_again2", text = "Ask away. Nobody down here is in a rush to be anywhere." },
+        { id = "h_again2", text = "Nobody down here is in a rush to be anywhere." },
       },
       choices = {
         { text = "Is the inn a sanctuary, Norman?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -2124,7 +2124,7 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "Because even warriors stop eventually, friend, and then they want somewhere that's theirs. I've had Deathguard sit in that corner for a week without a word, and they left looking a little more like themselves." } },
+      lines = { { id = "xhwar_default", text = "I've had Deathguard sit in that corner for a week without a word, friend, and leave looking a little more like themselves. Even warriors stop eventually, and then they want somewhere that's theirs." } },
       choices = {
         { text = "Rest is part of the discipline. I'll take a chair.", next = "BACK", reply = "There's a warrior with sense. Pick a chair, and it's yours for as long as you like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll rest when the Scourge is ash, not before.", next = "BACK", reply = "Then I'll keep a chair for you, friend, and it'll be waiting when you're done.", fx = { align = { order = -1 } } },

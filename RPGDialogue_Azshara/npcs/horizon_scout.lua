@@ -59,7 +59,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'll keep my eyes on the water while you ask." },
-        { id = "h_again2", text = "Go on. I talk better when I'm not just watching." },
+        { id = "h_again2", text = "I talk better when I'm not just watching." },
       },
       choices = {
         { text = "You've lost sailors to the sea before?", next = "dd_drown", when = { deathCause = "drowning" } },
@@ -106,7 +106,7 @@ P:NPC {
 
     swim = {
       big = true,
-      lines = { { id = "sw_default", text = "Because the naga patrol the water around the wreck, and the last sailor who tried came back in pieces. The captain says we wait for help, and I follow orders, but some nights I think we should all go down together and drag them out, naga or no naga." } },
+      lines = { { id = "sw_default", text = "The naga patrol the water around the wreck, and the last sailor who tried came back in pieces. The captain says we wait for help, and I follow orders. But some nights I think we should all go down together and drag them out, naga or no naga." } },
       choices = {
         { text = "Follow your captain. A rash rescue loses everyone.", next = "swim_end", fx = { align = { order = 1 } } },
         { text = "Orders be damned. Your crew is drowning.", next = "swim_end", fx = { align = { order = -1 } } },
@@ -123,7 +123,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     ward = {
-      lines = { { id = "wa_default", text = "That's what I hoped you'd tell me. Roland said he could hold it 'as long as the gears in his head keep turning', which isn't the sort of answer a sailor finds comforting." } },
+      lines = { { id = "wa_default", text = "I hoped you'd say so. Roland said he could hold it 'as long as the gears in his head keep turning', which isn't the sort of answer a sailor finds comforting." } },
       choices = {
         { text = "A strong mage could hold it for weeks.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Not much longer, I fear.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -233,8 +233,8 @@ P:NPC {
           text = "Shandril sent you? Oh, that's lovely, tell her we're still here, still breathing and still bored. The crew have played every card game sailors know, and two I invented, and they've started cheating at those too." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk, please, talking helps me keep the runes straight." },
-        { id = "h_again2", text = "Go on, go on, I'm listening, and holding, and listening." },
+        { id = "h_again", text = "Talk, please. Talking helps me keep the runes straight." },
+        { id = "h_again2", text = "I'm listening, and holding, and listening." },
       },
       choices = {
         { text = "How long can you hold the ward?", next = "ward" },
@@ -263,7 +263,7 @@ P:NPC {
 
     out = {
       big = true,
-      lines = { { id = "ou_default", text = "Because the naga circle the wreck, and the moment the ward leaves the ship, it'll be a great glowing sign that says 'snacks'. I could get myself out, perhaps, but not the crew, and I'm not leaving them. Some of them think I should go and fetch help, and they may be right." } },
+      lines = { { id = "ou_default", text = "Picture a great glowing sign that says 'snacks', with the naga circling underneath it; that's my ward the moment it leaves the ship. I could get myself out, perhaps, but not the crew, and I'm not leaving them. Some of them think I should go and fetch help, and they may be right." } },
       choices = {
         { text = "Stay with them. A crew doesn't abandon its own.", next = "out_end", fx = { align = { honor = 1 } } },
         { text = "Go. One saved is better than all lost.", next = "out_end", fx = { align = { honor = -1 } } },
@@ -306,7 +306,7 @@ P:NPC {
     },
     w_out2 = {
       lines = {
-        { id = "w_out2_default", text = "What else is there to do, down here? Holding a ward is mostly boredom with moments of sheer terror, and the boredom wants filling. I've got three chapters and a very rude footnote about the naga. Tinker Town will love it, if I live to deliver it." },
+        { id = "w_out2_default", text = "There's little else to do down here. Holding a ward is mostly boredom with moments of sheer terror, and the boredom wants filling. I've got three chapters and a very rude footnote about the naga. Tinker Town will love it, if I live to deliver it." },
         { id = "w_out2_w1", when = { race = "Gnome" }, text = "You're a gnome! You'll read it, then? Promise you'll read it. Nobody else in Tinker Town ever reads past the first diagram." },
       },
       choices = {

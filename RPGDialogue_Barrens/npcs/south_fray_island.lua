@@ -59,8 +59,8 @@ P:NPC {
           text = "A spellcaster on Fray Island. We don't get many of your kind, because the challengers here don't wait for you to finish chanting, but you're welcome to watch from the rail." },
       },
       again = {
-        { id = "h_again", text = "What else? The tide waits for nobody, and neither do I." },
-        { id = "h_again2", text = "Ask, then. Twiggy's warming up the crowd, so we've a little time." },
+        { id = "h_again", text = "The tide waits for nobody, and neither do I." },
+        { id = "h_again2", text = "Twiggy's warming up the crowd, so we've a little time." },
       },
       choices = {
         { text = "Why fight out here on an island?", next = "island" },
@@ -103,7 +103,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" }, { text = "I'll go.", next = "END" } },
     },
     island = {
-      lines = { { id = "is_default", text = "Because nobody bothers us out here, and nobody can run. An island tells you the truth about a fighter, because the only way off is through the challengers or into the sea." } },
+      lines = { { id = "is_default", text = "An island tells ye the truth about a fighter. Nobody bothers us out here, and nobody can run. The only way off is through the challengers or into the sea." } },
       choices = {
         { text = "Someone must have tried swimming for it.", next = "island2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -145,7 +145,7 @@ P:NPC {
       },
       choices = {
         { text = "Rage chosen and controlled is a weapon like any other.", next = "BACK", reply = "That's it exactly. Now go and prove you can put it down again.", fx = { align = { order = 1 } } },
-        { text = "If the rage wins the fight, I see no reason to put it down.", next = "BACK", reply = "Because one day the fight will end and the rage won't, and then you're the thing someone else has to stop.", fx = { align = { order = -1 } } },
+        { text = "If the rage wins the fight, I see no reason to put it down.", next = "BACK", reply = "Aye, it was. One day the fight ends and the rage doesn't, and then you're the thing someone else has to stop.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
       },
     },
     w_windwatcher2 = {
-      lines = { { id = "ww2_default", text = "Because a berserker needs a weapon that can keep up with his rage, and nothing Ratchet sells will do it. And because the walk from here to Alterac will teach you as much about yourself as my grate did, if you pay attention on the way." } },
+      lines = { { id = "ww2_default", text = "A berserker needs a weapon that can keep up with his rage, and nothing Ratchet sells will. Besides, the walk from here to Alterac will teach you as much about yourself as my grate did, if you pay attention on the way." } },
       choices = { { text = "Then I'll make the walk. Something else.", next = "BACK" } },
     },
     twiggy = {
@@ -239,7 +239,7 @@ P:NPC {
           text = "Alliance today, is it? Wonderful, pal, because the Horde fighters went on Tuesday, and nothing fills a crowd like a grudge from the week before." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talk fast, because I've got a crowd to lie to." },
+        { id = "h_again", text = "Talk fast, pal, because I've got a crowd to lie to." },
         { id = "h_again2", text = "More questions? Every one of 'em's free, which is a terrible business model, so make 'em count." },
       },
       choices = {
@@ -264,7 +264,7 @@ P:NPC {
     w5_upset2 = {
       lines = { { id = "w5_upset2_l", text = "Every copper, and it about killed me. Half the island was waitin' to see if Twiggy would welsh, and Klannoc was standin' right there with his arms folded. The book's only worth something if people believe it pays." } },
       choices = {
-        { text = "Always pay out. The book's word is all you've got.", next = "BACK", reply = "That's what I told myself while I was cryin' into the cash box. Still true.", fx = { align = { honor = 1 } } },
+        { text = "Always pay out. The book's word is all you've got.", next = "BACK", reply = "I told myself the same while I was cryin' into the cash box. Still true.", fx = { align = { honor = 1 } } },
         { text = "The house always wins, one way or another.", next = "BACK", reply = "Usually, sure. That day the house lost its shirt, and I'm still wearin' a cheaper one.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -340,7 +340,7 @@ P:NPC {
     crowd2 = {
       lines = { { id = "cw2_default", text = "Same ringside, opposite sides of it, and nobody starts anything, 'cause the only thing they hate more than each other is missin' the main event. Neutral ground, pal. Fray Island's the most peaceful place in the Barrens, apart from the fightin'." } },
       choices = {
-        { text = "I'm a rogue. I'd watch the crowd more than the fights.", next = "BACK", reply = "Then you're my kinda customer, and also don't. The bruisers watch the folks who watch the crowd.", when = { class = "ROGUE" } },
+        { text = "I'm a rogue. I'd watch the crowd more than the fights.", next = "BACK", reply = "My kinda customer, pal, and also don't. The bruisers watch the folks who watch the crowd.", when = { class = "ROGUE" } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
     },

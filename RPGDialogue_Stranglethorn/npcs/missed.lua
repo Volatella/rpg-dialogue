@@ -87,8 +87,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "Jang, Fishmaster's apprentice. The boss does the shoutin' and hands out the glory, and I buy up every tastyfish that didn't win, which is where the actual margin is." } },
       again = {
-        { id = "h_again", text = "What else? I've got a tally runnin', so make it worth the lost count." },
-        { id = "h_again2", text = "Go on, then. I can tally the master's catch and hear you out at the same time, and I'll not lose count." },
+        { id = "h_again", text = "I've got a tally runnin', so make it worth the lost count." },
+        { id = "h_again2", text = "I can tally the master's catch and hear you out at the same time, and I'll not lose count." },
       },
       choices = {
         { text = "Why buy the losers' fish?", next = "buy" },
@@ -104,7 +104,7 @@ P:NPC {
       },
     },
     buy = {
-      lines = { { id = "b_default", text = "Because one guy wins and three hundred don't, sweetheart, and every one of those three hundred is standin' on my dock with a sack of fish and a sour face. I take 'em five at a time for fair coin, they leave happy, and they come back next Sunday." } },
+      lines = { { id = "b_default", text = "Three hundred sour faces, sweetheart, that's what a contest leaves on my dock, since one guy wins and the rest don't. Every one of 'em's holding a sack of fish. I take 'em five at a time for fair coin, they leave happy, and they come back next Sunday. Everybody wins but the fish." } },
       choices = {
         { text = "And what happens to all that fish?", next = "fish" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -222,8 +222,8 @@ P:NPC {
         { id = "h_wild", when = { class = { "DRUID", "SHAMAN" } }, text = "I be Maywiki of Zuldazar. De king's speakers deal wit' warriors and priests, and I deal wit' your kind, because you can hear what is wrong in Zul'Gurub witout being told." },
       },
       again = {
-        { id = "h_again", text = "Ask what else you will. De spirits be patient, and so is Maywiki." },
-        { id = "h_again2", text = "Speak, and I will listen wit' both ears." },
+        { id = "h_again", text = "De spirits be patient, and so is Maywiki." },
+        { id = "h_again2", text = "I listen wit' both ears, so tell me more." },
       },
       choices = {
         { text = "What do the spirits say of Zul'Gurub?", next = "spirits" },

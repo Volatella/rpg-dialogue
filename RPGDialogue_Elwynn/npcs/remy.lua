@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Wolf pelts, wolf pelts, and owl feathers, though I couldn't tell you whose owls, whose owls. Don't look at me like that, because I only know the fellow, and I've never once climbed a tree." } },
       choices = {
         { text = "Tell your fellow to stop, Remy. Owls aren't his to sell.", next = "BACK", reply = "Stop, stop? I'll tell him, I'll tell him, though he doesn't listen to Remy. Nobody listens to Remy.", fx = { align = { honor = 1 } } },
-        { text = "A feather's a feather. If it sells, let him sell it.", next = "BACK", reply = "That's what I tell him, exactly, exactly! A feather's a feather, and coin's coin.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "A feather's a feather. If it sells, let him sell it.", next = "BACK", reply = "I tell him so, exactly, exactly! A feather's a feather, and coin's coin.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Old ones, old ones, from before the Second War, with pages that whisper when you turn them, or so my fellow tells me. I don't read them myself, I only know a fellow who knows a fellow who does." } },
       choices = {
-        { text = "Books that whisper are best left on the shelf, Remy.", next = "BACK", reply = "That's what my fellow says too, after he turns the page, page. I'll leave them on the shelf.", fx = { align = { light = 1 } } },
+        { text = "Books that whisper are best left on the shelf, Remy.", next = "BACK", reply = "My fellow says the same, after he turns the page, page. I'll leave them on the shelf.", fx = { align = { light = 1 } } },
         { text = "Tell your fellow I'm interested. Whispering books sound useful.", next = "BACK", reply = "I'll tell him, I'll tell him, and he'll be very pleased, pleased! Not a word to the tower, mind.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -184,7 +184,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, a shaman! I've got just the thing for you, friend, just the thing, if you'll step this way." },
       },
       again = {
-        { id = "h_again", text = "What else, what else? Time's money, friend, and money's money too." },
+        { id = "h_again", text = "More, more? Time's money, friend, and money's money too." },
         { id = "h_again2", text = "More, is it, more? I like a customer who talks." },
       },
       choices = {

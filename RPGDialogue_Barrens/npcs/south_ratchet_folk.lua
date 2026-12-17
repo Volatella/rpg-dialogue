@@ -53,7 +53,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've a lesson at dusk, but the student is late, as usual." },
-        { id = "h_again2", text = "Go on. The thing downstairs is quiet for now, and I'd like to enjoy it." },
+        { id = "h_again2", text = "The thing downstairs is quiet for now, and I'd like to enjoy it." },
       },
       choices = {
         { text = "Why teach from Ratchet, of all places?", next = "why_ratchet" },
@@ -103,12 +103,12 @@ P:NPC {
     why_teach = {
       big = true,
       lines = {
-        { id = "wt_default", text = "Because the Burning Legion's servants are still loose in this world, whatever the paladins would like to believe, and someone ought to understand them better than they understand themselves. That's my justification, and I've had a long time to polish it." },
-        { id = "wt_paladin", when = { class = "PALADIN" }, text = "Because the Legion's servants are still loose in this world, and your order would rather burn them than understand them. Somebody has to do the understanding, and it was never going to be the Silver Hand." },
+        { id = "wt_default", text = "The Legion's servants are still loose in this world, whatever the paladins would like to believe, and someone ought to understand them better than they understand themselves. That's my justification. I've had a long time to polish it." },
+        { id = "wt_paladin", when = { class = "PALADIN" }, text = "The Legion's servants are still loose in this world, and your order would rather burn them than understand them. Somebody has to do the understanding. It was never going to be the Silver Hand." },
       },
       choices = {
         { text = "Some knowledge should stay unlearned, Strahad.", next = "BACK", reply = "Some should, and I've buried a few things myself that I wish I hadn't learned. But ignorance has never once stopped a demon at the door, and I'd rather know its name.", fx = { align = { light = 1 } } },
-        { text = "Know your enemy's tools. That's reason enough.", next = "BACK", reply = "Then you've already understood more than half my students ever do. Learn their tools, and you'll see the next cult coming long before the paladins notice.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Know your enemy's tools. That's reason enough.", next = "BACK", reply = "Half my students never understand that much. Learn their tools, and you'll see the next cult coming long before the paladins notice.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "A polished excuse is still an excuse.", next = "BACK", fx = { trait = { skeptical = 1 } } },
       },
     },
@@ -140,7 +140,7 @@ P:NPC {
       },
     },
     lock = {
-      lines = { { id = "lo_default", text = "Then you've bound an imp, a voidwalker and very likely a succubus, and you're starting to think you're good at this. Tell me which of them gave you the most trouble." } },
+      lines = { { id = "lo_default", text = "So you've bound an imp, a voidwalker and very likely a succubus, and you're starting to think you're good at this. Tell me which of them gave you the most trouble." } },
       choices = {
         { text = "The imp. It never stops talking.", next = "lock2", fx = { trait = { witty = 1 } } },
         { text = "The voidwalker. It watches me sleep.", next = "lock2", fx = { trait = { cautious = 1 } } },
@@ -172,7 +172,7 @@ P:NPC {
     },
     felhunter3 = {
       big = true,
-      lines = { { id = "fh3_default", text = "Because the Legion's warlocks and the Burning Blade's cultists will come at you with magic, and a felhunter will eat it off them like a dog at a dropped supper. It's the Legion's own weapon turned round, so tell me, does that sit easily with you or not?" } },
+      lines = { { id = "fh3_default", text = "The Legion's warlocks and the Burning Blade's cultists will come at you with magic, and a felhunter eats it off them like a dog at a dropped supper. The Legion's own weapon, turned round. Tell me, does that sit easily with you or not?" } },
       choices = {
         { text = "Easily. Their hound, my leash. That's justice.", next = "BACK", reply = "It's a kind of justice, and the kind I sleep well on. Just remember it was their hound first, and it hasn't forgotten.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Not easily. Every weapon of theirs I use worries me.", next = "BACK", reply = "Good, keep worrying, because the warlocks who stop worrying are the ones who end up in the stories I tell new students. Worry and use it anyway, the same as I do.", fx = { align = { light = 1 } } },
@@ -286,7 +286,7 @@ P:NPC {
           text = "Come in, come in, pal, and if there's a Theramore sailor by the far door, just ignore him, because he's paid up through Tuesday and I'd hate to lose him." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talk's free and the stew's two silver, so pick wisely." },
+        { id = "h_again", text = "Talk's free and the stew's two silver, pal, so pick wisely." },
       },
       choices = {
         { text = "Ratchet's a good port for everyone.", next = "BACK", reply = "It is, friend! Neutral and proud.", fx = { align = { order = 1 } } },
@@ -367,7 +367,7 @@ P:NPC {
       },
     },
     horde = {
-      lines = { { id = "ho_default", text = "Because their silver's as round as yours, pal, and because Theramore's just across the water and the Horde and Jaina's people aren't at each other's throats right now. If that changes, I'll move the sailors to the cellar, but until then everybody drinks." } },
+      lines = { { id = "ho_default", text = "Their silver's as round as yours, pal. Theramore's just across the water, and the Horde and Jaina's people aren't at each other's throats right now. If that changes, the sailors move to the cellar. Till then, everybody drinks." } },
       choices = {
         { text = "Fair enough. Peace is good for business.", next = "BACK", fx = { affinity = 1 } },
         { text = "I had something else on my mind, Wiley.", next = "BACK" },
@@ -556,7 +556,7 @@ P:NPC {
           text = "Now here's somebody who wears their armor out properly, pal, and I love a customer who comes back every week for repairs." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Make it quick, because the tide's bringing in a shipment." },
+        { id = "h_again", text = "Make it quick, pal, because the tide's bringing in a shipment." },
       },
       choices = {
         { text = "Good armor keeps a traveler alive.", next = "BACK", reply = "It does, pal. You get it.", fx = { align = { order = 1 } } },
@@ -622,7 +622,7 @@ P:NPC {
       },
     },
     spear_scar = {
-      lines = { { id = "sc_default", text = "Because a customer came back from Razorfen with one still stuck in his shoulder, and he asked for a refund, pal, and I pulled it out with pliers instead. He paid me for the surgery, and I gave him a discount on the pauldron, so we both went home happy." } },
+      lines = { { id = "sc_default", text = "Customer came back from Razorfen with one still stuck in his shoulder, pal, and asked for a refund. I pulled it out with pliers instead. He paid me for the surgery, I knocked a bit off the pauldron, and we both went home happy." } },
       choices = { { text = "Let me ask you about something else, Grazlix.", next = "BACK" } },
     },
     booty = {
@@ -716,7 +716,7 @@ P:NPC {
       lines = { { id = "w5_pirate2_l", text = "It makes me a goblin who lives in Ratchet and likes Ratchet the way it is. A customer's business is his business, right up until he starts robbin' my neighbours. Then it's everybody's business, and mine first." } },
       choices = {
         { text = "Good. A town only stands if folk look out for it.", next = "BACK", reply = "That's how I see it. Gazlowe gave me a free lunch for that one, too.", fx = { align = { order = 1 } } },
-        { text = "A merchant should never rat on a customer.", next = "BACK", reply = "Then you go buy rope somewhere else, pal. Oh, wait, there isn't anywhere else.", fx = { align = { order = -1 } } },
+        { text = "A merchant should never rat on a customer.", next = "BACK", reply = "Go buy rope somewhere else, pal. Oh, wait, there isn't anywhere else.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -967,7 +967,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Liv Rizzlefix, engineering supplies, and before you touch anything, sweetheart, the red crates explode and the blue crates explode less. Blasting powder, bolts, copper tubes, the works, all priced to move before something moves on its own." },
       },
       again = {
-        { id = "h_again", text = "What else, sweetheart? Mind your elbows on the way round." },
+        { id = "h_again", text = "Mind your elbows on the way round, sweetheart, and tell me what you need." },
       },
       choices = {
         { text = "Careful handling keeps everyone safe.", next = "BACK", reply = "It does, sweetheart. You get it.", fx = { align = { order = 1 } } },

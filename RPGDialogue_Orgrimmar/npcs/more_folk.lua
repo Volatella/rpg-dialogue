@@ -49,10 +49,10 @@ P:NPC {
     },
     x4_totem2 = {
       lines = {
-        { id = "x4_totem2_1", text = "Because a shaman who has only knelt by the fire at home knows nothing of what the elements are like beyond it. The young ones grumble about the long roads, and then they come back and tell me the rain sounds different in the Barrens." },
+        { id = "x4_totem2_1", text = "The rain sounds different in the Barrens. That is what they tell me when they come back, after grumbling about the long roads. A shaman who has only knelt by the fire at home knows nothing of what the elements are like beyond it." },
       },
       choices = {
-        { text = "I'm a shaman. I felt that difference on my own road.", when = { class = "SHAMAN" }, next = "BACK", reply = "Then you understand more than most of my students. Keep listening for it.", fx = { affinity = 1 } },
+        { text = "I'm a shaman. I felt that difference on my own road.", when = { class = "SHAMAN" }, next = "BACK", reply = "Ah, a shaman. You understand more than most of my students, so keep listening for it.", fx = { affinity = 1 } },
         { text = "The road is a teacher too.", next = "BACK", reply = "The oldest one, and the least patient. It does not repeat its lessons." },
         { text = "I'd rather learn it all at once.", next = "BACK", reply = "So did I, once. The Earth Mother only laughed." },
       },
@@ -101,8 +101,8 @@ P:NPC {
           text = "A shaman stands before me, and the spirits lean closer to listen. Come, tell me what you have learned since last we spoke." },
       },
       again = {
-        { id = "h_again", text = "Ask on, young one. An old bull grazes slowly, but he does not tire of good company." },
-        { id = "h_again2", text = "Speak, and I will listen as long as you need." },
+        { id = "h_again", text = "An old bull grazes slowly, young one, but he does not tire of good company." },
+        { id = "h_again2", text = "Stay as long as you need. I will listen." },
       },
       choices = {
         { text = "Train me, Sagorne.", next = "BUSINESS", when = { class = "SHAMAN" } },
@@ -117,7 +117,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because Thrall's people forgot the spirits for a long while, and mine never did. When the orcs came to Kalimdor, Cairne saw that the tauren had something to give them besides land, and he sent a few of us to give it." } },
+      lines = { { id = "wh_default", text = "Cairne saw that we had something to give besides land. Thrall's people forgot the spirits for a long while, and mine never did, so when the orcs came to Kalimdor, he sent a few of us to give it." } },
       choices = {
         { text = "The orcs had their own shaman once.", next = "why2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -232,8 +232,8 @@ P:NPC {
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "A shaman, ready for de next lesson or I miss my guess. De spirits don't wait forever, so let's not waste de day." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask before one of dese orc students sets his own totem on fire again." },
-        { id = "h_again2", text = "Ask, ask, I got time till de next student trips over his totems." },
+        { id = "h_again", text = "Hurry, mon, before one of dese orc students sets his own totem on fire again." },
+        { id = "h_again2", text = "Dere be time till de next student trips over his totems, so let's hear it." },
         { id = "h_again3", text = "You still be here, and I still be smilin'. Dat be a good sign for both of us, mon." },
       },
       choices = {
@@ -377,8 +377,8 @@ P:NPC {
         { id = "h_cook", when = { profession = "Cooking" }, text = "A cook come back for de next lesson. Good, because I got recipes waitin' and nobody else in dis city listens." },
       },
       again = {
-        { id = "h_again", text = "What else? De meat won't chop itself." },
-        { id = "h_again2", text = "Go on, mon, I can talk an' chop together." },
+        { id = "h_again", text = "De meat won't chop itself, mon, so speak while de cleaver be fallin'." },
+        { id = "h_again2", text = "Zamja can talk an' chop together, mon. Been doin' both since I was small." },
         { id = "h_again3", text = "Talk, talk, but stand upwind of de pepper pot or you be cryin' on my floor." },
       },
       choices = {
@@ -524,8 +524,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Thuwd. I teach skinning, which means I teach you not to waste what the hunt gives you. A hide cut badly is a beast killed for nothing, and I won't have that in my city." },
       },
       again = {
-        { id = "h_again", text = "What else? The boar's getting stiff." },
-        { id = "h_again2", text = "Ask. The knife can wait a breath." },
+        { id = "h_again", text = "The boar's getting stiff while we stand here. Out with your next one." },
+        { id = "h_again2", text = "The knife can wait a breath. What is it?" },
         { id = "h_again3", text = "Talk if you must. I can listen and cut, and I'd sooner cut." },
       },
       choices = {
@@ -546,7 +546,7 @@ P:NPC {
       lines = { { id = "wa_default", text = "Ask a tauren, they'll tell you the same. The beast gives you its life, so you take the meat, the hide and the bone, and you leave nothing for the vultures but the smell." } },
       choices = {
         { text = "That's right. A clean kill deserves a clean hide.", next = "BACK", reply = "Good, you listen. Kneel here, then, and I'll show you where to start the cut.", fx = { align = { honor = 1 } } },
-        { text = "The vultures need to eat too. I only take what sells.", next = "BACK", reply = "Then you'll be poor and the vultures will be fat. Your choice, but don't learn it at my boar.", fx = { align = { honor = -1 } } },
+        { text = "The vultures need to eat too. I only take what sells.", next = "BACK", reply = "Poor hunter, fat vultures. Your choice, but don't learn it at my boar.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -666,7 +666,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, or just browsing?" },
-        { id = "h_again2", text = "Go on, I've time between customers." },
+        { id = "h_again2", text = "Nobody's at the counter just now, so I've time for you between customers." },
         { id = "h_again3", text = "Still here. Good, it gives me longer to look at that stitching of yours." },
       },
       choices = {
@@ -695,7 +695,7 @@ P:NPC {
     },
     axe = {
       big = true,
-      lines = { { id = "ax_default", text = "Because not everyone stands in the front line, and the ones who don't still need to come home. A mage in plate can't cast, and a hunter in plate can't creep, so they buy from me and keep their distance from the axe instead." } },
+      lines = { { id = "ax_default", text = "A mage in plate can't cast, and a hunter in plate can't creep. Not everyone stands in the front line, and the ones who don't still need to come home, so they buy from me and keep their distance from the axe instead." } },
       choices = {
         { text = "Fair enough. Every fighter has a place.", next = "BACK", reply = "That's it. The Horde needs its archers as much as its grunts, and the archers need my leather.", fx = { align = { order = 1 } } },
         { text = "A real warrior faces the axe. The rest hide.", next = "BACK", reply = "Then go and face it, and come back for bandages from someone else. I'll be here selling to the ones who lived.", fx = { align = { order = -1 } } },
@@ -704,7 +704,7 @@ P:NPC {
       },
     },
     axe2 = {
-      lines = { { id = "ax2_default", text = "More than the plate, some seasons. Plate gets a grunt killed slowly and leather gets a scout home quickly, and a scout who comes home tells the Warchief where the enemy is. I'd say that jerkin did more for the Horde than the breastplate did." } },
+      lines = { { id = "ax2_default", text = "Often it's worth the plate, some seasons. Plate gets a grunt killed slowly and leather gets a scout home quickly, and a scout who comes home tells the Warchief where the enemy is. I'd say that jerkin did more for the Horde than the breastplate did." } },
       choices = {
         { text = "The Horde needs its quiet ones as much as its loud.", next = "BACK", reply = "It does, and the quiet ones pay on time. Remember me when you need a jerkin.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A warrior should face the axe, not dodge it.", next = "BACK", reply = "Then go to the armorers in the Valley of Honor, and good luck to you. I'll be here when the dents start to pinch.", fx = { align = { honor = 1 } } },
@@ -731,7 +731,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     rogue = {
-      lines = { { id = "rg_default", text = "Then you want the oiled kodo calfskin on the back shelf, with the buckles wrapped. Shenthul's people from the Cleft buy it by the bundle and never give a name, and I've learned not to offer them a receipt." } },
+      lines = { { id = "rg_default", text = "The oiled kodo calfskin on the back shelf is what you want, with the buckles wrapped. Shenthul's people from the Cleft buy it by the bundle and never give a name, and I've learned not to offer them a receipt." } },
       choices = { { text = "No receipt, then. Something else.", next = "BACK" } },
     },
     lw = {
@@ -798,7 +798,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "And what else catches your eye, friend? Don't answer quickly; the best robes are the ones you come back for." },
         { id = "h_again2", text = "Take your time, though not too much, because the good robes go quickly." },
-        { id = "h_again3", text = "Ask anything, friend. Questions are free, and they're the only thing in here that is." },
+        { id = "h_again3", text = "Questions are free, friend, and they're the only thing in here that is." },
       },
       choices = {
         { text = "Let me see your wares.", next = "BUSINESS" },
@@ -861,7 +861,7 @@ P:NPC {
       choices = { { text = "I'll remember the second peg. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     buyers = {
-      lines = { { id = "bu_default", text = "More than you'd guess. The mages and priests from the Valley of Spirits, every warlock in the Cleft, and half the shaman in Grommash Hold. Then the grunts' mates want a tabard mended, and the tauren want everything let out at the shoulders, and it adds up to a living." } },
+      lines = { { id = "bu_default", text = "Plenty, and you'd be surprised who. The mages and priests from the Valley of Spirits, every warlock in the Cleft, and half the shaman in Grommash Hold. Then the grunts' mates want a tabard mended, and the tauren want everything let out at the shoulders, and it adds up to a living." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     tailor = {
@@ -930,8 +930,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Kor'jus, and I grow mushrooms here in the Cleft, where the sun never comes to dry them out. Most people walk past my door to see the warlocks, but sooner or later everyone gets hungry." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Ask while I turn the beds, and mind the spores on your sleeve." },
-        { id = "h_again2", text = "Ask away, the mushrooms aren't going anywhere." },
+        { id = "h_again", text = "Mind the spores on your sleeve, friend, and talk while I turn the beds." },
+        { id = "h_again2", text = "Mushrooms don't run off, and neither will I. What more?" },
         { id = "h_again3", text = "Take your time. Nothing down here grows quickly, and I've learned not to either." },
       },
       choices = {
@@ -981,7 +981,7 @@ P:NPC {
     },
     cleft3 = {
       big = true,
-      lines = { { id = "cl3_default", text = "Because his visitors come at odd hours, and they don't buy mushrooms. I notice who walks past my door, and I've noticed that some who walk in toward Neeru wear the Burning Blade's look about them. I've said as much to a grunt, once, and was told it's known." } },
+      lines = { { id = "cl3_default", text = "His visitors come at odd hours, and they don't buy mushrooms. I notice who walks past my door, and some who walk in toward Neeru wear the Burning Blade's look about them. I said as much to a grunt, once, and was told it's known." } },
       choices = {
         { text = "You did right to report it. Keep watching.", next = "BACK", reply = "I will. A shopkeeper sees a great deal if he keeps his mouth shut and his door open.", fx = { affinity = 1, align = { order = 1 }, learn = { "neeru" } } },
         { text = "Safer to see nothing in a street like this.", next = "BACK", reply = "Safer, yes. But it's my city too, and I'd not have it rot from the cellar up.", fx = { align = { order = -1 }, learn = { "neeru" } } },
@@ -1070,7 +1070,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask it plainly; I like questions the way I like staves, straight." },
-        { id = "h_again2", text = "Ask, if you need to." },
+        { id = "h_again2", text = "If you need something more, I'm here." },
         { id = "h_again3", text = "You've more to ask. Go on; wood keeps." },
       },
       choices = {
@@ -1151,7 +1151,7 @@ P:NPC {
       },
     },
     plain = {
-      lines = { { id = "pl_default", text = "More than you'd think. It's reach, it's a third leg on a bad road, and it breaks a wrist as well as any mace if you know where to put it. Half the caravan drivers out of the Barrens carry one of mine and have never cast a spell in their lives." } },
+      lines = { { id = "pl_default", text = "It does a good deal, if you'd believe me. It's reach, it's a third leg on a bad road, and it breaks a wrist as well as any mace if you know where to put it. Half the caravan drivers out of the Barrens carry one of mine and have never cast a spell in their lives." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -1204,7 +1204,7 @@ P:NPC {
       },
     },
     w2fruit2 = {
-      lines = { { id = "w2fr2_default", text = "Because the oases are going bad, one after another, and the traders say the trees by the Lushwater are dying from the roots up. Every season there are fewer pears, and I'm afraid one year there will be none at all." } },
+      lines = { { id = "w2fr2_default", text = "Ask the traders from the Lushwater. They say the trees there are dying from the roots up, and the oases are going bad one after another. Every season there are fewer pears, and I'm afraid one year there will be none at all." } },
       choices = { { text = "I hope the druids can stop it.", next = "BACK" }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hello = {
@@ -1212,9 +1212,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Shan'ti, and I sell fruit to anyone in Orgrimmar who'll eat it. That's fewer orcs than I'd like, but the tauren and the trolls keep me in business." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Ask, and take an apple while you think, before the grunts get them all." },
-        { id = "h_again2", text = "Go on, I've a moment between grunts." },
-        { id = "h_again3", text = "Ask away, and have a slice while you do. It's bruised, I can't sell it anyway." },
+        { id = "h_again", text = "Take an apple while you think, friend, before the grunts get them all." },
+        { id = "h_again2", text = "There's a moment before the next grunt comes for figs. What else did you want?" },
+        { id = "h_again3", text = "Have a slice while you think. It's bruised, so I can't sell it anyway." },
       },
       choices = {
         { text = "Let me see the fruit.", next = "BUSINESS" },
@@ -1353,9 +1353,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Zarg, a Stone Guard of the Horde, and I keep the weapons forged for our High Warlords. No coin buys them unless your deeds come first, and the Warchief keeps the tally of those deeds." },
       },
       again = {
-        { id = "h_again", text = "What else, soldier?" },
-        { id = "h_again2", text = "Ask what you will. The Hall listens." },
-        { id = "h_again3", text = "Speak. I have stood this post long enough to have patience for questions." },
+        { id = "h_again", text = "Is there something more, soldier?" },
+        { id = "h_again2", text = "This Hall listens, and so do I." },
+        { id = "h_again3", text = "Patience for questions comes easy after this many years at this post." },
       },
       choices = {
         { text = "Let me see the weapons.", next = "BUSINESS" },
@@ -1401,7 +1401,7 @@ P:NPC {
     },
     legends3 = {
       big = true,
-      lines = { { id = "le3_default", text = "Because the weapons I guard are perfect, and they are given for a tally of kills. That one is ruined, and it was given for a single moment when one orc stood where he was. The young ones should see both, and decide which they came here for." } },
+      lines = { { id = "le3_default", text = "Two kinds of weapon hang here. The perfect ones are given for a tally of kills; that ruined one was given for a single moment when one orc stood where he was. The young ones should see both, and decide which they came here for." } },
       choices = {
         { text = "One moment of standing firm outweighs any tally.", next = "BACK", reply = "I think so. I am not permitted to say it to those who come to buy, so I let the notch say it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The tally is what wins wars. Sentiment doesn't.", next = "BACK", reply = "That is what the tally-keepers say, and they are not wrong about wars. I only wonder what it is we win them for.", fx = { align = { honor = -1 } } },
@@ -1424,7 +1424,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     veteran = {
-      lines = { { id = "ve_default", text = "Then you need no lecture from a quartermaster. I will say only this, as one soldier to another: write down the names of the ones who fell beside you while you still remember them. The Hall keeps weapons, and nobody keeps those." } },
+      lines = { { id = "ve_default", text = "A veteran needs no lecture from a quartermaster. I will say only this, as one soldier to another: write down the names of the ones who fell beside you while you still remember them. The Hall keeps weapons, and nobody keeps those." } },
       choices = { { text = "I'll write them down. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     rogue = {
@@ -1490,9 +1490,9 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask of me? I have a tabard to mend, but my hands can work while we talk." },
-        { id = "h_again2", text = "Ask, if the Hall's quiet doesn't trouble you." },
+        { id = "h_again2", text = "Some folk find the Hall's quiet troubling. If you don't, talk on." },
         { id = "h_again3", text = "I am listening. There is no hurry in me, whatever the Hall may think." },
-        { id = "h_again4", text = "Speak as you would by a fire. The banners will not mind." },
+        { id = "h_again4", text = "Sit as you would by a fire, and talk. The banners will not mind." },
       },
       choices = {
         { text = "Let me see what you keep.", next = "BUSINESS" },
@@ -1508,7 +1508,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because the Horde is my tribe now as much as Thunder Bluff is, and Cairne sent braves to fight beside the orcs in Warsong Gulch and Alterac. Someone must keep the honors of those braves, and I asked to be that one." } },
+      lines = { { id = "wh_default", text = "Thunder Bluff is my home, and the Horde is my tribe, as much as any herd. Cairne sent braves to fight beside the orcs in Warsong Gulch and Alterac, and someone must keep the honors of those braves. I asked to be that one." } },
       choices = {
         { text = "Did you know the braves who went?", next = "why2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1647,9 +1647,9 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I am Nazgrel of the Frostwolves. Vol'jin sits at the Warchief's right hand and has earned the seat, and I extend to his tribe the trust I give to him." },
       },
       again = {
-        { id = "h_again", text = "Speak, but briefly. I am listening to you with one ear and to the hall with the other." },
+        { id = "h_again", text = "Keep it brief. I am listening to you with one ear and to the hall with the other." },
         { id = "h_again2", text = "You have another question. Ask it." },
-        { id = "h_again3", text = "Go on. The Warchief likes his people to be heard, and so I hear them." },
+        { id = "h_again3", text = "Our Warchief likes his people to be heard, and so I hear them." },
       },
       choices = {
         { text = "What do you make of humans, Nazgrel?", next = "hu_view" },
@@ -1716,7 +1716,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     shaman = {
-      lines = { { id = "sh_default", text = "Then you have something my clan values above any axe. Drek'Thar is blind and has seen more than all of us, and he taught the Warchief in a cave in the snow. Go to Kardris here in the hold if you would learn, and learn humbly." } },
+      lines = { { id = "sh_default", text = "You have something my clan values above any axe. Drek'Thar is blind and has seen more than all of us, and he taught the Warchief in a cave in the snow. Go to Kardris here in the hold if you would learn, and learn humbly." } },
       choices = { { text = "I will. Something else.", next = "BACK" } },
     },
     young = {
@@ -1815,8 +1815,8 @@ P:NPC {
     },
     w2jar2 = {
       lines = {
-        { id = "w2jr2_rogue", when = { class = "ROGUE" }, text = "Because de day a rogue of de Hand comes back stiff from Stonetalon, somebody got to know what to do, an' it be me. You be one of dem, so remember: warm water, salt, an' talk to him de whole time, because he hears you." },
-        { id = "w2jr2_default", text = "Because de day a grunt comes back stiff from Stonetalon, somebody got to know what to do, an' it be me. Warm water, salt, an' talk to him de whole time, mon, because he hears every word you say." },
+        { id = "w2jr2_rogue", when = { class = "ROGUE" }, text = "De day a rogue of de Hand comes back stiff from Stonetalon, somebody got to know what to do, an' it be me. You be one of dem, so remember: warm water, salt, an' talk to him de whole time. He hears you." },
+        { id = "w2jr2_default", text = "Cruel, ya, but somebody got to know it, mon. De day a grunt comes back stiff from Stonetalon, it be me dey carry him to. Warm water, salt, an' talk to him de whole time. He hears every word you say." },
       },
       choices = { { text = "I'll remember that.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
@@ -1833,9 +1833,9 @@ P:NPC {
           text = "Rhinag be back at his hut and back at his lessons, and I made de first one milkin' a venomtail by hand. He did not get stung, mon, so maybe near dyin' taught him what I couldn't." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask, but keep your elbows in." },
+        { id = "h_again", text = "Elbows in, mon, and tell me what you be wantin'." },
         { id = "h_again2", text = "Another question. Good, de ones who ask be de ones who live." },
-        { id = "h_again3", text = "Go on. De brew needs to sit anyway." },
+        { id = "h_again3", text = "De brew needs to sit anyway, so I be all yours." },
       },
       choices = {
         { text = "How does venom become its own cure?", next = "cure" },
@@ -1886,7 +1886,7 @@ P:NPC {
       },
     },
     cleft = {
-      lines = { { id = "cl_default", text = "Because Rekkul buys what I brew and de Shattered Hand buys what Rekkul sells, and nobody down here asks what it be for. Up in de Drag de grunts get nervous when dey see a troll with a jar. Down here I be just another neighbour dat Kor'jus sells mushrooms to." } },
+      lines = { { id = "cl_default", text = "Mind? Up in de Drag de grunts get nervous when dey see a troll with a jar. Down here Rekkul buys what I brew, de Shattered Hand buys what Rekkul sells, an' nobody asks what it be for. I be just another neighbour dat Kor'jus sells mushrooms to." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     stings = {
@@ -2009,8 +2009,8 @@ P:NPC {
           text = "Borgosh Corebender has your trial. He'll swing everything you bring him before he says a word, so see that the balance is true, because he forgives a plain blade and never a clumsy one." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk over the hammer, I'll hear you." },
-        { id = "h_again2", text = "Ask it. The iron's got a while before it's ready to move." },
+        { id = "h_again", text = "Talk over the hammer. I'll hear you well enough." },
+        { id = "h_again2", text = "Iron's got a while before it's ready to move. Let's hear it." },
         { id = "h_again3", text = "Another question. Fine, but mind the sparks." },
       },
       choices = {
@@ -2028,7 +2028,7 @@ P:NPC {
       },
     },
     choose = {
-      lines = { { id = "ch_default", text = "Because a life is short and steel is deep. An armorsmith thinks about where a blow will land and how to send it elsewhere, and a weaponsmith thinks about where it should land and how to get it there. I've met smiths who tried to think both ways, and their work was neither." } },
+      lines = { { id = "ch_default", text = "Steel is deep and a life is short, lad. An armorsmith thinks about where a blow will land and how to send it elsewhere; a weaponsmith thinks about where it should land and how to get it there. I've met smiths who tried to think both ways, and their work was neither." } },
       choices = {
         { text = "Which did you choose?", next = "choose2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -2045,7 +2045,7 @@ P:NPC {
       big = true,
       lines = { { id = "ch3_default", text = "I regret what they were used for, and I can't unmake that. But I'll not teach a young smith that a weapon is a shameful thing. The Horde has enemies who would put us back in cages, and Borgosh's blades are the reason they haven't." } },
       choices = {
-        { text = "Steel has no shame. Only the hand that swings it.", next = "BACK", reply = "That's what I tell them, near enough word for word. Mind your own hand, then, and I'll mind the steel.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Steel has no shame. Only the hand that swings it.", next = "BACK", reply = "I tell them that, near enough word for word. Mind your own hand, then, and I'll mind the steel.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The maker shares the guilt for what's done with it.", next = "BACK", reply = "Then I've a great deal to answer for, and maybe I have. I'll keep making breastplates until the ledger's nearer even.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -2168,9 +2168,9 @@ P:NPC {
           text = "I've a blade of yours on my own rack, the best of the lot you brought me. I pick it up when the hammer won't come right, to remind myself that somebody's work in this valley is going well." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk and file at once." },
-        { id = "h_again2", text = "Ask. The steel's in the quench and I've a moment." },
-        { id = "h_again3", text = "Go on, then, while my arm rests." },
+        { id = "h_again", text = "I can talk and file at once, so don't mind the noise." },
+        { id = "h_again2", text = "Steel's in the quench, so I've a moment for you." },
+        { id = "h_again3", text = "My arm wants a rest anyway. Ask your question while it gets one." },
       },
       choices = {
         { text = "Is that a warhammer you're working on, Borgosh?", next = "hammer" },
@@ -2307,7 +2307,7 @@ P:NPC {
       },
       choices = {
         { text = "From the Barrens, and it's as hot as they say.", next = "BACK", reply = "Hotter. Everyone says so, and everyone's wrong in the same direction.", fx = { trait = { witty = 1 } } },
-        { text = "From the front, and I won't talk about it.", next = "BACK", reply = "Then you're welcome to drink in silence. That's a story too.", fx = { trait = { reserved = 1 } } },
+        { text = "From the front, and I won't talk about it.", next = "BACK", reply = "Drink in silence, then, and welcome. That's a story too.", fx = { trait = { reserved = 1 } } },
         { text = "From the Echo Isles, mon, where de grog be better.", when = { race = "Troll" }, next = "BACK", reply = "Ha! Every troll says that, and every troll comes back for mine.", fx = { affinity = 1 } },
       },
     },
@@ -2329,8 +2329,8 @@ P:NPC {
         { id = "h_dead", when = { race = "Scourge" }, text = "I'm Morag, and this is my floor. I'll pour for the Forsaken as for anyone, and I've stopped asking where it goes. Your coin spends, and you're quieter than the grunts." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, there are six mugs waiting." },
-        { id = "h_again2", text = "Go on, I'm listening. I'm always listening, it's half the job." },
+        { id = "h_again", text = "Talk fast, there are six mugs waiting on that bar." },
+        { id = "h_again2", text = "I'm always listening, friend. It's half the job, and the better half." },
         { id = "h_again3", text = "Still here? Then you're either thirsty or curious, and I can serve both." },
       },
       choices = {
@@ -2464,7 +2464,7 @@ P:NPC {
       },
     },
     zy_quiet = {
-      lines = { { id = "zy_quiet_l", text = "Because I teach dem dat de loa hear a whisper better dan a shout. De orcs pray like dey fight, loud and all at once, and de spirits listen to dem too, but de troll way be quieter." } },
+      lines = { { id = "zy_quiet_l", text = "Shh. De loa hear a whisper better dan a shout, an' dat be de first thing I teach dem. De orcs pray like dey fight, loud and all at once, and de spirits listen to dem too, but de troll way be quieter." } },
       choices = {
         { text = "Do the loa prefer one way?", next = "zy_quiet2" },
         { text = "I'd rather be heard than whisper.", next = "zy_quiet2" },
@@ -2484,8 +2484,8 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I be Zayus, child of de tribe, and you know what I be. When you need de loa, come to me before you go to dem alone, because dey be kinder to dose who are introduced." },
       },
       again = {
-        { id = "h_again", text = "What else be weighin' on you? Speak it." },
-        { id = "h_again2", text = "Ask, child. De loa be patient today, and I borrow from dem." },
+        { id = "h_again", text = "Somethin' else be weighin' on you, child. Let it out." },
+        { id = "h_again2", text = "Loa be patient today, child, and I borrow from dem." },
         { id = "h_again3", text = "You got another question. Good, de ones with no questions frighten me." },
       },
       choices = {
@@ -2591,8 +2591,8 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I be Pephredo, cousin. Deino, Enyo and I be de proof dat de Darkspear can do with a word what de orcs do with an axe, so walk tall in dis valley." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask it before Deino answers for me." },
-        { id = "h_again2", text = "Go on. I got a ward to mend, but it holds a while yet." },
+        { id = "h_again", text = "Before Deino answers for me, mon, tell me what you need." },
+        { id = "h_again2", text = "My ward needs mendin', but it holds a while yet." },
         { id = "h_again3", text = "More questions! Enyo, dis one be worth keepin'." },
       },
       choices = {
@@ -2618,8 +2618,8 @@ P:NPC {
         { id = "mr_high", when = { minLevel = 40 }, text = "You open doors for other people now, so you be past de part of de road where I scold you. I still scold, mind, out of habit." },
       },
       again = {
-        { id = "mr_again", text = "What else on de road? I have walked most of it, and burned my fingers on de rest." },
-        { id = "mr_again2", text = "Go on, ask, before Enyo tells you somethin' reckless about it." },
+        { id = "mr_again", text = "Walked most of dat road, I have, and burned my fingers on de rest. Where you headed?" },
+        { id = "mr_again2", text = "Tell me now, mon, before Enyo tells you somethin' reckless about it." },
       },
       choices = {
         { text = "Polymorph. Is turning a foe into a sheep cruel?", next = "m_poly", when = { minLevel = 8 } },
@@ -2649,7 +2649,7 @@ P:NPC {
       choices = { { text = "Back to the road.", next = "m_road" } },
     },
     m_conjure = {
-      lines = { { id = "mc_default", text = "Because water and bread be de first spells dat feed somebody, and dey teach you dat a mage serves before a mage commands. De grunts laugh at it until dey be three days into de Barrens with empty skins, and den dey come to you very politely." } },
+      lines = { { id = "mc_default", text = "Good! Dat means you be useful already, mon. Water and bread be de first spells dat feed somebody, and dey teach you a mage serves before a mage commands. De grunts laugh until dey be three days into de Barrens with empty skins, and den dey come to you very politely." } },
       choices = {
         { text = "Feeding them is service. I'll conjure without complaint.", next = "m_road", reply = "Good. A mage who will not conjure water be a mage nobody wants to walk beside.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm a mage, not a water-carrier. Let them buy it.", next = "m_road", reply = "Den buy your own friends too, mon, because you will be needin' some.", fx = { align = { light = -1 } } },
@@ -2873,9 +2873,9 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc", maxLevel = 20 }, text = "I'm Koma, young one. My brothers and I were grunts at Mount Hyjal before we were bankers, so when I tell you to put something by for a bad season, hear it from one who has seen a bad season." },
       },
       again = {
-        { id = "h_again", text = "What else? The ledger can wait a moment." },
-        { id = "h_again2", text = "Go on. Karus says I talk too much, so I may as well earn it." },
-        { id = "h_again3", text = "Ask away. I've a story for most questions." },
+        { id = "h_again", text = "The ledger can wait a moment. Is there more you need from the bank?" },
+        { id = "h_again2", text = "Karus says I talk too much, so I may as well earn it." },
+        { id = "h_again3", text = "Most questions have a story behind them, and I've a story for most." },
       },
       choices = {
         { text = "Open my vault, Koma.", next = "BUSINESS" },
@@ -2984,10 +2984,10 @@ P:NPC {
     },
     x4_first2 = {
       lines = {
-        { id = "x4_first2_1", text = "Because a kid who builds goggles first thinks he's safe, and a kid who builds dynamite first knows he isn't, and only one of those lives to make a profit. Also dynamite sells, and goggles mostly sit on a shelf lookin' clever." },
+        { id = "x4_first2_1", text = "Simple. A kid who builds goggles first thinks he's safe; a kid who builds dynamite first knows he isn't, and only one of those lives to make a profit. Also, dynamite sells. Goggles mostly sit on a shelf lookin' clever." },
       },
       choices = {
-        { text = "I'm an engineer, and I still have all my eyebrows.", when = { profession = "Engineering" }, next = "BACK", reply = "Then you're either careful or new, pal, and I'm hoping it's careful.", fx = { affinity = 1 } },
+        { text = "I'm an engineer, and I still have all my eyebrows.", when = { profession = "Engineering" }, next = "BACK", reply = "Careful or new, pal, one or the other, and I'm hoping it's careful.", fx = { affinity = 1 } },
         { text = "Sound logic, in a goblin sort of way.", next = "BACK", reply = "That's the only kind of logic that pays rent, friend." },
         { text = "I'd buy the goggles first anyway.", next = "BACK", reply = "Sure you would. Come back when you need new eyebrows." },
       },
@@ -3032,7 +3032,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Roxxik's the name, engineering's the game, and Nogg's is the shop, so he takes a cut and I do the teaching. You wanna build something that goes bang, whirr or zap, you came to the only bench in Orgrimmar that's insured for all three." },
       },
       again = {
-        { id = "h_again", text = "What else ya got? Talk fast, the boiler's on a timer." },
+        { id = "h_again", text = "Talk fast, pal, the boiler's on a timer." },
         { id = "h_again2", text = "Sure, sure, ask. Questions are free the first three times." },
         { id = "h_again3", text = "Still here, still not on fire. Good day so far, pal. What else?" },
       },
@@ -3188,9 +3188,9 @@ P:NPC {
         { id = "h_ench", when = { profession = "Enchanting" }, text = "I am Godan, and you are already of the craft. Then you know its sorrow, which is that everything we learn, we learn by unmaking something another hand made well." },
       },
       again = {
-        { id = "h_again", text = "Ask. I can listen while the rune sets." },
+        { id = "h_again", text = "While the rune sets, I can listen." },
         { id = "h_again2", text = "There is more you would know. Good." },
-        { id = "h_again3", text = "Speak quietly, if you would. The shards are sensitive to noise, or I am." },
+        { id = "h_again3", text = "Lower your voice, if you would. The shards are sensitive to noise, or I am." },
       },
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },
@@ -3206,7 +3206,7 @@ P:NPC {
       },
     },
     unmake = {
-      lines = { { id = "un_default", text = "Because the magic in a made thing is knotted into it, and there is no reading a knot without untying it. I take a blade that someone enchanted, and I draw the magic out as dust and essence, and in the drawing I feel how it was tied. The blade does not survive the lesson." } },
+      lines = { { id = "un_default", text = "The magic in a made thing is knotted into it, and there is no reading a knot without untying it. I take a blade that someone enchanted and draw the magic out as dust and essence, and in the drawing I feel how it was tied. The blade does not survive the lesson." } },
       choices = {
         { text = "Does that ever trouble you?", next = "unmake2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -3296,9 +3296,9 @@ P:NPC {
         { id = "h_young", when = { maxLevel = 15 }, text = "I be Deino. You be new to de road, so hear dis before anythin' else: every mage who burned was sure dey were ready." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I have time, I always make time." },
-        { id = "h_again2", text = "Ask it careful, mon, and I answer it careful." },
-        { id = "h_again3", text = "Go on. Pephredo be not here to answer for me, for once." },
+        { id = "h_again", text = "For you, mon, I have time. I always make time." },
+        { id = "h_again2", text = "Careful questions get careful answers, mon. Let's hear yours." },
+        { id = "h_again3", text = "Pephredo be not here to answer for me, for once, so talk to me." },
       },
       choices = {
         { text = "Teach me what you know, Deino.", next = "BUSINESS", when = { class = "MAGE" } },
@@ -3323,7 +3323,7 @@ P:NPC {
       },
       again = {
         { id = "mr_again", text = "Another bend in de road? Ask it carefully." },
-        { id = "mr_again2", text = "Go on, mon. I keep a list of where students fall, and it be a long list." },
+        { id = "mr_again2", text = "I keep a list of where students fall, mon, and it be a long list. Choose your next question careful." },
       },
       choices = {
         { text = "Polymorph frightens me a little.", next = "m_poly", when = { minLevel = 8 } },
@@ -3415,7 +3415,7 @@ P:NPC {
       choices = { { text = "I will. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     m_others = {
-      lines = { { id = "mot_default", text = "Because one day you will stand inside one, mon, while somethin' terrible hammers on de outside, and you will want to know whether de mage who drew it was careful. Be kind to de careful ones." } },
+      lines = { { id = "mot_default", text = "Picture it, mon: you inside a circle, somethin' terrible hammerin' on de outside. On dat day you will want to know whether de mage who drew it was careful. Be kind to de careful ones." } },
       choices = {
         { text = "I'll thank the careful ones, then.", next = "BACK", reply = "Most never do. Dey just walk out alive and forget de chalk was dere.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I trust steel more than chalk.", next = "BACK", reply = "So did a grunt I knew, mon, until de steel was in de other side's hand.", fx = { align = { light = -1 } } },
@@ -3537,8 +3537,8 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I be Enyo, cousin. De orcs still think a troll with a spell be a witch doctor who lost his mask, so every time you cast in dis city you teach dem somethin'." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask quick, I have a student about to set fire to de reeds." },
-        { id = "h_again2", text = "Go on, I like questions better dan drills." },
+        { id = "h_again", text = "Quick, mon, I have a student about to set fire to de reeds." },
+        { id = "h_again2", text = "I like questions better dan drills, mon, so keep dem comin'." },
         { id = "h_again3", text = "More! Deino never gets dis many questions, you know." },
       },
       choices = {
@@ -3562,8 +3562,8 @@ P:NPC {
         { id = "mr_high", when = { minLevel = 40 }, text = "You be near de end of what I can show you, and I can feel it comin' off you like heat off a stone. Ask quick, before you outgrow me." },
       },
       again = {
-        { id = "mr_again", text = "What else? De quick answer be usually de right one, whatever Deino says." },
-        { id = "mr_again2", text = "Go on, mon, I be enjoyin' dis." },
+        { id = "mr_again", text = "De quick answer be usually de right one, whatever Deino says. Try me with another." },
+        { id = "mr_again2", text = "More, mon? Good, I be enjoyin' dis." },
       },
       choices = {
         { text = "Polymorph seems a waste of a good fire spell.", next = "m_poly", when = { minLevel = 8 } },
@@ -3773,9 +3773,9 @@ P:NPC {
         { id = "h_other", when = { class = { "WARRIOR", "ROGUE", "HUNTER", "SHAMAN" } }, text = "I be Thuul. I cannot teach you my trade without de gift for it, but I can tell you what you be trustin' when you step through a mage's door." },
       },
       again = {
-        { id = "h_again", text = "What else? De weave be quiet, I can talk." },
-        { id = "h_again2", text = "Ask, mon. I would rather answer now dan explain after." },
-        { id = "h_again3", text = "Go on, and take your time, because I do everythin' slowly." },
+        { id = "h_again", text = "De weave be quiet just now, mon, so I can talk." },
+        { id = "h_again2", text = "Better I answer now dan explain after, mon." },
+        { id = "h_again3", text = "Take your time, mon, because I do everythin' slowly, talkin' most of all." },
       },
       choices = {
         { text = "Teach me the doors, Thuul.", next = "BUSINESS", when = { class = "MAGE" } },
@@ -3960,7 +3960,7 @@ P:NPC {
       },
     },
     xy_four2 = {
-      lines = { { id = "xy_four2_l", text = "Because a priest who feels nothin' when she mends a wound stops carin' about de one who bled. De spirits lend you a little of de pain, mon, so you remember dat every grunt you heal be somebody's child." } },
+      lines = { { id = "xy_four2_l", text = "De spirits lend you a little of de pain, mon, so you remember dat every grunt you heal be somebody's child. A priest who feels nothin' when she mends a wound soon stops carin' about de one who bled." } },
       choices = {
         { text = "Then I'll carry that with me.", next = "BACK" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -3973,9 +3973,9 @@ P:NPC {
         { id = "h_cen", tags = { "news" }, when = { questActive = TODO_QUEST("Cenarion Aid") }, text = "You have my word to carry. Ogtinc of de Cenarion Circle keeps a camp high in de cliffs of Azshara, and he asked for a healer who comes willin'." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De spirits can wait, dey have nothin' but time." },
-        { id = "h_again2", text = "Ask. I be used to questions." },
-        { id = "h_again3", text = "Go on, I be listenin', and so be dey." },
+        { id = "h_again", text = "Spirits can wait, mon. Dey have nothin' but time." },
+        { id = "h_again2", text = "Bring me another, mon. I be used to questions." },
+        { id = "h_again3", text = "Dey be listenin' with me, mon, so choose your words." },
       },
       choices = {
         { text = "I've come to learn, X'yera.", next = "BUSINESS", when = { class = "PRIEST" } },
@@ -4029,7 +4029,7 @@ P:NPC {
     },
     cenarion = {
       lines = {
-        { id = "cenarion_default", text = "Because de land be sick in places, mon, and a sick land makes sick people, and den dey come to me. De Cenarion Circle takes anyone who will help, tauren or elf, and I would rather send dem a healer dan wait for de sickness to walk into Durotar." },
+        { id = "cenarion_default", text = "Sick land, sick people, mon, and de sick people come to me. De Cenarion Circle takes anyone who will help, tauren or elf. I would rather send dem a healer dan wait for de sickness to walk into Durotar." },
         { id = "cenarion_done", when = { questDone = TODO_QUEST("Cenarion Aid") }, text = "You went to dem, and dey sent word back dat you were useful. I be glad of it. De land be sick in places, mon, and I would rather mend it out dere dan wait for it to reach Durotar." },
       },
       choices = {
@@ -4143,9 +4143,9 @@ P:NPC {
         { id = "h_loud", when = { class = { "WARRIOR", "PALADIN" } }, text = "I'm Ormok, and you clank. That's no insult; somebody has to stand in the open and be looked at while we work." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice where it is." },
-        { id = "h_again2", text = "Ask it, and I'll decide if it has an answer." },
-        { id = "h_again3", text = "Go on. I'm listening, and I'm counting who else is." },
+        { id = "h_again", text = "Keep your voice where it is, and tell me what else you came for." },
+        { id = "h_again2", text = "Put it to me, and I'll decide if it has an answer." },
+        { id = "h_again3", text = "Fine. I'm listening, and I'm counting who else is." },
       },
       choices = {
         { text = "Train me, Ormok.", next = "BUSINESS", when = { class = "ROGUE" } },
@@ -4200,7 +4200,7 @@ P:NPC {
     },
     cleft = {
       lines = {
-        { id = "cleft_default", text = "Because no one comes down here by accident. The warlocks have the far end, Rekkul sells what Rekkul sells, and everyone who walks this floor expects not to be asked their business. A hall for people like us would look wrong anywhere with sunlight." },
+        { id = "cleft_default", text = "Odd? It suits us. No one comes down here by accident; the warlocks have the far end, Rekkul sells what Rekkul sells, and nobody on this floor expects to be asked their business. A hall for people like us would look wrong anywhere with sunlight." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -4310,7 +4310,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "There's no hurry, so ask when you're ready." },
-        { id = "h_again2", text = "Go on. I'm still here." },
+        { id = "h_again2", text = "I'm still here, if you've more." },
         { id = "h_again3", text = "Something more? I've time." },
       },
       choices = {
@@ -4432,9 +4432,9 @@ P:NPC {
         { id = "h_path", tags = { "news" }, when = { questActive = TODO_QUEST("The Hunter's Path") }, text = "You were sent to me about de hunter's path. Good. It starts with a walk, mon, and Thotar at Razor Hill be waitin' to show you where." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I be listenin' with one ear and watchin' de door with de other." },
-        { id = "h_again2", text = "Go on, mon. A hunter ask before she shoot." },
-        { id = "h_again3", text = "Ask it, den. De beasts be not goin' anywhere." },
+        { id = "h_again", text = "One ear be on you, mon, and one eye on de door." },
+        { id = "h_again2", text = "A hunter ask before she shoot, mon. So you ask, and I listen." },
+        { id = "h_again3", text = "No hurry, mon. De beasts be not goin' anywhere." },
       },
       choices = {
         { text = "Train me, Sian'dur.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -4508,8 +4508,8 @@ P:NPC {
         { id = "st_high", when = { minLevel = 40 }, text = "You track better dan most who come through dis hall, I can see it in how you walked in. Still, ask, because even old hunters lose a trail now and then." },
       },
       again = {
-        { id = "st_again", text = "What else, mon? De trail be still warm." },
-        { id = "st_again2", text = "Go on. I be listenin' and watchin' de door." },
+        { id = "st_again", text = "Trail be still warm, mon. What more you need?" },
+        { id = "st_again2", text = "Yes, mon, I be listenin', and watchin' de door." },
       },
       choices = {
         { text = "How do you find a beast that doesn't want finding?", next = "s_track" },
@@ -4626,9 +4626,9 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I be Xor'juul, cousin. You will have set snares as a child like de rest of us, so I will not insult you with de beginnin'." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while I be oilin' dis spring." },
-        { id = "h_again2", text = "Go on, mon. I talk better with my hands busy." },
-        { id = "h_again3", text = "Ask it, mon, but mind where you lean." },
+        { id = "h_again", text = "I be oilin' dis spring, mon, so talk while my hands be busy." },
+        { id = "h_again2", text = "My hands work better when my mouth be busy too, mon. Give me somethin' to answer." },
+        { id = "h_again3", text = "Lean somewhere else, mon, and tell me what's next." },
       },
       choices = {
         { text = "Teach me the close work, Xor'juul.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -4704,8 +4704,8 @@ P:NPC {
         { id = "xc_high", when = { minLevel = 40 }, text = "You have lived dis long, so somebody taught you de close work, or you taught yourself with blood. Ask anyway, mon, an old trap-setter always has one more trick." },
       },
       again = {
-        { id = "xc_again", text = "What else? Mind de bench, I set nothin' on it, probably." },
-        { id = "xc_again2", text = "Go on, mon. I be oilin' and listenin'." },
+        { id = "xc_again", text = "Mind de bench, mon. I set nothin' on it, probably. Now, you got more?" },
+        { id = "xc_again2", text = "Oil in one hand, ears open on both sides, mon. Speak." },
       },
       choices = {
         { text = "What do I do when a beast is too close to shoot?", next = "x_dead" },
@@ -4851,9 +4851,9 @@ P:NPC {
         { id = "h_w30", when = { class = "WARRIOR", minLevel = 30 }, text = "Look at you, mon, thirty seasons of scars and still quick. If you haven't climbed up to see old Bath'rah in de Alterac hills yet, you should, because de whirlwind weapons be worth every cold step." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Talk fast, I be coolin' down." },
-        { id = "h_again2", text = "Ask it! I answer better when I be out of breath." },
-        { id = "h_again3", text = "Go on. Sorek be watchin', so make it sound important." },
+        { id = "h_again", text = "Fast now, mon, I be coolin' down." },
+        { id = "h_again2", text = "Hit me with it! I answer better when I be out of breath." },
+        { id = "h_again3", text = "Sorek be watchin', so make it sound important." },
       },
       choices = {
         { text = "Train me, Zel'mak.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -4930,7 +4930,7 @@ P:NPC {
       },
     },
     w_blades2 = {
-      lines = { { id = "wb2_default", text = "Because you will fight beside dem for de rest of your life, mon, and a warrior who knows how his brother fights never gets in his way. De Horde be orc and troll and tauren and dead men now, and de one who learns all deir ways be de one who lives." } },
+      lines = { { id = "wb2_default", text = "De Horde be orc and troll and tauren and dead men now, mon. You will fight beside dem for de rest of your life, and a warrior who knows how his brother fights never gets in his way. De one who learns all deir ways be de one who lives." } },
       choices = { { text = "I'd like to talk about something else, Zel'mak.", next = "BACK" } },
     },
     w_bathrah = {
@@ -5017,9 +5017,9 @@ P:NPC {
         { id = "h_lock50", when = { class = "WARLOCK", minLevel = 50 }, text = "I am Grol'dar, and you've come far enough that I can teach you the thing I fear most in this craft. Sit, if your legs will let you, and we'll talk about the sky raining stone." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? Choose with care, because I give most answers only once." },
-        { id = "h_again2", text = "Go on. The fire is patient, and I'm nearly so." },
-        { id = "h_again3", text = "Speak. I've had a long life of listening to worse questions than yours." },
+        { id = "h_again", text = "Choose your next question with care. I give most answers only once." },
+        { id = "h_again2", text = "Fire's patient, and I'm nearly so." },
+        { id = "h_again3", text = "I've had a long life of listening to worse questions than yours." },
       },
       choices = {
         { text = "I've come to learn how to hold it tighter, Grol'dar.", next = "BUSINESS", when = { class = "WARLOCK" } },
@@ -5075,7 +5075,7 @@ P:NPC {
     },
     allowed = {
       lines = {
-        { id = "allowed_default", text = "Because he's not a fool. He could drive us out, and then we'd practise in caves where nobody watches, as some already do, but here he knows our names, and the Shattered Hand sits at the mouth of this Cleft counting who comes and goes. I'd do the same in his place." },
+        { id = "allowed_default", text = "Think what happens if he drives us out: we'd practise in caves where nobody watches, as some already do. Here he knows our names, and the Shattered Hand sits at the mouth of this Cleft counting who comes and goes. He's no fool, and I'd do the same in his place." },
       },
       choices = { { text = "Back to the other questions, then.", next = "BACK" } },
     },
@@ -5089,7 +5089,7 @@ P:NPC {
       },
     },
     enclave2 = {
-      lines = { { id = "en2_default", text = "Because he speaks for us very well, and I've noticed that the ones who speak for warlocks always want something from warlocks in return. That's an old man's suspicion and nothing more, and I'll not repeat it louder than this." } },
+      lines = { { id = "en2_default", text = "An old man's suspicion, nothing more. He speaks for us very well, and I've noticed that the ones who speak for warlocks always want something from warlocks in return. I'll not repeat it louder than this." } },
       choices = { { text = "I didn't hear it.", next = "BACK", reply = "Good. Neither did the imp, I hope." } },
     },
     imp = {
@@ -5109,7 +5109,7 @@ P:NPC {
       big = true,
       lines = { { id = "ib2_default", text = "Of course it did, and it'll burn the tent without asking if you so much as smile at the idea. What did you tell it?" } },
       choices = {
-        { text = "Nothing. I gave it an order and walked on.", next = "BACK", reply = "Then you've learned in one season what took me ten years. Keep walking.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Nothing. I gave it an order and walked on.", next = "BACK", reply = "It took me ten years to learn that, and you've done it in one season. Keep walking.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I said maybe. The rival deserved it.", next = "BACK", reply = "And now it owns a maybe of yours, and it will spend it at the worst moment. Take it back, if you still can.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -5117,7 +5117,7 @@ P:NPC {
     elders = {
       lines = { { id = "el_default", text = "They spat at me too, and some still do, and I've never once wiped it off where they could see. They lived through what the warlocks did, and a little spit is a small price for the camps. What do you do when it happens?" } },
       choices = {
-        { text = "I let them spit. They've earned that much.", next = "BACK", reply = "Then you'll be a warlock the Horde can live with. That's rarer than a powerful one.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I let them spit. They've earned that much.", next = "BACK", reply = "A warlock who lets them spit is one the Horde can live with. That's rarer than a powerful one.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll make them need me, and they'll stop.", next = "BACK", reply = "They will, and they'll hate you more for it. Gul'dan made them need him too, remember.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -5261,9 +5261,9 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "I'm Thund, and yes, I'm an orc in a goblin shop. My clan think I've lost my mind. I tell them I've seen what a goblin rocket does to a quilboar wall, and I want to know how." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind that lever." },
-        { id = "h_again2", text = "Go on and ask, since nothing's ticking just now." },
-        { id = "h_again3", text = "Ask away! I'll duck if I need to." },
+        { id = "h_again", text = "Mind that lever, and tell me what you're after next." },
+        { id = "h_again2", text = "Nothing's ticking just now, so this is a good time." },
+        { id = "h_again3", text = "Carry on! I'll duck if I need to." },
       },
       choices = {
         { text = "Teach me engineering, Thund.", next = "BUSINESS" },
@@ -5303,7 +5303,7 @@ P:NPC {
       },
       choices = {
         { text = "He's right. There's no honor in killing from behind a rock.", next = "BACK", reply = "That's him to the letter. I notice the grunts on the wall are glad enough of my cannon when the centaur come.", fx = { align = { honor = 1 } } },
-        { text = "Your uncle's wrong. Whatever keeps orcs alive is honorable.", next = "BACK", reply = "That's what I think! I only wish I could say it to him without the whole table going quiet.", fx = { align = { honor = -1 } } },
+        { text = "Your uncle's wrong. Whatever keeps orcs alive is honorable.", next = "BACK", reply = "Yes! I only wish I could say it to my uncle without the whole table going quiet.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -5336,7 +5336,7 @@ P:NPC {
         { id = "schools_default", text = "Goblin, and I'm not only saying it because of who pays me. A gnome builds a thing to work every time and it takes him a year. A goblin builds it to work most times by tomorrow. When there's a centaur warband at the gate, I know which I'd rather have." },
       },
       choices = {
-        { text = "Most times by tomorrow suits the Horde.", next = "BACK", reply = "That's what I say! Put it over the shop door, Roxxik would love it.", fx = { affinity = 1 } },
+        { text = "Most times by tomorrow suits the Horde.", next = "BACK", reply = "Ha! Put it over the shop door, Roxxik would love it.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -5431,8 +5431,8 @@ P:NPC {
         { id = "h_campdone", when = { questDone = TODO_QUEST("Camping 101: Tailoring") }, text = "Did the canvas hold? Tell me truthfully, because if a seam went, I want to know which one, so I can teach it better." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm only pinning." },
-        { id = "h_again2", text = "Go on, ask. I can sew and listen." },
+        { id = "h_again", text = "I'm only pinning, so ask whatever you like." },
+        { id = "h_again2", text = "Needle and ears both work at once, I promise. Out with it." },
         { id = "h_again3", text = "Yes? Mind the pins on the bench." },
       },
       choices = {
@@ -5459,7 +5459,7 @@ P:NPC {
     },
     orcs2 = {
       lines = {
-        { id = "orcs2_default", text = "Because of the camps. We wore what the humans threw us, sacking and dead men's shirts, and nothing fit anyone. When Thrall freed us, the first thing I wanted was a garment made for the one wearing it. Nobody was making them, so I learned how." },
+        { id = "orcs2_default", text = "Good at it? We learned in the camps, after a fashion. We wore what the humans threw us, sacking and dead men's shirts, and nothing fit anyone. When Thrall freed us, the first thing I wanted was a garment made for the one wearing it. Nobody was making them, so I learned how." },
       },
       choices = {
         { text = "That's a better reason than most warriors have.", next = "orcs3" },
@@ -5472,7 +5472,7 @@ P:NPC {
         { id = "orcs3_default", text = "I think so. Magar says a people who dress themselves are a people again, and I've always held to that. But I've stopped saying it to the grunts. I only sew now, and I let the tunics speak for me, and I don't know if that's patience or having given up." },
       },
       choices = {
-        { text = "Let the work speak. It will outlast their laughing.", next = "BACK", reply = "That's what I've settled on. It's a slow way to win an argument, but the seams hold.", fx = { align = { order = 1 } } },
+        { text = "Let the work speak. It will outlast their laughing.", next = "BACK", reply = "I've settled on the same. It's a slow way to win an argument, but the seams hold.", fx = { align = { order = 1 } } },
         { text = "Don't go quiet. Tell them what the trade means.", next = "BACK", reply = "I used to. They heard me out and then asked if I did mending. But perhaps I stopped too soon.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -5600,9 +5600,9 @@ P:NPC {
         { id = "h_hoof", when = { questDone = TODO_QUEST("Halikor's Hoof") }, text = "So you're the one who brought down Halikor. I've wanted that beast for two seasons. Next time you find something that size, you come and get me first." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it while I scrape; this hide won't wait for talk, and neither will I." },
-        { id = "h_again2", text = "Go on. I'm only scraping." },
-        { id = "h_again3", text = "Ask. I'll answer if it's worth answering." },
+        { id = "h_again", text = "This hide won't wait for talk, and neither will I, so ask it while I scrape." },
+        { id = "h_again2", text = "Scraping's all I'm doing, so talk away." },
+        { id = "h_again3", text = "Worth answering, is it? Then I'll answer." },
       },
       choices = {
         { text = "Teach me to work leather, Kamari.", next = "BUSINESS" },
@@ -5651,7 +5651,7 @@ P:NPC {
       },
       choices = {
         { text = "Karolek was right. Bury it, and be done.", next = "BACK", reply = "I know he was. Knowing it and doing it aren't the same. Maybe this winter.", fx = { align = { light = 1 } } },
-        { text = "They killed your friend. You owed them no better.", next = "BACK", reply = "That's what I said to Karolek. It sounded stronger when I was the one shouting it.", fx = { align = { light = -1 } } },
+        { text = "They killed your friend. You owed them no better.", next = "BACK", reply = "I said exactly that to Karolek. It sounded stronger when I was the one shouting it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -5673,7 +5673,7 @@ P:NPC {
     },
     hunter = {
       lines = {
-        { id = "hunter_default", text = "Then you're worth talking to. Go for the throat or behind the shoulder, and never the belly. Skin it warm, and salt it before you sleep, however tired you are. I'd take one hide from a hunter who knows that over ten from a butcher." },
+        { id = "hunter_default", text = "A real hunter, then, and worth talking to. Go for the throat or behind the shoulder, and never the belly. Skin it warm, and salt it before you sleep, however tired you are. I'd take one hide from a hunter who knows that over ten from a butcher." },
       },
       choices = {
         { text = "Throat or shoulder, and salt before sleep.", next = "BACK", reply = "Good. You listen. Bring me what you take and I'll tell you honestly what it's worth.", fx = { affinity = 1 } },

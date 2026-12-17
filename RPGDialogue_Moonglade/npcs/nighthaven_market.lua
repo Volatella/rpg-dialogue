@@ -42,8 +42,8 @@ P:NPC {
           text = "A tauren! I've had to learn to cut for your shoulders, and I'm still not sure I've got the horns right on the hoods. Come and stand by the window and let me take a proper look at you." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? I've a hem half-finished, but I can talk while I sew." },
-        { id = "h_again2", text = "Go on, I'm listening; turn a little to the left while you talk, there's a dear." },
+        { id = "h_again", text = "I've a hem half-finished, dear, but I can talk while I sew." },
+        { id = "h_again2", text = "I'm listening; turn a little to the left while you talk, there's a dear." },
         { id = "h_again3", text = "Anything more? You can't rush a good hem or a good chat." },
       },
       choices = {
@@ -82,7 +82,7 @@ P:NPC {
       },
     },
     cloth_trader = {
-      lines = { { id = "ct_default", text = "Because his own people would ask why he's selling to an elf, and mine would ask why I'm buying from an orc, and neither of us wants that conversation. In Moonglade we can simply be two people who like good wool." } },
+      lines = { { id = "ct_default", text = "Neither of us wants that conversation. His own people would ask why he's selling to an elf, and mine would ask why I'm buying from an orc. In Moonglade we can simply be two people who like good wool." } },
       choices = {
         { text = "Is that peace real, or only pretending?", next = "cloth_peace" },
         { text = "I'd like to talk about something else.", next = "BACK" },

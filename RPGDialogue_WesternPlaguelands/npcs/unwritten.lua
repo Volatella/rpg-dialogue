@@ -55,7 +55,7 @@ P:NPC {
     },
     x3_mainland2 = {
       lines = {
-        { id = "x3_mainland2_1", text = "Because the grain for the whole lakeshore came through Andorhal, and when the carts stopped coming, Lord Barov said it was only a blight on the wheat and nothing to fret over. I've been fretting anyway, quietly, the way a guardsman does." },
+        { id = "x3_mainland2_1", text = "I've been fretting anyway, quietly, the way a guardsman does. Lord Barov said it was only a blight on the wheat and nothing to fret over when the carts stopped coming, but the grain for the whole lakeshore came through Andorhal." },
       },
       choices = {
         { text = "Keep fretting. That's sense, not weakness. Something else?", next = "BACK" },
@@ -67,7 +67,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else, traveller? I've my rounds to walk." } },
       choices = {
         { text = "Lord Barov's law keeps Caer Darrow peaceful. I'll respect it.", next = "BACK", reply = "Spoken like a good guest. Keep to it, and the town will keep you safe.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Barov's laws only protect Barov. I'll do as I please here.", next = "BACK", reply = "Then you'll do it in the stocks, traveller, and I'll be glad to put you there.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Barov's laws only protect Barov. I'll do as I please here.", next = "BACK", reply = "In the stocks, traveller, is where you'll do it, and I'll be glad to put you there.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "When did you last see Lord Barov?", next = "xbarov" },
         { text = "What do you do when your shift ends?", next = "xshift" },
         { text = "You are dead. Look at your hands.", next = "xhands" },
@@ -228,7 +228,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I man the cannons of Caer Darrow, and I watch the lake for raiders, as Lord Barov ordered. Nothing has come across the water in a very long time, but I keep watching, because those are my orders." } },
-      again = { { id = "h_again", text = "What else? Make it quick, I'm on watch." } },
+      again = { { id = "h_again", text = "Make it quick, I'm on watch." } },
       choices = {
         { text = "A gunner who sleeps at his post betrays the whole town.", next = "BACK", reply = "Aye, and I've never slept once at mine. Not once, in all the years I've stood here.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Nobody attacks by water. You could nap, and no one would know.", next = "BACK", reply = "I would know, friend, and if the boats ever come, the town would know too.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -366,7 +366,7 @@ P:NPC {
         { text = "Who rides with you on patrol?", next = "xwho" },
         { text = "I'm a paladin. Your horse is a spirit too.", next = "xpal", when = { class = "PALADIN" } },
         { text = "Your horse looks like a ghost too.", next = "horse" },
-        { text = "Why ride in circles?", next = "circles" },
+        { text = "You keep riding in circles.", next = "circles" },
         { text = "Have you seen anything strange?", next = "strange" },
         { text = "Tell me about the Barov guard.", next = "hm_guard" },
         { text = "What lies past the end of your circuit?", next = "hm_beyond" },
@@ -396,7 +396,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     circles = {
-      lines = { { id = "c_default", text = "Because those are my orders, and because I can't seem to find the road out of town. Every time I turn for the bridge, I find myself back at the gate." } },
+      lines = { { id = "c_default", text = "Orders are orders. And I can't seem to find the road out of town: every time I turn for the bridge, I find myself back at the gate." } },
       choices = {
         { text = "Then keep riding. Someone has to guard this place.", next = "BACK", reply = "Aye. Someone has to.", fx = { align = { light = -1 } } },
         { text = "You should be at rest. I'll pray for you.", next = "BACK", reply = "Rest? That sounds... very fine, traveller. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
@@ -659,7 +659,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Bartholomew, of the Deathguard. I keep the peace in Brill and tell newcomers where things are, since nobody else here has the patience for it." } },
-      again = { { id = "h_again", text = "What else? I've nothing but time, and a great deal of road to watch." }, { id = "h_again2", text = "Ask away. The dead are better listeners than the living." } },
+      again = { { id = "h_again", text = "I've nothing but time, and a great deal of road to watch." }, { id = "h_again2", text = "The dead are better listeners than the living." } },
       choices = {
         { text = "Where should I go, around here?", next = "directions" },
         { text = "What threatens Brill?", next = "threats" },
@@ -713,7 +713,7 @@ P:NPC {
       },
     },
     crusade = {
-      lines = { { id = "c_default", text = "Because we remind them of what they lost, and because hating the dead is easier than mourning them. Some of them were our neighbours, once, which makes it all the more tiresome." } },
+      lines = { { id = "c_default", text = "Tiresome, isn't it? Hating the dead is easier than mourning them, and we remind them of what they lost. Some of us were their neighbours, once." } },
       choices = { { text = "Then the fault is theirs. Something else.", next = "BACK" } },
     },
     before = {
@@ -816,14 +816,14 @@ P:NPC {
         { id = "x3_andorhal2_1", text = "Some nights, and then I remind myself that a clerk who refused to sign would only have been replaced by one who would, since the cult had a hundred willing hands in that town. So you tell me, since you're standing here: is a man who did his duty blind still guilty?" },
       },
       choices = {
-        { text = "No. You did your duty, and the cult did the rest.", next = "BACK", reply = "That's what the Executor tells me, more or less. I'd like to believe it on the days it's quiet.", fx = { align = { order = 1 } } },
+        { text = "No. You did your duty, and the cult did the rest.", next = "BACK", reply = "The Executor tells me the same, more or less. I'd like to believe it on the days it's quiet.", fx = { align = { order = 1 } } },
         { text = "Yes. Duty doesn't excuse what you put your name to.", next = "BACK", reply = "Hard, but I've said the same to myself. I'll keep standing this post, then, by way of paying it off.", fx = { align = { order = -1 } } },
         { text = "I won't judge that. Let's talk of something else.", next = "BACK" },
       },
     },
     hello = {
       lines = { { id = "h_default", text = "Morris, Deathguard of Brill. I watch the road and count the supplies, and lately the second job worries me more than the first." } },
-      again = { { id = "h_again", text = "More? Fine, but be quick; the carts don't count themselves." }, { id = "h_again2", text = "Ask, then. I'll keep one eye on the road." } },
+      again = { { id = "h_again", text = "More? Fine, but be quick; the carts don't count themselves." }, { id = "h_again2", text = "I'll keep one eye on the road while you talk." } },
       choices = {
         { text = "What's wrong with the supplies?", next = "supplies" },
         { text = "How do the Deathguard keep discipline?", next = "discipline" },
@@ -1125,7 +1125,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Meadowrun, an elder, and I stand here because the ancestors wished someone to bear witness to this broken land. Seekers who come to me carry honour from elder to elder through the festival." } },
-      again = { { id = "h_again", text = "Ask, child. The dark does not hurry me." }, { id = "h_again2", text = "Speak your mind. The ancestors are listening as well." } },
+      again = { { id = "h_again", text = "Child, the dark does not hurry me." }, { id = "h_again2", text = "Your mind is yours to share; the ancestors are listening as well." } },
       choices = {
         { text = "Why stand in such a cursed place?", next = "why" },
         { text = "I come to honour you, elder.", next = "honour", when = { questActive = TODO_QUEST("Meadowrun the Elder") } },
@@ -1151,14 +1151,14 @@ P:NPC {
     },
 
     w9_tell2 = {
-      lines = { { id = "w9_tell2_d", text = "Because grief needs a witness, and I have no living kin left who need my watching. I have stood at Hyjal and seen my own people burned, and I learned that the only cruelty worse than death is being forgotten after it." } },
+      lines = { { id = "w9_tell2_d", text = "I stood at Hyjal and saw my own people burned, and I learned that the only cruelty worse than death is being forgotten after it. Grief needs a witness, and I have no living kin left who need my watching." } },
       choices = {
         { text = "Then I'll remember them too.", next = "BACK", reply = "That is a gift, child. Carry it gently." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the dead here were never honoured, only raised and made to walk. Someone must remember them as they were, farmers and children and soldiers, and not as the Scourge made them." } },
+      lines = { { id = "w_default", text = "Farmers and children and soldiers, that is what they were, not what the Scourge made them. The dead here were never honoured, only raised and made to walk, and someone must remember them as they were." } },
       choices = {
         { text = "Do the ancestors of the humans come too?", next = "humans" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1187,7 +1187,7 @@ P:NPC {
       choices = { { text = "Then I'll join them. Something else.", next = "BACK" } },
     },
     kaldorei = {
-      lines = { { id = "ka_default", text = "Because grief is grief, whatever land it falls on. We lost Hyjal's forests to the same Legion that sent the Scourge here, and I would not have these people mourn alone." } },
+      lines = { { id = "ka_default", text = "We lost Hyjal's forests to the same Legion that sent the Scourge here. Grief is grief, whatever land it falls on, and I would not have these people mourn alone." } },
       choices = { { text = "Ishnu-alah, elder. Something else.", next = "BACK" } },
     },
   
@@ -1296,7 +1296,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Moonstrike, and I am one of the elders the festival remembers. My spirit keeps watch at Scholomance, where the Cult of the Damned teaches its students to raise the dead." },
         { id = "h_q", when = { questActive = TODO_QUEST("Moonstrike the Elder") }, text = "You have come to honour the elders, and you have come a long and dangerous way to do it. Take this coin of ancestry, and remember me kindly." },
       },
-      again = { { id = "h_again", text = "What else, young one? Speak gently; the dead behind these doors do not sleep." } },
+      again = { { id = "h_again", text = "Gently, young one; the dead behind these doors do not sleep." } },
       choices = {
         { text = "Why does your spirit linger here, of all places?", next = "why" },
         { text = "What is the Lunar Festival?", next = "festival" },
@@ -1332,7 +1332,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because someone must remember the dead properly in a place that only uses them. While I keep vigil, the necromancers cannot claim that every soul here belongs to them." } },
+      lines = { { id = "wh_default", text = "While I keep vigil, the necromancers cannot claim that every soul here belongs to them. Someone must remember the dead properly in a place that only uses them." } },
       choices = {
         { text = "That is a noble vigil.", next = "BACK", reply = "It is only a quiet one. But thank you.", fx = { affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },

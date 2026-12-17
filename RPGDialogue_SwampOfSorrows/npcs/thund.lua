@@ -65,7 +65,7 @@ P:NPC {
     },
     op_horde_trust = {
       lines = {
-        { id = "opht_default", text = "That's what I tell myself on the good nights, and it's a comfort to hear it from living lips. Thank you, friend; it makes the waiting lighter." },
+        { id = "opht_default", text = "I tell myself so on the good nights, and it's a comfort to hear it from living lips. Thank you, friend; it makes the waiting lighter." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -87,8 +87,8 @@ P:NPC {
           text = "You wear the Alliance's colours, but my captain called you a friend, and that's enough for a dead tauren. Stand easy." },
       },
       again = {
-        { id = "h_again", text = "Ask, friend. I've all the time the dead have, which is to say all of it." },
-        { id = "h_again2", text = "What else would you know? Speak gently; the captain is listening." },
+        { id = "h_again", text = "I've all the time the dead have, friend, which is to say all of it." },
+        { id = "h_again2", text = "Gently, now; the captain is listening." },
       },
       choices = {
         { text = "How did you die?", next = "death" },

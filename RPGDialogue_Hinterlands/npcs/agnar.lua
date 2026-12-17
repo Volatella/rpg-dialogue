@@ -44,7 +44,7 @@ P:NPC {
     },
     w2_trouble2 = {
       lines = {
-        { id = "w2_trouble2_l", text = "Because he chose me tae grieve at, an' a gryphon's grief is a long thing. His rider fell at Shadra'Alor tae a Vilebranch spear. I'll climb that ledge every mornin' till Thunderclaw decides he's done mournin'." },
+        { id = "w2_trouble2_l", text = "Shadra'Alor, a Vilebranch spear, an' his rider gone. Thunderclaw chose me tae grieve at, an' a gryphon's grief is a long thing. I'll climb that ledge every mornin' till he decides he's done mournin'." },
       },
       choices = {
         { text = "Let me ask you about something else, Agnar.", next = "BACK" },
@@ -85,8 +85,8 @@ P:NPC {
           text = "A druid at the Peak! The gryphons'll love ye, an' I'll be jealous, for they never look at me like that." },
       },
       again = {
-        { id = "h_again", text = "What else? I've chicks tae feed, but they'll wait a moment." },
-        { id = "h_again2", text = "Ask away, friend." },
+        { id = "h_again", text = "I've chicks tae feed, but they'll wait a moment." },
+        { id = "h_again2", text = "I've time for you, friend." },
       },
       choices = {
         { text = "Tell me about faerie dragons.", next = "faerie" },

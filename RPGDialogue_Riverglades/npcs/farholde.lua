@@ -100,8 +100,8 @@ P:NPC {
           text = "Sergeant Riftan says you've no more love for the Horde than he has. Good; the Riverglades could use a few more who remember." },
       },
       again = {
-        { id = "h_again", text = "What else? The day's short and the Riverglades are long." },
-        { id = "h_again2", text = "Go on." },
+        { id = "h_again", text = "The day's short and the Riverglades are long." },
+        { id = "h_again2", text = "I'm listening." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask, then. I'm not sleeping anyway." },
       },
       choices = {
@@ -449,7 +449,7 @@ P:NPC {
         { id = "xdr_default", text = "Nothing grows right around Sunnyglade any more, and Gretchen's gryphons won't fly near the old mage tower there. Heal it if you can, druid, though I'd rather you helped me cut out the rot first." },
       },
       choices = {
-        { text = "I'll mend what they've spoiled. The land comes first.", next = "BACK", reply = "Then you'll have my thanks, and Gretchen's too, if her birds fly again.", fx = { align = { light = 1 } } },
+        { text = "I'll mend what they've spoiled. The land comes first.", next = "BACK", reply = "Gretchen will thank you, if her birds fly again, and so will I.", fx = { align = { light = 1 } } },
         { text = "Burn the rot out. The land will forgive us.", next = "BACK", reply = "Fire might do it, and I'd not stop you. Just mind the farms.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -650,9 +650,9 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Oh, a dwarf shaman! I've read about the orcs' shamans and the tauren's, but never a dwarf's, and I'm sorry, I'm already writing notes." },
       },
       again = {
-        { id = "h_again", text = "What else? Stop me if I wander." },
+        { id = "h_again", text = "More, if you like, and stop me if I wander." },
         { id = "h_again2", text = "Yes? I've lost my place anyway." },
-        { id = "h_again3", text = "Go on. I'll try to answer in under a minute, though I won't manage it." },
+        { id = "h_again3", text = "I'll try to answer in under a minute, though I won't manage it." },
       },
       choices = {
         { text = "Tell me about Farholde.", next = "farholde" },
@@ -725,7 +725,7 @@ P:NPC {
       },
     },
     fa_ask_bolvar = {
-      lines = { { id = "fqb_default", text = "That's what I tell Demar, and he looks at me as though I'd suggested we surrender the keep. You may be right about the regent, mind; it's the nobles I'd never trust with a pen." } },
+      lines = { { id = "fqb_default", text = "I tell Demar so, and he looks at me as though I'd suggested we surrender the keep. You may be right about the regent, mind; it's the nobles I'd never trust with a pen." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     fa_ask_forgot = {
@@ -832,7 +832,7 @@ P:NPC {
     warlock_tool = {
       lines = { { id = "wt_default", text = "Mine doesn't talk back, but the Hammer's trinkets do, and I suspect yours does too. I'll trust you, for now. Demar won't, so keep your little friend out of his sight." } },
       choices = {
-        { text = "What I keep answers to me, and I'm not ashamed of it.", next = "BACK", reply = "Then you're braver than me. I'll keep mine in a box, and you keep yours on a leash.", fx = { align = { light = -1 } } },
+        { text = "What I keep answers to me, and I'm not ashamed of it.", next = "BACK", reply = "Braver than me. I'll keep mine in a box, and you keep yours on a leash.", fx = { align = { light = -1 } } },
         { text = "I'd be rid of it, if the power came any other way.", next = "BACK", reply = "I'm glad to hear it. I'd be rid of mine too, if I knew how.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -910,7 +910,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust the animals. Get rid of those things.", next = "BACK", reply = "You may be right, and the dogs certainly agree. I'll keep them in the box until I know more.", fx = { align = { light = 1 } } },
-        { text = "Animals fear fire too, and we still use fire.", next = "BACK", reply = "That's what I tell myself, but the dogs don't flinch from fire. I'll keep studying.", fx = { align = { light = -1 } } },
+        { text = "Animals fear fire too, and we still use fire.", next = "BACK", reply = "Fire, yes, but the dogs don't flinch from fire. I'll keep studying.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -921,7 +921,7 @@ P:NPC {
       },
       choices = {
         { text = "I wouldn't touch those things for any price, Ashe.", next = "BACK", reply = "Good. They're not worth it, believe me, and they hum at night.", fx = { align = { honor = 1 } } },
-        { text = "Anything's worth stealing, to the right buyer.", next = "BACK", reply = "Then you'd be explaining yourself to me within the hour, and to Demar after. I'd rather you didn't.", fx = { align = { honor = -1 } } },
+        { text = "Anything's worth stealing, to the right buyer.", next = "BACK", reply = "You'd be explaining yourself to me within the hour, and to Demar after. I'd rather you didn't.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1135,8 +1135,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. I've fought cultists who talk to things in the fog, and I'll need a minute to decide whether you're any different." },
       },
       again = {
-        { id = "h_again", text = "What else? Eyes on the ridge while you ask." },
-        { id = "h_again2", text = "Go on, quietly." },
+        { id = "h_again", text = "Eyes on the ridge while you ask." },
+        { id = "h_again2", text = "Keep it quiet, if you would." },
       },
       choices = {
         { text = "You look like you've been out here a long while.", next = "long" },
@@ -1282,7 +1282,7 @@ P:NPC {
         { id = "xdr_default", text = "Birds stopped first, then the deer, and now even the frogs keep quiet along the stream by the Shroud. Ashe says it's the trinkets listening, and I say whatever's listening doesn't want company." },
       },
       choices = {
-        { text = "I'll cleanse that stream, whatever it costs.", next = "BACK", reply = "Then you'll have my thanks, and the frogs', if they ever start singing again.", fx = { align = { light = 1 } } },
+        { text = "I'll cleanse that stream, whatever it costs.", next = "BACK", reply = "The frogs will thank you, if they ever start singing again, and so will I.", fx = { align = { light = 1 } } },
         { text = "Let the woods stay quiet. Kill the cultists first.", next = "BACK", reply = "First, yes, and then the woods. I'll take that order.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1469,7 +1469,7 @@ P:NPC {
         { id = "xro_default", text = "Willow bark and clean linen, if you can find them, and I won't ask too closely where you found them. Farholde's stores are thin, and the Light has never told me a borrowed bandage heals any worse." },
       },
       choices = {
-        { text = "I'll pay for every bandage I bring.", next = "BACK", reply = "Then you're more honest than most, and I'll thank you for it.", fx = { align = { honor = 1 } } },
+        { text = "I'll pay for every bandage I bring.", next = "BACK", reply = "More honest than most, and I'll thank you for it.", fx = { align = { honor = 1 } } },
         { text = "I'll bring them. Don't ask from where.", next = "BACK", reply = "I won't, friend. The sick don't care where linen comes from.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1575,8 +1575,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Shh. The cat's watching you, and the cat doesn't like strangers, so stand still." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a century or two of patience, but the little one hasn't." },
-        { id = "h_again2", text = "Go on, quietly." },
+        { id = "h_again", text = "I've a century or two of patience, but the little one hasn't." },
+        { id = "h_again2", text = "Softly, please, if you have more to ask." },
       },
       choices = {
         { text = "Whose child is that?", next = "child" },
@@ -1688,7 +1688,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the gate when the bell rings.", next = "BACK", reply = "Good. It rang three times last week, so you'll not wait long. Bring your own torch; ours keep going missing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I go where the fighting is, not where I'm told.", next = "BACK", reply = "Then you'll find the fighting at the gate, whether you're told or not. It always comes there.", fx = { align = { order = -1 } } },
+        { text = "I go where the fighting is, not where I'm told.", next = "BACK", reply = "The fighting will find you at the gate, whether you're told or not. It always comes there.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1861,7 +1861,7 @@ P:NPC {
       },
     },
     brienne_why = {
-      lines = { { id = "bw_default", text = "Because it's hers." } },
+      lines = { { id = "bw_default", text = "It's hers. That's the whole of it." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     best = {
@@ -1890,7 +1890,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep it empty. That stall is his memorial too.", next = "BACK", reply = "You're right, and I'm glad someone said it. The stall stays empty.", fx = { align = { order = 1 } } },
-        { text = "Then I'll take it. The living need it more.", next = "BACK", reply = "Then you'll take it, and you'll treat the horse in it well. Sir Howard would want it used.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then I'll take it. The living need it more.", next = "BACK", reply = "Take it, and treat the horse in it well. Sir Howard would want it used.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1941,7 +1941,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlk_default", text = "Because they've more sense than people. They smell what you've been near, and it isn't anything that grew in a field, so I don't hold it against you, but I'll ask you not to touch them." },
+        { id = "xlk_default", text = "Trust a horse's nose before your own. They smell what you've been near, and it isn't anything that grew in a field. I don't hold it against you, but I'll ask you not to touch them." },
       },
       choices = {
         { text = "All right, I'll keep my hands off them.", next = "BACK", reply = "Thank you. They'll calm down, given a little time.", fx = { affinity = 1, align = { light = 1 } } },
@@ -1952,12 +1952,12 @@ P:NPC {
     remounts = {
       lines = { { id = "rm_default", text = "We breed our own, from the lines the Brotherhood brought east in the Second War. Ships don't carry horses out here, and the goblins quote me prices that would make a dwarf faint." } },
       choices = {
-        { text = "Why not pay the goblins' price?", next = "remounts_goblins" },
+        { text = "The goblins have horses. Couldn't you just pay their price?", next = "remounts_goblins" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     remounts_goblins = {
-      lines = { { id = "rmb_default", text = "Because a horse raised in these glades knows the fog and the river, and one off a boat from Tanaris knows sand. Melbin, the goblin who runs the port, calls me sentimental, and he's right, but my horses come home." } },
+      lines = { { id = "rmb_default", text = "My horses come home; that's the difference. One raised in these glades knows the fog and the river, and one off a boat from Tanaris knows sand. Melbin, the goblin who runs the port, calls me sentimental, and he's right." } },
       choices = {
         { text = "Raise your own. A goblin's horse won't know the fog.", next = "BACK", reply = "That's my thinking too. A horse raised here knows the fog, and the fog kills.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Riders need horses now. Pay the goblin.", next = "BACK", reply = "They do, and I know it, and I hate it. I'll talk to Melbin, but I'll not like it.", fx = { align = { order = -1 } } },
@@ -2099,7 +2099,7 @@ P:NPC {
         { id = "xhc_default", text = "Menethil, under a dwarf handler who never once let me wear gloves. Treat a gryphon like a falcon and it'll take your hand; treat it like a dwarf, with respect and a little ale, and you'll get on fine." },
       },
       choices = {
-        { text = "Respect first. A beast knows when you mean it.", next = "BACK", reply = "That's what my handler said too, and he was right. You'll do well with them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Respect first. A beast knows when you mean it.", next = "BACK", reply = "My handler said so too, and he was right. You'll do well with them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A firm hand works better than respect.", next = "BACK", reply = "Then they'll show you otherwise, and the scars will remind you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2111,7 +2111,7 @@ P:NPC {
       },
       choices = {
         { text = "Good. I prefer my work without witnesses.", next = "BACK", reply = "Good. My birds keep quiet, and so do I.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'd rather land in daylight and be seen.", next = "BACK", reply = "Then you'll land where everyone's looking, which is your choice. My birds don't mind either way.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather land in daylight and be seen.", next = "BACK", reply = "Everyone will be looking, which is your choice. My birds don't mind either way.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2129,7 +2129,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmg_default", text = "Because a portal can't show you the Riverglades from above, and my birds can, fog and all. Besides, nobody ever tipped a portal." },
+        { id = "xmg_default", text = "Nobody ever tipped a portal, for one. And can a portal show you the Riverglades from above? My birds can, fog and all." },
       },
       choices = {
         { text = "Time matters more than views. Portals win.", next = "BACK", reply = "Maybe for you. My birds will still be here when you change your mind.", fx = { align = { order = 1 } } },
@@ -2155,7 +2155,7 @@ P:NPC {
       },
       choices = {
         { text = "Find her some mutton. She's earned a little comfort.", next = "BACK", reply = "I've tried, and Melbin charges a fortune for it. Still, she's worth it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Hunger will settle it. Don't spoil her.", next = "BACK", reply = "That's what Demar says, and I'll not tell him you agreed. She'll come round.", fx = { align = { light = -1 } } },
+        { text = "Hunger will settle it. Don't spoil her.", next = "BACK", reply = "Demar says so, and I'll not tell him you agreed. She'll come round.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2243,7 +2243,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid at a forge. That's new, and I'll not ask what you need iron for." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Your totems are good stone, and I'd forge you a mace to match if I had the coal." },
       },
-      again = { { id = "h_again", text = "What else?" }, { id = "h_again2", text = "Go on; the hammer's not listening." } },
+      again = { { id = "h_again", text = "Something else? The bellows can rest a moment." }, { id = "h_again2", text = "The hammer's not listening." } },
       choices = {
         { text = "Show me what you've got.", next = "BUSINESS" },
         { text = "Iron seems short around here.", next = "iron" },
@@ -2368,7 +2368,7 @@ P:NPC {
         { id = "xdr_default", text = "From the scraps at Turner's logging camp, mostly. I'll not burn a good tree when a bad branch will do, if that's what you came to ask." },
       },
       choices = {
-        { text = "Thank you. Take only what's already fallen.", next = "BACK", reply = "That's what I do, and the forest doesn't seem to mind.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Thank you. Take only what's already fallen.", next = "BACK", reply = "I do just that, and the forest doesn't seem to mind.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Walls need iron and iron needs fire. Burn what you must.", next = "BACK", reply = "I'll burn what I must and not a twig more. The forest's done enough for us.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

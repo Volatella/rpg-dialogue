@@ -54,16 +54,16 @@ P:NPC {
           text = "Lotwil hasn't stopped talking about the rock elemental samples you brought him, and I'm the one who has to label them. Thank you, I suppose, in the way one thanks a person for more homework." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a mortar going, and Lotwil's humming, which is never a good sign." },
-        { id = "h_again2", text = "Ask away. If you hear a whine from the cart, lie flat." },
-        { id = "h_again3", text = "Go on, I'm listening. I'm always listening; it's how I know when to duck." },
+        { id = "h_again", text = "I've a mortar going, and Lotwil's humming, which is never a good sign." },
+        { id = "h_again2", text = "If you hear a whine from the cart, lie flat. Otherwise, carry on." },
+        { id = "h_again3", text = "Talk away. I'm always listening; it's how I know when to duck." },
       },
       choices = {
         { text = "What is Lotwil trying to do?", next = "plan" },
         { text = "Do you need help?", next = "work" },
         { text = "What's the Enlightened Assembly?", next = "assembly" },
         { text = "What's Servo?", next = "servo" },
-        { text = "Why work for him, if you expect the worst?", next = "why" },
+        { text = "You expect the worst, yet you still work for him?", next = "why" },
         { text = "I'm an alchemist too.", next = "xalch", when = { profession = "Alchemy" } },
         { text = "Good day, Lucien.", next = "END" },
       },
@@ -172,9 +172,9 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because he's brilliant, and brilliant people need someone to write down what they did before they forget. And because, when it does work, I'd like to have been there." },
+        { id = "wy_default", text = "He's brilliant, and brilliant people need someone to write down what they did before they forget it all. Besides, on the day it finally works, I'd like to have been standing there with my pencil." },
         { id = "wy_warm", when = { disposition = { min = 65 } },
-          text = "Because I was a junior clerk in Gnomeregan's alchemy halls, and when the city fell, Lotwil was the only one who wrote to ask if I was alive. He offered me a job in the same letter, and I've never had a reason to leave." },
+          text = "When Gnomeregan fell, I was a junior clerk in the alchemy halls, and Lotwil was the only one who wrote to ask if I was alive. He offered me a job in the same letter. I've never found a reason to leave since." },
       },
       choices = {
         { text = "That's a good reason to stay.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -184,7 +184,7 @@ P:NPC {
 
     xalch = {
       lines = {
-        { id = "xa_default", text = "Then you'll appreciate the stoneshield draught: it's crushed elemental earth suspended in something that doesn't make you sick. Mostly doesn't, I should say, and I'd value a second opinion on the dosage." },
+        { id = "xa_default", text = "You'll appreciate the stoneshield draught: it's crushed elemental earth suspended in something that doesn't make you sick. Mostly doesn't, I should say, and I'd value a second opinion on the dosage." },
       },
       choices = {
         { text = "Test it slowly. Never rush a new brew.", next = "BACK", reply = "Slowly, yes, a drop at a time, and with a bucket nearby. You're a careful alchemist, and I like that very much.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
@@ -255,7 +255,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "Then you'll know the Sign at once: black iron, heavy runes, and not one line more than it needs. I mean no insult to your kin when I say their exiled cousins were fine smiths, whatever else they became." },
+        { id = "xd_default", text = "You'll know the Sign at once: black iron, heavy runes, and not one line more than it needs. I mean no insult to your kin when I say their exiled cousins were fine smiths, whatever else they became." },
       },
       choices = {
         { text = "None taken. A good forge is a good forge.", next = "BACK", fx = { affinity = 1 } },
@@ -295,8 +295,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else? Speak freely; there's no one to overhear but the vultures." },
-        { id = "h_again2", text = "Go on. I'll answer what I can, and I'll tell you plainly when I can't." },
-        { id = "h_again3", text = "What else? The fire's low, but there's tea, if you've a cup." },
+        { id = "h_again2", text = "I'll answer what I can, and I'll tell you plainly when I can't." },
+        { id = "h_again3", text = "The fire's low, but there's tea, if you've a cup." },
       },
       choices = {
         { text = "Who is Krasus?", next = "krasus" },
@@ -346,7 +346,7 @@ P:NPC {
     },
     ravine_dragons = {
       lines = {
-        { id = "rd_default", text = "Because they serve Deathwing still, or what's left of his will, and the Badlands are close to his old roosts. They're cunning and old and very patient, and I'd advise you never to believe one of them, whatever face it wears." },
+        { id = "rd_default", text = "They serve Deathwing still, or what's left of his will, and his old roosts lie close by. Old, cunning and very patient, the lot of them. Never believe one, whatever face it wears; that's the only advice I have." },
       },
       choices = {
         { text = "Then they should be hunted down, every one.", next = "BACK", reply = "Every one, yes, though that is a task for armies and not for one tired envoy. I'll settle for keeping them chained.", fx = { align = { light = -1 }, learn = { "black_dragonflight" } } },
@@ -399,7 +399,7 @@ P:NPC {
 
     secret = {
       lines = {
-        { id = "sc_default", text = "Because I gave my word, and because the less that's known about this, the fewer people go looking for it. I'm sorry; I know how it sounds, and I'd distrust me too." },
+        { id = "sc_default", text = "I gave my word, and some things are safer the fewer people go looking for them. I know how that sounds. In your boots, I'd distrust me too." },
       },
       choices = {
         { text = "A promise kept is worth respecting.", next = "BACK", reply = "Thank you, that means more than you know. My word is one of the few things I have left that's entirely mine.", fx = { align = { honor = 1 }, affinity = 1 } },

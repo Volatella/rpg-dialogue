@@ -132,8 +132,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, a dwarf, who talks to air! Come sit and have a beer, it's better than what your spirits share." },
       },
       again = {
-        { id = "h_again", text = "What else would ye ask of a dwarf at his still? Ask quickly, before all the barley goes ill." },
-        { id = "h_again2", text = "Go on, then, and ask, for the mash needs a stir, and I'll answer ye straight, or as straight as I were." },
+        { id = "h_again", text = "Quick, now, afore all the barley goes ill." },
+        { id = "h_again2", text = "The mash needs a stir, an' I'll answer ye straight, or as straight as I were." },
       },
       choices = {
         { text = "Let me see what you're selling.", next = "BUSINESS" },
@@ -340,7 +340,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The line's slack, so I've time." },
-        { id = "h_again2", text = "Go on, ask. Fish don't mind a bit of talk." },
+        { id = "h_again2", text = "Fish don't mind a bit of talk, so ask." },
       },
       choices = {
         { text = "What's biting on this coast?", next = "fish" },
@@ -382,7 +382,7 @@ P:NPC {
       lines = { { id = "md_default", text = "A few adventurers have, and they come back every time. Some say we should burn the huts and be done with it, and some say the shore was theirs before it was ours, and I've stopped knowing which I believe." } },
       choices = {
         { text = "Burn them out. People need this shore.", next = "BACK", reply = "Maybe, but they'll only come back angrier, I reckon. Still, I'd not stop you.", fx = { align = { light = -1 } } },
-        { text = "Share the shore. Fighting them only brings more.", next = "BACK", reply = "That's what I've come round to, mostly. The sea's big enough, if we let it be.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Share the shore. Fighting them only brings more.", next = "BACK", reply = "I've come round to the same, mostly. The sea's big enough, if we let it be.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -398,7 +398,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because the fish are still here, even if the farmers aren't. The Defias don't bother a man with nothing but a boat and a bucket, and the Furlbrows and Saldeans are still hanging on, so I'm not the last fool in Westfall." } },
+      lines = { { id = "s_default", text = "Nobody bothers a man with nothing but a boat and a bucket, not even the Defias. The fish are still here, even if the farmers aren't, and the Furlbrows and Saldeans are hanging on, so I'm not the last fool in Westfall." } },
       choices = {
         { text = "That's not foolish, Kriggon. It's stubborn courage.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },

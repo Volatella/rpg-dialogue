@@ -57,13 +57,13 @@ P:NPC {
           text = "A hundred Stonesplinters, if the lads are countin' right, an' they usually are when it's somebody else's tally. Ye're near enough a Mountaineer yerself now." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Speak up, for my ears have been ringin' since the Second War." },
+        { id = "h_again", text = "Louder, friend, for my ears have been ringin' since the Second War." },
       },
       choices = {
         { text = "I've killed a hundred Stonesplinters, Wallbang.", next = "dd_wb_100", when = { killed = { name = "Stonesplinter", min = 100 } } },
         { text = "Tell me about the statues.", next = "statues" },
         { text = "How bad are the troggs here?", next = "troggs" },
-        { text = "Why do they call you Wallbang?", next = "name" },
+        { text = "How did you earn the name Wallbang?", next = "name" },
         { text = "That rifle's seen more care than most babes.", next = "rifle" },
         { text = "Who gives the orders out here?", next = "captain" },
         { text = "Gnomes made the best rifles once, you know.", next = "gnome", when = { race = "Gnome" } },
@@ -172,7 +172,7 @@ P:NPC {
 
     name = {
       lines = {
-        { id = "nm_default", text = "Because I once put a shot through the wall o' the Stoutlager Inn, an' Hearthstove never let me forget it. It was a rat, mind, an' I got it, so I call that a fair shot." },
+        { id = "nm_default", text = "Ha! The Stoutlager Inn still has the hole. I put a shot through its wall once, an' Hearthstove never let me forget it. It was a rat, mind, an' I got it, so I call that a fair shot." },
       },
       choices = {
         { text = "That's a fine name to earn, Wallbang.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -229,7 +229,7 @@ P:NPC {
     },
     w2_count_read = {
       lines = {
-        { id = "w2_count_read_l0", text = "Because I wrote \"the dam is on fire\" on page thirty, as a test, an' no one sent so much as a bucket. I've no' told Rugelfuss, an' I'll thank ye no' tae either." },
+        { id = "w2_count_read_l0", text = "Page thirty, friend. I wrote that the dam was on fire, as a test, an' no one sent so much as a bucket. I've no' told Rugelfuss, an' I'll thank ye no' tae either." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -284,7 +284,7 @@ P:NPC {
     },
     idol = {
       lines = {
-        { id = "id_default", text = "Because his diggers turned up carved things in the deep earth before the troggs came out, an' he's no' keen on folk askin' whether one led tae the other. I've written it down, an' I'll keep writin' it down until somebody wiser reads it." },
+        { id = "id_default", text = "Carved things, dug up in the deep earth before the troggs came out. Ironband's no' keen on folk askin' whether one led tae the other. I've written it down, an' I'll keep writin' it down until somebody wiser reads it." },
       },
       choices = {
         { text = "Who would be wiser?", next = "idol_wise" },
@@ -394,7 +394,7 @@ P:NPC {
     },
     w2_scary_once = {
       lines = {
-        { id = "w2_scary_once_l0", text = "That's what Wallbang said, when I told him. He said he froze his first time too, against a gnoll, an' then he said it was a very big gnoll, which I think he added for my sake." },
+        { id = "w2_scary_once_l0", text = "Wallbang said the same, when I told him. He said he froze his first time too, against a gnoll, an' then he said it was a very big gnoll, which I think he added for my sake." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -486,7 +486,7 @@ P:NPC {
         { text = "Don't copy heroes. Find your own way.", next = "BACK", fx = { align = { order = -1 } },
           reply = "My own way? I hadnae thought o' that. I'll write it in the book." },
         { text = "Good. Learn from your elders and follow them.", next = "BACK", fx = { align = { order = 1 } },
-          reply = "That's what my father said too. I'll keep at it." },
+          reply = "My father said so too. I'll keep at it." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

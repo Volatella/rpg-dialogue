@@ -47,7 +47,7 @@ P:NPC {
         { id = "h_nelf", when = { race = "NightElf" }, text = "A Kaldorei. Our people were friends once, long ago, before the fire came to Hyjal and the forest went bad. Gorn would like to be friends again, if your people are willing." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask of Gorn?" },
+        { id = "h_again", text = "Gorn listens. What would you ask of him?" },
         { id = "h_again2", text = "Gorn is listening. Speak." },
       },
       choices = {
@@ -123,7 +123,7 @@ P:NPC {
     },
     deadwood_hate = {
       lines = {
-        { id = "dh_default", text = "Because we remind them of what they were, Gorn thinks, and some small part of them still knows it. A mad furbolg hates a sane one the way a sick wolf hates the healthy pack." },
+        { id = "dh_default", text = "A sick wolf hates the healthy pack, outsider. Gorn thinks it is the same with the Deadwood: we remind them of what they were, and some small part of them still knows it." },
       },
       choices = {
         { text = "Then they still remember something.", next = "deadwood_save" },
@@ -174,10 +174,10 @@ P:NPC {
     },
     trust_ask = {
       lines = {
-        { id = "ta_default", text = "Because there are fewer Timbermaw every winter, and more Deadwood. Now Gorn will ask you something, outsider: why do you help furbolgs at all, when your own people have wars enough?" },
+        { id = "ta_default", text = "Count the Timbermaw each winter and there are fewer; count the Deadwood and there are more. That is the whole of it. Now Gorn will ask you something, outsider: why do you help furbolgs at all, when your own people have wars enough?" },
       },
       choices = {
-        { text = "Because it's right. Nobody else is helping you.", next = "trust_answer", fx = { affinity = 2, trait = { kind = 1 } } },
+        { text = "It's right, and nobody else is helping you.", next = "trust_answer", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "The road north matters to me. That's honest enough.", next = "trust_answer", fx = { trait = { honest = 1 } } },
         { text = "Coin and the occasional recipe, mostly.", next = "trust_answer", fx = { affinity = -1, trait = { greedy = 1 } } },
       },
@@ -311,8 +311,8 @@ P:NPC {
           text = "You've done much for the hold, {class}, and so I'll speak to you as I'd speak to one of our own. Ask what you like about the totems; I'll tell you what I know and say so when I'm guessing." },
       },
       again = {
-        { id = "h_again", text = "What else do you seek?" },
-        { id = "h_again2", text = "Go on, {class}. The totems aren't going anywhere, more's the pity." },
+        { id = "h_again", text = "Is there more you seek?" },
+        { id = "h_again2", text = "The totems aren't going anywhere, {class}, more's the pity." },
       },
       choices = {
         { text = "What is a ritual totem?", next = "totem" },
@@ -367,7 +367,7 @@ P:NPC {
       },
       choices = {
         { text = "Then burn every totem you can find.", next = "BACK", reply = "Burning feels like the right answer, I know, but the ash still carries what was in it. Burn them if you must, {class}, but bury the ash deep.", fx = { align = { order = -1 } } },
-        { text = "Study them first. You can't unlearn what you don't understand.", next = "BACK", reply = "Yes, and that's what the elders won't hear from me. If we don't understand them, we'll be making them again in a hundred years.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Study them first. You can't unlearn what you don't understand.", next = "BACK", reply = "Yes, and that's what the elders won't hear from me. Leave them a mystery and we'll be making them again in a hundred years.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -401,7 +401,7 @@ P:NPC {
     destroy = {
       big = true,
       lines = {
-        { id = "d_default", text = "Because each one was a furbolg's prayer before it was a demon's, and burning it feels like burning the last thing that furbolg made with a sane heart. Some of the elders say I'm sentimental, and they may be right." },
+        { id = "d_default", text = "Some of the elders say I'm sentimental, and they may be right. Each one was a furbolg's prayer before it was a demon's, and burning it feels like burning the last thing that furbolg made with a sane heart." },
       },
       choices = {
         { text = "You're right to keep them. Their makers deserve that much.", next = "BACK", reply = "Thank you, and I'll keep that in mind when the elders shout. Someone's grandmother carved these with her own hands.", fx = { affinity = 1, align = { light = 1 } } },
@@ -547,7 +547,7 @@ P:NPC {
           text = "A druid comes to Meilosh's packs. The Timbermaw made gear for the druids who walked with us, long ago, and some of the old patterns still remember it." },
       },
       again = {
-        { id = "h_again", text = "What else? Meilosh is listening." },
+        { id = "h_again", text = "Meilosh is listening." },
         { id = "h_again2", text = "Another question, outsider? Ask it." },
       },
       choices = {
@@ -576,7 +576,7 @@ P:NPC {
     loyal_slow = {
       big = true,
       lines = {
-        { id = "ls_default", text = "Because the last outsiders who came quickly wanted our tunnels for their own wars. Meilosh would rather wait a year for a true friend than open his packs to a false one in a day." },
+        { id = "ls_default", text = "A year is a short wait for a true friend. The last outsiders who came quickly wanted our tunnels for their own wars, and Meilosh will not open his packs to a false one in a day." },
       },
       choices = {
         { text = "A wise rule. Trust should be earned slowly.", next = "BACK", reply = "Meilosh is glad you see it, outsider. Come back often, and one day Meilosh will open his packs for you.", fx = { affinity = 1, align = { order = 1 } } },
@@ -631,7 +631,7 @@ P:NPC {
       },
     },
     hold2 = {
-      lines = { { id = "hd2_default", text = "Because the elders say the sickness came from outside, and that the Timbermaw cannot stand alone against it forever. Meilosh does not always agree with the elders, but he does as they say, and he watches the tunnels, and he counts who comes back." } },
+      lines = { { id = "hd2_default", text = "Meilosh watches the tunnels, and he counts who comes back. The elders say the sickness came from outside, and that the Timbermaw cannot stand alone against it forever. Meilosh does not always agree with the elders, but he does as they say." } },
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     gate = {

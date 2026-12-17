@@ -88,7 +88,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_2 = {
-      lines = { { id = "op_dead_r2", text = "That's what the burying side says, and I can't say it's wrong, only that it's harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
+      lines = { { id = "op_dead_r2", text = "The burying side says so, and I can't say it's wrong, only that it's harder on my watchers. Go and say it at Raven Hill, then, and see if the graves agree." } },
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_3 = {
@@ -96,7 +96,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Commander.", next = "BACK" } },
     },
     op_dead_4 = {
-      lines = { { id = "op_dead_r4", text = "Then you know better than any of us what Fel is building up there. I'll tell the council a northerner said it, and for once they might listen." } },
+      lines = { { id = "op_dead_r4", text = "You know better than any of us what Fel is building up there. I'll tell the council a northerner said it, and for once they might listen." } },
       choices = { { text = "I had something else on my mind, Commander.", next = "BACK" } },
     },
     xcl_scholo = {
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Listen. My watchmen hear too late, and the dead don't make much noise until they're on you. If your spirits can give us a moment's warning, that's worth a dozen swords." } },
       choices = {
         { text = "Put me on the roster, Commander. I'll keep the watch properly.", next = "BACK", reply = "You're on it, then, from dusk tonight. Keep your eyes on the cemetery road and your ears on whatever you listen to.", fx = { align = { order = 1 } } },
-        { text = "I'll listen my own way and report when I choose.", next = "BACK", reply = "Then you'll report to me all the same, whatever you choose, because this is my town. I don't keep anyone who doesn't.", fx = { align = { order = -1 } } },
+        { text = "I'll listen my own way and report when I choose.", next = "BACK", reply = "Choose what you like, but report to me all the same, because this is my town. I don't keep anyone who doesn't.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -134,7 +134,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "Wards cost silver and mages, and Stormwind sends me neither, so we make do with lamps and loud men. If you can light a lamp that won't go out when the fog rolls in, I'll take that over any ward." } },
       choices = {
-        { text = "Lamps and good order, then. I'll help.", next = "BACK", reply = "Then you're more useful than half the mages Stormwind's ever promised me. Report to the south gate at dusk, and bring your own oil, because Stormwind never sends any.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Lamps and good order, then. I'll help.", next = "BACK", reply = "Lamps and order beat half the mages Stormwind's ever promised me. Report to the south gate at dusk, and bring your own oil, because Stormwind never sends any.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Your watch needs fire, not lamps.", next = "BACK", reply = "Fire is what the fog swallows first, mage, and then my men are blind and burnt. Lamps and order, or nothing at all.", fx = { align = { order = -1 } } },
         { text = "What's the worst thing your watch faces?", next = "morladim" },
       },
@@ -152,7 +152,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Your armour in front of my farmers when the dead come up the cemetery road, and the Light at your back so they've something worth standing behind. I can't give you a title or a wage, only a post at the gate and my thanks." } },
       choices = {
         { text = "Give me the post. I don't need a title to do my duty.", next = "BACK", reply = "Then it's yours, and the gate is the worst one in the town. Thank you, paladin, and I don't say that lightly.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Duty's one thing, Commander. I'll want proper pay for it.", next = "BACK", reply = "Then you'll be waiting a long time, because Stormwind pays me in letters. If you stay anyway, I'll not forget it.", fx = { align = { honor = -1 } } },
+        { text = "Duty's one thing, Commander. I'll want proper pay for it.", next = "BACK", reply = "Stormwind pays me in letters, so you'll be waiting a long time. If you stay anyway, I'll not forget it.", fx = { align = { honor = -1 } } },
         { text = "Let's talk of something else, Commander.", next = "BACK" },
       },
     },
@@ -200,7 +200,7 @@ P:NPC {
     al_xnelf_2 = {
       lines = {
         { id = "alx2_default",
-          text = "Because I wear this rank in a kingdom where half the officers call me Lord Ello's kinswoman before they call me Commander. Knowing there's a whole army across the sea where nobody would blink at me helps on the long nights." },
+          text = "I wear this rank in a kingdom where half the officers call me Lord Ello's kinswoman before they call me Commander. On the long nights, it helps to know there's a whole army across the sea where nobody would blink at me." },
       },
       choices = {
         { text = "Nobody would blink, Commander. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -229,7 +229,7 @@ P:NPC {
           reply = "It does, and I've buried watchers who hesitated. Even so, I'll not have it said Darkshire burns its own like the north had to.",
           fx = { align = { light = -1 }, opinion = { undeath = "burn" } } },
         { text = "Bury them again, with their names. They were ours.", next = "BACK",
-          reply = "That's what I tell the watch, and some nights I even believe it's worth the shovel. Thank you for saying it.",
+          reply = "I tell the watch so, and some nights I even believe it's worth the shovel. Thank you for saying it.",
           fx = { align = { light = 1 }, opinion = { undeath = "mourn" }, affinity = 1 } },
         { text = "There are Lordaeron folk in the Watch?", next = "hu_alt_3" },
       },
@@ -298,8 +298,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I'll put you on the watch roster like everyone else, but tell me first: can your spirits see the things in the trees before they reach my men?" },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, because the lamps won't light themselves." },
-        { id = "h_again2", text = "Go on. I've a shift change in an hour and nothing better to do until then." },
+        { id = "h_again", text = "Be quick about it, because the lamps won't light themselves." },
+        { id = "h_again2", text = "I've a shift change in an hour and nothing better to do until then." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask, then, and keep half an eye on the gate while you do." },
       },
       choices = {
@@ -468,7 +468,7 @@ P:NPC {
 
     priest = {
       lines = {
-        { id = "pr_default", text = "Then you're welcome here. The ones back from Raven Hill don't sleep, and some of them ask whether the dead up there feel anything. I've no answer for them, but you might." },
+        { id = "pr_default", text = "You're welcome here. The ones back from Raven Hill don't sleep, and some of them ask whether the dead up there feel anything. I've no answer for them, but you might." },
       },
       choices = {
         { text = "I'll sit with them tonight.", next = "BACK", reply = "Thank you, truly, because they've had nobody but me, and I've run out of things to say to them. Bring a candle, for the dark seems to sit heavier on them after midnight.", fx = { affinity = 3, standing = { darkshire = 2 }, align = { light = 1 } },
@@ -579,7 +579,7 @@ P:NPC {
       },
     },
     hunter_prints = {
-      lines = { { id = "chp_default", text = "Then you've been near Brightwood Grove or the old mill road, and you were lucky to come back. Mark the place on Daltry's map, and don't go there again alone." } },
+      lines = { { id = "chp_default", text = "Brightwood Grove or the old mill road, I'd guess, and you were lucky to come back. Mark the place on Daltry's map, and don't go there again alone." } },
       choices = {
         { text = "I'll mark it.", next = "BACK", fx = { affinity = 1, standing = { darkshire = 1 } } },
         { text = "Alone is how I hunt.", next = "BACK", fx = { trait = { brave = 1 } } },

@@ -48,11 +48,11 @@ P:NPC {
       },
     },
     op_r1 = {
-      lines = { { id = "op_r1_default", text = "Then you and I would have hanged a good share of the Horde in the old days. I'm glad there are fewer of them left to hang." } },
+      lines = { { id = "op_r1_default", text = "You and I would have hanged a good share of the Horde in the old days. I'm glad there are fewer of them left to hang." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "That's what the Shadow Council said, every last one of them, right up until the demons wore them like cloaks." } },
+      lines = { { id = "op_r2_default", text = "The Shadow Council said the same, every last one of them, right up until the demons wore them like cloaks." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_r3 = {
@@ -60,7 +60,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "That's what they all say, warlock. Come back in ten years and say it to me again." } },
+      lines = { { id = "op_r4_default", text = "They all say so, warlock. Come back in ten years and say it to me again." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     hello = {
@@ -76,7 +76,7 @@ P:NPC {
           text = "A tauren. Your druids are always telling us the furbolgs are a sick people and not a wicked one, and maybe that's so, but sick or not, one of them killed my husband." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly, as an orc should." },
+        { id = "h_again", text = "Plainly, as an orc should." },
         { id = "h_again2", text = "You're still here. Ask, then, and then go and earn some honor in that forest." },
       },
       choices = {
@@ -149,7 +149,7 @@ P:NPC {
     },
     post = {
       lines = {
-        { id = "p_default", text = "Because it's the closest I can be to where he fell, and because the post needs every hand it has. Felwood doesn't care who's grieving, so I keep watch with the others and wait for news." },
+        { id = "p_default", text = "He fell somewhere out there, and this is as close as I can stand to it. The post needs every hand it has, too. Felwood doesn't care who's grieving, so I keep watch with the others and wait for news." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

@@ -47,8 +47,8 @@ P:NPC {
           text = "A troll! Good, you'll know how to laugh at a bad situation; my brother never learned." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've got all evening and a full pot, and an orc never turns away a guest at his fire." },
-        { id = "h_again2", text = "Go on. Talking keeps the cold off." },
+        { id = "h_again", text = "I've got all evening and a full pot, friend, and an orc never turns away a guest at his fire." },
+        { id = "h_again2", text = "Talking keeps the cold off." },
       },
       choices = {
         { text = "How do you still smile out here?", next = "smile" },
@@ -63,7 +63,7 @@ P:NPC {
       },
     },
     smile = {
-      lines = { { id = "s_default", text = "Because if I don't, nobody will, and a camp with no laughter in it is a camp waiting to be buried. I grieve the twelve we lost in the ruins as much as my brother does, I just do it with my mouth turned the other way." } },
+      lines = { { id = "s_default", text = "Somebody has to, and my brother won't. A camp with no laughter in it is a camp waiting to be buried. I grieve the twelve we lost in the ruins as much as he does; I just do it with my mouth turned the other way." } },
       choices = {
         { text = "That takes its own kind of strength.", next = "smile_stance" },
         { text = "Doesn't it feel like pretending?", next = "smile_stance" },
@@ -114,7 +114,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     warrior = {
-      lines = { { id = "w_default", text = "Because a frown never turned an axe, friend, and a smile has turned a few duels my way when the other orc wondered what I knew that he didn't. Try it sometime." } },
+      lines = { { id = "w_default", text = "Ever watched an orc wonder what the smiling one knows that he doesn't? A smile has turned a few duels my way like that, and a frown never turned an axe. Try it sometime, friend." } },
       choices = { { text = "Maybe I will.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     spirits = {

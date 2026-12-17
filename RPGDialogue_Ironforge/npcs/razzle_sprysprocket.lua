@@ -61,7 +61,7 @@ P:NPC {
       },
       choices = {
         { text = "Stormwind should have opened its gates to every gnome.", next = "BACK",
-          reply = "That's what I think too, and I'm going to have it engraved on my machine, very small, where only a gnome can read it.",
+          reply = "I think so too, and I'm going to have it engraved on my machine, very small, where only a gnome can read it.",
           fx = { align = { light = 1 }, opinion = { humans = "distrust" } } },
         { text = "A kingdom can't take everyone. Stormwind did what it could.", next = "BACK",
           reply = "Perhaps, but they found room for the gnomes who could make them money, and that's the sort of sum even a sugar cake can't sweeten.",
@@ -121,8 +121,8 @@ P:NPC {
           text = "A dwarf! Your folk have been so kind about letting us crowd into Kharanos. I keep meaning to bake something, but the oven's full of parts." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk and solder at the same time." },
-        { id = "h_again2", text = "Go on, go on, for Ozzie's not listening anyway!" },
+        { id = "h_again", text = "I can talk and solder at the same time, so fire away." },
+        { id = "h_again2", text = "Anything you like, because Ozzie's not listening anyway!" },
       },
       choices = {
         { text = "What happened at Gnomeregan?", next = "gnomeregan" },

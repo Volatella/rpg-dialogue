@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The elements came first for my people, and the Light is a stranger to us. But we came to the Horde with our own odd gifts and were given a place to stand, and I would offer you the same welcome the tauren offered us." } },
       choices = {
-        { text = "Then I'll honour that welcome, and earn it.", next = "BACK", reply = "Then you are already halfway to earning it, and I will tell the camp so. They worry the tauren will tire of us, and you give me something better to tell them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll honour that welcome, and earn it.", next = "BACK", reply = "Halfway to earning it already, and I will tell the camp so. They worry the tauren will tire of us, and you give me something better to tell them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I've earned my place already, Ayessa.", next = "BACK", reply = "Perhaps you have, and I will not count anyone's deeds for them. Still, the tauren were not obliged to take us in, and I like to remind myself of that each morning.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -103,7 +103,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "We need friends more than we need blades, but a friend with a blade is welcome at Gev'rek. The plains are new to us, and the gnolls and the goblins do not care whose guests we are, so a warrior who stands with us honours the welcome Thunder Bluff gave us." } },
       choices = {
-        { text = "I'll stand with Gev'rek, Elder, as the Horde does.", next = "BACK", reply = "Then you are welcome at our fire, and the gnolls will learn to think twice about Gev'rek. The tauren gave us this ground, and we would keep it well.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand with Gev'rek, Elder, as the Horde does.", next = "BACK", reply = "Welcome to our fire, then, and the gnolls will learn to think twice about Gev'rek. The tauren gave us this ground, and we would keep it well.", fx = { align = { honor = 1 } } },
         { text = "Your people should learn to guard themselves, Elder.", next = "BACK", reply = "We are learning, and quickly, I promise you that. But no people stands alone on new ground, as the tauren taught us when they took us in.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -174,8 +174,8 @@ P:NPC {
         { text = "Winds be with you.", next = "END", fx = { affinity = 1, standing = { gevrek = 1 } } },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The wind is gentle today, and so is my patience." },
-        { id = "h_again2", text = "Speak, then. Gev'rek keeps no secrets from its friends, or few, and the ones it keeps are mostly about whose turn it is to haul water." },
+        { id = "h_again", text = "The wind is gentle today, and so is my patience." },
+        { id = "h_again2", text = "Gev'rek keeps no secrets from its friends, or few, and the ones it keeps are mostly about whose turn it is to haul water." },
       },
     },
     xorig_totem = {
@@ -191,7 +191,7 @@ P:NPC {
     shaman = {
       big = true,
       lines = {
-        { id = "sh_default", text = "Then you carry the oldest thing we brought down from the sky. Our patrons fell silent, but the elements did not, and every Windshaper who learns to hear them is proof that the wind didn't abandon us entirely." },
+        { id = "sh_default", text = "The wind, is it? You carry the oldest thing we brought down from the sky. Our patrons fell silent, but the elements did not, and every Windshaper who learns to hear them is proof that the wind didn't abandon us entirely." },
       },
       choices = {
         { text = "I'll serve the elements, as our people always have.", next = "BACK", reply = "Then the wind is glad of you, and so am I. Every Windshaper who hears it is a promise kept to those who came before.", fx = { affinity = 2, align = { order = 1 } } },
@@ -445,7 +445,7 @@ P:NPC {
         { text = "Walk with the Earth Mother, Earthfury.", next = "END", fx = { affinity = 1 } },
       },
       again = {
-        { id = "mu_h_again1", text = "Ask what you will. The fire has plenty of wood, and I have patience enough for both of us." },
+        { id = "mu_h_again1", text = "Plenty of wood is on the fire, and I have patience enough for both of us." },
         { id = "mu_h_again2", text = "There is more on your mind, I think. Speak it, and let the wind carry off what does not matter." },
         { id = "mu_h_again3", when = { race = "Tauren" }, text = "Go on, child of the plains. An elder who will not answer questions is only a stone with horns." },
       },
@@ -640,7 +640,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll soothe them before I strike anything.", next = "BACK",
-          reply = "Then you have learned the first lesson the Ring teaches. The elements remember those who were gentle with them when they were hurt.",
+          reply = "The Ring teaches that lesson first, and you have it already. The elements remember those who were gentle with them when they were hurt.",
           fx = { affinity = 2, align = { light = 1 } } },
         { text = "Their anger is strength. I'll put it to use.", next = "BACK",
           reply = "Many young shamans think so, and some of them learn otherwise in time. Be careful, for the spirits will not always want to be put down again.",

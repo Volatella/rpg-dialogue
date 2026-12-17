@@ -55,10 +55,10 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than I'd like, though most of it's the apprentices borrowing and forgetting. Theocritus is certain it's thieves from Jerod's Landing, and I haven't the heart to tell him his own students are the culprits." } },
+      lines = { { id = "xrogue_default", text = "Now and then, though most of it's the apprentices borrowing and forgetting. Theocritus is certain it's thieves from Jerod's Landing, and I haven't the heart to tell him his own students are the culprits." } },
       choices = {
         { text = "Tell him the truth, Dawn. He ought to know.", next = "BACK", reply = "I know he ought to, and one day I'll find the nerve. Until then I'll just count the scrolls twice.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let him blame strangers. It keeps the peace.", next = "BACK", reply = "That's what I've been doing, and it seems to work, mostly. The apprentices owe me more than they know.", fx = { align = { honor = -1 } } },
+        { text = "Let him blame strangers. It keeps the peace.", next = "BACK", reply = "I've been doing just that, and it seems to work, mostly. The apprentices owe me more than they know.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Dawn.", next = "BACK" },
       },
     },
@@ -76,7 +76,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Scrolls, mostly: a little strength or stamina, written into the page and spent in one breath. They're for the moment a gnoll has you pinned, not for showing off at the inn." } },
       choices = {
         { text = "I'll keep one for the hard moment and fight fair until then.", next = "BACK", reply = "That's the wise way, and the scrolls will last longer for it. Mind the gnolls on the road.", fx = { align = { order = 1 } } },
-        { text = "I'll read every one I can afford before a fight.", next = "BACK", reply = "Then you'll be very strong for a very short time, and very poor after. I'll sell them to you all the same.", fx = { align = { order = -1 } } },
+        { text = "I'll read every one I can afford before a fight.", next = "BACK", reply = "Very strong for a very short time, and very poor after. I'll sell them to you all the same.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -95,8 +95,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because Morganth was a sorcerer of your sort once, and he's camped across the river in Redridge wanting this tower for his own. My master looks at anyone who smells of brimstone and sees Morganth, which isn't fair to you, though I can't say it's unwise of him." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because Morganth was a sorcerer of your sort once, and he's camped across the river in Redridge wanting this tower for his own. If my master came down and saw that thing watching me from your heel, he'd not stop to ask whether you were any different, so perhaps keep it away from the windows." },
+        { id = "xlock_default", text = "See that smoke across the river? That's Morganth's camp in Redridge, and he was a sorcerer of your sort once, before he wanted this tower for his own. My master looks at anyone who smells of brimstone and sees Morganth, which isn't fair to you, though I can't say it's unwise of him." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "There's a sorcerer called Morganth camped across the river in Redridge, and he was your sort once, before he wanted this tower. If my master came down and saw that thing watching me from your heel, he'd not stop to ask whether you were any different, so perhaps keep it away from the windows." },
       },
       choices = {
         { text = "He's right to be careful. I'd never bargain the way Morganth did.", next = "BACK", reply = "I'm glad to hear it, and I'll tell him you said so. He'll not believe me, but I'll tell him.", fx = { align = { light = 1 } } },
@@ -115,7 +115,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than Master Theocritus would ever admit, because Morganth's gnolls have been creeping about Redridge, and books don't stop spears. He calls your order 'the hammer school', but he says it the way you'd speak of weather you can't argue with." } },
+      lines = { { id = "xapala_default", text = "Quite a few, whatever Master Theocritus says, because Morganth's gnolls have been creeping about Redridge, and books don't stop spears. He calls your order 'the hammer school', but he says it the way you'd speak of weather you can't argue with." } },
       choices = {
         { text = "I'll stand between his books and those gnolls gladly.", next = "BACK", reply = "That's kind of you, and he'd be grateful, though he'd never say so. Mind the stairs.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "His wards can stand without me. I'm nobody's doorman.", next = "BACK", reply = "Fair enough, and I'll not press you. He'd say the same about himself.", fx = { align = { honor = -1 } } },
@@ -137,8 +137,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, up all these stairs? Mind the shelves, please, and keep your spirits from rearranging anything. Theocritus notices everything except the dust on his own desk." },
       },
       again = {
-        { id = "h_again", text = "What else can I help you with? I've a delivery list to finish." },
-        { id = "h_again2", text = "Ask, please, because it's very quiet up here most days." },
+        { id = "h_again", text = "I've a delivery list to finish, but I can spare a minute more." },
+        { id = "h_again2", text = "Please, stay a while; it's very quiet up here most days." },
       },
       choices = {
         { text = "Show me your goods.", next = "BUSINESS" },
@@ -171,7 +171,7 @@ P:NPC {
       lines = { { id = "tm_default", fx = { learn = { "morganth" } }, text = "A mage who studied in Stormwind and was cast out for meddling with shadow. He sits in a tower in Redridge now, commanding gnolls, and Master Theocritus has made watching him his life's work." } },
       choices = {
         { text = "Watching isn't enough. Someone should end him.", next = "BACK", reply = "Master Theocritus would like that, though he'd never say it aloud. Morganth's tower is across the river in Redridge.", fx = { align = { order = -1 } } },
-        { text = "Patience is wiser than charging into a mage's tower.", next = "BACK", reply = "That's what my master says, and he's been patient a long while. I sometimes wonder if he's waiting for someone else to do it.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Patience is wiser than charging into a mage's tower.", next = "BACK", reply = "My master says the same, and he's been patient a long while. I sometimes wonder if he's waiting for someone else to do it.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -256,7 +256,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because a blade holds an enchantment for years, and I've always wondered how long a living oak might hold one. Theocritus says the tree would have something to say about it, and I suppose you'd know better than either of us whether it would mind." } },
+      lines = { { id = "xdruid_default", text = "Oh, I've always wondered about that! A blade holds an enchantment for years, so how long might a living oak hold one? Theocritus says the tree would have something to say about it, and I suppose you'd know better than either of us whether it would mind." } },
       choices = {
         { text = "It would mind. Living things aren't yours to inscribe, Kitta.", next = "BACK", reply = "You're probably right, and I'd not want to hurt it. I'll stick to blades.", fx = { align = { honor = 1 } } },
         { text = "If the tree takes no harm, I see no reason not to try.", next = "BACK", reply = "That's just what I hoped you'd say! I'll try it on a little sapling first, gently.", fx = { align = { honor = -1 }, affinity = 1 } },
@@ -279,7 +279,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Oh, all sorts, a sharper eye or a steadier string, so bring me a bow someday and we'll find out together. And your {pet}! I wonder whether a collar could take an enchantment, though I suspect it would rather you didn't try." },
       },
       choices = {
-        { text = "I'll trust my own aim before any enchantment.", next = "BACK", reply = "Then you're a better hunter than most who come up here. Come back if you change your mind.", fx = { align = { order = 1 } } },
+        { text = "I'll trust my own aim before any enchantment.", next = "BACK", reply = "A better hunter than most who come up here, I'd say. Come back if you change your mind.", fx = { align = { order = 1 } } },
         { text = "If it makes the shot surer, enchant whatever you like.", next = "BACK", reply = "Wonderful, I've been dying to try one on a bow! Bring it up whenever you like.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -288,8 +288,8 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Every mage should at least try, because a spell lasts a moment but an enchantment lasts as long as the blade does. Theocritus says it's a craft for people who can't hold their concentration, which I think is exactly why he's never managed it." } },
       choices = {
-        { text = "A disciplined mage should master the patient crafts too.", next = "BACK", reply = "That's what I've always said, and it's lovely to hear a mage agree. You'll make a fine enchanter.", fx = { align = { order = 1 } } },
-        { text = "Spells are for living in the moment. Leave the runes to crafters.", next = "BACK", reply = "That's what Theocritus says too, and he's wrong as well. Come back when you're bored of moments.", fx = { align = { order = -1 } } },
+        { text = "A disciplined mage should master the patient crafts too.", next = "BACK", reply = "Oh, I've always said so, and it's lovely to hear a mage agree. You'll make a fine enchanter.", fx = { align = { order = 1 } } },
+        { text = "Spells are for living in the moment. Leave the runes to crafters.", next = "BACK", reply = "Theocritus says the same, and he's wrong as well. Come back when you're bored of moments.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -340,8 +340,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Oh, a shaman! Can your spirits feel enchantments? I've always wondered whether a rune hums to anyone but the person who wrote it." },
       },
       again = {
-        { id = "h_again", text = "What else? I could talk about this all afternoon, and I usually do." },
-        { id = "h_again2", text = "Go on, ask me anything. Well, anything about enchanting." },
+        { id = "h_again", text = "Oh, I could talk about this all afternoon, and I usually do." },
+        { id = "h_again2", text = "Anything you like. Well, anything about enchanting." },
       },
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },
@@ -373,7 +373,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     tower = {
-      lines = { { id = "t_default", text = "Because Master Theocritus lets me, and because it's quiet, and because the city's mages look down their noses at a craft that makes boots better. Up here nobody laughs at me for it." } },
+      lines = { { id = "t_default", text = "Master Theocritus lets me, it's quiet, and the city's mages look down their noses at a craft that makes boots better. Up here nobody laughs at me for it, which is worth a few hundred stairs." } },
       choices = {
         { text = "Do the city's mages really look down on it?", next = "tower_city" },
         { text = "I'd like to talk about something else.", next = "BACK" },

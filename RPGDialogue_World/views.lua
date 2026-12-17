@@ -27,7 +27,7 @@ P:Views { topic = "_any", views = {
     { id = "c", when = { disposition = { max = 34 } }, text = "Don't make a habit of thanking me, because it doesn't change what's between us." },
   } },
   { id = "doubt", text = "I've heard it told differently, and I'm not sure who to believe.", fx = { trait = { skeptical = 1 } }, replies = {
-    { id = "a", text = "Then you heard it from someone who wasn't there. Believe whoever you like, {class}, but I know what I saw and what I was told by those who did." },
+    { id = "a", text = "Whoever told you wasn't there. Believe whoever you like, {class}, but I know what I saw and what I was told by those who did." },
     { id = "b", text = "Good. Doubt everything you hear, and doubt it twice when it sounds likely; it'll keep you alive." },
     { id = "c", when = { disposition = { min = 60 } }, text = "Fair enough, and I'd not swear to every word of it. I only know what reached me, and stories grow legs on a long road." },
   } },
@@ -99,7 +99,7 @@ P:Views { topic = "rumors", views = {
   } },
   { id = "gossip", text = "People talk too much, and most of it's nonsense.", fx = { align = { order = 1 }, trait = { skeptical = 1 } }, replies = {
     { id = "a", text = "Most of it, aye, but not all of it. The day you stop listening is the day the true one walks right past you." },
-    { id = "b", text = "Then you'll not mind if I keep the next one to myself, {class}, and save my breath for somebody who wants it.", fx = { affinity = -1 } },
+    { id = "b", text = "You'll not mind if I keep the next one to myself, {class}, and save my breath for somebody who wants it.", fx = { affinity = -1 } },
   } },
   { id = "trouble", text = "Sounds like trouble. Good; I could use the work.", fx = { align = { honor = -1, order = -1 }, trait = { brave = 1 } }, replies = {
     { id = "a", text = "Ha! There's always trouble for those who go looking, {class}, so mind it doesn't come looking for you first." },

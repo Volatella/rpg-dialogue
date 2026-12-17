@@ -48,8 +48,8 @@ P:NPC {
           text = "You smell of the same fire as the ones who put me in here. If you've come to ask me questions too, you can save your breath, because I've heard them all already." },
       },
       again = {
-        { id = "h_again", text = "Ask quickly. We don't have long before someone comes to check on me." },
-        { id = "h_again2", text = "What else? Talk while you can; it's been a long time since anyone here spoke kindly." },
+        { id = "h_again", text = "Quickly. We don't have long before someone comes to check on me." },
+        { id = "h_again2", text = "Talk while you can; it's been a long time since anyone here spoke kindly." },
       },
       choices = {
         { text = "Who did you come here with?", next = "trey" },
@@ -179,7 +179,7 @@ P:NPC {
     },
     w_strength2 = {
       lines = {
-        { id = "w_strength2_default", text = "Because if I think about home any longer than that, I start to cry, and they would hear it, and I won't give them that. Trey taught me the counting, of all things. He said paladins do it in long vigils, so the mind has a road to walk." },
+        { id = "w_strength2_default", text = "Honestly? Past a certain number the tears come, and they would hear it, and I won't give them that. Trey taught me the counting, of all things. He said paladins do it in long vigils, so the mind has a road to walk." },
         { id = "w_strength2_w1", when = { class = "PALADIN" }, text = "You'll know the vigil he meant, then. Tell me it really works, when it's longer than a night. I need to believe it does." },
       },
       choices = {

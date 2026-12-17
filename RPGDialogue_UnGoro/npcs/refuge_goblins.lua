@@ -71,7 +71,7 @@ P:NPC {
     hu_shizzle_x = {
       lines = {
         { id = "hux_default", key = true,
-          text = "Because every human in this crater's either a scientist who wants to borrow my parts or a hunter who thinks I'm in the way of his shot, pal. You're not either of those, are ya? You're not holding a notebook." },
+          text = "Every human in this crater's either a scientist who wants to borrow my parts or a hunter who thinks I'm in the way of his shot, pal. You're not either of those, are ya? You're not holding a notebook." },
       },
       choices = {
         { text = "What happened to the parts they borrowed?", next = "BACK",
@@ -127,8 +127,8 @@ P:NPC {
         { id = "h_dd_pterrordax", tags = { "news" }, when = { killed = { name = "Pterrordax", min = 20 } }, text = "There's fewer of those flappin' lizards over the Refuge since you started knockin' them down, pal, and I've been able to work on the flyer with both eyes on the bolts instead of one on the sky. That's worth something to me, on account." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I got nothin' but time and spare bolts." },
-        { id = "h_again2", text = "Go on, ask. Talking keeps me from staring at the sky." },
+        { id = "h_again", text = "I got nothin' but time and spare bolts, pal." },
+        { id = "h_again2", text = "Talking keeps me from staring at the sky." },
       },
       choices = {
         { text = "How did you end up stranded?", next = "stranded" },
@@ -281,6 +281,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    qy_yeti = {
+      lines = {
+        { id = "qy_yeti_d", narr = "He glances over both shoulders before he answers.", text = "Who told you that? It was Umi, wasn't it, pal. That girl up in Everlook built a yeti out of springs and old fur and had some stooge walk it right up behind me while I was counting, and I'm not ashamed to say I left a crate of crystals and both my shoes on the spot." },
+      },
+      choices = {
+        { text = "Did you ever get your shoes back?", next = "qy_shoes" },
+        { text = "So how do you get even with a tinker like Umi?", next = "qy_even" },
+        { text = "A good scare never hurt anybody. That was a fine joke.", next = "qy_joke", fx = { align = { light = -1 } } },
+        { text = "Frightening a friend for a laugh is cruel, whatever the gears.", next = "qy_cruel", fx = { align = { light = 1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    qy_shoes = {
+      lines = { { id = "qy_shoes_d", text = "One of 'em. The other one a raptor took, or a stegodon stepped on it, or Umi's got it nailed over her door as a trophy, which is what I suspect. I walked around on one shoe and a rag for a week, and you know what the scientists charged me for that rag? Nothing, and that was the most humiliating part." } },
+      choices = {
+        { text = "Free charity must sting a goblin.", next = "BACK", reply = "Like a scorpid, pal. I paid 'em back double, just so I could sleep at night.", fx = { affinity = 1 } },
+        { text = "Let's leave your shoes where they lie.", next = "BACK" },
+      },
+    },
+    qy_even = {
+      lines = { { id = "qy_even_d", text = "Listen, listen, you don't get even with a tinker, you get ahead of her. I've got a fella in Gadgetzan building me a mechanical devilsaur, half size, with a roar box made from a ship's foghorn, and the minute it's done I'm shipping it to Winterspring in a crate marked 'pickled herring'." } },
+      choices = {
+        { text = "Does Umi even like pickled herring?", next = "BACK", reply = "Nobody does, pal, and that's how I know she'll open it right away to complain." },
+        { text = "Tell me something else, Quixxil.", next = "BACK" },
+      },
+    },
+    qy_joke = {
+      lines = { { id = "qy_joke_d", text = "Easy for you to say, friend, you weren't the one hopping over hot rocks in your socks! But yeah, all right, it was a good one, and I've told it in three bars since, because a fixer who can laugh at himself gets a lot more drinks bought for him." } },
+      choices = {
+        { text = "So the prank paid for itself in the end.", next = "BACK", reply = "Everything pays for itself if you tell it right, pal.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    qy_cruel = {
+      lines = { { id = "qy_cruel_d", text = "Cruel? Huh. Nobody's ever stuck up for me over that, pal, not once, and the whole Refuge laughed for a month. I'm not saying you're right, mind you, but I'm gonna think about it next time I'm tempted to slip a raptor egg into Larion's lunch pail." } },
+      choices = {
+        { text = "Maybe spare Larion the egg.", next = "BACK", reply = "Maybe. A boiled one, then, for the principle of the thing.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Quixxil, fixer for the Marshal Expedition, which means I get things the scientists need and they don't ask how. The crater's a gold mine, friend, crystals and hides and eggs and scales, and these eggheads are so busy writing it all down they never think to put a price on it." },
@@ -289,11 +329,12 @@ P:NPC {
         { id = "h_dd_devilsaur", tags = { "news" }, when = { killed = { name = "Devilsaur", min = 10 } }, text = "Word around the Refuge is you've been taking down devilsaurs, pal, and that means somewhere out there is a pile of the best leather in Kalimdor going to waste. If you ever want a fixer to move some hide for a reasonable cut, you know where I sit." },
       },
       again = {
-        { id = "h_again", text = "What else can Quixxil do for ya, friend?" },
+        { id = "h_again", text = "Anythin' more Quixxil can do for ya, friend?" },
         { id = "h_again2", text = "Talk fast, pal. Williden walks by every ten minutes." },
       },
       choices = {
         { text = "What does a fixer actually do here?", next = "fixer" },
+        { text = "Is it true somebody scared you with a mechanical yeti?", next = "qy_yeti" },
         { text = "What's worth money in the crater?", next = "worth" },
         { text = "Do the scientists know about your side business?", next = "scientists" },
         { text = "What's devilsaur leather actually worth, Quixxil?", next = "dd_devilsaur", when = { killed = { name = "Devilsaur", min = 10 } } },
@@ -322,7 +363,7 @@ P:NPC {
     },
     dd_devilsaur = {
       lines = {
-        { id = "dd_devilsaur_1", text = "More than you'd believe, pal. The leatherworkers back in the capitals will pay through the nose for it, because it stitches up tough and light and nobody wants to go and get it themselves. I've seen a set of devilsaur leggings sell for more than this whole Refuge cost to build, and I've got the receipts." },
+        { id = "dd_devilsaur_1", text = "Oh, you'd not believe it, pal. The leatherworkers back in the capitals will pay through the nose for it, because it stitches up tough and light and nobody wants to go and get it themselves. I've seen a set of devilsaur leggings sell for more than this whole Refuge cost to build, and I've got the receipts." },
       },
       choices = {
         { text = "I hunt them for the leather. It's good business.", next = "BACK", reply = "Now there's a sensible customer! You and me are gonna get along fine, as long as you remember my cut.", fx = { align = { honor = -1 } } },
@@ -366,7 +407,7 @@ P:NPC {
       },
       choices = {
         { text = "Leave the nests alone. This place should stay wild.", next = "BACK", reply = "Wild, sure, friend, but wild doesn't pay the bills. Fine, fine, I'll ease off the nests a bit, for my conscience.", fx = { align = { order = 1 } } },
-        { text = "The crater's huge. A few eggs won't matter.", next = "BACK", reply = "That's what I keep sayin'! There's a million raptors out there, and nobody's countin' eggs but me.", fx = { align = { order = -1 } } },
+        { text = "The crater's huge. A few eggs won't matter.", next = "BACK", reply = "Exactly! There's a million raptors out there, and nobody's countin' eggs but me.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -480,7 +521,7 @@ P:NPC {
       },
     },
     gb_sm_stamp = {
-      lines = { { id = "gb_sm_stamp_l", text = "That's what I keep telling the old fella! A name's just a sales tool, and mine sells better than his. He gets paid, I get paid, and the raptors get the pointy end. Everybody wins except the raptors." } },
+      lines = { { id = "gb_sm_stamp_l", text = "Tell the old fella that! A name's just a sales tool, and mine sells better than his. He gets paid, I get paid, and the raptors get the pointy end. Everybody wins except the raptors." } },
       choices = {
         { text = "And the raptors don't buy anything.", next = "BACK", reply = "Exactly, pal. Worst customers in the whole crater.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -494,8 +535,8 @@ P:NPC {
         { id = "h_dd_deaths", when = { deaths = { min = 10 } }, text = "You've died a few times down there, pal, I can see it on you, and that tells me you've been bringing the wrong weapon to the crater. Take a look at my stock before you go back down, because a bigger blade is cheaper than another walk from the spirit healer." },
       },
       again = {
-        { id = "h_again", text = "What else, chum? The rack's not getting any lighter." },
-        { id = "h_again2", text = "Ask away, friend. Questions are free; swords aren't." },
+        { id = "h_again", text = "The rack's not getting any lighter, chum." },
+        { id = "h_again2", text = "Questions are free, friend; swords aren't." },
       },
       choices = {
         { text = "What's the best weapon for the crater?", next = "best" },
@@ -544,7 +585,7 @@ P:NPC {
         { id = "d_default", text = "Me? Ha! I hid under a crate while one walked past, and the ground shook so hard the crate fell over and I had to hide under a different crate. That's my one devilsaur story, and I tell it to every customer, so now you've heard it too." },
       },
       choices = {
-        { text = "Smart. Dead merchants don't sell many swords.", next = "BACK", reply = "That's what I say too, friend! A dead merchant's got no inventory and no customers.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Smart. Dead merchants don't sell many swords.", next = "BACK", reply = "Right you are, friend! A dead merchant's got no inventory and no customers.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "You should know the beasts your blades are meant for.", next = "BACK", reply = "Know 'em, sure, friend, from a safe distance under a crate. I know they're big, and that's all the research I need.", fx = { align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

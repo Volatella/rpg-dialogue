@@ -65,7 +65,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the Defias come at night, and nobody wants to be the one running out barefoot. I've seen a man fight off a Defias raid in his nightshirt and one boot, and he was very proud of it." } },
+      lines = { { id = "xwarcl_default", text = "Midnight raids, love. I've seen a man fight off the Defias in his nightshirt and one boot, and he was very proud of it, but nobody wants to be the next one." } },
       choices = {
         { text = "I'll sleep in my boots, then, and be ready.", next = "BACK", reply = "That's the way, and you'll fit right in with the rest of them. Just wipe the mud off before you climb into my beds.", fx = { align = { order = 1 } } },
         { text = "I'll sleep well and let the night watch handle it.", next = "BACK", reply = "Lucky you, then, to sleep so sound in Westfall. The night watch will be glad someone trusts them.", fx = { align = { order = -1 } } },
@@ -87,7 +87,7 @@ P:NPC {
     xrogue = {
       lines = { { id = "xro_default", text = "Don't you dare, {class}. Those are militia who've nothing but those boots, and travellers who'll never come back if they lose their purse under my roof." } },
       choices = {
-        { text = "Your roof, your rules. I'll wipe my boots.", next = "BACK", reply = "That's what I like to hear, love, and the floor thanks you. Welcome to the inn.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Your roof, your rules. I'll wipe my boots.", next = "BACK", reply = "Bless you, love, and the floor thanks you. Welcome to the inn.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Only the ones who can spare it, Heather.", next = "BACK", reply = "Not under my roof, {class}, spare or not. Out you go if I catch you at it.", fx = { align = { honor = -1 } } },
         { text = "Who stays here these days?", next = "guests" },
       },
@@ -151,8 +151,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Mind the dust; it gets everywhere. Most guests sleep in their boots, and I've stopped minding." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the dust on the bench; I've only just swept it." },
-        { id = "h_again2", text = "Ask away while I pour; the militia drink faster than they talk, so I've a moment." },
+        { id = "h_again", text = "Mind the dust on the bench; I've only just swept it. Now, what else?" },
+        { id = "h_again2", text = "The militia drink faster than they talk, so I've a moment while I pour." },
       },
       choices = {
         { text = "I'm the one who killed Old Murk-Eye.", next = "dd_murkeye", when = { killed = { name = "Murk-Eye" } } },
@@ -302,7 +302,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Linen, water and plenty of wishing, since the reagent wagon from Stormwind gets robbed twice as often as the rest. If you've ever conjured water for a militia patrol, you've done more for this hill than my ledger ever has." } },
       choices = {
         { text = "I'll conjure for the patrols. Put it in the ledger.", next = "BACK", reply = "Then I'll put it in the ledger as a miracle, which is what it is. The patrols will thank you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll conjure for whoever pays best, Lewis.", next = "BACK", reply = "Then you'll be conjuring for the Defias, who pay better than I do. Think on that.", fx = { align = { honor = -1 } } },
+        { text = "I'll conjure for whoever pays best, Lewis.", next = "BACK", reply = "The Defias pay better than I do, so you'll be conjuring for them. Think on that.", fx = { align = { honor = -1 } } },
         { text = "What goes in the ledger?", next = "ledger" },
       },
     },
@@ -362,7 +362,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What's next? I've a ledger waiting on me." },
-        { id = "h_again2", text = "Go on, and quickly, before another wagon goes missing." },
+        { id = "h_again2", text = "Quickly, before another wagon goes missing." },
       },
       choices = {
         { text = "Your wagons should be safer now, Quartermaster.", next = "dd_lewis_w", when = { killed = { name = "Defias", min = 50 } } },
@@ -500,7 +500,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They mind the weight, but they don't complain, much. A warrior in plate is like a sack of stones to them, and they'll grumble the whole way to Stormwind, but they'll get you there." } },
       choices = {
         { text = "I'll ride light, for the gryphon's sake.", next = "BACK", reply = "That's kind, and the bird will thank you. They mind the weight more than they say.", fx = { align = { honor = 1 } } },
-        { text = "I'll ride in full armor. The bird can manage.", next = "BACK", reply = "Then you'll hear the grumbling the whole way. Pay no mind, it'll get you there.", fx = { align = { honor = -1 } } },
+        { text = "I'll ride in full armor. The bird can manage.", next = "BACK", reply = "You'll hear the grumbling the whole way. Pay no mind, it'll get you there.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -512,7 +512,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave my beast at the stables and trust it.", next = "BACK", reply = "That's a wise choice, and the birds thank you. The stables here are good.", fx = { align = { order = 1 } } },
-        { text = "My beast goes where I go, on the bird or not.", next = "BACK", reply = "Then you'll walk, I'm afraid, because the birds won't have it. Not after the cat.", fx = { align = { order = -1 } } },
+        { text = "My beast goes where I go, on the bird or not.", next = "BACK", reply = "Walk, I'm afraid, because the birds won't have it. Not after the cat.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -572,7 +572,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Make it quick, the birds are restless." },
-        { id = "h_again2", text = "Go on, then. Quick, before one of them bites somebody." },
+        { id = "h_again2", text = "Quick, before one of them bites somebody." },
       },
       choices = {
         { text = "Show me where I can fly.", next = "BUSINESS" },
@@ -608,7 +608,7 @@ P:NPC {
           reply = "Fair enough, and no offence taken. The birds will sulk, but they sulk about everything.",
           fx = { trait = { reserved = 1 }, npcFlag = { set = { "thor_flirt_no" }, clear = { "thor_flirt_yes" } } } },
         { text = "Stick to your birds, Thor.", next = "BACK",
-          reply = "That's what my mother told me, and she was right as well. Off you go, then, and hold on with your knees.",
+          reply = "My mother told me the same, and she was right as well. Off you go, then, and hold on with your knees.",
           fx = { trait = { stern = 1 }, npcFlag = { set = { "thor_flirt_no" }, clear = { "thor_flirt_yes" } } } },
       },
     },
@@ -646,7 +646,7 @@ P:NPC {
       choices = { { text = "Ha! Now, something else I wanted to ask.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     message = {
-      lines = { { id = "ms_default", text = "Then you want Osric Strang, in Old Town. His shop's called Limited Immunity. Pay the bird's fare and I'll have you there before Lewis finishes fretting." } },
+      lines = { { id = "ms_default", text = "Osric Strang's your man, in Old Town. His shop's called Limited Immunity. Pay the bird's fare and I'll have you there before Lewis finishes fretting." } },
       choices = {
         { text = "Saddle up, then.", next = "BUSINESS" },
         { text = "Something else first.", next = "BACK" },
@@ -734,7 +734,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "South to the Jangolode Mine, or west to the coast, where the Defias have dug in among the old farms. Gryan wants them pushed back, and I want them gone, but I'll settle for pushed back today." } },
       choices = {
         { text = "I'll push them back, and keep pushing.", next = "BACK", reply = "Good, and keep pushing till they're out of Westfall. I'll be watching from the tower.", fx = { align = { order = 1 } } },
-        { text = "I'll go where the fighting's thickest and stay there.", next = "BACK", reply = "Then you'll be where I need you most. I'll point you in the right direction.", fx = { align = { order = -1 } } },
+        { text = "I'll go where the fighting's thickest and stay there.", next = "BACK", reply = "Thickest is where I need you most. I'll point you in the right direction.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -754,7 +754,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "It would, and it would show every Defias on that road exactly where I'm standing, so I keep my tower dark. If you want to help, put your fire on the riders I point at, not on the lamp." } },
       choices = {
         { text = "I'll follow your lead, Riell.", next = "BACK", reply = "Good, and you'll be more use to me than the lamp. I'll point, you burn.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll pick my own targets, scout.", next = "BACK", reply = "Then you'll be guessing, and I'll be watching. Your choice, mage.", fx = { align = { order = -1 } } },
+        { text = "I'll pick my own targets, scout.", next = "BACK", reply = "Guess, then, and I'll be watching. Your choice, mage.", fx = { align = { order = -1 } } },
         { text = "What have you seen on the roads?", next = "see" },
       },
     },
@@ -780,7 +780,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The camps along the Moonbrook road, because that's where they gather before they come at us. Gryan wants them pushed back, but I'd like them broken, and I'm told that's why I'm a scout and not a captain." } },
       choices = {
         { text = "Gryan's plan is sound. We push them back, steadily.", next = "BACK", reply = "Steadily, aye, and I'll keep my opinion to myself. Mostly.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Then I'll break them, and I won't wait for Gryan.", next = "BACK", reply = "Then you'll have a friend in this tower, and Gryan will have a headache. Go break them.", fx = { align = { order = -1 } } },
+        { text = "Then I'll break them, and I won't wait for Gryan.", next = "BACK", reply = "Go break them, and you'll have a friend in this tower. Gryan will have a headache.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Riell.", next = "BACK" },
       },
     },
@@ -806,7 +806,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm watching the road, not you, but talk anyway." },
-        { id = "h_again2", text = "Go on. Up here the wind carries every word, so I'll hear you fine while I watch Moonbrook." },
+        { id = "h_again2", text = "Up here the wind carries every word, so I'll hear you fine while I watch Moonbrook." },
       },
       choices = {
         { text = "I've been keeping your tally busy, Riell.", next = "dd_riell_t", when = { killed = { name = "Defias", min = 80 } } },
@@ -959,10 +959,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a warrior shoots once and then throws the bow down to draw a sword, and I've found my best work in a ditch more than once. Take a plain one, and save the good yew for the ones who'll keep it." } },
+      lines = { { id = "xwarcl_default", text = "I've found my best work lying in ditches more than once. A warrior shoots once, then throws the bow away to draw a sword. Take a plain one, and save the good yew for the ones who'll keep it." } },
       choices = {
-        { text = "Then I'll take the plain one and treat it well.", next = "BACK", reply = "Then you'll get a decent bow and I'll get a decent night's sleep. Fair trade.", fx = { align = { honor = 1 } } },
-        { text = "I'll pay for the best, and do as I like with it.", next = "BACK", reply = "Then you'll pay the full price and the strings besides. Your coin.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll take the plain one and treat it well.", next = "BACK", reply = "Sensible. You get a decent bow and I get a decent night's sleep. Fair trade.", fx = { align = { honor = 1 } } },
+        { text = "I'll pay for the best, and do as I like with it.", next = "BACK", reply = "Full price, then, and the strings besides. Your coin.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -978,7 +978,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "A wand? No, a wand's a stick that's forgotten what it was for. Strings are extra, mind, and wands don't take strings, so I'll leave you to Stormwind's shops on that one." } },
       choices = {
         { text = "Craft takes rules and patience, like yours.", next = "BACK", reply = "That's kind of you, and you're right. Bows and spells both want patience.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll make do with whatever's lying about.", next = "BACK", reply = "Then you'll be making do with sticks, I'd guess. Good luck to you.", fx = { align = { order = -1 } } },
+        { text = "I'll make do with whatever's lying about.", next = "BACK", reply = "Sticks, I'd guess. Good luck to you.", fx = { align = { order = -1 } } },
         { text = "Why is Westfall wood so poor?", next = "wood" },
       },
     },
@@ -986,8 +986,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Once, for a young brother from the Cathedral who couldn't hit a barn door, and I bought it back from him for half the price. Your sort have your own weapons, I'm told, and I'd guess prayer doesn't need a string." } },
       choices = {
-        { text = "My faith is my weapon, William, and it never misses.", next = "BACK", reply = "Then you'll never need a bow from me, and I'll not argue with a priest. Pray for my strings, though; they keep snapping.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Faith's well enough, but I'd rather carry a good bow.", next = "BACK", reply = "Then you'll want a good one, and I'll find you one. Strings extra.", fx = { align = { light = -1 } } },
+        { text = "My faith is my weapon, William, and it never misses.", next = "BACK", reply = "No bow needed, then, and I'll not argue with a priest. Pray for my strings, though; they keep snapping.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Faith's well enough, but I'd rather carry a good bow.", next = "BACK", reply = "A good one, is it? I'll find you one. Strings extra.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, William?", next = "BACK" },
       },
     },
@@ -995,7 +995,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "More often than my family would like, and they'd tell you I'm a fool for it. A farmer with a bow is one more pair of eyes on the hill, and that's worth a few coppers to me." } },
       choices = {
-        { text = "That's right and generous. The weak deserve a way to fight.", next = "BACK", reply = "That's what I tell Gina, and she rolls her eyes. Thank you for saying it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "That's right and generous. The weak deserve a way to fight.", next = "BACK", reply = "I tell Gina so, and she rolls her eyes. Thank you for saying it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Charge them, William. Charity won't keep your bench open.", next = "BACK", reply = "Gina says the same, and she's usually right. I'll keep giving a few away anyway.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, William.", next = "BACK" },
       },

@@ -81,7 +81,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Walk in and take their bandanas, and make it hard enough that they think twice about coming back. The Marshal wants a full count, and I want the vineyard clear before the grapes are ruined." } },
       choices = {
-        { text = "I'll take the bandanas and clear the vineyard.", next = "BACK", reply = "That's what I want to hear, and the Marshal will be glad of the count. Mind the ones in the rows.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the bandanas and clear the vineyard.", next = "BACK", reply = "Exactly right. The Marshal will be glad of the count, and mind the ones in the rows.", fx = { align = { honor = 1 } } },
         { text = "I'll take the bandanas. The vineyard's not my concern.", next = "BACK", reply = "The bandanas will do, friend, and the vineyard will clear itself if you take enough. Off you go.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Willem.", next = "BACK" },
       },
@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They're digging under the vines and stealing candles from the Abbey, and the Marshal's short of men to deal with them. A mage who can clear a burrow without burning the grapes would make my tally a lot shorter." } },
       choices = {
-        { text = "I'll clear the kobolds without harming the vines, deputy.", next = "BACK", reply = "That's what I hoped, and Milly will thank you for it. Mind the vines.", fx = { align = { order = 1 } } },
+        { text = "I'll clear the kobolds without harming the vines, deputy.", next = "BACK", reply = "I hoped you'd say so, and Milly will thank you for it. Mind the vines.", fx = { align = { order = 1 } } },
         { text = "If a few vines burn, the kobolds burn with them.", next = "BACK", reply = "Milly would have your hide for that, and so would I. Find another way, if you please.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "A thief's a thief, whatever he was last year.", next = "BACK",
-          reply = "That's what the Marshal says, and he's right. I only wish they'd stop looking so much like my cousins.",
+          reply = "The Marshal says the same, and he's right. I only wish they'd stop looking so much like my cousins.",
           fx = { align = { order = 1 } } },
         { text = "Talk to them first. Some of them might come home.", next = "BACK",
           reply = "Talk to a Defias? Well, there's no law against it, though Padfoot's not much of a talker. I'll think on it, truly I will.",
@@ -238,7 +238,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a road to watch, and it won't watch itself." },
-        { id = "h_again2", text = "Go on, I'm listening. One eye on the road, mind." },
+        { id = "h_again2", text = "I'm listening, with one eye on the road, mind." },
       },
       choices = {
         { text = "Hogger's dead, Deputy. I thought you'd want to know.", next = "dd_hogger_w", when = { questDone = TODO_QUEST("WANTED: \"Hogger\"") } },
@@ -330,7 +330,7 @@ P:NPC {
     },
     beat = {
       lines = {
-        { id = "b_default", text = "Because I'm not, really; I'm a city guard. I'd be walking a beat in Stormwind if so much of the guard weren't off fighting in other lands, so here I am, deputized and handing out bounties." },
+        { id = "b_default", text = "Truth be told, I'm a city guard. I'd be walking a beat in Stormwind if so much of the guard weren't off fighting in other lands, so here I am, deputized and handing out bounties." },
       },
       choices = {
         { text = "Fighting where?", next = "beat_where" },
@@ -349,7 +349,7 @@ P:NPC {
     westfall = {
       big = true,
       lines = {
-        { id = "wf_default", text = "Then you know them better than I do. Tell the Marshal what you saw out there; he listens to anyone who's lost something to them." },
+        { id = "wf_default", text = "You know them better than I do, then. Tell the Marshal what you saw out there; he listens to anyone who's lost something to them." },
       },
       choices = {
         { text = "I'd rather take it back from them.", next = "BACK", fx = { trait = { stern = 1 }, opinion = { defias = "hardline" } } },

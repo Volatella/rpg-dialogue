@@ -25,8 +25,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because it's a very good soul, thank you, and I've been told it's worth a fortune on the open market! But if you've a curse to spare for those scorpids out in the sand, buddy, I'd call that a fair trade, and I'd not even charge you for the idea." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because it's a very good soul, thank you, and your demon is looking at me like it knows exactly what it's worth! But if you've a curse to spare for those scorpids out in the sand, buddy, I'd call that a fair trade, so long as that thing keeps its distance while we haggle." },
+        { id = "xlock_default", text = "Hey, it's a very good soul, thank you, and I've been told it's worth a fortune on the open market! But if you've a curse to spare for those scorpids out in the sand, buddy, I'd call that a fair trade, and I'd not even charge you for the idea." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Hey, it's a very good soul, thank you, and your demon's looking at me like it knows exactly what it's worth! But if you've a curse to spare for those scorpids out in the sand, buddy, I'd call that a fair trade, so long as that thing keeps its distance while we haggle." },
       },
       choices = {
         { text = "Your soul is safe, Noggle. I'll deal with the scorpids.", next = "BACK", reply = "Whew, that's a relief, buddy, because I was startin' to think you'd brought a contract, and I can't read the small print with this fever.", fx = { affinity = 1, align = { light = 1 } } },
@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "Next time take a guard. The desert punishes the careless.", next = "BACK", reply = "I know, I know, and next time I'll take three, and I'll make them carry the herbs too, while I count.", fx = { align = { order = 1 } } },
-        { text = "Bad luck, nothing more. It could have happened to anyone.", next = "BACK", reply = "That's what I keep sayin', buddy, but Beetix says it only happens to people who don't watch where they put their feet.", fx = { align = { order = -1 } } },
+        { text = "Bad luck, nothing more. It could have happened to anyone.", next = "BACK", reply = "I keep sayin' so, buddy, but Beetix says it only happens to people who don't watch where they put their feet.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter, eh? You lot know where the nasty things nest, buddy, so maybe you can tell me what bit me, because nobody else here will, not even for a fee." },
       },
-      again = { { id = "h_again", text = "What else, buddy? Talkin' hurts, and hurtin' should cost extra, so make it quick." }, { id = "h_again2", text = "Ask, if you must, buddy, but every question's another minute I'm not gettin' better." } },
+      again = { { id = "h_again", text = "Talkin' hurts, buddy, and hurtin' should cost extra, so make it quick." }, { id = "h_again2", text = "Every question's another minute I'm not gettin' better, buddy." } },
       choices = {
         { text = "You look like something chewed you up.", next = "b1_1" },
         { text = "How's Beetix?", next = "b2_1" },
@@ -279,7 +279,7 @@ P:NPC {
           text = "A hunter! You track the beasts, but who tracks the hunter? The swarm does, from beneath, and it is very patient." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! You hear the earth, so surely you hear it too, the slow heartbeat under the sand. Tell me I'm not the only one." },
       },
-      again = { { id = "h_again", text = "Ask while there's still time to ask, for the end draws nearer with every grain of sand!" }, { id = "h_again2", text = "Ask, while there is still time!" } },
+      again = { { id = "h_again", text = "Quickly, while there's still time to ask, for the end draws nearer with every grain of sand!" }, { id = "h_again2", text = "Hurry, while there is still time!" } },
       choices = {
         { text = "What do you think lies beneath the sands, Revelator?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What do you hear beneath these sands, Revelator?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -382,7 +382,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll scout and report as ordered. That's how wars are won.", next = "BACK", reply = "That's the kind of hunter I need, and I'll give you every scrap of credit when your numbers win us a fight.", fx = { align = { order = 1 } } },
-        { text = "I'll strike when I see the chance, orders or not.", next = "BACK", reply = "Then you'll come back with nothing but scars, like the last two fools I sent out, and I'll have one less scout to count on.", fx = { align = { order = -1 } } },
+        { text = "I'll strike when I see the chance, orders or not.", next = "BACK", reply = "The last two fools I sent out said the same, and came back with nothing but scars. I'll have one less scout to count on.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -390,7 +390,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "It needs them badly, and I would say so to the Warchief's face, because the silithid poison every wound they make. Keep my grunts breathing long enough to swing an axe, and I will call you as much a warrior as any of them." } },
       choices = {
-        { text = "Then I'll serve wherever the Horde needs me, Krug.", next = "BACK", reply = "Then you're a warrior in my eyes, priest, and I'll see the Warchief hears your name when this war is done.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll serve wherever the Horde needs me, Krug.", next = "BACK", reply = "You're a warrior in my eyes, priest, and I'll see the Warchief hears your name when this war is done.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I walk my own path, Krug, not the Horde's war effort.", next = "BACK", reply = "Then walk it, priest, but if your path ever leads past my wounded, I'll ask you to stop for a while.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -421,7 +421,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stand my ground and fight beside you.", next = "BACK", reply = "Good. One who stands is worth three who hide, and you'll find I remember the ones who stood.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My pet fights. I stay back and watch.", next = "BACK", reply = "Then your pet had better hold, because when it falls, the bugs will come straight for the one hiding behind it.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "My pet fights. I stay back and watch.", next = "BACK", reply = "Your pet had better hold, because when it falls, the bugs will come straight for the one hiding behind it.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll do my part.", next = "BACK" },
       },
     },
@@ -552,8 +552,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the Twilight's Hammer calls to things it cannot control, and I don't care to find out what answers when something like yours hears the call. You keep a firm hand on your creature, and I'll keep a firm hand on my men, and we'll get along." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the Twilight's Hammer calls to things it cannot control, and your creature is already standing here sniffing the wind toward their camp. Keep a firm hand on it, and I'll keep a firm hand on my men, and if it so much as twitches toward the cult, call it back before I have to." },
+        { id = "xlock_default", text = "The Twilight's Hammer calls to things it cannot control, and I don't care to find out what answers when something like yours hears the call. Keep a firm hand on your creature, and I'll keep a firm hand on my men, and we'll get along." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Twilight's Hammer calls to things it cannot control, and your creature is already sniffing the wind toward their camp. Keep a firm hand on it, and I'll keep a firm hand on my men, and if it so much as twitches toward the cult, call it back before I have to." },
       },
       choices = {
         { text = "A firm hand it is. It answers to me alone.", next = "BACK", reply = "Good. Then I'll trust you, and I'll keep an eye on the cult while you keep both eyes on that thing.", fx = { affinity = 1, align = { order = 1 } } },
@@ -563,7 +563,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I'd like to admit, and more than Krug admits for his own side. The druids do what they can, but they're stretched thin coaxing grass out of poisoned sand, so a priest who'll sit up with the wounded is worth a dozen fresh swords to me." } },
+      lines = { { id = "xapriest_default", text = "Plenty, more than I'd like to admit, and more than Krug admits for his own side. The druids do what they can, but they're stretched thin coaxing grass out of poisoned sand, so a priest who'll sit up with the wounded is worth a dozen fresh swords to me." } },
       choices = {
         { text = "I'll tend the wounded tonight, Horde and Alliance alike.", next = "BACK", reply = "That's the best thing anyone's said to me all week, and I'll see the sentries let you through to every cot.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll tend our own first. The Horde can see to theirs.", next = "BACK", reply = "Then I'll take what I can get, and thank you for it, though Krug's lads bled beside mine, and I won't forget it.", fx = { align = { light = -1 } } },
@@ -649,7 +649,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman of the Alliance! The Horde shamans here hear the swarm under the sand, I'm told, and I'd very much like an Alliance ear on that too." },
         { id = "h_dd_rank", when = { faction = "Alliance", pvpRank = 6 }, text = "You wear a rank the Alliance doesn't hand out to just anyone, {rank}, and I've seen the dispatches that put it on you. The Hold needs blooded soldiers, so long as you remember the orcs across the courtyard are on our side, for now." },
       },
-      again = { { id = "h_again", text = "Anything else?" }, { id = "h_again2", text = "Ask, friend." } },
+      again = { { id = "h_again", text = "Anything else?" }, { id = "h_again2", text = "Yes, friend?" } },
       choices = {
         { text = "What don't the generals understand about the silithids?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "What is the Alliance doing here?", next = "b1_1" },

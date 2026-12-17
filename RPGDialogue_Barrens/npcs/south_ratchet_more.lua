@@ -43,12 +43,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Have another sip while you think of it." },
-        { id = "h_again2", text = "Go on, friend, I've nowhere to be but here." },
+        { id = "h_again2", text = "Sit down, friend, I've nowhere to be but here." },
       },
       choices = {
         { text = "Who is Chen Stormstout?", next = "chen" },
         { text = "What goes into a stormstout?", next = "stormstout" },
-        { text = "Why brew in a goblin town?", next = "ratchet" },
+        { text = "A brewery, in a goblin town?", next = "ratchet" },
         { text = "What was trogg brew like?", next = "trogg", when = { questDone = TODO_QUEST("Chen's Empty Keg") } },
         { text = "Who drinks your ale, mostly?", next = "drinkers" },
         { text = "Did your mentor ever get into real trouble, Drohn?", next = "mentor" },
@@ -99,7 +99,7 @@ P:NPC {
       },
     },
     ratchet = {
-      lines = { { id = "ra_default", text = "Because the goblins drink more than anyone and pay on time, mostly, and the sea air is good for the barrels. Gazlowe takes a cut of every keg, of course, but he takes a cut of the air too, so I don't mind it much." } },
+      lines = { { id = "ra_default", text = "Goblins drink more than anyone and pay on time, mostly, and the sea air is good for the barrels. Gazlowe takes a cut of every keg, of course. He'd take a cut of the air if he could, so I don't mind it much." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     trogg = {
@@ -239,7 +239,7 @@ P:NPC {
     },
     gazlowe3 = {
       big = true,
-      lines = { { id = "ga3_default", text = "Because I got three cousins back home livin' on what this crane pays, and if I lose the lever, they lose the roof. I ain't proud of hidin' it, pal. But ya show me the line on the ledger where honesty pays their rent, and I'll walk up to his office this minute." } },
+      lines = { { id = "ga3_default", text = "I got three cousins back home livin' on what this crane pays. I lose the lever, they lose the roof. I ain't proud of hidin' it, pal. But ya show me the line on the ledger where honesty pays their rent, and I'll walk up to his office this minute." } },
       choices = {
         { text = "Own it. A boss that fair will respect the truth.", next = "BACK", reply = "Ya think? Maybe after the port's back, I say, maybe then. A fella can confess a lot easier with the goods in his hand.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Keep quiet. What he never learns can't cost you.", next = "BACK", reply = "Now that's sound business thinkin', pal. Remind me to never play cards with ya.", fx = { align = { honor = -1 } } },
@@ -336,8 +336,8 @@ P:NPC {
           text = "You came back, pal, with the goods and all your fingers! Either that's talent or the luckiest streak on the coast, and I'll put either one on my books." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money, and you're spendin' mine." },
-        { id = "h_again2", text = "Go on, ask, the first question's free and the rest go on account." },
+        { id = "h_again", text = "Time's money, pal, and you're spendin' mine." },
+        { id = "h_again2", text = "The first question's free, and the rest go on account." },
         { id = "h_again3", text = "Still askin'? Pal, you're curious, and curious is the second-best thing a thief can be, right after fast." },
       },
       choices = {

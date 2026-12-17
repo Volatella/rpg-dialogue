@@ -181,7 +181,7 @@ P:NPC {
           text = "You move like someone who's been paid to go unnoticed, friend. Down in the crater that's a fine skill, and I won't ask who taught it to you." },
         { id = "h_dd_ringo", tags = { "news" }, when = { questDone = TODO_QUEST("A Little Help From My Friends") }, text = "Spraggle came running in to tell me Ringo was home, and that you'd half carried him up the path. I've lost too many people in this crater, so one coming back alive is worth more to me than any journal." },
       },
-      again = { { id = "h_again", text = "What else? Ask away, I've nothing but time and dinosaurs." } },
+      again = { { id = "h_again", text = "I've nothing but time and dinosaurs." } },
       choices = {
         { text = "What does this crater feel like to someone who knows it?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "It must be dangerous down there.", next = "danger" },
@@ -363,7 +363,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Everything feels strange to me, friend, but the crater feels strange in a friendly sort of way. The plants grow too big and the beasts are too old, as if this place forgot to keep up with the rest of the world, the way I've forgotten everything." } },
       choices = {
-        { text = "The crater should be studied and understood.", next = "BACK", reply = "That's what Williden thinks too, and I suppose I agree. It feels friendly, but it might just be pretending.", fx = { align = { order = 1 } } },
+        { text = "The crater should be studied and understood.", next = "BACK", reply = "I suppose I agree, and so does Williden. It feels friendly, but it might just be pretending.", fx = { align = { order = 1 } } },
         { text = "The crater should be left just as it is.", next = "BACK", reply = "I'd like that, I think, because it feels like it's been waiting for someone to leave it alone. Strange, isn't it?", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -381,14 +381,14 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Oh, I don't think so, because I've never wanted to take anything that wasn't mine, except perhaps my memory back. Still, if I was a thief, I'd hope I was a good one, and that I only stole from people who deserved it." } },
       choices = {
-        { text = "Stealing from the wicked is still stealing.", next = "BACK", reply = "That's what I'd have said, I think, if I remembered who I was. You've a good heart, friend.", fx = { align = { order = 1 } } },
+        { text = "Stealing from the wicked is still stealing.", next = "BACK", reply = "I'd have said so too, I think, if I remembered who I was. You've a good heart, friend.", fx = { align = { order = 1 } } },
         { text = "Some people do deserve to be robbed.", next = "BACK", reply = "Maybe they do, but I'd still not want to be the one to do it. Something in me says no.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's try a different question.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "That's what Williden says too, and he says it kindly, which almost makes it worse. I suppose I'll have to find it one bruise at a time, the way you'd search a marsh for a dropped coin." } },
+      lines = { { id = "xmage_default", text = "Williden says the same, and kindly, which almost makes it worse. I suppose I'll have to find it one bruise at a time, the way you'd search a marsh for a dropped coin." } },
       choices = {
         { text = "You'll find it. Don't give up on yourself.", next = "BACK", reply = "I won't, I promise! I've written it on my hand, so I can't forget, though I may forget to look.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some things are better left forgotten.", next = "BACK", reply = "Maybe they are, and maybe I'll come to agree. But there's a green field in my head that I'd like to see properly before I give up on it.", fx = { align = { light = -1 } } },
@@ -438,7 +438,7 @@ P:NPC {
           text = "A hunter! I think I used to know one, or maybe I was one, before the raft. No, I'm fairly sure it was a sword I carried, though I'm also fairly sure about a boomerang." },
         { id = "h_dd_ame", tags = { "news" }, when = { questDone = TODO_QUEST("Chasing A-Me 01") }, text = "Karna says you brought her mechanical ape home from Fungal Rock, and I'd swear I've seen something like it before. I can't remember where, of course, but I have a feeling it was trying to steal my sandwich." },
       },
-      again = { { id = "h_again", text = "Ask! Quickly, before I forget you asked." } },
+      again = { { id = "h_again", text = "Quickly, before I forget you asked!" } },
       choices = {
         { text = "Maybe the spirits here remember what you've forgotten.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Does the crater feel strange to you?", next = "druid_q", when = { class = "DRUID" } },
@@ -558,7 +558,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the right crystal makes a body stronger and the wrong one gives you a very short nap, and I've got notes on both! I watched a guard hold one and lift a crate he couldn't budge the day before, though he couldn't feel his thumbs for a while after." } },
+      lines = { { id = "xwarcl_default", text = "Notes on both, friend! The right crystal makes a body stronger and the wrong one gives you a very short nap. I watched a guard hold one and lift a crate he couldn't budge the day before, though he couldn't feel his thumbs for a while after." } },
       choices = {
         { text = "Strength should be trained, not borrowed from a stone.", next = "BACK", reply = "That's the old way, and I respect it, truly. But the offer stands, if you ever fancy lifting a crate with one hand.", fx = { align = { order = 1 } } },
         { text = "If a crystal makes me stronger, hand it over.", next = "BACK", reply = "Ha! That's the spirit, friend, though start with the red ones and not the green. The green ones make you nap.", fx = { align = { order = -1 } } },
@@ -573,7 +573,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust the beasts' caution. Some things shouldn't be disturbed.", next = "BACK", reply = "Maybe you're right, and maybe the beasts know better than I do. I'll walk a little slower next time.", fx = { align = { order = 1 } } },
-        { text = "Curiosity moves us forward. Keep walking right up to them.", next = "BACK", reply = "That's what I keep telling Williden, and he keeps telling me I'll get eaten. So far we're both right, about half the time each.", fx = { align = { order = -1 } } },
+        { text = "Curiosity moves us forward. Keep walking right up to them.", next = "BACK", reply = "Williden says I'll get eaten for it. So far we're both right, about half the time each.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -762,7 +762,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "We did, a little, but Williden can't spare the guards, and the ones we have are needed on the ridge to keep the raptors out of the Refuge. I keep tellin' myself that's sensible budgeting, friend, and I keep not believing it." } },
       choices = {
         { text = "Holding the ridge is the right call, however hard it is.", next = "BACK", reply = "I know, I know, and I'd not ask Williden to do otherwise. But it's very hard, waiting.", fx = { align = { order = 1 } } },
-        { text = "Rules be hanged. Someone should have gone after him.", next = "BACK", reply = "That's what I said, but nobody listened, because I'm not very loud. Maybe you'll go?", fx = { align = { order = -1 } } },
+        { text = "Rules be hanged. Someone should have gone after him.", next = "BACK", reply = "Nobody listened when I said so, because I'm not very loud. Maybe you'll go?", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -785,7 +785,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because it moves, or the ground round it does, and the fire walks about at night where you can see it from the ledge. Ringo went that way, friend, and I've watched those lights every night since, wonderin' which one is him with a torch." } },
+      lines = { { id = "xhsham_default", text = "Ringo went that way, friend. The ground round the volcano moves, and the fire walks about at night where you can see it from the ledge, and I've watched those lights every night since, wonderin' which one is him with a torch." } },
       choices = {
         { text = "Fear keeps you alive down there. Trust it.", next = "BACK", reply = "I do, and it has, so far. But it's not doing Ringo much good.", fx = { align = { order = 1 } } },
         { text = "Fear keeps you on this ledge. Go and look for him.", next = "BACK", reply = "I know, I know, but my legs won't move. Maybe if you went first?", fx = { affinity = 1, align = { order = -1 } } },
@@ -805,7 +805,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Water and somebody sensible, because he isn't, and I mean that kindly. The spring water from the crater brings him round when he faints, but conjured water would do in a pinch and it doesn't cost a copper, and you'd be my favourite person in the whole Refuge." } },
       choices = {
-        { text = "I'd help anyone lost out there.", next = "BACK", reply = "Then you're exactly the somebody sensible I hoped for, pal! Take the spring water, too; I won't even put it on your bill.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'd help anyone lost out there.", next = "BACK", reply = "Exactly the somebody sensible I hoped for, pal! Take the spring water, too; I won't even put it on your bill.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "He should learn to look after himself.", next = "BACK", reply = "He should, but he won't, and that's why I worry so. Please, just bring him water.", fx = { align = { light = -1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },

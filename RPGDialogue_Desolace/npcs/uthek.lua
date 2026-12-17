@@ -50,7 +50,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more? Speak, and the earth will listen with me." },
-        { id = "h_again2", text = "Ask, friend of the Gelkis. I am patient as stone." },
+        { id = "h_again2", text = "I am patient as stone, friend of the Gelkis." },
       },
       choices = {
         { text = "Why do you hate the Magram?", next = "magram", when = { reputation = { faction = "Gelkis Clan Centaur", min = "neutral" } } },
@@ -103,7 +103,7 @@ P:NPC {
       },
     },
     faith_op = {
-      lines = { { id = "fa_default", text = "Because you have walked on her ground and spilled Magram blood upon it, and she has tasted you. Now I ask you, outsider, and the earth listens: do you believe Theradras watches over her children?" } },
+      lines = { { id = "fa_default", text = "She has tasted you already, outsider. You have walked on her ground and spilled Magram blood upon it. Now I ask you, and the earth listens: do you believe Theradras watches over her children?" } },
       choices = {
         { text = "I've felt the earth here. I believe she watches.", next = "fa_believe", fx = { affinity = 2, align = { order = 1 }, opinion = { theradras = "believe" } } },
         { text = "Your goddess is a story to make you fight.", next = "fa_doubt", fx = { affinity = -2, align = { order = -1 }, opinion = { theradras = "doubt" } } },
@@ -135,7 +135,7 @@ P:NPC {
       },
       choices = {
         { text = "Faith like that is strength.", next = "BACK", reply = "You understand, outsider, and that is more than the Kolkar or the Magram ever will.", fx = { align = { order = 1 } } },
-        { text = "No god protects anyone. Strength does.", next = "BACK", reply = "Then you will learn otherwise, outsider, when the earth beneath the Magram opens and swallows their pride.", fx = { align = { order = -1 } } },
+        { text = "No god protects anyone. Strength does.", next = "BACK", reply = "You will learn otherwise, outsider, when the earth beneath the Magram opens and swallows their pride.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

@@ -58,7 +58,7 @@ P:NPC {
     },
     x3_house2 = {
       lines = {
-        { id = "x3_house2_1", text = "More than ever, because down here we have lost everything else that told us who we were. A Forsaken may have no face and no pulse, but if he knows his grandfather's name, he knows he came from somewhere, and that is the beginning of manners." },
+        { id = "x3_house2_1", text = "Now more than ever, because down here we have lost everything else that told us who we were. A Forsaken may have no face and no pulse, but if he knows his grandfather's name, he knows he came from somewhere, and that is the beginning of manners." },
       },
       choices = {
         { text = "A fair point, sir. Something else.", next = "BACK" },
@@ -246,7 +246,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Richard Van Brunt. My family makes the arms in this quarter, and I come to see them tested, because a blade that looks well on the rack and fails in the pit is no advertisement for anybody." },
       },
       again = {
-        { id = "h_again", text = "What else? Say it between bouts, if you can." },
+        { id = "h_again", text = "Say it between bouts, if you can." },
         { id = "h_again2", text = "Keep talking, I can hear you fine over this lot, and I've two good ears left, which is more than most down here." },
       },
       choices = {
@@ -284,8 +284,8 @@ P:NPC {
     },
     captives = {
       lines = {
-        { id = "c_living", when = { race = { "Orc", "Tauren", "Troll" } }, text = "Because it's humans our recruits will meet in Hillsbrad and at the Scarlet Monastery, and they had better know how one moves. I see that it sits ill with you, {race}, but nobody asked the captives' kin to burn our farms either." },
-        { id = "c_default", text = "Because it's humans our recruits will meet in Hillsbrad and at the Scarlet Monastery, and they had better know how one moves. A straw dummy doesn't beg or bolt, and a soldier needs to have seen both before it matters." },
+        { id = "c_living", when = { race = { "Orc", "Tauren", "Troll" } }, text = "It's humans our recruits will meet in Hillsbrad and at the Scarlet Monastery, and they had better know how one moves. I see that it sits ill with you, {race}, but nobody asked the captives' kin to burn our farms either." },
+        { id = "c_default", text = "Hillsbrad and the Scarlet Monastery are full of humans, and that's where our recruits are going. A straw dummy doesn't beg or bolt, and a soldier needs to have seen both before it matters." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -293,7 +293,7 @@ P:NPC {
       lines = { { id = "rv_j_default", text = "By the sound it makes against bone, mostly. Good steel rings and bad steel thuds, and a thud means some poor Deathguard at the Bulwark is going to find out the hard way. I tell James which ones thudded, and he doesn't thank me." } },
       choices = {
         { text = "Have your blades ever failed in the pit?", next = "rv_fail" },
-        { text = "I work a forge myself.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "Then you'll know the thud I mean. Come and listen with me some afternoon." },
+        { text = "I work a forge myself.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "You'll know the thud I mean. Come and listen with me some afternoon." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -404,8 +404,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Riley Walker. I don't bet on who wins, because Edward and Tyler always win, so I bet on how long each thing lasts and whether Tyler gets knocked down first. It keeps the afternoons from all being the same afternoon." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep one eye on the pit for me while you ask." },
-        { id = "h_again2", text = "Go on, the next one isn't up yet, and I've a copper on its knees." },
+        { id = "h_again", text = "Keep one eye on the pit for me while you ask." },
+        { id = "h_again2", text = "The next one isn't up yet, and I've a copper on its knees." },
       },
       choices = {
         { text = "What's your system?", next = "system" },
@@ -453,7 +453,7 @@ P:NPC {
       },
     },
     rw_why = {
-      lines = { { id = "rw_w_default", text = "Because a wager is a reason to care how the afternoon turns out. Most of the dead down here have stopped caring, and you can see it on them. A copper on Tyler keeps me awake, in a manner of speaking." } },
+      lines = { { id = "rw_w_default", text = "Look at the dead around this pit; most of them have stopped caring, and it shows. A wager gives me a reason to care how the afternoon turns out, and a copper on Tyler keeps me awake, in a manner of speaking." } },
       choices = {
         { text = "Is it fair to bet on lives in the pit?", next = "rw_stance" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -509,7 +509,7 @@ P:NPC {
     },
     x3_cart2 = {
       lines = {
-        { id = "x3_cart2_1", text = "Because I died on the Andorhal road with her harness still in my hand, and when I woke in Tirisfal months later, the first thing I did was look at my palm, and there was the strap mark. I like to think she kicked her way out and went home, because she always knew the way better than I did." },
+        { id = "x3_cart2_1", text = "I died on the Andorhal road with her harness still in my hand. When I woke in Tirisfal months later, the first thing I did was look at my palm, and there was the strap mark. I like to think she kicked her way out and went home; she always knew the way better than I did." },
       },
       choices = {
         { text = "I hope she did. Something else, Robert.", next = "BACK" },
@@ -561,8 +561,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Robert Gossom's the name, and Tyler's my man. Edward's sound enough, I'll not hear him run down, but Tyler fights as though he's enjoying it, and there's little enough of that in this city." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, before the next one comes up!" },
-        { id = "h_again2", text = "Go on, I'm all ears, or one ear at least, the other's still ringing from the last bout." },
+        { id = "h_again", text = "Quick, before the next one comes up!" },
+        { id = "h_again2", text = "I'm all ears, or one ear at least; the other's still ringing from the last bout." },
       },
       choices = {
         { text = "Why Tyler over Edward?", next = "tyler" },
@@ -576,7 +576,7 @@ P:NPC {
       },
     },
     tyler = {
-      lines = { { id = "t_default", text = "Because he gets knocked flat and gets up laughing, every time. I was in the Lich King's ranks beside men who couldn't get up for themselves at all, and I'll tell you there's nothing finer to watch than a dead man doing it by choice." } },
+      lines = { { id = "t_default", text = "Have you watched him get knocked flat? He gets up laughing, every time. I was in the Lich King's ranks beside men who couldn't get up for themselves at all, and there's nothing finer to watch than a dead man doing it by choice." } },
       choices = {
         { text = "Have you ever spoken to him?", next = "spoken" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -620,7 +620,7 @@ P:NPC {
       lines = { { id = "rb_s_default", text = "I don't know, and that's the honest answer. He'd burn me where I stand, given the chance, and he'd call it a kindness. But he was my brother first, and I was his." } },
       choices = {
         { text = "Blood is blood. Spare him, if you can.", next = "BACK", reply = "Aye. I think I would, and I think he'd hate me for it.", fx = { align = { light = 1 } } },
-        { text = "He chose the Crusade. He gets what the Crusade gets.", next = "BACK", reply = "That's what Tyler says. Tyler never had a brother.", fx = { align = { light = -1 } } },
+        { text = "He chose the Crusade. He gets what the Crusade gets.", next = "BACK", reply = "Spoken like Tyler. Tyler never had a brother.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -709,7 +709,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes, what else? I've lost my place already, which is the third time this page." },
-        { id = "h_again2", text = "Go on, but slowly, I'm translating as I listen." },
+        { id = "h_again2", text = "Slowly, please. I'm translating as I listen." },
       },
       choices = {
         { text = "What are you reading now?", next = "reading" },
@@ -867,8 +867,8 @@ P:NPC {
         { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue. We're in a similar trade, you and I, though I never take anything that isn't said aloud." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I may even tell you, if it's interesting." },
-        { id = "h_again2", text = "Go on, Reginald's still talking to himself." },
+        { id = "h_again", text = "I may even tell you, if it's interesting." },
+        { id = "h_again2", text = "Reginald's still talking to himself, so you may as well talk to me." },
       },
       choices = {
         { text = "What has the city told you lately?", next = "told" },
@@ -994,8 +994,8 @@ P:NPC {
         { id = "yh_orc", when = { race = "Orc" }, text = "An orc! Stand there and let my recruits see what a real soldier of the Horde looks like. Blaye, eyes front!" },
       },
       again = {
-        { id = "h_again", text = "What else? Make it brisk; Partridge has stopped moving his feet again." },
-        { id = "h_again2", text = "Speak up, and keep clear of the swings, Blaye's got her elbow wrong again." },
+        { id = "h_again", text = "Make it brisk; Partridge has stopped moving his feet again." },
+        { id = "h_again2", text = "Louder, and keep clear of the swings; Blaye's got her elbow wrong again." },
       },
       choices = {
         { text = "How are your recruits shaping up?", next = "recruits" },

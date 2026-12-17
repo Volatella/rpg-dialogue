@@ -67,8 +67,8 @@ P:NPC {
           text = "My ring! Out of a Sparklematic, of all the undignified places. Keep it if you like, it's yours fair and square, but I could make it so much better, for a modest fee." },
       },
       again = {
-        { id = "h_again", text = "What else? I have nothing but time, sadly, so take as much of it as you like." },
-        { id = "h_again2", text = "Go on, ask. A jeweler with no customers is a very good listener." },
+        { id = "h_again", text = "I have nothing but time, sadly, so take as much of it as you like." },
+        { id = "h_again2", text = "A jeweler with no customers is a very good listener, I assure you." },
       },
       choices = {
         { text = "What happened to your reputation?", next = "rumor" },
@@ -153,7 +153,7 @@ P:NPC {
     },
 
     mark = {
-      lines = { { id = "ma_default", text = "Because I've sold a great many pieces over the years, and adventurers lose things, and machines swallow them, and trolls wear them in their ears. TdK, the seal of Ironforge and the initials, and I put it on everything, so it always finds its way home." } },
+      lines = { { id = "ma_default", text = "Trolls wear them in their ears, would you believe it? Adventurers lose things and machines swallow them, and I've sold a great many pieces over the years. TdK, the seal of Ironforge and the initials, and I put it on everything, so it always finds its way home." } },
       choices = {
         { text = "That's a clever habit.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -234,8 +234,8 @@ P:NPC {
           text = "The rubbin's are up on the wall, all four, an' I've been starin' at them for three nights runnin'. I think they're rules, laws o' magic, an' I think the elves who wrote them were very sure o' themselves." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask away, I love a question, especially one wi' a rune in it." },
-        { id = "h_again2", text = "Go on, the runes have waited ten thousand years, they can wait a wee bit more." },
+        { id = "h_again", text = "I love a question, especially one wi' a rune in it." },
+        { id = "h_again2", text = "The runes have waited ten thousand years, they can wait a wee bit more." },
       },
       choices = {
         { text = "Why does a dwarf study elven magic?", next = "why" },
@@ -287,7 +287,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wy_default", text = "Because the Explorers' League digs up our past, an' our past keeps bumpin' into everybody else's. The Titans, the elves, the old empires, they're all tangled together, an' I'd like to understand the knot before somebody pulls it too hard." } },
+      lines = { { id = "wy_default", text = "Picture a knot o' string: the Titans, the elves, the old empires, all tangled together. The Explorers' League digs up our past, an' our past keeps bumpin' into everybody else's, so I'd like to understand the knot before somebody pulls it too hard." } },
       choices = {
         { text = "That's a dangerous knot to pick at.", next = "danger" },
         { text = "Let me ask you about something else, Tymor.", next = "BACK" },
@@ -298,7 +298,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Aye, it is. The elves who wrote these runes thought magic was as holy as their moon goddess, an' look what became of their land. Some o' my friends say I should burn the rubbin's an' study somethin' safe, like rocks, but ye cannae learn from a mistake ye refuse to read." } },
       choices = {
         { text = "Some knowledge is better left buried. Burn them.", next = "BACK", reply = "Ye sound like my friends, an' they mean well, but burnin' them wouldnae make the danger go away, it would only make sure we didnae know it was comin'.", fx = { align = { order = 1 }, learn = { "highborne" } } },
-        { text = "Read everything. Ignorance is the real danger.", next = "BACK", reply = "That's what I keep sayin', an' it's good tae hear it from somebody who's seen the world, so I'll keep rubbin' runes until my fingers turn black.", fx = { align = { order = -1 }, learn = { "highborne" } } },
+        { text = "Read everything. Ignorance is the real danger.", next = "BACK", reply = "I keep sayin' so, an' it's good tae hear it from somebody who's seen the world, so I'll keep rubbin' runes until my fingers turn black.", fx = { align = { order = -1 }, learn = { "highborne" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

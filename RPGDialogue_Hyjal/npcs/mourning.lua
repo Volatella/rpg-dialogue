@@ -41,7 +41,7 @@ P:NPC {
     dd_xarkul = {
       lines = {
         { id = "dd_xarkul_1",
-          text = "Because a demon is not part of the cycle, mortal. It does not die the way a deer dies, or a soldier, or a tree; it only goes back to wherever the Legion keeps its rubbish, and what it leaves behind is poison to the ground." },
+          text = "A demon is not part of the cycle, mortal. It does not die the way a deer dies, or a soldier, or a tree; it only goes back to wherever the Legion keeps its rubbish, and what it leaves behind is poison to the ground." },
         { id = "dd_xarkul_2",
           text = "I eat what the mountain can grow back from. The fel things I leave to burn, and I am glad, very glad, when someone like you makes more of them to burn." },
       },
@@ -73,7 +73,7 @@ P:NPC {
           text = "Horde or Alliance, it is all the same to me in the end. You all taste of salt and iron." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak; the dead are not getting any fresher." },
+        { id = "h_again", text = "Be swift; the dead are not getting any fresher." },
         { id = "h_again2", text = "Another question. Very well, I have nothing else to eat at present." },
       },
       choices = {

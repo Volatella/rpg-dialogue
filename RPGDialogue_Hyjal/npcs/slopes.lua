@@ -67,12 +67,12 @@ P:NPC {
         { id = "h_horde", when = { faction = "Horde" },
           text = "Horde or not, a pair of hands is a pair of hands. The brambles don't ask who you're loyal to before they bite." },
       },
-      again = { { id = "h_again", text = "What else? Be quick, or something will have grown over your boots; the fel makes even the brambles impatient." } },
+      again = { { id = "h_again", text = "Be quick, or something will have grown over your boots; the fel makes even the brambles impatient." } },
       choices = {
         { text = "Which of the brambles is the worst?", next = "celastrus" },
         { text = "How did the plants turn so foul?", next = "fel" },
         { text = "I'd like to see what grows back once they're cleared.", next = "regrow" },
-        { text = "Why not just burn it all?", next = "xburn", when = { class = { "MAGE", "WARLOCK" } } },
+        { text = "Couldn't we just burn the whole slope?", next = "xburn", when = { class = { "MAGE", "WARLOCK" } } },
         { text = "Can the Light cleanse the ground?", next = "xlight", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "How long have you been clearing this slope?", next = "years" },
         { text = "What does Zet'gan's camp think of your work?", next = "zetgan" },
@@ -92,7 +92,7 @@ P:NPC {
     },
     celastrus_dead = {
       lines = {
-        { id = "cd_default", text = "Because there are plenty of them on this mountain, and the fel taught the plants to be hungry. A healthy thorn takes rain and sun, but a poisoned one takes whatever wanders too close, and I have found deer bones knotted in its roots." },
+        { id = "cd_default", text = "I have found deer bones knotted in its roots. The fel taught the plants on this mountain to be hungry, and there are plenty of them. A healthy thorn takes rain and sun; a poisoned one takes whatever wanders too close." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -128,10 +128,10 @@ P:NPC {
     xburn = {
       big = true,
       lines = {
-        { id = "xb_default", text = "Because the brambles have deeper roots than the good growth does. Burn the slope and the poisoned roots survive under the ash, and the clean ones don't, and you've handed the mountain to the very thing you meant to destroy." },
+        { id = "xb_default", text = "Burn the slope? Then the poisoned roots survive under the ash while the clean ones don't, for the brambles root deeper than the good growth. You'd hand the mountain to the very thing you meant to destroy." },
       },
       choices = {
-        { text = "Then I'll cut, slowly and carefully.", next = "BACK", reply = "Then you understand the slope, and you'll be slower than the fire and far more use, so take the blade and mind the roots.", fx = { align = { order = 1 } } },
+        { text = "Then I'll cut, slowly and carefully.", next = "BACK", reply = "Good, you understand the slope, and you'll be slower than the fire and far more use, so take the blade and mind the roots.", fx = { align = { order = 1 } } },
         { text = "Then burn deeper. Fire solves most things.", next = "BACK", reply = "Fire solves what it touches and nothing beneath, which is exactly the problem, and I'd rather you didn't try it anywhere near my slope.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -398,14 +398,14 @@ P:NPC {
         { id = "x4_notes_1", text = "I send them to the Kirin Tor, who sit behind their great dome in Alterac and reply perhaps once a year, usually to ask for more detail. I suspect most of my letters are read by an apprentice and filed somewhere damp." },
       },
       choices = {
-        { text = "Why keep sending them?", next = "x4_notes2" },
+        { text = "Does anyone even read them?", next = "x4_notes2" },
         { text = "The Kirin Tor have their own troubles.", next = "x4_notes2" },
         { text = "I'll let you get back to writing. Something else.", next = "BACK" },
       },
     },
     x4_notes2 = {
       lines = {
-        { id = "x4_notes2_1", text = "Because someone ought to write down what this mountain remembers before it forgets. Tell me, when you travel, do you keep any record of what you see, or do you trust it all to memory?" },
+        { id = "x4_notes2_1", text = "Mountains forget too, in time, and someone ought to write down what this one remembers first. Tell me, when you travel, do you keep any record of what you see, or do you trust it all to memory?" },
       },
       choices = {
         { text = "I keep a journal, every night.", next = "BACK", reply = "Excellent! Then you and I are the only two sensible people on this mountain.", fx = { trait = { curious = 1 } } },

@@ -86,8 +86,8 @@ P:NPC {
           text = "A druid. Then you'll know that some sicknesses grow from the land itself, and an herb can only treat what the land has not decided to keep." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I can talk while I sort leaves." },
-        { id = "h_again2", text = "Go on. The herbs keep, as long as I keep them dry." },
+        { id = "h_again", text = "I can talk while I sort leaves, friend, so stay." },
+        { id = "h_again2", text = "The herbs keep, as long as I keep them dry, and so does my time." },
       },
       choices = {
         { text = "What's wrong with the child?", next = "child" },

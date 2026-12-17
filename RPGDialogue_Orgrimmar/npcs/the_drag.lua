@@ -69,7 +69,7 @@ P:NPC {
         { id = "x4_uld2_1", text = "Real treasure, sure, stone discs and old platinum and statues of who knows what, and Jarkal over in Kargath buys it all. You headin' that way, pal? Because if you are, you got a buyer standing right here." },
       },
       choices = {
-        { text = "I might be, and I'll remember you.", next = "BACK", reply = "That's what I like to hear! Bring it here first, before that troll gets his claws on it.", fx = { trait = { charming = 1 } } },
+        { text = "I might be, and I'll remember you.", next = "BACK", reply = "Now that I like to hear! Bring it here first, before that troll gets his claws on it.", fx = { trait = { charming = 1 } } },
         { text = "Old relics should stay where they lie.", next = "BACK", reply = "Sure, and so should gold, and so should ore, and then where would we all be? Poor, that's where.", fx = { trait = { cautious = 1 } } },
         { text = "Not a chance, Dran.", next = "BACK", reply = "Your loss, kid. Mine too, but mostly yours." },
       },
@@ -100,8 +100,8 @@ P:NPC {
         { id = "h_ready", when = { questReady = TODO_QUEST("Necklace Recovery") }, text = "Is that it? Is that my necklace? Hand it over, hand it over, and don't you dare tell that troll Jarkal Mossmeld you came here first." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talkin' isn't buyin'." },
-        { id = "h_again2", text = "Go on, I'm listenin', but the meter's runnin'." },
+        { id = "h_again", text = "Talkin' isn't buyin', pal, but go ahead." },
+        { id = "h_again2", text = "Sure, I'm listenin', pal, but the meter's runnin'." },
       },
       choices = {
         { text = "What exactly do you salvage?", next = "salvage" },
@@ -161,13 +161,13 @@ P:NPC {
       big = true,
       lines = { { id = "js_default", text = "Then I'll curse your name for a week and do business with you on the eighth day, because a grudge never paid anybody's rent. But I'll remember, pal, and I'll charge you a little extra for the rest of your life." } },
       choices = {
-        { text = "I'll keep my word to you, Dran.", next = "BACK", reply = "That's what I like to hear, pal, a customer with a memory. Keep your word and I'll keep my prices.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll keep my word to you, Dran.", next = "BACK", reply = "A customer with a memory, pal, my favourite kind. Keep your word and I'll keep my prices.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I'll sell to whoever pays most.", next = "BACK", reply = "Then I'll curse your name for a week, pal, like I said. And on the eighth day we'll talk.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ripple = {
-      lines = { { id = "ri_default", text = "Because it's a fancy wine out of the Hinterlands, and nobody in Orgrimmar knows what it should taste like, so they'll pay whatever I tell them. Every officer who wants to look cultured buys a bottle, and nobody dares say it tastes like boot polish." } },
+      lines = { { id = "ri_default", text = "Officers, my friend, officers who want to look cultured. It's a fancy wine out of the Hinterlands, and nobody in Orgrimmar knows what it should taste like, so they'll pay whatever I tell them, and nobody dares say it tastes like boot polish." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
@@ -350,8 +350,8 @@ P:NPC {
         { id = "h_tailor", when = { profession = { name = "Tailoring" } }, text = "Magar, and you're a tailor already, because I can see you looking at my hems. Look all you like, since you won't find a crooked one in this shop." },
       },
       again = {
-        { id = "h_again", text = "What else? My needle's getting cold, and a cold needle bites." },
-        { id = "h_again2", text = "Go on, but slowly, because a hurried question gets a hurried answer, and those come apart at the seams." },
+        { id = "h_again", text = "My needle's getting cold, and a cold needle bites. Ask while it's warm." },
+        { id = "h_again2", text = "Slowly, now, because a hurried question gets a hurried answer, and those come apart at the seams." },
       },
       choices = {
         { text = "Whose are those stained tabards on the shelf?", next = "mg_pile" },
@@ -406,7 +406,7 @@ P:NPC {
     },
     why = {
       big = true,
-      lines = { { id = "wh_default", text = "Because every grunt needs a shirt and every warlock needs a robe, and somebody has to make them. In the camps we wore what the humans gave us, and I swore I'd never wear another human's cloth again." } },
+      lines = { { id = "wh_default", text = "In the camps we wore what the humans gave us. I swore I'd never wear another human's cloth again. Every grunt needs a shirt and every warlock needs a robe, so I make them." } },
       choices = {
         { text = "What did the humans give you to wear?", next = "camps" },
         { text = "A people who make their own clothes are free.", next = "BACK", reply = "They are, and I've never forgotten it. Every shirt I make is one more thing the humans didn't give us.", fx = { affinity = 1, align = { order = 1 } } },
@@ -426,7 +426,7 @@ P:NPC {
       choices = { { text = "Let's talk about something else.", next = "BACK" } },
     },
     seams = {
-      lines = { { id = "se_default", text = "Because a body's clothes tell me more than its mouth does, and they don't lie as often. So tell me true, who sewed what you're wearing?" } },
+      lines = { { id = "se_default", text = "Sleeves don't lie as often as mouths do. A body's clothes tell me more than its talk. So tell me true, who sewed what you're wearing?" } },
       choices = {
         { text = "I did, and it shows.", next = "seams_self", fx = { affinity = 1, trait = { honest = 1 } } },
         { text = "I bought it from a vendor. I don't sew.", next = "seams_bought", fx = { trait = { practical = 1 } } },
@@ -463,11 +463,11 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     silk_boast = {
-      lines = { { id = "sb2_default", text = "Then you've either got the best hands on the Drag or you haven't looked closely at your own work. Bring me a silk hem some day, and we'll find out which." } },
+      lines = { { id = "sb2_default", text = "Either you've got the best hands on the Drag or you haven't looked closely at your own work. Bring me a silk hem some day, and we'll find out which." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     forsaken_cloth = {
-      lines = { { id = "fc_default", text = "Then you know better than most how human cloth sits on a body, and I'll not hold it against you, since you chose neither the cloth nor the dying. Sew yourself something new, and wear it as if it's yours." } },
+      lines = { { id = "fc_default", text = "You know better than most how human cloth sits on a body, and I'll not hold it against you, since you chose neither the cloth nor the dying. Sew yourself something new, and wear it as if it's yours." } },
       choices = {
         { text = "I'll take that advice, Magar.", next = "BACK", fx = { affinity = 1 } },
         { text = "Clothes are the least of my troubles.", next = "BACK", fx = { trait = { blunt = 1 } } },
@@ -623,7 +623,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     nose = {
-      lines = { { id = "no_default", text = "Because the nose knows before the tongue does, and the tongue is much harder to replace. Go on, then, what's the worst thing you ever drank without smelling it first?" } },
+      lines = { { id = "no_default", text = "Tongues are much harder to replace than noses, and the nose knows first. Go on, then, what's the worst thing you ever drank without smelling it first?" } },
       choices = {
         { text = "Ogre swill, out in the Barrens. Never again.", next = "nose_swill", fx = { trait = { brave = 1 } } },
         { text = "Nothing. I always check first.", next = "nose_careful", fx = { affinity = 1, trait = { cautious = 1 } } },
@@ -696,8 +696,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Karolek, and I work leather. In the camps we wore human rags; now I teach orcs to skin a beast cleanly and stitch without wasting the hide, and if you can't do both, you'll learn or you'll leave." },
       },
       again = {
-        { id = "h_again", text = "What else? The hides won't tan themselves." },
-        { id = "h_again2", text = "Ask, then, but I'm stitching while you talk." },
+        { id = "h_again", text = "The hides won't tan themselves, so talk while I work the brine." },
+        { id = "h_again2", text = "I'm stitching while you talk, so don't mind my hands." },
       },
       choices = {
         { text = "What's in that barrel with the goblin stamp?", next = "kl_salts" },
@@ -722,7 +722,7 @@ P:NPC {
       },
     },
     kl_sa_crack = {
-      lines = { { id = "kl_sa_crack_l1", text = "Because the salts burn the hide from the outside, and the inside never learns to bend. Bark and water go through slowly and teach the whole hide at once, the same way you teach a whelp, by repeating yourself until it stops arguing." } },
+      lines = { { id = "kl_sa_crack_l1", text = "Salts. They burn the hide from the outside, and the inside never learns to bend. Bark and water go through slowly and teach the whole hide at once, the same way you teach a whelp: repeat yourself until it stops arguing." } },
       choices = {
         { text = "Leather, whelps and recruits, all the same.", next = "BACK", reply = "Mostly. Leather complains less.", fx = { affinity = 1 } },
         { text = "I've another question.", next = "BACK" },
@@ -755,12 +755,12 @@ P:NPC {
       choices = {
         { text = "As a druid, I'd rather you killed nothing.", next = "druid", when = { class = "DRUID" } },
         { text = "A clean kill honors the beast.", next = "BACK", reply = "It does, and it makes better leather too. I can tell a hunter's character from the hide alone.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I care about the hide, not the beast.", next = "BACK", reply = "Then you'll get tough, ugly hides, and I'll pay you accordingly. Kill clean anyway.", fx = { align = { light = -1 } } },
+        { text = "I care about the hide, not the beast.", next = "BACK", reply = "Tough, ugly hides is what that gets you, and I'll pay accordingly. Kill clean anyway.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     druid = {
-      lines = { { id = "dr_default", text = "Then you'd be cold in winter and barefoot in the Barrens, druid, and so would every grunt in this city. I kill clean and I waste nothing, and that's as close to your way as a leatherworker gets." } },
+      lines = { { id = "dr_default", text = "You'd be cold in winter and barefoot in the Barrens, druid, and so would every grunt in this city. I kill clean and I waste nothing, and that's as close to your way as a leatherworker gets." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     where = {
@@ -805,11 +805,11 @@ P:NPC {
       },
     },
     boots_self = {
-      lines = { { id = "bs_default", text = "Then you've more patience than most who come through that door. The left heel's worn more than the right, so you favor that side in a fight, and somebody will notice it before I do." } },
+      lines = { { id = "bs_default", text = "You've more patience than most who come through that door. The left heel's worn more than the right, so you favor that side in a fight, and somebody will notice it before I do." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     boots_vendor = {
-      lines = { { id = "bv_default", text = "Then you paid for bad stitching, and you'll pay again in a month when the sole comes away. Next time, pull on the seam before you buy, and if it gives, walk away." } },
+      lines = { { id = "bv_default", text = "Bad stitching, and you paid for it, and you'll pay again in a month when the sole comes away. Next time, pull on the seam before you buy, and if it gives, walk away." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     boots_quilboar = {
@@ -904,7 +904,7 @@ P:NPC {
       },
     },
     w2one = {
-      lines = { { id = "w2on_default", text = "Because I buy it in crates of fifty, and every single one I sell means a crate with a gap in it. A crafter who buys one vial comes back for the second at sundown, and the third tomorrow, and I've counted that crate three times instead of once." } },
+      lines = { { id = "w2on_default", text = "See that crate? Fifty in it, and every single one I sell leaves a gap. A crafter who buys one vial comes back for the second at sundown, and the third tomorrow, and I've counted that crate three times instead of once." } },
       choices = {
         { text = "So you're really saving yourself the counting.", next = "w2one2" },
         { text = "Some of us can only afford one.", next = "w2one2" },
@@ -920,8 +920,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Felika, and I sell supplies to every crafter on the Drag and most of the ones in the Valley of Honor. The Horde builds on small things, and if it's small, cheap and you'll need fifty of it, I sell it." },
       },
       again = {
-        { id = "h_again", text = "What else, then? Speak up, and remember I've three more customers behind you counting my patience." },
-        { id = "h_again2", text = "Go on, then, but if you're about to buy just one of something, I'll want a reason." },
+        { id = "h_again", text = "Make it quick. I've three more customers behind you counting my patience." },
+        { id = "h_again2", text = "If you're about to buy just one of something, I'll want a reason." },
       },
       choices = {
         { text = "Where do all your supplies come from?", next = "fk_supply" },
@@ -975,7 +975,7 @@ P:NPC {
     },
     droffers_more = {
       big = true,
-      lines = { { id = "dm_default", text = "Because a crafter who can't afford thread doesn't make anything, and then the whole Drag goes quiet. A fair price keeps this city sewing and smithing, and a busy stall suits me better than a fat purse." } },
+      lines = { { id = "dm_default", text = "Then the Drag goes quiet. A crafter who can't afford thread doesn't make anything. A fair price keeps this city sewing and smithing, and a busy stall suits me better than a fat purse." } },
       choices = {
         { text = "Fair prices keep a city honest. You're right.", next = "BACK", reply = "Exactly, and look at my stall, never empty. I'd rather be busy than rich any day.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Charge what they'll pay. Dran has the right idea.", next = "BACK", reply = "Dran's richer, sure, but I've got more customers. Fair prices win in the end.", fx = { align = { honor = -1 } } },
@@ -991,7 +991,7 @@ P:NPC {
       },
     },
     guess_plan = {
-      lines = { { id = "gp_default", text = "Then you're the first one today, and I'll remember your face for it. If you ever want to prove it, show me the spools and I'll tell you whether you were lying." } },
+      lines = { { id = "gp_default", text = "First one today, and I'll remember your face for it. If you ever want to prove it, show me the spools and I'll tell you whether you were lying." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     guess_one = {
@@ -999,7 +999,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     guess_hit = {
-      lines = { { id = "gh_default", text = "Then you'll need bandages more than thread, and Arnok will tell you the same thing, only louder. Carry some linen anyway, because hitting things tears your clothes." } },
+      lines = { { id = "gh_default", text = "You'll need bandages more than thread, and Arnok will tell you the same thing, only louder. Carry some linen anyway, because hitting things tears your clothes." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },

@@ -155,7 +155,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     attackers = {
-      lines = { { id = "a_default", text = "Because I am large and blue and they assume I'm sitting on gold. I cannot take five steps in this cursed land without some crazed orc or human trying to thrust a sharp stick into my hide." } },
+      lines = { { id = "a_default", text = "Five steps! I cannot take five steps in this cursed land without some crazed orc or human trying to thrust a sharp stick into my hide. I am large and blue, and they assume I'm sitting on gold." } },
       choices = {
         { text = "Do you ever win?", next = "attackers_win" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -169,7 +169,7 @@ P:NPC {
       },
     },
     attackers_stance = {
-      lines = { { id = "as_default", text = "Because leaving means letting them have what's here, and they would blow themselves and the whole coast to pieces within the week. Somebody has to be the large blue obstacle, and it might as well be someone with a sense of humour." } },
+      lines = { { id = "as_default", text = "Somebody has to be the large blue obstacle, and it might as well be someone with a sense of humour. Leave, and let them have what's here? They would blow themselves and the whole coast to pieces within the week." } },
       choices = {
         { text = "That's a noble burden, Azuregos.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },

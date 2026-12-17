@@ -35,7 +35,7 @@ P:NPC {
   nodes = {
     dd_grayson_d = {
       lines = {
-        { id = "dd_grayson_d_a", text = "Then you know the cold of it, and the quiet at the bottom where the light doesn't reach. I've been in that quiet for a long while now, and I keep the flame lit so nobody else has to learn it the way we did." },
+        { id = "dd_grayson_d_a", text = "You know the cold of it, and the quiet at the bottom where the light doesn't reach. I've been in that quiet for a long while now, and I keep the flame lit so nobody else has to learn it the way we did." },
       },
       choices = {
         { text = "Your watch is a noble thing, Captain. Your crew would be proud.", next = "dd_grayson_d2", fx = { align = { light = 1 } } },
@@ -106,7 +106,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because the rocks below this light are still there, and ships still come round the point at night with no one to warn them. When some living captain knows these waters as well as I do, perhaps I'll let the flame go out." } },
+      lines = { { id = "xdruid_default", text = "Ships still come round the point at night, mate, and the rocks below this light haven't gone anywhere. When some living captain knows these waters as well as I do, perhaps I'll let the flame go out." } },
       choices = {
         { text = "The dead must move on, Captain. That's the natural order.", next = "BACK", reply = "Natural order sank my ship and drowned my crew, druid. I'll move on when the rocks do.", fx = { align = { order = 1 } } },
         { text = "Stay as long as you like. No law binds a willing spirit.", next = "BACK", reply = "That's a kind way to put it, and an old sailor's way too. I'll stay, then, and keep the lamp.", fx = { affinity = 1, align = { order = -1 } } },
@@ -139,13 +139,13 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, living, and come to see a ghost. Do your spirits speak to me, then? I've had little enough company out here." },
       },
       again = {
-        { id = "h_again", text = "Ask on. The dead have nothing but time, and I've had a good many years of it." },
-        { id = "h_again2", text = "What else? The tide's turning, as it always is." },
+        { id = "h_again", text = "The dead have nothing but time, and I've had a good many years of it." },
+        { id = "h_again2", text = "The tide's turning, as it always is. Was there more?" },
       },
       choices = {
         { text = "I drowned once, Captain. I came back.", next = "dd_grayson_d", when = { deathCause = "drowning" } },
 
-        { text = "Why do you stay?", next = "stay" },
+        { text = "What keeps a ghost at a lighthouse?", next = "stay" },
         { text = "You have the look of a pirate about you.", next = "pirate" },
         { text = "What threatens this stretch of coast?", next = "murkeye", when = { ["not"] = { questDone = TODO_QUEST("The Coastal Menace") } } },
         { text = "Being dead can't be pleasant.", next = "dead" },
@@ -165,7 +165,7 @@ P:NPC {
     stay = {
       big = true,
       lines = {
-        { id = "s_default", text = "Because a dark lamp killed my crew, and a dark lamp killed that family. If keeping it lit is the only good I do, dead, it'll be enough." },
+        { id = "s_default", text = "My crew died for want of a lit lamp, and so did that family. If keeping it lit is the only good I do, dead, it'll be enough." },
       },
       choices = {
         { text = "That's a noble penance.", next = "BACK", reply = "Penance, aye, that's as good a word as any. It doesn't feel noble most nights, just cold.", fx = { affinity = 2, align = { light = 1 } } },
@@ -251,7 +251,7 @@ P:NPC {
     scourge = {
       lines = { { id = "sc_default", text = "Bitter? A dark lamp killed me, not a plague. No one did this to me but the rocks, and it's hard to hate rocks. You've better reason than I have." } },
       choices = {
-        { text = "I do.", next = "BACK", reply = "Then you've more right to bitterness than I'll ever have. Don't let it sink you, that's all I ask.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "I do.", next = "BACK", reply = "Aye, more right to bitterness than I'll ever have. Don't let it sink you, that's all I ask.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Maybe I'll try your way.", next = "BACK", reply = "It's a lonely way, I'll warn you, but it keeps a flame lit. You might find it suits you.", fx = { affinity = 2, align = { light = 1 } } },
       },
     },

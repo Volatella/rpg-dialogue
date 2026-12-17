@@ -226,7 +226,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? I adore questions, nearly as much as samples." },
-        { id = "h_again2", text = "Go on, then. The oozes aren't going anywhere, I hope." },
+        { id = "h_again2", text = "The oozes aren't going anywhere, I hope. Ask away." },
         { id = "h_again3", text = "Yes, yes, ask. I'm only waiting for this one to finish digesting." },
       },
       choices = {
@@ -400,6 +400,46 @@ P:NPC {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
+    pfl_library = {
+      lines = {
+        { id = "pfl_library_l", narr = "His jaw tightens, and for a moment the scholar's sneer slips into something rawer.", text = "Most of it is gone. What the fires of the fall missed, the damp and the Scourge finished, and the shelves above us now hold rats and fallen masonry. I have climbed into those ruins a dozen times since, and I have carried down perhaps forty volumes, which is less than a single shelf of what was there." },
+      },
+      choices = {
+        { text = "What did you manage to save?", next = "pfl_saved" },
+        { text = "Was there anything you were looking for?", next = "pfl_seek" },
+        { text = "Necromantic texts found there should be burned.", next = "pfl_burn", fx = { align = { light = 1 } } },
+        { text = "Every book is worth keeping, whatever it teaches.", next = "pfl_keep", fx = { align = { light = -1 } } },
+        { text = "Let us turn to another subject.", next = "BACK" },
+      },
+    },
+    pfl_saved = {
+      lines = { { id = "pfl_saved_l", text = "A genealogy of House Menethil, three volumes of tax rolls, a herbal with half its plates missing, and a children's primer that I cannot bring myself to throw away. Nothing a warrior would cross a street for. Everything a historian would die for, had he not already." } },
+      choices = {
+        { text = "A primer is a touching thing to keep.", next = "BACK", reply = "Someone learned to read from it once. That ought to count for something.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    pfl_seek = {
+      lines = { { id = "pfl_seek_l", text = "The chronicle of the Second War kept by the king's own clerks, with every treaty and every lie in Terenas's own hand. If it survived, it would answer questions half the nobles of Lordaeron hoped would never be asked. I have not found it, and I begin to suspect that someone found it before me." } },
+      choices = {
+        { text = "Someone in this city, perhaps?", next = "BACK", reply = "Perhaps. The Apothecarium is full of people who collect secrets for less scholarly reasons.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    pfl_burn = {
+      lines = { { id = "pfl_burn_l", text = "Burn them, and you leave the next necromancer to learn his trade from nothing but his own cruelty. I have burned two books in my life, and I regretted the second. Though I'll grant you, one of them was bound in something I'd rather not name, and the fire suited it." } },
+      choices = {
+        { text = "Then you understand the danger.", next = "BACK", reply = "Better than most. I was killed by the people who wrote those books.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    pfl_keep = {
+      lines = { { id = "pfl_keep_l", text = "At last, someone with sense. A book is a witness, and a witness is not guilty of the crime it saw. That said, I keep a few volumes behind a locked case, and I would not hand the key to anyone in this room." } },
+      choices = {
+        { text = "Your secrets are safe with me.", next = "BACK", reply = "I doubt that, but it's kind of you to say so.", fx = { affinity = 1 } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "Parqual Fintallas, historian, though there's very little history in this city that anyone wants recorded. I knew all there was to know about Lordaeron once, and now I'm learning a darker sort of history." },
@@ -410,9 +450,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? A scholar asks more than one question." },
-        { id = "h_again2", text = "Go on. I have nothing but time, and almost nothing to read." },
+        { id = "h_again2", text = "I have nothing but time, and almost nothing to read." },
       },
       choices = {
+        { text = "What became of Lordaeron's royal library?", next = "pfl_library" },
         { text = "What is the Test of Lore?", next = "test" },
         { text = "Why is knowledge worth more than strength?", next = "knowledge" },
         { text = "Where would I find this book?", next = "monastery" },
@@ -437,7 +478,7 @@ P:NPC {
     },
     knowledge = {
       big = true,
-      lines = { { id = "kn_default", text = "Because your arm will give out in time, and what you know of the world stays useful long after. Every fool with a sword in Lordaeron died just as quickly as the scholars did, and the scholars at least understood why." } },
+      lines = { { id = "kn_default", text = "Every fool with a sword in Lordaeron died just as quickly as the scholars did, and the scholars at least understood why. Your arm will give out in time; what you know of the world stays useful long after." } },
       choices = {
         { text = "Understanding why didn't save anyone, Parqual.", next = "BACK", reply = "It didn't, and that's my great failure, I suppose. But it might save the next lot, if they ever listen.", fx = { align = { honor = -1 } } },
         { text = "Then I'll learn the history before I swing again.", next = "BACK", reply = "Splendid, and you'll be the first of my students who ever said so. Sit down, and I'll start with the Second War.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -452,7 +493,7 @@ P:NPC {
       },
     },
     monastery2 = {
-      lines = { { id = "m2_default", text = "Because it tells how the plague began, and who carried it, and the Crusade has taught it wrong for years. A student of lore should know the truth of how this kingdom died, even if, especially if, it makes uncomfortable reading." } },
+      lines = { { id = "m2_default", text = "Uncomfortable reading, and that's exactly the point. It tells how the plague began and who carried it, and the Crusade has taught it wrong for years. A student of lore should know the truth of how this kingdom died." } },
       choices = { { text = "I had something else on my mind, Parqual.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
     },
     life = {

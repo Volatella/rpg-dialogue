@@ -40,7 +40,7 @@ P:NPC {
     },
     q4_first2 = {
       lines = {
-        { id = "q4_first2_l", text = "Because a dwarf who's made his own tool respects his work, an' a dwarf who respects his work doesnae light fuses for fun. Well, no' often. The ones who skip straight tae the dynamite are the ones Steelgrill sends me the repair bill for." },
+        { id = "q4_first2_l", text = "The ones who skip straight tae the dynamite are the ones Steelgrill sends me the repair bill for. A dwarf who's made his own tool respects his work, an' a dwarf who respects his work doesnae light fuses for fun. Well, no' often." },
         { id = "q4_first2_en", when = { profession = "Engineering" }, text = "Have ye now? Then ye'll know a dwarf who's made his own spanner respects his work, an' doesnae light fuses for fun, mostly. Come back when ye're ready for somethin' wi' a bit more bang, an' we'll see what ye've learned." },
       },
       choices = {
@@ -88,7 +88,7 @@ P:NPC {
         { id = "h_default", text = "Bronk Guzzlegear, engineer. I teach the craft here at the Depot, where the siege engines come tae be mended an' there's always scrap fer a student tae ruin." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Speak up, the boiler's deafened me." },
+        { id = "h_again", text = "Shout it, {class}! The boiler's deafened me." },
         { id = "h_again2", text = "Aye, I'm listenin', keep talkin' while I tighten this, an' if it hisses, duck." },
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Back at my bench, wee one? Dinnae touch anythin' till I've hidden the good tools." },
       },
@@ -250,7 +250,7 @@ P:NPC {
         { id = "h_default", text = "Yarr Hammerstone. I teach folk tae find ore an' tae get it out wi'out bringin' the roof down, which are two different skills an' I've buried friends who only had the first." },
       },
       again = {
-        { id = "h_again", text = "What else would ye know, {class}? Ask slow, an' I'll answer slow, the way stone likes it." },
+        { id = "h_again", text = "Slow, now, {class}, an' I'll answer slow, the way stone likes it." },
         { id = "h_again2", text = "Take yer time. Stone's never in a hurry, an' neither am I." },
         { id = "h_again_x0", when = { profession = "Mining" }, text = "Back wi' more questions? Good, a miner who stops askin' is a miner who stops breathin'." },
       },
@@ -278,7 +278,7 @@ P:NPC {
       },
     },
     troggs = {
-      lines = { { id = "t_default", text = "Because we keep diggin' down intae wherever it is they live, {g:lad|lass}. Nobody likes tae say it, but every trogg in Khaz Modan came out o' a hole some dwarf was proud o', an' the Explorers' League has been arguin' about what that means ever since." } },
+      lines = { { id = "t_default", text = "Nobody likes tae say it, {g:lad|lass}, but every trogg in Khaz Modan came out o' a hole some dwarf was proud o'. We keep diggin' down intae wherever it is they live, an' the Explorers' League has been arguin' about what that means ever since." } },
       choices = { { text = "That's an uncomfortable thought. Something else.", next = "BACK" } },
     },
     listen = {
@@ -289,7 +289,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "c_default", text = "More than ye'd guess, for who else knows how tae lay stones so a fire draws properly? When ye've some skill wi' the pick, come back an' I'll show ye a thing a miner can build fer the camp.", fx = { learn = { "camping" } } } },
+      lines = { { id = "c_default", text = "They need me more than ye'd guess, for who else knows how tae lay stones so a fire draws properly? When ye've some skill wi' the pick, come back an' I'll show ye a thing a miner can build fer the camp.", fx = { learn = { "camping" } } } },
       choices = { { text = "I'll hold you to that lesson.", next = "BACK" } },
     },
     buried = {
@@ -441,7 +441,7 @@ P:NPC {
       },
     },
     trappers = {
-      lines = { { id = "xtrappers_default", text = "Because there's nae ale like Barleybrew ale after a week in the snow, an' Brewnall's on the road down from the hills. They drink first an' sell their furs after, which is better fer me than fer them." } },
+      lines = { { id = "xtrappers_default", text = "Ever had a Barleybrew ale after a week in the snow? There's nae ale like it, an' Brewnall's on the road down from the hills. The trappers drink first an' sell their furs after, which is better fer me than fer them." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     quiet = {
@@ -546,7 +546,7 @@ P:NPC {
         { id = "h_default", text = "Keeg Gibn, purveyor o' ale an' wine. The Barleybrews make it an' I sell it, an' we both think we've the better half o' the bargain." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've all day an' a full cask." },
+        { id = "h_again", text = "I've all day an' a full cask, friend, so pull up a seat." },
         { id = "h_again2", text = "Aye, go on, I like a customer who talks, an' I like one who drinks even better." },
         { id = "h_again_x0", when = { race = "Dwarf" }, text = "Back fer another, {g:lad|lass}? Have ye settled the Barleybrew question yet?" },
       },
@@ -658,8 +658,8 @@ P:NPC {
     },
     q4_frostmane2 = {
       lines = {
-        { id = "q4_frostmane2_l", text = "Because he'd food in his hands already, an' a troll wi' a full belly is a patient troll. That's what frightens me, if ye want the truth: they're no' mad beasts, they're hunters, an' they choose when tae come for us." },
-        { id = "q4_frostmane2_tr", when = { race = "Troll" }, text = "Because he'd food in his hands already, an' ye'll ken better than I do that a hunter wi' a full belly can wait. That's what frightens me about the Frostmane: they're no' mad beasts, they choose when tae come." },
+        { id = "q4_frostmane2_l", text = "It's that which frightens me, if ye want the truth. He'd food in his hands already, an' a troll wi' a full belly is a patient troll. They're no' mad beasts, they're hunters, an' they choose when tae come for us." },
+        { id = "q4_frostmane2_tr", when = { race = "Troll" }, text = "He'd food in his hands already, an' ye'll ken better than I do that a hunter wi' a full belly can wait. That's what frightens me about the Frostmane: they're no' mad beasts, they choose when tae come." },
       },
       choices = {
         { text = "Then the village is right to keep watch.", next = "BACK", reply = "Aye, an' that's why I'm out here an' no' in Keeg's tavern." },
@@ -707,7 +707,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Be quick, I'm due another look at the road." },
-        { id = "h_again2", text = "Ask, then, while I walk. I cannae stand still for long these days." },
+        { id = "h_again2", text = "Talk while I walk; I cannae stand still for long these days." },
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Ye're back, {class}. Any more prints on the road, or only mine?" },
       },
       choices = {
@@ -829,7 +829,7 @@ P:NPC {
         { id = "h_default", text = "Gretta Ganter. I sell the tackle an' my husband Paxton teaches the fishin', an' between us we've fed half o' Brewnall through more winters than I'll admit tae." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? My feet are cold, so be quick about it." },
+        { id = "h_again", text = "My feet are cold, {class}, so be quick about it." },
         { id = "h_again2", text = "Aye, go on, the fish can wait, an' so can Paxton." },
       },
       choices = {
@@ -873,7 +873,7 @@ P:NPC {
       },
     },
     ice = {
-      lines = { { id = "i_default", text = "Because this is where the fish are, {g:lad|lass}. The water under the ice is still an' cold, an' the fish lie fat an' slow in it, so ye cut a hole, drop a line an' wait." } },
+      lines = { { id = "i_default", text = "Fat an' slow, that's how the fish lie under the ice, {g:lad|lass}, for the water's still an' cold down there. So ye cut a hole, drop a line an' wait." } },
       choices = {
         { text = "Does the ice ever give way?", next = "giveway" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1005,7 +1005,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Softly, mind, there's one circlin', an' I'll no' lose this one." },
-        { id = "h_again2", text = "What else, friend? I've naewhere tae be." },
+        { id = "h_again2", text = "Naewhere tae be, friend. Keep yer voice soft, mind, for the fish." },
         { id = "h_again_x0", when = { profession = "Fishing" }, text = "Back on the ice, {g:lad|lass}? Sit an' fish, an' we'll talk between bites." },
       },
       choices = {

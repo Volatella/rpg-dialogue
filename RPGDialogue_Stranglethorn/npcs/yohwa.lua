@@ -70,16 +70,16 @@ P:NPC {
           text = "Stormwind, by the look of you. You'll forgive us if we don't salute, for the last orders we got from Stormwind came through Kurzen, and look where they led." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, I've a patrol to send out." },
+        { id = "h_again", text = "Quick, I've a patrol to send out." },
         { id = "h_again2", text = "Anything more, {g:son|lass}? Out with it." },
       },
       choices = {
         { text = "Doren's orders hold this camp together; follow them to the letter.", next = "BACK", reply = "That's right, and anyone who forgets it digs latrines till Kurzen's dead. Discipline is all we've got over him.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Out here, every soldier should fight their own way, not by orders.", next = "BACK", reply = "Then you'd be dead by sundown, and so would the poor sods beside you. We hold together, or Kurzen picks us off one by one.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Out here, every soldier should fight their own way, not by orders.", next = "BACK", reply = "Dead by sundown, you'd be, and so would the poor sods beside you. We hold together, or Kurzen picks us off one by one.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Do you know the men you're fighting?", next = "known" },
         { text = "How does Kurzen keep his army fighting?", next = "medicine" },
         { text = "Fighting a man who outnumbers you can't be easy.", next = "tactics" },
-        { text = "Why fight Kurzen at all?", next = "leave" },
+        { text = "What turned you against Kurzen?", next = "leave" },
         { text = "I could help make your remedies.", next = "xalchemy", when = { profession = "Alchemy" } },
         { text = "Let me tend your wounded, Sergeant.", next = "xheal", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
         { text = "How do you train recruits out here?", next = "w8_drill" },
@@ -150,7 +150,7 @@ P:NPC {
 
     leave = {
       lines = {
-        { id = "le_default", text = "Because the Colonel stopped being the man we marched behind, and the orders he gave stopped being orders a decent soldier could follow. Lieutenant Doren saw it first, and I followed the Lieutenant." },
+        { id = "le_default", text = "Orders a decent soldier couldn't follow, that's what. The Colonel stopped being the man we marched behind. Lieutenant Doren saw it first, and I followed the Lieutenant." },
       },
       choices = {
         { text = "That's still desertion, by army law.", next = "leave_law" },

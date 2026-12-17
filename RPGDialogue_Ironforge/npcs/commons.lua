@@ -91,7 +91,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "A few, aye: a cracked censer from the old chapel by the Great Forge, an' a prayer-stone some explorer dug out o' Uldaman wi' runes nobody can read. I'll confess I like the stone better, for it's a mystery, an' I've never met a mystery I didnae want tae put in a case." } },
       choices = {
         { text = "Holy things belong where people can kneel before them, Curator.", next = "BACK", reply = "Ye may be right. If ye know a chapel that would have them, I'd be glad tae send them home.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A relic's a relic. Behind glass is as good a place as any.", next = "BACK", reply = "That's what I tell myself, but I'll admit I sometimes catch the old priests prayin' at the glass when they think I'm no' lookin'.", fx = { align = { light = -1 } } },
+        { text = "A relic's a relic. Behind glass is as good a place as any.", next = "BACK", reply = "I tell myself so, but I'll admit I sometimes catch the old priests prayin' at the glass when they think I'm no' lookin'.", fx = { align = { light = -1 } } },
         { text = "Let's see the rest of the hall.", next = "BACK" },
       },
     },
@@ -107,7 +107,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because there's titan-work in these cases, an' I've no notion what it would make o' yer wee shadow standin' over it, an' I'd rather no' find out. Besides, my brother Dorius risks his neck in the Searing Gorge for every stone he sends me, an' I'll no' have one cracked by somethin' curious." },
+        { id = "xlock_default", text = "Ach, I'll be honest wi' ye: I've no notion what titan-work would make o' yer wee shadow standin' over it, an' I'd rather no' find out. Besides, my brother Dorius risks his neck in the Searing Gorge for every stone he sends me, an' I'll no' have one cracked by somethin' curious." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "An' now there's a demon standin' over the cases, the very thing I feared, for there's titan-work in them an' I've no notion what it'll make o' yer {pet}. My brother Dorius risks his neck in the Searing Gorge for every stone he sends me, so keep it back from the glass, for it's starin' like it's hungry." },
       },
       choices = {
@@ -214,7 +214,7 @@ P:NPC {
       },
       choices = {
         { text = "Some finds should stay buried.", next = "BACK", reply = "Maybe some should. My brother would dig them up anyway, so I'd rather he had help when he does.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
-        { text = "Knowledge is worth the danger.", next = "BACK", reply = "That's what Dorius would say, an' I love him for it, but I'd rather he came home tae tell me about it than died findin' out.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
+        { text = "Knowledge is worth the danger.", next = "BACK", reply = "Dorius would say the same, an' I love him for it, but I'd rather he came home tae tell me about it than died findin' out.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -377,11 +377,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? Softly, now." },
-        { id = "h_again2", text = "Ask. I'll find the page." },
+        { id = "h_again2", text = "Tell me what you're after, and I'll find the page." },
       },
       choices = {
         { text = "What would you want written about druids?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "Why study the past?", next = "past" },
+        { text = "What use is the past to a librarian?", next = "past" },
         { text = "Is there a book you're hunting for, Librarian?", next = "titans", when = { ["not"] = { questDone = TODO_QUEST("Mythology of the Titans") } } },
         { text = "What happened to the Monastery?", next = "monastery", when = { any = { { heardLine = "mae_paledust.ti_default" }, { questActive = TODO_QUEST("Mythology of the Titans") } } } },
         { text = "I trained at an abbey myself.", next = "abbey", when = { origin = "human_abbey_novice" } },
@@ -399,7 +399,7 @@ P:NPC {
 
     past = {
       lines = {
-        { id = "pa_default", text = "Because the future's comin' whether we like it or no', like the rain, an' we cannae stop it. But if we've read the past, we'll at least know which way tae hold the umbrella." },
+        { id = "pa_default", text = "Have ye ever tried tae stop the rain? The future's comin' the same way, whether we like it or no'. But if we've read the past, we'll at least know which way tae hold the umbrella." },
       },
       choices = {
         { text = "The past teaches us what to keep.", next = "BACK", reply = "That's the first half o' my job. The second half is gettin' folk tae listen.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -425,7 +425,7 @@ P:NPC {
     },
     titans_why = {
       lines = {
-        { id = "tw_default", text = "Because the League's diggin' up titan-work every season an' guessin' at what it means. A book might stop us guessin', or at least make our guesses more interestin'." },
+        { id = "tw_default", text = "Ask any o' the League lads what a titan relic does, an' they'll give ye a guess wi' a straight face. A book might stop us guessin', or at least make our guesses more interestin'." },
       },
       choices = {
         { text = "Some old secrets are best left unread.", next = "BACK", reply = "Maybe some are. I'd still rather know which ones before the League digs them up an' reads them anyway.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
@@ -582,7 +582,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the Badlands are full o' troggs an' Dark Irons, an' the League keeps sendin' scholars out there wi' a pick an' a notebook an' no' enough else. Next time a team goes tae Uldaman, I'll see they go wi' someone like you." } },
+      lines = { { id = "xwarcl_default", text = "Have ye seen the Badlands, lad? Troggs an' Dark Irons everywhere, an' the League keeps sendin' scholars out there wi' a pick an' a notebook an' no' enough else. Next time a team goes tae Uldaman, I'll see they go wi' someone like you." } },
       choices = {
         { text = "I'll go with the next team and keep them safe.", next = "BACK", reply = "The scholars will be glad o' ye. They've been diggin' wi' one hand an' holdin' their notebooks wi' the other.", fx = { align = { honor = 1 } } },
         { text = "Pay me well, and I'll guard any scholar you like.", next = "BACK", reply = "Ha, fair enough, an' I'll see what the League can pay, but dinnae expect much, for scholars are cheap an' the League cheaper.", fx = { align = { honor = -1 } } },
@@ -623,7 +623,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because a memory dies wi' the one who holds it, an' a book doesn't! The night elves live long enough tae forget how fragile that is." } },
+      lines = { { id = "dq_default", text = "Books outlive us, that's why! A memory dies wi' the one who holds it, an' a book doesn't. The night elves live long enough tae forget how fragile that is." } },
       choices = {
         { text = "Some knowledge should pass only teacher to student.", next = "BACK", reply = "Maybe some, an' I'll respect that, but I've seen too many teachers die before their students were ready, an' the knowledge with them.", fx = { align = { order = -1 } } },
         { text = "You're right. It should be written down for everyone.", next = "BACK", reply = "A book outlasts the best memory in the world, even an elf's. I've buried too many teachers tae think otherwise.", fx = { align = { order = 1 } } },
@@ -645,7 +645,7 @@ P:NPC {
         { id = "xrogue_default", text = "I'd buy the truth about where they came from, which is the bit worth havin', an' the League pays fairly for it. Hammertoe died in the Badlands for those tablets, so I've no patience for anyone who digs for coin an' leaves the history behind." },
       },
       choices = {
-        { text = "Fair. I'll bring the truth with anything I find.", next = "BACK", reply = "That's what I like tae hear. The League will pay ye fairly, for the truth's worth more than any tablet.", fx = { align = { honor = 1 } } },
+        { text = "Fair. I'll bring the truth with anything I find.", next = "BACK", reply = "Good. The League will pay ye fairly, for the truth's worth more than any tablet.", fx = { align = { honor = 1 } } },
         { text = "Coin is coin, Historian. History doesn't feed me.", next = "BACK", reply = "It doesnae. But Hammertoe died for this history, so forgive me if I'm particular about where it comes from.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -678,7 +678,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? What else?" },
-        { id = "h_again2", text = "Go on, then; I'll listen for a minute more." },
+        { id = "h_again2", text = "Very well; I'll listen for a minute more." },
       },
       choices = {
         { text = "Why does that trouble a historian so much?", next = "druid_q", when = { class = "DRUID" } },
@@ -780,7 +780,7 @@ P:NPC {
       choices = {
         { text = "They hear, if you speak plainly.", next = "k_shaman_hear" },
         { text = "The dead belong to the earth. Let them rest.", next = "BACK", reply = "Aye, they should, an' maybe that's the kindest thing, but Hammertoe's no' ready tae rest, an' I'll no' force him.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "If they still have work to do, help them do it.", next = "BACK", reply = "That's what I've been tryin' tae do! The young ones think I'm daft, but a shaman would know better.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "If they still have work to do, help them do it.", next = "BACK", reply = "I've been tryin' tae do exactly that! The young ones think I'm daft, but a shaman would know better.", fx = { align = { order = -1 }, affinity = 1 } },
       },
     },
     k_shaman_hear = {
@@ -907,7 +907,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than ye'd think, for the passes o' Khaz Modan are long an' the mountaineers cannae watch them all. A hunter who brings word o' the Frostmane movin' in the high snows does the King as much service as a regiment." },
+        { id = "xhuntcl_default", text = "A great deal, for the passes o' Khaz Modan are long an' the mountaineers cannae watch them all. A hunter who brings word o' the Frostmane movin' in the high snows does the King as much service as a regiment." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than ye'd think, for the passes o' Khaz Modan are long, an' word o' the Frostmane movin' in the high snows serves the King as well as a regiment. An' I see yer {pet} is well kept, which tells me more about ye than any letter o' introduction." },
       },
       choices = {
@@ -958,7 +958,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Steadiness, mostly, for the Dark Irons are pressin' from the south an' the Senate is pressin' from the north, an' His Majesty's in the middle wi' his temper. A paladin who keeps his oath an' his head is worth ten who only keep the one." } },
       choices = {
-        { text = "My oath is to the King's law. I'll keep it steady.", next = "BACK", reply = "That's what His Majesty needs most. A steady paladin in the hall is worth more than ye'd think, wi' the Senate as it is.", fx = { align = { order = 1 } } },
+        { text = "My oath is to the King's law. I'll keep it steady.", next = "BACK", reply = "His Majesty needs that most of all. A steady paladin in the hall is worth more than ye'd think, wi' the Senate as it is.", fx = { align = { order = 1 } } },
         { text = "My oath is to the Light, Advisor. Not to the Senate.", next = "BACK", reply = "That's an honest answer, an' I'll respect it, but the Light an' the King's law have walked together a long while in this city.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Advisor.", next = "BACK" },
       },
@@ -1243,8 +1243,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because ye both have tae see what's no' there yet, the beast in the brush or the statue in the block. I carved a ram for the Amberstills once, an' I spent a week watchin' the real ones before I touched the stone." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because ye both have tae see what's no' there yet, the beast in the brush or the statue in the block. Yer {pet} would make a grand statue, ye know, if it'd sit still for a week, which I doubt." },
+        { id = "xhuntcl_default", text = "I carved a ram for the Amberstills once, an' I spent a week watchin' the real ones before I touched the stone. Ye an' I are alike that way: we both have tae see what's no' there yet, the beast in the brush or the statue in the block." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Hunter or mason, ye both have tae see what's no' there yet, the beast in the brush or the statue in the block. Yer {pet} would make a grand statue, ye know, if it'd sit still for a week, which I doubt." },
       },
       choices = {
         { text = "A beast is best honoured alive, not in stone.", next = "BACK", reply = "It is. But a stone beast outlasts us all, an' sometimes that's the only way left tae honour it.", fx = { align = { honor = 1 } } },
@@ -1289,7 +1289,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than a few, an' all o' them younger than I'd have liked, for the Second War an' the Thandol Span took the best o' the Silver Hand's dwarves. I'd as soon no' carve yer name, so I'll ask ye tae fight carefully, though I know ye'll no' listen." } },
+      lines = { { id = "xapala_default", text = "A good few, an' all o' them younger than I'd have liked, for the Second War an' the Thandol Span took the best o' the Silver Hand's dwarves. I'd as soon no' carve yer name, so I'll ask ye tae fight carefully, though I know ye'll no' listen." } },
       choices = {
         { text = "Their sacrifice was duty, and I'll honour it the same way.", next = "BACK", reply = "It was. There's no shortage o' paladins who'd rather forget the cost, so it's good tae hear one who doesnae.", fx = { align = { honor = 1 } } },
         { text = "I'll fight carefully. A dead paladin protects nobody.", next = "BACK", reply = "That's the best thing I've heard all week. I've no wish tae carve a paladin's name this year.", fx = { align = { honor = -1 } } },
@@ -1334,8 +1334,8 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "Mind where ye stand, for somethin' about ye is givin' off heat. I've a block o' Alterac granite set aside for the King's memorial, an' if it scorches I'll be carvin' yer name next." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a block coolin' an' a chisel itchin'." },
-        { id = "h_again2", text = "Go on; stone's patient." },
+        { id = "h_again", text = "I've a block coolin' an' a chisel itchin', so ask quick." },
+        { id = "h_again2", text = "Take yer time; stone's patient." },
       },
       choices = {
         { text = "Doesn't carving a whole mountain trouble the earth?", next = "druid_q", when = { class = "DRUID" } },
@@ -1368,7 +1368,7 @@ P:NPC {
     },
     stone_far = {
       lines = {
-        { id = "sf_default", text = "Because a memorial has tae outlast everyone who mourns, an' their children, an' theirs. I've quite an imagination, ye know, but I cannae imagine anythin' that'll wear down Alterac granite." },
+        { id = "sf_default", text = "Alterac granite, lad! I've quite an imagination, ye know, but I cannae imagine anythin' that'll wear it down, an' a memorial has tae outlast everyone who mourns, an' their children, an' theirs." },
       },
       choices = {
         { text = "The best work deserves the best stone.", next = "BACK", reply = "It does. The King's coin is well spent on a stone that'll stand a thousand years.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -1395,7 +1395,7 @@ P:NPC {
 
     memorials = {
       lines = {
-        { id = "me_default", text = "More than I'd like. Bah, does the fightin' never stop? I'd give my best chisel tae spend a year carvin' fountains an' doorways an' nothin' wi' a name on it." },
+        { id = "me_default", text = "Too many. Bah, does the fightin' never stop? I'd give my best chisel tae spend a year carvin' fountains an' doorways an' nothin' wi' a name on it." },
       },
       choices = {
         { text = "Peace has to be fought for.", next = "BACK", reply = "Aye, it does. I'd still like tae spend a year carvin' somethin' that's no' a grave.", fx = { align = { honor = 1 } } },
@@ -1544,7 +1544,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because a portal takes ye tae three cities an' no further, an' my birds will take ye anywhere there's a roost. Ye'll no' see Dun Morogh's peaks from a portal either, an' I'd say that's half the reason tae travel at all." },
+        { id = "xmage_default", text = "Can a portal show ye Dun Morogh's peaks? It cannae, an' I'd say that's half the reason tae travel at all. A portal takes ye tae three cities an' no further, an' my birds will take ye anywhere there's a roost." },
       },
       choices = {
         { text = "The view's worth the ride, Gryth.", next = "BACK", reply = "It is, an' ye'll never forget it, for there's nothin' like Dun Morogh's peaks at dawn from the back o' a gryphon.", fx = { align = { order = 1 } } },
@@ -1572,7 +1572,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else, or are ye flyin'?" },
-        { id = "h_again2", text = "Go on, ask; the birds are restin'." },
+        { id = "h_again2", text = "The birds are restin', so ask." },
       },
       choices = {
         { text = "Do your gryphons mind being ridden?", next = "druid_q", when = { class = "DRUID" } },
@@ -1680,7 +1680,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because a cat that can walk past a guard beats any lockpick I own, matey. I'll no' pretend the Circle's honest, but we keep our word an' our mouths shut, which is more than the Senate does." } },
+      lines = { { id = "xdruid_default", text = "Ye've no idea what I'd give for a cat that can walk past a guard, matey; it beats any lockpick I own. I'll no' pretend the Circle's honest, but we keep our word an' our mouths shut, which is more than the Senate does." } },
       choices = {
         { text = "A quiet job is still honest work if nobody's hurt.", next = "BACK", reply = "That's the Circle's creed, near enough. Welcome aboard, if ye ever fancy the work.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "My shape is Cenarius's gift, not a burglar's tool.", next = "BACK", reply = "Fair enough, matey, an' I'll respect it, though Cenarius never had tae pay rent in the Forlorn Cavern.", fx = { align = { honor = 1 } } },
@@ -1740,7 +1740,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because the guards already know about us an' pretend they don't, an' because we hear things in the Dark Iron camps that no knight in shinin' plate would ever get near. Ye can have yer justice in the open, an' I'll have mine in the dark, an' the Dark Irons can choke on both." } },
+      lines = { { id = "xapala_default", text = "The guards already know about us an' pretend they don't, matey. We hear things in the Dark Iron camps that no knight in shinin' plate would ever get near. Ye can have yer justice in the open, an' I'll have mine in the dark, an' the Dark Irons can choke on both." } },
       choices = {
         { text = "Thieves are thieves. The law will catch up with you, Blackbeard.", next = "BACK", reply = "Maybe it will, matey, but it's been tryin' for years, an' it keeps findin' that it rather likes what we bring it.", fx = { align = { order = 1 } } },
         { text = "Justice in the dark is still justice. I'll leave you be.", next = "BACK", reply = "That's wise, paladin, an' I'll keep my lads well out o' yer way, which is a kindness tae both o' us.", fx = { align = { order = -1 } } },
@@ -1768,8 +1768,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, down here? The earth's got ears, they say, so I'll thank ye no' tae let it listen in on my business." },
       },
       again = {
-        { id = "h_again", text = "Wut else? Quietly, now." },
-        { id = "h_again2", text = "Go on, whisper it." },
+        { id = "h_again", text = "Belay that racket an' tell me wut's next, quietly now." },
+        { id = "h_again2", text = "Whisper it, if ye've more." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
@@ -1811,7 +1811,7 @@ P:NPC {
 
     guards = {
       lines = {
-        { id = "gu_default", text = "Because they ask me questions an' I answer them wi' other questions, an' it upsets them somethin' terrible. Also there was a misunderstandin' about a cart, an' a goat, but that's all behind us." },
+        { id = "gu_default", text = "Och, where tae start? They ask me questions an' I answer them wi' other questions, an' it upsets them somethin' terrible. Also there was a misunderstandin' about a cart, an' a goat, but that's all behind us." },
       },
       choices = {
         { text = "A goat?", next = "guards_goat" },

@@ -54,7 +54,7 @@ P:NPC {
     d_road = {
       hub = true,
       lines = { { id = "dr_thr_default", text = "Ask, then, and be quick about it, because a druid of the Circle on Hyjal is a druid I mean to put to work as soon as you've finished talking." } },
-      again = { { id = "dr_thr_again", text = "What else? I've a ridge to fly, but for a druid I'll make it two questions." } },
+      again = { { id = "dr_thr_again", text = "I've a ridge to fly, but for a druid I'll make it two questions." } },
       choices = {
         { text = "Why don't the Talon teach your shape to the rest of us?", next = "d_shape" },
         { text = "You don't think much of Nighthaven, do you?", next = "d_moon" },
@@ -65,7 +65,7 @@ P:NPC {
     },
     d_shape = {
       big = true,
-      lines = { { id = "dr_ths_default", text = "Because Aviana gives it, not us, and she gives it to very few, and the ones who get it spend the rest of their lives looking after her birds. Nighthaven would have every druid learn every shape like recipes in a book, and some shapes aren't recipes." } },
+      lines = { { id = "dr_ths_default", text = "Some shapes aren't recipes. Nighthaven would have every druid learn every shape like recipes in a book, but Aviana gives this one, not us, and to very few, and the ones who get it spend the rest of their lives looking after her birds." } },
       choices = {
         { text = "Then it should stay with the Talon. Some gifts must be earned.", next = "d_road", reply = "Thank you! Finally somebody from Moonglade who understands that, and you can tell Loganaar I said so.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every druid ought to be able to learn every shape.", next = "d_road", reply = "Spoken like somebody who's never been bitten by an owl. Ask Aviana yourself, if you can find her shrine; I'd love to watch.", fx = { align = { order = -1 } } },
@@ -97,7 +97,7 @@ P:NPC {
     op_ask = {
       big = true,
       lines = {
-        { id = "op_ask_default", text = "That's what I ask everyone who climbs this far. Should the Talon keep watching and writing, the way the Skylord wants, or should we be out there burning the fel off this mountain? Be honest; the owls already know what I think." },
+        { id = "op_ask_default", text = "Funny, I ask everyone who climbs this far the same thing. Should the Talon keep watching and writing, the way the Skylord wants, or should we be out there burning the fel off this mountain? Be honest; the owls already know what I think." },
       },
       choices = {
         { text = "Act. Every day you wait, the fel spreads.", next = "op_r1", fx = { affinity = 2, align = { order = -1 }, trait = { brave = 1 }, opinion = { talon_caution = "act" } } },
@@ -151,8 +151,8 @@ P:NPC {
           text = "Night's the best time on the mountain. The owls hunt, the moon's close, and nobody from Everlook is shouting prices at me." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast; I've a ridge to fly before dark." },
-        { id = "h_again2", text = "Go on, then. I've got time for one more question, maybe two." },
+        { id = "h_again", text = "Talk fast; I've a ridge to fly before dark." },
+        { id = "h_again2", text = "I've got time for one more question, maybe two." },
       },
       choices = {
         { text = "I don't know the Druids of the Talon.", next = "talon" },
@@ -232,8 +232,8 @@ P:NPC {
         { id = "gw_default", text = "If anyone knows, they're not telling a Talon as young as me. All I know is that the demons who fled into the gorge after Archimonde fell are still in there, and now people are walking past them with packs on their backs." },
       },
       choices = {
-        { text = "The mountain needs hands. Let them come.", next = "BACK", reply = "Then you'd better be one of the hands that knows where the demons are, because I'm tired of hauling travellers out of the gorge by their packs.", fx = { align = { order = -1 } } },
-        { text = "It should have stayed sealed until it healed.", next = "BACK", reply = "That's what I said to Omnuron, and he told me I was being timid, which is the first time anyone has accused me of being too careful.", fx = { align = { order = 1 } } },
+        { text = "The mountain needs hands. Let them come.", next = "BACK", reply = "You'd better be one of the hands that knows where the demons are, because I'm tired of hauling travellers out of the gorge by their packs.", fx = { align = { order = -1 } } },
+        { text = "It should have stayed sealed until it healed.", next = "BACK", reply = "I said so to Omnuron, and he told me I was being timid, which is the first time anyone has accused me of being too careful.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -254,7 +254,7 @@ P:NPC {
       },
       choices = {
         { text = "Surely the tree could heal faster with help.", next = "tree_faster" },
-        { text = "Some things should heal in their own time.", next = "BACK", reply = "That's what the elders say, and I suppose you're all right, but patience is easy to preach when you're not the one watching it wither.", fx = { align = { order = 1 } } },
+        { text = "Some things should heal in their own time.", next = "BACK", reply = "The elders say so, and I suppose you're all right, but patience is easy to preach when you're not the one watching it wither.", fx = { align = { order = 1 } } },
         { text = "Then we push, and help it along.", next = "BACK", reply = "Now you sound like a Talon worth flying with, and if Omnuron asks, you can tell him I didn't put the idea in your head.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -412,7 +412,7 @@ P:NPC {
     xnelf = {
       big = true,
       lines = {
-        { id = "xn_default", text = "Because the tree was burned and the Shan'do said it needed rest, and Teldrassil was planted far away in the sea. I understand it, but every time I fly over the summit I think we left our home to strangers and called it patience." },
+        { id = "xn_default", text = "Every time I fly over the summit, I think we left our home to strangers and called it patience. The tree was burned and the Shan'do said it needed rest, and Teldrassil was planted far away in the sea. I understand it, all the same." },
       },
       choices = {
         { text = "Teldrassil is our home now.", next = "BACK", reply = "I know it is, and I try to love it, but the summit was where our grandmothers sang, and Teldrassil still smells of sea to me.", fx = { align = { order = 1 } } },
@@ -434,7 +434,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xl_default", text = "Because fel is what made this mountain sick. It rained down when the Legion came, the brambles drank it, and they are still killing things years later, so I flinch at what you carry." },
+        { id = "xl_default", text = "Forgive me if I flinch at what you carry. Fel made this mountain sick: it rained down when the Legion came, the brambles drank it, and they are still killing things years later." },
       },
       choices = {
         { text = "I bear this burden so others never have to.", next = "BACK", reply = "Perhaps you do, and I'd like to believe it, but the brambles only meant to drink the rain, and look at them now.", fx = { align = { light = 1 } } },
@@ -448,7 +448,7 @@ P:NPC {
         { id = "xhu_default", text = "Owls by night and hawks by day, and things with too many teeth in between. The fel soured some of the beasts as badly as the brambles, and those you can hunt with my blessing; the clean ones, leave be." },
       },
       choices = {
-        { text = "I'll take only the corrupted ones.", next = "BACK", reply = "Then you'll have my blessing and Aviana's too, and I'll point you to the dens where the worst of them have gone to ground.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll take only the corrupted ones.", next = "BACK", reply = "My blessing and Aviana's too, and I'll point you to the dens where the worst of them have gone to ground.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hunter takes what feeds the hunt.", next = "BACK", reply = "Then hunt elsewhere, or hunt the corrupted, because the clean beasts on this mountain have suffered enough without your appetite.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

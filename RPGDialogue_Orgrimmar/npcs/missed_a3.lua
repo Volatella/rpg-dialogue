@@ -87,8 +87,8 @@ P:NPC {
         { id = "h_default", text = "I am Asoran, and this market is mine. I sell food, drink, bags and all the dull things nobody sings about, and without them no warrior gets as far as the song." },
       },
       again = {
-        { id = "h_again", text = "What else does your pack lack, {class}? I can usually tell, but I would rather you told me." },
-        { id = "h_again2", text = "Ask. I am not going anywhere, and neither is the stock." },
+        { id = "h_again", text = "Your pack still looks light to me, {class}. I can usually tell what it lacks, but I would rather you told me." },
+        { id = "h_again2", text = "Neither I nor the stock is going anywhere, so take your time." },
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -198,7 +198,7 @@ P:NPC {
   nodes = {
     mn_ask = {
       lines = {
-        { id = "mn_ask_l", narr = "He taps a thick ledger bound in kodo hide that sits beside his scales.", text = "Because I cannot cast, and asking is the nearest I will ever come to it. I write every answer in this ledger: what a frost bolt feels like leaving the hand, what an ankh sounds like when it cracks, how a priest's prayer tastes in the mouth. It is three years of other people's magic, and I read it in the evenings the way some orcs read old war stories." },
+        { id = "mn_ask_l", narr = "He taps a thick ledger bound in kodo hide that sits beside his scales.", text = "I cannot cast, and asking is the nearest I will ever come to it. I write every answer in this ledger: what a frost bolt feels like leaving the hand, what an ankh sounds like when it cracks, how a priest's prayer tastes in the mouth. Three years of other people's magic. I read it in the evenings the way some orcs read old war stories." },
       },
       choices = {
         { text = "Which answer surprised you the most?", next = "mn_as_strange" },
@@ -277,8 +277,8 @@ P:NPC {
         { id = "h_default", text = "I am Magenius. I sell the powders, runes and charms that a spell consumes, and I share Asoran's roof because those who run short of reagents have usually run short of bread as well." },
       },
       again = {
-        { id = "h_again", text = "Ask me anything, and I'll answer what I can. I find people far more interesting than the pots, though the pots pay better." },
-        { id = "h_again2", text = "Ask, {class}. I enjoy questions more than most traders do." },
+        { id = "h_again", text = "People interest me far more than pots, though the pots pay better. Was there something more?" },
+        { id = "h_again2", text = "Most traders hate questions, {class}. I happen to enjoy them, so keep them coming." },
       },
       choices = {
         { text = "Why do you ask every customer what they mean to cast?", next = "mn_ask" },
@@ -306,7 +306,7 @@ P:NPC {
       lines = { { id = "mr2_default", text = "They come by zeppelin in crates from the Undercity, packed in straw, with no letter and no maker's mark. I ask every mage who buys one what it feels like when it breaks, and no two have ever given me the same answer, so tell me yours." } },
       choices = {
         { text = "Like a door slamming shut behind me.", next = "BACK", reply = "A door. That is the third door this month. I shall have to start keeping a tally.", fx = { affinity = 1 } },
-        { text = "I've never noticed anything at all.", next = "BACK", reply = "Then you are either very gifted or very busy, and I shall not ask which." },
+        { text = "I've never noticed anything at all.", next = "BACK", reply = "You are either very gifted or very busy, and I shall not ask which." },
       },
     },
     m_orcmage = {
@@ -422,8 +422,8 @@ P:NPC {
         { id = "h_default", text = "I am Borstan, and I sell meat, smoked and roasted and glazed. Boar is my trade for the most part, with whatever else the hunters drag in, and nobody has ever left my pit hungry who had the coin to stay." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I turn these, or they will burn." },
-        { id = "h_again2", text = "Ask away, I have ears to spare and hands that do not." },
+        { id = "h_again", text = "Hold the plate while I turn these, or they'll burn. Now, what's the next thing?" },
+        { id = "h_again2", text = "Talk while I work; I have ears to spare and hands that do not." },
       },
       choices = {
         { text = "Do you ever feed those who can't pay?", next = "bo_feed" },
@@ -584,7 +584,7 @@ P:NPC {
     kp_pr_keep = {
       lines = { { id = "kp_pr_keep_l", text = "Good, then I am not the only orc in the Drag who thinks so. The Horde bleeds for every one of us, and a vial is a small thing to give back. My ledger stays honest, and my sleep stays easy." } },
       choices = {
-        { text = "Both are worth a few coppers.", next = "BACK", reply = "More than a few. Mind the shelf on your way out." },
+        { text = "Both are worth a few coppers.", next = "BACK", reply = "A few? Worth rather more than that. Mind the shelf on your way out." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -642,7 +642,7 @@ P:NPC {
       },
     },
     kg_brewer = {
-      lines = { { id = "kg_brewer_l", text = "Then you'll already know the worst of it, which is that a cracked vial wastes a whole afternoon's work. Buy the leaded ones for anything that fumes, and keep your thin glass for the healing draughts." } },
+      lines = { { id = "kg_brewer_l", text = "A brewer knows the worst of it already, which is that a cracked vial wastes a whole afternoon's work. Buy the leaded ones for anything that fumes, and keep your thin glass for the healing draughts." } },
       choices = {
         { text = "Leaded for fumes. I'll remember.", next = "BACK" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -655,7 +655,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Ask slowly, {class}, and keep your hands still while you do." },
-        { id = "h_again2", text = "Go on, but keep clear of the top shelf while you talk." },
+        { id = "h_again2", text = "Keep clear of the top shelf while you talk, and you may ask me whatever you like." },
       },
       choices = {
         { text = "Do you charge every customer the same price?", next = "kp_price" },
@@ -819,7 +819,7 @@ P:NPC {
       },
     },
     jh_ench = {
-      lines = { { id = "jh_ench_l", text = "Then you know the strange quiet when something gives up its magic, and the dust that comes out a different colour each time. Bring me your strange essences, if you find any, because I'm still learning to name them all." } },
+      lines = { { id = "jh_ench_l", text = "So you know the strange quiet when something gives up its magic, and the dust that comes out a different colour each time. Bring me your strange essences, if you find any, because I'm still learning to name them all." } },
       choices = {
         { text = "I'll bring you the odd ones.", next = "BACK" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -832,8 +832,8 @@ P:NPC {
         { id = "h_default", text = "I am Jhag, and I teach the first lessons of enchanting here under Godan. Kithas sells the rods and dusts across the room, so a beginner needs to walk no farther than this shop." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I like explaining things." },
-        { id = "h_again2", text = "Ask anything, and if I do not know it, Godan will." },
+        { id = "h_again", text = "I like explaining things, so you'll find me a willing ear. What's next?" },
+        { id = "h_again2", text = "If I do not know the answer, Godan will, so try me." },
       },
       choices = {
         { text = "Would you ever leave Orgrimmar to study enchanting elsewhere?", next = "jw_road" },
@@ -972,8 +972,8 @@ P:NPC {
         { id = "h_default", text = "I am Kithas, and I sell what the enchanters of this shop use up. Godan draws the runes, Jhag teaches the beginners, and I make sure neither of them ever reaches for a rod and finds the shelf bare." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak softly, I am weighing." },
-        { id = "h_again2", text = "Go on, {class}." },
+        { id = "h_again", text = "Softly, please. I am weighing, and the scale hears everything." },
+        { id = "h_again2", text = "The scale has settled, {class}, so I am all yours for the moment." },
       },
       choices = {
         { text = "Let me see your supplies.", next = "BUSINESS" },
@@ -991,7 +991,7 @@ P:NPC {
     dust = {
       lines = {
         { id = "d_ench", when = { profession = "Enchanting" }, text = "You have broken a good blade down and seen how little comes out of it, so you know. I sell the patience of every enchanter who did that before you, by the pinch." },
-        { id = "d_default", text = "Because every pinch was once a sword or a ring or a cloak that somebody enchanted and somebody else took apart. You are buying what is left of a great deal of work, and there is never much left." },
+        { id = "d_default", text = "Look closely at a pinch of it. That was once a sword or a ring or a cloak that somebody enchanted and somebody else took apart. You are buying what is left of a great deal of work, and there is never much left." },
       },
       choices = {
         { text = "Do you enchant as well as sell?", next = "self" },

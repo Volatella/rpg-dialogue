@@ -82,7 +82,7 @@ P:NPC {
         { id = "h_default", text = "Goli Krumn. I've kept the Feast of Winter Veil under this mountain all my life, and I never thought I'd see the day a goblin company told dwarves how to do it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've plenty more to say on it." },
+        { id = "h_again", text = "There's more, if you want it. I've plenty left to say on it." },
         { id = "h_again2", text = "Aye, go on, it keeps me from shoutin' at the stalls." },
       },
       choices = {
@@ -391,7 +391,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? Da's nae lookin' this way yet." },
-        { id = "h_again2", text = "Go on, I can pump and talk." },
+        { id = "h_again2", text = "Pass me that bucket, would ye? I can pump and talk." },
       },
       choices = {
         { text = "What's it like, working beside your father?", next = "father" },
@@ -548,7 +548,7 @@ P:NPC {
     },
     w2_regular_why = {
       lines = {
-        { id = "w2_regular_why_l0", text = "Because he leaves a silver on the bar every time anyway, an' pretends he forgot it there. We've both got our pride, ye see, an' this way neither of us has tae lose any." },
+        { id = "w2_regular_why_l0", text = "Pride, ye see. We've both got ours. He leaves a silver on the bar every time anyway, an' pretends he forgot it there, an' this way neither of us has tae lose any." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -559,8 +559,8 @@ P:NPC {
         { id = "h_default", text = "Gwenna Firebrew! The innkeeper's my kin and sees to the beds, and I see to the barrels, so if ye've a thirst, I'm the Firebrew ye want." },
       },
       again = {
-        { id = "h_again", text = "What else can I get ye, or tell ye?" },
-        { id = "h_again2", text = "Go on, I'm listenin'. These mugs dinnae need me tae look at them, only tae wipe them." },
+        { id = "h_again", text = "Another round, or another question? I can manage either, love." },
+        { id = "h_again2", text = "I'm listenin'. These mugs dinnae need me tae look at them, only tae wipe them." },
       },
       choices = {
         { text = "What's the best thing on tap?", next = "tap" },
@@ -586,7 +586,7 @@ P:NPC {
       choices = { { text = "A wise neutrality. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     tales = {
-      lines = { { id = "ta_default", text = "More than I can hold! The tram brings Stormwind folk, the gryphons bring them from Menethil, and they all want a pint and an ear. Lately it's all troggs in Loch Modan and trouble at the Thandol Span, and nae much of it cheerful." } },
+      lines = { { id = "ta_default", text = "Ha! I can barely hold them all! The tram brings Stormwind folk, the gryphons bring them from Menethil, and they all want a pint and an ear. Lately it's all troggs in Loch Modan and trouble at the Thandol Span, and nae much of it cheerful." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     bruuk = {
@@ -722,7 +722,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Take yer time, there's nae wand here that'll go off while ye think." },
-        { id = "h_again2", text = "Go on, when ye're ready." },
+        { id = "h_again2", text = "Whenever ye're ready, then." },
       },
       choices = {
         { text = "A wand should be sold for what it truly does, no more.", next = "BACK", reply = "Aye, and I tell every buyer, for a wand that disappoints in a fight is worse than none at all.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -768,7 +768,7 @@ P:NPC {
     },
     xh_off2 = {
       lines = {
-        { id = "xho2_default", text = "Because he came back and told me himself it was faulty, and offered to pay for the arm. Most would've hidden it. A dwarf can forgive a bad wand, but nae a bad word." },
+        { id = "xho2_default", text = "Most would've hidden it, but he came back and told me himself it was faulty, and offered to pay for the arm. A dwarf can forgive a bad wand, but nae a bad word." },
       },
       choices = {
         { text = "Should he have paid anyway?", next = "xh_pay" },
@@ -855,8 +855,8 @@ P:NPC {
     },
     q4_name2 = {
       lines = {
-        { id = "q4_name2_l", text = "Because the guards come askin', now an' then, who bought this blade or that one, an' I can tell them the truth: I never knew. A smith wi' nae names in his head is a smith wi' nothin' tae lie about, an' that's the only kind o' honest I can afford down here." },
-        { id = "q4_name2_rg", when = { class = "ROGUE" }, text = "Because the guards come askin' now an' then, an' ye'll understand better than most why I'd rather tell them the truth: I never knew. A smith wi' nae names in his head has nothin' tae lie about, an' that's the honest I can afford." },
+        { id = "q4_name2_l", text = "A smith wi' nae names in his head is a smith wi' nothin' tae lie about. The guards come askin', now an' then, who bought this blade or that one, an' I can tell them the truth: I never knew. That's the only kind o' honest I can afford down here." },
+        { id = "q4_name2_rg", when = { class = "ROGUE" }, text = "Ye'll understand better than most. The guards come askin' now an' then, an' I'd rather tell them the truth: I never knew. A smith wi' nae names in his head has nothin' tae lie about, an' that's the honest I can afford." },
       },
       choices = {
         { text = "That's a clever kind of honesty.", next = "BACK", reply = "Clever or cowardly, depending who's askin'. I've stopped carin' which." },
@@ -903,7 +903,7 @@ P:NPC {
       },
     },
     cavern = {
-      lines = { { id = "c_default", text = "Because my customers like it here. The Commons is all noise and neighbours, and a body who buys a blade for quiet work would sooner nae be seen buyin' it." } },
+      lines = { { id = "c_default", text = "Would ye want the whole Commons watchin' ye buy a blade for quiet work? My customers like it here, away from the noise and the neighbours." } },
       choices = {
         { text = "Does that never trouble you?", next = "trouble" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1056,8 +1056,8 @@ P:NPC {
         { id = "h_default", text = "Ingrys Stonebrow. It's Maeva's shop and she sees to the robes, and I see to the rest of the cloth: the gloves, the boots, the belts and the mantles that keep a caster's body and soul together." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? Hold still while ye ask, that sleeve's wrong." },
-        { id = "h_again2", text = "Go on, I can talk and fold." },
+        { id = "h_again", text = "Hold still while ye talk, dear; that sleeve's wrong." },
+        { id = "h_again2", text = "I can talk and fold at once, dear, so don't stop on my account." },
       },
       choices = {
         { text = "Cloth should be sold for what it is, wool or silk.", next = "BACK", reply = "Aye, dear, and I'd sooner lose a sale than pass wool off as silk.", fx = { align = { honor = 1 } } }, -- dp_stance

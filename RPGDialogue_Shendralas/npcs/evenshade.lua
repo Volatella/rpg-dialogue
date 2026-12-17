@@ -57,7 +57,7 @@ P:NPC {
   start = "hello",
   nodes = {
     prej = {
-      lines = { { id = "prej_default", text = "Because your people never trusted mine, and after the Sundering they had reason, and still I resent it. The Highborne who stayed here were scholars, not demon-worshippers, and the kaldorei never troubled to learn the difference." } },
+      lines = { { id = "prej_default", text = "I resent it, and I know they had every reason after the Sundering. Your people never trusted mine. The Highborne who stayed here were scholars, not demon-worshippers, and the kaldorei never once troubled to learn the difference." } },
       choices = {
         { text = "The Highborne nearly ended the world. Caution was wise.", next = "BACK", reply = "It was, and I will not argue it, but caution that lasts ten thousand years begins to look a great deal like an old grudge dressed in its best robes.", fx = { align = { order = 1 } } },
         { text = "They should have learned the difference. You were wronged.", next = "BACK", reply = "That is kinder than I expected from anyone wearing Elune's colours, and I will remember it the next time a Sentinel spits at my door.", fx = { align = { order = -1 } } },
@@ -129,14 +129,14 @@ P:NPC {
           text = "A shu'halo, from the plains to the east. I have watched your people's fires from this hill on clear nights, and I have often wondered what you made of the ruins." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have ten thousand years of time behind me, and very little use for what remains of it." },
-        { id = "h_again2", text = "Ask, if you have more. The ruins are patient, and so am I." },
+        { id = "h_again", text = "I have ten thousand years of time behind me, and very little use for what remains of it." },
+        { id = "h_again2", text = "The ruins are patient, and so am I." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Go on. The moon is high, and I am in no hurry to go back to the halls." },
       },
       choices = {
         { text = "I killed the demon your Prince kept chained.", next = "dd_immolthar", when = { killed = { name = "Immol'thar" } } },
         { text = "This place was grand once, by the look of it.", next = "place" },
-        { text = "Why do you stand watch out here alone?", next = "alone" },
+        { text = "This hill seems a lonely post, archmage.", next = "alone" },
         { text = "I know nothing of the Shen'dralar.", next = "order" },
         { text = "You keep staring at something down there.", next = "grave" },
         { text = "I have something you should see.", next = "tome", when = { carrying = 282404 } },
@@ -239,7 +239,7 @@ P:NPC {
     -- His watch --------------------------------------------------------------------------
     alone = {
       lines = {
-        { id = "al_default", text = "Because it pains me to walk the halls below now, though I still count myself one of the order that keeps them. I spend most of my days away from the library I once called home, and this hill is as far as I can bring myself to go." },
+        { id = "al_default", text = "This hill is as far as I can bring myself to go. It pains me to walk the halls below now, though I still count myself one of the order that keeps them, and I spend most of my days away from the library I once called home." },
       },
       choices = {
         { text = "Something about the halls pains you.", next = "halls" },
@@ -263,7 +263,7 @@ P:NPC {
       },
       choices = {
         { text = "Leave. No library is worth that bargain.", next = "BACK", reply = "That is what my heart says on the bad nights, and I listen to it, and then I wake up and I am still here among the books.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Stay, and keep the knowledge safe until it's needed.", next = "BACK", reply = "Then you would be as foolish as I am, {class}, and I find that a strange comfort, because a fool with company is only half a fool.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Stay, and keep the knowledge safe until it's needed.", next = "BACK", reply = "As foolish as I am, {class}, and I find that a strange comfort, because a fool with company is only half a fool.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I couldn't say. It isn't my choice to make.", next = "BACK" },
       },
     },
@@ -366,7 +366,7 @@ P:NPC {
     kaldorei = {
       big = true,
       lines = {
-        { id = "kd_default", text = "Because we loved the arcane more than we loved them, and they paid for it in fire and flood. The Highborne who lived on were cast out or forgotten, and those of us here stayed silent behind our walls rather than face the reckoning, which I am not proud of.",
+        { id = "kd_default", text = "I am not proud of it. We loved the arcane more than we loved them, and they paid for that in fire and flood. The Highborne who lived on were cast out or forgotten, and those of us here stayed silent behind our walls rather than face the reckoning.",
           fx = { learn = { "queen_azshara" } } },
       },
       choices = {
@@ -516,7 +516,7 @@ P:NPC {
     after_prince = {
       big = true,
       lines = {
-        { id = "ap_default", text = "Then you have seen what my Prince became, and what he feeds upon. I do not know whether to thank you or to mourn him, and I suspect I will do both before the night is out." },
+        { id = "ap_default", text = "You have seen what my Prince became, and what he feeds upon. I do not know whether to thank you or to mourn him, and I suspect I will do both before the night is out." },
       },
       choices = {
         { text = "He doomed your people. Don't mourn him.", next = "BACK", reply = "You are right, and I know it, but I knew him when he was young and brilliant, and that boy is harder to stop mourning than the Prince.", fx = { align = { light = 1 } } },
@@ -600,7 +600,7 @@ P:NPC {
       },
       choices = {
         { text = "Power belongs to those with the will to use it.", next = "BACK", reply = "That is what my Queen believed, and look where her will has left the world, so be careful whose footsteps you follow, {class}.", fx = { align = { light = -1 } } },
-        { text = "Then I'll understand it before I use it.", next = "BACK", reply = "Then you have learned in an afternoon what my people could not learn in a thousand years, and I would gladly teach you more.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then I'll understand it before I use it.", next = "BACK", reply = "In an afternoon you have learned what my people could not learn in a thousand years, and I would gladly teach you more.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "What did Dalaran's magi learn that you didn't?", next = "xmage_dal" },
       },
     },
@@ -608,16 +608,16 @@ P:NPC {
       big = true,
       lines = { { id = "mw_default", text = "Different in strength, not in kind. You draw from the world's own weave in sips, where my people drank from the Well in great gulps until it drank them back, so be grateful for your sips, mage, because they are why there is still a world to draw from." } },
       choices = {
-        { text = "I'll keep to sips, then, and be grateful.", next = "BACK", reply = "Then you are wiser than my Queen and all her court, and I would sooner teach you than any of them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep to sips, then, and be grateful.", next = "BACK", reply = "Wiser than my Queen and all her court, and I would sooner teach you than any of them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd drink deeper, given the chance.", next = "BACK", reply = "So said every Highborne I ever buried. I hope you are never given the chance.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     m_forsaken = {
       big = true,
-      lines = { { id = "mf_default", text = "Then you were taught, after a fashion, by the grandchildren of our exiles, and betrayed by them, an old tradition among those who hold the arcane. My people shut Eldre'Thalas against the kaldorei and the kaldorei shut their forests against us, and every door slammed in this world was slammed by someone who was afraid." } },
+      lines = { { id = "mf_default", text = "So you were taught, after a fashion, by the grandchildren of our exiles, and betrayed by them, an old tradition among those who hold the arcane. My people shut Eldre'Thalas against the kaldorei and the kaldorei shut their forests against us, and every door slammed in this world was slammed by someone who was afraid." } },
       choices = {
-        { text = "Then I won't slam doors of my own.", next = "BACK", reply = "Then you will be the first mage in ten thousand years to manage it, and I shall watch with great interest.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I won't slam doors of my own.", next = "BACK", reply = "The first mage in ten thousand years to manage it, then, and I shall watch with great interest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then I'll slam them back, and harder.", next = "BACK", reply = "My people said the same of the kaldorei, and we have been slamming them ever since. It has not made the halls any warmer.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -634,7 +634,7 @@ P:NPC {
     m_tauren = {
       lines = { { id = "mta_default", text = "Approve? I am astonished, which is better. Your people watched the old cities burn from far off, I'm told, and wisely kept their distance from our art ever after, so if you have chosen to take it up, I trust you chose slowly." } },
       choices = {
-        { text = "Slowly, and with my elders' blessing.", next = "BACK", reply = "Then you have done what no Highborne ever did, and asked permission first. Your elders raised you well.", fx = { affinity = 1 } },
+        { text = "Slowly, and with my elders' blessing.", next = "BACK", reply = "Asked permission first! No Highborne ever did that. Your elders raised you well.", fx = { affinity = 1 } },
         { text = "Quickly, and against their wishes.", next = "BACK", reply = "Ah. Then you are more like us than you know, and I hope you fare better." },
       },
     },

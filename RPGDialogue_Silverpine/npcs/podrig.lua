@@ -57,7 +57,7 @@ P:NPC {
         { id = "x3_kit_1", text = "Write it all down the night you get it, and check it against the list each morning, which nobody ever does until something's missing. Tell me honestly, do you know what's in your pack right now without looking?" },
       },
       choices = {
-        { text = "Every item, down to the last copper.", next = "BACK", reply = "Then you're either lying or a quartermaster in hiding, and I'd like to recruit you in either case.", fx = { trait = { practical = 1 } } },
+        { text = "Every item, down to the last copper.", next = "BACK", reply = "Either lying or a quartermaster in hiding, and I'd like to recruit you in either case.", fx = { trait = { practical = 1 } } },
         { text = "Not a chance. Is that so bad?", next = "x3_kit2" },
         { text = "I'm a rogue. Other people's packs are my inventory.", next = "BACK", when = { class = "ROGUE" }, reply = "I'll pretend I didn't hear that, and I'll count the Sepulcher's spoons again once you've gone." },
       },
@@ -114,7 +114,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a column to finish, and it's a long one." },
-        { id = "h_again2", text = "Go on. I'll remember where I stopped; I always do." },
+        { id = "h_again2", text = "I'll remember where I stopped; I always do." },
       },
       choices = {
         { text = "Why are you so short of weapons?", next = "short" },
@@ -131,7 +131,7 @@ P:NPC {
     },
 
     short = {
-      lines = { { id = "sh_default", text = "Because a Deathguard who falls in Silverpine falls with his sword in his hand, and nobody goes back for the sword. I'd send for the soldiers too, if anybody were taking orders for those." } },
+      lines = { { id = "sh_default", text = "Nobody goes back for the sword. A Deathguard who falls in Silverpine falls with it in his hand, and there it stays. I'd send for more soldiers as well, if anybody were taking orders for those." } },
       choices = {
         { text = "Someone must be supplying you.", next = "short_supply" },
         { text = "Let me take this in another direction.", next = "BACK" },

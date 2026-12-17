@@ -90,7 +90,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The council reconvenes shortly, more's the pity." },
-        { id = "h_again2", text = "Go on. I'd rather talk to you than to them." },
+        { id = "h_again2", text = "I'd rather talk to you than to them." },
       },
       choices = {
         { text = "What's the council arguing about?", next = "council" },
@@ -113,7 +113,7 @@ P:NPC {
     },
     council_act = {
       big = true,
-      lines = { { id = "ca_default", text = "Because a deputy mayor who goes around the council is the next thing the council argues about. I've thought about it, I'll admit. What would you do?" },
+      lines = { { id = "ca_default", text = "Go around the council, and I become the next thing the council argues about. I've thought about it, I'll admit. What would you do?" },
       },
       choices = {
         { text = "Work through the council. Break it, and you've nothing.", next = "BACK", reply = "That's the sensible answer, and I hate that it's right. A broken council would leave Darkshire with nothing but me and a stack of unsigned orders.", fx = { align = { order = 1 } } },

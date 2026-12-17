@@ -56,7 +56,7 @@ P:NPC {
       },
     },
     op_prisoners_1 = {
-      lines = { { id = "op_prisoners_r1", text = "That's what my farmers say, and some days it's what I say too. Gryan would have your hide for it, so keep it between us and the spear rack." } },
+      lines = { { id = "op_prisoners_r1", text = "My farmers say the same, and some days so do I. Gryan would have your hide for it, so keep it between us and the spear rack." } },
       choices = { { text = "I'd like to talk about something else, Captain.", next = "BACK" } },
     },
     op_prisoners_2 = {
@@ -91,7 +91,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "I've seen what a battlemage can do to a pack of Riverpaw, and I'd take a dozen of you if Stormwind would send them. As it is, my farmers have pitchforks and I have you, so stand where I can see you and aim away from the wheat." } },
       choices = {
-        { text = "I'll keep the fire off the wheat, Captain. You have my word.", next = "BACK", reply = "Then you're welcome on this hill, and so is your word. The farmers would rather go hungry than see the fields burn again.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep the fire off the wheat, Captain. You have my word.", next = "BACK", reply = "Your word's welcome on this hill, and so are you. The farmers would rather go hungry than see the fields burn again.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Wheat grows back. I'll burn whatever needs burning.", next = "BACK", reply = "You've never had to plant it, then. Burn a Defias, burn a gnoll, but leave the wheat or answer to me.", fx = { align = { order = -1 } } },
         { text = "The gnolls seem bolder down here than anywhere.", next = "gnolls" },
       },
@@ -108,7 +108,7 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "Then you're worth ten of my soldiers, and I'll not argue the point. They keep to the hills by day and the coast by night. If you find their camps, mark them, and leave the rest to us." } },
+      lines = { { id = "dt_default", text = "You're worth ten of my soldiers, and I'll not argue the point. They keep to the hills by day and the coast by night. If you find their camps, mark them, and leave the rest to us." } },
       choices = {
         { text = "Thank you. Let me ask something else.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -218,7 +218,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Next question, and be quick about it." },
-        { id = "h_again2", text = "Ask. I can count recruits and listen at the same time." },
+        { id = "h_again2", text = "I can count recruits and listen at the same time." },
       },
       choices = {
         { text = "I can track the Defias where your soldiers can't.", next = "druid_talk", when = { class = "DRUID" } },

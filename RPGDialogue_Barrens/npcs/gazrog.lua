@@ -47,7 +47,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've got a strongbox to stare at." },
-        { id = "h_again2", text = "Go on. Nobody else here wants to talk to me until payday, and some of the grunts have stopped talking to me at all." },
+        { id = "h_again2", text = "Nobody else here wants to talk to me until payday, and some of the grunts have stopped talking to me at all." },
       },
       choices = {
         { text = "Raptors stole your silver? You can't be serious.", next = "raptors" },
@@ -84,7 +84,7 @@ P:NPC {
       },
     },
     trained = {
-      lines = { { id = "t_default", text = "That's what keeps me up at night, {class}. If somebody out there is teaching raptors to rob the Horde, then it's not a hunt, it's a war, and I'm praying to the ancestors it's only lizards." } },
+      lines = { { id = "t_default", text = "It keeps me up at night, {class}. If somebody out there is teaching raptors to rob the Horde, then it's not a hunt, it's a war, and I'm praying to the ancestors it's only lizards." } },
       choices = {
         { text = "Then I'll find the truth, whatever it is.", next = "truth" },
         { text = "Can we turn to something else, Gazrog?", next = "BACK" },
@@ -144,7 +144,7 @@ P:NPC {
     grounds2 = {
       lines = { { id = "gr4_default", text = "Takk the Leaper, a raptor so big the hunters at Taurajo have a price on him. If he's the one teaching the others to steal, he's smarter than half my grunts. Go carefully, {class}, and if you see him, don't let him get above you." } },
       choices = {
-        { text = "I'm a hunter. A raptor that clever might be worth taming.", next = "BACK", reply = "Then you're madder than I am, and you can keep him out of my tower.", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. A raptor that clever might be worth taming.", next = "BACK", reply = "Taming him? You're madder than I am, and you can keep him out of my tower.", when = { class = "HUNTER" } },
         { text = "Can we turn to something else, Gazrog?", next = "BACK" },
       },
     },

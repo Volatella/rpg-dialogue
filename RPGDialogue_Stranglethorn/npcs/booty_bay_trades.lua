@@ -59,8 +59,8 @@ P:NPC {
           text = "The tide's in and the forge is hot, which means I'm in a good mood and my rates are up. Ask quick, pal, before one of those changes." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, because the iron's cooling and cooled iron is wasted coal." },
-        { id = "h_again2", text = "Go on, ask. Every question's free until it turns into a lesson." },
+        { id = "h_again", text = "Talk fast, because the iron's cooling and cooled iron is wasted coal." },
+        { id = "h_again2", text = "Questions are free until they turn into a lesson, so ask." },
         { id = "h_again3", text = "Still here? Good, because I've still got opinions, and opinions are the only thing I give away." },
       },
       choices = {
@@ -379,8 +379,8 @@ P:NPC {
           text = "A spellcaster in an armor shop. I'll warn you now, friend, there's nothing on these walls that weighs less than a sack of flour." },
       },
       again = {
-        { id = "h_again", text = "What else, soldier? I've a fitting at sundown, so there's time." },
-        { id = "h_again2", text = "Go on. Hurklor's hammering, so you'll have to speak up." },
+        { id = "h_again", text = "There's time yet, soldier; my fitting isn't until sundown." },
+        { id = "h_again2", text = "You'll have to speak up over Hurklor's hammering, but I'm listening." },
       },
       choices = {
         { text = "Show me your armor.", next = "BUSINESS" },
@@ -511,7 +511,7 @@ P:NPC {
       big = true,
       lines = { { id = "kh_default", text = "I do, and I fit an orc as carefully as I'd fit a knight of Stormwind, because a rivet doesn't know whose side it's on. I fought your people in the last war, and the plate I sell you may one day stand against men I trained beside, and I've made my peace with that, mostly." } },
       choices = {
-        { text = "The peace here is worth keeping. I'll honor it.", next = "BACK", reply = "Then you're welcome at my bench as long as you like. The war's over for me, and I'd like it to stay over in this port at least.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The peace here is worth keeping. I'll honor it.", next = "BACK", reply = "Welcome at my bench as long as you like, then. The war's over for me, and I'd like it to stay over in this port at least.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Peace or not, I remember who fought whom.", next = "BACK", reply = "So do I, and I still fit your armor carefully. Remembering doesn't mean refusing a man a decent helm, though maybe it ought to sometimes.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, human.", next = "BACK" },
       },
@@ -554,14 +554,14 @@ P:NPC {
       },
     },
     xleather = {
-      lines = { { id = "xl_default", text = "Then you're in the wrong shop, friend, and the right one is Blixrez Goodstitch's tannery, if you can stand the smell. Tell the goblin I sent you, and don't let anyone sell you crocolisk hide at tiger prices." } },
+      lines = { { id = "xl_default", text = "Wrong shop, friend; the right one is Blixrez Goodstitch's tannery, if you can stand the smell. Tell the goblin I sent you, and don't let anyone sell you crocolisk hide at tiger prices." } },
       choices = {
         { text = "Thank you for the warning.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xcloth = {
-      lines = { { id = "xc_default", text = "Because casters come in, look at the plate, ask how much it weighs and walk straight out again. I sigh in advance to save us both the trouble, though you're welcome to look around." } },
+      lines = { { id = "xc_default", text = "I sigh in advance, to save us both the trouble. Casters come in, look at the plate, ask how much it weighs and walk straight out again. You're welcome to look around, though." } },
       choices = {
         { text = "I was only curious, Fargon.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -624,7 +624,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? I am in no hurry." },
-        { id = "h_again2", text = "Ask me something else. The hammering can wait a little while." },
+        { id = "h_again2", text = "The hammering can wait a little while for you." },
       },
       choices = {
         { text = "What can I buy here?", next = "BUSINESS" },
@@ -828,8 +828,8 @@ P:NPC {
           text = "From Stormwind, I'd wager, by the cut of that doublet, and I'd also wager it's the warmest thing you've ever regretted wearing." },
       },
       again = {
-        { id = "h_again", text = "What else, sweetheart? My time's billed by the quarter-hour, but for you I'll round down." },
-        { id = "h_again2", text = "Go on, ask. I've an answer for everything and a pattern for most of it." },
+        { id = "h_again", text = "My time's billed by the quarter-hour, sweetheart, but for you I'll round down." },
+        { id = "h_again2", text = "I've an answer for everything and a pattern for most of it." },
       },
       choices = {
         { text = "A tailor should tell the Baron honestly when his coat's too tight.", next = "BACK", reply = "Honestly? Sweetheart, I tell the Baron his coat is magnificent and then let it out an inch while he isn't lookin'. That's honesty with good manners.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -851,7 +851,7 @@ P:NPC {
 
     -- The shop's name
     name = {
-      lines = { { id = "nm_default", text = "Because one day, sweetheart, every city in the world will wear Goodstitch, from Stormwind to Orgrimmar to Undermine itself, and they'll all have to come here for the fitting. The sailors read it as a spelling mistake, which costs me nothing, because they come in to point it out and leave with a hat." } },
+      lines = { { id = "nm_default", text = "Ambition, sweetheart! One day every city in the world will wear Goodstitch, from Stormwind to Orgrimmar to Undermine itself, and they'll all have to come here for the fitting. The sailors read it as a spelling mistake, which costs me nothing. They come in to point it out and leave with a hat." } },
       choices = {
         { text = "Every city? That's quite an ambition.", next = "name_ambition" },
         { text = "Has anyone from a city come yet?", next = "name_city" },
@@ -879,7 +879,7 @@ P:NPC {
       lines = { { id = "fm_default", text = "Oh, the Goodstitches are everywhere in this cove, like sand in your boots, only more expensive. I'm the eldest, so I'm the one who settles the quarrels, collects the family dues and gets blamed when the cloth goes damp, so ask me about any of them." } },
       again = {
         { id = "fm_again", text = "Who else? There's always another Goodstitch." },
-        { id = "fm_again2", text = "Go on, sweetheart, there's a cousin for every bolt of cloth in the Bay." },
+        { id = "fm_again2", text = "Name another, sweetheart; there's a cousin for every bolt of cloth in the Bay." },
       },
       choices = {
         { text = "What about Xizk?", next = "xizk" },
@@ -904,7 +904,7 @@ P:NPC {
     },
     feud = {
       big = true,
-      lines = { { id = "fd_default", text = "Because if Qixdi sells a robe for less than the lessons it takes to make one, nobody learns to make it, and then where's the family in twenty years? I say we hold the line and charge what it's worth, Qixdi says a sale today beats a lesson tomorrow, and the whole cove takes sides at supper." } },
+      lines = { { id = "fd_default", text = "Qixdi sells a robe for less than the lessons it takes to make one, and soon nobody learns to make it, and then where's the family in twenty years? I say hold the line and charge what it's worth. Qixdi says a sale today beats a lesson tomorrow, and the whole cove takes sides at supper." } },
       choices = {
         { text = "Hold the line. The family's trade depends on it.", next = "BACK", reply = "That's the spirit, sweetheart, and it's what Grandpa Goodstitch would've said. Cheap robes today mean no tailors tomorrow, and then who's gettin' paid?", fx = { align = { order = 1 } } },
         { text = "Qixdi's right. Customers come before family rules.", next = "BACK", reply = "Qixdi's right? Kid, you just broke my heart and my margins in one go. Customers come and go, but a family's forever, or at least till the inheritance.", fx = { align = { order = -1 } } },
@@ -1088,7 +1088,7 @@ P:NPC {
           text = "One of Ian Strom's rogues, by the walk. You'll want soft leather that doesn't creak, and I've got the only oil in town that makes it so, at a price that'll make you wince quietly." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talk quick, the vats need stirring." },
+        { id = "h_again", text = "Those vats need stirring, pal, so talk quick." },
         { id = "h_again2", text = "Still here? You're tougher than most, chum. Ask away." },
       },
       choices = {
@@ -1280,8 +1280,8 @@ P:NPC {
           text = "Welcome, welcome! I teach gnomish engineering to anyone with steady hands and good sense, and I find the Horde has as many of both as Ironforge, which I'll thank you not to repeat in Ironforge." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, please, I've a capacitor warming up at sixty percent charge and it doesn't like to wait." },
-        { id = "h_again2", text = "Go on, my friend. Ask me about anything but the council." },
+        { id = "h_again", text = "Quickly, please, I've a capacitor warming up at sixty percent charge and it doesn't like to wait." },
+        { id = "h_again2", text = "Anything at all is fair game, my friend, but the council." },
         { id = "h_again3", text = "Another question! Excellent, questions are the lubricant of genius." },
       },
       choices = {
@@ -1431,7 +1431,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xm_default", text = "Because a mage spends twenty years studying to do what my transporter will do for anybody with the price of a ticket. Of course, my transporter occasionally turns people into chickens, so the mages may keep their jobs a little longer." } },
+      lines = { { id = "xm_default", text = "A mage spends twenty years studying to do what my transporter will do for anybody with the price of a ticket! Admittedly, my transporter occasionally turns people into chickens, so the mages may keep their jobs a little longer." } },
       choices = {
         { text = "We prefer sheep, actually.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },

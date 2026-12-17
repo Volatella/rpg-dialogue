@@ -62,7 +62,7 @@ P:NPC {
     },
     x6_climb3 = {
       lines = {
-        { id = "x6_climb3_l0", text = "That's what Regina says. But you're grown, so you're allowed to be sensible, and nobody calls you a scaredy for it. I'll climb it for you, and you can watch." },
+        { id = "x6_climb3_l0", text = "Regina says so too. But you're grown, so you're allowed to be sensible, and nobody calls you a scaredy for it. I'll climb it for you, and you can watch." },
       },
       choices = {
         { text = "No, thank you, Jesse. Stay on the ground.", next = "BACK", reply = "Aw. You sound just like Mum." },
@@ -87,8 +87,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Jesse, and my dad's the tanner, and I've got the best hiding spot in the whole harbor. It's up the wind tower, and Regina can't find me there because she's too scared to climb it." } },
       again = {
-        { id = "h_again", text = "What else? She's nearly done counting!" },
-        { id = "h_again2", text = "Ask me quick!" },
+        { id = "h_again", text = "Hurry, she's nearly done counting!" },
+        { id = "h_again2", text = "Quick, before my mam looks out!" },
       },
       choices = {
         { text = "Doesn't your mother mind you climbing?", next = "mum" },
@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     right = {
-      lines = { { id = "r_default", text = "That's what grown-ups always say. I only slipped the one time, and I landed fine, and my knee stopped bleeding before supper." } },
+      lines = { { id = "r_default", text = "Grown-ups always say that. I only slipped the one time, and I landed fine, and my knee stopped bleeding before supper." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     scared = {
@@ -228,7 +228,7 @@ P:NPC {
     },
     x6_rules3 = {
       lines = {
-        { id = "x6_rules3_l0", text = "That's what Jesse says, but he only says it about the wind tower. I'll think about it, though, because Brother Glorin said once that rules are for helping people, so a rule that hurts people might be a bad one." },
+        { id = "x6_rules3_l0", text = "Jesse says so, but he only says it about the wind tower. I'll think about it, though, because Brother Glorin said once that rules are for helping people, so a rule that hurts people might be a bad one." },
       },
       choices = {
         { text = "That's wise, for anyone your age or mine.", next = "BACK", fx = { affinity = 1 } },
@@ -254,7 +254,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Regina Halloran, and I'm playing hide and seek with Jesse, except he cheats. Mum said not to climb the wind tower any more, and he climbs it every single time." } },
       again = {
         { id = "h_again", text = "Yes? I'm still looking for him." },
-        { id = "h_again2", text = "What else? Quickly, or Jesse will have moved again." },
+        { id = "h_again2", text = "Quickly, or Jesse will have moved again." },
       },
       choices = {
         { text = "Are you going to tell your mother?", next = "tell" },
@@ -281,7 +281,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     climb = {
-      lines = { { id = "c_default", text = "Because it's not allowed, and because it wobbles. I'm not scared, I'm just sensible, and that's a different thing." } },
+      lines = { { id = "c_default", text = "It wobbles! And it's not allowed. I'm not scared, I'm just sensible, and that's a different thing." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     harbor = {
@@ -312,7 +312,7 @@ P:NPC {
         { id = "yregina_yright_d", text = "I think so. Jesse says I was silly, because nobody saw. But I saw, and that's the same thing, isn't it? Mum says rules are for keeping people safe. Jesse says rules are for being broken." },
       },
       choices = {
-        { text = "Rules matter, even when nobody's watching.", next = "BACK", reply = "That's what I think! I'll tell Jesse a grown-up agreed with me.", fx = { align = { order = 1 } } },
+        { text = "Rules matter, even when nobody's watching.", next = "BACK", reply = "I think so too! I'll tell Jesse a grown-up agreed with me.", fx = { align = { order = 1 } } },
         { text = "Sometimes rules are meant to be broken.", next = "BACK", reply = "Don't tell Jesse you said that. He'll never stop climbing.", fx = { align = { order = -1 } } },
       },
     },
@@ -417,8 +417,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Thomas Booker, and I'm the fellow who does the lifting around here. If it's heavy and it needs to be somewhere else, the keep sends for me, and then complains about how long it took." } },
       again = {
-        { id = "h_again", text = "What else? I can talk and shovel." },
-        { id = "h_again2", text = "Go on, I'm due a rest anyway." },
+        { id = "h_again", text = "I can talk and shovel, so ask." },
+        { id = "h_again2", text = "I'm due a rest anyway, so talk." },
       },
       choices = {
         { text = "What keeps you so busy?", next = "busy" },
@@ -464,7 +464,7 @@ P:NPC {
     },
     ytell = {
       lines = {
-        { id = "ythomas_ytell_d", text = "Because she's proud, and it costs me nothing. She tells her neighbours her boy guards the harbour. In a way I do. Some would say a lie to your mother is still a lie. Others say kindness has room for a few." },
+        { id = "ythomas_ytell_d", text = "In a way I do guard the harbour, don't I? She tells her neighbours her boy does, and she's proud, and it costs me nothing. Some would say a lie to your mother is still a lie. Others say kindness has room for a few." },
       },
       choices = {
         { text = "Tell her the truth. She'd be proud anyway.", next = "BACK", reply = "Maybe. I'll write her this winter, and see what comes out.", fx = { align = { honor = 1 } } },
@@ -582,7 +582,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Mountaineer Thar, o' the Ironforge guard. This pass is the only road between the Wetlands an' Loch Modan, an' I'm here tae see it stays a dwarven road." } },
       again = {
         { id = "h_again", text = "Aye? Be quick, I'm on watch." },
-        { id = "h_again2", text = "What else, then? Out wi' it before the fog comes down again." },
+        { id = "h_again2", text = "Out wi' it before the fog comes down again." },
       },
       choices = {
         { text = "Every traveller in the pass should be checked, without exception.", next = "BACK", reply = "Aye, for the Dragonmaw would like nothin' better than a gate where naebody looks.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -756,7 +756,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Spark of Freedom") }, text = "Ye set that fire spirit loose, an' I saw the glow of it from here. The Dark Irons will feel the lack of it, an' I thank ye for that." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Keep yer voice low." },
+        { id = "h_again", text = "Keep yer voice low, {class}." },
         { id = "h_again2", text = "Aye, go on, but keep below the line o' the rocks while ye talk." },
       },
       choices = {
@@ -860,8 +860,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Terl Arakor. I travel the Wetlands with my wagon, picking up this and that, and I see a good deal more than the folk who stay behind Menethil's walls. If you want to know what's out there, I'm your man." } },
       again = {
-        { id = "h_again", text = "What else do you want to hear about? I've seen most of this marsh from the wagon seat." },
-        { id = "h_again2", text = "Go on, but mind the wagon." },
+        { id = "h_again", text = "I've seen most of this marsh from the wagon seat. What do you want to hear about?" },
+        { id = "h_again2", text = "Mind the wagon, and ask what you need." },
       },
       choices = {
         { text = "What have you seen at Whelgar's Excavation?", next = "whelgar" },
@@ -894,7 +894,7 @@ P:NPC {
     },
     ta_scale = {
       lines = {
-        { id = "ta_scale_1", text = "That's what the scholar said, and he wouldn't tell me why. I'd not go near that mountain for all the gold in Ironforge, for the dwarves say it's cursed, and the things that fly over it at dusk are no birds I know." },
+        { id = "ta_scale_1", text = "The scholar said the same, and he wouldn't tell me why. I'd not go near that mountain for all the gold in Ironforge, for the dwarves say it's cursed, and the things that fly over it at dusk are no birds I know." },
       },
       choices = {
         { text = "I'll stay well clear of Grim Batol.", next = "BACK", fx = { learn = { "grim_batol" } } },
@@ -992,7 +992,7 @@ P:NPC {
         { id = "h_nelf", when = { race = "NightElf" },
           text = "I came east to see the human kingdoms with my own eyes, {g:brother|sister}. The sailors laugh at us behind their hands, but they laugh at the dwarves too, and at each other most of all." },
       },
-      again = { { id = "h_again", text = "Ask, then. The tide will not turn any faster for my silence." } },
+      again = { { id = "h_again", text = "The tide will not turn any faster for my silence." } },
       choices = {
         { text = "What did you make of the human lands?", next = "humans" },
         { text = "How do the people here treat you?", next = "treat" },

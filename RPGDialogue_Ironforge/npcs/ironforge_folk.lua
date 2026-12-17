@@ -188,7 +188,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The Light's patient, but my students aren't." },
-        { id = "h_again2", text = "Ask away; my students can drill without me for a wee while." },
+        { id = "h_again2", text = "My students can drill without me a wee while, so fire away." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "PALADIN" } },
@@ -341,7 +341,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Half of them, at least, and they practise with broom handles in the yard until Stephanie takes the brooms away. A good many of their fathers were soldiers who never came home, so I suppose it's natural, though it breaks my heart a little." } },
       choices = {
-        { text = "Tell them a warrior's first duty is to protect.", next = "BACK", reply = "That's what I tell them, and they nod and then hit each other with broom handles anyway, but hearing it from a real warrior might help.", fx = { align = { light = 1 } } },
+        { text = "Tell them a warrior's first duty is to protect.", next = "BACK", reply = "I tell them so, and they nod and then hit each other with broom handles anyway, but hearing it from a real warrior might help.", fx = { align = { light = 1 } } },
         { text = "Tell them a warrior fights to win, nothing more.", next = "BACK", reply = "That's a hard thing to teach a child who lost his father to a war somebody else won, so I think I'll keep that lesson for when they're older.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -349,7 +349,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than anything, for most of them have never been outside the city walls, and a bear is as good as a dragon to them. If you're ever in Stormwind, come to the orphanage and tell them a story; Stephanie might even let you keep your boots on." },
+        { id = "xhuntcl_default", text = "Oh, they'd love it, for most of them have never been outside the city walls, and a bear is as good as a dragon to them. If you're ever in Stormwind, come to the orphanage and tell them a story; Stephanie might even let you keep your boots on." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than anything, for most of them have never been outside the city walls, and a bear is as good as a dragon to them. If you bring your {pet} to the orphanage, they'll never forget it, though I'd keep it away from the little ones' sweets." },
       },
       choices = {
@@ -380,7 +380,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than you'd believe, because most of them lost their fathers to the Second War or the plague, and a paladin is something to look up to. I can't promise they'll behave, but I can promise they'll remember you." } },
+      lines = { { id = "xapala_default", text = "You'd hardly believe how much, because most of them lost their fathers to the Second War or the plague, and a paladin is something to look up to. I can't promise they'll behave, but I can promise they'll remember you." } },
       choices = {
         { text = "Then I'll visit them in Stormwind. Every child deserves someone to look up to.", next = "BACK", reply = "You'd make their whole month, and some of them would follow you to the door and try to carry your hammer, so be ready for that.", fx = { align = { light = 1 } } },
         { text = "I'm no hero for children. They need parents, not paladins.", next = "BACK", reply = "They do need parents, and that's what breaks my heart, but until they have them, a kind face in armour isn't such a terrible thing.", fx = { align = { light = -1 } } },
@@ -410,7 +410,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've time, plenty of it, and a cart that won't fill." },
-        { id = "h_again2", text = "Go on, friend. I'll be here, as the whole of Ironforge will tell you, for another month at least." },
+        { id = "h_again2", text = "I'll be here, friend, as the whole of Ironforge will tell you, for another month at least." },
       },
       choices = {
         { text = "How are the children?", next = "children" },
@@ -482,7 +482,7 @@ P:NPC {
     },
     refugee = {
       lines = {
-        { id = "rf_default", text = "Then you know where most of mine come from. Lordaeron's children came south with nothing, and some of them still have nothing but us." },
+        { id = "rf_default", text = "You'll know where most of mine come from, then. Lordaeron's children came south with nothing, and some of them still have nothing but us." },
       },
       choices = {
         { text = "Thank you for them.", next = "BACK", reply = "Thank you for saying it, and I'll tell them a traveller remembered them, because they don't hear that nearly often enough.", fx = { affinity = 2, align = { light = 1 } } },
@@ -567,7 +567,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It's the only kind I'm any good at, so I hope so. Every blade I make goes to someone defending something, and I like to think the Light sees the care in that." } },
       choices = {
-        { text = "Honest work done well is worship enough.", next = "BACK", reply = "That's what my father used to say, standing in this very cold, and I'm glad to hear it from someone outside the Church.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Honest work done well is worship enough.", next = "BACK", reply = "My father used to say the same, standing in this very cold, and I'm glad to hear it from someone outside the Church.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A blade is still a blade, whatever prayer goes into it.", next = "BACK", reply = "It is, and I'd never pretend otherwise, but I'd rather the blade that defends somebody was made with care, and care is a kind of prayer.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -588,7 +588,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not often, for the Church tends to look at your sort sideways. Still, I've seen rogues fight the Scourge as bravely as any knight, and if you want an honest edge on your blades, I'll give you one." } },
       choices = {
-        { text = "An honest edge for honest work. I'll use it well.", next = "BACK", reply = "Then you'll have the best edge I can give, and I'll pray it only ever finds the throats of the Scourge and their kind.", fx = { align = { honor = 1 } } },
+        { text = "An honest edge for honest work. I'll use it well.", next = "BACK", reply = "It'll be the best edge I can give, and I'll pray it only ever finds the throats of the Scourge and their kind.", fx = { align = { honor = 1 } } },
         { text = "Your edge will open the right throats, whoever's they are.", next = "BACK", reply = "I'll ask you not to tell me whose, then, and take your blade elsewhere, because my prayers aren't going into that kind of work.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -643,8 +643,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I serve the Light at my anvil, and I'll admit I don't know what you serve, but your hands look like they've worked, so we may have more in common than the Church would think." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire's in no hurry." },
-        { id = "h_again2", text = "Go on. I can listen and hammer at once." },
+        { id = "h_again", text = "The fire's in no hurry, and neither am I." },
+        { id = "h_again2", text = "I can listen and hammer at once, so don't mind the noise." },
       },
       choices = {
         { text = "Who was Verigan?", next = "verigan", when = { any = { { questActive = TODO_QUEST("The Test of Righteousness") }, { questDone = TODO_QUEST("The Test of Righteousness") } } } },
@@ -734,7 +734,7 @@ P:NPC {
       choices = {
         { text = "The Order's loss.", next = "BACK", fx = { affinity = 2 } },
         { text = "You serve it anyway.", next = "BACK", reply = "I do, I suppose, in my way, and it's kind of you to see it, though I still feel the cold more than any paladin ever should.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Your father's forge mattered more than any vow would have.", next = "BACK", reply = "That's what my mother said, and I believe her most days, though I still wonder now and then what the vow would have been like.", fx = { align = { order = -1 } } },
+        { text = "Your father's forge mattered more than any vow would have.", next = "BACK", reply = "Mother said so, and I believe her most days, though I still wonder now and then what the vow would have been like.", fx = { align = { order = -1 } } },
       },
     },
     warrior = {
@@ -743,7 +743,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep the prayers. The steel's what counts.", next = "BACK", reply = "Fair enough, the steel's the part that'll save you, but I'll say a word over it anyway, because I can't seem to help myself.", fx = { align = { light = -1 } } },
-        { text = "I'll take the prayers too, if you're offering.", next = "BACK", reply = "Then you'll have them, gladly, and I'll make sure the edge is as good as the prayer, because neither does much good without the other.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "I'll take the prayers too, if you're offering.", next = "BACK", reply = "Gladly, and I'll make sure the edge is as good as the prayer, because neither does much good without the other.", fx = { align = { light = 1 }, affinity = 2 } },
       },
     },
   },

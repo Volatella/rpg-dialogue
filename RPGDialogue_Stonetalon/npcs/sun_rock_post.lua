@@ -53,7 +53,7 @@ P:NPC {
       },
     },
     hb_bx_shaman = {
-      lines = { { id = "hb_bx_shaman_l", text = "Because they would ask where I learned to recognise such a thing, and the answer is not one a shaman wishes to hear. The spirits might forgive me, but their keepers have longer memories. I would rather carry my own mistakes than hand them to someone else." } },
+      lines = { { id = "hb_bx_shaman_l", text = "Questions, that's what I would get: where did I learn to recognise such a thing? The answer is not one a shaman wishes to hear. The spirits might forgive me, but their keepers have longer memories. I would rather carry my own mistakes than hand them to someone else." } },
       choices = {
         { text = "That's a heavy thing to carry alone.", next = "BACK", reply = "It is light, in truth. Only the scratching is heavy.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -81,7 +81,7 @@ P:NPC {
           text = "You're a crafter, but not an enchanter, and you climbed anyway. Either you're curious, or you're lost, and I'll find out which by your questions." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak; the wind will take it away soon enough." },
+        { id = "h_again", text = "Speak; the wind will take it away soon enough." },
         { id = "h_again2", text = "Another question. You climbed for them, so ask." },
       },
       choices = {
@@ -114,7 +114,7 @@ P:NPC {
     ledge = {
       big = true,
       lines = {
-        { id = "le_default", text = "Because those who want the art badly enough will find the path, and those who don't will waste my rods. Kulwia, who sells supplies below, thinks I'm unfriendly, and she's right, but my students finish what they start." },
+        { id = "le_default", text = "The path sorts them for me. Those who want the art badly enough will find it, and those who don't would only waste my rods. Kulwia, who sells supplies below, thinks I'm unfriendly, and she's right, but my students finish what they start." },
       },
       choices = {
         { text = "Knowledge should be open to anyone who asks.", next = "BACK", reply = "Then go and teach it in the valley yourself, and see how many of your students are still enchanting a year from now. The ledge stays.", fx = { align = { order = -1 } } },
@@ -158,7 +158,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge is only a tool. The hand decides.", next = "BACK", reply = "Then we agree, and you're welcome on my ledge. Sit down out of the wind and show me your rod.", fx = { align = { light = -1 } } },
-        { text = "Some knowledge stains whoever learns it.", next = "BACK", reply = "Then you'll never learn from me, and that's your choice to make. I won't argue it again; I've had that argument for twenty years.", fx = { align = { light = 1 } } },
+        { text = "Some knowledge stains whoever learns it.", next = "BACK", reply = "You'll never learn from me, and that's your choice to make. I won't argue it again; I've had that argument for twenty years.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

@@ -36,7 +36,7 @@ P:NPC {
 
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because they'd have hanged me sooner or later, and the Militia pays better for what I know. Don't look at me like that; your spirits can judge me if they want." } },
+      lines = { { id = "xdsham_default", text = "Money, and my neck. The Militia pays better for what I know, and the Brotherhood would've hanged me sooner or later. Don't look at me like that; your spirits can judge me if they want." } },
       choices = {
         { text = "You did right to come forward. Now see it through.", next = "BACK", reply = "I mean to, if my nerve holds and my neck does too. Just walk close, will you, because every hedge looks like a Defias to me now.", fx = { align = { honor = 1 } } },
         { text = "A man who sells one crew will sell the next.", next = "BACK", reply = "Maybe so, and you'd be a fool not to think it. But the Brotherhood's the only crew I've ever sold, and they'd sooner kill me than pay me.", fx = { align = { honor = -1 } } },
@@ -47,7 +47,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "In threes, with one in front to keep you busy and two coming round the side with knives. They'll pick off the one who stops to help a friend, so keep moving and don't look back, whatever you hear." } },
       choices = {
-        { text = "I'll protect anyone who falls, knives or not.", next = "BACK", reply = "Then you're a better friend than any I had in the Brotherhood. Just don't stop for me, because I'll be running too fast to fall.", fx = { align = { honor = 1 } } },
+        { text = "I'll protect anyone who falls, knives or not.", next = "BACK", reply = "A better friend than any I had in the Brotherhood, you are. Just don't stop for me, because I'll be running too fast to fall.", fx = { align = { honor = 1 } } },
         { text = "Then I'll keep moving and let the slow ones fall.", next = "BACK", reply = "Cold, but it's the only way through, and I'll not be the slow one, I promise you that. My legs have been practising.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -126,8 +126,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman? Keep your voice down. If your spirits can see who's following me, I want to know before they reach me." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, I don't like standing still." },
-        { id = "h_again2", text = "Go on, ask, but keep one eye on the road while you do." },
+        { id = "h_again", text = "Make it quick, I don't like standing still." },
+        { id = "h_again2", text = "Keep one eye on the road while you do." },
       },
       choices = {
         { text = "Were any of the Defias I've killed friends of yours?", next = "dd_traitor_k", when = { killed = { name = "Defias", min = 40 } } },
@@ -143,7 +143,7 @@ P:NPC {
         { text = "Do you want to make your peace before we walk, friend?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "I can't trust a man who betrayed his own crew.", next = "xapala", when = { class = "PALADIN" } },
         { text = "I could prowl ahead as a cat and find their lookouts.", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why did you turn on the Defias?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
+        { text = "What made you turn your coat on the Defias?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "My father was a Stonemason. He never went west in a mask.", next = "xorig_mason", when = { origin = "human_stonemason_child" } },
         { text = "Let's go.", next = "END" },
       },
@@ -168,7 +168,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because I joined for the pay and the pay stopped coming, and because I saw what they did to the Furlbrows' neighbours. I'm no hero, mind, I just want to live long enough to be a farmer again." } },
+      lines = { { id = "w_default", text = "You ever see what the Defias did to the Furlbrows' neighbours? I did. I'd joined for the pay, friend, and the pay had already stopped. I'm no hero, mind; I just want to live long enough to be a farmer again." } },
       choices = {
         { text = "What did they do?", next = "why_farm" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

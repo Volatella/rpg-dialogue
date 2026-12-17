@@ -104,12 +104,12 @@ P:NPC {
     ywrong = {
       lines = { { id = "ywrong_x", text = "Some wake mindless, still the Scourge's creatures. Those we put back down, quickly, and Shadow Priest Sarvis says a word over them. I keep a list of their names, when I knew them. Nobody asked me to." } },
       choices = {
-        { text = "Why keep the list?", next = "ylist" },
+        { text = "Who is the list for?", next = "ylist" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     ylist = {
-      lines = { { id = "ylist_x", text = "Because somebody should. They were people of this parish, once. I'll not have them forgotten just because they came back wrong." } },
+      lines = { { id = "ylist_x", text = "They were people of this parish, once, and I'll not have them forgotten just because they came back wrong. Somebody has to keep the list." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     hello = {
@@ -119,7 +119,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something else? The graves don't watch themselves." },
-        { id = "h_again2", text = "Go on, then, but be brief about it; the crypt door's due to open." },
+        { id = "h_again2", text = "Be brief about it; the crypt door's due to open." },
       },
       choices = {
         { text = "What comes out of the crypt that isn't one of ours?", next = "crypt" },
@@ -210,7 +210,7 @@ P:NPC {
       choices = {
         { text = "\"Here lies one who didn't run.\"", next = "BACK", reply = "A good soldier's stone, that, and I'd chisel it myself, though my spelling is suspect.", fx = { trait = { brave = 1 } } },
         { text = "\"Back shortly. Do not dig.\"", next = "BACK", reply = "Ha! I'd put that on half the graves in Deathknell, and it would be true of most of them.", fx = { trait = { witty = 1 } } },
-        { text = "I've had one already. I climbed out past it.", next = "BACK", when = { race = "Scourge" }, reply = "Then you've the advantage of me, because I never read mine until after, and the mason had spelled my name wrong." },
+        { text = "I've had one already. I climbed out past it.", next = "BACK", when = { race = "Scourge" }, reply = "You've the advantage of me, because I never read mine until after, and the mason had spelled my name wrong." },
         { text = "Nothing. What does yours say?", next = "x3_stone2" },
       },
     },
@@ -260,7 +260,7 @@ P:NPC {
       },
     },
     yfunny = {
-      lines = { { id = "yfunny_x", text = "Because the alternative is screaming, and I tried that for my first week. It doesn't help. A man can laugh at his own ribs poking out, or he can weep about it, and weeping takes eyes I'm not sure I've still got." } },
+      lines = { { id = "yfunny_x", text = "I tried screaming for my first week, and it doesn't help. A man can laugh at his own ribs poking out, or he can weep about it, and weeping takes eyes I'm not sure I've still got." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     yserious = {
@@ -280,8 +280,8 @@ P:NPC {
         { id = "yh_tauren", when = { race = "Tauren" }, text = "A tauren in Deathknell! Mind the low doorways, friend. The chapel lintel's taken more than one horn already, and the chapel complains." },
       },
       again = {
-        { id = "h_again", text = "What else can a dead man tell you?" },
-        { id = "h_again2", text = "Ask away, since I've nowhere to be until the world ends." },
+        { id = "h_again", text = "A dead man can tell you a fair bit more, if you want it." },
+        { id = "h_again2", text = "I've nowhere to be until the world ends." },
       },
       choices = {
         { text = "You served the old king?", next = "king" },
@@ -370,7 +370,7 @@ P:NPC {
       },
       choices = {
         { text = "I take him to Brill. Orders are orders.", next = "BACK", reply = "That's the answer I'd train into you, and the one I'd hate you for a little. Good.", fx = { align = { order = 1 } } },
-        { text = "I let him crawl home. He's a boy.", next = "BACK", reply = "Then you'd break my order and maybe save a life, and he might come back with a torch. I'd not report you, though I'd watch you.", fx = { align = { order = -1 } } },
+        { text = "I let him crawl home. He's a boy.", next = "BACK", reply = "You'd break my order and maybe save a life, and he might come back with a torch. I'd not report you, though I'd watch you.", fx = { align = { order = -1 } } },
         { text = "Is there a right answer, sergeant?", next = "x3_order2" },
       },
     },
@@ -406,7 +406,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     yhard = {
-      lines = { { id = "yhard_x", text = "Because soft recruits die twice. I lost a whole squad at the Scarlet camp to the north, because I let them stop to gawk at their old homes. Never again. A hard word now saves a burning later." } },
+      lines = { { id = "yhard_x", text = "I lost a whole squad at the Scarlet camp to the north; I let them stop to gawk at their old homes. Never again. Soft recruits die twice, and a hard word now saves a burning later." } },
       choices = {
         { text = "The watch never rests, because the Crusade never does.", next = "BACK", reply = "That's right. The day we let our guard down, they'll be over that hill with torches.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "The watch can rest now and then. The Crusade won't come today.", next = "BACK", reply = "They said that in Lordaeron, the day before the Scourge came. Keep that thought to yourself.", fx = { align = { order = -1 } } }, -- dp_stance
@@ -462,7 +462,7 @@ P:NPC {
       },
     },
     burn = {
-      lines = { { id = "b_default", text = "Because there are six of us and a village of half-woken dead to mind, and the Deathguard doesn't abandon its post to go hunting. Executor Arren sends the new ones against the camp, which bloods them and thins the Scarlets at one stroke." } },
+      lines = { { id = "b_default", text = "Count the guards on this hill and you'll stop at six. With a village of half-woken dead to mind, the Deathguard doesn't abandon its post to go hunting, so Executor Arren sends the new ones against the camp, which bloods them and thins the Scarlets at one stroke." } },
       choices = { { text = "Enough of that.", next = "BACK" } },
     },
     risen = {
@@ -531,7 +531,7 @@ P:NPC {
     },
     x3_world2 = {
       lines = {
-        { id = "x3_world2_1", text = "Because I watch a hill where people are born a second time, and I'd like to know what they're being born into. If it's all war, I'll tell them to keep their swords sharp, and if there's any kindness left out there, I'll tell them to go and look for it." },
+        { id = "x3_world2_1", text = "If it's all war out there, I'll tell them to keep their swords sharp, and if there's any kindness left, I'll tell them to go and look for it. I watch a hill where people are born a second time, and I'd like to know what they're being born into." },
       },
       choices = {
         { text = "Tell them both. Something else, Randolph.", next = "BACK" },
@@ -543,14 +543,14 @@ P:NPC {
         { id = "w3_whittle_1", text = "I whittle, when the hands allow it, little birds out of deadwood from the Glades. I give one to each of the young risen who come up crying, and it seems to help more than anything I say." },
       },
       choices = {
-        { text = "Why birds?", next = "w3_birds" },
+        { text = "What draws you to the birds?", next = "w3_birds" },
         { text = "Could I see one?", next = "BACK", reply = "Here, take this wren. It's lopsided, but so are most of us, and it's never stopped a wren from flying." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     w3_birds = {
       lines = {
-        { id = "w3_birds_1", text = "Because the first thing I heard when I woke was a bird, a blackbird on the chapel roof, and it was the first thing that told me I wasn't still the Lich King's. I like to think a bird might do the same for them." },
+        { id = "w3_birds_1", text = "A blackbird on the chapel roof. It was the first thing I heard when I woke, and the first thing that told me I wasn't still the Lich King's, so I like to think a bird might do the same for them." },
       },
       choices = {
         { text = "I think it does. Something else.", next = "BACK" },
@@ -598,7 +598,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more you wished to ask? I have the watch for some hours yet." },
-        { id = "h_again2", text = "Ask, and I'll answer if I can, while I whittle." },
+        { id = "h_again2", text = "I'll answer if I can, while I whittle." },
       },
       choices = {
         { text = "What do you say to the newly risen, when they wake?", next = "wake" },
@@ -916,8 +916,8 @@ P:NPC {
         { id = "yh_priest", when = { class = "PRIEST" }, text = "Deathguard Kel. A priest, at last. I keep the ground north of the cemetery clear, so the hounds and the Scarlet scouts don't wander in among the headstones. If you've a mending in you, I'll hold still for it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a field to watch." },
-        { id = "h_again2", text = "Speak up, then, the hounds are quiet for now." },
+        { id = "h_again", text = "I've a field to watch, so be brief." },
+        { id = "h_again2", text = "The hounds are quiet for now, so talk." },
       },
       choices = {
         { text = "You look wounded.", next = "wounds" },
@@ -948,7 +948,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     fallback = {
-      lines = { { id = "f_default", text = "Because Deathguard Burgess has the town and I have the field, and if I leave it there's nothing between the cemetery and the hills. I'll go back to Brill when I'm relieved or when I'm in pieces." } },
+      lines = { { id = "f_default", text = "Nothing else stands between the cemetery and the hills, {class}. Deathguard Burgess has the town and I have the field, and I'll go back to Brill when I'm relieved or when I'm in pieces." } },
       choices = { { text = "Stubborn. Something else.", next = "BACK" } },
     },
   },
@@ -1076,7 +1076,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? What else? And stand up straight while you ask." },
-        { id = "h_again2", text = "Go on, I'm listening, after a fashion." },
+        { id = "h_again2", text = "I'm listening, after a fashion." },
       },
       choices = {
         { text = "Why stay in Deathknell?", next = "stay" },
@@ -1149,7 +1149,7 @@ P:NPC {
       },
       choices = {
         { text = "Your felhunter cleans up after your class?", next = "w3_felhunter" },
-        { text = "Why keep it hidden?", next = "BACK", reply = "Because a student who sees what I keep will want one before he's ready, and I've buried enough of those already." },
+        { text = "Why keep it hidden?", next = "BACK", reply = "A student who sees what I keep will want one before he's ready, and I've buried enough of those already." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1192,7 +1192,7 @@ P:NPC {
     },
     d2_venya2 = {
       lines = {
-        { id = "d2_venya2_1", text = "Because the first imp is a servant, and the second is a habit, and the tenth is a master you have invited into your house. The Dark Lady wants warlocks who can stop, and the orcs' history is the proof that stopping is the hard part." },
+        { id = "d2_venya2_1", text = "Stopping is the hard part, and the orcs' history is the proof. The first imp is a servant, the second is a habit, and the tenth is a master you have invited into your house, so the Dark Lady wants warlocks who can stop." },
       },
       choices = {
         { text = "I'll remember to stop.", next = "BACK" },
@@ -1221,7 +1221,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because we are few and our enemies are many, and the Dark Lady cannot afford to be squeamish about where her strength comes from. A mind that has already thrown off the Lich King is not easily mastered by an imp." } },
+      lines = { { id = "w_default", text = "Squeamishness is a luxury the Dark Lady cannot afford, with so few of us and so many enemies. And a mind that has already thrown off the Lich King is not easily mastered by an imp." } },
       choices = {
         { text = "The orcs trusted demons once.", next = "orcs" },
         { text = "Speak of something else.", next = "BACK" },
@@ -1235,7 +1235,7 @@ P:NPC {
       },
     },
     taken = {
-      lines = { { id = "t_default", text = "Then you were a poor student, and Undertaker Mordo will see to what remains. I do not say it to be cruel, only so that you understand the art has no patience for the half-hearted." } },
+      lines = { { id = "t_default", text = "A poor student, in that case, and Undertaker Mordo will see to what remains. I do not say it to be cruel, only so that you understand the art has no patience for the half-hearted." } },
       choices = { { text = "Speak of something else.", next = "BACK" } },
     },
     fail = {
@@ -1467,7 +1467,7 @@ P:NPC {
     },
     x3_turn2 = {
       lines = {
-        { id = "x3_turn2_1", text = "Because what a stranger notices tells me more about the stranger than about the road. You'd be surprised how many visitors only see the Scarlets and never the Deathguard who weren't at their posts, and that's a thing I like to know about a person." },
+        { id = "x3_turn2_1", text = "You'd be surprised how many visitors only see the Scarlets and never the Deathguard who weren't at their posts. What a stranger notices tells me more about the stranger than about the road, and that's a thing I like to know about a person." },
       },
       choices = {
         { text = "I'll keep my eyes open, then. Something else.", next = "BACK" },
@@ -1529,8 +1529,8 @@ P:NPC {
         { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue. You stepped over the loose board by the door. Who told you about it? Nobody? Then you're better than most." },
       },
       again = {
-        { id = "h_again", text = "What else are you fishing for? The board's quiet, so ask." },
-        { id = "h_again2", text = "Ask it quietly, whatever it is." },
+        { id = "h_again", text = "Fishing for more? The board's quiet." },
+        { id = "h_again2", text = "Keep it quiet, whatever it is." },
       },
       choices = {
         { text = "What does a town of the dead talk about?", next = "talk" },

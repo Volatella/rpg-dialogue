@@ -61,7 +61,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Tide's turning, and I want my lines out before it does." },
-        { id = "h_again2", text = "Go on, I'm listening. Fish won't mind." },
+        { id = "h_again2", text = "I'm listening. Fish won't mind." },
         { id = "h_again_warlock", when = { class = "WARLOCK" }, text = "Something else? Quickly, if you please, and keep your hands where I can see them." },
       },
       choices = {
@@ -119,7 +119,7 @@ P:NPC {
 
     road = {
       lines = {
-        { id = "r_default", text = "Because that's where they'll come from, when they come. And because I saw someone on it last spring, walking with the grey soldiers, and I've not been able to stop looking since." },
+        { id = "r_default", text = "Last spring I saw someone on that road, walking with the grey soldiers, someone I knew. That's where they'll come from, when they come, and I've not been able to stop looking since." },
         { id = "r_warlock", when = { class = "WARLOCK" },
           text = "That's my business, not yours. Let's say I saw something up there once that I'd rather not have, and leave it lie." },
       },
@@ -160,7 +160,7 @@ P:NPC {
     },
     tom_dead = {
       lines = {
-        { id = "td_default", text = "That's what the priests say, and it's what I tell myself every morning when I bait the hooks. Tom's dead and in the Light, and that thing on the road is just wearing him." },
+        { id = "td_default", text = "The priests say so, and I tell myself the same every morning when I bait the hooks. Tom's dead and in the Light, and that thing on the road is just wearing him." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -223,7 +223,7 @@ P:NPC {
 
     xlight = {
       lines = {
-        { id = "xli_default", text = "That's what I want to hear. Every grey thing up on that hill wants laying in the ground, and the sooner it's done by someone who knows the right words, the better I'll sleep." },
+        { id = "xli_default", text = "Now we're speaking the same tongue. Every grey thing up on that hill wants laying in the ground, and the sooner it's done by someone who knows the right words, the better I'll sleep." },
       },
       choices = {
         { text = "All of them, Hal. That's the Light's work.", next = "BACK", reply = "Good, then we're agreed, and I'll not lose a wink over any of them. My father always said the Light keeps no company with the restless dead.", fx = { align = { order = 1 } } },
@@ -314,7 +314,7 @@ P:NPC {
           text = "So you've been down in the fields. I knew some of those farmers by name, once, and I find I don't much want to know which ones." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask away, I've nowhere to be." },
+        { id = "h_again", text = "I've nowhere to be, so ask away." },
         { id = "h_again2", text = "Something more? The thread can wait; it's in no hurry, and neither am I." },
         { id = "h_again_orc", when = { race = "Orc" }, text = "More questions, orc? Very well, but I'll answer them standing behind the counter." },
       },
@@ -332,7 +332,7 @@ P:NPC {
 
     orcs = {
       lines = {
-        { id = "o_default", text = "Because I was nine when the Horde came up through Hillsbrad in the Second War, and they burned my father's farm with him in the barn. That's not a thing you put down because a treaty tells you to." },
+        { id = "o_default", text = "I was nine when the Horde came up through Hillsbrad in the Second War. They burned my father's farm with him in the barn. A treaty doesn't ask me to put that down; it only asks me to be polite about it." },
         { id = "o_orc", when = { race = "Orc" }, text = "You know why, or you can guess. Your people came up this valley in the Second War and burned my father's farm with him inside it, and I was nine, and I watched." },
       },
       choices = {
@@ -457,7 +457,7 @@ P:NPC {
     },
     xorc_judge = {
       lines = {
-        { id = "xoj_default", text = "That's what the Warchief's people always say, and I'll own it's a fair thing to ask. I'll watch what you do, then, but I'll watch it from behind the counter." },
+        { id = "xoj_default", text = "The Warchief's people always say so, and I'll own it's a fair thing to ask. I'll watch what you do, then, but I'll watch it from behind the counter." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -473,7 +473,7 @@ P:NPC {
 
     xdead = {
       lines = {
-        { id = "xd_default", text = "Then you know, cousin. We came home and the living barred the doors, and the orcs took us in because they needed our apothecaries. Neither one of them sees us, not really." },
+        { id = "xd_default", text = "You know, cousin. We came home and the living barred the doors, and the orcs took us in because they needed our apothecaries. Neither one of them sees us, not really." },
       },
       choices = {
         { text = "Then we look after our own and no one else.", next = "BACK", reply = "Aye, cousin, that's the only wisdom the grave ever taught me. The living made their choice, and the orcs made theirs, and now we make ours.", fx = { align = { light = -1 }, affinity = 1 } },

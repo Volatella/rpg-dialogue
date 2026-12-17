@@ -66,9 +66,9 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I am Henen, of the Ragetotem. Sark and Torm do the teaching, and I do the watching, because a teacher stands too close to see what his students have truly learned." },
       },
-      again = { { id = "h_again_x", text = "Speak, then. My eyes are still on the young ones." },
-        { id = "h_again", text = "What else, {class}?" },
-        { id = "h_again2", text = "Speak, but keep your eyes on the ring as I do." },
+      again = { { id = "h_again_x", text = "My eyes are still on the young ones, but my ears are yours." },
+        { id = "h_again", text = "Something more, {class}?" },
+        { id = "h_again2", text = "Keep your eyes on the ring as I do, and tell me." },
       },
       choices = {
         { text = "What do you look for?", next = "look" },
@@ -146,7 +146,7 @@ P:NPC {
         { id = "xs1", text = "I have heard that said by centaur and by Grimtotem, and I have buried tauren who believed it. What do you believe, {class}, truly?" },
       },
       choices = {
-        { text = "Honour in battle is worth more than any win.", next = "BACK", reply = "Then you would do well among the Ragetotem.", fx = { align = { honor = 1 } } },
+        { text = "Honour in battle is worth more than any win.", next = "BACK", reply = "You would do well among the Ragetotem.", fx = { align = { honor = 1 } } },
         { text = "The dead don't care how they lost.", next = "BACK", reply = "No, but the living do, and they remember.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -222,7 +222,7 @@ P:NPC {
       },
     },
     x7_road2 = {
-      lines = { { id = "x7_road2_l", text = "Then you saw Mulgore as it wishes to be seen, which is a gift of a kind. Look again on your way down, and look at the edges of things; that is where the trouble always waits." } },
+      lines = { { id = "x7_road2_l", text = "You saw Mulgore as it wishes to be seen, which is a gift of a kind. Look again on your way down, and look at the edges of things; that is where the trouble always waits." } },
       choices = {
         { text = "I'll look at the edges next time.", next = "BACK" },
         { text = "Let me take this another way, then.", next = "BACK" },
@@ -240,8 +240,8 @@ P:NPC {
         { id = "h_default", text = "I am Kon, and they call me Yelloweyes, which was my grandmother's name before it was mine. I come to this edge most days, because a hunter who stops looking soon forgets how." },
       },
       again = { { id = "h_again_x", text = "I see you are still here. Ask what you will." },
-        { id = "h_again", text = "What else, {class}? I can listen and look at once." },
-        { id = "h_again2", text = "Ask, friend. I will keep one eye on the plains." },
+        { id = "h_again", text = "I can listen and look at once, {class}." },
+        { id = "h_again2", text = "One eye stays on the plains, friend, but the other is yours." },
       },
       choices = {
         { text = "What can you see from here?", next = "see" },
@@ -374,15 +374,56 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    pwf_fire = {
+      lines = {
+        { id = "pwf_fire_l", narr = "She takes a pinch of something grey-green from a pouch at her belt and lets it fall into the smoke.", text = "Sage, mostly, and sweetgrass from the plains below, and sometimes a lock of hair that the living bring me for the ones they miss. My grandmother taught me which herbs carry a name upward and which only make the eyes water. The shamans smile at how seriously I take it, but they come to me for sweetgrass all the same." },
+      },
+      choices = {
+        { text = "Why sweetgrass in particular?", next = "pwf_grass" },
+        { text = "Whose hair do the living bring you?", next = "pwf_hair" },
+        { text = "The old rites should be kept exactly as they were taught.", next = "pwf_exact", fx = { align = { order = 1 } } },
+        { text = "Each tauren should mourn in whatever way their heart asks.", next = "pwf_heart", fx = { align = { order = -1 } } },
+        { text = "Let me ask you about something else, Pawe.", next = "BACK" },
+      },
+    },
+    pwf_grass = {
+      lines = { { id = "pwf_grass_l", text = "It grows where the herds have walked, and the herds have walked everywhere our people have ever been. When the smoke goes up, it carries a little of Mulgore with it, so the spirit does not forget the way home. My kin in the kitchens use it for flavour, which I try very hard not to think about." } },
+      choices = {
+        { text = "I'll never taste sweetgrass the same way again.", next = "BACK", reply = "Nor should you. But eat it anyway, for the dead would want you fed.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    pwf_hair = {
+      lines = { { id = "pwf_hair_l", text = "A mother's, for a son lost in the Barrens. A brave's, for the friend who fell beside him near the Crossroads. Once an orc came with a braid cut from his own head, for a tauren who had carried him off a battlefield, and he would not tell me the tauren's name, only that I should burn it slowly." } },
+      choices = {
+        { text = "That orc honored his friend well.", next = "BACK", reply = "He did. I burned it as slowly as I could, and he stayed until the last of it was gone.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    pwf_exact = {
+      lines = { { id = "pwf_exact_l", text = "My grandmother would agree with you, and she would also slap my hand for using too much sage. The old ways have carried our people through every hardship we have known. I keep them as closely as I can, and I ask the spirits to forgive what I forget." } },
+      choices = {
+        { text = "I'm sure they forgive you.", next = "BACK", reply = "They are kinder than my grandmother, certainly.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    pwf_heart = {
+      lines = { { id = "pwf_heart_l", text = "Perhaps. Grief does not always fit the shape of the rite, and I have seen a weeping brave turned away because he did the steps wrong. I would never do that. Still, the steps are there for a reason, the way a path is there because many feet have walked it." } },
+      choices = {
+        { text = "A path, then, but not a cage.", next = "BACK", reply = "Yes. That is how I would put it, if I were wiser.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Pawe, of the Mistrunners. My family feeds the living on the other rises, and I have taken it on myself to remember the dead on this one, which is only another kind of tending." },
       },
       again = { { id = "h_again_x", text = "The spirits are patient. Ask, friend." },
-        { id = "h_again", text = "What else would you ask, {class}?" },
-        { id = "h_again2", text = "Speak softly, friend, and I will hear you." },
+        { id = "h_again", text = "Have you another question, {class}?" },
+        { id = "h_again2", text = "Softly, friend, and I will hear you." },
       },
       choices = {
+        { text = "What do you burn in the spirit fires?", next = "pwf_fire" },
         { text = "How do you remember the dead?", next = "dead" },
         { text = "What do you make of the Forsaken below?", next = "forsaken" },
         { text = "Do your kin mind that you left the kitchens?", next = "kin" },
@@ -517,16 +558,57 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    sz_sell = {
+      lines = {
+        { id = "sz_sell_d", narr = "She rests a broad hand on the nearest drum, as if to keep it from overhearing.", text = "Some have asked. An orc from the Valley of Spirits wanted one for his shamans, and a Forsaken came up the lift once and offered more gold than I had ever seen. A troll asked me only to teach him the rhythms, and offered nothing at all, which I liked best of the three." },
+      },
+      choices = {
+        { text = "Did you sell one to the orc?", next = "sz_orc" },
+        { text = "What did the troll do with the rhythms?", next = "sz_troll" },
+        { text = "The council drums are sacred. Keep them among the tauren.", next = "sz_keep", fx = { align = { order = 1 } } },
+        { text = "A drum should go wherever someone will play it well.", next = "sz_share", fx = { align = { order = -1 } } },
+        { text = "Let me ask about something else, Sheza.", next = "BACK" },
+      },
+    },
+    sz_orc = {
+      lines = { { id = "sz_orc_d", text = "I did, a small one of plainstrider hide, after I watched him tap it and saw that he listened before he struck. He sent word later, through a trader, that his shamans call the earth with it at the new moon. That is a good life for a drum, and I was glad." } },
+      choices = {
+        { text = "It sounds like it found the right hands.", next = "BACK", reply = "It did. A drum knows, even when the maker does not.", fx = { affinity = 1 } },
+        { text = "Can we talk of something else?", next = "BACK" },
+      },
+    },
+    sz_troll = {
+      lines = { { id = "sz_troll_d", text = "He went home to Sen'jin Village and taught the young ones to beat the rhythms on hollow logs by the shore, or so the traders tell me. They play them faster than we do, and with more laughing, and I am told our council beat sounds like a dance there now. I do not mind, for a rhythm that travels is still a rhythm." } },
+      choices = {
+        { text = "I'd like to hear the troll version.", next = "BACK", reply = "So would I, friend. Perhaps one day I will go and listen." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    sz_keep = {
+      lines = { { id = "sz_keep_d", text = "That is what the elders say, and it is how I have always made the great drums. A council drum carries the voices of every elder who sat before it, and those voices should not end up in a crypt beneath a human city. The small ones I may sell, but never those." } },
+      choices = {
+        { text = "Some things are not for sale.", next = "BACK", reply = "Yes. My grandmother said a drum sold for gold forgets its song.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    sz_share = {
+      lines = { { id = "sz_share_d", text = "You sound like my cousins, who are druids and think everything belongs to the whole world. Perhaps they are right, and the Earth Mother's heartbeat is not for the tauren alone. But I sent the Forsaken away all the same, because he wanted a drum to own, not to play." } },
+      choices = {
+        { text = "Then you chose well with that one.", next = "BACK", reply = "I think so. His gold was cold, and so were his hands." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I am Sheza, of the Wildmane, and these are the drums of the Elder Rise. When the elders sit in council or the druids gather, it is these that call them, and I see that every one speaks truly." },
       },
-      again = { { id = "h_again_x", text = "Ask, friend, and I will listen with both ears." },
-        { id = "h_again", text = "What else, {class}? The drums can wait, for they are patient things." },
-        { id = "h_again2", text = "Ask, friend, and I will tap a drum for an answer." },
+      again = { { id = "h_again_x", text = "Both ears are yours, friend." },
+        { id = "h_again", text = "The drums can wait, {class}, for they are patient things." },
+        { id = "h_again2", text = "Let me tap a drum for an answer, friend. What is it?" },
       },
       choices = {
         { text = "What goes into a good drum?", next = "drum" },
+        { text = "Do you ever sell your drums to anyone who isn't tauren?", next = "sz_sell" },
         { text = "What do the drums say?", next = "say" },
         { text = "May I strike one?", next = "strike" },
         { text = "Who made the first drums?", next = "x_first" },
@@ -572,7 +654,7 @@ P:NPC {
     strike = {
       lines = { { id = "st_default", text = "Not the large ones, for half the rise would come running to a council that nobody called. Tap that small one by the door with your knuckle, gently, and tell me whether it sounds finished to you." } },
       choices = {
-        { text = "It sounds finished to me.", next = "BACK", reply = "Then your ear is kinder than mine, friend. I hear a week's more drying in it, but I thank you." },
+        { text = "It sounds finished to me.", next = "BACK", reply = "Your ear is kinder than mine, friend. I hear a week's more drying in it, but I thank you." },
         { text = "It sounds a little dull.", next = "BACK", reply = "So it does, and you have a good ear. It wants another week in the wind before it will sing." },
       },
     },
@@ -707,8 +789,8 @@ P:NPC {
         { id = "h_thrag", when = { heardLine = "thrag_stonehoof.b_default" }, text = "You have been at Karn's fire, I can smell the coal on you. If young Thrag sent you to ask about his spearhead, say so, and I will tell you what I can." },
       },
       again = { { id = "h_again_x", text = "Still walking. Still listening." },
-        { id = "h_again", text = "What else? Be brief, {class}." },
-        { id = "h_again2", text = "Speak while we walk." },
+        { id = "h_again", text = "Be brief, {class}." },
+        { id = "h_again2", text = "Talk while we walk." },
       },
       choices = {
         { text = "What does it mean to be a Ragetotem?", next = "rt_name" },
@@ -767,7 +849,7 @@ P:NPC {
     },
     x_bar2 = {
       lines = {
-        { id = "xb2", text = "Because they fought back, and fought well, and never once asked for mercy. A Ragetotem respects that, even in an enemy who killed his kin. Respect does not mean forgiveness." },
+        { id = "xb2", text = "Not once did they ask for mercy. They fought back, and fought well, and a Ragetotem respects that even in an enemy who killed his kin. Respect is not forgiveness." },
       },
       choices = {
         { text = "Will you go back to the Barrens?", next = "x_bar3" },
@@ -794,7 +876,7 @@ P:NPC {
     },
     x_hu = {
       lines = {
-        { id = "xh1", text = "Then you know how dull this is for me, and you will forgive me if I am short with you. Go to the Hunter's Hall below, and tell my kin I am still standing." },
+        { id = "xh1", text = "You know how dull this is for me, and you will forgive me if I am short with you. Go to the Hunter's Hall below, and tell my kin I am still standing." },
       },
       choices = {
         { text = "I'll tell them. Something else.", next = "BACK" },
@@ -878,8 +960,8 @@ P:NPC {
         { id = "h_default", text = "I am a hunter of the Sagewind, taking my turn on the walkways. Up here the wind tells you most of what you need, if you have the patience to let it finish." },
       },
       again = { { id = "h_again_x", text = "The wind is still here, and so am I. Ask." },
-        { id = "h_again", text = "What else, {class}? I am still listening." },
-        { id = "h_again2", text = "Ask, and keep walking." },
+        { id = "h_again", text = "There is more, {class}? I am still listening." },
+        { id = "h_again2", text = "Walk with me and put your question." },
       },
       choices = {
         { text = "What does the wind tell you?", next = "wind" },
@@ -964,7 +1046,7 @@ P:NPC {
     },
     x_sh = {
       lines = {
-        { id = "xs2", text = "Then you hear them better than I do, and I envy you. Ask them, the next time, what is coming from the Barrens. They always tell me only that something is." },
+        { id = "xs2", text = "You hear them better than I do, and I envy you. Ask them, the next time, what is coming from the Barrens. They always tell me only that something is." },
       },
       choices = {
         { text = "I'll ask. Something else.", next = "BACK" },
@@ -1014,9 +1096,9 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I am of the Thunderhorn, and half my kin teach at the Hunter's Hall while I walk in circles above them. Every hunter takes a turn at it, and mine ends with the moon." },
       },
-      again = { { id = "h_again_x", text = "Ask, then. The planks will wait." },
-        { id = "h_again", text = "What else, {class}? Mind the loose plank." },
-        { id = "h_again2", text = "Ask on, I have the breath for it." },
+      again = { { id = "h_again_x", text = "Planks will wait. What is it?" },
+        { id = "h_again", text = "Mind the loose plank, {class}. What more?" },
+        { id = "h_again2", text = "Plenty of breath in me yet, so keep them coming." },
       },
       choices = {
         { text = "What will you do when your turn ends?", next = "after" },

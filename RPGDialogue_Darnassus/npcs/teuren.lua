@@ -85,8 +85,8 @@ P:NPC {
           text = "A gnome! I'll need the low stool, and I'll need you to tell me whether that colour is natural, because I'd like to know how to make it." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind your head, the vines hang low." },
-        { id = "h_again2", text = "Ask away, I talk better with a comb in my hand." },
+        { id = "h_again", text = "Mind your head, the vines hang low." },
+        { id = "h_again2", text = "I talk better with a comb in my hand." },
       },
       choices = {
         { text = "I'd like a new look.", next = "BUSINESS" },
@@ -150,7 +150,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because ten thousand years is a long time to wear the same hair, and we've a new city and a new tree to grow into. A new home asks for a new face now and then, and I'm happy to provide it." },
+        { id = "wh_default", text = "Would you wear the same hair for ten thousand years? We've a new city and a new tree to grow into, and a new home asks for a new face now and then. I'm happy to provide it." },
       },
       choices = {
         { text = "Do the priestesses approve?", next = "why_temple" },

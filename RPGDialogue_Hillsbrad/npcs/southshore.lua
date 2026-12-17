@@ -51,7 +51,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_assassins = {
-      lines = { { id = "dd_assassins_default", text = "Because my men are fishermen's sons in borrowed mail, and the Syndicate are Alterac nobles who've been knifing each other for three generations. They see a Southshore patrol coming from a mile off, but they didn't see you." } },
+      lines = { { id = "dd_assassins_default", text = "Three generations of Alterac nobles knifing each other, that's what the Syndicate are, and my men are fishermen's sons in borrowed mail. They see a Southshore patrol coming from a mile off. They didn't see you." } },
       choices = {
         { text = "Then train your men harder. Southshore deserves real soldiers.", next = "BACK", reply = "It does, and I'll tell Stormwind so again in my next letter, for all the good it does. Thank you for saying it plainly.", fx = { align = { order = 1 } } },
         { text = "Fight knives with knives, Marshal. Hire someone like me.", next = "BACK", reply = "That's not how I like to keep a town, but I'll admit it worked. Keep your knives pointed at Alterac, and we'll get along.", fx = { align = { order = -1 } } },
@@ -81,7 +81,7 @@ P:NPC {
     },
     opn_hand_r_restore = {
       lines = {
-        { id = "opn_hand_r_restore", text = "More than ever, yes, and fewer to do it than ever. If you find a man fit to lead it, send him to Southshore first; we'll feed him." },
+        { id = "opn_hand_r_restore", text = "Now more than ever, yes, and fewer to do it than ever. If you find a man fit to lead it, send him to Southshore first; we'll feed him." },
       },
       choices = {
         { text = "Let me ask you about something else, Marshal.", next = "BACK" },
@@ -122,7 +122,7 @@ P:NPC {
       },
     },
     xpt_company2 = {
-      lines = { { id = "xpt_company2_default", text = "Because a battle costs money, and Maleb has never once had to bury anyone, so the Forsaken are a line in his ledger to him. I don't hold it against him as much as I should, though I'd like to see him walk the Mill road just once." } },
+      lines = { { id = "xpt_company2_default", text = "Maleb has never once had to bury anyone. To him a battle is money, and the Forsaken are a line in a ledger. I don't hold it against him as much as I should, but I'd still like to see him walk the Mill road just once." } },
       choices = {
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -339,7 +339,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more? Ask as we go; I've the wall to inspect." },
-        { id = "h_again2", text = "Go on, I've a minute. There's a crack in the east wall the size of my fist, and it'll still be there after." },
+        { id = "h_again2", text = "I've a minute. There's a crack in the east wall the size of my fist, and it'll still be there after." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask. The night watch can spare me a moment, and I them." },
       },
       choices = {
@@ -582,7 +582,7 @@ P:NPC {
     },
     xhunter = {
       lines = {
-        { id = "xhu_default", text = "Then you've seen the Crushridge fires and you've had the sense to stay downwind of them. Ogres I can hold off, but the lions keep taking horses from Farmer Malvew up the valley, and he'll talk your ear off about it." },
+        { id = "xhu_default", text = "So you've seen the Crushridge fires and had the sense to stay downwind of them. Ogres I can hold off, but the lions keep taking horses from Farmer Malvew up the valley, and he'll talk your ear off about it." },
         { id = "xhu_human", when = { race = "Human" },
           text = "A Stormwind {g:lad|lass} with a bow and a beast at heel; my grandfather would have called you a ranger and asked where your elves were. Times change, and you're welcome to the hills." },
       },
@@ -866,7 +866,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Desperately, and is that {pet}? It's very handsome, and it's staring at my inkpot, and I'd be grateful if you'd ask it not to, because these reports took me three nights." },
       },
       choices = {
-        { text = "Beasts that raid farms should be culled. The town comes first.", next = "BACK", reply = "That's what the farmers say, and they're louder than I am. I'll draft the bounty in the morning.", fx = { align = { order = 1 } } },
+        { text = "Beasts that raid farms should be culled. The town comes first.", next = "BACK", reply = "The farmers say so, and they're louder than I am. I'll draft the bounty in the morning.", fx = { align = { order = 1 } } },
         { text = "Lions don't know the law. Drive them off, don't bounty them.", next = "BACK", reply = "You're a kinder soul than most in this town. I'll see if the farmers will settle for driving them off.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -983,8 +983,8 @@ P:NPC {
           text = "Marshal Redpath's report on the Crushridge ogres arrived on my desk with your name underlined twice. The Marshal doesn't underline anything, so I've had it copied for the town records." },
       },
       again = {
-        { id = "h_again", text = "What else? The depositions will keep a minute." },
-        { id = "h_again2", text = "Go on. I'll pretend this is official business." },
+        { id = "h_again", text = "The depositions will keep a minute." },
+        { id = "h_again2", text = "I'll pretend this is official business." },
       },
       choices = {
         { text = "Who are the Syndicate?", next = "syndicate" },
@@ -1058,7 +1058,7 @@ P:NPC {
       },
     },
     stormwind = {
-      lines = { { id = "st_default", text = "Because someone has to keep the law here, and everyone else who could has already gone. That's how most magistrates are made, I suspect." } },
+      lines = { { id = "st_default", text = "Who else would keep the law here? Everyone else who could has already gone. That's how most magistrates are made, I suspect." } },
       choices = {
         { text = "Is Stormwind doing right by Lordaeron's survivors?", next = "opn_bolvar" },
         { text = "Do you regret coming?", next = "regret" },
@@ -1271,7 +1271,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the fishermen would lose their catch and the Magistrate would hold me responsible for every frostbitten fish, I'm told. The murlocs, of course, would wait for the thaw and carry on as if nothing had happened." } },
+      lines = { { id = "xmage_default", text = "And ruin the catch? The fishermen would never forgive me, I'm told, and the Magistrate would hold me responsible for every frostbitten fish. The murlocs, of course, would wait for the thaw and carry on as if nothing had happened." } },
       choices = {
         { text = "Then we'll do this properly, one murloc at a time.", next = "BACK", reply = "Exactly what I'd have said, given enough time. One murloc at a time, starting with someone else.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Freeze it anyway. Some problems need a heavy hand.", next = "BACK", reply = "Freeze it anyway? I'd love to, but the Magistrate would have my hide. Don't tell him I agreed.", fx = { align = { order = -1 } } },
@@ -1322,7 +1322,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Still here? Fine, I wasn't going anywhere; I never am." },
-        { id = "h_again2", text = "What else? Quickly, before I remember where I am." },
+        { id = "h_again2", text = "Quickly, before I remember where I am." },
       },
       choices = {
         { text = "Murlocs belong on that shore as much as Southshore does.", next = "druid_q", when = { class = "DRUID" } },
@@ -1530,10 +1530,10 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "More than ye'd think! There's a bitter moss up by the Alterac falls that turns a plain ale into somethin' the Light itself would blush at. Course, I'm not supposed tae pick it, the ogres say, but I don't speak ogre, so who's to say?" } },
+      lines = { { id = "xdruid_default", text = "Aye, more than ye'd think! There's a bitter moss up by the Alterac falls that turns a plain ale into somethin' the Light itself would blush at. Course, I'm not supposed tae pick it, the ogres say, but I don't speak ogre, so who's to say?" } },
       choices = {
         { text = "Pick it sparingly, Bilger, and leave the rest to grow.", next = "BACK", reply = "Sparingly, aye, I suppose, though the moss doesn't know how good it tastes. I'll leave a bit for next season.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Take all you want. Moss grows back fast enough.", next = "BACK", reply = "That's what I tell meself every spring! The falls don't seem to mind, an' neither does the ale.", fx = { align = { order = -1 } } },
+        { text = "Take all you want. Moss grows back fast enough.", next = "BACK", reply = "I tell meself so every spring! The falls don't seem to mind, an' neither does the ale.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1613,7 +1613,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Hic. What else, {g:lad|lass}?" },
-        { id = "h_again2", text = "Go on, I'm listenin', to you an' the casks both, an' by this hour the casks make more sense." },
+        { id = "h_again2", text = "I'm listenin', to you an' the casks both, an' by this hour the casks make more sense." },
       },
       choices = {
         { text = "What happened to the Silver Hand?", next = "hand" },
@@ -1878,7 +1878,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Good, for questions are the only thing I collect faster than books." },
-        { id = "h_again2", text = "Go on, I'll mark my place with a herring, apparently, since someone's been using my bookmarks for kindling." },
+        { id = "h_again2", text = "I'll mark my place with a herring, apparently, since someone's been using my bookmarks for kindling." },
       },
       choices = {
         { text = "I'd guess the ogres weren't kind to your books.", next = "ogres" },
@@ -1923,7 +1923,7 @@ P:NPC {
     },
     grilek_why = {
       lines = {
-        { id = "gy_default", text = "Because the trolls were in these hills long before Arathor, and nobody ever asked them what they knew. Also, I'm curious, and curiosity is most of scholarship." },
+        { id = "gy_default", text = "The trolls were in these hills long before Arathor, and nobody ever thought to ask them what they knew. Also, I'm curious. Curiosity is most of scholarship, whatever the Kirin Tor tell you." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
@@ -2033,7 +2033,7 @@ P:NPC {
 
     xpt_inn = {
       big = true,
-      lines = { { id = "xpt_inn_default", text = "More than they used to, now that the Forsaken sit in Tarren Mill and the Syndicate sit in Alterac, and everyone wants a soft bed between the two. Most of them are good for trade and a few are good for nothing, and I can usually tell which by how they treat the serving girl." } },
+      lines = { { id = "xpt_inn_default", text = "Busier than it used to be, now that the Forsaken sit in Tarren Mill and the Syndicate sit in Alterac, and everyone wants a soft bed between the two. Most of them are good for trade and a few are good for nothing, and I can usually tell which by how they treat the serving girl." } },
       choices = {
         { text = "We'll treat your house well, Innkeeper. You have my word.", next = "BACK", reply = "I'll hold you to it, and so will Neema. She's fiercer than I am about the furniture.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A company that's paid its coin keeps its own rules.", next = "BACK", reply = "Your own rules, perhaps, but my roof. Break anything and you'll pay for it, company or no.", fx = { align = { honor = -1 } } },
@@ -2081,7 +2081,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because he was one himself, and he hasn't forgiven himself for putting the hammer down. He'll pour you an ale and tell you about it if he's in the mood, but I'd go gently, for he's carried it a long while." } },
+      lines = { { id = "xapala_default", text = "Bilger carried a paladin's hammer once, and he hasn't forgiven himself for putting it down. He'll pour you an ale and tell you about it if he's in the mood, but I'd go gently. He's carried it a long while." } },
       choices = {
         { text = "A knight who falls can rise again. I'll tell him so.", next = "BACK", reply = "He'd like to hear it, I think, though he'll argue with you over a mug. Tell him anyway.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some vows are broken for good. Let him be.", next = "BACK", reply = "Maybe you're right, but I'll keep pouring him ale and hope otherwise. He was a good man, once.", fx = { align = { honor = -1 } } },
@@ -2101,14 +2101,14 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A fair bit, since Southshore's close enough to the Syndicate's hills that some folk come down to sell what they've found. I don't ask questions, and they don't make trouble, and the lieutenant's too busy with murlocs to notice either way." } },
       choices = {
-        { text = "Not asking questions is a fine policy. I'll follow it.", next = "BACK", reply = "Then you'll fit in well here. Southshore's always been quiet about what comes up from the hills.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Not asking questions is a fine policy. I'll follow it.", next = "BACK", reply = "You'll fit in well here. Southshore's always been quiet about what comes up from the hills.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You should report them. The Magistrate needs to know.", next = "BACK", reply = "Report them? Half of them would end up in Maleb's cells, and I'd lose my best customers. I'll think on it.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, Anderson.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because every time I patch one leak, the rain finds another, and the carpenters are all busy shoring up the farms against the Forsaken. I've started to think the roof's just tired, and I can't say I blame it." } },
+      lines = { { id = "xmage_default", text = "Oh, I've tried. Every time I patch one leak the rain finds another, and the carpenters are all busy shoring up the farms against the Forsaken. I've started to think the roof's just tired, and I can't say I blame it." } },
       choices = {
         { text = "I'll lend a hand with the roof. Magic isn't everything.", next = "BACK", reply = "Would you? I'd be grateful, and I'll find you a hammer. The rain's not stopped for a week.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A leaky roof is the innkeeper's problem, not mine.", next = "BACK", reply = "Fair enough, it is my problem. I'll keep my buckets and you keep your coin.", fx = { align = { light = -1 } } },
@@ -2156,7 +2156,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The stew's hot and the chairs are dry, mostly." },
-        { id = "h_again2", text = "Go on. I'm only wiping the same mug." },
+        { id = "h_again2", text = "I'm only wiping the same mug." },
       },
       choices = {
         { text = "Make this my home.", next = "BUSINESS" },

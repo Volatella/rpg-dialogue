@@ -51,8 +51,8 @@ P:NPC {
           text = "Now this is the hour, buddy, when the sky's dark and the rum's flowin' and everybody on the wharf suddenly wants to see somethin' explode. Business is booming, if you'll pardon the expression." },
       },
       again = {
-        { id = "h_again", text = "What else, buddy? I got all night, and a fuse that's only got about half of that." },
-        { id = "h_again2", text = "Go on, go on, ask me anything except where my eyebrows went." },
+        { id = "h_again", text = "I got all night, buddy, and a fuse that's only got about half of that." },
+        { id = "h_again2", text = "Don't mention where my eyebrows went, and I'll answer anything else." },
         { id = "h_again3", text = "Still here? Good, that means nothing's gone off yet. What else?" },
       },
       choices = {
@@ -131,7 +131,7 @@ P:NPC {
     -- Safety
     safety = {
       lines = {
-        { id = "sf_default", text = "Because this is where the customers are, buddy, and the Bruisers made me a deal: I keep the real stock in a cellar below the tideline, so if anything goes off, the sea comes in and puts it out. I keep a bucket too, for the little stuff." },
+        { id = "sf_default", text = "This is where the customers are, buddy! Besides, the Bruisers made me a deal: the real stock sits in a cellar below the tideline, so if anything goes off, the sea comes in and puts it out. I keep a bucket too, for the little stuff." },
       },
       choices = {
         { text = "Has the cellar ever flooded on purpose?", next = "safety_cellar" },
@@ -148,7 +148,7 @@ P:NPC {
       lines = { { id = "sr_default", text = "A bucket and good instincts, buddy, and a very fast pair of legs. The Bruisers want me to put up a sign with rules on it, but nobody in this town reads signs, and the ones who do are the careful ones who didn't need the sign." } },
       choices = {
         { text = "Put up the sign. Rules keep people alive.", next = "BACK", reply = "You and the Bruisers both, pal, and I'll think about it, honest. Thing is, a sign's just one more thing that catches fire.", fx = { align = { order = 1 } } },
-        { text = "Signs are for people with no instincts. Skip it.", next = "BACK", reply = "That's what I keep sayin'! Instincts are free, signs cost two silver, and nobody reads 'em anyway, so the math's real simple.", fx = { align = { order = -1 } } },
+        { text = "Signs are for people with no instincts. Skip it.", next = "BACK", reply = "Exactly! Instincts are free, signs cost two silver, and nobody reads 'em anyway, so the math's real simple.", fx = { align = { order = -1 } } },
         { text = "I'll stand a little further back, then.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -268,8 +268,8 @@ P:NPC {
           text = "Mornin', chum, and you're just in time, because the boats came in an hour ago and the gulls haven't had the good ones yet. Look sharp, they're circling." },
       },
       again = {
-        { id = "h_again", text = "What else, chum? The fish ain't gettin' any fresher while we chat." },
-        { id = "h_again2", text = "Go on, I'm listenin', though I'm guttin' this snapper while I do it." },
+        { id = "h_again", text = "The fish ain't gettin' any fresher while we chat, chum, so make it count." },
+        { id = "h_again2", text = "I'm listenin', though I'm guttin' this snapper while I do it." },
         { id = "h_again3", text = "Anything else, or are ya just enjoying the smell?" },
       },
       choices = {
@@ -366,7 +366,7 @@ P:NPC {
 
     -- The title
     title = {
-      lines = { { id = "ti_default", text = "Because 'adequate fisherman' don't sell, chum, and 'Wigcik who mostly buys from other people' sells even worse. The Cartel let me paint whatever I wanted on the sign, so I painted the biggest word I could spell." } },
+      lines = { { id = "ti_default", text = "Would you buy from an 'adequate fisherman', chum? Nobody does, and 'Wigcik who mostly buys from other people' sells even worse. The Cartel let me paint whatever I wanted on the sign, so I painted the biggest word I could spell." } },
       choices = { { text = "That's honest, at least.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
 
@@ -450,8 +450,8 @@ P:NPC {
           text = "You're in the tournament, sweetheart, I can see it in your eyes! Go east along the coast, cast where the gulls are diving, and don't you dare whistle." },
       },
       again = {
-        { id = "h_again", text = "What else, sweetheart? I've got till the tide turns." },
-        { id = "h_again2", text = "Go on, ask me, but cross your fingers first. Can't hurt." },
+        { id = "h_again", text = "Till the tide turns, sweetheart, I'm all yours." },
+        { id = "h_again2", text = "Cross your fingers first, then ask. Can't hurt." },
         { id = "h_again3", text = "More questions, sweetheart? You'll make a fisher yet, you've got the curiosity." },
       },
       choices = {
@@ -477,7 +477,7 @@ P:NPC {
       },
     },
     lesson_shadow = {
-      lines = { { id = "lsh_default", text = "Because to a fish, a shadow is a heron or a shark or a goblin with a net, and every one of those means dinner, only not theirs. Fish with the sun in your face, sweetheart, and you'll squint, but you'll eat." } },
+      lines = { { id = "lsh_default", text = "Heron, shark or goblin with a net: to a fish, a shadow's one of those, and every one of 'em means dinner, only not theirs. Fish with the sun in your face, sweetheart. You'll squint, but you'll eat." } },
       choices = { { text = "Sun in my face. I'll remember.", next = "BACK", fx = { affinity = 1 } } },
     },
     lesson_third = {
@@ -655,8 +655,8 @@ P:NPC {
           text = "A tauren in my stable, and every beast in here's gone quiet, boss. Your people have a way with 'em that I'd pay good gold to learn." },
       },
       again = {
-        { id = "h_again", text = "What else, boss? I've got eleven mouths to feed before dark." },
-        { id = "h_again2", text = "Go on, I'm listenin'. The raptor ain't, but I am." },
+        { id = "h_again", text = "Eleven mouths to feed before dark, boss, so talk while I scoop." },
+        { id = "h_again2", text = "Talk to me. The raptor ain't listenin', but I am." },
         { id = "h_again3", text = "Anything else? Hand me that bucket while you think about it, boss." },
       },
       choices = {
@@ -841,8 +841,8 @@ P:NPC {
           text = "Hey, pal, you're just in time, the last customer arrived in Gadgetzan as a chicken, but a really healthy chicken. It wore off in an hour, and he said it was very restful." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? The pad needs ten minutes to cool down anyway." },
-        { id = "h_again2", text = "Go on, go on, ask me about the pad, everybody does." },
+        { id = "h_again", text = "The pad needs ten minutes to cool down anyway, pal, so chat away." },
+        { id = "h_again2", text = "You want to ask about the pad, don't you? Everybody does." },
         { id = "h_again3", text = "Anything else? Stand a little left, pal, the pad's humming." },
       },
       choices = {
@@ -1092,7 +1092,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? The bids won't close themselves, though they do close eventually, like everything." },
-        { id = "h_again2", text = "Go on, friend. I'm in no hurry. Nobody in my line ever is." },
+        { id = "h_again2", text = "Take your time, friend. I'm in no hurry. Nobody in my line ever is." },
       },
       choices = {
         { text = "Why is the cut so steep here?", next = "cut" },
@@ -1105,7 +1105,7 @@ P:NPC {
       },
     },
     cut = {
-      lines = { { id = "ct_default", text = "Because you're selling to both sides of a war, friend, and the Cartel figures that's worth paying for. In Stormwind or Orgrimmar you sell to your own, and here you can sell a dwarf's axe to an orc, which is a service, and services cost." } },
+      lines = { { id = "ct_default", text = "You're selling to both sides of a war, friend, and the Cartel figures that's worth paying for. In Stormwind or Orgrimmar you sell to your own. Here you can sell a dwarf's axe to an orc. That's a service, and services cost." } },
       choices = {
         { text = "Fair, I suppose. Neutral ground has a price.", next = "BACK", fx = { learn = { "steamwheedle" } } },
         { text = "Sounds like robbery with a ledger.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -1204,8 +1204,8 @@ P:NPC {
           text = "Night shift, chief, my favourite! This is when the pirates post their loot and the captains post their debts, and I see all of it, and I remember all of it, and I tell all of it." },
       },
       again = {
-        { id = "h_again", text = "What else, chief, what else? I got news, I got rumours, I got bids." },
-        { id = "h_again2", text = "Go on, go on, I'm listenin', I'm always listenin', it's a problem." },
+        { id = "h_again", text = "Chief, I got news, I got rumours, I got bids, so what'll it be?" },
+        { id = "h_again2", text = "I'm listenin', I'm always listenin', it's a problem, so what is it?" },
       },
       choices = {
         { text = "What's the gossip tonight?", next = "gossip" },
@@ -1360,8 +1360,8 @@ P:NPC {
           text = "A fighter, champ, and you've got stories in ya, I can tell. Sell me one sometime, I'll put it up for auction, and we'll split the take." },
       },
       again = {
-        { id = "h_again", text = "What else, champ? I got stories and I got bids, and I'm better at the stories." },
-        { id = "h_again2", text = "Go on, champ, ask away, the morning's young and so am I, almost." },
+        { id = "h_again", text = "Stories or bids, champ? I got both, and I'm better at the stories." },
+        { id = "h_again2", text = "The morning's young, champ, and so am I, almost." },
       },
       choices = {
         { text = "Tell me about your grandfather.", next = "granddad" },

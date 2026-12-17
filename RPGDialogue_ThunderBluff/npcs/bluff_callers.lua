@@ -44,8 +44,8 @@ P:NPC {
           text = "The winds of Kalimdor rush to meet you now, and air is the hardest element to hold. Go to the very south of the Barrens and into Thousand Needles, and find Prate Cloudseer." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire isn't going anywhere, and neither am I." },
-        { id = "h_again2", text = "Speak, {class}. The flames are listening too." },
+        { id = "h_again", text = "The fire isn't going anywhere, and neither am I." },
+        { id = "h_again2", text = "The flames are listening too, {class}." },
       },
       choices = {
         { text = "What does each element teach?", next = "elements" },
@@ -84,7 +84,7 @@ P:NPC {
       },
     },
     fail_harder = {
-      lines = { { id = "fail_harder_d", text = "Because the shaman now knows what failure feels like, and the fear of it sits in the heart like a stone. The elements test the heart before they test the hands, and a frightened heart is the hardest thing in the world to calm." } },
+      lines = { { id = "fail_harder_d", text = "A stone in the chest, that is what failure leaves behind. The elements test the heart before they test the hands, and no heart is harder to calm than a frightened one." } },
       choices = {
         { text = "Then I'll calm my heart first.", next = "BACK", reply = "That is the whole of the lesson, said in a breath." },
         { text = "I have another question for you.", next = "BACK" },
@@ -190,7 +190,7 @@ P:NPC {
     },
     x7_deso2 = {
       lines = {
-        { id = "x7_deso2_l", text = "That's what the traders say, though the elders don't like the sound of it. Centaur killed half the tribes' grandparents, so there's no love lost, but setting them on each other sits ill with some." },
+        { id = "x7_deso2_l", text = "The traders say so, though the elders don't like the sound of it. Centaur killed half the tribes' grandparents, so there's no love lost, but setting them on each other sits ill with some." },
         { id = "x7_deso2_hi", when = { minLevel = 30 }, text = "Then you've seen the grey dust and the dead trees for yourself, and the clans circling each other. The traders say the Horde should set them at each other's throats, and the elders don't like the sound of it." },
       },
       choices = {
@@ -226,7 +226,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More news? I have plenty, and I talk as fast as I run!" },
-        { id = "h_again2", text = "Ask me anything, hero, I've heard it all this morning." },
+        { id = "h_again2", text = "I've heard it all this morning, hero, so try me." },
       },
       choices = {
         { text = "What's the news from Ashenvale?", next = "ashenvale" },
@@ -374,7 +374,7 @@ P:NPC {
       },
     },
     gd_br_shout = {
-      lines = { { id = "gd_br_shout_l", text = "Because she was worth it. You don't waste breath on a brave who'll quit, Private; you save it for the ones who might be great if they're pushed. The day I stop shouting at you is the day you should start to worry." } },
+      lines = { { id = "gd_br_shout_l", text = "Worth every bellow, Private. Nobody wastes breath on a brave who'll quit; you save it for the ones who might be great with a push. Worry the day I go quiet on you." } },
       choices = {
         { text = "Then shout away.", next = "BACK", reply = "Oh, I intend to, Private. I've thirty years of it saved up.", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -407,7 +407,7 @@ P:NPC {
       choices = {
         { text = "Why does the Circle want dirt?", next = "soil" },
         { text = "Who was the best brave you ever trained?", next = "gd_brave" },
-        { text = "Why do you call me Private?", next = "private" },
+        { text = "Private? I never enlisted.", next = "private" },
         { text = "Do you want help with the piles?", next = "piles" },
         { text = "Hamuul's druids sent me to help.", next = "druids", when = { class = "DRUID" } },
         { text = "How long have you been hauling dirt?", next = "howlong" },
@@ -439,14 +439,14 @@ P:NPC {
       },
     },
     howlong_ungoro = {
-      lines = { { id = "howlong_ungoro_d", text = "Because it grows things that won't grow anywhere else, Private, and the druids want to know why. They've got theories, and I've got dirt under my nails, and between us we're almost making progress." } },
+      lines = { { id = "howlong_ungoro_d", text = "Ever seen a flower bigger than a kodo, Private? Un'Goro grows things that won't grow anywhere else, and the druids want to know why. They've got theories, I've got dirt under my nails, and between us we're almost making progress." } },
       choices = {
         { text = "Almost is something.", next = "BACK", reply = "Almost is all I ever get. I'm used to it." },
         { text = "Let me ask you another question.", next = "BACK" },
       },
     },
     complain = {
-      lines = { { id = "complain_d", text = "Enjoy it? Private, it's the only thing that keeps me sane. If I didn't complain about the dirt, I'd have to think about it, and if I thought about it, I'd go and join the quilboar." } },
+      lines = { { id = "complain_d", text = "Enjoy it? Private, it's the only thing that keeps me sane. The day I stop complaining about the dirt, I start thinking about it, and the day after that I go and join the quilboar." } },
       choices = {
         { text = "You like your work, really.", next = "complain_like" },
         { text = "I'd complain too, in your place.", next = "BACK", reply = "Finally, someone with sense! I knew you'd be useful for something." },
@@ -472,7 +472,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind, Ghede.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     private = {
-      lines = { { id = "pr_default", text = "Because I drilled braves for Cairne's war bands against the centaur, and old habits are harder to kill than centaur. Everyone who carries soil for me is a private, and the soil is the sergeant." } },
+      lines = { { id = "pr_default", text = "Old habits, Private. I drilled braves for Cairne's war bands against the centaur, and habits are harder to kill than centaur ever were. Anyone who carries soil for me is a private. The soil is the sergeant." } },
       choices = {
         { text = "And what does that make you?", next = "private2" },
         { text = "I had something else on my mind.", next = "BACK" },

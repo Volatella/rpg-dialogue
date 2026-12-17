@@ -86,8 +86,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more? Take your time over it. Coin keeps, and so do I." },
-        { id = "h_again2", text = "Go on. I'm not in a hurry." },
-        { id = "h_again3", text = "Ask, if you like. I'll answer what I can." },
+        { id = "h_again2", text = "There's no hurry on my end." },
+        { id = "h_again3", text = "Whatever I can answer, I will." },
       },
       choices = {
         { text = "Open my vault, Soran.", next = "BUSINESS" },
@@ -113,7 +113,7 @@ P:NPC {
     },
     hyjal2 = {
       lines = {
-        { id = "hyjal2_default", text = "Because when I tell it, I'm standing there again. There was a troll on my left, a Darkspear, whose name I never learned. He threw axes until he had none left and then he threw rocks. When the horn blew I turned to pull him back with us, and he wasn't there to pull." },
+        { id = "hyjal2_default", text = "Do you know what happens when I tell it? I'm standing there again. There was a troll on my left, a Darkspear, whose name I never learned. He threw axes until he had none left, and then he threw rocks. When the horn blew I turned to pull him back with us, and he wasn't there to pull." },
       },
       choices = {
         { text = "You never learned who he was?", next = "hyjal3" },
@@ -254,9 +254,9 @@ P:NPC {
         { id = "h_low", when = { maxLevel = 15 }, text = "I'm Wabang! You're new, so here's all you need. Sell what you don't use, buy only what you'll wear out, and never bid when you're angry." },
       },
       again = {
-        { id = "h_again", text = "What else? There's a lull, I can talk." },
-        { id = "h_again2", text = "Go on! Ask before the next lot comes up." },
-        { id = "h_again3", text = "Ask away, friend, it costs nothing. That's the only thing here that does." },
+        { id = "h_again", text = "There's a lull, so I can talk. What is it?" },
+        { id = "h_again2", text = "Quick, before the next lot comes up!" },
+        { id = "h_again3", text = "Talk costs nothing, friend. That's the only thing here that doesn't." },
       },
       choices = {
         { text = "Let me see what's for sale.", next = "BUSINESS" },
@@ -421,8 +421,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything further?" },
-        { id = "h_again2", text = "Go on. I'm between entries." },
-        { id = "h_again3", text = "Ask. I'll tell you what's written down." },
+        { id = "h_again2", text = "Nothing to enter just now, so I've a moment." },
+        { id = "h_again3", text = "What's written down, I'll tell you." },
       },
       choices = {
         { text = "Show me the listings.", next = "BUSINESS" },
@@ -439,7 +439,7 @@ P:NPC {
     },
     ledger = {
       lines = {
-        { id = "ledger_default", text = "Because orcs remember a bargain the way they remember a battle, and each of them won. Without a written line, every sale ends as a quarrel in the yard. With one, I turn the book around and point. Nobody's drawn an axe over a ledger yet." },
+        { id = "ledger_default", text = "Orcs remember a bargain the way they remember a battle: each of them won. Without a written line, every sale ends as a quarrel in the yard. With one, I turn the book around and point. Nobody's drawn an axe over a ledger yet." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -484,7 +484,7 @@ P:NPC {
     },
     city = {
       lines = {
-        { id = "city_default", text = "More than the Warchief's scouts could tell you. When bandage linen doubles in price, there's fighting in the Barrens that nobody's announced. When pick-heads sell out, someone's found a vein. I knew the Crossroads was hard pressed a week before the criers did." },
+        { id = "city_default", text = "The prices tell me before the Warchief's scouts could. When bandage linen doubles, there's fighting in the Barrens that nobody's announced. When pick-heads sell out, someone's found a vein. I knew the Crossroads was hard pressed a week before the criers did." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -561,7 +561,7 @@ P:NPC {
       },
     },
     vh_need2 = {
-      lines = { { id = "vh_need2_l", text = "Because a raptor dat wakes alone in de night bites de first thing it sees. Zjolnir says it be a lesson de tribe learned long ago, and de young ones learn it again every season with deir fingers." } },
+      lines = { { id = "vh_need2_l", text = "Ask any of de young ones to show you deir fingers, mon. A raptor dat wakes alone in de night bites de first thing it sees. Zjolnir says de tribe learned dat long ago, an' de young ones learn it again every season." } },
       choices = {
         { text = "Wool it is, then.", next = "BACK" },
         { text = "Let me take this another way, Vehena.", next = "BACK" },
@@ -590,8 +590,8 @@ P:NPC {
         { id = "h_friend", when = { reputation = { faction = "Darkspear Trolls", min = "honored" } }, text = "Vehena greets you, friend of de tribe. De elders know your name now, mon, and it was cloth dat did it as much as any axe." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I can count and talk." },
-        { id = "h_again2", text = "Go on and ask, mon, de pile will wait." },
+        { id = "h_again", text = "Counting and talking go fine together, mon." },
+        { id = "h_again2", text = "De pile will wait, mon." },
         { id = "h_again3", text = "Somethin' more? Ask it, and den I will ask you for wool." },
       },
       choices = {
@@ -609,7 +609,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "why_default", text = "Because we be few, mon, and we lost everythin' twice. De sea witch took de first home and Zalazane took de second. A tribe dat small cannot weave fast enough for its own bandages, never mind sails and nets and a shirt for every child at Sen'jin." },
+        { id = "why_default", text = "We lost everythin' twice, mon. De sea witch took de first home and Zalazane took de second. A tribe dat small cannot weave fast enough for its own bandages, never mind sails and nets and a shirt for every child at Sen'jin." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -759,9 +759,9 @@ P:NPC {
         { id = "h_low", when = { maxLevel = 12 }, text = "I'm Sumi. If you're new to the forge, buy the cheap hammer. You'll ruin the first one whatever it cost, so let it be a cheap one." },
       },
       again = {
-        { id = "h_again", text = "What else? You're short of something, I can see it in your face, so out with it." },
-        { id = "h_again2", text = "Go on. I've a coal cart due, but not yet." },
-        { id = "h_again3", text = "Ask. I'll keep counting while you do." },
+        { id = "h_again", text = "You're short of something, I can see it in your face, so out with it." },
+        { id = "h_again2", text = "My coal cart's due, but not yet." },
+        { id = "h_again3", text = "Keep talking; I'll keep counting." },
       },
       choices = {
         { text = "Let me see your stock, Sumi.", next = "BUSINESS" },
@@ -933,8 +933,8 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "Sovik's the name, and lemme guess, you seen the big orc in the back and figured this was an orc shop? Nah, pal, Thund's ours and we got papers on him, and I'm kiddin' about the papers, mostly." },
       },
       again = {
-        { id = "h_again", text = "What else ya need, pal? The clock's runnin' and I bill by it." },
-        { id = "h_again2", text = "Go on, pal, ask. Talk's free till I figure out how to charge." },
+        { id = "h_again", text = "Clock's runnin', pal, and I bill by it." },
+        { id = "h_again2", text = "Talk's free, pal, till I figure out how to charge for it." },
         { id = "h_again3", text = "Yeah? I'm listenin', I'm also countin'." },
       },
       choices = {
@@ -1105,8 +1105,8 @@ P:NPC {
         { id = "h_low", when = { maxLevel = 12 }, text = "I'm Borya! New to the city? Then sit a moment and let me tell you who's who on the Drag. It'll save you a month of finding out." },
       },
       again = {
-        { id = "h_again", text = "What else? I've plenty more." },
-        { id = "h_again2", text = "Go on, ask! I was about to tell you anyway." },
+        { id = "h_again", text = "There's plenty more where that came from, believe me." },
+        { id = "h_again2", text = "Oh, I was about to tell you anyway!" },
         { id = "h_again3", text = "Yes? Oh, and remind me to tell you about the dye cart." },
       },
       choices = {
@@ -1133,7 +1133,7 @@ P:NPC {
     },
     feud2 = {
       lines = {
-        { id = "feud2_default", text = "Because they love it. I worked that out years ago. They shout across the Drag all day, and customers stop to watch, and both of them sell twice what they would in peace. And at night, friend, I've seen the two of them sharing a jug behind the Kodohide shop." },
+        { id = "feud2_default", text = "Tell them and spoil it? They love it, friend. They shout across the Drag all day, customers stop to watch, and both of them sell twice what they would in peace. And at night I've seen the two of them sharing a jug behind the Kodohide shop." },
       },
       choices = {
         { text = "So the whole feud is for show?", next = "feud3" },
@@ -1147,7 +1147,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell him. Friends should know they're missed.", next = "BACK", reply = "You think so? I do too, for the most part. Next jug they share, perhaps I'll bring the cups and say it.", fx = { align = { light = 1 } } },
-        { text = "Say nothing. It's their game, and they play it well.", next = "BACK", reply = "That's what Magar told me. \"Sell thread, Borya.\" It's good advice, and I've never once managed to take it.", fx = { align = { light = -1 } } },
+        { text = "Say nothing. It's their game, and they play it well.", next = "BACK", reply = "Magar told me the same. \"Sell thread, Borya.\" It's good advice, and I've never once managed to take it.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1280,9 +1280,9 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "I be Xen'to, cousin, and you know real food! Come, I have a little dried pepper from home hidden under de counter, and I show it only to Darkspear." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I can talk and grind." },
-        { id = "h_again2", text = "Ask, ask! De pot be not goin' anywhere." },
-        { id = "h_again3", text = "Go on. And taste dis while you think." },
+        { id = "h_again", text = "Grindin' and talkin', I can do both, mon." },
+        { id = "h_again2", text = "Dis pot be not goin' anywhere!" },
+        { id = "h_again3", text = "Taste dis while you think." },
       },
       choices = {
         { text = "Show me your spices, Xen'to.", next = "BUSINESS" },
@@ -1459,8 +1459,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something further? Ask it plainly, and I will give you the answer once." },
-        { id = "h_again2", text = "Go on, though I would ask you to be brief." },
-        { id = "h_again3", text = "Ask, and I will give you a straight answer." },
+        { id = "h_again2", text = "Be brief, if you would." },
+        { id = "h_again3", text = "You'll get a straight answer from me." },
       },
       choices = {
         { text = "Show me your mail, Sana.", next = "BUSINESS" },
@@ -1640,8 +1640,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Say it quietly, and look at the blades while you do, so nobody wonders what we're discussing." },
-        { id = "h_again2", text = "Go on, and keep your voice at that level." },
-        { id = "h_again3", text = "Ask, and I'll answer what's mine to answer." },
+        { id = "h_again2", text = "At that level your voice is fine; I'm listening." },
+        { id = "h_again3", text = "Only what's mine to answer, mind, but I'll answer it." },
       },
       choices = {
         { text = "Show me your blades, Kareth.", next = "BUSINESS" },
@@ -1658,7 +1658,7 @@ P:NPC {
     },
     name = {
       lines = {
-        { id = "name_default", text = "Because the fast blade is the one everyone sees. A slow one goes in while the other fellow is still deciding whether you mean it. It's an old Shattered Hand saying, and I took it for the sign since it tells my sort of customer that I understand them." },
+        { id = "name_default", text = "An old Shattered Hand saying: the fast blade is the one everyone sees, and a slow one goes in while the other fellow is still deciding whether you mean it. I took it for the sign, since it tells my sort of customer that I understand them." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1809,8 +1809,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Something more?" },
-        { id = "h_again2", text = "Go on, I'm listening closely." },
-        { id = "h_again3", text = "Ask, and you needn't raise your voice to do it." },
+        { id = "h_again2", text = "I'm listening closely. Take your time." },
+        { id = "h_again3", text = "No need to raise your voice in here." },
       },
       choices = {
         { text = "Show me your wands, Katis.", next = "BUSINESS" },
@@ -1980,9 +1980,9 @@ P:NPC {
         { id = "h_traveler", when = { minLevel = 30 }, text = "I'm Olvia. You've come in off the wind rider, by the look of you, and you want to eat now and not hear about it, which suits me very well." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a carcass waiting." },
-        { id = "h_again2", text = "Go on and ask, but I'll keep cutting." },
-        { id = "h_again3", text = "Ask it quick, and I'll answer the same way." },
+        { id = "h_again", text = "I've a carcass waiting, so ask quickly." },
+        { id = "h_again2", text = "Cutting doesn't stop for talk, but I'm listening." },
+        { id = "h_again3", text = "Short questions get short answers from me." },
       },
       choices = {
         { text = "Show me what you have, Olvia.", next = "BUSINESS" },
@@ -2146,9 +2146,9 @@ P:NPC {
         { id = "h_young", when = { maxLevel = 15 }, text = "I'm Gotri. You're only setting out, so here's the first thing every old traveler has told me. You'll always want one more pouch than you have." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? And where did you say you were bound?" },
-        { id = "h_again2", text = "Go on and ask, I'd sooner talk than count stock." },
-        { id = "h_again3", text = "Ask away, and tell me something of the road while you're about it." },
+        { id = "h_again", text = "And where did you say you were bound, friend?" },
+        { id = "h_again2", text = "I'd sooner talk than count stock." },
+        { id = "h_again3", text = "Tell me something of the road while you're about it." },
       },
       choices = {
         { text = "Show me your bags, Gotri.", next = "BUSINESS" },
@@ -2195,7 +2195,7 @@ P:NPC {
         { id = "never3_default", text = "I think I am. A hunter told me Thunder Bluff is the most beautiful place in the world, and I've built it in my head a hundred times. If I went and it was only some tents on a hill, I'd have lost it. So I sell bags to those who are braver than I am." },
       },
       choices = {
-        { text = "Go. A real hill is worth more than a perfect dream.", next = "BACK", reply = "That's what they all tell me, with their boots still dusty. One spring I'll shut the door and do it. I've said so for six springs.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Go. A real hill is worth more than a perfect dream.", next = "BACK", reply = "They all tell me that, with their boots still dusty. One spring I'll shut the door and do it. I've said so for six springs.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stay. There's worth in being the one who keeps the door.", next = "BACK", reply = "Somebody must sell the packs, it's true. I'll tell myself that tonight, and I expect I'll very nearly believe it.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2274,7 +2274,7 @@ P:NPC {
     w2source2 = {
       lines = {
         { id = "w2sr2_shaman", when = { class = "SHAMAN" }, text = "They work, as you'll know better than I, since you've died on one. As for the goblin, he's the only seller in Kalimdor whose powder weighs what it says, and I weigh every bag twice to keep him honest." },
-        { id = "w2sr2_default", text = "Because he's the only seller in Kalimdor whose powder weighs what it says on the bag. I weigh every bag twice anyway, and he knows I do, and that keeps us both honest." },
+        { id = "w2sr2_default", text = "Only this much: his powder weighs what it says on the bag, and he's the only seller in Kalimdor I can say that of. I weigh every bag twice anyway, and he knows I do, and that keeps us both honest." },
       },
       choices = { { text = "Sound business.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -2287,7 +2287,7 @@ P:NPC {
       },
     },
     ho_scales2 = {
-      lines = { { id = "ho_scales2_l", text = "Because a mage who buys too little arcane powder learns it at the worst moment, and comes back to tell me so. I'd rather weigh it twice than hear that story again, and I've heard it more than I'd like." } },
+      lines = { { id = "ho_scales2_l", text = "Ask a mage who came up short in the middle of a fight. They learn it at the worst moment, and then they come back to tell me so. I'd rather weigh it twice than hear that story again, and I've heard it more than I'd like." } },
       choices = {
         { text = "Then weigh it twice.", next = "BACK" },
         { text = "I had something else on my mind, Horthus.", next = "BACK" },
@@ -2316,9 +2316,9 @@ P:NPC {
         { id = "h_plain", when = { class = { "WARRIOR", "HUNTER" } }, text = "I'm Horthus. You've no use for most of what's on my shelves, and I respect that. Though I do keep flash powder for rogues, and I've sold it to a warrior or two with a sense of humor." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up, I'm weighing." },
-        { id = "h_again2", text = "Go on and ask, the scales can wait a moment." },
-        { id = "h_again3", text = "Ask it, and I'll give you a plain answer." },
+        { id = "h_again", text = "One moment, I'm weighing. Right, what is it?" },
+        { id = "h_again2", text = "Scales can wait a moment." },
+        { id = "h_again3", text = "Plain questions get plain answers here." },
       },
       choices = {
         { text = "Show me your reagents, Horthus.", next = "BUSINESS" },
@@ -2488,9 +2488,9 @@ P:NPC {
         { id = "h_none", when = { maxLevel = 12 }, text = "I'm Shimra. You've no trade yet, by your hands. Pick one soon, young one. A fighter who can also make something is never hungry for long." },
       },
       again = {
-        { id = "h_again", text = "What else? Look along the shelf and tell me which jar you'll be cursing next week." },
-        { id = "h_again2", text = "Go on and ask, though I'll go on counting." },
-        { id = "h_again3", text = "Ask it. I can do two things at once, unlike Trak'gen." },
+        { id = "h_again", text = "Look along the shelf and tell me which jar you'll be cursing next week." },
+        { id = "h_again2", text = "Numbers don't stop for talk, but I'm listening." },
+        { id = "h_again3", text = "Unlike Trak'gen, I can do two things at once." },
       },
       choices = {
         { text = "Show me your supplies, Shimra.", next = "BUSINESS" },
@@ -2644,7 +2644,7 @@ P:NPC {
       },
     },
     tg_vets2 = {
-      lines = { { id = "tg_vets2_l", text = "Because they've all been caught in a dark cave with one torch going out. An old grunt told me Wailing Caverns taught him that, and he's never gone underground with fewer than three since." } },
+      lines = { { id = "tg_vets2_l", text = "Wailing Caverns, mostly. An old grunt told me he was caught down there with one torch going out, and he's never gone underground with fewer than three since. Every veteran who buys from me has a story like his." } },
       choices = {
         { text = "I'll buy an extra torch, then.", next = "BACK" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2658,8 +2658,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else, friend? Sit a moment longer, and we'll find it between us." },
-        { id = "h_again2", text = "Go on and ask, friend, because I'm never too busy." },
-        { id = "h_again3", text = "Ask away, and take a seat while you do." },
+        { id = "h_again2", text = "Never too busy for you, friend." },
+        { id = "h_again3", text = "Take a seat while you think." },
       },
       choices = {
         { text = "Show me your goods, Trak'gen.", next = "BUSINESS" },
@@ -2823,9 +2823,9 @@ P:NPC {
         { id = "h_young", when = { maxLevel = 15 }, text = "I am Garyl. You're young, and likely you've no guild yet. Don't hurry it. Choose the ones you'd bleed for, and then come and see me about the colors." },
       },
       again = {
-        { id = "h_again", text = "Ask what you like, but slowly. I'm matching reds, and a hasty question makes for a hasty shade." },
-        { id = "h_again2", text = "Go on, I'm only sorting thread by shade." },
-        { id = "h_again3", text = "Ask, and I'll give it proper thought." },
+        { id = "h_again", text = "Slowly, please. I'm matching reds, and a hasty question makes for a hasty shade." },
+        { id = "h_again2", text = "I'm only sorting thread by shade, so ask what you like." },
+        { id = "h_again3", text = "Give me a moment, and I'll give it proper thought." },
       },
       choices = {
         { text = "Show me your tabards, Garyl.", next = "BUSINESS" },
@@ -2842,7 +2842,7 @@ P:NPC {
     },
     matter = {
       lines = {
-        { id = "matter_default", text = "Because we lost our banners once. When the old Horde broke, the humans took every clan standard they could find and hung them in their halls as trophies. An orc in the camps had no sign to stand under. I think it was that, as much as the hunger, that left us sitting in the mud." },
+        { id = "matter_default", text = "Have you ever stood under no banner at all? When the old Horde broke, the humans took every clan standard they could find and hung them in their halls as trophies. An orc in the camps had no sign to stand under. I think it was that, as much as the hunger, that left us sitting in the mud." },
       },
       choices = {
         { text = "Did you see the banners taken?", next = "matter2" },

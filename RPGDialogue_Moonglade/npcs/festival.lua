@@ -87,7 +87,7 @@ P:NPC {
           text = "One of the Circle, home for the festival! The druids here pretend they don't like the noise, but I've caught Loganaar, their trainer, watching the rockets with his mouth open." },
       },
       again = {
-        { id = "h_again1", text = "What else can I tell you? I've got all night, and so has the moon." },
+        { id = "h_again1", text = "I've got all night, and so has the moon." },
         { id = "h_again2", text = "Anything else? Ask quickly, before Valadar comes to fetch me for more cakes." },
       },
       choices = {
@@ -146,7 +146,7 @@ P:NPC {
     },
     candles_omen = {
       lines = {
-        { id = "co_default", text = "Because he wakes anyway, every new year, and it's kinder to meet him with a crowd and a blessing than to let him rage alone in the silt. Valadar can tell you the whole sad story, but I warn you, he'll want to tell you all of it." },
+        { id = "co_default", text = "He wakes anyway, every new year. Better to meet him with a crowd and a blessing than leave him raging alone in the silt. Valadar can tell you the whole sad story, but I warn you, he'll want to tell you all of it." },
         { id = "co_low", when = { maxLevel = 50 }, text = "Not you, not yet, I hope! Omen was a hero of the War of the Ancients and he's terribly strong, so leave him to the grizzled ones and buy a few rockets for the shore instead." },
       },
       choices = {

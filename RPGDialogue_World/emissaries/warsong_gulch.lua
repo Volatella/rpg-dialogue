@@ -52,9 +52,9 @@ P:NPC {
           text = "You've fought beside the Sentinels long enough that I needn't recruit you, only thank you. Sit with me a moment, if you've the time, and tell me how the Hold fares." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I've stood here long enough to answer most things about the Gulch." },
-        { id = "h_again2", text = "Ask what you like, friend. The Hold will still need soldiers when you've finished." },
-        { id = "h_again3", text = "Go on. I'd rather speak of Ashenvale than stand here silent." },
+        { id = "h_again", text = "I've stood here long enough to answer most things about the Gulch." },
+        { id = "h_again2", text = "The Hold will still need soldiers when you've finished, friend, so take your time." },
+        { id = "h_again3", text = "Better to talk of Ashenvale than stand here silent." },
       },
       choices = {
         { text = "What is Warsong Gulch?", next = "gulch" },
@@ -147,13 +147,13 @@ P:NPC {
         { id = "fl_war", when = { class = "WARRIOR" }, text = "Each side keeps its banner deep in its own fortress, and the task is to steal the other's and carry it home. A warrior who can stand in the tunnel and hold it while the runner gets clear is worth any three archers on the wall." },
       },
       choices = {
-        { text = "Why a banner? Why not simply burn the mill?", next = "flags_why" },
+        { text = "A banner? Burning the mill seems simpler.", next = "flags_why" },
         { text = "A flag-runner must need more than fast legs.", next = "flags_run" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flags_why = {
-      lines = { { id = "fw_default", text = "Because neither side has the strength to hold the whole valley, and both know it. The Warsong standard is the clan's pride, and every time we take it the axes go quiet for a while, so the banner is worth more to us than any fire." } },
+      lines = { { id = "fw_default", text = "Fire is the orcs' way, not ours. Neither side has the strength to hold the whole valley, and both know it, but the Warsong standard is the clan's pride. Each time we take it the axes fall quiet for a while, so the banner is worth more to us than any blaze." } },
       choices = {
         { text = "Then everything rests on whoever carries the banner.", next = "flags_run", fx = { trait = { skeptical = 1 } } },
         { text = "Clever. Shaming them works better than burning them.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -202,7 +202,7 @@ P:NPC {
       },
     },
     city_answer = {
-      lines = { { id = "ca_default", text = "More than I feared and fewer than we need, which I'm told is what every recruiter says. The ones who come back from the Gulch often return to stand beside me and tell the next ones what it's like, and those are the voices that fill the Hold." } },
+      lines = { { id = "ca_default", text = "Fewer than we need, and more than I feared, which I'm told is what every recruiter says. The ones who come back from the Gulch often return to stand beside me and tell the next ones what it's like, and those are the voices that fill the Hold." } },
       choices = {
         { text = "Then I'll go, and come back to tell it.", next = "BACK", fx = { affinity = 2, trait = { generous = 1 } } },
         { text = "I'll think about it.", next = "BACK" },
@@ -215,7 +215,7 @@ P:NPC {
       lines = { { id = "xd_default", text = "They did, in the war when the orcs first came to Kalimdor, and the forest still remembers where he fell. Some in the Circle say he'll return in time, as the Wild Gods do, and some say the orcs must pay for him first. What does your heart tell you, druid?" } },
       choices = {
         { text = "The forest heals. Vengeance won't bring the Lord of the Grove back.", next = "BACK", reply = "Your heart speaks with the Circle's patience, druid, and I envy you it. The forest does heal, given long enough, though I hope I live to see where Cenarius fell grow green again.", fx = { opinion = { warsong = "forgive" }, align = { light = 1 } } },
-        { text = "Blood was spilled first. The Warsong must answer for it.", next = "BACK", reply = "Then you speak for many of my sisters, druid, and the Warsong would be wise to fear it. We have long memories at Silverwing Hold, and longer bows.", fx = { opinion = { warsong = "hate" }, align = { light = -1 } } },
+        { text = "Blood was spilled first. The Warsong must answer for it.", next = "BACK", reply = "Many of my sisters would say the same, druid, and the Warsong would be wise to fear it. We have long memories at Silverwing Hold, and longer bows.", fx = { opinion = { warsong = "hate" }, align = { light = -1 } } },
         { text = "I don't know yet. I need time with the trees.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
       },
     },
     k_dwarf = {
-      lines = { { id = "kdw_default", text = "Because the orcs who cut our trees are the same ones who burned Khaz Modan in the Second War, and the clan that leads them is the one that never gave up the old ways. Stop them in the Gulch, and they come no closer to your mountains." } },
+      lines = { { id = "kdw_default", text = "Stone and trees have the same enemy, friend. The orcs who cut our forest are the ones who burned Khaz Modan in the Second War, and the clan that leads them never gave up the old ways. Stop them in the Gulch, and they come no closer to your mountains." } },
       choices = {
         { text = "Aye, that's reason enough. I'll go.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'll fight for the Alliance, if not for the trees.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -241,7 +241,7 @@ P:NPC {
       },
     },
     k_human = {
-      lines = { { id = "khm_default", text = "Because your kingdom's lumber comes from Elwynn and Westfall, and you know what it is to see a forest felled for an army. The Horde that cuts Ashenvale is the same Horde that burned Stormwind once, and they'll not stop at our borders if we let them grow strong." } },
+      lines = { { id = "khm_default", text = "Where does Stormwind's lumber come from? Elwynn and Westfall, so you of all people know what it is to see a forest felled for an army. The Horde that cuts Ashenvale is the same Horde that burned Stormwind once, and they'll not stop at our borders if we let them grow strong." } },
       choices = {
         { text = "Then I'll fight for both our homes.", next = "BACK", fx = { affinity = 1 } },
         { text = "Stormwind's troubles come first for me.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -251,7 +251,7 @@ P:NPC {
       big = true,
       lines = { { id = "xp_default", text = "Elune is our light, and I won't ask you to bow to her, but I've seen paladins at the Hold shield a fallen runner and carry the flag home after. Some of them refuse to strike an orc who has laid down his axe, and some of them don't, and I've learned not to judge either." } },
       choices = {
-        { text = "Spare those who yield. The Light asks mercy of us.", next = "BACK", reply = "Then you will be welcome at the Hold, paladin, for mercy is hard to carry into the gulch. Elune smiles on the merciful, I think, even when they are not her own.", fx = { opinion = { orcs = "mercy" }, align = { light = 1 } } },
+        { text = "Spare those who yield. The Light asks mercy of us.", next = "BACK", reply = "You will be welcome at the Hold, paladin, for mercy is hard to carry into the gulch. Elune smiles on the merciful, I think, even when they are not her own.", fx = { opinion = { orcs = "mercy" }, align = { light = 1 } } },
         { text = "An orc who yields today cuts trees tomorrow.", next = "BACK", reply = "A hard truth, paladin, and one I have learned on the riverbank myself. Strike if you must, but do not take any joy in it, for that is how the orcs lost themselves.", fx = { opinion = { orcs = "hate" }, align = { light = -1 } } },
         { text = "I have another question for you, Sentinel.", next = "BACK" },
       },
@@ -325,9 +325,9 @@ P:NPC {
           text = "You've done more for the mill than I can say in a city square. Stand with me a while, and tell me how the old place fares." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, because I've more recruits to find before dusk." },
-        { id = "h_again2", text = "Go on. I can talk about the Gulch until the sun goes down." },
-        { id = "h_again3", text = "Speak, {g:brother|sister}. The axes can wait for you a little longer." },
+        { id = "h_again", text = "Quickly, because I've more recruits to find before dusk." },
+        { id = "h_again2", text = "Until the sun goes down, I can talk about the Gulch." },
+        { id = "h_again3", text = "The axes can wait for you a little longer, {g:brother|sister}." },
       },
       choices = {
         { text = "What is Warsong Gulch?", next = "gulch" },
@@ -410,13 +410,13 @@ P:NPC {
         { id = "fl_war", when = { class = "WARRIOR" }, text = "Each side guards its banner in its own fort, and you win by stealing theirs and bringing it home. A warrior who can stand in the tunnel and keep the Sentinels off a runner is worth ten wolves." },
       },
       choices = {
-        { text = "Why a banner? Why not just burn their hold?", next = "flags_why" },
+        { text = "Wouldn't burning their hold hurt them more than a banner?", next = "flags_why" },
         { text = "Carrying the flag must take some nerve.", next = "flags_run" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     flags_why = {
-      lines = { { id = "fw_default", text = "Because neither side can hold the whole valley, and a stolen banner shames them more than a burnt wall. Every time we carry off the Silverwing standard, their archers stay in their towers for a while, and our axes go back to work." } },
+      lines = { { id = "fw_default", text = "A burnt wall is rebuilt in a week, but a stolen banner shames them for a season. Neither side can hold the whole valley, so every time we carry off the Silverwing standard, their archers stay in their towers for a while and our axes go back to work." } },
       choices = {
         { text = "So it all comes down to the runner.", next = "flags_run", fx = { trait = { skeptical = 1 } } },
         { text = "Shaming them works better than burning them, then.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -426,7 +426,7 @@ P:NPC {
       big = true,
       lines = { { id = "fr_default", text = "Legs, guts and friends who'll die for you on the way home. I've seen runners leave a wounded friend in the tunnel to get the banner back, and I've seen others turn around for them, and I still can't say which one Hellscream would have honored." } },
       choices = {
-        { text = "You never leave a comrade. The banner can wait.", next = "BACK", reply = "Then you have Grom's heart, I think, because he did not leave his people behind, even at the very end, and I would run beside you anywhere.", fx = { align = { honor = 1 } } },
+        { text = "You never leave a comrade. The banner can wait.", next = "BACK", reply = "Grom's heart beats in that, I think, because he did not leave his people behind, even at the very end. I would run beside you anywhere.", fx = { align = { honor = 1 } } },
         { text = "The banner wins the fight, so the runner keeps running.", next = "BACK", reply = "Many would agree, and the gulch has been won that way before, but do not be surprised if the grunt you left in the tunnel never runs beside you again.", fx = { align = { honor = -1 } } },
         { text = "I'd like to try carrying it myself.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
@@ -473,7 +473,7 @@ P:NPC {
       big = true,
       lines = { { id = "gf_default", text = "He killed the demon who first put the curse on us, and the blood-lust broke with him. Some in the clan say we should carry on his fury in Ashenvale, and others say his death was to free us from that fury forever. Where do you stand, {g:brother|sister}?" } },
       choices = {
-        { text = "Honor his sacrifice. The fury should end with him.", next = "BACK", reply = "Then you understand Grom better than many who carried his banner. He gave his life to set us free, and I will not throw that gift back into the fire.", fx = { opinion = { warsong = "restrain" }, align = { light = 1 } } },
+        { text = "Honor his sacrifice. The fury should end with him.", next = "BACK", reply = "You understand Grom better than many who carried his banner. He gave his life to set us free, and I will not throw that gift back into the fire.", fx = { opinion = { warsong = "restrain" }, align = { light = 1 } } },
         { text = "His fury won the war. Carry it into the Gulch.", next = "BACK", reply = "His fury won us Ashenvale, it is true, and the Gulch could use some of it. But be careful, {g:brother|sister}, for that same fury nearly made slaves of us all.", fx = { opinion = { warsong = "support" }, align = { light = -1 } } },
         { text = "I'd rather hear what you think.", next = "BACK", fx = { trait = { curious = 1 } } },
       },
@@ -481,7 +481,7 @@ P:NPC {
 
     -- Race and class
     k_tauren = {
-      lines = { { id = "kt_default", text = "Because we don't clear it, not the way the night elves claim. We cut where we must, and a tauren druid once walked our lines and told us which groves to leave, and we left them. The Earth Mother gives, friend, and we try to take only what keeps us alive." } },
+      lines = { { id = "kt_default", text = "Clear it? That is the night elves' word, friend, not the truth. We cut where we must, and a tauren druid once walked our lines and told us which groves to leave, and we left them. The Earth Mother gives, and we try to take only what keeps us alive." } },
       choices = {
         { text = "Then I'll watch the axes as well as the elves.", next = "BACK", fx = { affinity = 1, trait = { stern = 1 } } },
         { text = "I'll fight for the Horde. The land I'll speak for later.", next = "BACK", fx = { trait = { cautious = 1 } } },

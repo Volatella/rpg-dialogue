@@ -48,8 +48,8 @@ P:NPC {
           text = "Mind your horns on the doorway, friend, because these cells were built for Baron Silverlaine's prisoners and not for tauren. I'm Adamant, and I'm glad of you." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, because I'd rather be moving than talking." },
-        { id = "h_again2", text = "Go on. I've had weeks of talking to a wall, so you're an improvement." },
+        { id = "h_again", text = "Quickly, because I'd rather be moving than talking." },
+        { id = "h_again2", text = "I've had weeks of talking to a wall, so you're an improvement." },
       },
       choices = {
         { text = "Hadrec sent me to find you.", next = "hadrec", when = { questActive = TODO_QUEST("Deathstalkers in Shadowfang") } },
@@ -150,7 +150,7 @@ P:NPC {
       lines = {
         { id = "ke_default", text = "The courtyard, first, and then the stables and the great hall, and somewhere above all of it, Arugal himself. I heard enough through these walls to draw you a rough map, if you've the patience for it." },
       },
-      again = { { id = "ke_again", text = "What else about the keep? I heard most of it through stone, mind." } },
+      again = { { id = "ke_again", text = "More about the keep? I heard most of it through stone, mind." } },
       choices = {
         { text = "What did you hear of Arugal?", next = "keep_arugal" },
         { text = "Who else holds this place?", next = "keep_servants" },
@@ -313,7 +313,7 @@ P:NPC {
       },
       choices = {
         { text = "Fear doesn't excuse leaving a forest to wolves.", next = "BACK", reply = "It doesn't, and I'll not pretend it does. But you'll find no worse critic of the Kirin Tor than me tonight.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
-        { text = "A broken city looks after itself first. That's sense.", next = "BACK", reply = "That's what the council said, almost word for word. I've never been sure they were right.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A broken city looks after itself first. That's sense.", next = "BACK", reply = "The council said so, almost word for word. I've never been sure they were right.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

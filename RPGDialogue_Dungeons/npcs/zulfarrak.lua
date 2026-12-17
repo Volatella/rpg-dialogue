@@ -113,7 +113,7 @@ P:NPC {
       },
     },
     caught_weegli = {
-      lines = { { id = "cw_default", text = "Because he's in a separate cage, pal, and he won't light a fuse unless he's sure he won't be standing next to it. Get him out and he'll make you a door, I promise you that." } },
+      lines = { { id = "cw_default", text = "Get him out and he'll make you a door, I promise you that. He's in a separate cage, pal, and he won't light a fuse unless he's sure he won't be standing next to it." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     trust = {

@@ -96,10 +96,10 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I'd like, and almost always because they bought cheap flux somewhere else, which I tell them every time. The Mystic Ward's priests have patched up half of Tinker Town, and I've stopped counting the eyebrows." } },
+      lines = { { id = "xapriest_default", text = "Far too many, and almost always because they bought cheap flux somewhere else, which I tell them every time. The Mystic Ward's priests have patched up half of Tinker Town, and I've stopped counting the eyebrows." } },
       choices = {
         { text = "Then I'll help where I can. Carelessness shouldn't cost a life.", next = "BACK", reply = "Oh, that's very good of you, and if you could tell them to stop buying cheap flux while you're at it, I'd be eternally grateful.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Buy cheap flux, get cheap welds. Let them find out.", next = "BACK", reply = "That's what I tell them, nearly word for word, but somehow they keep coming back with bandaged fingers expecting me to sympathise.", fx = { align = { light = -1 } } },
+        { text = "Buy cheap flux, get cheap welds. Let them find out.", next = "BACK", reply = "I tell them so, nearly word for word, but somehow they keep coming back with bandaged fingers expecting me to sympathise.", fx = { align = { light = -1 } } },
         { text = "Let me see your parts.", next = "BACK" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "In Tinker Town? No, but in the Commons there's a trader who sells flux he hasn't tested, and he knows it, and I've told the guards, and they've done nothing. A paladin who'd have a word with him would do more good than I can." } },
       choices = {
         { text = "I'll have a word. Cheating buyers is theft with a smile.", next = "BACK", reply = "Would you? Oh, that would be marvellous, and if he argues, ask him to light a match near his own flux, because I already know how that ends.", fx = { align = { order = 1 } } },
-        { text = "Let the market punish him. Buyers should test their own parts.", next = "BACK", reply = "That's what the guards said, more or less, and in the meantime the market punishes my customers' eyebrows, which seems a very slow kind of justice.", fx = { align = { order = -1 } } },
+        { text = "Let the market punish him. Buyers should test their own parts.", next = "BACK", reply = "The guards said the same, more or less, and in the meantime the market punishes my customers' eyebrows, which seems a very slow kind of justice.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Gearcutter.", next = "BACK" },
       },
     },
@@ -300,7 +300,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every day, so I test them on myself first, and I've lost roughly forty percent of my hair to it. A good engineer worries about the people at the other end of the invention, and a great one does something about it." } },
       choices = {
         { text = "Then you're a good engineer. You think about who's standing nearby.", next = "BACK", reply = "Thank you, that's very kind, and I'll tell my last test subject you said so, though he's still not speaking to me about the eyebrows.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Inventors who worry too much never invent anything great.", next = "BACK", reply = "That's what my old mentor said, and he invented a great many marvellous things, and he also blew up three workshops and one very large goat.", fx = { align = { light = -1 } } },
+        { text = "Inventors who worry too much never invent anything great.", next = "BACK", reply = "My old mentor said so, and he invented a great many marvellous things, and he also blew up three workshops and one very large goat.", fx = { align = { light = -1 } } },
         { text = "Tell me about the wheel instead.", next = "BACK" },
       },
     },
@@ -316,7 +316,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Because a wheel squeaks, rattles and leaves tracks, and my replacement will do none of those things once I've stopped it exploding! Imagine a carriage that makes no sound at all, gliding along the road without a single rut to give it away." },
+        { id = "xrogue_default", text = "Imagine a carriage that makes no sound at all, gliding along the road without a single rut to give it away! A wheel squeaks, rattles and leaves tracks, and my replacement will do none of those things once I've stopped it exploding." },
       },
       choices = {
         { text = "Some things should stay as they are, Springspindle.", next = "BACK", reply = "Some things, perhaps, but the wheel isn't one of them, and I'll prove it, as soon as I've stopped my replacement from exploding.", fx = { align = { order = 1 } } },
@@ -342,7 +342,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Excellent, I love questions." },
-        { id = "h_again2", text = "What else can I explain to you, at length?" },
+        { id = "h_again2", text = "Is there more I can explain to you, at length?" },
       },
       choices = {
         { text = "Teach me engineering.", next = "BUSINESS" },
@@ -408,7 +408,7 @@ P:NPC {
 
     k_tinker = {
       lines = {
-        { id = "kt_default", text = "Then you'll know what we lost, all those workshops and half-finished machines. I keep telling myself we'll have the city back soon, and then I'll finish everything I left on the bench, the legs included." },
+        { id = "kt_default", text = "You'll know what we lost, then, all those workshops and half-finished machines. I keep telling myself we'll have the city back soon, and then I'll finish everything I left on the bench, the legs included." },
       },
       choices = {
         { text = "I'd like to help build the new machines.", next = "BACK", fx = { affinity = 2, learn = { "gnomeregan" } } },
@@ -494,7 +494,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because I'd rather my students saved lives than ended them, and because the guards would ask questions. The Forlorn Cavern has others who teach your sort of brewing, and I'd prefer not to know the details." } },
+      lines = { { id = "xrogue_default", text = "The guards would ask questions, for one, and I'd rather my students saved lives than ended them. The Forlorn Cavern has others who teach your sort of brewing, and I'd prefer not to know the details." } },
       choices = {
         { text = "Healing's the better art, Tally. I respect your choice.", next = "BACK", reply = "Thank you, really, and I'll tell my students a rogue said so, which might make them pay a bit more attention in class.", fx = { align = { honor = 1 } } },
         { text = "A poison and a potion are the same art, Tally.", next = "BACK", reply = "They might be, technically, but I'd rather my reagents ended up in someone's healing than someone's soup, so I'll keep my shelves as they are.", fx = { align = { honor = -1 } } },
@@ -531,8 +531,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because half my potions need sulfur, which is why the mixed drinks sit on a very separate shelf! Your servant can wait by the door if it likes, but if it touches the green bottles, I won't be held responsible." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because half my potions need sulfur, and your servant smells like it's made of the stuff, which is why the mixed drinks sit on a very separate shelf! It's already sniffing at the green bottles, so please call it back to the door, because if it touches them, I won't be held responsible." },
+        { id = "xlock_default", text = "See that very separate shelf? Half my potions need sulfur, so the mixed drinks live over there! Your servant can wait by the door if it likes, but if it touches the green bottles, I won't be held responsible." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Half my potions need sulfur, and your servant smells like it's made of the stuff, so the mixed drinks sit on a very separate shelf! It's already sniffing at the green bottles. Please call it back to the door; if it touches them, I won't be held responsible." },
       },
       choices = {
         { text = "I'll keep it by the door.", next = "BACK", reply = "Thank you, and I'll keep the cider well away from it, because the last little horror that wandered in here drank half a shelf and started singing.", fx = { align = { order = 1 } } },
@@ -560,8 +560,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The herbs you pick must be happier than mine. Mine always look a little offended by the time they reach the bench." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I've a kettle on, and it boils over at exactly nine minutes, so we've about six." },
-        { id = "h_again2", text = "Ask away, while the potion bubbles." },
+        { id = "h_again", text = "I've a kettle on, and it boils over at exactly nine minutes, so we've about six. What would you like to know?" },
+        { id = "h_again2", text = "The potion's bubbling, so we've a moment yet." },
       },
       choices = {
         { text = "Teach me alchemy.", next = "BUSINESS" },
@@ -610,7 +610,7 @@ P:NPC {
 
     drinks = {
       lines = {
-        { id = "dr_default", text = "Because the dwarves wanted a drink and the adventurers wanted a potion, and I thought, why not both, with a shared still and half the overhead? The mixed drinks pay the rent, and the potions pay for the next experiment, so everybody wins." },
+        { id = "dr_default", text = "Why not both, I thought, with a shared still and half the overhead? The dwarves wanted a drink and the adventurers wanted a potion. The mixed drinks pay the rent, and the potions pay for the next experiment, so everybody wins." },
       },
       choices = {
         { text = "Someone must have mixed them up by now.", next = "drinks_mixed" },

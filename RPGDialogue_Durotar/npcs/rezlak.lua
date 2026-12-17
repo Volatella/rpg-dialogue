@@ -50,8 +50,8 @@ P:NPC {
         { id = "h_goblinfriend", when = { race = "Troll" }, text = "A troll! You lot have long arms, buddy, and long arms carry sacks. Tell me you've got a strong back to match, because I pay by the sack." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, pal, the clock's running and it's running on my coin." },
-        { id = "h_again2", text = "Go on, go on. Time's money, buddy, and you're spending mine." },
+        { id = "h_again", text = "Talk fast, pal. The clock's running, and it's running on my coin." },
+        { id = "h_again2", text = "Time's money, buddy, and right now you're spending mine. Next question?" },
       },
       choices = {
         { text = "What happened to your caravans?", next = "caravans" },
@@ -136,7 +136,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     alliance = {
-      lines = { { id = "al_default", text = "Because the Tinkers' Union doesn't take sides, pal, it takes orders and it fills 'em. You get your hands dirty with my harpies, I pay you the same as anybody, and nobody in Orgrimmar has to know who cleared the road." } },
+      lines = { { id = "al_default", text = "Sides? Pal, the Tinkers' Union takes orders and fills 'em. You get your hands dirty with my harpies, I pay you the same as anybody, and nobody in Orgrimmar has to know who cleared the road." } },
       choices = {
         { text = "A neutral road helps everyone. I'll do it.", next = "BACK", reply = "A neutral road's a profitable road, and you just made my whole week. Go get 'em, pal, and send the bill to me.", fx = { align = { order = 1 } } },
         { text = "I'll take Horde-side coin and enjoy it.", next = "BACK", reply = "Coin's coin, pal, and it spends the same in Orgrimmar as anywhere else. Enjoy it all you like.", fx = { align = { order = -1 } } },

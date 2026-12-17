@@ -36,8 +36,8 @@ P:NPC {
         { id = "h_default", when = { ["not"] = { questDone = TODO_QUEST("Kaya's Alive") } }, text = "I am Makaba Flathoof, and these ashes were Camp Aparaje. The Grimtotem fell on us without warning and killed all they could reach, and my daughter Kaya has not been seen since that night." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. I have nowhere to be but here." },
-        { id = "h_again2", text = "Speak, friend, and forgive me if my eyes stay on the road." },
+        { id = "h_again", text = "I have nowhere to be but here." },
+        { id = "h_again2", text = "Forgive me if my eyes stay on the road, friend." },
         { id = "h_again_alive", when = { questDone = TODO_QUEST("Kaya's Alive") }, text = "What more can I tell you, friend? Ask it freely." },
       },
       choices = {

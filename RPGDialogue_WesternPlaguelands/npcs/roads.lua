@@ -102,7 +102,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? The kettle's on, though I wouldn't drink from it." },
-        { id = "h_again2", text = "Speak, dearie. I've nowhere to be, and no one to be it with." },
+        { id = "h_again2", text = "I've nowhere to be, dearie, and no one to be it with." },
       },
     },
     xrogue = {
@@ -158,7 +158,7 @@ P:NPC {
     },
     tirion = {
       lines = {
-        { id = "ti_default", text = "Because anything that hurts the Crusade pleases me, dearie. Old Tirion Fordring's son Taelan sits at their table in Hearthglen, and if my seeming gets you to him, the old man's heart might mend a little, which is a pleasant accident." },
+        { id = "ti_default", text = "Oh, dearie, anything that hurts the Crusade pleases me. Old Tirion Fordring's son Taelan sits at their table in Hearthglen, and if my seeming gets you to him, the old man's heart might mend a little, which is a pleasant accident." },
       },
       choices = { { text = "That's kinder than you let on.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -237,7 +237,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "He died defending Darrowshire, and that part is simple. What came after is more complicated, because the Scourge took him and made him something else. I'd like to think a man is remembered for the stand he made and not for what was done to him later." } },
       choices = {
-        { text = "Then remember the stand. His honour is still his.", next = "BACK", reply = "That's what I hope, too. The stand was his, whatever came after.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then remember the stand. His honour is still his.", next = "BACK", reply = "I hope so, too. The stand was his, whatever came after.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What he became matters too. Truth over comfort.", next = "BACK", reply = "It does, and I won't pretend otherwise. But the stand came first, and I'd like that remembered too.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -253,7 +253,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because remembering properly matters, and the ground was here for all of it, before Andorhal and before the plague, and it'll be here after. I like to think the spirits keep a sort of history of their own, and that every brave thing done at Darrowshire is still written in it somewhere." } },
+      lines = { { id = "xhsham_default", text = "The ground was here for all of it, you know, before Andorhal and before the plague, and it'll be here after, and remembering properly matters terribly. I like to think the spirits keep a sort of history of their own, and that every brave thing done at Darrowshire is still written in it somewhere." } },
       choices = {
         { text = "Then we honour the dead by remembering them as they were.", next = "BACK", reply = "Yes, exactly! As they were, and not as they ended. The ground remembers, and so should we.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The past is gone, Chromie. Only today matters.", next = "BACK", reply = "Today matters very much, but so does yesterday, and I'd hate for anyone to lose either. I'll keep remembering for you.", fx = { align = { order = -1 } } },
@@ -356,7 +356,7 @@ P:NPC {
     },
     andorhal = {
       lines = {
-        { id = "an_default", text = "Because Andorhal remembers everything, even the parts it would like to forget. The Scourge doesn't bother me much; I'm terribly uninteresting to them, you see." },
+        { id = "an_default", text = "I'm terribly uninteresting to the Scourge, you see, so they don't bother me much. And Andorhal remembers everything, even the parts it would like to forget." },
       },
       choices = { { text = "Let me ask you about something else, Chromie.", next = "BACK" } },
     },

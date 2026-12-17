@@ -45,7 +45,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else?" },
-        { id = "h_again2", text = "Go on, I'm wipin' tables either way." },
+        { id = "h_again2", text = "I'm wipin' tables either way, so talk." },
       },
       choices = {
         { text = "What can I get here?", next = "BUSINESS" },
@@ -136,7 +136,7 @@ P:NPC {
 
     lookout = {
       lines = {
-        { id = "lo_default", text = "Because it was standin' empty wi' good walls an' a roof, an' the wind off the marsh wanted somewhere tae go. The Mountaineers used tae keep watch here before the kingdom pulled them back tae Menethil an' the Span." },
+        { id = "lo_default", text = "Good walls, a roof, an' naebody usin' them, an' the wind off the marsh wanted somewhere tae go. The Mountaineers kept watch here once, before the kingdom pulled them back tae Menethil an' the Span." },
       },
       choices = {
         { text = "You don't miss the soldiers?", next = "lookout_soldiers" },
@@ -247,8 +247,8 @@ P:NPC {
           text = "The big stone thing is down? I heard it fall from here, and I've never been so glad to hear something enormous hit the floor." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not going anywhere, clearly." },
-        { id = "h_again2", text = "Go on, ask. Talking stops my hands shaking." },
+        { id = "h_again", text = "I'm not going anywhere, clearly. Ask." },
+        { id = "h_again2", text = "Keep talking. It stops my hands shaking." },
         { id = "h_again3", text = "Anything else before you go deeper?" },
       },
       choices = {
@@ -288,7 +288,7 @@ P:NPC {
         { id = "gw_default", text = "Ask me again when I'm home with a bowl of Caitlin's stew in front of me. Right now I'd trade every bushel I've picked for one dry pair of boots." },
       },
       choices = {
-        { text = "A gift like yours is worth following, risk or not.", next = "BACK", reply = "That's what I told Caitlin before I left, almost word for word. She rolled her eyes at me then, and I suspect she's rolling them now.", fx = { align = { order = -1 } } },
+        { text = "A gift like yours is worth following, risk or not.", next = "BACK", reply = "I told Caitlin the very same before I left, almost word for word. She rolled her eyes at me then, and I suspect she's rolling them now.", fx = { align = { order = -1 } } },
         { text = "You had a wife waiting. You should've stayed home.", next = "BACK", reply = "Oh, thank you, that's just what a man stuck in a ruined dig needs to hear. Believe me, I've said it to myself more times than you could count.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -345,7 +345,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things should stay buried.", next = "BACK", reply = "Finally, someone with sense in this valley! Tell that to the dwarves, though I warn you, they've never yet met a hole they didn't want to make deeper.", fx = { align = { light = 1 } } },
-        { text = "If it's that old, it's worth taking.", next = "BACK", reply = "Then you can go and ask the big stone fellow for it yourself, and I'll watch from a very safe distance with a very large bush between us.", fx = { align = { light = -1 } } },
+        { text = "If it's that old, it's worth taking.", next = "BACK", reply = "By all means, go and ask the big stone fellow for it yourself, and I'll watch from a very safe distance with a very large bush between us.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -486,7 +486,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep it short, then." },
-        { id = "h_again2", text = "Speak, but softly." },
+        { id = "h_again2", text = "Softly, if you must talk." },
       },
       choices = {
         { text = "Who are the Dragonmaw?", next = "dragonmaw" },
@@ -525,7 +525,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because anything that can leash a dragon can leash a kingdom, and the Dark Lady prefers to know about such things before anyone else does. What she does with it is her concern, not yours and not mine." },
+        { id = "wh_default", text = "The Dark Lady prefers to know of such things before anyone else does, since anything that can leash a dragon can leash a kingdom. What she does with the knowing is her concern, not yours and not mine." },
       },
       choices = {
         { text = "The Horde should share what we learn.", next = "why_share" },
@@ -538,7 +538,7 @@ P:NPC {
         { id = "ws_default", text = "This information stays between us and our royal command, and you'll not talk about it in Orgrimmar or anywhere else. The Horde is a useful arrangement, and useful arrangements are kept by knowing more than your partners." },
       },
       choices = {
-        { text = "Allies who keep secrets aren't allies at all.", next = "BACK", reply = "Then you have never had allies, only friends, and friends are a luxury of the living. The Dark Lady keeps the Horde close by knowing what it does not.", fx = { align = { honor = 1 } } },
+        { text = "Allies who keep secrets aren't allies at all.", next = "BACK", reply = "You have never had allies, only friends, and friends are a luxury of the living. The Dark Lady keeps the Horde close by knowing what it does not.", fx = { align = { honor = 1 } } },
         { text = "Understood. The Dark Lady first.", next = "BACK", reply = "Good. You may yet be worth the trouble of briefing. Keep your mouth shut and your eyes open, and the Royal Apothecaries may hear your name kindly.", fx = { affinity = 1, align = { honor = -1 } } },
       },
     },

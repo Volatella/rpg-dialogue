@@ -48,7 +48,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm on watch, but I can talk." },
-        { id = "h_again2", text = "Go on, I'll keep one eye on the hills." },
+        { id = "h_again2", text = "Talk, and I'll keep one eye on the hills." },
         { id = "h_again3", text = "Say it. I'd sooner talk than stand here listening to my own head." },
       },
       choices = {
@@ -82,7 +82,7 @@ P:NPC {
       },
     },
     quilboar = {
-      lines = { { id = "qu_default", text = "Because they raid the roads and the tauren camps, and they'd raid this one too if we gave them half a chance. The tauren say the Bristleback are bolder than they used to be, and that something in Razorfen is egging them on." } },
+      lines = { { id = "qu_default", text = "Bolder than they used to be, the tauren say, and something in Razorfen is egging them on. The Bristleback raid the roads and the tauren camps, and they'd raid this one too if we gave them half a chance." } },
       choices = { { text = "I had something else on my mind, Logmar.", next = "BACK" } },
     },
     draught = {
@@ -102,9 +102,9 @@ P:NPC {
     },
     guilt3 = {
       big = true,
-      lines = { { id = "gu3_default", text = "Because I've six grunts and a camp full of tauren children behind this wall, and if I take the six north, the Bristleback come south. I asked the Crossroads for more blades, and Thork sent back that he has none. So I stand here, and Dogran lies there." } },
+      lines = { { id = "gu3_default", text = "Six grunts. That's what I have, and a camp full of tauren children behind this wall. I take the six north, the Bristleback come south. I asked the Crossroads for more blades, and Thork sent back that he has none. So I stand here, and Dogran lies there." } },
       choices = {
-        { text = "You held your post. That was the harder duty.", next = "BACK", reply = "That's what Kirge Sternhorn tells me, and he's a brave who's buried friends. I hear it. I don't yet believe it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You held your post. That was the harder duty.", next = "BACK", reply = "Kirge Sternhorn tells me so, and he's a brave who's buried friends. I hear it. I don't yet believe it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd have gone for him and damned the post.", next = "BACK", reply = "So would I, a year ago. Then I learned what it is to be the one they left the wall to.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -190,8 +190,8 @@ P:NPC {
           text = "That draught tastes like a kodo's bath, but there's strength in it, enough to limp out of here at least. The leg won't ever be right again, though, and I don't think the arm will either." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk quietly, they come round at dusk." },
-        { id = "h_again2", text = "Go on, {g:brother|sister}. Talking keeps my mind off the leg." },
+        { id = "h_again", text = "Talk quietly. They come round at dusk." },
+        { id = "h_again2", text = "Stay a while, {g:brother|sister}. Talking keeps my mind off the leg." },
         { id = "h_again3", text = "Say it low. I've counted their rounds, and we've a little while yet." },
       },
       choices = {
@@ -337,7 +337,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more, {class}? The road is long and quiet." },
-        { id = "h_again2", text = "Speak. I listen better than I talk." },
+        { id = "h_again2", text = "I listen better than I talk, so the talking is yours." },
       },
       choices = {
         { text = "Tell me about your tribe.", next = "tribe" },
@@ -368,12 +368,12 @@ P:NPC {
     tribe = {
       lines = { { id = "tr_default", text = "We were few, and we buried our dead in the hills where the dwarves dig now, and we hunted the plains between here and the Needles. The centaur scattered us long ago, and the last of us joined Cairne at Bloodhoof, but I came back, because someone should." } },
       choices = {
-        { text = "Why come back alone?", next = "alone" },
+        { text = "You came back alone?", next = "alone" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     alone = {
-      lines = { { id = "al_default", text = "Because the bones in those hills are my grandmothers', and somebody has to stand near them while they're being dug up. Thunder Bluff sends its sympathy, and sympathy has never stopped a single drill." } },
+      lines = { { id = "al_default", text = "Has sympathy ever stopped a single drill? Thunder Bluff sends plenty of it. The bones in those hills are my grandmothers', and somebody should stand near them while they are dug up." } },
       choices = { { text = "Let's speak of something else, Gann.", next = "BACK" } },
     },
     talks = {

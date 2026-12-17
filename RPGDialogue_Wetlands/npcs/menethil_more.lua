@@ -143,7 +143,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than the Captain admits an' fewer than the sailors say, which puts it somewhere I don't sleep well. Every name comes across my desk, an' I've started keepin' them in a separate book." } },
+      lines = { { id = "xapriest_default", text = "Fewer than the sailors say and more than the Captain admits, which puts it somewhere I don't sleep well. Every name comes across my desk, an' I've started keepin' them in a separate book." } },
       choices = {
         { text = "Give me the book, Ironjaw. I'll pray over every name.", next = "BACK", reply = "Ye'd do that? Then here it is, an' mind it's heavy. Every name in there would thank ye, if they could.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Names in a book won't hold the pass, Ironjaw.", next = "BACK", reply = "No, they willnae, but they're the ones who held it last. I'll keep my book, an' ye can keep yer opinions.", fx = { align = { light = -1 } } },
@@ -190,8 +190,8 @@ P:NPC {
           text = "I've been readin' the patrol reports, an' yer name keeps turnin' up beside a great many dead Dragonmaw. Fifty at least, by the scouts' count, an' scouts never round up." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, I've three reports an' a cold supper waitin'." },
-        { id = "h_again2", text = "Go on. Better ye tell me than the orcs do." },
+        { id = "h_again", text = "Quick, I've three reports an' a cold supper waitin'." },
+        { id = "h_again2", text = "Better ye tell me than the orcs do." },
       },
       choices = {
         { text = "What do the reports say about the Dragonmaw now?", next = "dd_vs_dm", when = { killed = { name = "Dragonmaw", min = 50 } } },
@@ -232,7 +232,7 @@ P:NPC {
 
     road = {
       lines = {
-        { id = "r_default", text = "Because if the Dragonmaw hold Algaz, Loch Modan's cut off from this harbour, an' Ironforge's road to the sea goes with it. Everythin' then comes by ship, an' the bay's no friend to ships." },
+        { id = "r_default", text = "Ironforge's road tae the sea, that's what's at stake. Let the Dragonmaw hold Algaz an' Loch Modan's cut off from this harbour, an' everythin' would come by ship then, an' the bay's no friend tae ships." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "thandol_span" } } } },
     },
@@ -434,8 +434,8 @@ P:NPC {
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("In Search of The Excavation Team") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Ye might be able tae help. My Merrin's at Whelgar's dig, an' she's no' written in near two weeks. Could the earth tell ye if she's well?" },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not goin' anywhere till there's a letter." },
-        { id = "h_again2", text = "Go on. Talkin' keeps me from countin' the days." },
+        { id = "h_again", text = "I'm not goin' anywhere till there's a letter." },
+        { id = "h_again2", text = "Talkin' keeps me from countin' the days." },
       },
       choices = {
         { text = "Tell me about Merrin.", next = "merrin" },
@@ -555,8 +555,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "He said he saw orcs in the internment camps who'd been shamans once, broken and quiet, and that he felt sorry for them, an unpopular thing to say in Menethil. Then he went west with Lady Proudmoore. I like to think he'd be glad to see a dwarf take up the old ways and use them well." } },
       choices = {
-        { text = "Your brother was right. Pity is no weakness.", next = "BACK", reply = "That's what he said, word for word, and the whole tavern went quiet. I'm glad someone else sees it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Pity for orcs? They earned those camps.", next = "BACK", reply = "That's what the tavern said, too, and they nearly threw him out for it. I don't know who was right, honestly.", fx = { align = { light = -1 } } },
+        { text = "Your brother was right. Pity is no weakness.", next = "BACK", reply = "He said it word for word, and the whole tavern went quiet. I'm glad someone else sees it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Pity for orcs? They earned those camps.", next = "BACK", reply = "The tavern said the same, and they nearly threw him out for it. I don't know who was right, honestly.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -575,7 +575,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "We'd a pickpocket working the tables one winter, and James caught him by the collar and then gave him a job washing mugs. He was the best pot-boy we ever had, and he went west with James, so I suppose I lost two of them that day." } },
       choices = {
-        { text = "Your brother did right. Most thieves only need a chance.", next = "BACK", reply = "That's what James always said, and he was usually right. That pot-boy keeps his own tavern across the sea now, if you can believe it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Your brother did right. Most thieves only need a chance.", next = "BACK", reply = "James always said so, and he was usually right. That pot-boy keeps his own tavern across the sea now, if you can believe it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A thief belongs in a cell, not a kitchen.", next = "BACK", reply = "A cell, maybe, but a cell never taught anyone to wash a mug. James's way worked, and I'll stand by it.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Vincent.", next = "BACK" },
       },
@@ -646,8 +646,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. James would have liked you; he always said the Alliance would only win if it stopped being afraid of new things." },
       },
       again = {
-        { id = "h_again", text = "What else? My chair by the hearth isn't going anywhere, and neither am I until the rain lets up." },
-        { id = "h_again2", text = "Go on. The rain's not stopping, so we may as well talk." },
+        { id = "h_again", text = "My chair by the hearth isn't going anywhere, and neither am I until the rain lets up." },
+        { id = "h_again2", text = "The rain's not stopping, so we may as well talk." },
       },
       choices = {
         { text = "Tell me about James.", next = "james" },
@@ -692,7 +692,7 @@ P:NPC {
 
     stay = {
       lines = {
-        { id = "s_default", text = "Somebody had to keep the tavern stools warm. And I get seasick, which James found very funny until the day the boat left." },
+        { id = "s_default", text = "I get seasick, if you must know, which James found very funny until the day the boat left. And somebody had to keep the tavern stools warm." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
@@ -837,7 +837,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Safe as anywhere with a wall, friend, and safer than Lordaeron, which is what most of them are running from. Lady Proudmoore keeps the peace with the orcs, and that's more than anyone ever managed here." } },
       choices = {
         { text = "Proudmoore's peace is worth keeping, Jack.", next = "BACK", reply = "It is, and Lady Proudmoore's spent everything keeping it. Go and see Theramore, friend, while it's still standing.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Peace with orcs? I'd sooner trust my hammer.", next = "BACK", reply = "Then you'll want to keep that hammer close, friend, for Theramore's peace has more orcs in it than you'd like.", fx = { align = { order = -1 } } },
+        { text = "Peace with orcs? I'd sooner trust my hammer.", next = "BACK", reply = "Keep that hammer close, friend, for Theramore's peace has more orcs in it than you'd like.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Jack.", next = "BACK" },
       },
     },
@@ -865,8 +865,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! You'd love Kalimdor. They say the whole land's alive with spirits, and the orcs over there are thick with your kind. Er, their kind. You know what I mean." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask me anything about the sea, or Kalimdor, or both!" },
-        { id = "h_again2", text = "Go on, I've stories enough for the whole crossing." },
+        { id = "h_again", text = "Anything about the sea, or Kalimdor, or both! Fire away!" },
+        { id = "h_again2", text = "I've stories enough for the whole crossing, so keep asking." },
       },
       choices = {
         { text = "What's in Kalimdor?", next = "kalimdor" },
@@ -912,7 +912,7 @@ P:NPC {
 
     sea = {
       lines = {
-        { id = "s_default", text = "Because the sea's a jealous mistress, and she's thrown me off more decks than I'll admit. These days I rock in a chair and tell others about her, which is safer and nearly as good." },
+        { id = "s_default", text = "The sea's a jealous mistress, and she's thrown me off more decks than I'll admit. These days I rock in a chair and tell others about her. Safer, and very nearly as good." },
       },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
@@ -929,7 +929,7 @@ P:NPC {
       },
     },
     xnightelf = {
-      lines = { { id = "xne_default", text = "Then you've the advantage of me, and I'll stop selling it to you. Tell me true, is there a place on that coast where the trees come right down to the water and the sea turns silver at night, or did some drunk make that up for my benefit?" } },
+      lines = { { id = "xne_default", text = "You've the advantage of me, and I'll stop selling it to you. Tell me true, is there a place on that coast where the trees come right down to the water and the sea turns silver at night, or did some drunk make that up for my benefit?" } },
       choices = {
         { text = "Darkshore. It's real, and it's beautiful.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "A drunk made it up. Stay home.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1073,7 +1073,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else? Quickly, if ye please." },
-        { id = "h_again2", text = "Go on, I'm still a bit shaky, so talk slow." },
+        { id = "h_again2", text = "Talk slow, if you would. I'm still a bit shaky." },
       },
       choices = {
         { text = "You seem set on visiting Ironbeard's Tomb.", next = "tomb" },
@@ -1208,17 +1208,17 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because sieges are long and supply carts are slow, and the bay's full of fish that don't ask to be paid. Half the garrison fish off the wall between watches, and they eat better than the officers." } },
+      lines = { { id = "xwarcl_default", text = "Half the garrison fish off the wall between watches, and they eat better than the officers do. Sieges are long, supply carts are slow, and the bay's full of fish that don't ask to be paid." } },
       choices = {
         { text = "I'll learn, then. Patience never hurt a soldier.", next = "BACK", reply = "It never has, and it's kept more than one garrison fed through a long winter. Here, take this rod and watch me.", fx = { align = { order = 1 } } },
-        { text = "I'd rather fight than sit holding a rod.", next = "BACK", reply = "Then you'll go hungry in a long siege, and I'll be eating cod on the wall. Come back when your belly's empty.", fx = { align = { order = -1 } } },
+        { text = "I'd rather fight than sit holding a rod.", next = "BACK", reply = "You'll go hungry in a long siege, and I'll be eating cod on the wall. Come back when your belly's empty.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than hunters like to admit, for you've to know where the fish go and when, and the bay has its own seasons like any forest. Mind the crocolisks while you do it, though, for they like a fisherman better than any fish." },
+        { id = "xhuntcl_default", text = "It's more hunting than hunters like to admit, for you've to know where the fish go and when, and the bay has its own seasons like any forest. Mind the crocolisks while you do it, though, for they like a fisherman better than any fish." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than hunters like to admit, for you've to know where the fish go and when. {pet} would make a fine fishing companion, too, as long as it doesn't jump in after the catch." },
       },
       choices = {
@@ -1270,7 +1270,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Big grey things nobody's ever landed, that take a line and run straight out to sea before they snap it. The old sailors say they nest in the sunken hulls, and I'd give a year's catch to see one." } },
       choices = {
         { text = "A fisherman should know his waters. Land one someday.", next = "BACK", reply = "Someday, maybe, if I live long enough and buy a stronger line. You'll be the first to hear of it.", fx = { align = { order = 1 } } },
-        { text = "Leave the deep ones be. Not everything needs catching.", next = "BACK", reply = "That's what my old master said, and I've never been sure he was wrong. He swore he saw one out past the wrecks as long as a longboat.", fx = { align = { order = -1 } } },
+        { text = "Leave the deep ones be. Not everything needs catching.", next = "BACK", reply = "My old master said the same, and I've never been sure he was wrong. He swore he saw one out past the wrecks as long as a longboat.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1286,8 +1286,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can you tell the fish to bite? No, don't answer that; it would ruin the sport." },
       },
       again = {
-        { id = "h_again", text = "What else? Nothing's biting, so I've time." },
-        { id = "h_again2", text = "Go on, then, I'm all ears." },
+        { id = "h_again", text = "Nothing's biting, so I've time." },
+        { id = "h_again2", text = "Reel me in another question, then." },
       },
       choices = {
         { text = "Teach me to fish.", next = "BUSINESS" },
@@ -1491,7 +1491,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? I've a song for most things, and a joke for the rest." },
-        { id = "h_again2", text = "Go on, I'm tuning; it takes a while in this damp." },
+        { id = "h_again2", text = "I'm tuning while we talk; it takes a while in this damp." },
       },
       choices = {
         { text = "I'm in a song? About Halyndor?", next = "dd_cm_song", when = { questDone = TODO_QUEST("Lifting the Curse") } },
@@ -1570,7 +1570,7 @@ P:NPC {
       },
       choices = {
         { text = "The truth, always.", next = "BACK", reply = "Always? Then you're a harder audience than Menethil, friend. But I'll try one true verse tonight, for you.", fx = { align = { honor = 1 } } },
-        { text = "The lie, if it gets them through the night.", next = "BACK", reply = "Then you understand a minstrel's heart better than most. I sang a dead man brave last winter, and his widow paid me in tears and bread.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "The lie, if it gets them through the night.", next = "BACK", reply = "You understand a minstrel's heart better than most. I sang a dead man brave last winter, and his widow paid me in tears and bread.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1639,7 +1639,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Any one of them, if you treat it right, for a horse doesn't care what you study, only how you hold the reins. I've turned away riders who thought a horse was a thing like a cloak or a staff, to be bought and forgotten, and I'd do it again." } },
       choices = {
-        { text = "A horse is a companion. I'll treat it as one.", next = "BACK", reply = "Then you'll get on well with any of mine. Pick the one that comes to you first, for that's the one you want.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A horse is a companion. I'll treat it as one.", next = "BACK", reply = "You'll get on well with any of mine, then. Pick the one that comes to you first, for that's the one you want.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It's a mount. I'll feed it and ride it.", next = "BACK", reply = "A mount, yes, and a living one. I'll sell you one, but I'll be watching how you treat it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Unger.", next = "BACK" },
       },
@@ -1660,7 +1660,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The best, usually, for you'll feed the beast before yourself. {pet} will have to get used to running beside a horse, mind, which some of them never do." },
       },
       choices = {
-        { text = "A beast comes first. I'll care for it well.", next = "BACK", reply = "That's what I like to hear, and that's why I sell to hunters. You lot never ride a horse into a bog for a shortcut.", fx = { align = { honor = 1 } } },
+        { text = "A beast comes first. I'll care for it well.", next = "BACK", reply = "Good, and that's why I sell to hunters. You lot never ride a horse into a bog for a shortcut.", fx = { align = { honor = 1 } } },
         { text = "I'll feed it, but I'll ride it as hard as I need.", next = "BACK", reply = "As hard as you need, aye, but no harder. A horse ridden to death is a horse that doesn't carry you home.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1728,7 +1728,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Take your time; the horses aren't going anywhere." },
-        { id = "h_again2", text = "Go on, ask away." },
+        { id = "h_again2", text = "Anything more I can help you with, friend?" },
       },
       choices = {
         { text = "Show me your horses.", next = "BUSINESS", when = { any = { { race = "Human" }, { reputation = { faction = "Stormwind", min = "exalted" } } } } },
@@ -1769,7 +1769,7 @@ P:NPC {
       },
       choices = {
         { text = "Rules keep the Alliance safe. You're right.", next = "BACK", reply = "Right, maybe, but it doesn't make it easier. I still lose sleep over the ones I turned away.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Judge the buyer, not the banner.", next = "BACK", reply = "That's what I try to do, mostly, and what I'd like to do always. The rules make it harder than you'd think.", fx = { align = { order = -1 } } },
+        { text = "Judge the buyer, not the banner.", next = "BACK", reply = "I try to, mostly, and I'd like to always. The rules make it harder than you'd think.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

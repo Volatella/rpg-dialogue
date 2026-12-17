@@ -53,9 +53,9 @@ P:NPC {
           text = "One o' the kaldorei, in my school! I'm told yer people don't much like diggin' holes in the world, so if ye've come tae learn, ye've surprised me already." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? The kettle's on, an' the students are out, so I've a minute." },
-        { id = "h_again2", text = "Ask away. A question costs nothin', an' a wrong guess down a shaft costs ye a leg." },
-        { id = "h_again3", text = "Go on, then. I've had worse interruptions, an' most o' them were cave-ins." },
+        { id = "h_again", text = "The kettle's on, an' the students are out, so I've a minute." },
+        { id = "h_again2", text = "A question costs nothin', an' a wrong guess down a shaft costs ye a leg." },
+        { id = "h_again3", text = "Interrupt away. I've had worse interruptions, an' most o' them were cave-ins." },
       },
       choices = {
         { text = "Tell me about your school.", next = "school" },
@@ -150,7 +150,7 @@ P:NPC {
     },
     picks_why = {
       lines = {
-        { id = "pw_default", text = "Because a pick from Ironforge means somethin' tae a young dwarf from the loch, an' they'll carry it the rest o' their lives. Morhan could make one just as good, but I'd never tell a student that." },
+        { id = "pw_default", text = "A young dwarf from the loch will carry an Ironforge pick the rest o' their life, an' it means somethin' tae them. Morhan could make one just as good, but I'd never tell a student that." },
       },
       choices = {
         { text = "A little pride never hurt anyone.", next = "BACK", reply = "Never did, an' it never will. I still keep my first nugget on a string round my neck.", fx = { align = { honor = -1 } } },
@@ -327,8 +327,8 @@ P:NPC {
           text = "A druid in my garden! Don't go talkin' tae the peacebloom, mind, for it's slow enough already." },
       },
       again = {
-        { id = "h_again", text = "What else, then? I've seedlings tae pot, but they'll wait for a good question." },
-        { id = "h_again2", text = "Go on. Ghak's no' the only one in this family who likes tae talk." },
+        { id = "h_again", text = "I've seedlings tae pot, but they'll wait for a good question." },
+        { id = "h_again2", text = "Ghak's no' the only one in this family who likes tae talk." },
       },
       choices = {
         { text = "Pick herbs with care, and leave enough for them to grow back.", next = "BACK", reply = "Aye, that's the right way, an' ye'll find silverleaf on these hills for years if ye do.", fx = { align = { honor = 1 } } }, -- dp_stance

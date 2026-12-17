@@ -51,8 +51,8 @@ P:NPC {
           text = "A druid; good. You'll understand that cutting down a creature of the forest is never a light thing, even when it's the only kindness left." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I'm only sorting seeds, so I've time to talk." },
-        { id = "h_again2", text = "Ask away. Talking is better than staring at these tumors." },
+        { id = "h_again", text = "I'm only sorting seeds, friend, so I've time to talk." },
+        { id = "h_again2", text = "Talking is better than staring at these tumors." },
       },
       choices = {
         { text = "What's wrong with the timberlings?", next = "sickness" },
@@ -175,7 +175,7 @@ P:NPC {
     },
     w_after2 = {
       lines = {
-        { id = "w_after2_default", text = "Because I would rather end each burning with a beginning, even a small one, even one that fails. Denalan says it is sentiment and not druidry, and then I caught him doing the same by the lake, so I know he does not quite believe it." },
+        { id = "w_after2_default", text = "Even a small beginning, even one that fails, is better than ending on ash. Denalan says it is sentiment and not druidry, and then I caught him doing the same by the lake, so I know he does not quite believe it." },
         { id = "w_after2_w1", when = { class = "DRUID" }, text = "You walk the Circle's path, so you know the old teaching that nothing in the forest ends. I am only trying to hurry it along a little." },
       },
       choices = {

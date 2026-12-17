@@ -109,8 +109,8 @@ P:NPC {
           text = "One of the Forsaken. You don't scar, do you? That seems unfair, but I'll still take your blade." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask fast; my raiders are getting bored, and a bored orc is a dangerous thing." },
-        { id = "h_again2", text = "Speak up, {class}. Talking's fine, but an orc proves himself with deeds, not words." },
+        { id = "h_again", text = "Be quick; my raiders are getting bored, and a bored orc is a dangerous thing." },
+        { id = "h_again2", text = "Talking's fine, {class}, but an orc proves himself with deeds, not words." },
       },
       choices = {
         { text = "Senani's hunt was no easy thing, Torek.", next = "dd_hunt", when = { questDone = TODO_QUEST("The Hunt Completed") } },
@@ -128,7 +128,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because the Sentinels there shoot our loggers and burn our lumber, and Warsong needs that wood. Break the outpost and the camp breathes easier for a season." },
+        { id = "wh_default", text = "Break the outpost, and the camp breathes easier for a season. The Sentinels there shoot our loggers and burn our lumber, and Warsong needs that wood." },
       },
       choices = {
         { text = "The forest isn't ours to take.", next = "why_forest" },

@@ -459,7 +459,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The birds are restless in this heat, and frankly so am I; it's no' a dwarf's climate." },
-        { id = "h_again2", text = "Go on, then, ask; I've a bucket of water to fetch before the gryphons start complaining." },
+        { id = "h_again2", text = "I've a bucket of water to fetch before the gryphons start complaining, so ask." },
       },
       choices = {
         { text = "How do your gryphons manage this desert, Bera?", next = "druid_q", when = { class = "DRUID", race = "NightElf" } },
@@ -663,7 +663,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Often, because a portal costs reagents and a wind rider costs a few coins and a strong stomach. The beasts don't care for the smell of the arcane, though, so I'll ask you to keep your hands still while you're on one." } },
       choices = {
         { text = "I'll ride quietly. Your beasts deserve that.", next = "BACK", reply = "Good. The beasts will remember it, and so will I, and you will find your next flight smoother for it.", fx = { align = { order = 1 } } },
-        { text = "If the beast doesn't like it, it can get used to it.", next = "BACK", reply = "Then you will find the beast gets used to dropping you in the sand, and the Bruisers will laugh about it for a week.", fx = { align = { order = -1 } } },
+        { text = "If the beast doesn't like it, it can get used to it.", next = "BACK", reply = "The beast will get used to dropping you in the sand, and the Bruisers will laugh about it for a week.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -690,7 +690,7 @@ P:NPC {
         { id = "h_dd_rank", when = { faction = "Horde", pvpRank = 6 }, text = "You wear a rank the Warchief's officers don't hand out lightly, {rank}. My riders carry blooded warriors with pride, so climb on when you're ready." },
       },
       again = {
-        { id = "h_again", text = "Speak, then. The riders are fed, and an orc does not waste a fed rider's patience." },
+        { id = "h_again", text = "The riders are fed, and an orc does not waste a fed rider's patience." },
         { id = "h_again2", text = "More? The heat makes orcs short-tempered, but I will listen." },
       },
       choices = {
@@ -898,9 +898,9 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Hands off the cleaver, friend, because I'll know if it's moved, and I'll know who moved it, and I'm faster with it than I look." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talk fast, the grill's on and the grill's eating coal I paid for." },
+        { id = "h_again", text = "Talk fast, pal; the grill's on and it's eating coal I paid for." },
         { id = "h_again2", text = "Still standing there? Either buy something or tell me a secret ingredient, and the ingredient had better be good." },
-        { id = "h_again3", text = "Go on, I can chop and listen at the same time." },
+        { id = "h_again3", text = "Chop, chop. I can listen at the same time." },
       },
       choices = {
         { text = "Do you waste any of what you butcher, Dirge?", next = "xdruid", when = { class = "DRUID" } },
@@ -1020,7 +1020,7 @@ P:NPC {
       },
       choices = {
         { text = "A clean rifle is a disciplined hunter's rifle. I tend mine daily.", next = "BACK", reply = "A customer who cleans {g:his|her} gun, friend, and I'll treasure you, because most of them bring them back full of sand and blame me.", fx = { align = { order = 1 } } },
-        { text = "I trust my eye, not my gear. Any gun will do.", next = "BACK", reply = "Then you'll be back with a jammed barrel inside a week, pal, and I'll sell you a proper one with a smile on my face.", fx = { align = { order = -1 } } },
+        { text = "I trust my eye, not my gear. Any gun will do.", next = "BACK", reply = "Back with a jammed barrel inside a week, I'd bet, and I'll sell you a proper one with a smile on my face.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1094,8 +1094,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Not much, because a rifle in the right hands keeps the bandits off the road. I'll admit I don't sleep well when I hear about a raid that used my rifles on the wrong side, but I can't follow every gun out of the shop, pal, and a sale's a sale." } },
       choices = {
-        { text = "You can choose who to sell to. That's on you.", next = "BACK", reply = "On me, sure, friend, and I carry it, but if I don't sell it, the next fellow will, and he won't lose any sleep over it.", fx = { align = { light = 1 } } },
-        { text = "A gunsmith can't answer for every buyer.", next = "BACK", reply = "That's what I keep telling myself at night, pal, and it helps, mostly, until the next raid comes in.", fx = { align = { light = -1 } } },
+        { text = "You can choose who to sell to. That's on you.", next = "BACK", reply = "On me, sure, friend, and I carry it, but walk past my stall and you'll find the next fellow selling it too, and he won't lose any sleep over it.", fx = { align = { light = 1 } } },
+        { text = "A gunsmith can't answer for every buyer.", next = "BACK", reply = "I keep telling myself so at night, pal, and it helps, mostly, until the next raid comes in.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1121,7 +1121,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, in a gun shop! I won't ask you to buy anything, but if you could bless a crate of powder so it doesn't go off on the boat, I'd consider that a great service." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I've got powder drying and it doesn't like to wait, and when it gets impatient it gets loud." },
+        { id = "h_again", text = "I've got powder drying, pal, and it doesn't like to wait, and when it gets impatient it gets loud." },
         { id = "h_again2", text = "Go ahead, ask, buddy, but keep your fingers off the triggers, because the triggers are hair-fine and the walls are new." },
       },
       choices = {
@@ -1245,7 +1245,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It is cut for still forest air, and here the wind comes off the dunes in gusts. {pet} has learned the desert faster than your arrows have, I see, for it walks with its weight low and its nose to the wind." },
       },
       choices = {
-        { text = "I'll learn the land before I hunt it. That's only respect.", next = "BACK", reply = "Then you will hunt well here, and the land will not punish you for haste, which it does to most who come from the forests.", fx = { align = { honor = 1 } } },
+        { text = "I'll learn the land before I hunt it. That's only respect.", next = "BACK", reply = "You will hunt well here, and the land will not punish you for haste, which it does to most who come from the forests.", fx = { align = { honor = 1 } } },
         { text = "A sharp head matters more than feathers. Mine will do.", next = "BACK", reply = "A sharp head is good, but a sharp head that misses is only a small, expensive gift to the sand.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1272,7 +1272,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "No, and I've met mages with more sense than many of my own people, which I'll say only once. Still, the Highborne said the same about themselves until the Well swallowed them, and I'd be a poor smith if I forgot how a fire gets out of hand." } },
       choices = {
-        { text = "Magic can be used wisely. I'm proof of it.", next = "BACK", reply = "Then you are rarer than you know, and I hope you stay that way, because the Highborne thought themselves proof once too.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Magic can be used wisely. I'm proof of it.", next = "BACK", reply = "Rarer than you know, and I hope you stay that way, because the Highborne thought themselves proof once too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Highborne weren't wrong, only unlucky.", next = "BACK", reply = "Unlucky, you say, when they drowned a whole land beneath the sea? Then I pray I never meet a mage who is merely unlucky.", fx = { align = { light = -1 } } },
         { text = "Let's speak of other things.", next = "BACK" },
       },
@@ -1300,7 +1300,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the Sandfury trolls have a way of tempering steel that no smith in Ironforge or Gadgetzan can match, and they keep it in stoppered flasks. I've spent years trying to work out what's in it, and the only way to learn is to get it in my hands." } },
+      lines = { { id = "xrogue_default", text = "Stoppered flasks, that's where the Sandfury keep it: a way of tempering steel no smith in Ironforge or Gadgetzan can match. I've spent years trying to work out what's in it, and the only way to learn is to get it in my hands." } },
       choices = {
         { text = "I'll take it fairly, and only from those who attack us.", next = "BACK", reply = "That is how I would have asked it, and I am glad I did not need to, because a temper taken badly would sour my forge.", fx = { align = { order = 1 } } },
         { text = "I'll take it from whoever has it. Trolls won't miss it.", next = "BACK", reply = "They will miss it, and they will come looking, so take care of yourself and keep my name out of it.", fx = { align = { order = -1 } } },
@@ -1354,8 +1354,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman at a kaldorei's anvil. Your people learned the forge from the stone and I learned it from the moon, so watch and tell me which of us the fire prefers." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk while the iron heats, and my people have never thought conversation a thing to rush." },
-        { id = "h_again2", text = "Ask on. The forge is patient, and so am I." },
+        { id = "h_again", text = "Talk while the iron heats; my people have never thought conversation a thing to rush." },
+        { id = "h_again2", text = "My forge is patient, and so am I." },
       },
       choices = {
         { text = "What do you need from Zul'Farrak, Trenton?", next = "xdruid", when = { class = "DRUID" } },
@@ -1531,7 +1531,7 @@ P:NPC {
       },
       choices = {
         { text = "Hakkar's priests should be destroyed.", next = "BACK", reply = "Ya, mon, every one of them, and Yeh'kinya will dance on de ashes when it's done.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power. Even a dead god's.", next = "BACK", reply = "That's what the Atal'ai said, mon, right before Hakkar drank dem dry, so you think about it.", fx = { align = { light = -1 } } },
+        { text = "Power is power. Even a dead god's.", next = "BACK", reply = "De Atal'ai said so, mon, right before Hakkar drank dem dry, so you think about it.", fx = { align = { light = -1 } } },
         { text = "Speak of something else, old one.", next = "BACK" },
       },
     },
@@ -1555,7 +1555,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because a danger you don't understand is a danger you can't fight, mon. The Atal'ai still worship the Soulflayer down in the Sunken Temple, and somebody has to know his ways, even if knowin' them keeps that somebody up at night." } },
+      lines = { { id = "xapala_default", text = "Ya can't fight a danger ya don't understand, mon. The Atal'ai still worship the Soulflayer down in the Sunken Temple, and somebody has to know his ways, even if knowin' them keeps that somebody up at night." } },
       choices = {
         { text = "Know your enemy. Your work is worth the risk.", next = "BACK", reply = "You understand it, mon, and dat's more than most of de young ones who come through dis town.", fx = { align = { light = 1 } } },
         { text = "Some knowledge corrupts. Leave Hakkar alone.", next = "BACK", reply = "Maybe so, mon, but somebody's got to keep an eye on him, and better Yeh'kinya than a fool with a dagger.", fx = { align = { light = -1 } } },
@@ -1648,7 +1648,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because nobody else will, mon, not the Darkspear and not the goblins. If a god is going to stir, better someone old and careful is watching for it than nobody at all." } },
+      lines = { { id = "w_default", text = "Who else gonna do it, mon? Not de Darkspear, and not de goblins. If a god is going to stir, better someone old and careful is watchin' for it than nobody at all." } },
       choices = {
         { text = "Careful? You seem very eager.", next = "why_eager" },
         { text = "I had something else on my mind.", next = "BACK" },

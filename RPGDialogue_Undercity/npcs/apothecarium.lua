@@ -238,7 +238,7 @@ P:NPC {
       },
     },
     farm_why = {
-      lines = { { id = "fw_default", text = "Because the weeds were doing beautifully, and I couldn't decide whether to be glad or heartbroken. That's no way to feel about a place you loved." } },
+      lines = { { id = "fw_default", text = "Oh, you should have seen the weeds, doing beautifully, and I couldn't decide whether to be glad or heartbroken. That's no way to feel about a place you loved." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     herbs = {

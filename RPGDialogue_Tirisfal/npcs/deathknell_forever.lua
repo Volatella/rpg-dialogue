@@ -95,7 +95,7 @@ P:NPC {
           text = "A living visitor, and in Deathknell of all places! The trainers here teach the newly risen, but a skinning knife works the same in any hand, so ask me anything you like." },
       },
       again = {
-        { id = "h_again", text = "What else can I help you with? I've answered every question there is at least twice, and I still enjoy it." },
+        { id = "h_again", text = "I've answered every question there is at least twice, and I still enjoy it." },
         { id = "h_again2", text = "Anything more? Take your time; the dead have plenty of it." },
       },
       choices = {
@@ -168,7 +168,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "y_default", text = "Because work is the first thing the Scourge took from us, and it's the first thing we can take back. A mindless corpse can swing a blade, {name}, but it can't cure a hide or brew a draught, and I think every new skill one of us learns proves we belong to ourselves again." },
+        { id = "y_default", text = "Look at a mindless corpse, {name}: it can swing a blade, but it can't cure a hide or brew a draught. Work was the first thing the Scourge took from us and the first thing we can take back, and every new skill one of us learns proves we belong to ourselves again." },
       },
       choices = {
         { text = "I hadn't thought of it that way.", next = "BACK", fx = { affinity = 1 } },
@@ -230,7 +230,7 @@ P:NPC {
       },
       choices = {
         { text = "Does Duesten secretly like them?", next = "w3_duesten" },
-        { text = "A chapel ought to smell of something green.", next = "BACK", reply = "That's what I think, and I'm glad someone agrees. The shadow priests can keep the altar; I'll keep the door." },
+        { text = "A chapel ought to smell of something green.", next = "BACK", reply = "I think so too, and I'm glad someone agrees. The shadow priests can keep the altar; I'll keep the door." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -244,7 +244,7 @@ P:NPC {
     },
     junior = {
       lines = {
-        { id = "jr_default", text = "Because I teach the first steps and no more, and I'm content with that. When you've learned what I know, Faruza in Brill will take you further, and after her there's Martha Alliestar in the Undercity's Apothecarium." },
+        { id = "jr_default", text = "Faruza in Brill will take you further when you've learned what I know, and after her there's Martha Alliestar in the Undercity's Apothecarium. I teach the first steps and no more, and I'm content with that." },
       },
       choices = {
         { text = "Take only what you need from a patch, and let the rest grow.", next = "BACK", reply = "That's the first thing I teach, and the last thing most learn. You'll go far.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -305,7 +305,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? What else? And stay on the path." },
-        { id = "h_again2", text = "Go on, then, and mind where you're standing; that's a seedling." },
+        { id = "h_again2", text = "Mind where you're standing; that's a seedling." },
         { id = "h_again3", text = "Is there more? I've a row of peacebloom to see to, so ask it briskly." },
       },
       choices = {
@@ -314,7 +314,7 @@ P:NPC {
         { text = "Who buys what you pick?", next = "buyers" },
         { text = "Nightshade? Like the plant you sell?", next = "name" },
         { text = "Why does it matter so much how it's picked?", next = "careful" },
-        { text = "Why 'junior' trainer?", next = "junior" },
+        { text = "What makes you a junior trainer?", next = "junior" },
         { text = "Where should a beginner pick, near Deathknell?", next = "where" },
         { text = "Your patch is the only tidy thing in this village.", next = "patch" },
         { text = "The plants here feel sick to me, Florence.", next = "sick", when = { class = { "DRUID", "SHAMAN" } } },
@@ -332,7 +332,7 @@ P:NPC {
     },
     careful = {
       lines = {
-        { id = "cf_default", text = "Because a herb torn up by the root is a herb that never grows back, and Tirisfal has lost enough already. The newly risen come out of Deathknell grabbing at everything green as if they're afraid it'll run away, and I'd like at least a few of them to leave something for next spring." },
+        { id = "cf_default", text = "Watch the newly risen come out of Deathknell, grabbing at everything green as if it'll run away. A herb torn up by the root never grows back, and Tirisfal has lost enough already, so I'd like at least a few of them to leave something for next spring." },
       },
       choices = {
         { text = "I'll leave the roots.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
@@ -416,7 +416,7 @@ P:NPC {
       },
       choices = {
         { text = "A skinner should use every part of the beast he can.", next = "BACK", reply = "Yes, that's right. Wasting a hide is the worst thing a skinner can do, worse than a bad cut.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Take the best of the hide and leave the rest to rot.", next = "BACK", reply = "Then you'll never be much of a skinner, and the beast died for nothing. Do better.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Take the best of the hide and leave the rest to rot.", next = "BACK", reply = "You'll never be much of a skinner, and the beast died for nothing. Do better.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me skinning.", next = "BUSINESS" },
         { text = "What's worth skinning around here?", next = "beasts" },
         { text = "What's the salt for?", next = "salt" },
@@ -459,7 +459,7 @@ P:NPC {
       },
     },
     hides2 = {
-      lines = { { id = "h2_default", text = "Because they never sit down, dear, and they march the same road between here and the Bulwark day and night. A living soldier rests his feet when they ache, and the dead ones just keep walking until the sole's gone and they're walking on bone." } },
+      lines = { { id = "h2_default", text = "Have you ever seen a Deathguard sit down, dear? They march the same road between here and the Bulwark day and night. A living soldier rests his feet when they ache, and the dead ones just keep walking until the sole's gone and they're walking on bone." } },
       choices = {
         { text = "Bone wears down too, surely?", next = "hides3" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -560,7 +560,7 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "A tauren! I'm told your people don't care much for digging in the earth, so I'm curious what brings you to a mining trainer, though you're welcome all the same." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to hear about? I could talk shop all day, you know." },
+        { id = "h_again", text = "I could talk shop all day, you know." },
       },
       choices = {
         { text = "A miner should leave a vein for the next one if he's taken enough.", next = "BACK", reply = "That's the old miners' way, and a good one. The rocks always remember a greedy miner.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -600,7 +600,7 @@ P:NPC {
     },
     hammer = {
       lines = {
-        { id = "hm_default", text = "Because the new ones always come back a week later wanting to try their hand at the forge, and it saves them a walk. A pick and a hammer go together like bread and butter, or they did when I could still taste either." },
+        { id = "hm_default", text = "Like bread and butter, a pick and a hammer, or they were when I could still taste either. The new ones always come back a week later wanting to try their hand at the forge, and it saves them a walk." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -635,7 +635,7 @@ P:NPC {
     },
     life2 = {
       big = true,
-      lines = { { id = "l2_default", text = "What else would I do? The rock doesn't care that I'm dead, and it doesn't care whose side I'm on, and there's a great comfort in that. Some of the risen say we should leave our old lives in the grave, and some say they're all we've got. What do you say?" } },
+      lines = { { id = "l2_default", text = "And do what instead? The rock doesn't care that I'm dead, and it doesn't care whose side I'm on, and there's a great comfort in that. Some of the risen say we should leave our old lives in the grave, and some say they're all we've got. What do you say?" } },
       choices = {
         { text = "Hold on to who you were. It's yours.", next = "BACK", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The grave took that life. Build a new one.", next = "BACK", fx = { align = { light = -1 } } },
@@ -845,7 +845,7 @@ P:NPC {
       lines = { { id = "ylife_x", text = "A gatekeeper at the capital, if you can believe it. I let Prince Arthas through on the day he came home. I opened the gate myself and cheered. I've been standing at gates ever since, trying to do it properly this time." } },
       choices = {
         { text = "The Dark Lady's orders keep the newly risen alive. I'll follow them.", next = "BACK", reply = "Good. Most of them don't, and most of them don't last a week past the gate.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "I'll go where I please, gate or no gate.", next = "BACK", reply = "Then you'll go where the Scarlets please, too, and they'll be pleased indeed. Your choice.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "I'll go where I please, gate or no gate.", next = "BACK", reply = "Go where you please, and you'll go where the Scarlets please, too, and they'll be pleased indeed. Your choice.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "You couldn't have known.", next = "yknown" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

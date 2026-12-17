@@ -82,8 +82,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because it's no' from this world, an' every beast knows that the moment it catches the scent. I've seen a bear tear its stall apart tryin' tae get away from a wee horned thing, an' I'll no' see it again." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because it's no' from this world, an' every beast knows it the moment it catches the scent, an' ye can hear them kickin' their stalls right now. I've seen a bear tear its stall apart tryin' tae get away from an imp, so take yer {pet} back out tae the Hall before I've another one tae mend." },
+        { id = "xlock_default", text = "I've seen a bear tear its stall apart tryin' tae get away from a wee horned thing, an' I'll no' see it again. It's no' from this world, an' every beast knows that the moment it catches the scent." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Hear that kickin' in the stalls? That's them catchin' the scent o' somethin' no' from this world. I've seen a bear tear its stall apart tryin' tae get away from an imp, so take yer {pet} back out tae the Hall before I've another one tae mend." },
       },
       choices = {
         { text = "I'll keep the creature far from your stables.", next = "BACK", reply = "Thank ye, truly, for I've only just mended the last stall, an' the bear's still givin' me a wounded look about it.", fx = { align = { light = 1 } } },
@@ -138,7 +138,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else? Keep yer voice low, mind." },
-        { id = "h_again2", text = "Go on, the beasts don't mind ye." },
+        { id = "h_again2", text = "The beasts don't mind ye, so speak." },
       },
       choices = {
         { text = "I'd like to see the stables.", next = "BUSINESS" },
@@ -326,7 +326,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! You'll want maces and staves, I expect, and I teach neither, but you're welcome to try a dagger and tell me what the wind thinks of it." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask me anything about pointy things, and I'll give you the angles as well." },
+        { id = "h_again", text = "Anything about pointy things, and I'll give you the angles as well!" },
         { id = "h_again2", text = "More questions? Lovely, I've got three new crossbow trigger designs and nobody to tell about them." },
       },
       choices = {
@@ -367,7 +367,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because a gnome with a big axe falls over, and I've seen it happen. A dagger, a crossbow or a good throwing knife doesn't care how tall you are, only how clever, and gnomes are very clever." },
+        { id = "wh_default", text = "I've seen a gnome with a big axe fall over, and it isn't dignified. A dagger, a crossbow or a good throwing knife doesn't care how tall you are, only how clever, and gnomes are very clever." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -451,7 +451,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because ye walk like a warrior, heavy an' straight an' lookin' ahead, an' everyone in the Forlorn Cavern can see ye comin'. A rogue would have yer coin before ye'd finished turnin' round, an' I'd no' stop them." } },
+      lines = { { id = "xwarcl_default", text = "Heavy an' straight an' lookin' ahead, that's how a warrior walks, an' everyone in the Forlorn Cavern can see ye comin'. A rogue would have yer coin before ye'd finished turnin' round, an' I'd no' stop them." } },
       choices = {
         { text = "I'll walk straight anyway. I've nothing to hide.", next = "BACK", reply = "Then ye'll keep yer honour an' lose yer coin, an' that's a fair trade for some, but mind yer pockets in the Forlorn Cavern.", fx = { align = { honor = 1 } } },
         { text = "Then I'll learn to walk softer, and watch closer.", next = "BACK", reply = "Ye'll keep yer coin a good deal longer. Maybe one day ye'll be the one watchin' the warriors walk past.", fx = { align = { honor = -1 } } },
@@ -472,7 +472,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a mage can open a portal where a rogue cannae, an' a portal leaves no footprints. I'll no' tell ye who's askin', but if ye ever fancy the work, ye know where I stand." } },
+      lines = { { id = "xmage_default", text = "A portal leaves no footprints, lad, an' a mage can open one where a rogue cannae. I'll no' tell ye who's askin', but if ye ever fancy the work, ye know where I stand." } },
       choices = {
         { text = "I'll not use my portals for thieves, Ormyr.", next = "BACK", reply = "Then ye'll keep yer good name, an' I'll no' think less o' ye, but the offer stands, should yer purse ever need fillin'.", fx = { align = { order = 1 } } },
         { text = "A portal with no footprints? I'd like to hear more.", next = "BACK", reply = "I thought ye might, an' I'll tell ye more when we're somewhere quieter, for the walls in this cavern have very long ears.", fx = { align = { order = -1 } } },
@@ -501,7 +501,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because the King knows, an' the guards know, an' they've decided they'd rather have us where they can see us. If ye report it, ye'll be tellin' them what they already know, an' I'll be wonderin' why ye bothered." } },
+      lines = { { id = "xapala_default", text = "The King knows, an' the guards know, an' they've decided they'd rather have us where they can see us. Report it, an' ye'll be tellin' them what they already know, an' I'll be wonderin' why ye bothered." } },
       choices = {
         { text = "The law knows. I'll leave it there, and you be.", next = "BACK", reply = "Wise, paladin, an' rarer than ye'd think, so I'll thank ye for it, an' I'll keep my lads out o' yer way in return.", fx = { align = { order = 1 } } },
         { text = "Knowing isn't the same as approving. I'll keep an eye on you.", next = "BACK", reply = "Ye'll find me easy tae watch, paladin, for I'm always right here, an' the ones ye should worry about never are.", fx = { align = { order = -1 } } },
@@ -527,11 +527,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? Quickly." },
-        { id = "h_again2", text = "Go on, then; nobody's listening, for I checked the passage myself." },
+        { id = "h_again2", text = "Nobody's listening, for I checked the passage myself." },
       },
       choices = {
         { text = "Show me what you teach.", next = "BUSINESS" },
-        { text = "Why is this place called the Forlorn Cavern?", next = "cavern" },
+        { text = "How did the Forlorn Cavern get its name?", next = "cavern" },
         { text = "What makes a good rogue?", next = "good" },
         { text = "The guards must know what you teach down here.", next = "guards" },
         { text = "I learned my trade picking pockets on the canals.", next = "k_canal", when = { origin = "human_canal_pickpocket" } },
@@ -549,7 +549,7 @@ P:NPC {
 
     cavern = {
       lines = {
-        { id = "ca_default", text = "Because nobody comes here by choice, an' the light's poor, an' the folk who work here prefer it that way. The fishermen an' the warlocks keep to their own business, an' I keep to mine." },
+        { id = "ca_default", text = "Look how poor the light is down here. The folk who work in it prefer it that way, an' nobody comes by choice. The fishermen an' the warlocks keep to their own business, an' I keep to mine." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
@@ -630,8 +630,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Every day, an' I've half a mind tae ask ye tae call some up for me. There's an old dwarf tale that the mountain once had rivers runnin' through its halls, before the forges dried them out. I've no idea if it's true, but I'd give my best rod tae fish one." } },
       choices = {
-        { text = "A fisherman should throw back the young ones, to keep the waters full.", next = "BACK", reply = "Aye, for the lakes o' Dun Morogh would be empty if we didnae, an' my grandda taught me that.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Keep every fish you catch. The lake will always have more.", next = "BACK", reply = "That's what they said about Loch Modan, an' now the old-timers complain about the size o' the trout.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A fisherman should throw back the young ones, to keep the waters full.", next = "BACK", reply = "Aye, my grandda taught me that. Keep every fish ye catch an' the lakes o' Dun Morogh would be empty in a generation.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Keep every fish you catch. The lake will always have more.", next = "BACK", reply = "Folk said the same about Loch Modan, an' now the old-timers complain about the size o' the trout.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The forges matter more. The rivers can stay outside.", next = "BACK", reply = "Fair enough, an' the forges have earned their place, but I'd still give a great deal tae hear a river runnin' through the Commons.", fx = { align = { order = 1 } } },
         { text = "The mountain should have its rivers back, Grimnur.", next = "BACK", reply = "I'll drink tae the day it does! Though I suspect the King would have a word or two about the forges.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -648,7 +648,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a warrior posted at Menethil or Thelsamar can eat fresh from the water instead o' hard biscuit, an' a warrior who eats well fights well. Patience is the lesson, mind, an' warriors are short on it, so they need it most." } },
+      lines = { { id = "xwarcl_default", text = "Patience is the lesson, an' warriors are short on it, so they need it most. Besides, a warrior posted at Menethil or Thelsamar can eat fresh from the water instead o' hard biscuit, an' a warrior who eats well fights well." } },
       choices = {
         { text = "Patience, then. I'll learn the knots.", next = "BACK", reply = "The knots will teach ye patience faster than any drill. A fish doesnae care how strong yer arm is.", fx = { align = { order = 1 } } },
         { text = "I'll learn, but I'll catch them my own way.", next = "BACK", reply = "Yer own way, eh? Well, the fish will teach ye theirs soon enough, an' then ye'll come back an' learn mine.", fx = { align = { order = -1 } } },
@@ -669,7 +669,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than ye'd think, for fishin' is all about waitin' for the right moment an' strikin' quick. The best rogues I've known were good fishermen, an' the worst ones never sat still long enough tae learn." } },
+      lines = { { id = "xrogue_default", text = "Aye, more than ye'd think, for fishin' is all about waitin' for the right moment an' strikin' quick. The best rogues I've known were good fishermen, an' the worst ones never sat still long enough tae learn." } },
       choices = {
         { text = "Patience and timing. I'll learn both, Grimnur.", next = "BACK", reply = "Ye'll be a better rogue for it. Patience is the one thing ye cannae steal from anybody.", fx = { align = { order = 1 } } },
         { text = "I'd rather take the fish from someone else's line.", next = "BACK", reply = "Ha, I've known a few who tried, an' they all ended up in the loch, so learn tae fish yer own, it's safer.", fx = { align = { order = -1 } } },
@@ -779,7 +779,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because fish are food, an' food's life when ye're far from an inn. An' because sittin' quiet by the water is the only time some adventurers ever stop tae think, an' most o' them need it." },
+        { id = "wy_default", text = "Sittin' quiet by the water is the only time some adventurers ever stop tae think, an' most o' them need it. An' fish are food, an' food's life when ye're far from an inn." },
       },
       choices = {
         { text = "The sitting's the best part. The fish are a bonus.", next = "BACK", reply = "Ha, that's the right answer, an' ye'll make a fine fisher, for the ones who come for the sittin' always catch the most.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -841,7 +841,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I've tried, and they never answer, which Grimnur says is the whole point of fishing. I suspect a druid could tell me, but I'm afraid of what the fish would say." } },
       choices = {
-        { text = "Let the fish keep their secrets. That's fair sport.", next = "BACK", reply = "That's what Grimnur says too, and I suppose you're both right, but my curiosity keeps tugging at me like a fish on a line.", fx = { align = { honor = 1 } } },
+        { text = "Let the fish keep their secrets. That's fair sport.", next = "BACK", reply = "Grimnur says so too, and I suppose you're both right, but my curiosity keeps tugging at me like a fish on a line.", fx = { align = { honor = 1 } } },
         { text = "Use every trick you can. The fish would do the same.", next = "BACK", reply = "Ha, I like that, and I'll put it in my notes, because the fish have been out-thinking me for years and it's time I caught up.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -858,7 +858,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "That's what I'm hoping, for if it draws a fish out of the deep, it might draw a fox out of the brush. Grimnur says I'm mixing up my trades, but Grimnur's been fishing in a cave for twenty years, so I'm not sure he's the one to talk." },
+        { id = "xhuntcl_default", text = "I'm hoping so, for if it draws a fish out of the deep, it might draw a fox out of the brush. Grimnur says I'm mixing up my trades, but Grimnur's been fishing in a cave for twenty years, so I'm not sure he's the one to talk." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That's what I'm hoping, for if it draws a fish out of the deep, it might draw a fox out of the brush. Your {pet} could tell me whether it sounds right, though I'd hold on to it in case it sounds too right." },
       },
       choices = {
@@ -869,7 +869,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the ones I make for the cavern's rogues get used for all sorts of things besides fishing, and I make a point of not asking. A quiet line's a useful tool, and I'm a gnome who appreciates a useful tool." } },
+      lines = { { id = "xrogue_default", text = "A quiet line's a useful tool, and I'm a gnome who appreciates a useful tool! The ones I make for the cavern's rogues get used for all sorts of things besides fishing, and I make a point of not asking." } },
       choices = {
         { text = "Honestly, I'll only use it for fishing, Tansy. You have my word.", next = "BACK", reply = "Thank you, that's very reassuring, and I'll make you a nice one, though I'll pretend I didn't hear the honestly part.", fx = { align = { honor = 1 } } },
         { text = "Better you don't ask what it's really for.", next = "BACK", reply = "Then I won't, and I'll be very careful not to think about it, though I may sleep a little less well tonight.", fx = { align = { honor = -1 } } },
@@ -887,8 +887,8 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "Because a green glow tends to attract things that aren't fish, and I've had enough surprises in this cavern. Grimnur says I'm too cautious, but Grimnur wasn't the one who had to fish an imp out of the pool." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because a green glow tends to attract things that aren't fish, and I see one's already followed you here and is staring into my bait bucket. Grimnur says I'm too cautious, but Grimnur wasn't the one who had to fish an imp out of the pool, so please don't let it near the edge." },
+      lines = { { id = "xlock_default", text = "Grimnur wasn't the one who had to fish an imp out of the pool, was he? A green glow tends to attract things that aren't fish, and I've had enough surprises in this cavern. He says I'm too cautious." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Speaking of things that aren't fish, one's already followed you here and is staring into my bait bucket. Green glows draw that sort. Grimnur says I'm too cautious, but Grimnur wasn't the one who had to fish an imp out of the pool, so please don't let it near the edge." },
       },
       choices = {
         { text = "Ordinary lures for me, then. I'll leave the darker fishing to you.", next = "BACK", reply = "Very wise, and much safer for everyone, and if you ever do go imp-fishing, please don't do it in my cavern.", fx = { align = { light = 1 } } },
@@ -935,7 +935,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask away, and I'll keep winding this reel; I'm trying to get the drag down to a perfect three turns." },
-        { id = "h_again2", text = "Ask me anything about lures, and I'll tell you more than you wanted." },
+        { id = "h_again2", text = "Lures are my favourite, and I'll tell you more about them than you wanted." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },

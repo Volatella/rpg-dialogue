@@ -64,7 +64,7 @@ P:NPC {
     },
     op_wc_respect = {
       lines = {
-        { id = "opwr_default", text = "Then you understand him better than half my grunts do. The Horde is more than orcs now, and some of the old ones still haven't learned that." },
+        { id = "opwr_default", text = "Better than half my grunts understand him. The Horde is more than orcs now, and some of the old ones still haven't learned that." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -107,13 +107,13 @@ P:NPC {
       lines = { { id = "dt_default", text = "They fight it, mostly. The jungle bites back, and they bite harder. But I have told them not to burn what they cannot eat, and they listen, because I am the one who feeds them." } },
       choices = {
         { text = "That is wise. The land remembers who burned it.", next = "BACK", reply = "It does, and so do the orcs who remember Draenor's red dust. I will keep the axes off the old trees, as long as the trolls let me.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A war camp has no room for such worries.", next = "BACK", reply = "Then you've never seen a camp burn because a grunt chopped the wrong tree. Worries keep us alive, druid, and I keep mine close.", fx = { align = { honor = -1 } } },
+        { text = "A war camp has no room for such worries.", next = "BACK", reply = "I've seen a camp burn because a grunt chopped the wrong tree, druid. Worries keep us alive, and I keep mine close.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because they want us gone, and they're waiting for the moment our walls are thin enough to break. If you can slip into their camps and learn when they mean to strike, Grom'gol will hold, and that's all I ask." } },
+      lines = { { id = "xrogue_default", text = "Waiting for weakness. They want us gone, and they watch for the day our walls are thin enough to break. Slip into their camps and learn when they mean to strike, and Grom'gol will hold. That is all I ask." } },
       choices = {
         { text = "I'll find their plans and bring them back.", next = "BACK", reply = "Do that, and you will save more grunts than a hundred axes. Bring me their plans, and I will see you honored at the fire.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Better to strike them first, before they can plan.", next = "BACK", reply = "A good instinct, but blind, and blind strikes in this jungle end in a cookpot. Find their plans first, then we strike together.", fx = { align = { order = -1 } } },
@@ -176,8 +176,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I don't care what you pray to, only whether you're here to work, because the road to Stonard needs keeping." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, {class}; the next caravan won't guard itself." },
-        { id = "h_again2", text = "Speak, then, but speak while you walk if you can." },
+        { id = "h_again", text = "Be quick about it, {class}; the next caravan won't guard itself." },
+        { id = "h_again2", text = "Walk with me if you can, and talk while we walk." },
       },
       choices = {
         { text = "There are humans all over this jungle, Commander.", next = "hu_view" },
@@ -215,10 +215,10 @@ P:NPC {
     },
     grom_cenarius = {
       lines = {
-        { id = "gc_default", key = true, text = "Because he killed Cenarius, their forest god, when the elves came at our woodcutters in Ashenvale, and he did it with Mannoroth's strength in his arms. Some grunts call that a shame, but I call it the first blow the Horde ever struck for its own survival in Kalimdor, and I'd strike it again." },
+        { id = "gc_default", key = true, text = "He killed Cenarius, their forest god, when the elves came at our woodcutters in Ashenvale, and he did it with Mannoroth's strength in his arms. Some grunts call that a shame. I call it the first blow the Horde ever struck for its own survival in Kalimdor, and I would strike it again." },
       },
       choices = {
-        { text = "Grom did what he had to. So would I.", next = "BACK", reply = "Then you'd have fit in the Warsong, and you'll fit here. The elves can hate us for it as long as they like, because we're still standing.", fx = { align = { light = -1 }, opinion = { grom = "hero", night_elves = "hate" } } },
+        { text = "Grom did what he had to. So would I.", next = "BACK", reply = "The Warsong would have taken you, and so will I. The elves can hate us for it as long as they like, because we're still standing.", fx = { align = { light = -1 }, opinion = { grom = "hero", night_elves = "hate" } } },
         { text = "Killing their god with demon blood is nothing to be proud of.", next = "BACK", reply = "You sound like Mok'thardin at his fire, and he's earned the right to say it. I'll not stop you either, but don't say it in front of the grunts who carved that name.", fx = { align = { light = 1 }, opinion = { grom = "mixed" } } },
         { text = "Do the elves have any right to their grudge?", next = "grom_right" },
       },
@@ -241,7 +241,7 @@ P:NPC {
       choices = {
         { text = "Who's hitting the caravans?", next = "road_raiders" },
         { text = "You speak of Stonard like it's home.", next = "road_stonard" },
-        { text = "Then I'll help you count.", next = "BACK", reply = "Then you have my thanks, and a place at the fire when the next caravan rolls in safe. Every one we count is a life saved.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then I'll help you count.", next = "BACK", reply = "For that you'll have my thanks, and a place at the fire when the next caravan rolls in safe. Every one we count is a life saved.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "Stonard's caravans are someone else's problem.", next = "BACK", reply = "Someone else's problem is how the Horde lost its way before, {class}. Stonard is ours, and so are its caravans.", fx = { align = { honor = -1 } } },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "Understood, Commander.", next = "BACK", reply = "Good. Wear the word well, and the grunts will follow you into the green without a second thought.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'm nobody's grunt, Commander.", next = "BACK", reply = "Then you will be nobody in my camp, and nobody eats last. Prove yourself on the wall and I'll find a better word.", fx = { align = { order = -1 } } },
+        { text = "I'm nobody's grunt, Commander.", next = "BACK", reply = "Nobody, then, and nobody eats last in my camp. Prove yourself on the wall and I'll find a better word.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -346,7 +346,7 @@ P:NPC {
       },
       choices = {
         { text = "They're not my people anymore.", next = "BACK", reply = "Then they will learn what that choice costs, and you will be the one to teach it. The Darkspear chose the Horde, and the Horde chose them back.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "Some of them still are.", next = "BACK", reply = "Then you carry a hard burden, and I will not make it heavier. Fight where your heart lets you, and leave the rest to my grunts.", fx = { align = { order = -1 }, affinity = 1, trait = { kind = 1 } } },
+        { text = "Some of them still are.", next = "BACK", reply = "A hard burden, and I will not make it heavier. Fight where your heart lets you, and leave the rest to my grunts.", fx = { align = { order = -1 }, affinity = 1, trait = { kind = 1 } } },
       },
     },
     orc_mage = {
@@ -355,7 +355,7 @@ P:NPC {
       },
       choices = {
         { text = "My fire knows where to land.", next = "BACK", reply = "See that it does, young one, or the whole camp will remember the day it didn't. I'll keep an eye on you all the same.", fx = { align = { light = -1 }, affinity = 1, trait = { proud = 1 } } },
-        { text = "It troubles me too, sometimes.", next = "BACK", reply = "Then you are wiser than most who carry it. Keep that trouble close, and it will keep you honest.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "It troubles me too, sometimes.", next = "BACK", reply = "Wiser than most who carry it, then. Keep that trouble close, and it will keep you honest.", fx = { affinity = 2, align = { light = 1 } } },
       },
     },
     skyborne = {
@@ -387,7 +387,7 @@ P:NPC {
     },
     k_hunter = {
       lines = {
-        { id = "xhu_default", text = "Then you'll be more use than my whole north wall, because the raptors don't respect a wall but they respect a hunter. Thin out the lashtails between here and the river and I'll count one more caravan through every week." },
+        { id = "xhu_default", text = "Splendid, a hunter is worth more than my whole north wall, because the raptors don't respect a wall but they respect a hunter. Thin out the lashtails between here and the river and I'll count one more caravan through every week." },
         { id = "xhu_head", when = { origin = "troll_headhunter" },
           text = "A headhunter, back in the jungle that made your people. The lashtails between here and the river are yours, and so are any Bloodscalp you find, though Nimboya will want to count the heads." },
       },
@@ -679,8 +679,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one with the Light, mon. I hear the Forsaken have strange priests now, but you be stranger still." },
       },
       again = {
-        { id = "h_again", text = "What else? Nimboya be listenin', but not for long." },
-        { id = "h_again2", text = "Ask, den, and I tell you what I can." },
+        { id = "h_again", text = "Nimboya be listenin', but not for long, so speak." },
+        { id = "h_again2", text = "I tell you what I can, so let's hear it." },
       },
       choices = {
         { text = "What do you make of humans, Nimboya?", next = "hu_view" },
@@ -726,7 +726,7 @@ P:NPC {
     },
     yenniku_trust = {
       lines = {
-        { id = "yt_default", text = "The chief send me from distant Orgrimmar back to this jungle, and that be trust enough. If I fail him, I don't go back, so I don't fail him." },
+        { id = "yt_default", text = "The chief send me from distant Orgrimmar back to this jungle, and that be trust enough. Failin' him means no road home, so I don't fail him." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 1, learn = { "yenniku" } } } },
     },
@@ -782,7 +782,7 @@ P:NPC {
 
     kin = {
       lines = {
-        { id = "k_default", text = "Then you hear me as kin, not as some hired axe. The chief need his son's spirit back from whoever hold it, and every Darkspear who help be standing with Vol'jin himself." },
+        { id = "k_default", text = "You hear me as kin, not as some hired axe. The chief need his son's spirit back from whoever hold it, and every Darkspear who help be standing with Vol'jin himself." },
       },
       choices = {
         { text = "For Vol'jin, then.", next = "BACK", reply = "For Vol'jin, and for every Darkspear who ever lose kin to the Bloodscalp. The loa walk with you, {g:brother|sister}.", fx = { affinity = 3, align = { order = 1 } } },
@@ -880,7 +880,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a warrior hide nothing, mon, you stand in the open and shout who you be, and the spirits respect that more than any whisper. The Bloodscalp hide behind their juju, and that be why the spirits laugh at them." } },
+      lines = { { id = "xwarcl_default", text = "You stand in de open and shout who you be, mon, and de spirits respect dat more than any whisper. A warrior hide nothin'. De Bloodscalp hide behind deir juju, and dat be why de spirits laugh at dem." } },
       choices = {
         { text = "I'll fight in the open. There's no shame in being seen.", next = "BACK", reply = "Dat be the warrior's honor, and the spirits love it, mon. Shout loud and fight proud, and they be cheering.", fx = { align = { honor = 1 } } },
         { text = "Laughing spirits or not, I'll use whatever wins.", next = "BACK", reply = "Then the spirits laugh, mon, and keep laughing, but they also remember. Win if you must, but watch who be laughing.", fx = { align = { honor = -1 } } },
@@ -931,7 +931,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because it be taking power from the air without asking, mon, and the spirits be very touchy about manners. Kin'weelay asks before he takes, and that be why the spirits still talk to him, even when they be rude about it." } },
+      lines = { { id = "xmage_default", text = "Manners, mon! De spirits be very touchy about dem, and a mage take power from de air without askin'. Kin'weelay ask before he take. Dat be why de spirits still talk to him, even when dey be rude about it." } },
       choices = {
         { text = "Then I'll ask before I take. Manners matter.", next = "BACK", reply = "Dat be the right way, mon, and the spirits will like you better. A please and a thank you go a long way with the loa.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Power belongs to those who can take it.", next = "BACK", reply = "Then the spirits take it back, mon, and with interest. Power not belong to anybody, it just visit.", fx = { align = { order = -1 } } },
@@ -968,7 +968,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? The spirits got more answers, if they in the mood." },
-        { id = "h_again2", text = "Go on, mon, Kin'weelay still here, and so be the spirits." },
+        { id = "h_again2", text = "Kin'weelay still here, mon, and so be the spirits." },
       },
       choices = {
         { text = "Do the jungle's spirits trust Horde shamans, or only the Darkspear?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1208,9 +1208,9 @@ P:NPC {
     },
     xpt_mokthardin = {
       big = true,
-      lines = { { id = "xpt_mokthardin_default", text = "Because the trolls here have bled this land for their gods for longer than any orc has lived, and the earth remembers every drop. Ask your shaman to listen closely while you hunt, because a war band that ignores the spirits in this jungle tends not to come home." } },
+      lines = { { id = "xpt_mokthardin_default", text = "The trolls here have bled this land for their gods longer than any orc has lived, and the earth remembers every drop. Let your shaman listen closely while you hunt. A war band that ignores the spirits in this jungle tends not to come home." } },
       choices = {
-        { text = "We'll respect the spirits. The land deserves that much.", next = "BACK", reply = "Then you have learned in a day what took me a season in this jungle. Treat the spirits as elders, and one day the land may let the Horde call it home.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "We'll respect the spirits. The land deserves that much.", next = "BACK", reply = "It took me a season in this jungle to learn what you learned in a day. Treat the spirits as elders, and one day the land may let the Horde call it home.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The spirits can wait. We came to fight trolls.", next = "BACK", reply = "The spirits will wait, young one, because they have waited ten thousand years already. But they will remember how you fought, and so will the earth under your feet.", fx = { align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1263,14 +1263,14 @@ P:NPC {
     druid_talk = {
       lines = { { id = "dt_default", text = "The Gurubashi trolls call on gods that were old before the Horde came to this world. Their priests wake things in the jungle that should sleep. We watch them, and we do not sleep well either." } },
       choices = {
-        { text = "Then we must calm the spirits before they turn on everyone.", next = "BACK", reply = "Then you understand what a shaman carries out here. If we do not calm them, the jungle will burn, and it will not ask whose banner stands in it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we must calm the spirits before they turn on everyone.", next = "BACK", reply = "Now you understand what a shaman carries out here. Leave them angry and the jungle will burn, and it will not ask whose banner stands in it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let the trolls drown in their own gods.", next = "BACK", reply = "They may drown, but old gods do not stop at the shore of one tribe. The land is one body, druid, and its anger will reach Grom'gol too.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the trolls bound dark magic into the jungle long ago, and it still lives in the panthers and raptors, making them crueler than nature intended. I hunt the strongest of them, so the jungle can heal, and a quiet hunter is worth three loud ones." } },
+      lines = { { id = "xrogue_default", text = "Cruelty that nature never intended lives in the panthers and raptors here. Long ago the trolls bound dark magic into this jungle, and it lingers in the beasts. I hunt the strongest of them so the jungle can heal. A quiet hunter is worth three loud ones." } },
       choices = {
         { text = "I'll hunt them quietly and help the jungle heal.", next = "BACK", reply = "Then hunt quietly and with care, and the jungle will count you a friend. Each tainted beast laid to rest is a little of the old curse lifted.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Leave the beasts be. The jungle's cruelty is its own.", next = "BACK", reply = "The jungle's cruelty is not its own here, rogue, it was poured into it by troll priests. Leave the beasts alone and the curse only spreads further.", fx = { align = { light = -1 } } },
@@ -1281,7 +1281,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Any seeker can learn, if they are willing to listen more than they speak. The elements teach patience and balance, and I have known mages who would have done well to learn both before they learned fire." } },
       choices = {
-        { text = "Then I'll learn patience first.", next = "BACK", reply = "Then you have already begun, and most never do. Listen to the wind for a season, and the fire will come when it is ready.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll learn patience first.", next = "BACK", reply = "Already you have begun, and most never do. Listen to the wind for a season, and the fire will come when it is ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fire comes first, and patience can wait.", next = "BACK", reply = "Fire that comes before patience burns the hand that calls it, and I have seen it happen. The elements are slow to forgive the impatient.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1311,7 +1311,7 @@ P:NPC {
         { id = "hum_s_default", text = "Not sympathy, but memory. We came through the Dark Portal as invaders and burned Stormwind to the ground before any human ever built a camp for us, and Thrall says an orc who forgets that is only waiting to become Blackmoore." },
       },
       choices = {
-        { text = "Thrall is right. We were the invaders first.", next = "BACK", reply = "Then you understand what the Warchief asks of us, and why it is so hard. Remember it in the jungle, and walk gently past their camp.", fx = { align = { honor = 1 }, opinion = { humans = "mixed" } } },
+        { text = "Thrall is right. We were the invaders first.", next = "BACK", reply = "Few understand what the Warchief asks of us, or why it is so hard. Remember it in the jungle, and walk gently past their camp.", fx = { align = { honor = 1 }, opinion = { humans = "mixed" } } },
         { text = "Whatever we did, the camps paid it back tenfold.", next = "BACK", reply = "Many say so, and I will not argue the arithmetic of suffering with you. But a debt you count that carefully is a debt you mean to collect, young one.", fx = { align = { honor = -1 }, opinion = { humans = "hate" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1341,7 +1341,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "There's more you wish to know? The fire has time, and so do I." },
-        { id = "h_again2", text = "Ask. The elements are in no hurry tonight." },
+        { id = "h_again2", text = "The elements are in no hurry tonight, and neither am I." },
       },
       choices = {
         { text = "What do you make of humans, Far Seer?", next = "hu_view" },
@@ -1465,7 +1465,7 @@ P:NPC {
 
     shaman = {
       lines = {
-        { id = "sh_default", text = "Then you know the jungle is never silent. Water presses in from every side here, and fire sulks under the damp, so call on it gently or it won't come at all." },
+        { id = "sh_default", text = "The jungle is never silent. Water presses in from every side here, and fire sulks under the damp, so call on it gently or it won't come at all." },
       },
       choices = { { text = "I'll remember that.", next = "BACK", fx = { affinity = 2, trait = { cautious = 1 } } } },
     },
@@ -1593,7 +1593,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a spell is over in an instant, and a good story lasts all night. Out here, with the trolls on the ridges and the beasts in the trees, a long night needs a long story, and I've heard enough short ones." } },
+      lines = { { id = "xmage_default", text = "A long night needs a long story, and out here, with trolls on the ridges and beasts in the trees, every night is long. A spell is over in an instant. I have heard enough short ones." } },
       choices = {
         { text = "I'll tell you a long one, then.", next = "BACK", reply = "Then pull up a stool, mage, because the night is long and the rain won't stop. The grunts need a long story more than they need sleep.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A spell is quicker. Let me light it and be done.", next = "BACK", reply = "Light it, then, and you'll be warm for a moment and bored for the rest of the night. Stay and listen afterward, and you might learn what a fire is for.", fx = { align = { order = -1 } } },

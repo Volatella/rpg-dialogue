@@ -90,7 +90,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "Then you've walked past the towers the Stonemasons raised there, and you know the city never paid them in full. I've nothing against the Mage Quarter, but I'd not have you think Stormwind's hands were ever as clean as its streets." } },
+      lines = { { id = "xma_default", text = "You've walked past the towers the Stonemasons raised there, and you know the city never paid them in full. I've nothing against the Mage Quarter, but I'd not have you think Stormwind's hands were ever as clean as its streets." } },
       choices = {
         { text = "The Masons were wronged, but VanCleef's road is worse.", next = "BACK", reply = "That's my thinking exactly, and I'm glad to hear it from someone who's seen the towers. A wrong can be righted without burning a farmhouse.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The nobles cheated them. Stormwind earned this.", next = "BACK", reply = "Earned a wrong, maybe, but not this, not burned farms and dead families. The farmers never cheated anyone.", fx = { align = { order = -1 } } },
@@ -100,7 +100,7 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I fought the Horde when its warlocks were burning Lordaeron, so I'll not thank you for that. Still, I lead a militia of farmers and broken men, and I'll judge you by what you do on this hill, not by what follows you onto it." } },
       choices = {
-        { text = "Judge me, then. I'll answer for every deed.", next = "BACK", reply = "Then you'll have a place here, and I'll be watching every deed. That's fair to both of us.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Judge me, then. I'll answer for every deed.", next = "BACK", reply = "Fair enough. You'll have a place here, and I'll be watching every deed. That's fair to both of us.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll do whatever wins, Gryan, however it looks.", next = "BACK", reply = "However it looks matters, out here, because the farmers are watching. Win the right way or don't come back to my hill.", fx = { align = { honor = -1 } } },
         { text = "Tell me about the People's Militia.", next = "militia" },
       },
@@ -218,8 +218,8 @@ P:NPC {
           text = "I'll take any help Westfall can get, but I'll not pretend I'm glad to see you. Speak your piece." },
       },
       again = {
-        { id = "h_again", text = "What else is on your mind? Ask it now, while it's quiet; quiet hours never last long out here." },
-        { id = "h_again2", text = "Go on, the map will keep for a minute." },
+        { id = "h_again", text = "It's quiet now; quiet hours never last long out here." },
+        { id = "h_again2", text = "The map will keep for a minute. What is it?" },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away; I'm up until the watch changes anyway." },
       },
       choices = {
@@ -308,7 +308,7 @@ P:NPC {
       choices = {
         { text = "And you came back for it.", next = "back" },
         { text = "Some folk must still hold out.", next = "holdouts" },
-        { text = "I'll help you take it back.", next = "BACK", reply = "Then you're welcome at Sentinel Hill, and I'll be glad of the help. Every Defias you drive off this land is one more family that might come home.", fx = { affinity = 2, learn = { "westfall" }, align = { order = 1 } } },
+        { text = "I'll help you take it back.", next = "BACK", reply = "Every hand helps. Every Defias you drive off this land is one more family that might come home, and you're welcome at Sentinel Hill.", fx = { affinity = 2, learn = { "westfall" }, align = { order = 1 } } },
         { text = "Maybe the Defias have earned a share of it.", next = "BACK", reply = "A share of what, the graves they've dug? I'll hear that from a farmer who lost nothing, and I've yet to meet one.", fx = { align = { order = -1 } } },
       },
     },
@@ -454,7 +454,7 @@ P:NPC {
       choices = {
         { text = "They were cheated. Can you blame them?", next = "masons_blame" },
         { text = "No grievance excuses murder.", next = "BACK", reply = "No, it doesn't, and I'll say so to their faces if I ever get the chance. Thank you for seeing it.", fx = { affinity = 1, align = { order = 1 }, opinion = { defias = "hardline" } } },
-        { text = "The nobles cheated them first, and I'd have fought too.", next = "BACK", reply = "Then you'd have been wrong, as they are. Fight the nobles if you must, but leave the farmers out of it.", fx = { align = { order = -1 } } },
+        { text = "The nobles cheated them first, and I'd have fought too.", next = "BACK", reply = "And been wrong, as they are. Fight the nobles if you must, but leave the farmers out of it.", fx = { align = { order = -1 } } },
         { text = "Masons built the Cathedral I pray in.", next = "masons_cathedral", when = { class = "PRIEST" } },
       },
     },
@@ -465,7 +465,7 @@ P:NPC {
     masons_cathedral = {
       lines = { { id = "mc_default", text = "Then pray for them there, and for the farmers they've robbed as well. If the Light can hold both at once, it's bigger than I am." } },
       choices = {
-        { text = "It is. I'll pray for both.", next = "BACK", reply = "Then your faith is stronger than mine. I'm grateful someone can.", fx = { affinity = 2, align = { light = 2 } } },
+        { text = "It is. I'll pray for both.", next = "BACK", reply = "Stronger faith than mine, that. I'm grateful someone has it.", fx = { affinity = 2, align = { light = 2 } } },
         { text = "I'll pray for the farmers. The thieves chose their road.", next = "BACK", reply = "That's fair, and it's what I'd do, if I could pray at all. The farmers will thank you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -503,7 +503,7 @@ P:NPC {
     },
 
     paladin = {
-      lines = { { id = "pa_default", text = "Then you know what it asks of a man. The Order's been scattered since Lordaeron, but the oath didn't scatter with it." } },
+      lines = { { id = "pa_default", text = "You know what it asks of a man. The Order's been scattered since Lordaeron, but the oath didn't scatter with it." } },
       choices = {
         { text = "The Light must feel far away out here.", next = "paladin_light" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -542,7 +542,7 @@ P:NPC {
     },
 
     farmhand = {
-      lines = { { id = "fh_default", text = "Then you've come home. Don't tell me which farm, though, or I'll have to tell you who sleeps in it now." } },
+      lines = { { id = "fh_default", text = "Welcome home, then. Don't tell me which farm, though, or I'll have to tell you who sleeps in it now." } },
       choices = { { text = "Thieves, I suppose.", next = "farmhand_home" } },
     },
     farmhand_home = {
@@ -554,7 +554,7 @@ P:NPC {
     },
 
     noble = {
-      lines = { { id = "nb_default", text = "Then you know the men who decided we could wait. Tell them Westfall's still waiting. Tell them we've stopped being polite about it." } },
+      lines = { { id = "nb_default", text = "So you know the men who decided we could wait. Tell them Westfall's still waiting. Tell them we've stopped being polite about it." } },
       choices = {
         { text = "Not all of us forgot you.", next = "noble_defend" },
         { text = "I'm ashamed of them.", next = "BACK", reply = "Shame's a start, but I'd rather have a letter in their hands. Tell them anyway.", fx = { affinity = 2, align = { honor = 1 } } },
@@ -633,7 +633,7 @@ P:NPC {
       },
     },
     warrior2 = {
-      lines = { { id = "warrior2_l", text = "Then you'll be the first soldier this province has seen in a season. Come back and tell me who blinked first." } },
+      lines = { { id = "warrior2_l", text = "First soldier this province has seen in a season, you are. Come back and tell me who blinked first." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     warrior_march = {
@@ -671,7 +671,7 @@ P:NPC {
     },
     mason_child = {
       big = true,
-      lines = { { id = "mason_child_l", text = "Then your father was wronged, and I'll say so to anyone in Stormwind who'll listen. But some of the men he laid stone beside are out there in red masks, and I've buried farmers they killed, so that's as far as I can go." } },
+      lines = { { id = "mason_child_l", text = "Your father was wronged, and I'll say so to anyone in Stormwind who'll listen. But some of the men he laid stone beside are out there in red masks, and I've buried farmers they killed, so that's as far as I can go." } },
       choices = {
         { text = "He never wore a mask. He stayed honest.", next = "mason_child2" },
         { text = "The masks are what the nobles bought with their debts.", next = "BACK", reply = "They are, and that's the bitterest part of it. I'll still fight them, but I'll not forget why they're masked.", fx = { affinity = -1, align = { order = -1 } } },
@@ -698,8 +698,8 @@ P:NPC {
         { id = "gxs_warm", when = { disposition = { min = 70 } }, text = "For you I'll make the time, and I'll answer straighter than I would for most. Sit on that crate; it's the only one the wind hasn't claimed." },
       },
       again = {
-        { id = "gxs_again", text = "What else? The wind's picking up, so ask it quick." },
-        { id = "gxs_again2", text = "Go on, then. I've answered worse questions from Danuvin before breakfast." },
+        { id = "gxs_again", text = "The wind's picking up, so ask it quick." },
+        { id = "gxs_again2", text = "I've answered worse questions from Danuvin before breakfast. Let's hear it." },
       },
       choices = {
         { text = "What took a Westfall lad away to war?", next = "gr_north" },
@@ -941,7 +941,7 @@ P:NPC {
     },
     gr_guard2 = {
       lines = {
-        { id = "gxw2_default", text = "That's what I thought, and it's no more than I expected, but I'm glad to hear it from someone who'd know. Stay on the hill a while, then, because a soldier who's walked a city beat knows how to keep a watch, and my farmers keep theirs by guessing." },
+        { id = "gxw2_default", text = "I thought as much, and it's no more than I expected, but I'm glad to hear it from someone who'd know. Stay on the hill a while, then, because a soldier who's walked a city beat knows how to keep a watch, and my farmers keep theirs by guessing." },
       },
       choices = {
         { text = "I'll take a watch, Commander.", next = "BACK", fx = { affinity = 2, standing = { sentinel_hill = 1 } } },

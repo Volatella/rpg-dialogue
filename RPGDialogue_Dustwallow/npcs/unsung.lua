@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Everything that isn't nailed down, and the nails too, given a month. Maybe you could have a word with it, since nobody in Theramore has ever won an argument with the weather." } },
       choices = {
         { text = "I'll ask it kindly. The marsh only wants respect.", next = "BACK", reply = "Oh, would you? I've tried shouting at it and I've tried crying at it, so asking kindly might be the one thing I haven't done.", fx = { align = { light = 1 } } },
-        { text = "The marsh can rot. I'll buy more oilcloth.", next = "BACK", reply = "That's what I said last spring, dear, and the oilcloth rotted too. Buy it here, at least, and I'll throw in a scolding for the weather.", fx = { align = { light = -1 } } },
+        { text = "The marsh can rot. I'll buy more oilcloth.", next = "BACK", reply = "I said so last spring, dear, and the oilcloth rotted too. Buy it here, at least, and I'll throw in a scolding for the weather.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -58,7 +58,7 @@ P:NPC {
       },
       choices = {
         { text = "Caution keeps a hunter alive. I'll watch the logs.", next = "BACK", reply = "Good, the logs will be disappointed. Come back and buy your arrows from me, and tell me how many of them bit.", fx = { align = { order = 1 } } },
-        { text = "Fear's for townsfolk. I'll take my chances out there.", next = "BACK", reply = "That's what they all say, right up until the log opens its mouth. Take some bandages anyway, they're on the shelf by the door.", fx = { align = { order = -1 } } },
+        { text = "Fear's for townsfolk. I'll take my chances out there.", next = "BACK", reply = "Brave talk, right up until the log opens its mouth. Take some bandages anyway, they're on the shelf by the door.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -84,7 +84,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Tar, prayer, and selling fast, in that order. One of the Circle told me the marsh only takes back what we borrowed from it, which was lovely to hear and no help whatsoever with my rope." } },
       choices = {
-        { text = "Keep fighting it. That's how cities get built.", next = "BACK", reply = "That's what my mother said about Kul Tiras, and look how that turned out. I'll keep fighting it, dear, with tar and a smile.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep fighting it. That's how cities get built.", next = "BACK", reply = "My mother said the same about Kul Tiras, and look how that turned out. I'll keep fighting it, dear, with tar and a smile.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The druid was right. Work with the marsh, not against it.", next = "BACK", reply = "Maybe so, and maybe one day I'll learn how. Until then, I'm selling rope as fast as the marsh can rot it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Everything, dear, my hinges, my scales and my good scissors, all of it. Hans Weston the armorer says I should keep it all greased, and Piter the weaponsmith says I should keep it all dry, and between the two of them I've decided to buy new scissors every spring." } },
       choices = {
         { text = "I'll keep my armor oiled and stop complaining, then.", next = "BACK", reply = "Ha, that's the spirit, though I'll keep complaining for the both of us. Oil's on the second shelf, dear.", fx = { align = { order = 1 } } },
-        { text = "Let it rust. I'll buy new steel when it fails.", next = "BACK", reply = "Then you'll be my best customer, and my favourite. New steel's in the back, when you need it.", fx = { align = { order = -1 } } },
+        { text = "Let it rust. I'll buy new steel when it fails.", next = "BACK", reply = "Oh, my best customer, and my favourite! New steel's in the back, when you need it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -136,7 +136,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I don't stock totems, I'm afraid, but I have plenty of oilcloth, and the marsh will eat yours by the end of the week." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? I'm only stacking flour sacks; I can listen." },
+        { id = "h_again", text = "I'm only stacking flour sacks, dear; I can listen." },
         { id = "h_again2", text = "Yes, dear? Ask away." },
       },
       choices = {
@@ -252,7 +252,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Give me a week and dry weather, which means give me a month. I'd like to try, because a shaman with a stout shield is a sight the raptors won't forget." } },
       choices = {
         { text = "Take your time. Good work is worth the wait.", next = "BACK", reply = "That's kind of you, and the shield will be better for it. I'll send word when the weather turns.", fx = { align = { honor = 1 } } },
-        { text = "I need it now. Cut whatever corners you must.", next = "BACK", reply = "Then you'll get a shield that cracks in the first rain, and I'll not put my name on it. A week, friend, and a dry one.", fx = { align = { honor = -1 } } },
+        { text = "I need it now. Cut whatever corners you must.", next = "BACK", reply = "Cut corners and you'll get a shield that cracks in the first rain, and I'll not put my name on it. A week, friend, and a dry one.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -288,7 +288,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because it gets in the way of their hand-waving, they tell me, and they'd rather a ward than a breastplate. I've seen what a raptor does to a ward when the mage is tired, so I keep a bit of hope that one of you will listen to me someday." } },
+      lines = { { id = "xmage_default", text = "Hand-waving, they tell me. Armor gets in the way of it, and they'd rather a ward than a breastplate. I've seen what a raptor does to a ward when the mage is tired, so I keep a bit of hope that one of you will listen to me someday." } },
       choices = {
         { text = "A ward has served me well enough. I'll trust it.", next = "BACK", reply = "It may, until the day you're tired and the raptor isn't. I'll keep a breastplate on the rack for you, just in case.", fx = { align = { order = -1 } } },
         { text = "You're right. I'll be careful out there and heed your advice.", next = "BACK", reply = "Well, there's a first, and I'll remember it fondly. Come back and I'll fit you something light enough to wave your hands in.", fx = { affinity = 1, align = { order = 1 } } },
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Oil it every night, dry the straps by the fire, and never, ever sleep in it out in the marsh, no matter how tired you are. The Light may keep your spirit clean, friend, but it's never once kept rust off a gorget." } },
       choices = {
         { text = "Discipline every night. Armor is a duty like any other.", next = "BACK", reply = "That's the right attitude, and I wish more of the guard had it. Oil it every night, as I said.", fx = { align = { order = 1 } } },
-        { text = "I'll fight in what I've got and worry about rust later.", next = "BACK", reply = "Then you'll be worrying about it in a fortnight, friend, I promise. Come back when it squeaks.", fx = { align = { order = -1 } } },
+        { text = "I'll fight in what I've got and worry about rust later.", next = "BACK", reply = "You'll be worrying about it in a fortnight, friend, I promise. Come back when it squeaks.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -317,7 +317,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Worse, if you can believe it, because leather rots where steel only rusts. I'd tell you to oil whatever you wear twice a week, but you druids just change into something with a pelt and forget about it, which I find terribly unfair." } },
       choices = {
-        { text = "Good work deserves care. Oil your gear.", next = "BACK", reply = "That's what I tell everyone, and I'm glad someone listens. Oil it twice a week, and it'll outlast you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Good work deserves care. Oil your gear.", next = "BACK", reply = "I tell everyone so, and I'm glad someone listens. Oil it twice a week, and it'll outlast you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Gear wears out. Let it, and buy new.", next = "BACK", reply = "Then I'll be glad of the business, and sorry for the leather. Come back when it rots.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -351,8 +351,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman in mail. You'll want a shield that can take a bit of lightning, I expect, and I've never been asked for one before." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got plates cooling." },
-        { id = "h_again2", text = "Speak up. The hammer drowns out quiet voices." },
+        { id = "h_again", text = "I've got plates cooling, so make it quick." },
+        { id = "h_again2", text = "Raise your voice; the hammer drowns out quiet ones." },
       },
       choices = {
         { text = "Good armor honors the smith who makes it.", next = "BACK", reply = "It does, and a smith who forgets that soon finds his name on cracked plate. I'd rather be remembered for the ones that held.", fx = { align = { honor = 1 } } },
@@ -414,7 +414,7 @@ P:NPC {
     },
     smith = {
       lines = {
-        { id = "s_default", text = "Then you'll know what the damp does to a quench. Hammer your pieces thicker at the joints than you would up north, and never leave them unoiled overnight, or you'll be starting over in the morning." },
+        { id = "s_default", text = "Out here you'll learn what the damp does to a quench. Hammer your pieces thicker at the joints than you would up north, and never leave them unoiled overnight, or you'll be starting over in the morning." },
       },
       choices = {
         { text = "Good advice. Thank you.", next = "BACK", fx = { affinity = 1 } },
@@ -546,7 +546,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Once, a set of iron caps for staves, and the druid who ordered them asked me to forge them without a single sharp edge. I've thought about it often since, a weapon made to keep from killing, and I'm still not sure I understood him." } },
       choices = {
         { text = "Mercy in steel is still mercy. He was wise.", next = "BACK", reply = "I think so too, now that I've had years to think on it. I'd make him another set gladly.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A weapon that won't kill is only a walking stick.", next = "BACK", reply = "That's what I thought at the time, and I'm not sure I was wrong. Still, he paid well, and he seemed happy.", fx = { align = { light = -1 } } },
+        { text = "A weapon that won't kill is only a walking stick.", next = "BACK", reply = "I thought so at the time, and I'm not sure I was wrong. Still, he paid well, and he seemed happy.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -580,7 +580,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else you need from the weapon racks?" },
-        { id = "h_again2", text = "Ask away; Hans does the shouting in this part of town, not me." },
+        { id = "h_again2", text = "Hans does the shouting in this part of town, not me." },
       },
       choices = {
         { text = "Peace with the Horde is worth trying for.", next = "BACK", reply = "It is. Lady Proudmoore believes it, and so do I.", fx = { align = { light = 1 } } },

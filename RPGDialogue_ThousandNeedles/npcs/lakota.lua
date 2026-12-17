@@ -58,7 +58,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else? Quickly, please." },
-        { id = "h_again2", text = "Ask, but keep your voice down; the Grimtotem have ears like wolves." },
+        { id = "h_again2", text = "Keep your voice down; the Grimtotem have ears like wolves." },
       },
       choices = {
         { text = "Arnak's dead, Lakota. He won't hurt you again.", next = "dd_arnak", when = { questDone = TODO_QUEST("Wanted - Arnak Grimtotem") } },
@@ -78,7 +78,7 @@ P:NPC {
       lines = { { id = "grim_up_d", text = "Watching Freewind Post, mostly, and talking about it as if it were already theirs. They say the Needles belong to the Grimtotem alone, and that the tribes who follow Cairne have sold themselves to the orcs." } },
       choices = {
         { text = "They know Freewind's patrols, then?", next = "grim_patrols" },
-        { text = "Talk like that ends in blood.", next = "BACK", reply = "That's what my brother said, the night before. Please, let's not talk of it here." },
+        { text = "Talk like that ends in blood.", next = "BACK", reply = "My brother said so, the night before. Please, let's not talk of it here." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -105,7 +105,7 @@ P:NPC {
       },
     },
     after_carry = {
-      lines = { { id = "after_carry_d", text = "I know, and you're kind to say it. But if I don't speak, nobody will, and Arnak will just be another name the Grimtotem whisper about with pride." } },
+      lines = { { id = "after_carry_d", text = "I know, and you're kind to say it. But silence is how the Grimtotem win. Nobody else will speak, and Arnak will just be another name they whisper about with pride." } },
       choices = {
         { text = "Then speak loudly, Lakota.", next = "BACK", reply = "I will. My brother would want me to." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -119,7 +119,7 @@ P:NPC {
       },
     },
     arnak = {
-      lines = { { id = "a_default", text = "Because he wanted me, and because the Grimtotem think they can take whatever they want from the other tribes. He keeps telling me I'll learn to love him, as though that were the kind of thing anyone learns." } },
+      lines = { { id = "a_default", text = "The Grimtotem think they can take whatever they want from the other tribes, and he wanted me. He keeps telling me I'll learn to love him, as though that were the kind of thing anyone learns." } },
       choices = {
         { text = "Has he hurt you?", next = "hurt" },
         { text = "Let me take this another way, Lakota.", next = "BACK" },

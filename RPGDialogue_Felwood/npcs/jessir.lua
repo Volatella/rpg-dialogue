@@ -90,8 +90,8 @@ P:NPC {
           text = "You're Horde, and I'll not pretend that's easy for me after Ashenvale. But the Shadow Council made your people suffer before they ever touched mine, so perhaps we want the same thing here." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I've time, I'm afraid; all I do here is wait." },
-        { id = "h_again2", text = "Go on. Della and I aren't going anywhere." },
+        { id = "h_again", text = "I've time, I'm afraid; all I do here is wait." },
+        { id = "h_again2", text = "Della and I aren't going anywhere." },
       },
       choices = {
         { text = "Jaedenar has lost a good many cultists now.", next = "dd_kills", when = { killed = { name = "Jaedenar", min = 30 } } },
@@ -116,7 +116,7 @@ P:NPC {
       },
       choices = {
         { text = "A night elf and a human make unlikely friends.", next = "friends_how" },
-        { text = "Why didn't you go in with them?", next = "friends_stay" },
+        { text = "You didn't go in with them?", next = "friends_stay" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -132,7 +132,7 @@ P:NPC {
     friends_stay = {
       big = true,
       lines = {
-        { id = "fs_default", text = "Because someone had to be waiting with water and bandages when they came out, and they agreed it should be me. I've gone over that conversation a hundred times since, and every time I wish I'd said no." },
+        { id = "fs_default", text = "I've gone over that conversation a hundred times. Someone had to be waiting with water and bandages when they came out, and they agreed it should be me. Every time, I wish I'd said no." },
       },
       choices = {
         { text = "You kept your word. That's what friends do.", next = "BACK", reply = "Thank you, I needed to hear someone say it. Some nights I think waiting is the hardest thing I've ever done.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -151,7 +151,7 @@ P:NPC {
     },
     council_why = {
       lines = {
-        { id = "cw_default", text = "Because the demons were here, and something of them is still in the ground and the water. Arko thought they were drawing on it at Jaedenar, building something in the old barrow they call Shadow Hold, and she wanted proof before she went to the Sentinels." },
+        { id = "cw_default", text = "Arko had a theory, and it frightened me. The demons were here, and something of them is still in the ground and the water; she thought they were drawing on it at Jaedenar, building something in the old barrow they call Shadow Hold. She wanted proof before she went to the Sentinels." },
       },
       choices = {
         { text = "And if she found her proof?", next = "council_proof" },
@@ -277,7 +277,7 @@ P:NPC {
     xpala = {
       big = true,
       lines = {
-        { id = "xp_default", text = "Then you'll understand him better than I ever could, because he never once spoke of the Light as if it were a weapon. He spoke of it as a promise, and he'd want whoever avenges him to remember that." },
+        { id = "xp_default", text = "You'll understand him better than I ever could, because he never once spoke of the Light as if it were a weapon. He spoke of it as a promise, and he'd want whoever avenges him to remember that." },
       },
       choices = {
         { text = "I'll avenge him as he lived, with the Light.", next = "BACK", reply = "Thank you, and I think he'd be glad of it. He'd say the Light owes Rakaiah a reckoning anyway.", fx = { affinity = 1, align = { light = 1 } } },

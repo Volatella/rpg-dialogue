@@ -149,8 +149,8 @@ P:NPC {
           text = "A dwarf of Ironforge! Don't ye go tellin' the Mekkatorque lot ye found me playin' pirate, now. I'm on a research voyage, officially." },
       },
       again = {
-        { id = "h_again", text = "What else, landlubber? The tide's out and I've nowhere to be." },
-        { id = "h_again2", text = "Speak up! The surf's loud and me ears are full o' seawater." },
+        { id = "h_again", text = "The tide's out and I've nowhere to be, landlubber." },
+        { id = "h_again2", text = "Louder! The surf's loud and me ears are full o' seawater." },
       },
       choices = {
         { text = "Why would a gnome turn pirate?", next = "op_ask" },

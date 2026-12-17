@@ -228,8 +228,8 @@ P:NPC {
         { id = "x8_road_1", text = "That is not for an elder to say, though I will tell you what I see: a walker who has come far through fire to honour the dead. Tell me, when you reach the end of a road, do you look back, or forward?" },
       },
       choices = {
-        { text = "Back. The road behind teaches me where I am.", next = "BACK", reply = "Then you walk as the elders walked, and the old ways will guide you.", fx = { align = { order = 1 } } },
-        { text = "Forward. What's behind me is already done.", next = "BACK", reply = "Then you walk as the young walk, and you will find roads that I never did.", fx = { align = { order = -1 } } },
+        { text = "Back. The road behind teaches me where I am.", next = "BACK", reply = "The elders walked so, and the old ways will guide you.", fx = { align = { order = 1 } } },
+        { text = "Forward. What's behind me is already done.", next = "BACK", reply = "As the young walk, and you will find roads that I never did.", fx = { align = { order = -1 } } },
         { text = "Which did you do?", next = "x8_road2" },
       },
     },
@@ -245,7 +245,7 @@ P:NPC {
     hello = {
       narr = "She looks out over the blackened Steppes, and the ash does not settle on her.",
       lines = { { id = "h_default", text = "I am Elder Dawnstrider, and in life I walked every road a tauren could find, from the Barrens to the far mountains. The Lunar Festival honours me, and it seems my wandering did not stop when my heart did." } },
-      again = { { id = "h_again", text = "Ask, {class}. A walker always has time to talk." } },
+      again = { { id = "h_again", text = "A walker always has time to talk, {class}." } },
       choices = {
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
@@ -309,7 +309,7 @@ P:NPC {
       },
     },
     kin = {
-      lines = { { id = "k_default", text = "Then your grandfathers and mine stood on opposite sides of more than one war. Tonight there are only the honoured dead, and the living who remember them." } },
+      lines = { { id = "k_default", text = "Your grandfathers and mine stood on opposite sides of more than one war. Tonight there are only the honoured dead, and the living who remember them." } },
       choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
     },
   
@@ -324,7 +324,7 @@ P:NPC {
     },
     ywhy = {
       lines = {
-        { id = "yelderd_ywhy_d", text = "Because I saw it green, long ago, and I wanted to see what fire had made of it. It is terrible, child, but there is a strange beauty in it too. Some say a wanderer should only seek beautiful places. I seek true ones." },
+        { id = "yelderd_ywhy_d", text = "I seek true places, child, not only beautiful ones. I saw this land green, long ago, and I wanted to see what fire had made of it. It is terrible, but there is a strange beauty in it too." },
       },
       choices = {
         { text = "Is there beauty in ruin?", next = "yruin" },
@@ -336,7 +336,7 @@ P:NPC {
         { id = "yelderd_yruin_d", text = "The young shaman say no, that the land weeps and should not be gazed upon. The old walkers say every place deserves to be seen, even broken ones. What do you say?" },
       },
       choices = {
-        { text = "Every place deserves to be seen and remembered.", next = "BACK", reply = "Then you are a walker at heart, child. I am glad to have met you.", fx = { align = { light = 1 } } },
+        { text = "Every place deserves to be seen and remembered.", next = "BACK", reply = "A walker at heart, child. I am glad to have met you.", fx = { align = { light = 1 } } },
         { text = "The young shaman are right. Let it weep alone.", next = "BACK", reply = "Perhaps. But a wound that no one sees is a wound that never heals.", fx = { align = { light = -1 } } },
       },
     },

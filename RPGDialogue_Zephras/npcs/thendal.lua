@@ -70,8 +70,8 @@ P:NPC {
         { id = "h_rangerorigin", when = { origin = "skyborne_thendal_ranger" }, text = "You walked the paths round this village longer than most of the rangers, child, and you brought back more lost young than any of them. The forests below will be bigger than ours, I'm told, but a path is a path, and you never once lost yours." },
       },
       again = {
-        { id = "h_again", text = "What else, child? The day doesn't wait, and nor do the vuldren." },
-        { id = "h_again2", text = "Go on, ask it. I'd rather answer a question now than a ranger's report later." },
+        { id = "h_again", text = "The day doesn't wait, child, and nor do the vuldren." },
+        { id = "h_again2", text = "I'd rather answer a question now than a ranger's report later." },
       },
       choices = {
         { text = "Tell me about the relic you give the young.", next = "relic" },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "rf_default", text = "Especially from them. There are relics lying in the ruins of Ban'aethal right now, I'd wager, and in places the Al'Aketh hold, and each of them is a story that stopped in the middle." },
       },
       choices = {
-        { text = "Then I'll bring back any I find, whatever the danger.", next = "BACK", reply = "Then you have the heart of a true child of Zephras, and I'll hold you to it. Bring them home to us.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "Then I'll bring back any I find, whatever the danger.", next = "BACK", reply = "Spoken like a true child of Zephras, and I'll hold you to it. Bring them home to us.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "The dead don't need them. The living should keep what they find.", next = "BACK", reply = "They're not trophies, child, they're memory. I'd thought you'd learned better in this grove.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -137,7 +137,7 @@ P:NPC {
     },
     vuldren_why = {
       lines = {
-        { id = "vw_default", text = "Because the wind spirits who lived beside us are gone, and the pylons they left us are failing a little more each year. My apprentice Yala Windwatcher has been out at the standing stones, and she says the lesser sprites there are agitated, which they never used to be." },
+        { id = "vw_default", text = "Look to the pylons, child; they fail a little more each year, now that the wind spirits who lived beside us are gone. My apprentice Yala Windwatcher has been out at the standing stones, and she says the lesser sprites there are agitated, which they never used to be." },
       },
       choices = {
         { text = "Agitated by what?", next = "sprites" },
@@ -179,7 +179,7 @@ P:NPC {
     cult_wait = {
       big = true,
       lines = {
-        { id = "cw_default", text = "Because they are shen'dorei, child, the same as you and I, and many of them only joined because they were frightened. It's a hard thing to draw a blade on your own cousins, and I'd hoped the fear would pass before the blades were needed." },
+        { id = "cw_default", text = "It's a hard thing to draw a blade on your own cousins. They are shen'dorei, child, the same as you and I, and many of them only joined out of fright. I'd hoped the fear would pass before the blades were needed." },
       },
       choices = {
         { text = "They're still our people. Turn them back where you can.", next = "BACK", reply = "That is my hope as well, child, and I'll be glad to see you try. Mercy first, blade last.", fx = { opinion = { zep_alaketh = "redeemable" }, affinity = 1, align = { light = 1 } } },
@@ -263,7 +263,7 @@ P:NPC {
           text = "Strange, and you are stranger than most, if you'll forgive me; the children think you're a kind of very polite ursera. Your people have taken in our Windshapers, though, and that earns you a welcome here whatever the elders grumble." },
       },
       choices = {
-        { text = "Doors are meant to be opened. You'll be stronger for it.", next = "BACK", reply = "That's what I hope, and some days I even believe it. Ask me again when the next skyship docks.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Doors are meant to be opened. You'll be stronger for it.", next = "BACK", reply = "I hope so, and some days I even believe it. Ask me again when the next skyship docks.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Be careful who you let through it.", next = "BACK", reply = "I am, guest, and I'm watching you too. Don't take it personally.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -280,10 +280,10 @@ P:NPC {
     },
     xpriest = {
       big = true,
-      lines = { { id = "xp_default", text = "Because the Al'Aketh are the only priesthood we've ever had, and they preach that the Windlord will save us if we kneel. Our people put their trust in the spirits and in each other, and anyone who asks us to kneel has a hard road here." },
+      lines = { { id = "xp_default", text = "Kneel, they say, and the Windlord will save us. The Al'Aketh are the only priesthood we've ever had, but our people put their trust in the spirits and in each other, and anyone who asks us to kneel has a hard road here." },
       },
       choices = {
-        { text = "Then I'll ask no one to kneel. Faith should be free.", next = "BACK", reply = "Then you'll be welcome here, in time. The winds don't ask anyone to kneel.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then I'll ask no one to kneel. Faith should be free.", next = "BACK", reply = "You'll be welcome here, in time. The winds don't ask anyone to kneel.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A true faith would steady your people. You need one.", next = "BACK", reply = "Steady, or shackle? We've seen what the Al'Aketh's faith does to frightened people. We'll find our own way.", fx = { align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -374,8 +374,8 @@ P:NPC {
           text = "A Peacekeeper, come to the grove to be weighed like a child at the coming of age. You kept the peace on this isle when there was precious little of it, and I wonder whether you know yet whose peace you mean to keep below the clouds." },
       },
       again = {
-        { id = "h_again", text = "Ask what you need to; the winds won't change while we talk." },
-        { id = "h_again2", text = "What else? I'm listening, and so is the grove." },
+        { id = "h_again", text = "Winds won't change while we talk, so take your time." },
+        { id = "h_again2", text = "I'm listening, and so is the grove." },
       },
       choices = {
         { text = "What does the Council of Elders do?", next = "council" },
@@ -494,7 +494,7 @@ P:NPC {
     trial = {
       big = true,
       lines = {
-        { id = "tr_default", text = "Because Zephras needs spirited young people if it's to survive what's coming, and spirit alone gets people killed. Better I learn what you're made of in the grove, with rangers close by, than the cult learns it on the road." },
+        { id = "tr_default", text = "Spirit alone gets people killed, and Zephras needs spirited young people to survive what's coming. Better I learn what you're made of in the grove, with rangers close by, than the cult learns it on the road." },
       },
       choices = {
         { text = "Test me, then. I'll not shy from it.", next = "BACK", reply = "Good, then we'll begin tomorrow at dawn on the cliff path. Eat lightly, and leave your pride at the bottom.", fx = { affinity = 1, align = { honor = 1 }, trait = { brave = 1 } } },
@@ -554,7 +554,7 @@ P:NPC {
     },
     xnelf = {
       lines = {
-        { id = "xn_default", text = "Then you'll know of Prince Tortheldrin, and perhaps you'll know that the people who rose against him fled west from Eldre'narr and were never heard of again. Well, here we are, and I hope you'll carry word of us to your people kindly." },
+        { id = "xn_default", text = "So you'll know of Prince Tortheldrin, and perhaps that the people who rose against him fled west from Eldre'narr and were never heard of again. Well, here we are, and I hope you'll carry word of us to your people kindly." },
       },
       choices = {
         { text = "I'll tell them their cousins lived.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -564,7 +564,7 @@ P:NPC {
     xforsaken = {
       big = true,
       lines = {
-        { id = "xf_default", text = "Because our dead go to the winds, and their relics pass to the young, and that's how we know a life has ended well. You carry your ending around with you, and I don't know whether to pity that or envy it." },
+        { id = "xf_default", text = "Trouble? Not exactly. Our dead go to the winds, and their relics pass to the young, and that's how we know a life has ended well. You carry your ending around with you, and I don't know whether to pity that or envy it." },
       },
       choices = {
         { text = "Neither. I get up each morning and keep walking.", next = "BACK", reply = "That's an answer I'll think on for a long while. Winds keep you, whatever you are.", fx = { align = { light = -1 } } },
@@ -589,7 +589,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll stand with the weakest.", next = "BACK", reply = "Good, that's the only peace I'd send you down to keep. Winds guide you.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "The weak can hire swords like anyone else. Mine aren't free.", next = "BACK", reply = "Then you're a mercenary, not a Peacekeeper, and I'll not pretend otherwise. Go carefully.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "The weak can hire swords like anyone else. Mine aren't free.", next = "BACK", reply = "A mercenary, not a Peacekeeper, and I'll not pretend otherwise. Go carefully.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -654,12 +654,12 @@ P:NPC {
           text = "Look who's back from the rangers' paths! You were always the one who actually listened to Halaan, and I've forgiven you for it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got all day, sadly." },
-        { id = "h_again2", text = "Ask away. Halaan certainly won't talk to me." },
+        { id = "h_again", text = "I've got all day, sadly. Ask." },
+        { id = "h_again2", text = "Halaan certainly won't talk to me, so you may as well." },
       },
       choices = {
         { text = "What's this game of yours?", next = "game" },
-        { text = "Why tease Halaan?", next = "halaan" },
+        { text = "Poor Halaan. What has he done to deserve you?", next = "halaan" },
         { text = "What do the rangers do up here?", next = "rangers" },
         { text = "I can't walk on air. Can I still play?", next = "xnoair", when = { ["not"] = { race = "Skyborne" } } },
         { text = "I hunted off the Siroccas cliffs. Fancy a shooting match?", next = "xorig_cliff", when = { origin = "skyborne_siroccas_cliff_hunter" } },
@@ -716,7 +716,7 @@ P:NPC {
     },
     halaan = {
       lines = {
-        { id = "ha_default", key = true, text = "Because he's a stuffy old wretch who stares at the anchor pylon all day as if it's going to say something. Somebody has to keep him from turning into a statue, and the job didn't pay, so I volunteered." },
+        { id = "ha_default", key = true, text = "Oh, nothing at all, and that's the trouble! He stares at the anchor pylon all day as if it's going to say something, the stuffy old wretch. Somebody has to keep him from turning into a statue, and the job didn't pay, so I volunteered." },
       },
       choices = {
         { text = "What's he looking at?", next = "halaan_pylon" },

@@ -714,7 +714,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Alive isn't the same as fed, sweetie, and anybody who's eaten my stew knows the difference. Still, in a drought like this I'll not turn my nose up at a mage's water, so long as you let me add a pinch of something to make it worth drinking." } },
       choices = {
-        { text = "Food is for living, not for pleasure.", next = "BACK", reply = "Then you've never had my stew, sweetie, and I'll fix that tonight, because nobody leaves my table without smiling.", fx = { align = { order = 1 } } },
+        { text = "Food is for living, not for pleasure.", next = "BACK", reply = "You've never had my stew, sweetie, and I'll fix that tonight, because nobody leaves my table without smiling.", fx = { align = { order = 1 } } },
         { text = "You're right. Food should be enjoyed.", next = "BACK", reply = "There, you see, sweetie, that's all I've ever been trying to tell Noggy, and he still eats standing up over his bubbling pots.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
       },
@@ -860,7 +860,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock, sweetie? You can eat at my table, but your little friend can wait outside, because the last imp in here ate a whole tray of biscuits, set the tablecloth on fire and never paid for either." },
         { id = "h_dd_elixir", tags = { "news" }, when = { questDone = TODO_QUEST("Noggenfogger Elixir") }, text = "Noggy came round waving a bottle and telling me you drank his elixir and didn't turn into a skeleton, sweetie, or not for long anyway. He's been unbearable since, and I mean that with love." },
       },
-      again = { { id = "h_again", text = "Anything else, sweetie?" }, { id = "h_again2", text = "Go on, sweetie; I'm stirring, but I can listen." } },
+      again = { { id = "h_again", text = "Anything else, sweetie?" }, { id = "h_again2", text = "I'm stirring, sweetie, but I can listen." } },
       choices = {
         { text = "Which desert plants do you cook with, Sprinkle?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What does the desert do to food, Sprinkle?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1013,7 +1013,7 @@ P:NPC {
       },
     },
     xcl_zf2 = {
-      lines = { { id = "xcl_zf2_default", text = "Because they figure the water was theirs before the Cartel ever sank a well, and between you and me, they're probably right. That doesn't change the fact that Gadgetzan dies in three days without it, so I keep the pumps running and let the historians argue." } },
+      lines = { { id = "xcl_zf2_default", text = "Between you and me, they're probably right that the water was theirs before the Cartel ever sank a well. Doesn't change the fact that Gadgetzan dies in three days without it, so I keep the pumps running and let the historians argue." } },
       choices = {
         { text = "Then I'm glad someone keeps them running. Something else.", next = "BACK" },
       },
@@ -1137,7 +1137,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Wastewander", min = 40 } }, text = "The Wastewanders have been keeping away from our pumps lately, and from what I hear, they've been keeping away from you. Pressure's holding, for once, and I'm not complaining." },
         { id = "h_dd_shakedown", tags = { "news" }, when = { questDone = TODO_QUEST("Southsea Shakedown") }, text = "The Security Chief down at Steamwheedle Port, who is no relation of mine whatever anybody tells you, says you shook down the Southsea at Lost Rigger Cove for him, and now he won't stop writing me letters about it. Every letter costs me a reply, pal, so I'd appreciate it if you'd stop being so heroic for a week." },
       },
-      again = { { id = "h_again", text = "What else? Quickly, pal, the gauge is twitching, and a twitching gauge is about to be an expensive gauge." } },
+      again = { { id = "h_again", text = "Quickly, pal, the gauge is twitching, and a twitching gauge is about to be an expensive gauge." } },
       choices = {
         { text = "Where does Gadgetzan's water really come from?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The desert's creatures need water too, Chief Engineer.", next = "druid_q", when = { class = "DRUID" } },
@@ -1235,7 +1235,7 @@ P:NPC {
   nodes = {
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than I get, always, because the Wastewanderers watch the wells and they know a dowsing rod when they see one, and they know what it's worth. I've stopped marking the good sources where anyone can read them, which means some days I can't read them either." } },
+      lines = { { id = "xwarcl_default", text = "Oftener than I get them, always, because the Wastewanderers watch the wells and they know a dowsing rod when they see one, and they know what it's worth. I've stopped marking the good sources where anyone can read them, which means some days I can't read them either." } },
       choices = {
         { text = "Keep your guards close and your maps closer. Caution wins.", next = "BACK", reply = "Caution's kept me alive this long, friend, though it hasn't kept my wells, so I'll take whatever luck you've got to spare.", fx = { align = { order = 1 } } },
         { text = "Strike the bandits first, and the wells stay yours.", next = "BACK", reply = "That's a plan I'd sign, pal, if I could get the Cartel to pay for it, which I can't, so go strike them on your own coin.", fx = { align = { order = -1 } } },
@@ -1285,13 +1285,13 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Quietly would be new, pal, because my lads go in loud and come out running, and they drop the expensive gear every time. If you can slip into a bandit camp and slip out again, you'd be the first plan of mine in a month that didn't go wrong." } },
       choices = {
         { text = "Leave the thieves alone. Your gear isn't worth blood.", next = "BACK", reply = "It isn't, friend, but the Cartel will dock it from my wages anyway, so maybe the blood isn't mine to spare either.", fx = { align = { light = 1 } } },
-        { text = "Thieves deserve what's coming to them.", next = "BACK", reply = "Then you're the one I've been looking for, pal, and if you can bring back even one of my rods, I'll owe you more than I can afford to say.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Thieves deserve what's coming to them.", next = "BACK", reply = "You're the one I've been looking for, pal, and if you can bring back even one of my rods, I'll owe you more than I can afford to say.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because out here water is gold, pal, and whoever controls the wells controls who lives in Tanaris. The Wastewanderers know that, so they hit the sources first and the caravans second, and I've budgeted for every job to go wrong." } },
+      lines = { { id = "xapala_default", text = "Water is gold out here, pal, and the Wastewanderers know it. Whoever controls the wells controls who lives in Tanaris, so they hit the sources first and the caravans second, and I've budgeted for every job to go wrong." } },
       choices = {
         { text = "Water should be shared under law, not seized by bandits.", next = "BACK", reply = "Shared under law, friend, is how it ought to work, and I'll believe it when the Wastewanderers learn to read a contract.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Whoever can hold a well has earned it, I suppose.", next = "BACK", reply = "That's the desert's law, pal, and I don't like it, but I've stopped arguing with it, because it listens about as well as my bosses do.", fx = { align = { order = -1 } } },
@@ -1306,7 +1306,7 @@ P:NPC {
       },
       choices = {
         { text = "Then we should find out what's down there, carefully.", next = "BACK", reply = "Carefully, yes, friend, and preferably with someone who isn't me, because I'm a surveyor, not a hero.", fx = { align = { order = 1 } } },
-        { text = "If something waits below, I'd like to meet it.", next = "BACK", reply = "Then you'll go down there without me, pal, and if you meet it, ask it whether it's sitting on my water.", fx = { align = { order = -1 } } },
+        { text = "If something waits below, I'd like to meet it.", next = "BACK", reply = "Go down there without me, pal, and if you meet it, ask it whether it's sitting on my water.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1461,7 +1461,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Fetching things from places that bite, sting or turn you to stone, mostly, and not drinking anything off my bench without paying. The last warrior who helped me swigged a basilisk extract before a fight, and Rose still won't go near him." } },
       choices = {
         { text = "Know what you drink before a fight. Discipline keeps you alive.", next = "BACK", reply = "Ha, that's what I tell everybody, pal, and Rose agrees, though the last warrior who listened still came back green round the gills.", fx = { align = { order = 1 } } },
-        { text = "If it makes me stronger in a fight, I'll drink it.", next = "BACK", reply = "Then you'll drink it after you've paid, friend, and you'll sign this little paper first saying you were warned.", fx = { align = { order = -1 } } },
+        { text = "If it makes me stronger in a fight, I'll drink it.", next = "BACK", reply = "After you've paid, friend, and after you sign this little paper saying you were warned.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1632,7 +1632,7 @@ P:NPC {
       },
       choices = {
         { text = "My imp does exactly as it's told, or it burns.", next = "BACK", reply = "Good, friend, then tell it to stay out of the sulfur, because Rose has been glaring at it since you walked in.", fx = { align = { order = 1 } } },
-        { text = "My imp does as it likes. I've stopped arguing.", next = "BACK", reply = "Then you'll pay for whatever it eats, pal, and I'll start the bill right now, because Rose says it's already sniffing the brimstone.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
+        { text = "My imp does as it likes. I've stopped arguing.", next = "BACK", reply = "Whatever it eats goes on your bill, pal, and I'll start it right now, because Rose says it's already sniffing the brimstone.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
         { text = "You must sell a thing or two for my kind of work.", next = "x_warlock_shop" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1782,7 +1782,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Offering? I don't offer anything, friend; I just mention things. Now, if somebody happened to bring me something from Lost Rigger Cove the pirates were fond of, I might happen to pay well for it, and nobody would happen to remember." } },
       choices = {
-        { text = "I don't steal for other people.", next = "BACK", reply = "Then you keep your own loot, friend, and I keep my coin, and nobody gets hurt.", fx = { align = { honor = 1 } } },
+        { text = "I don't steal for other people.", next = "BACK", reply = "Suit yourself. You keep your own loot, friend, and I keep my coin, and nobody gets hurt.", fx = { align = { honor = 1 } } },
         { text = "Pirates' goods are anyone's goods.", next = "BACK", reply = "Exactly what I say, pal, and if somebody brings me anything from Lost Rigger, I pay well and forget fast.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1790,12 +1790,12 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because everyone sells something, friend, and your sort always have the strangest things to offer. I keep away from soul business in general, because the Cartel doesn't like it and the margins are lousy, and I'm fond of the Cartel liking me." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because everyone sells something, friend, and your sort always have the strangest things to offer. That one's been watching my scales the whole time like it's working out a better rate, and I keep away from soul business, because the margins are lousy and the Cartel likes me." },
+        { id = "xlock_default", text = "Soul business? Lousy margins, friend, and the Cartel doesn't like it, and I'm fond of the Cartel liking me. Everyone sells something, and your sort always have the strangest things to offer, but I keep away from that in general." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Everyone sells something, friend, and your sort always have the strangest things to offer. That one's been watching my scales the whole time like it's working out a better rate, and I keep away from soul business. The margins are lousy and the Cartel likes me." },
       },
       choices = {
         { text = "The Cartel's rules aren't my concern.", next = "BACK", reply = "Maybe not yours, friend, but I still live in this town, so take your soul business somewhere far from my tent.", fx = { align = { order = -1 } } },
-        { text = "Wise. Some trade isn't worth the coin.", next = "BACK", reply = "That's what I think too, pal, and a goblin who lives a long time picks his trades carefully.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Wise. Some trade isn't worth the coin.", next = "BACK", reply = "I think so too, pal, and a goblin who lives a long time picks his trades carefully.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
@@ -1819,7 +1819,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the trolls guard them like they're worth something, and some of them hum at night, which is either magic or beetles. Either way, a buyer in Booty Bay pays more for magic than for beetles, so I'd like to know which I've got." } },
+      lines = { { id = "xmage_default", text = "Magic or beetles, that's the question! Some of them hum at night, and the trolls guard them like they're worth something. A buyer in Booty Bay pays more for magic than for beetles, so I'd like to know which I've got." } },
       choices = {
         { text = "Some troll charms are cursed. Sell them carefully.", next = "BACK", reply = "Careful's my middle name, friend, and if one starts whisperin' to the buyer, that's between them and the loa.", fx = { align = { order = 1 } } },
         { text = "Tell the buyers they're all magic. They'll never know.", next = "BACK", reply = "Ha, maybe they won't, pal, but I prefer to know, because cursed buyers come back angry.", fx = { align = { order = -1 } } },
@@ -1831,7 +1831,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Well, it's good for me, pal, and that's a start. The goods move, the coin moves, and the coin keeps Gadgetzan's lights on, so I'd say I'm doing the town a favor, even if I take a small cut for my trouble, or a medium one." } },
       choices = {
         { text = "Charity doesn't take a cut, Tran'rek.", next = "BACK", reply = "No, but charity doesn't keep a goblin fed either, friend, so I'll leave charity to the priests.", fx = { align = { light = 1 } } },
-        { text = "Coin keeps the town alive. That's charity enough.", next = "BACK", reply = "That's what I tell everybody, pal, and now you're saying it too, so it must be true.", fx = { align = { light = -1 } } },
+        { text = "Coin keeps the town alive. That's charity enough.", next = "BACK", reply = "Everybody hears it from me, pal, and now you're saying it too, so it must be true.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2038,7 +2038,7 @@ P:NPC {
     },
     xpt_fizzgrimble = {
       big = true,
-      lines = { { id = "xpt_fizzgrimble_default", text = "More than you'd think. I've watched more companies break up over loot than over any monster, and it always starts at my tables after the third drink. The smart ones decide who gets what before they go out, and the rest end up asking me to hold a grudge for them, which I do, for a small fee." } },
+      lines = { { id = "xpt_fizzgrimble_default", text = "Oh, it matters, more than you'd think. I've watched more companies break up over loot than over any monster, and it always starts at my tables after the third drink. The smart ones decide who gets what before they go out, and the rest end up asking me to hold a grudge for them, which I do, for a small fee." } },
       choices = {
         { text = "We split everything evenly. That's the only fair way.", next = "BACK", reply = "Even's fair, friend, and it's also the fastest way to argue over who did nothing, but at least it doesn't end with my chairs broken.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whoever does the most work should take the most.", next = "BACK", reply = "That's how most of my broken chairs got broken, pal, so if you're going to say it, say it outside.", fx = { align = { honor = -1 } } },
@@ -2077,7 +2077,7 @@ P:NPC {
       },
       choices = {
         { text = "A beast should mind the house rules like anyone else.", next = "BACK", reply = "Exactly my view, friend, and if your beast can manage it, it's welcome by the fire anytime.", fx = { align = { order = 1 } } },
-        { text = "My companion goes where I go. House rules don't change that.", next = "BACK", reply = "Then your beast is welcome, pal, so long as it doesn't eat the stew or the guests, in that order.", fx = { align = { order = -1 } } },
+        { text = "My companion goes where I go. House rules don't change that.", next = "BACK", reply = "Your beast is welcome, pal, so long as it doesn't eat the stew or the guests, in that order.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2203,14 +2203,14 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Have a drink while you think, pal; thinking's thirsty work and I'm the one who sells the cure." },
-        { id = "h_again2", text = "Ask away, friend; the stool's paid for and the gossip's free." },
+        { id = "h_again2", text = "The stool's paid for and the gossip's free, friend." },
       },
       choices = {
         { text = "Have druids caused you much trouble, Fizzgrimble?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Travellers must bring tales of the desert's spirits to your inn.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "I'd like a room.", next = "BUSINESS" },
         { text = "What's the news in town?", next = "news" },
-        { text = "Why 'the Road Warrior'?", next = "name" },
+        { text = "Where does the name Road Warrior come from?", next = "name" },
         { text = "Do the Sandfury ever drink here?", next = "x_troll", when = { race = "Troll" } },
         { text = "Who cooks for the Road Warrior?", next = "kitchen" },
         { text = "Horde and Alliance drinking under one roof is a rare sight.", next = "both", when = { minLevel = 40 } },
@@ -2266,7 +2266,7 @@ P:NPC {
       },
     },
     name = {
-      lines = { { id = "na_default", text = "Because everyone who walks in has crossed a desert to get here, so every guest's a road warrior, and flattery sells rooms, pal, at four silver a night." } },
+      lines = { { id = "na_default", text = "Flattery sells rooms, pal, at four silver a night. Besides, everyone who walks in has crossed a desert to get here, so every guest's a road warrior." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_troll = {
@@ -2334,8 +2334,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because a hunter's quieter than a bruiser and cheaper than a rogue, that's why, and the Bay knows I'd see a bruiser coming. I sleep on a different crate every night down at the port, which is no way to live, but it's still living." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because a hunter's quieter than a bruiser and cheaper than a rogue, and I sleep on a different crate every night down at the port. Don't let {pet} sniff around my coat, though, because it might be the sort of beast that's been given my scent." },
+        { id = "xhuntcl_default", text = "The Bay would see a bruiser coming, and a hunter's quieter than a bruiser and cheaper than a rogue. I sleep on a different crate every night down at the port, which is no way to live, but it's still living." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A hunter's quieter than a bruiser and cheaper than a rogue, and I sleep on a different crate every night down at the port. Don't let {pet} sniff around my coat, though. It might be the sort of beast that's been given my scent." },
       },
       choices = {
         { text = "Settle it with them properly. Hiding forever is no life.", next = "BACK", reply = "Properly? Friend, the last fellow who tried to settle properly with the Bay is still settling, at the bottom of the harbour.", fx = { align = { order = 1 } } },
@@ -2348,7 +2348,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "It might, if the Light or the loa or whatever you pray to could square things with the Cartel, but I don't suppose it works that way. Mostly I'd like someone to know where I'm buried, if a Bruiser ever catches up with me." } },
       choices = {
         { text = "Pay what you owe, Stoley. That's the only absolution there is.", next = "BACK", reply = "Then I'll never be absolved, friend, because there isn't enough coin in Tanaris to cover what MacKinley thinks I owe.", fx = { align = { order = 1 } } },
-        { text = "Keep running. The Cartel's ledgers aren't holy writ.", next = "BACK", reply = "That's what I keep telling myself, pal, and it sounds better every time somebody else says it out loud.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Keep running. The Cartel's ledgers aren't holy writ.", next = "BACK", reply = "I keep telling myself so, pal, and it sounds better every time somebody else says it out loud.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2363,7 +2363,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "That's what the last one said, right before he asked me where I kept my strongbox. If you're really not from Booty Bay, you'll understand why I keep looking over your shoulder, and you won't take it personally." } },
+      lines = { { id = "xrogue_default", text = "The last one said that, right before he asked me where I kept my strongbox. If you're really not from Booty Bay, you'll understand why I keep looking over your shoulder, and you won't take it personally." } },
       choices = {
         { text = "Pay your debts. You'll sleep better.", next = "BACK", reply = "Sleep? Friend, I haven't slept properly since I signed that first loan, and every time a door creaks I think it's MacKinley's collectors.", fx = { align = { honor = 1 } } },
         { text = "Run further. Booty Bay can't reach everywhere.", next = "BACK", reply = "They've reached here twice already, pal, so I'm starting to think everywhere might be closer than it looks.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -2381,7 +2381,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because what I owe and what they say I owe are two very different sums, and the difference is mostly interest. I'll pay the honest part when I find out who's honest in Booty Bay, so not soon." } },
+      lines = { { id = "xdruid_default", text = "Interest, mostly! What I owe and what they say I owe are two very different sums. I'll pay the honest part when I find out who's honest in Booty Bay, so not soon." } },
       choices = {
         { text = "Let them chase you. The Bay was never honest anyway.", next = "BACK", reply = "Exactly, pal, finally someone who understands the Bay, and you'll always have a friend at the port if you need one.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Pay your debts. Running only makes it worse.", next = "BACK", reply = "It makes it worse, friend, I know, I know, but it also keeps me alive, which is my top priority this season.", fx = { align = { honor = 1 } } },
@@ -2391,8 +2391,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because he's tried everything else! He's sent letters, he's sent sailors, and once he sent a parrot that sat on my window and shouted my debts. A demon would be the next step, and frankly I'd take the parrot back any day." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because he's tried everything else! He's sent letters, he's sent sailors, and once a parrot that shouted my debts from the window. And now you've walked up with that thing breathing brimstone on me, which I hope is a coincidence, because I'd take the parrot back any day." },
+        { id = "xlock_default", text = "Once he sent a parrot that sat on my window and shouted my debts. He's tried letters, he's tried sailors, he's tried everything else. A demon would be the next step, and frankly I'd take the parrot back any day." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He's tried everything else! He's sent letters, he's sent sailors, and once a parrot that shouted my debts from the window. And now you've walked up with that thing breathing brimstone on me, which I hope is a coincidence, because I'd take the parrot back any day." },
       },
       choices = {
         { text = "Pay what you owe, and you'll have nothing to fear.", next = "BACK", reply = "I know, friend, I know, and I mean to, I really do, as soon as the shipment comes in, which it won't.", fx = { align = { order = 1 } } },
@@ -2634,7 +2634,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than you've got, I expect, pal, because thorium's dear and the Cartel takes its share. But I'll tell you this: a holy symbol's no different from a sword in the forge, and the metal doesn't care what it's for, so long as the coin's good." } },
+      lines = { { id = "xapriest_default", text = "Plenty, more than you've got, I expect, pal, because thorium's dear and the Cartel takes its share. But I'll tell you this: a holy symbol's no different from a sword in the forge, and the metal doesn't care what it's for, so long as the coin's good." } },
       choices = {
         { text = "The metal may not care, but you should.", next = "BACK", reply = "I do, friend, a little, and that's why I pray over my anvil some nights when nobody's looking.", fx = { align = { light = 1 } } },
         { text = "Then you're right to charge what it's worth.", next = "BACK", reply = "Glad you see it my way, pal, and I'll pour your symbol with the same care I'd give any blade.", fx = { align = { light = -1 } } },
@@ -2670,7 +2670,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "More questions? Ask them over the anvil, pal, because the thorium cools while we chat, and cold thorium is money down the drain." },
         { id = "h_again2", text = "Still here? Then you're either buying or haggling, and I filed a complaint against haggling years ago." },
-        { id = "h_again_b1", text = "Ask quick, chum, because this pour won't wait and neither will the invoice." },
+        { id = "h_again_b1", text = "Quick, chum, because this pour won't wait and neither will the invoice." },
       },
       choices = {
         { text = "Does all this mining scar the desert?", next = "xdruid", when = { class = "DRUID" } },
@@ -2698,7 +2698,7 @@ P:NPC {
     },
     x_dwarf = {
       lines = {
-        { id = "xd_default", text = "Go on, knock on it, bend it, {g:breathe your beard all over it|breathe on it all you like}; I've had Ironforge smiths in here before, and not one of 'em walked out empty-handed. Dwarves complain the loudest and buy the most, so I keep a little extra on the rack for your lot." },
+        { id = "xd_default", text = "Knock on it, bend it, {g:breathe your beard all over it|breathe on it all you like}; I've had Ironforge smiths in here before, and not one of 'em walked out empty-handed. Dwarves complain the loudest and buy the most, so I keep a little extra on the rack for your lot." },
       },
       choices = {
         { text = "Not bad, for goblin work.", next = "BACK", fx = { affinity = 1 } },

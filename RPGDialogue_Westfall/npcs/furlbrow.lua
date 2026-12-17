@@ -96,7 +96,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "I asked a mage that once, on the road out of Elwynn, and he looked at the axle like I'd asked him to raise the dead. Turns out spells don't come cheap, and neither do wheelwrights out here, so here we sit." } },
       choices = {
-        { text = "A proper wheelwright beats any spell, Theodore.", next = "BACK", reply = "That's what I said to Verna, and she laughed at me, so it's nice to be right for once. If you know one, send him our way.", fx = { align = { order = 1 } } },
+        { text = "A proper wheelwright beats any spell, Theodore.", next = "BACK", reply = "I said so to Verna, and she laughed at me, so it's nice to be right for once. If you know one, send him our way.", fx = { align = { order = 1 } } },
         { text = "Forget the wagon. Take what you need and walk.", next = "BACK", reply = "Walk, and leave Blanchy and everything we have left? No, friend, we'll wait for the wheel.", fx = { align = { order = -1 } } },
         { text = "Will you ever go back to the farm?", next = "back" },
       },
@@ -156,7 +156,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've time enough, since time's about all I've got." },
-        { id = "h_again2", text = "Go on. I'm only watching the road for a wheelwright." },
+        { id = "h_again2", text = "I'm only watching the road for a wheelwright." },
       },
       choices = {
         { text = "How's Blanchy doing, Theodore?", next = "dd_blanchy_f", when = { questDone = TODO_QUEST("Poor Old Blanchy") } },

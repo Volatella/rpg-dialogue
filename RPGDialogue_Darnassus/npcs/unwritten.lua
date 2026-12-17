@@ -65,9 +65,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Aethalas of the Silverwing Sentinels. I gather those willing to stand against the Warsong orcs in the gulch, where they fell our trees and call it lumber." },
         { id = "h_nelf", when = { race = "NightElf" }, text = "You are kaldorei, so you already know what Ashenvale is to us. The Warsong know only that it burns well." },
       },
-      again = { { id = "h_again_x", text = "Speak, {name}. The gulch is waiting." },
+      again = { { id = "h_again_x", text = "The gulch is waiting, {name}, but I can spare a moment." },
         { id = "h_again", text = "Something more? Ask it quickly; the Sentinels in the gulch can't wait on us." },
-        { id = "h_again2", text = "Go on, {name}. I am listening." },
+        { id = "h_again2", text = "Speak your mind, {name}. I am listening." },
       },
       choices = {
         { text = "The forest must be defended.", next = "BACK", reply = "It must. Join us.", fx = { align = { order = 1 } } },
@@ -93,9 +93,9 @@ P:NPC {
       },
     },
     banner = {
-      lines = { { id = "ba_default", text = "Because a banner taken shames a warband, and the Warsong care for shame more than they care for timber. Make them ashamed often enough, and fewer of them come back." } },
+      lines = { { id = "ba_default", text = "Shame, more than timber, is what the Warsong care for, and a banner taken shames a warband. Make them ashamed often enough, and fewer of them come back." } },
       choices = {
-        { text = "The forest is worth any price we pay.", next = "BACK", reply = "Then you'll do well in the gulch. Remember that when the arrows fly.", fx = { align = { honor = 1 } } },
+        { text = "The forest is worth any price we pay.", next = "BACK", reply = "Good. The gulch will suit you. Remember that when the arrows fly.", fx = { align = { honor = 1 } } },
         { text = "Fighting for flags seems a waste of good soldiers.", next = "BACK", reply = "Perhaps it is. But a waste that keeps the axes back is better than none.", fx = { align = { honor = -1 } } },
         { text = "I see. Something else.", next = "BACK" },
       },
@@ -143,7 +143,7 @@ P:NPC {
     },
     x_ne = {
       lines = {
-        { id = "xn1", text = "Then you understand what we are fighting for, and you will not need speeches from me. Go to the gulch, {name}, and bring back their flag for the trees that cannot carry their own." },
+        { id = "xn1", text = "I need give you no speeches. You understand what we are fighting for. Go to the gulch, {name}, and bring back their flag for the trees that cannot carry their own." },
       },
       choices = {
         { text = "For the trees. Something else.", next = "BACK" },
@@ -168,7 +168,7 @@ P:NPC {
     },
     w_choose2 = {
       lines = {
-        { id = "w_choose2_default", text = "Because the gulch is not won by the bravest, but by those who keep the others standing. A flag runner who knows where her priestess is will run further than one who only knows where the enemy is." },
+        { id = "w_choose2_default", text = "Not the bravest, whatever the songs say. The gulch is won by those who keep the others standing, and a flag runner who knows where her priestess is will run further than one who only knows where the enemy is." },
         { id = "w_choose2_w1", when = { class = "PRIEST" }, text = "You are a healer, so you will be asked for more than you can give in there. Give it anyway, and let the Sentinels guard your back." },
       },
       choices = {
@@ -248,7 +248,7 @@ P:NPC {
       },
       again = { { id = "h_again_x", text = "Aye, what else? I've nowhere to be but this tree." },
         { id = "h_again", text = "Aye, what else? I've nothin' but time and leaves here." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}, speak up." },
+        { id = "h_again2", text = "Louder, {g:lad|lass}, these elves talk so soft I've gone half deaf." },
       },
       choices = {
         { text = "Do you have kin fighting in Alterac?", next = "bs_kin" },
@@ -316,7 +316,7 @@ P:NPC {
     },
     x_dw = {
       lines = {
-        { id = "xd1", text = "Then you'll know Dun Baldar, and the wind off the glacier, and why we'll never give the valley up. Go and stand with your clan, and tell Vanndar Brogun sent ye." },
+        { id = "xd1", text = "Ha! Ye'll know Dun Baldar, then, and the wind off the glacier, and why we'll never give the valley up. Go and stand with your clan, and tell Vanndar Brogun sent ye." },
       },
       choices = {
         { text = "I will. Something else.", next = "BACK" },
@@ -423,7 +423,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I'm Keras Wolfheart of the League of Arathor. We're fighting the Forsaken's Defilers for Arathi Basin, the farms, the mines and the mill that once fed all of Stromgarde." },
       },
-      again = { { id = "h_again_x", text = "Go on, then. The basin will wait a little longer for me." },
+      again = { { id = "h_again_x", text = "The basin will wait a little longer for me. Ask." },
         { id = "h_again", text = "Something else, friend? The League's rolls won't fill themselves while I talk." },
         { id = "h_again2", text = "Go ahead. I've time for one more question." },
       },
@@ -456,7 +456,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     far = {
-      lines = { { id = "fa_default", text = "Because the kaldorei know what it is to lose land to the Horde, and because Stromgarde can't win this alone. Every ally counts, no matter how far they live." } },
+      lines = { { id = "fa_default", text = "Stromgarde can't win this alone, and the kaldorei know what it is to lose land to the Horde. Every ally counts, no matter how far away they live." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_st2 = {
@@ -495,7 +495,7 @@ P:NPC {
     },
     x_hm = {
       lines = {
-        { id = "xm1", text = "Because Arathor was humanity's first kingdom, friend, before Stormwind was even a fortress. If the Forsaken take the basin, they'll be at Stromgarde's walls next, and Menethil after that." },
+        { id = "xm1", text = "Let the Forsaken take the basin, and they'll be at Stromgarde's walls next, and Menethil after that. Arathor was humanity's first kingdom, friend, before Stormwind was even a fortress." },
       },
       choices = {
         { text = "I'll think on it. Something else.", next = "BACK" },
@@ -525,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "Land should go back to its people.", next = "BACK", fx = { align = { honor = 1 } }, reply = "That's the whole of what we fight for, friend. Say it to the next one who doubts us." },
-        { text = "Soldiers shouldn't dream of farms.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Then you've never stood in a burnt field. Every soldier dreams of something." },
+        { text = "Soldiers shouldn't dream of farms.", next = "BACK", fx = { align = { honor = -1 } }, reply = "Spoken like one who's never stood in a burnt field. Every soldier dreams of something." },
         { text = "I have another question for you, Keras.", next = "BACK" },
       },
     },
@@ -595,9 +595,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Huntress Leafrunner. I walk the paths of Darnassus from the Cenarion Enclave to the Temple Gardens and back, and I see who comes and goes." },
         { id = "h_outsider", when = { race = { "Human", "Dwarf", "Gnome" } }, text = "Outsiders are more common here than they once were. Most of them stare up at the branches and walk into the lake." },
       },
-      again = { { id = "h_again_x", text = "What else have you noticed, {name}?" },
+      again = { { id = "h_again_x", text = "Have you noticed anything else, {name}?" },
         { id = "h_again", text = "Anything more? I have a long round to finish." },
-        { id = "h_again2", text = "Ask, then, while I'm standing still." },
+        { id = "h_again2", text = "I'm standing still for once, so make use of it." },
       },
       choices = {
         { text = "The paths keep the city safe.", next = "BACK", reply = "They do, and only because someone walks them every night. Paths left unwatched soon belong to someone else.", fx = { align = { order = 1 } } },
@@ -671,7 +671,7 @@ P:NPC {
     },
     x_dr = {
       lines = {
-        { id = "xd1", text = "Then you know the Archdruid better than I do. Tell him the paths are quiet, if he asks, and tell him I am glad of the shade, even if the elders whisper." },
+        { id = "xd1", text = "You know the Archdruid better than I do. Tell him the paths are quiet, if he asks, and tell him I am glad of the shade, even if the elders whisper." },
       },
       choices = {
         { text = "I'll tell him. Something else.", next = "BACK" },
@@ -812,8 +812,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("The Alliance Needs Your Help!") }, text = "Your name is on my lists, {name}, among those who've given. There are few enough names on it to make yours stand out." },
       },
       again = {
-        { id = "h_again", text = "What else? I've stockpiles to count." },
-        { id = "h_again2", text = "Speak, {name}. The lists won't wait long." },
+        { id = "h_again", text = "State your business. I've stockpiles to count." },
+        { id = "h_again2", text = "The lists won't wait long, {name}." },
       },
       choices = {
         { text = "How do your people feel about being in the Alliance?", next = "mo_alliance" },
@@ -961,7 +961,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more you would ask before the dawn watch begins?" },
-        { id = "h_again2", text = "Ask, friend. Vigilance starts with questions." },
+        { id = "h_again2", text = "Vigilance starts with questions, friend." },
       },
       choices = {
         { text = "Why does the Argent Dawn watch Darnassus, so far from the plague?", next = "se_why" },
@@ -979,7 +979,7 @@ P:NPC {
     },
     se_why = {
       lines = {
-        { id = "sew_default", narr = "She folds her hands and looks out over the moonlit canals.", text = "Because the plague came to Andorhal in grain sacks, on a quiet afternoon, and nobody was watching. A city that thinks itself safe is the easiest city to kill. Darnassus is very sure it is safe. That frightens me more than anything in the Plaguelands." },
+        { id = "sew_default", narr = "She folds her hands and looks out over the moonlit canals.", text = "Andorhal, on a quiet afternoon. The plague came in grain sacks, and nobody was watching. A city that thinks itself safe is the easiest city to kill. Darnassus is very sure it is safe. That frightens me more than anything in the Plaguelands." },
       },
       choices = {
         { text = "Do the night elves listen to you?", next = "se_wh_listen" },
@@ -1067,7 +1067,7 @@ P:NPC {
         { id = "w_priest2_w1", when = { class = "PRIEST" }, text = "You walk this path too, so perhaps you know what I mean. The Light and the moon may not be one thing, but I have stopped thinking they are strangers." },
       },
       choices = {
-        { text = "Faith speaks the same in any tongue.", next = "BACK", fx = { align = { light = 1 } }, reply = "That's what I've begun to believe, friend, and I believed it least of anyone when I arrived." },
+        { text = "Faith speaks the same in any tongue.", next = "BACK", fx = { align = { light = 1 } }, reply = "I've begun to believe the same, friend, and I believed it least of anyone when I arrived." },
         { text = "Their goddess isn't your Light.", next = "BACK", fx = { align = { light = -1 } }, reply = "Perhaps not. But I'll keep drinking her tea, all the same." },
         { text = "Let me take this another way, Dawnwatcher.", next = "BACK" },
       },
@@ -1170,7 +1170,7 @@ P:NPC {
     hello = {
       narr = "His hand drifts to a glaive that is no longer there.",
       lines = { { id = "h_default", text = "I am Elder Bladeswift, and I stood watch beside the Sentinels long before Teldrassil was planted. Each year at the Lunar Festival my people honour me, and I come back to see that Darnassus is well watched." } },
-      again = { { id = "h_again", text = "Speak, {class}. An old warden listens even while he watches." } },
+      again = { { id = "h_again", text = "An old warden listens even while he watches, {class}." } },
       choices = {
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
@@ -1272,7 +1272,7 @@ P:NPC {
     hello = {
       narr = "The harbinger bows, horns low, and the lantern at his belt sways.",
       lines = { { id = "h_default", text = "I am a harbinger of the Lunar Festival, and I come to the great cities to remind their people that the elders are waiting. The druids of the Cenarion Circle keep the festival in Moonglade, and all who come in peace are welcome there." } },
-      again = { { id = "h_again_x", text = "The moon is patient, and so am I. Ask, friend." }, { id = "h_again", text = "Ask, friend. The moon will not set while we talk." } },
+      again = { { id = "h_again_x", text = "The moon is patient, and so am I. Ask, friend." }, { id = "h_again", text = "The moon will not set while we talk, friend." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
         { text = "Why does a tauren herald serve in Darnassus?", next = "tauren" },
@@ -1354,7 +1354,7 @@ P:NPC {
     },
     x_ta = {
       lines = {
-        { id = "xa1", text = "Then you know the Earth Mother is everywhere, even in this great tree. Go to the elders of Mulgore and Thunder Bluff as well, and they will be glad to see a child of the plains honour them." },
+        { id = "xa1", text = "Ah, a child of the plains. You know the Earth Mother is everywhere, even in this great tree. Go to the elders of Mulgore and Thunder Bluff as well, and they will be glad to see you honour them." },
       },
       choices = {
         { text = "I will. Something else.", next = "BACK" },
@@ -1591,7 +1591,7 @@ P:NPC {
     },
     x5_walk2 = {
       lines = {
-        { id = "x5_walk2_default", text = "Because the walkways curve with the bough, and an outlander walks straight and ends up at the bank three times. I send them to the left past the lake, and I see the same faces again within the hour." },
+        { id = "x5_walk2_default", text = "Outlanders walk straight, and the walkways curve with the bough, so they end up at the bank three times. I send them to the left past the lake, and I see the same faces again within the hour." },
       },
       choices = {
         { text = "I'll keep left. Thank you, Sentinel.", next = "BACK" },
@@ -1611,7 +1611,7 @@ P:NPC {
         { id = "x5_tyrande2_default", text = "That a Sentinel's watch is a prayer, and that Elune hears every one of them. I think of it on the long nights when nothing happens, and it makes them easier." },
       },
       choices = {
-        { text = "Elune hears the faithful. I believe it.", next = "BACK", reply = "Then you know what I mean, and I need say no more.", fx = { align = { light = 1 } } },
+        { text = "Elune hears the faithful. I believe it.", next = "BACK", reply = "Yes. I need say no more.", fx = { align = { light = 1 } } },
         { text = "A watch is a watch. Prayers don't hold a gate.", next = "BACK", reply = "They don't, but they hold the one who holds it.", fx = { align = { light = -1 } } },
         { text = "Thank you. I'll ask something else.", next = "BACK" },
       },
@@ -1620,7 +1620,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am of the Sentinels, sworn to Priestess Tyrande Whisperwind. We keep the peace in Darnassus, and we keep it quietly." },
       },
-      again = { { id = "h_again_x", text = "Ask your question, traveller." }, { id = "h_again", text = "Anything more? I am on watch, but I can spare a moment." } },
+      again = { { id = "h_again_x", text = "Is there something you need, traveller?" }, { id = "h_again", text = "Anything more? I am on watch, but I can spare a moment." } },
       choices = {
         { text = "The Sentinels keep Darnassus safe.", next = "BACK", reply = "We do, every hour of every night. It is kind of you to notice.", fx = { align = { order = 1 } } },
         { text = "Darnassus is safe enough without guards.", next = "BACK", reply = "It is not. It is safe because we stand here.", fx = { align = { order = -1 } } },
@@ -1659,7 +1659,7 @@ P:NPC {
     },
     x_bec2 = {
       lines = {
-        { id = "xb2", text = "Because a Sentinel may stand a hundred years without drawing her blade, and must still be ready on the hundred and first. Many leave before then. Those who remain are the ones the city trusts." },
+        { id = "xb2", text = "A hundred years without drawing her blade, and still ready on the hundred and first; that is a Sentinel. Many leave before then. Those who remain are the ones the city trusts." },
       },
       choices = {
         { text = "Have you drawn your blade?", next = "x_bec3" },
@@ -1754,7 +1754,7 @@ P:NPC {
     },
     x5_omen2 = {
       lines = {
-        { id = "x5_omen2_default", text = "Because he cannot be destroyed while the moon's light holds him, and the light holds him only while he is in the lake. So each year we beat him, and each year he sleeps again, and nobody pretends it is a perfect answer." },
+        { id = "x5_omen2_default", text = "Nobody pretends it is a perfect answer. He cannot be destroyed while the moon's light holds him, and the light holds him only while he is in the lake. So each year we beat him, and each year he sleeps again." },
       },
       choices = {
         { text = "Some battles must be fought every year.", next = "BACK", reply = "So Remulos says, and he has fought this one longer than any of us." },
@@ -1805,7 +1805,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     elders = {
-      lines = { { id = "el_default", text = "Because their wisdom kept our peoples alive. Their spirits wait in cities and wild places across Azeroth, and those who seek them out are given coins of ancestry." } },
+      lines = { { id = "el_default", text = "Everywhere, friend: in cities and wild places across Azeroth, where their spirits wait. Their wisdom kept our peoples alive, and those who seek them out are given coins of ancestry." } },
       choices = {
         { text = "The old ways deserve honour.", next = "BACK", reply = "They do, and the elders will thank you.", fx = { align = { order = 1 } } },
         { text = "The young should make their own way.", next = "BACK", reply = "They will. But no tree grows without roots.", fx = { align = { order = -1 } } },
@@ -1917,7 +1917,7 @@ P:NPC {
     },
     x5_where2 = {
       lines = {
-        { id = "x5_where2_default", text = "Because the festival begins here for half the Alliance, and a pilgrim who has bought a lantern is a pilgrim who will make the journey. I like to think I send a few people to Moonglade who would never have gone." },
+        { id = "x5_where2_default", text = "Half the Alliance begins the festival here, at my lanterns. A pilgrim who has bought one is a pilgrim who will make the journey, and I like to think I send a few people to Moonglade who would never have gone." },
       },
       choices = {
         { text = "That's a good reason to sell anything.", next = "BACK" },

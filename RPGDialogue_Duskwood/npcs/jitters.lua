@@ -60,7 +60,7 @@ P:NPC {
       choices = { { text = "C-can we talk about something else?", next = "BACK" } },
     },
     op_red_4 = {
-      lines = { { id = "op_red_r4", text = "That's what the men in the mine used to say, round the fire. It sounded better there, but it doesn't change what I saw at the Yorgen farm." } },
+      lines = { { id = "op_red_r4", text = "The men in the mine used to say so, round the fire. It sounded better there, but it doesn't change what I saw at the Yorgen farm." } },
       choices = { { text = "C-can we talk about something else?", next = "BACK" } },
     },
     xdsham = {
@@ -97,12 +97,12 @@ P:NPC {
       lines = { { id = "xma_default", text = "Will you? Will you really, all night? Because the last lamp went out in the fog, and that's when I saw them, and I haven't stopped seeing them since." } },
       choices = {
         { text = "Steady breaths, Jitters. You can learn to master the fear.", next = "BACK", reply = "Discipline, yes, steady breaths, like the sergeant used to shout. I'll try, but my breaths keep running off without me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Run if you must. Fear keeps you alive.", next = "BACK", reply = "That's what I've been doing, and look where it got me, hiding on a hill with no supper. Still, I'm alive, so maybe you're right.", fx = { align = { order = -1 } } },
+        { text = "Run if you must. Fear keeps you alive.", next = "BACK", reply = "I've been running, and look where it got me, hiding on a hill with no supper. Still, I'm alive, so maybe you're right.", fx = { align = { order = -1 } } },
         { text = "What did you see out there?", next = "saw" },
       },
     },
     xlock = {
-      lines = { { id = "xlo_default", text = "Then you're mad, or worse, and I don't want to know which. Please don't go near the Yorgen farm with that thing following you, because I can't take another shadow on that road." } },
+      lines = { { id = "xlo_default", text = "You're mad, or worse, and I don't want to know which. Please don't go near the Yorgen farm with that thing following you, because I can't take another shadow on that road." } },
       choices = {
         { text = "I'll keep it away from you, Jitters.", next = "BACK", reply = "Thank you, oh thank you, and please keep it far away. I can't look at it without seeing the farm.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shadows follow me. Get used to it.", next = "BACK", reply = "Get used to it? I can't even get used to the trees. Please, just go the other way round the hill.", fx = { align = { light = -1 } } },
@@ -288,7 +288,7 @@ P:NPC {
         { text = "Then you keep watch, and I'll pray.", next = "BACK", reply = "All right, all right, and I'll watch the trees for both of us. Say it slowly, so I can remember the words.", fx = { affinity = 3, align = { light = 1 }, trait = { pious = 1 } },
           journal = { first = "Prayed with Jitters at Raven Hill, for Sven Yorgen's wife. He kept his eyes open the whole time.",
                       third = "{name} prayed with Jitters at Raven Hill, for a woman whose name neither of them knew." } },
-        { text = "The Light wasn't there for her, so I'll keep watch instead.", next = "BACK", reply = "That's what I thought too, every night since. At least we'll both be watching, then.", fx = { align = { light = -1 } } },
+        { text = "The Light wasn't there for her, so I'll keep watch instead.", next = "BACK", reply = "I thought so too, every night since. At least we'll both be watching, then.", fx = { align = { light = -1 } } },
       },
     },
 

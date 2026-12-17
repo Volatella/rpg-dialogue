@@ -98,8 +98,8 @@ P:NPC {
           text = "Ahh, you spoke wit' de water spirit! Tiev saw your face when you come back, and it was a good face, a clean one." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De tide don't hurry, and neither does Tiev." },
-        { id = "h_again2", text = "Ask away, {g:brotha|sista}." },
+        { id = "h_again", text = "De tide don't hurry, mon, and neither does Tiev." },
+        { id = "h_again2", text = "Talk to Tiev, {g:brotha|sista}." },
       },
       choices = {
         { text = "What happened with the water spirit?", next = "spirit" },
@@ -200,7 +200,7 @@ P:NPC {
 
     name = {
       lines = {
-        { id = "nm_default", text = "Because Tiev like de sound of it! An old witch doctor on de Echo Isles told Tiev a name said aloud be a name de spirits remember, so Tiev say it plenty." },
+        { id = "nm_default", text = "Spirits remember a name said aloud, mon! An old witch doctor on de Echo Isles tell Tiev dat, and Tiev like de sound of it besides. So Tiev say it plenty, and de spirits never forget Tiev." },
       },
       choices = {
         { text = "Then I'll remember it too.", next = "BACK", fx = { affinity = 1 } },
@@ -311,8 +311,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? Speak while the iron heats, and stop when it is ready." },
-        { id = "h_again2", text = "Go on. I can attend to a question and a forge at once, though I prefer the forge." },
-        { id = "h_again3", text = "What else would you know? Ask precisely, and I shall answer the same way." },
+        { id = "h_again2", text = "I can attend to a question and a forge at once, though I prefer the forge." },
+        { id = "h_again3", text = "Put it precisely, and I shall answer the same way." },
       },
       choices = {
         { text = "A smith should never sell a blade he knows is flawed.", next = "BACK", reply = "Never. A flawed blade breaks in a Deathguard's hand at the worst moment, and the shame of it belongs to the smith.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -378,7 +378,7 @@ P:NPC {
         { id = "wr_high", when = { profession = { name = "Blacksmithing", min = 150 } }, text = "Less than most, by the look of your hammer face. But I would wager you quench everything in water because it is to hand, and half of what you make would be the better for oil and a little patience." },
       },
       choices = {
-        { text = "A light, quick hand. I'll unlearn the rest.", next = "BACK", reply = "Then you are already a better pupil than most. Come back with something you have made since, and I shall look at the seam.", fx = { affinity = 1 } },
+        { text = "A light, quick hand. I'll unlearn the rest.", next = "BACK", reply = "Already a better pupil than most. Come back with something you have made since, and I shall look at the seam.", fx = { affinity = 1 } },
         { text = "My work has held well enough so far.", next = "BACK", reply = "So far. I have those two words carved over the door of every smith I ever buried." },
       },
     },
@@ -478,8 +478,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more? I have the time, and little else." },
-        { id = "h_again2", text = "Go on. It is pleasant to hear a voice that is not the wind." },
-        { id = "h_again3", text = "Ask what you like. The wall has taught me to be patient with questions that get no answer." },
+        { id = "h_again2", text = "It is pleasant to hear a voice that is not the wind." },
+        { id = "h_again3", text = "The wall has taught me to be patient with questions that get no answer." },
       },
       choices = {
         { text = "An enchanter should only sell dust he knows is genuine.", next = "BACK", reply = "Agreed. I have seen false dust ruin a good blade, and I would sooner sell nothing at all.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -642,8 +642,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more? Keep it short, I've a line twitching." },
-        { id = "h_again2", text = "Go on, then. The fish will wait, they've nowhere else to be." },
-        { id = "h_again3", text = "What else? I'll answer, if it's about the lake." },
+        { id = "h_again2", text = "The fish will wait, they've nowhere else to be." },
+        { id = "h_again3", text = "I'll answer, if it's about the lake." },
       },
       choices = {
         { text = "A fisherman should own up when his catch is yesterday's.", next = "BACK", reply = "Aye, and I do, which is partly why I sell so little. The hunters' beasts don't mind, but I tell them anyway.", fx = { align = { honor = 1 } } }, -- dp_stance

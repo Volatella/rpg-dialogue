@@ -64,7 +64,7 @@ P:NPC {
       },
       choices = {
         { text = "I do. I remember Hillsbrad before the plague.", when = { race = "Undead" }, next = "BACK", reply = "So do I, and I try not to. The apples were very good there, once.", fx = { affinity = 1 } },
-        { text = "I've only heard of it.", next = "BACK", reply = "Then you have heard the better version. Go and see it, if you must, but go armed." },
+        { text = "I've only heard of it.", next = "BACK", reply = "Ah, you have heard the better version. Go and see it, if you must, but go armed." },
         { text = "It sounds like a waste of lives.", next = "BACK", reply = "It is. That is the sentence I would write, if anyone let me." },
       },
     },
@@ -89,7 +89,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something further? I have despatches from Lordaeron that will not read themselves." },
-        { id = "h_again2", text = "Go on, then, and I shall try to be patient." },
+        { id = "h_again2", text = "Very well, there is more. I shall try to be patient." },
       },
       choices = {
         { text = "What does an advisor do here?", next = "advise" },
@@ -141,7 +141,7 @@ P:NPC {
     },
     xhelp = {
       lines = {
-        { id = "xhelp_default", text = "Because the Horde has centaur, quilboar, Alliance and its own cultists to fight on this side of the sea. I have written that sentence in eleven despatches, and the reply is always the same." },
+        { id = "xhelp_default", text = "Count them with me: centaur, quilboar, the Alliance, and our own cultists, all on this side of the sea. I have written that sentence in eleven despatches, and the reply is always the same." },
       },
       choices = {
         { text = "Then the Horde must keep its word, whatever it costs.", next = "BACK", reply = "A fine sentiment, {class}, and I shall quote you in my twelfth despatch.", fx = { align = { honor = 1 } } },
@@ -266,8 +266,8 @@ P:NPC {
         { id = "h_default", text = "I be First Sergeant Hola'mahi, and every piece of armor in this hall passes through my hands first. The Horde gives it to those who earned it on the field, and no amount of gold or sweet talk changes dat." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Keep your hands off my racks while you think of it." },
-        { id = "h_again2", text = "Ask it quick, because I got straps to oil." },
+        { id = "h_again", text = "Keep your hands off my racks while you think of it, mon." },
+        { id = "h_again2", text = "Quick, mon, I got straps to oil." },
       },
       choices = {
         { text = "Show me what I've earned.", next = "BUSINESS" },
@@ -572,8 +572,8 @@ P:NPC {
         { id = "h_default", text = "Grunt Bek'rah, guard of this hall! I keep the peace in here, which is easy, because nobody is fool enough to start a fight in a room full of warlords." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? I have all day and a post I cannot leave." },
-        { id = "h_again2", text = "Speak up, {class}! I can hear you over the whole hall, so you may as well be loud as well." },
+        { id = "h_again", text = "My post is here and my day is long, {class}, so talk." },
+        { id = "h_again2", text = "I can hear you over the whole hall, {class}, so you may as well be loud." },
       },
       choices = {
         { text = "You'd rather be at the front.", next = "front" },
@@ -719,7 +719,7 @@ P:NPC {
         { id = "h_default", text = "Grinkle, fishing promoter, at your service. The Stranglethorn Fishing Extravaganza is the biggest angling contest on either side of the sea, and I'm here to make sure Orgrimmar's got somebody in it worth betting on." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell ya? Ask quick, because I've got fliers to move." },
+        { id = "h_again", text = "Make it snappy, pal, I've got fliers to move." },
         { id = "h_again2", text = "Still here, still selling, pal. What d'you need?" },
       },
       choices = {
@@ -854,8 +854,8 @@ P:NPC {
         { id = "h_default", text = "I am Furmund, of Thunder Bluff. I came to share the Feast of Winter Veil with our orc brothers, and I find the goblins of Smokywood Pastures have arrived before me and put the whole season up for sale." },
       },
       again = {
-        { id = "h_again", text = "Ask, friend. The quiet here is the only gift in this valley that no goblin has thought to put a price on." },
-        { id = "h_again2", text = "Speak, and take your time. The stalls will still be shouting when we finish." },
+        { id = "h_again", text = "The quiet here is the only gift in this valley that no goblin has thought to put a price on. Share it with me." },
+        { id = "h_again2", text = "Take your time, friend. The stalls will still be shouting when we finish." },
       },
       choices = {
         { text = "Why do orcs keep a festival the goblins sell?", next = "fu_goblin" },
@@ -947,7 +947,7 @@ P:NPC {
       },
     },
     yourself = {
-      lines = { { id = "y_default", text = "Because a story is best taken from the one who keeps it, as water is best taken from the spring. Sagorne is a shaman and a patient teacher, and the walk to the Hold will carry you clear of the noise besides." } },
+      lines = { { id = "y_default", text = "Water is best taken from the spring, and a story from the one who keeps it. Sagorne is a shaman and a patient teacher, and the walk to the Hold will carry you clear of the noise besides." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     mulgore = {
@@ -1013,7 +1013,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "There is more on your mind, I think. Speak it, and I will answer as the Circle would." },
-        { id = "h_again2", text = "Ask, friend. A question costs the land nothing." },
+        { id = "h_again2", text = "A question costs the land nothing, friend." },
       },
       choices = {
         { text = "Why does the Circle work with the Alliance too?", next = "bh_both" },
@@ -1030,7 +1030,7 @@ P:NPC {
     },
     bh_both = {
       lines = {
-        { id = "bhb_default", narr = "He leans on his staff, and the feathers in his mane stir in a wind you cannot feel.", text = "Because the forest does not ask which banner you fly before it burns. Tauren and night elves have both walked the Dream since before the Horde had a name. In Moonglade, we leave our banners at the gate, or we leave Moonglade." },
+        { id = "bhb_default", narr = "He leans on his staff, and the feathers in his mane stir in a wind you cannot feel.", text = "Does a fire ask which banner you fly before it burns your forest? Tauren and night elves have both walked the Dream since before the Horde had a name. In Moonglade, we leave our banners at the gate, or we leave Moonglade." },
       },
       choices = {
         { text = "Do the orcs here trust you for it?", next = "bh_bo_trust" },
@@ -1129,7 +1129,7 @@ P:NPC {
       choices = { { text = "Let me ask you another question.", next = "BACK" } },
     },
     elsewhere = {
-      lines = { { id = "e_default", text = "Then you have seen more than most, for they have dug into Tanaris, Feralas and the Thousand Needles as well. One hive is a wound, friend, and many hives so far apart are a sickness, which is why the Circle no longer waits." } },
+      lines = { { id = "e_default", text = "You have seen more than most, for they have dug into Tanaris, Feralas and the Thousand Needles as well. One hive is a wound, friend, and many hives so far apart are a sickness, which is why the Circle no longer waits." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     together = {
@@ -1147,7 +1147,7 @@ P:NPC {
       choices = { { text = "I have another matter to ask about.", next = "BACK" } },
     },
     orcs = {
-      lines = { { id = "o_default", text = "Because the orcs have strength to spare and a warchief who listens to shaman, and because the silithid will not stop at the desert's edge. I would sooner ask for help early than beg for it late." } },
+      lines = { { id = "o_default", text = "Early help is cheaper than late begging. The silithid will not stop at the desert's edge, and the orcs have strength to spare and a warchief who listens to shaman." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },

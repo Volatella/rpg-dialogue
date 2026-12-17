@@ -77,7 +77,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Lolo is still listening, and Lolo is still watching. Lolo can do both." },
-        { id = "h_again2", text = "What else does the friend want to know? Lolo knows lots." },
+        { id = "h_again2", text = "Lolo knows lots! What does the friend want to know?" },
       },
       choices = {
         { text = "What happened to your ships?", next = "ships" },
@@ -194,7 +194,7 @@ P:NPC {
 
     thirdperson = {
       lines = {
-        { id = "tp_default", text = "Because Lolo is Lolo! When Lolo says Lolo, everybody knows who is talking, and nobody gets mixed up. The captain says it is very strange, but the captain also talks to his hat." },
+        { id = "tp_default", text = "Lolo is Lolo! When Lolo says Lolo, everybody knows who is talking, and nobody gets mixed up. The captain says it is very strange, but the captain also talks to his hat." },
       },
       choices = {
         { text = "Then I'll call you Lolo, Lolo.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -472,8 +472,8 @@ P:NPC {
         { id = "w2_larder2_l", text = "A private from Southshore, last spring, who thought a sack of oats would buy him passage home. The Captain had him carry sacks up from the shore for a month instead, and he's the best porter we have now." },
       },
       choices = {
-        { text = "A month's labour sounds about right for a theft like that.", next = "BACK", reply = "That's what I said. Hang a hungry man and you've lost a soldier as well as the oats.", fx = { align = { order = 1 } } },
-        { text = "I'd have let him go. A homesick man is no use to anyone.", next = "BACK", reply = "Then you'd have taught every homesick man in the camp what a sack of oats is worth. No, soldier.", fx = { align = { order = -1 } } },
+        { text = "A month's labour sounds about right for a theft like that.", next = "BACK", reply = "Just what I told the Captain. Hang a hungry man and you've lost a soldier as well as the oats.", fx = { align = { order = 1 } } },
+        { text = "I'd have let him go. A homesick man is no use to anyone.", next = "BACK", reply = "And teach every homesick man in the camp what a sack of oats is worth? No, soldier.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Sergeant.", next = "BACK" },
       },
     },
@@ -487,8 +487,8 @@ P:NPC {
           text = "Sergeant Maclear, League of Arathor. If your people came from Arathor at all, then this is your grandfather's land we're fighting for, and I'll thank you to fight like it." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep it short; I've a manifest to finish." },
-        { id = "h_again2", text = "Go on, soldier. I'm listening." },
+        { id = "h_again", text = "I've a manifest to finish, so keep it short." },
+        { id = "h_again2", text = "I'm listening, soldier. Report." },
       },
       choices = {
         { text = "Why does the Basin matter so much?", next = "basin" },
@@ -695,7 +695,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something further? Be brief; the dead have patience, but I have duties." },
-        { id = "h_again2", text = "Go on. The dead are seldom interrupted, and I find I have grown used to it." },
+        { id = "h_again2", text = "The dead are seldom interrupted, and I find I have grown used to it." },
       },
       choices = {
         { text = "Why do the Forsaken care about Arathi?", next = "why" },
@@ -712,7 +712,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because Arathi borders Hillsbrad, and Hillsbrad borders the Undercity's doorstep. A Stromgarde that grows strong again is a Stromgarde that marches on Tarren Mill, and the Dark Lady does not intend to let it." },
+        { id = "wh_default", text = "Look at a map. Arathi borders Hillsbrad, and Hillsbrad is the Undercity's doorstep. A Stromgarde that grows strong again is a Stromgarde that marches on Tarren Mill, and the Dark Lady does not intend to allow it." },
       },
       choices = {
         { text = "Many of you were Lordaeron's people once.", next = "why_past" },
@@ -947,8 +947,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, soldier, or can I get back to watching that ridge?" },
-        { id = "h_again2", text = "Go on. The marks will keep." },
-        { id = "h_again3", text = "Ask what you like, though I'll keep counting while you do." },
+        { id = "h_again2", text = "My marks will keep." },
+        { id = "h_again3", text = "I'll keep counting while you talk, if you don't mind." },
       },
       choices = {
         { text = "What happens to the kit of soldiers who don't come back?", next = "hs_fallen" },
@@ -1289,7 +1289,7 @@ P:NPC {
     sg_ap_hard = {
       lines = { { id = "sg_ap_hard_l", text = "Yes. I make him turn the spit from dawn, and he hates me for it, and his wings are better every week. A cook who is coddled cooks like a human, all bread and no fire." } },
       choices = {
-        { text = "Hard words, but I've tasted human bread.", next = "BACK", reply = "Then you understand me.", fx = { affinity = 1 } },
+        { text = "Hard words, but I've tasted human bread.", next = "BACK", reply = "Good. You understand me.", fx = { affinity = 1 } },
         { text = "Something else, Slagg.", next = "BACK" },
       },
     },
@@ -1311,7 +1311,7 @@ P:NPC {
     },
     w2_feast2 = {
       lines = {
-        { id = "w2_feast2_l", text = "Because a whole boar feeds the fort once, and the same boar salted and smoked feeds the scouts for a month. A feast is a fine thing, but a full belly on patrol is a better one." },
+        { id = "w2_feast2_l", text = "A whole boar feeds the fort once, and the same boar salted and smoked feeds the scouts for a month. A feast is a fine thing, but a full belly on patrol is a better one." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1391,9 +1391,9 @@ P:NPC {
           text = "Slagg, butcher of Hammerfall. In the camps we ate what the humans threw us, so now I cook properly, every day, and I teach any orc who asks." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire will not wait forever." },
-        { id = "h_again2", text = "Speak. My hands are busy, not my ears." },
-        { id = "h_again3", text = "Ask, then. The wings need turning soon." },
+        { id = "h_again", text = "The fire will not wait forever, so speak." },
+        { id = "h_again2", text = "These hands are busy, but my ears are not." },
+        { id = "h_again3", text = "Wings need turning soon, so be quick." },
       },
       choices = {
         { text = "Do you have an apprentice, Slagg?", next = "sg_apprentice" },
@@ -1429,11 +1429,11 @@ P:NPC {
     warrior = {
       big = true,
       lines = {
-        { id = "wa_default", text = "Because a warrior who cannot feed himself must beg or steal, and an orc should do neither. Strength comes from the belly first and the arm after." },
+        { id = "wa_default", text = "An orc who cannot feed himself must beg or steal, and an orc should do neither. Strength comes from the belly first and the arm after. My father taught me that over a cookfire, and he was right." },
       },
       choices = {
         { text = "Feeding yourself is a kind of honour. I agree.", next = "BACK", reply = "Good. Then you will be a better warrior than most I have fed.", fx = { align = { honor = 1 } } },
-        { text = "I'll take what I need from the field.", next = "BACK", reply = "Then you will eat raw and die young. Come back when you are hungry enough to learn.", fx = { align = { honor = -1 } } },
+        { text = "I'll take what I need from the field.", next = "BACK", reply = "Raw meat and an early grave, that is what the field gives. Come back when you are hungry enough to learn.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1488,7 +1488,7 @@ P:NPC {
     },
     w2_cut2 = {
       lines = {
-        { id = "w2_cut2_l", text = "Because he would put it on his fire and call it his own idea, and then he would make a speech about it. I have heard enough of his speeches for one lifetime." },
+        { id = "w2_cut2_l", text = "He would put it on his fire and call it his own idea, and then he would make a speech about it. I have heard enough of his speeches for one lifetime." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1567,7 +1567,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More? Ask fast, before the flies find this side of boar." },
-        { id = "h_again2", text = "What else, then?" },
+        { id = "h_again2", text = "Something more, then?" },
         { id = "h_again3", text = "Talk while I cut, then. The knife does not stop." },
       },
       choices = {
@@ -1665,8 +1665,8 @@ P:NPC {
           text = "The charts are locked up tight and the logs are copied out fair, so Seahorn can't say I lost a thing. Now if somebody would only fetch us a shipwright, I could close this page of the ledger." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talk fast, I'm paying myself by the hour." },
-        { id = "h_again2", text = "Go on, go on, the ledger isn't going anywhere, and neither are we." },
+        { id = "h_again", text = "Talk fast, pal, I'm paying myself by the hour." },
+        { id = "h_again2", text = "The ledger isn't going anywhere, pal, and neither are we, so ask away." },
         { id = "h_again3", text = "Something more? Fine, but if it costs money, the answer's no." },
       },
       choices = {
@@ -1682,7 +1682,7 @@ P:NPC {
     },
     charts = {
       lines = {
-        { id = "ch_default", text = "Because they show every cove, every cache and every quiet channel the Blackwater Raiders use from here to Booty Bay. If the Bloodsail Buccaneers got hold of them, or the naga, or anybody with a boat, Fleet Master Seahorn would have us all walk the plank, me first." },
+        { id = "ch_default", text = "Those charts show every cove, every cache and every quiet channel the Blackwater Raiders use from here to Booty Bay! If the Bloodsail Buccaneers got hold of them, or the naga, or anybody with a boat, Fleet Master Seahorn would have us all walk the plank, me first." },
       },
       choices = {
         { text = "And the logs?", next = "charts_logs" },
@@ -1711,7 +1711,7 @@ P:NPC {
     },
     temple = {
       lines = {
-        { id = "tm_default", text = "That's what I said! I was at the rail when we struck, and I saw carved stone under the hulls, like a roof, with the weed grown over it. Then the naga came boiling up out of it, and I stopped taking notes." },
+        { id = "tm_default", text = "I said the same! I was at the rail when we struck, and I saw carved stone under the hulls, like a roof, with the weed grown over it. Then the naga came boiling up out of it, and I stopped taking notes." },
       },
       choices = {
         { text = "Lolo says he saw them first.", next = "temple_lolo", when = { heardLine = "ar_lolo.sn_default" } },
@@ -1926,8 +1926,8 @@ P:NPC {
           text = "Hammon Karwn, tradesman, and I'd keep walking if I were you. The Captain's men are less patient than I am, and I am not very patient." },
       },
       again = {
-        { id = "h_again", text = "What else can I find you, friend? There's more under the counter than on it." },
-        { id = "h_again2", text = "Go on, friend. Talk is free, though little else here is." },
+        { id = "h_again", text = "There's more under the counter than on it, friend." },
+        { id = "h_again2", text = "Talk is free, friend, though little else here is." },
         { id = "h_again3", text = "Yes? I've the afternoon, and you've the look of a customer." },
       },
       choices = {
@@ -1986,7 +1986,7 @@ P:NPC {
     },
     buyers = {
       lines = {
-        { id = "by_default", text = "More than you'd think. Jannos Ironwill takes my coal and flux for the forge, Androd Fadran takes salt for his hides, and Drovnar Strongbrew buys vials by the crate. Vikki Lonsav and I split the rest between us without ever quite discussing it." },
+        { id = "by_default", text = "Most of the camp, one way or another. Jannos Ironwill takes my coal and flux for the forge, Androd Fadran takes salt for his hides, and Drovnar Strongbrew buys vials by the crate. Vikki Lonsav and I split the rest between us without ever quite discussing it." },
       },
       choices = {
         { text = "You and Vikki sell side by side?", next = "buyers_vikki" },
@@ -2085,7 +2085,7 @@ P:NPC {
       },
     },
     fr_ho_stay = {
-      lines = { { id = "fr_ho_stay_l", text = "That's what the Captain says, more or less, and it's what I write to Merren. A camp that can't mend its straps can't hold its wall. I only wish it sounded as true at night as it does in the day." } },
+      lines = { { id = "fr_ho_stay_l", text = "The Captain says much the same, and it's what I write to Merren. A camp that can't mend its straps can't hold its wall. I only wish it sounded as true at night as it does in the day." } },
       choices = {
         { text = "It's true either way.", next = "BACK", reply = "I'll hold on to that, then.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -2124,13 +2124,13 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm in no hurry, and neither are the hides." },
-        { id = "h_again2", text = "Go on. The hides won't cure any faster for my watching them." },
+        { id = "h_again2", text = "Hides won't cure any faster for my watching them." },
         { id = "h_again3", text = "Aye? Ask away." },
       },
       choices = {
         { text = "Is anyone waiting for you back home, Androd?", next = "fr_home" },
         { text = "A tanner should be honest about how well a hide was cured.", next = "BACK", reply = "Aye. A badly cured hide will rot on your back, and I'll not sell such a thing.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Rush the curing and sell the hides fast. Profit's profit.", next = "BACK", reply = "Then you'll sell a rotten jerkin once, and nobody will buy from you again.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Rush the curing and sell the hides fast. Profit's profit.", next = "BACK", reply = "You'd sell a rotten jerkin once, and nobody would buy from you again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "What hides do the Highlands give you?", next = "hides" },
         { text = "A soldiers' camp must go through a lot of leather.", next = "camp" },
@@ -2313,7 +2313,7 @@ P:NPC {
     ds_mi_ban = {
       lines = { { id = "ds_mi_ban_l", text = "I said as much tae the Captain, an' she agreed wi' me on paper. But the Basin doesnae wait for an alchemist tae finish his nap, so now I teach the lads tae brew properly instead o' lettin' them guess." } },
       choices = {
-        { text = "Teaching them is better than forbidding them.", next = "BACK", reply = "That's what I tell myself when I'm scrubbin' helmets.", fx = { affinity = 1 } },
+        { text = "Teaching them is better than forbidding them.", next = "BACK", reply = "Aye, so I tell myself when I'm scrubbin' helmets.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2368,8 +2368,8 @@ P:NPC {
           text = "Drovnar Strongbrew, an' I've nothin' for the Horde but a hard look. Away wi' ye, before the Captain's lads take an interest." },
       },
       again = {
-        { id = "h_again", text = "What else, then? I've time, an' nae ale tae fill it." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}. I've one ear for you an' one for the wind, an' the wind's no' sayin' much." },
+        { id = "h_again", text = "Aye, I've time, an' nae ale tae fill it." },
+        { id = "h_again2", text = "I've one ear for you an' one for the wind, {g:lad|lass}, an' the wind's no' sayin' much." },
         { id = "h_again3", text = "Aye? Speak up over the wind." },
       },
       choices = {
@@ -2569,7 +2569,7 @@ P:NPC {
     },
     w2_chest2 = {
       lines = {
-        { id = "w2_chest2_l", text = "Because the scouts drink from them in country where there is no other water. A grunt can walk back to the well. A scout who loses his skin out there does not walk back at all." },
+        { id = "w2_chest2_l", text = "A grunt can walk back to the well. A scout cannot, for where they go there is no other water, and one who loses his skin out there does not walk back at all." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2583,8 +2583,8 @@ P:NPC {
           text = "I am Graud, and I do not sell to the Alliance. Go back down the road while Drum Fel's guards are still only watching you." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak." },
-        { id = "h_again2", text = "Go on. I have stock to count, but I can count and listen." },
+        { id = "h_again", text = "Tell me what else you forgot, and I will see if I sell it." },
+        { id = "h_again2", text = "Counting stock doesn't stop me listening." },
         { id = "h_again3", text = "More questions? Good, a warrior who asks lives longer." },
       },
       choices = {
@@ -2731,6 +2731,46 @@ P:NPC {
         { text = "Good practice. Something else.", next = "BACK" },
       },
     },
+    muf_feathers = {
+      lines = {
+        { id = "muf_feathers_l", narr = "He holds up a half-finished arrow and runs his thumb along the grey fletching.", text = "Hawks from the high crags give the best, long and stiff, but they are hard to bring down without spoiling. Most weeks I make do with goose and crow. And sometimes our scouts bring me a sack of feathers from the human farmsteads to the west, and I do not ask how they came by them." },
+      },
+      choices = {
+        { text = "How do you bring down a hawk without spoiling it?", next = "muf_hawk" },
+        { text = "Does the feather really matter that much?", next = "muf_matter" },
+        { text = "Raiding human farms is fair in war.", next = "muf_raid", fx = { align = { light = -1 } } },
+        { text = "Leave the farmers be. They are no soldiers.", next = "muf_spare", fx = { align = { light = 1 } } },
+        { text = "Let me ask about something else, bowyer.", next = "BACK" },
+      },
+    },
+    muf_hawk = {
+      lines = { { id = "muf_hawk_l", text = "A blunt arrow, a still morning, and more patience than most orcs are born with. You strike the head and not the wing, or you ruin the very thing you came for. I have missed more hawks than I have hit, and I tell no one that, so you will keep it to yourself." } },
+      choices = {
+        { text = "Your secret is safe with me.", next = "BACK", reply = "Good. The warriors would never let me forget it.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    muf_matter = {
+      lines = { { id = "muf_matter_l", text = "Ask a hunter whose arrow turned in the wind at the last moment. A bad feather makes an arrow wander, and a wandering arrow finds the friend beside the target as often as the target. I fletch every one with the same three cuts, or I break it over my knee." } },
+      choices = {
+        { text = "Then I'll trust your arrows.", next = "BACK", reply = "Trust your eye first and my arrows second. That is the right order.", fx = { affinity = 1 } },
+        { text = "Let's turn to something else.", next = "BACK" },
+      },
+    },
+    muf_raid = {
+      lines = { { id = "muf_raid_l", text = "The scouts say the same, and the humans raided our camps first, so I do not weep for their geese. But a farmer's goose is not a soldier's shield. I will take the feathers, and I will not pretend the taking was a battle." } },
+      choices = {
+        { text = "That's honest, at least.", next = "BACK", reply = "A bowyer should be honest about his feathers, if about nothing else.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    muf_spare = {
+      lines = { { id = "muf_spare_l", text = "You speak like an old warrior I once knew, who never struck anyone without a weapon in his hand. I respect that. I will tell the scouts to find their feathers in the crags, and they will grumble, and the arrows will fly just as true." } },
+      choices = {
+        { text = "Thank you, Mu'uta.", next = "BACK", reply = "Do not thank me. Thank the hawks, if the scouts can catch any.", fx = { affinity = 1 } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -2741,11 +2781,12 @@ P:NPC {
           text = "I am Mu'uta, and my bows are for the Horde. The only arrow of mine you will carry out of here is one you did not buy." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk while I wax the string." },
-        { id = "h_again2", text = "Ask. A good question is like a good arrow, and it should go straight." },
-        { id = "h_again3", text = "Speak, then." },
+        { id = "h_again", text = "I can talk while I wax the string. It is quiet work." },
+        { id = "h_again2", text = "A good question is like a good arrow, and it should go straight." },
+        { id = "h_again3", text = "Let it fly, then." },
       },
       choices = {
+        { text = "Where do you get feathers for your arrows?", next = "muf_feathers" },
         { text = "A bow should be sold only when its maker trusts it.", next = "BACK", reply = "That is so. I shoot every bow I sell, for my name goes with it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell the warped bows. Hunters can fix them themselves.", next = "BACK", reply = "Then they are not my bows, and you are not a hunter I would sell to.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your bows.", next = "BUSINESS" },
@@ -2928,8 +2969,8 @@ P:NPC {
           text = "I am Jun'ha, and there is nothing here for the Alliance. Leave, before a guard decides your tabard would look better with a hole in it." },
       },
       again = {
-        { id = "h_again", text = "What else? I can stitch and talk." },
-        { id = "h_again2", text = "Go on, I am listening, and the needle knows its own way." },
+        { id = "h_again", text = "I can stitch and talk at once." },
+        { id = "h_again2", text = "I am listening, and the needle knows its own way." },
         { id = "h_again3", text = "Yes? Ask before I lose count of this hem." },
       },
       choices = {
@@ -2975,7 +3016,7 @@ P:NPC {
       },
     },
     jn_ma_same = {
-      lines = { { id = "jn_ma_same_l1", text = "Then you will never see the difference, and you have nothing to fear from my needle. The tabard is Horde red outside and Horde all the way through, and the little wave inside does no harm to anyone." } },
+      lines = { { id = "jn_ma_same_l1", text = "You will never see the difference, so you have nothing to fear from my needle. The tabard is Horde red outside and Horde all the way through, and the little wave inside does no harm to anyone." } },
       choices = {
         { text = "As long as the outside is right.", next = "BACK", reply = "It always is. I am a tailor, not a rebel.", fx = { affinity = 1 } },
         { text = "I wanted to ask about something else.", next = "BACK" },
@@ -3154,8 +3195,8 @@ P:NPC {
           text = "Tunkk, and I sell nothing to the Alliance. Go, before I begin to wonder what your hide would fetch." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, ask! The vats stink whether I talk or not, so I may as well talk." },
-        { id = "h_again2", text = "Go on! I talk better than I tan, some say." },
+        { id = "h_again", text = "Vats stink whether I talk or not, so I may as well talk!" },
+        { id = "h_again2", text = "Some say I talk better than I tan!" },
         { id = "h_again3", text = "More? Good, the vats can wait a little." },
       },
       choices = {

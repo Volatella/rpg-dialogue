@@ -51,8 +51,8 @@ P:NPC {
           text = "An orc of Thrall's Horde. Your people hunt hungry, and mine hunt grateful, but we both come home with meat, and that is a kind of friendship." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear? Speak up, my ears are as old as my bow." },
-        { id = "h_again2", text = "Go on. An old hunter has nothing but time and stories." },
+        { id = "h_again", text = "My ears are as old as my bow, so raise your voice if there's more." },
+        { id = "h_again2", text = "An old hunter has nothing but time and stories." },
       },
       choices = {
         { text = "Tell me a story, Skorn.", next = "ghost" },
@@ -111,8 +111,8 @@ P:NPC {
       big = true,
       lines = { { id = "gh3_default", text = "Kindly said, but you must understand what you would be killing. Ghost Howl is not a beast to be skinned and sold; he is an old friend who is suffering, and his death should be a mercy, not a trophy." } },
       choices = {
-        { text = "Then it will be a mercy, and I'll honor him.", next = "BACK", reply = "Then you understand, and Ghost Howl will go to the Earth Mother gently. Thank you, from an old friend who couldn't do it himself.", fx = { align = { honor = 1 } } },
-        { text = "A mad wolf is a mad wolf. I'll keep the hide.", next = "BACK", reply = "Then you are not the one I want for this, and I will find another. Ghost Howl was my friend before he was a hide.", fx = { align = { honor = -1 } } },
+        { text = "Then it will be a mercy, and I'll honor him.", next = "BACK", reply = "Yes, a mercy. Ghost Howl will go to the Earth Mother gently. Thank you, from an old friend who couldn't do it himself.", fx = { align = { honor = 1 } } },
+        { text = "A mad wolf is a mad wolf. I'll keep the hide.", next = "BACK", reply = "No. You are not the one I want for this, and I will find another. Ghost Howl was my friend before he was a hide.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -217,9 +217,9 @@ P:NPC {
           text = "Leather for you, I think, light and quiet, the way the plains like it. Have a look, and tell me if anything pinches." },
       },
       again = {
-        { id = "h_again3", text = "What else can I tell you? Mind the awl on that bench." },
+        { id = "h_again3", text = "Mind the awl on that bench. What can I tell you?" },
         { id = "h_again", text = "Anything else? I can talk and sew at the same time." },
-        { id = "h_again2", text = "Ask away, friend. The leather won't mind." },
+        { id = "h_again2", text = "Leather won't mind a little talk, friend." },
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -283,7 +283,7 @@ P:NPC {
     },
     ah_why = {
       big = true,
-      lines = { { id = "ahw_default", text = "Because I'm a fair stitcher and a good seller, and Ahanu is the reverse. Some say a tauren should make everything with his own hands, but I'd rather the hides become the best goods they can." } },
+      lines = { { id = "ahw_default", text = "I am a fair stitcher and a good seller, and Ahanu is the reverse. Some say a tauren should make everything with his own hands. I say the hide deserves to become the best thing it can, whoever's hands that takes." } },
       choices = {
         { text = "Every tauren should work with their own hands.", next = "BACK", reply = "There is truth in that, and Ahanu would agree with you. Still, the hides are honoured either way, and I'd rather they were honoured well.", fx = { align = { order = 1 } } },
         { text = "Do what you're good at. Let others do the rest.", next = "BACK", reply = "That's how I see it, and so does Ahanu, most days. He stitches the best seams in Mulgore, and I sell them, and nobody goes hungry.", fx = { align = { order = -1 } } },
@@ -331,7 +331,7 @@ P:NPC {
     },
     quiet = {
       lines = {
-        { id = "quiet_d", text = "Then you want it soft-tanned and oiled, with no buckles to catch the light. I keep a few pieces at the back for exactly your sort, because the loud customers never ask for them." },
+        { id = "quiet_d", text = "Soft-tanned and oiled, with no buckles to catch the light, is what you want. I keep a few pieces at the back for exactly your sort, because the loud customers never ask for them." },
       },
       choices = {
         { text = "Show me those when we trade.", next = "BACK" },
@@ -392,7 +392,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, mon? I keep one eye on the road while we talk." },
-        { id = "h_again2", text = "Ask, mon, but quick, in case they walk past." },
+        { id = "h_again2", text = "Quick, mon, in case dey walk past." },
       },
       choices = {
         { text = "Who are you looking for?", next = "seeking" },
@@ -497,7 +497,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because young ones go where the Horde go, mon, and many of them come through Bloodhoof on the way to Thunder Bluff. The tauren be kind to a lost troll, but it be very quiet here, and I miss the sound of the sea." } },
+      lines = { { id = "wh_default", text = "Plenty of de young ones pass through Bloodhoof, mon, on de way to Thunder Bluff, and Var'jun go where de Horde go. De tauren be kind to a lost troll. But it be so quiet here, and Var'jun miss de sound of de sea." } },
       choices = {
         { text = "You'll be home soon.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -568,8 +568,8 @@ P:NPC {
           text = "You need to be exalted with the tauren of Thunder Bluff before I will teach you to ride the kodo. It is not a slight, friend; the kodo simply do not carry strangers." },
       },
       again = {
-        { id = "h_again", text = "What else? The kodo are patient, and I try to be." },
-        { id = "h_again2", text = "Ask, friend. The herd is grazing." },
+        { id = "h_again", text = "The kodo are patient, and I try to be." },
+        { id = "h_again2", text = "The herd is grazing, friend, so I have time." },
       },
       choices = {
         { text = "Teach me to ride.", next = "BUSINESS", when = { minLevel = 40 } },
@@ -606,7 +606,7 @@ P:NPC {
     },
     w7_sing3 = {
       lines = {
-        { id = "w7_sing3_l1", text = "Then you have never seen a herd run from thunder. Everything needs a song, friend, when the sky is angry." },
+        { id = "w7_sing3_l1", text = "Never seen a herd run from thunder, have you? Everything needs a song, friend, when the sky is angry." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -615,7 +615,7 @@ P:NPC {
 
     why = {
       big = true,
-      lines = { { id = "wh_default", text = "Because a kodo carries the trust of the whole tribe on its back, and we give that trust to those who have earned it from all of us. Your wolves and raptors are fine beasts, but a kodo is family, and you do not lend family to strangers." } },
+      lines = { { id = "wh_default", text = "Would you lend your family to a stranger? A kodo carries the trust of the whole tribe on its back, and we give that trust only to those who have earned it from all of us. Your wolves and raptors are fine beasts, but a kodo is family." } },
       choices = {
         { text = "That's right. Trust must be earned.", next = "wh_more", fx = { align = { order = 1 } } },
         { text = "A beast is a beast. The rule is just pride.", next = "wh_more", fx = { align = { order = -1 } } },
@@ -665,7 +665,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tauren_family = {
-      lines = { { id = "tf_default", text = "Then you have felt the rhythm of a kodo under you since before you could walk, and you will learn quickly. The trick is to forget that you are riding and remember that you are travelling together." } },
+      lines = { { id = "tf_default", text = "You have felt the rhythm of a kodo under you since before you could walk, and you will learn quickly. The trick is to forget that you are riding and remember that you are travelling together." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     hunter_kodo = {

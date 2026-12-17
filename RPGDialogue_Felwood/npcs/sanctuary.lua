@@ -74,7 +74,7 @@ P:NPC {
     },
     xcl_st = {
       big = true,
-      lines = { { id = "xcl_st_default", text = "Because Eranikus, Ysera's consort, was set to guard that temple, and something in the long watch poisoned his sleep, and a poisoned dreamer reaches into every dream that touches his, which is not so different from what the fel did to these trees." } },
+      lines = { { id = "xcl_st_default", text = "Eranikus, Ysera's consort, was set to guard that temple, and something in the long watch poisoned his sleep. A poisoned dreamer reaches into every dream that touches his. It is not so different from what the fel did to these trees, only slower, and harder to see." } },
       choices = {
         { text = "Then he must be redeemed. A dragon's mind can be healed.", next = "BACK", reply = "I hope so, with all my heart, and Ysera must hope it too. Be gentle with him, if you can.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A corrupted dragon should be destroyed before he spreads it.", next = "BACK", reply = "It may come to that, and the Circle has said as much, quietly. But I'd want every other road tried first.", fx = { align = { light = -1 } } },
@@ -203,7 +203,7 @@ P:NPC {
           text = "A priest, at the Emerald Sanctuary! The druids here mend the soil, but I've always thought a priest mends something deeper, so you are very welcome among my seedlings." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde, at the Emerald Sanctuary. You're welcome so long as you help things grow, and I'll confess I'm curious what a prayer might do for my seedlings." },
       },
-      again = { { id = "h_again", text = "What else? Softly, please; the sanctuary listens, and so does Elune." } },
+      again = { { id = "h_again", text = "Softly, please; the sanctuary listens, and so does Elune." } },
       choices = {
         { text = "Can Felwood really be saved?", next = "op_ask" },
         { text = "What happened to Felwood?", next = "what" },
@@ -256,7 +256,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     seeds = {
-      lines = { { id = "s_default", text = "Because the day one takes, I want to have been here. And because a druid who stops planting has already lost." } },
+      lines = { { id = "s_default", text = "One of these seedlings will take someday, and on that day I want to have been here. A druid who stops planting has already lost." } },
       choices = {
         { text = "Do you ever stop believing one will take?", tag = "Persuade", next = "seeds_doubt",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = { "DRUID", "PRIEST" } }, { trait = "kind" } } } },
@@ -265,7 +265,7 @@ P:NPC {
       },
     },
     druid = {
-      lines = { { id = "d_default", text = "Then you know why we stay. It doesn't hurt less with time; it only hurts more honestly." } },
+      lines = { { id = "d_default", text = "You know why we stay, then. It doesn't hurt less with time; it only hurts more honestly." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     seeds_doubt = {
@@ -360,7 +360,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my beast close and leashed. Felwood demands care.", next = "BACK", reply = "Wise. I've seen a wolf drink from one green stream and turn on its master by nightfall.", fx = { align = { order = 1 } } },
-        { text = "My beast runs free. If it turns, I'll deal with it then.", next = "BACK", reply = "Then you'll deal with it, but your beast will pay first. I'd keep it close.", fx = { align = { order = -1 } } },
+        { text = "My beast runs free. If it turns, I'll deal with it then.", next = "BACK", reply = "Your beast will pay first, before you ever deal with it. I'd keep it close.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -387,7 +387,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Someone should, I suppose, and that is what the Emerald Circle does, with care and with prayers to the Earth Mother. What I fear is the scholar who studies it and grows fond of it, and I have heard of such scholars from Dalaran." } },
       choices = {
         { text = "Knowledge should serve the healing, nothing else.", next = "BACK", reply = "That's the right answer, and the Circle will be glad of it. Bring whatever you learn back here before you take it anywhere else.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Knowledge has no master. Whatever is learned is ours.", next = "BACK", reply = "That's what the Council said, too. I hope you prove them wrong.", fx = { align = { light = -1 } } },
+        { text = "Knowledge has no master. Whatever is learned is ours.", next = "BACK", reply = "The Council said that, too. I hope you prove them wrong.", fx = { align = { light = -1 } } },
         { text = "I'll keep that warning in mind.", next = "BACK" },
       },
     },
@@ -414,7 +414,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I believe it can, but not quickly, and not by druids alone. The satyrs and the Shadow Council poisoned it on purpose, and they're still here, so we cleanse a grove and they foul the next one. Every seed you plant in clean soil is a small victory, and I've learned to be grateful for small ones." } },
       choices = {
         { text = "Then we plant, and keep planting. The land will answer.", next = "BACK", reply = "Then we'll plant together, and I'll show you which soil still takes a seed. It's less than you'd hope.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Strike at the Shadow Council first. Healing means little while they live.", next = "BACK", reply = "That's what the warriors say, and they're not wrong. But someone has to plant behind them.", fx = { align = { order = -1 } } },
+        { text = "Strike at the Shadow Council first. Healing means little while they live.", next = "BACK", reply = "Warriors always say so, and they're not wrong. But someone has to plant behind them.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Greta.", next = "BACK" },
       },
     },
@@ -488,7 +488,7 @@ P:NPC {
       lines = { { id = "t_default", text = "The fel here hums, and some feel it as strength. Take a little, and you'll fight better tomorrow; take a little more, and you'll fight for them the day after." } },
       choices = {
         { text = "I won't touch it.", next = "BACK", reply = "Good. You'll sleep better for it, and so will I.", fx = { align = { light = 2 }, affinity = 1 } },
-        { text = "Power is power. It's how you use it.", next = "BACK", reply = "That's what the hum wants you to think. Be very careful how you use it.", fx = { align = { light = -2 }, affinity = -2 } },
+        { text = "Power is power. It's how you use it.", next = "BACK", reply = "The hum wants you to think exactly that. Be very careful how you use it.", fx = { align = { light = -2 }, affinity = -2 } },
       },
     },
     stone = {
@@ -559,7 +559,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The same way anyone can: one salve at a time, one plant at a time, one corrupted beast at a time. The Cenarion beacons show where the cleansing's needed, and I'll take any hand that will carry one, Horde or Alliance, because the forest doesn't care whose hand it is." } },
       choices = {
-        { text = "Then I'll carry a beacon, whatever banner I fly.", next = "BACK", reply = "Then you'll be as welcome as anyone. The plants never once asked me which side I was on.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll carry a beacon, whatever banner I fly.", next = "BACK", reply = "You'll be as welcome as anyone. The plants never once asked me which side I was on.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll mend what I can, but my own people come first.", next = "BACK", reply = "That's fair, and I won't fault you for it. Whatever you mend here is still mended.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -707,7 +707,7 @@ P:NPC {
     trust = {
       big = true,
       lines = {
-        { id = "t_default", text = "Because what I know about cleansing this forest would be a terrible weapon in the wrong hands, and I can't give it to just anyone who asks kindly. It seems odd, I know, that killing proves you'll help me heal." },
+        { id = "t_default", text = "Odd, isn't it, that killing is how you prove you'll help me heal? What I know about cleansing this forest would be a terrible weapon in the wrong hands, and I can't hand it to anyone who asks kindly." },
       },
       choices = {
         { text = "It does seem odd.", next = "trust_odd" },
@@ -830,16 +830,16 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I'll accept anyone who carries a beacon and doesn't let it go dark. The curse here is old and stubborn, and you are stubborn too, I think, since even death couldn't keep you from the Light." } },
       choices = {
-        { text = "I'll carry your beacon wherever you need it.", next = "BACK", reply = "Then you're welcome among my salve-bearers. They'll want to hear where you've come from, so be ready for questions.", fx = { align = { order = 1 } } },
+        { text = "I'll carry your beacon wherever you need it.", next = "BACK", reply = "You're welcome among my salve-bearers. They'll want to hear where you've come from, so be ready for questions.", fx = { align = { order = 1 } } },
         { text = "I'll cleanse what I choose, in my own time.", next = "BACK", reply = "That's fair, I suppose, as long as you cleanse something. The forest isn't in a hurry, and neither am I.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because it's proof, and proof is precious in Felwood. The curse is stubborn, and so am I, and I'll not stop until every flower in this forest is clean, but a mage might see the corruption in a way that a druid can't, and I'd welcome that, if you're patient enough to look." } },
+      lines = { { id = "xmage_default", text = "Hold one to the light and see for yourself; it's proof, and proof is precious in Felwood. The curse is stubborn, and so am I; I'll not stop until every flower in this forest is clean. Still, a mage might see the corruption in a way a druid can't, and I'd welcome that, if you're patient enough to look." } },
       choices = {
-        { text = "I'll look, and help you find the source.", next = "BACK", reply = "Then you'll have my thanks. If we can find where it starts, I can stop guessing at every sick flower.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll look, and help you find the source.", next = "BACK", reply = "My thanks, truly. If we can find where it starts, I can stop guessing at every sick flower.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Patience won't cure this. Bold magic might.", next = "BACK", reply = "Bold magic is what made this forest, mage. I'd rather you were patient, if you can bear it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -847,11 +847,11 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because cleansing is like a long stalk, waiting for the moment the plant is ready and not a moment before. Most of the Alliance's soldiers want it finished in an afternoon, but a hunter knows that some prey takes days." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because cleansing is like a long stalk, waiting for the moment the plant is ready and not a moment before. And {pet} may help, I think. The plants here seem to grow a little cleaner where something healthy has walked, though I can't prove it." },
+        { id = "xhuntcl_default", text = "Cleansing is a long stalk. You wait for the moment the plant is ready, and not a moment before. Most of the Alliance's soldiers want it finished in an afternoon, but any hunter knows some prey takes days." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Cleansing is a long stalk. You wait for the moment the plant is ready, and not a moment before. And {pet} may help, I think. The plants here seem to grow a little cleaner where something healthy has walked, though I can't prove it." },
       },
       choices = {
-        { text = "Then I'll be patient and do it properly.", next = "BACK", reply = "Then you're a rare one among the Alliance's soldiers, and I'm glad of you.", fx = { align = { order = 1 } } },
+        { text = "Then I'll be patient and do it properly.", next = "BACK", reply = "A rare one among the Alliance's soldiers, and I'm glad of you.", fx = { align = { order = 1 } } },
         { text = "Patience is fine, but I'd rather burn the sick plants and start again.", next = "BACK", reply = "Burning is what the satyrs do, and look where it's left us. I'd ask you to wait a little longer.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -869,7 +869,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "It goes down to the roots and water both, so salves take seasons to show anything. My people would say Elune's light has gone out of this place, and yours would say the spirits are sick, and I think we're describing the same wound from opposite sides. That's as near as I'll come to agreeing with the Horde today." } },
       choices = {
-        { text = "The spirits don't care about banners, and neither do I.", next = "BACK", reply = "Then you're welcome here, shaman, whatever your banner says. The roots don't know an orc from an elf.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The spirits don't care about banners, and neither do I.", next = "BACK", reply = "Welcome here, shaman, whatever your banner says. The roots don't know an orc from an elf.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "My place is with the Horde, and I'll mend from there.", next = "BACK", reply = "That's honest, and I'll take honest help from anywhere. Mend from wherever you stand.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -978,7 +978,7 @@ P:NPC {
         { text = "I'd rather fight something I can hit.", next = "warrior_ar", when = { class = "WARRIOR" } },
         { text = "Your people look worn down by the curse.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Can a paladin be of use in cleansing work?", next = "xapala", when = { class = "PALADIN", faction = "Alliance" } },
-        { text = "Why watch a single flower for a whole morning, Arathandris?", next = "xmage", when = { class = "MAGE" } },
+        { text = "A whole morning on a single flower, Arathandris?", next = "xmage", when = { class = "MAGE" } },
         { text = "Will you accept a Forsaken paladin's help, Arathandris?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Does the curse here go deeper than the trees?", next = "xdsham", when = { class = "SHAMAN", faction = "Alliance" } },
         { text = "I'm not the one who poisoned Felwood, Arathandris.", next = "pj_arath", when = { prejudiced = true } },
@@ -1022,7 +1022,7 @@ P:NPC {
       },
       choices = {
         { text = "The young should go. A people that never leaves forgets how to change.", next = "BACK",
-          reply = "That's what my niece said when she sailed for Menethil, nearly word for word. I suppose I'll have to forgive her eventually, if there's time.",
+          reply = "Nearly word for word what my niece said when she sailed for Menethil. I suppose I'll have to forgive her eventually, if there's time.",
           fx = { align = { order = -1 } } },
         { text = "You're right. Their duty is here, mending Kalimdor.", next = "BACK",
           reply = "Thank you. Tell that to the next young Sentinel you see buying a ship's passage at Auberdine, and see how kindly she takes it.",
@@ -1036,7 +1036,7 @@ P:NPC {
       },
       choices = {
         { text = "I don't laugh about it. I mourn it too.", next = "BACK", fx = { affinity = 1, opinion = { kaldorei_immortality = "loss" } } },
-        { text = "I'd rather live a short life than an endless vigil.", next = "BACK", reply = "Then you're one of the young ones, whatever your age. Live it well, at least, and don't leave too much mending for the rest of us.", fx = { opinion = { kaldorei_immortality = "freed" } } },
+        { text = "I'd rather live a short life than an endless vigil.", next = "BACK", reply = "One of the young ones, whatever your age. Live it well, at least, and don't leave too much mending for the rest of us.", fx = { opinion = { kaldorei_immortality = "freed" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

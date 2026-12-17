@@ -51,7 +51,7 @@ P:NPC {
           text = "I am Corswyn Aseril of the Windshapers. Our dead are burned and given to the wind, so if I look at you a moment too long, I mean no insult by it." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. The Warchief is occupied, and I have time." },
+        { id = "h_again", text = "The Warchief is occupied, and I have time." },
         { id = "h_again2", text = "Is there more? Speak on, friend." },
         { id = "h_again3", text = "The hall is loud, but I'm listening." },
       },
@@ -300,7 +300,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? I've questions of my own, if you run out." },
-        { id = "h_again2", text = "Go on, please. I'm glad of the talk." },
+        { id = "h_again2", text = "Please, ask me anything. I'm glad of the talk." },
       },
       choices = {
         { text = "What have you learned about the orcs?", next = "orcs" },
@@ -354,7 +354,7 @@ P:NPC {
       },
       choices = {
         { text = "Build here. The Horde is your home now.", next = "BACK", reply = "Corswyn will be pleased to hear it, and perhaps I should be too. The Horde has been kind to us.", fx = { align = { order = 1 } } },
-        { text = "Keep searching. A people shouldn't forget the sky.", next = "BACK", reply = "That's what my heart says, though Corswyn would disagree. The sky is still ours, wherever the spirits went.", fx = { align = { order = -1 } } },
+        { text = "Keep searching. A people shouldn't forget the sky.", next = "BACK", reply = "My heart says the same, though Corswyn would disagree. The sky is still ours, wherever the spirits went.", fx = { align = { order = -1 } } },
         { text = "I think you'll have to decide that yourself.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
@@ -419,7 +419,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep your voice low; the Cleft carries sound." },
-        { id = "h_again2", text = "Ask, then. I'll keep one eye on the street while you do, if it's all the same to you." },
+        { id = "h_again2", text = "I'll keep one eye on the street while you talk, if it's all the same to you." },
       },
       choices = {
         { text = "Why the Cleft, really?", next = "why" },
@@ -434,7 +434,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because I've seen what grows in a city's shadows when no one is watching. Back home a cult grew fat on our fear while the elders argued, and by the time anyone looked, its beacon was already lit." },
+        { id = "wy_default", text = "Back home a cult grew fat on our fear while the elders argued, and by the time anyone looked, its beacon was already lit. I've seen what grows in a city's shadows when no one is watching." },
       },
       choices = {
         { text = "You think something like that is growing here?", next = "why_watch" },
@@ -447,7 +447,7 @@ P:NPC {
         { id = "ww_default", text = "I don't know, and that's why I watch. Corswyn says a guest should keep her eyes on her own business, and perhaps she's right, but I'd rather be rude than be too late a second time. Would you watch, or would you act?" },
       },
       choices = {
-        { text = "Watch, learn, and strike when you're certain.", next = "BACK", reply = "That's what I'm trying to do, and it's a comfort to hear it called wise. Corswyn may yet forgive my rudeness.", fx = { align = { honor = -1 } } },
+        { text = "Watch, learn, and strike when you're certain.", next = "BACK", reply = "I'm trying to do exactly that, and it's a comfort to hear it called wise. Corswyn may yet forgive my rudeness.", fx = { align = { honor = -1 } } },
         { text = "Take your worries to the Warchief openly.", next = "BACK", reply = "Openly? That takes more courage than I have, but perhaps you're right. I'll think on it.", fx = { align = { honor = 1 } } },
         { text = "I'd mind my own business, like Corswyn says.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },

@@ -74,7 +74,7 @@ P:NPC {
         { id = "h_default", text = "I am Darkcaller Yanka, and I keep the rites of Hallow's End for the Dark Lady's people. The humans made this a night of candles and sweets, but for us it is the night we were set free." },
         { id = "yh_human", when = { race = "Human" }, text = "A living human, here for Hallow's End? You've come to the right fire. Mind you don't stand too close." },
       },
-      again = { { id = "h_again", text = "What else would you know of the festival? The fire won't light itself, and neither will I." }, { id = "h_again2", text = "Speak, before the fires are lit." } },
+      again = { { id = "h_again", text = "The fire won't light itself, and neither will I, so what more of the festival?" }, { id = "h_again2", text = "Say it before the fires are lit, if there is more." } },
       choices = {
         { text = { normal = "What is the Wickerman?", polite = "Would you tell me what the Wickerman is?", blunt = "What's the Wickerman?" }, next = "wicker" },
         { text = "Hallow's End is a human festival.", next = "human" },
@@ -186,13 +186,13 @@ P:NPC {
         { id = "h_default", text = "I am Balthazad, harbinger to the Dark Lady. Where the Forsaken must march, I am the one who calls them, and lately I've been calling them to the Plaguelands." },
         { id = "yh_tauren", when = { race = "Tauren" }, text = "Tauren. The Dark Lady values the Bloodhoof's friendship, and so do I. Hear the city's needs, if you'll lend those great ears." },
       },
-      again = { { id = "h_again", text = "What more do you need to hear? I've a verse to cry before the hour turns." }, { id = "h_again2", text = "Speak, {class}; I've a long circuit to walk." } },
+      again = { { id = "h_again", text = "What more do you need to hear? I've a verse to cry before the hour turns." }, { id = "h_again2", text = "Briefly, {class}; I've a long circuit to walk." } },
       choices = {
         { text = { normal = "What's happening in the Plaguelands?", polite = "What news is there from the Plaguelands, Harbinger?", blunt = "What's in the Plaguelands?" }, next = "plague" },
         { text = "You must walk a great distance every day.", next = "walk" },
         { text = "I'm ready to fight for the Dark Lady.", next = "ready", when = { minLevel = 50 } },
         { text = "Who were you before you were the harbinger?", next = "hb_before" },
-        { text = "I died in Lordaeron too, Harbinger.", next = "BACK", when = { race = "Scourge" }, reply = "Then you know why my voice carries. We were all silenced once." },
+        { text = "I died in Lordaeron too, Harbinger.", next = "BACK", when = { race = "Scourge" }, reply = "You know why my voice carries, then. We were all silenced once." },
         { text = "What news do you carry today?", next = "ynews" },
         { text = "Do you ever tire of the call?", next = "ytire" },
         { text = "What's the strangest thing you've ever cried?", next = "w3_strange" },
@@ -322,7 +322,7 @@ P:NPC {
         { id = "h_default", text = "Kurden Bloodclaw, of the Warsong Outriders. The night elves of the Silverwing want us out of Ashenvale, and we mean to keep cutting their trees whether they like it or not." },
         { id = "yh_tauren", when = { race = "Tauren" }, text = "A tauren. Good. Your kind remember what the Ashenvale forest cost us. The Warsong have not forgotten either." },
       },
-      again = { { id = "h_again", text = "What else, warrior? Speak, I've no love for this cold room." } },
+      again = { { id = "h_again", text = "I've no love for this cold room, warrior, so say it." } },
       choices = {
         { text = "Tell me about Warsong Gulch.", next = "gulch" },
         { text = "You don't care for the Undercity.", next = "city" },
@@ -457,7 +457,7 @@ P:NPC {
         { id = "h_default", text = "I am Grizzle Halfmane of the Frostwolf clan. Our home is the valley in Alterac where Durotan's people lived in exile, and the Stormpike dig into it as if it were theirs." },
         { id = "yh_orc", when = { race = "Orc" }, text = "Lok'tar, brother. It warms the blood to see an orc face among these cold halls. Speak, and I'll tell you of the valley." },
       },
-      again = { { id = "h_again", text = "Speak, and quickly; the valley waits, and so does the snow." } },
+      again = { { id = "h_again", text = "Be quick; the valley waits, and so does the snow." } },
       choices = {
         { text = "Who are the Stormpike?", next = "stormpike" },
         { text = "Why does the valley matter so much?", next = "valley" },
@@ -605,7 +605,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Not to us. The Light taught that suffering was a test; the Forgotten Shadow teaches that it's a lesson, and this pit is my classroom." } },
       choices = {
         { text = "Suffering teaches nothing but cruelty.", next = "BACK", reply = "You'd be surprised how many students disagree, once they've healed.", fx = { align = { light = 1 } } },
-        { text = "Strength is learned through pain.", next = "BACK", reply = "Then you've already passed the first lesson, {class}.", fx = { align = { light = -1 } } },
+        { text = "Strength is learned through pain.", next = "BACK", reply = "You've already passed the first lesson, {class}.", fx = { align = { light = -1 } } },
       },
     },
     shadow = {
@@ -721,7 +721,7 @@ P:NPC {
         { id = "h_default", text = "Jaycrue Copperpinch, the premium side of the Copperpinch operation. My brother Nardstrum over there sells the cheap stuff, and I sell the stuff people actually want to unwrap." },
         { id = "yh_troll", when = { race = "Troll" }, text = "A troll! Your people buy mistletoe by the armload, ya know, I've never asked why and I'm not gonna start now." },
       },
-      again = { { id = "h_again", text = "What else, pal? Browsing's free, buying's better, and the bows are extra." } },
+      again = { { id = "h_again", text = "Browsing's free, pal, buying's better, and the bows are extra." } },
       choices = {
         { text = "Winter Veil in the Undercity?", next = "undercity" },
         { text = "You and Nardstrum compete?", next = "brother" },
@@ -1061,7 +1061,7 @@ P:NPC {
       lines = { { id = "ywhere_x", text = "In rooms where the subjects stop screaming after the first hour. I tell myself they were Scarlets, and mostly they were. I've learned not to look too closely at the ones who weren't." } },
       choices = {
         { text = "Then stop. Some things can't be justified.", next = "BACK", reply = "Stop? And be the next subject? You're kinder than this city can afford.", fx = { align = { light = 1 } } },
-        { text = "The Scourge made us. We'll unmake the living.", next = "BACK", reply = "That's what the Society says, word for word. I'll pretend it comforts me.", fx = { align = { light = -1 } } },
+        { text = "The Scourge made us. We'll unmake the living.", next = "BACK", reply = "Word for word what the Society says. I'll pretend it comforts me.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1373,7 +1373,7 @@ P:NPC {
       },
     },
     fire = {
-      lines = { { id = "f_default", text = "Because fire is the one thing that frightens the Scourge as much as it frightens us. We light the bonfire and stand well back from it, and that's as good a celebration as any." } },
+      lines = { { id = "f_default", text = "Stand well back from the bonfire and you'll see the joke: fire frightens the Scourge as much as it frightens us. We light it, keep our distance, and call that a celebration, which is as good as any." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     festival = {
@@ -1450,7 +1450,7 @@ P:NPC {
       lines = { { id = "yfinest_x", text = "A tabard for a knight of the Silver Hand, worked in white and gold, with a lion so fine it seemed to breathe. I cannot remember his name. I remember every stitch of the lion, which tells you what kind of man I was." } },
       choices = {
         { text = "A tabard should be stitched as finely for a pauper as a lord.", next = "BACK", reply = "Every stitch, yes. The thread doesn't know who's paying for it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Rush the cheap orders. Save your best work for the rich.", next = "BACK", reply = "Then you'll never stitch a lion that breathes. Not once in your life.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Rush the cheap orders. Save your best work for the rich.", next = "BACK", reply = "You'll never stitch a lion that breathes. Not once in your life.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Would you make such a thing again?", next = "yagain" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1817,7 +1817,7 @@ P:NPC {
     hallows = {
       lines = { { id = "ha_default", text = "The grown-up dead burn the Wicker Man to show they're free of the Lich King. I don't really understand that part. I just like the fire, and the masks, and the living people who come to stare." } },
       choices = {
-        { text = "Freedom from the Scourge is worth a celebration.", next = "BACK", reply = "That's what the big ghosts say. Then they shout a lot.", fx = { align = { order = -1 } } },
+        { text = "Freedom from the Scourge is worth a celebration.", next = "BACK", reply = "The big ghosts say that too. Then they shout a lot.", fx = { align = { order = -1 } } },
         { text = "The dead should rest, not throw parties.", next = "BACK", reply = "Rest is boring. I tried it once.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

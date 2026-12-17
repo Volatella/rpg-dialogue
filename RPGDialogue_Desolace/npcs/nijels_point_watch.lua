@@ -54,7 +54,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The ledger can wait a minute." },
-        { id = "h_again2", text = "Go on. I've a watch to post, but not for an hour." },
+        { id = "h_again2", text = "I've a watch to post, but not for an hour." },
       },
       choices = {
         { text = "Why ears?", next = "ears" },
@@ -71,7 +71,7 @@ P:NPC {
 
     ears = {
       lines = {
-        { id = "ea_default", text = "Because the Captain wants proof before he'll pay, and because a centaur's ear can't be mistaken for anything else. I tried accepting tails once, and a dwarf brought me a bag of kodo tails, and I paid for every one." },
+        { id = "ea_default", text = "Proof, for the Captain's purse. Nothing else looks like a centaur's ear. I tried accepting tails once, and a dwarf brought me a bag of kodo tails, and I paid for every one." },
       },
       choices = {
         { text = "Doesn't the work bother you?", next = "ears_bother" },
@@ -85,7 +85,7 @@ P:NPC {
       },
       choices = {
         { text = "They earned it. Count every ear proudly.", next = "BACK", reply = "Proudly might be a stretch, but I'll count them, and I'll remember why the count started.", fx = { align = { light = -1 } } },
-        { text = "It should bother you. That keeps you decent.", next = "BACK", reply = "That's what my mother would say, and she's probably right, so I'll keep letting it bother me a little.", fx = { align = { light = 1 } } },
+        { text = "It should bother you. That keeps you decent.", next = "BACK", reply = "My mother would say the same, and she's probably right, so I'll keep letting it bother me a little.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -144,7 +144,7 @@ P:NPC {
     graves_why = {
       big = true,
       lines = {
-        { id = "gw_default", text = "Because I keep the ledger, and their names were in it, and it felt wrong to just strike them out. The Captain says a soldier shouldn't dwell on the dead, and he's probably right, but somebody ought to." },
+        { id = "gw_default", text = "Their names were in my ledger, and it felt wrong to just strike them out. The Captain says a soldier shouldn't dwell on the dead, and he's probably right, but somebody ought to." },
       },
       choices = {
         { text = "The dead deserve remembering. Keep going.", next = "BACK", reply = "Thank you, I'll keep at it, and maybe one day somebody will do the same for me.", fx = { align = { order = -1 } } },
@@ -164,7 +164,7 @@ P:NPC {
     },
     captain_why = {
       lines = {
-        { id = "cw_default", text = "Because Stormwind has its own troubles, with the Defias in Westfall and the orcs in Redridge and the king gone, and Desolace is a long way from anyone's window. We're a line in a ledger too, I suppose, and not a large one." },
+        { id = "cw_default", text = "Ever looked at a map of Kalimdor from a Stormwind window? Desolace is a long way off, and the city has the Defias in Westfall, the orcs in Redridge and the king gone. We're a line in a ledger too, I suppose, and not a large one." },
       },
       choices = {
         { text = "Then we'll hold it ourselves.", next = "BACK", fx = { affinity = 1, standing = { nijels_point = 1 } } },
@@ -256,8 +256,8 @@ P:NPC {
           text = "You are not ready for Maraudon. Its corruption would eat you before you found the pool, so grow stronger, and then come back to me." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Speak plainly; I have no patience for riddles today." },
-        { id = "h_again2", text = "Ask. I would rather talk than wait." },
+        { id = "h_again", text = "Plainly, please; I have no patience for riddles today." },
+        { id = "h_again2", text = "Talking beats waiting, so go ahead." },
       },
       choices = {
         { text = "What is a satyr?", next = "satyr" },
@@ -295,7 +295,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because Maraudon holds the body of Zaetar, son of Cenarius, and his spirit wanders there still. A satyr's poison in his resting place is an insult to everything my people hold holy." },
+        { id = "wh_default", text = "Zaetar, son of Cenarius, lies in Maraudon, and his spirit wanders there still. A satyr's poison in his resting place is an insult to everything my people hold holy." },
       },
       choices = {
         { text = "Zaetar? Who was he?", next = "why_zaetar" },
@@ -446,8 +446,8 @@ P:NPC {
           text = "I'm Baritanas Skyriver, keeper of the hippogryphs at Nijel's Point. From here my birds fly north to Stonetalon Peak and south to Feathermoon in Feralas, and from above, even Desolace looks almost beautiful." },
       },
       again = {
-        { id = "h_again", text = "What else? The birds are preening, so I've a moment." },
-        { id = "h_again2", text = "Ask away. A hippogryph master has long hours between flights." },
+        { id = "h_again", text = "The birds are preening, so I've a moment." },
+        { id = "h_again2", text = "A hippogryph master has long hours between flights." },
       },
       choices = {
         { text = "Flying keeps the Alliance posts connected.", next = "BACK", reply = "That it does. Without the birds, Nijel's Point would be very lonely.", fx = { align = { order = 1 } } },
@@ -485,7 +485,7 @@ P:NPC {
     },
     w7_train3 = {
       lines = {
-        { id = "w7_train3_l1", text = "Then you'd walk to Feathermoon, friend, and it's a long, dry walk with centaur on it. A bird that trusts its rider gets you home; a bird that doesn't throws you off over Mannoroc." },
+        { id = "w7_train3_l1", text = "You'd walk to Feathermoon, friend, and it's a long, dry walk with centaur on it. A bird that trusts its rider gets you home; a bird that doesn't throws you off over Mannoroc." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -507,7 +507,7 @@ P:NPC {
       },
     },
     npoint_why = {
-      lines = { { id = "npoint_why_d", text = "Because without it there would be nothing for the Alliance between Stonetalon and Feralas but grey dust and centaur. A traveller who reaches Nijel's Point knows there is a bed, a wall and a bird to carry them out, and that is worth holding." } },
+      lines = { { id = "npoint_why_d", text = "Picture this road with no Nijel's Point on it: nothing for the Alliance between Stonetalon and Feralas but grey dust and centaur. A traveller who reaches us knows there is a bed, a wall and a bird to carry them out, and that is worth holding." } },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
         { text = "A bed and a bird is all most of us want.", next = "BACK", reply = "You'd be surprised how many say so on their way in, and how few on their way out." },
@@ -517,7 +517,7 @@ P:NPC {
       lines = { { id = "fires_d", text = "I do, and the birds hate it. Over Mannoroc Coven the air tastes of brimstone, and on clear nights the Burning Blade's fires glow green out at Thunder Axe Fortress, so I keep the flights well away from both." } },
       choices = {
         { text = "Has anyone tried to stop them?", next = "fires_stop" },
-        { text = "I'd rather see Desolace from the ground.", next = "BACK", reply = "Then you're braver than me, {class}, or you haven't been up there yet." },
+        { text = "I'd rather see Desolace from the ground.", next = "BACK", reply = "Braver than me, {class}, or you haven't been up there yet." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

@@ -48,8 +48,8 @@ P:NPC {
           text = "You're no priest, so I've nothing to teach you, but I don't mind questions as long as they're quiet ones." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep it brief, and keep it low." },
-        { id = "h_again2", text = "Ask, then. Silence is a lesson too, but not one you seem ready for." },
+        { id = "h_again", text = "Keep it brief, and keep it low." },
+        { id = "h_again2", text = "Silence is a lesson too, but not one you seem ready for." },
       },
       choices = {
         { text = "What are your students listening for?", next = "be_listen" },
@@ -104,7 +104,7 @@ P:NPC {
     },
     be_li_never = {
       lines = {
-        { id = "beln_default", text = "Then you'll make a poor shadow priest and a long-lived one. I can respect that. Learn the Light first, and let the dark wait until you are strong enough to tell it no." },
+        { id = "beln_default", text = "A poor shadow priest and a long-lived one, I think. I can respect that. Learn the Light first, and let the dark wait until you are strong enough to tell it no." },
       },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { affinity = 1 } },
@@ -112,7 +112,7 @@ P:NPC {
       },
     },
     test = {
-      lines = { { id = "t_default", text = "Because the Light is a tool, and a good one, and I'll not have my students throw it away out of spite. A priest who can't mend a wounded Deathguard is no use to anyone, however dark the words she whispers." } },
+      lines = { { id = "t_default", text = "Spite is a poor reason to throw away a good tool, and the Light is a good one. A priest who can't mend a wounded Deathguard is no use to anyone, however dark the words she whispers." } },
       choices = {
         { text = "Isn't the Light our enemy now?", next = "test_enemy" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -180,7 +180,7 @@ P:NPC {
       big = true,
       lines = { { id = "sf_default", text = "Both, and neither, depending on which of us you ask and how late it is. I've no gods to offer you, only the knowledge that you've already lost everything once and you're still here, which is more comfort than most gods give." } },
       choices = {
-        { text = "That's comfort enough for me.", next = "BACK", reply = "Then you're further along than most of my students, who spend months mourning the gods who never came. Survival is a quiet sort of faith, but it holds.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "That's comfort enough for me.", next = "BACK", reply = "Further along than most of my students, who spend months mourning the gods who never came. Survival is a quiet sort of faith, but it holds.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd rather have something to believe in.", next = "BACK", reply = "Most of us would, and some of the cult find their way back to something. I'll not stop you looking, so long as you don't let it make a fool of you.", fx = { align = { light = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -264,7 +264,7 @@ P:NPC {
       lines = { { id = "rv2_default", text = "That I talk too much and that I enjoy it too much, and they're right on both counts. Rupert says a Forsaken has no business being cheerful about magic after what magic did to Lordaeron, and I've never found the answer that shuts him up." } },
       choices = {
         { text = "Joy in your craft dishonours no one. Keep it.", next = "BACK", reply = "There! I shall quote you to him at supper, and watch him chew on it. Thank you, that's the answer I wanted.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "He's right. Magic is a weapon, not a pleasure.", next = "BACK", reply = "Then you'll make a very efficient mage and a very dull one. I'll teach you all the same, and hope the fire changes your mind.", fx = { align = { light = -1 } } },
+        { text = "He's right. Magic is a weapon, not a pleasure.", next = "BACK", reply = "A very efficient mage and a very dull one, you'll make. I'll teach you all the same, and hope the fire changes your mind.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -282,14 +282,14 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm happy to talk; it's the listening I've trouble with." },
-        { id = "h_again2", text = "Go on. The fire's warm, or so they tell me." },
-        { id = "h_again3", text = "What else shall we talk about? I've a lesson in an hour, and until then I am entirely yours." },
+        { id = "h_again2", text = "The fire's warm, or so they tell me." },
+        { id = "h_again3", text = "I've a lesson in an hour, and until then I am entirely yours." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE" } },
-        { text = "Why Firesong?", next = "name" },
+        { text = "Where does the name Firesong come from?", next = "name" },
         { text = "What do you think of Dalaran?", next = "dalaran" },
-        { text = "Why teach in a tavern?", next = "tavern" },
+        { text = "A tavern seems a strange classroom.", next = "tavern" },
         { text = "Who is Anastasia Hartwell?", next = "anastasia", when = { class = "MAGE" } },
         { text = "Your pupils have left marks on Renee's ceiling.", next = "pupils" },
         { text = "You share the inn with a good many other trainers.", next = "rivals" },
@@ -307,8 +307,8 @@ P:NPC {
         { id = "mr_high", when = { minLevel = 30 }, text = "You've come back to Brill, at your level! Either you're sentimental or you've left something upstairs, and I hope it's the first." },
       },
       again = {
-        { id = "mr_again", text = "What else about the road? I've a lesson in an hour, and I'd much rather talk." },
-        { id = "mr_again2", text = "Go on, go on. Renee's not listening, for once." },
+        { id = "mr_again", text = "More about the road? I'd much rather talk than teach." },
+        { id = "mr_again2", text = "Quick, while Renee's not listening, for once." },
       },
       choices = {
         { text = "Polymorph on a Scarlet. Is that cruel?", next = "m_poly", when = { minLevel = 8 } },
@@ -341,7 +341,7 @@ P:NPC {
       choices = { { text = "Back to the road.", next = "m_road" } },
     },
     m_twenty = {
-      lines = { { id = "mt_default", text = "Because Renee's fire is warm, and because the Magic Quarter is full of people who won't let me finish a sentence. Come back now and then and tell me where you've been, because I live on other people's travels these days." } },
+      lines = { { id = "mt_default", text = "Have you ever tried to finish a sentence in the Magic Quarter? Nobody there lets me. Renee's fire is warm, so come back now and then and tell me where you've been; I live on other people's travels these days." } },
       choices = {
         { text = "I'll come back and tell you everything.", next = "m_road", reply = "Promise? Then I'll keep the good chair for you, and I'll tell Renee it's for a hero.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll be too busy for taverns.", next = "m_road", reply = "Of course you will; they all are. The ceiling will remember you, at least.", fx = { align = { light = -1 } } },
@@ -360,7 +360,7 @@ P:NPC {
       big = true,
       lines = { { id = "mo_default", text = "An orc, in my tavern, learning my fire! Rupert will be beside himself, because he thinks every orc with a spell is secretly one of his. Are you?" } },
       choices = {
-        { text = "No. I've seen what that path did to my people.", next = "BACK", reply = "Then you're wiser than half the Horde's elders gave you credit for. Sit down, and mind the tablecloth.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "No. I've seen what that path did to my people.", next = "BACK", reply = "Ha! Wiser than half the Horde's elders gave you credit for! Sit down, and mind the tablecloth.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Nobody can say what I'll become, in time.", next = "BACK", reply = "That's exactly what Rupert's students say. I'd rather you didn't, but I'll teach you anyway.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -373,7 +373,7 @@ P:NPC {
       },
     },
     name = {
-      lines = { { id = "n_default", text = "Because I couldn't remember my old one, and fire is the first spell I remembered when I woke. It seemed only polite to take the name of the friend who came back with me." } },
+      lines = { { id = "n_default", text = "Fire was the first spell I remembered when I woke, and my old name never came back at all. It seemed only polite to take the name of the friend who came back with me." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     dalaran = {
@@ -393,7 +393,7 @@ P:NPC {
       },
     },
     tavern = {
-      lines = { { id = "t_default", text = "Because the Undercity has proper tutors, and Brill has me, and I'm cheaper and better company. Also, Renee keeps a bucket of water by the door, which is the most useful teaching aid I've ever had." } },
+      lines = { { id = "t_default", text = "Cheaper and better company, that's why. The Undercity has proper tutors and Brill has me, and Renee keeps a bucket of water by the door, which is the most useful teaching aid I've ever had." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     anastasia = {
@@ -503,8 +503,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Marion Call. I teach the quiet arts to anyone with quick hands and a reason to use them. Brill's a small town, so I also hear most of what's said in it, and I tell Magistrate Sevren the parts that matter." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice low; Renee's tables have ears." },
-        { id = "h_again2", text = "Go on. I'm listening, as always." },
+        { id = "h_again", text = "Keep your voice low; Renee's tables have ears." },
+        { id = "h_again2", text = "I'm listening, as always." },
         { id = "h_again3", text = "Is there more? Lean in if there is, I'd sooner not raise my voice." },
       },
       choices = {
@@ -606,8 +606,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Faruza, and I teach herbalism to anyone patient enough to kneel in the mud for it. Tirisfal's soil is sick, but things still grow in it, and the apothecaries pay well for the ones that grow strangely." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I've seeds to sort." },
-        { id = "h_again2", text = "Go on. Plants don't mind waiting, and I've had a lot of practice at it." },
+        { id = "h_again", text = "These seeds need sorting, but talk while I do." },
+        { id = "h_again2", text = "Plants don't mind waiting, and I've had a lot of practice at it." },
       },
       choices = {
         { text = "An herbalist should leave the blighted patches to heal.", next = "BACK", reply = "Yes, exactly. Every plant in Tirisfal is sick, and they need time, the same as any patient.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -627,12 +627,12 @@ P:NPC {
     grows = {
       lines = { { id = "gr_default", text = "Peacebloom and silverleaf near the roads, earthroot in the hills, and mageroyal by the water if you're lucky. Then there's doom weed, which Holland pays for, and which you should never, ever touch without gloves." } },
       choices = {
-        { text = "Why gloves, for doom weed?", next = "grows2" },
+        { text = "Gloves, just for doom weed?", next = "grows2" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     grows2 = {
-      lines = { { id = "g2_default", text = "Because it grows where the plague sank deepest, and it carries some of it in the sap. I picked a sickly-looking stalk bare-handed once, early on, and my fingers went black to the knuckle for a week." } },
+      lines = { { id = "g2_default", text = "I picked a sickly-looking stalk bare-handed once, early on, and my fingers went black to the knuckle for a week. It grows where the plague sank deepest, and it carries some of it in the sap." } },
       choices = {
         { text = "What happened after that?", next = "grows3" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -685,13 +685,13 @@ P:NPC {
       big = true,
       lines = { { id = "as_default", text = "Perhaps, but I'm one woman with a basket, and they're the Royal Apothecary Society. I'll grow what grows, and leave the questions to someone with more to lose than I have." } },
       choices = {
-        { text = "Knowledge is never wasted. Ask them.", next = "BACK", reply = "Then you ask them, and do let me know what they say. I'll be here with my basket, growing whatever they'll pay for.", fx = { align = { order = -1 } } },
+        { text = "Knowledge is never wasted. Ask them.", next = "BACK", reply = "You ask them, and do let me know what they say. I'll be here with my basket, growing whatever they'll pay for.", fx = { align = { order = -1 } } },
         { text = "Wise of you. Leave the Society to its work.", next = "BACK", reply = "It's the only sensible thing to do, if you ask me, and nobody ever does. The Society has its work and I have my garden, and we leave each other well alone.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because they're alive, and I'm not, and I like to be near something that is. When a seed I planted comes up green, I feel a little less like what I am." } },
+      lines = { { id = "w_default", text = "Honestly? I like to be near something that's alive, since I'm not. When a seed I planted comes up green, I feel a little less like what I am." } },
       choices = {
         { text = "That's a gentle way to live.", next = "BACK", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },

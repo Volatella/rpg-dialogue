@@ -67,7 +67,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Gogo, and I don't sell a thing, which makes me the only honest goblin in Everlook. I keep folks company, I hear what's goin' on, and I pass it along to whoever asks nice." } },
       again = {
-        { id = "h_again", text = "What else, sweetheart? I got all day." },
+        { id = "h_again", text = "I got all day, sweetheart." },
         { id = "h_again2", text = "Ooh, go on, ask me another." },
       },
       choices = {
@@ -229,8 +229,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Jack Sterling. I came to Everlook on a goblin's promise that there was money to be made up here, and there is, only it all seems to be made by goblins." } },
       again = {
-        { id = "h_again", text = "What else? Pull your chair in closer, friend, the draught comes right under that door." },
-        { id = "h_again2", text = "Go on, the fire's not going anywhere and neither am I." },
+        { id = "h_again", text = "Pull your chair in closer, friend, the draught comes right under that door." },
+        { id = "h_again2", text = "The fire's not going anywhere, and neither am I." },
       },
       choices = {
         { text = "What money did the goblin promise?", next = "money" },
@@ -391,7 +391,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Chal Fairwind, of the Wintersaber Trainers. Rivern Frostwind keeps the Rock, where the sabers are raised, and I keep this side of the hills, where the wild ones come down to hunt." } },
       again = {
         { id = "h_again", text = "What more? Speak low, and the saber on the ridge may let us finish." },
-        { id = "h_again2", text = "Ask softly, and I will answer." },
+        { id = "h_again2", text = "Softly, and I will answer." },
       },
       choices = {
         { text = "What do you watch for out here?", next = "watch" },
@@ -560,8 +560,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Sar Browneye, of Thunder Bluff. I came north to see the great white cats that the night elves ride, because a hunter should know every beast the Earth Mother made, even the ones she hid in the snow." } },
       again = {
-        { id = "h_again", text = "What else would you hear, little one? The fire has stories enough for us both." },
-        { id = "h_again2", text = "Speak. The fire is patient, and so am I." },
+        { id = "h_again", text = "The fire has stories enough for us both, little one." },
+        { id = "h_again2", text = "Sit a while. The fire is patient, and so am I." },
       },
       choices = {
         { text = "What have you learned of the frostsabers?", next = "sabers" },
@@ -588,7 +588,7 @@ P:NPC {
     },
 
     w9_train2 = {
-      lines = { { id = "w9_train2_d", text = "Because I travel with a Forsaken, little one, and because the kaldorei have learned not to trust the Horde's curiosity. I do not blame him, for the plains taught me that a herd must be wary of every stranger, even the gentle ones." } },
+      lines = { { id = "w9_train2_d", text = "I travel with a Forsaken, little one, and the kaldorei have learned not to trust the Horde's curiosity. I do not blame him. The plains taught me that a herd must be wary of every stranger, even the gentle ones." } },
       choices = {
         { text = "I hope he learns to trust you.", next = "BACK", reply = "Perhaps in a few winters. Tauren are patient, and so are the snows." },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -682,7 +682,7 @@ P:NPC {
   nodes = {
     x8_saber = {
       lines = {
-        { id = "x8_saber_1", text = "Because they are the only creatures in Winterspring that look at me and know precisely what I am. A frostsaber's eyes are very honest, and what they say is \"dead meat that walks,\" and I find it unpleasant to be correctly identified." },
+        { id = "x8_saber_1", text = "Precisely what I am: that is what they see. They are the only creatures in Winterspring that look at me and know it. A frostsaber's eyes are very honest, and what they say is \"dead meat that walks.\" I find it unpleasant to be correctly identified." },
         { id = "x8_saber_2", when = { race = "Scourge" }, text = "You'll know the feeling, I expect: they look at us and know precisely what we are. A frostsaber's eyes are very honest, and what they say is \"dead meat that walks,\" and it is unpleasant to be correctly identified." },
       },
       choices = {
@@ -721,7 +721,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Rilan Howard, late of Lordaeron and lately of the Undercity. I was sent to see what the night elves are about on that rock of theirs, and I have discovered that they are raising large cats, which I could have reported from a warmer distance." } },
       again = {
         { id = "h_again", text = "Was there more? I've nothing but time and ice." },
-        { id = "h_again2", text = "Ask. It breaks up the watching." },
+        { id = "h_again2", text = "Questions break up the watching, so I welcome them." },
       },
       choices = {
         { text = "Who sent you?", next = "sent" },
@@ -917,7 +917,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the stock keeps better near the gorge's own foulness, and because nobody robs a shop with a doomguard on the path. The drawback, which nobody thought of, is that nobody shops at one either." } },
+      lines = { { id = "w_default", text = "Nobody robs a shop with a doomguard on the path! The stock keeps better near the gorge's own foulness, too. The drawback, which nobody thought of, is that nobody shops at one either." } },
       choices = {
         { text = "Who are your customers, then?", next = "customers" },
         { text = "Let me take this in another direction.", next = "BACK" },

@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the sky's up here, {g:lad|lass}, an' the gryphons, an' none o' the Bronzebeards' rules. Our clan left Ironforge after the War o' the Three Hammers, an' we never looked back." } },
+      lines = { { id = "w_default", text = "No Bronzebeard rules up here, {g:lad|lass}, just the sky an' the gryphons. Our clan left Ironforge after the War o' the Three Hammers, an' we never looked back." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     tattoos = {
@@ -387,7 +387,7 @@ P:NPC {
     },
     xhorde = {
       narr = "The drummer's hands slow, and the beat drops low and steady.",
-      lines = { { id = "xho_default", text = "Because da Vilebranch went too far with da dark loa, and we needed friends to stand against dem. Da Horde help us, and we help da Horde, and dat be a fair trade, mon." } },
+      lines = { { id = "xho_default", text = "Fair trade, mon. Da Vilebranch went too far with da dark loa, and we needed friends to stand against dem. Da Horde help us, and we help da Horde." } },
       choices = {
         { text = "The Horde is strong together. You chose well.", next = "BACK", reply = "Ya, mon, da drum agree with you.", fx = { align = { order = 1 } } },
         { text = "A tribe should stand on its own feet.", next = "BACK", reply = "Maybe, but standin' alone be a fast way to get eaten in dese hills.", fx = { align = { order = -1 } } },

@@ -81,8 +81,8 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "Because a buyer in Stormwind complained that his purchase talked tae him at night, an' the King's clerks very nearly shut us down for it. Sell me cloth an' ore an' honest goods, an' we'll get along fine." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because a buyer in Stormwind complained that his purchase talked tae him at night, an' the King's clerks very nearly shut us down for it. Yer demon's been eyein' the lots on my table since ye came in, so tell it nothin' here is for sale tae its sort, an' bring me cloth an' ore an' honest goods instead." },
+      lines = { { id = "xlock_default", text = "Sell me cloth an' ore an' honest goods, an' we'll get along fine. What I'll no' list again is anythin' like the piece a Stormwind buyer swore talked tae him at night; the King's clerks very nearly shut us down for it." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Last time I sold one, a buyer in Stormwind said it talked tae him at night, an' the King's clerks very nearly shut us down. Yer demon's been eyein' my lots since ye came in, so tell it nothin' here is for its sort, an' bring me cloth an' ore an' honest goods instead." },
       },
       choices = {
         { text = "Fair rules. I'll keep my darker goods out of your house.", next = "BACK", reply = "Thank ye, for the Stonemantles have only just stopped glarin' at me, an' I'd rather no' give them a reason tae start again.", fx = { align = { light = 1 } } },
@@ -138,8 +138,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, an' a dwarf! I've had folk try tae list Wildhammer charms in my house, but I've never had the genuine article walk up tae the counter." },
       },
       again = {
-        { id = "h_again", text = "What else? The ledger's open." },
-        { id = "h_again2", text = "Ask away, while there's a lull." },
+        { id = "h_again", text = "The ledger's open, an' so's my ear." },
+        { id = "h_again2", text = "There's a lull, so make use of it while it lasts." },
       },
       choices = {
         { text = "Let me see the auctions.", next = "BUSINESS" },
@@ -171,7 +171,7 @@ P:NPC {
     },
     how_deposit = {
       lines = {
-        { id = "hd_default", text = "Because otherwise every fool in the city would list a single linen scrap at a hundred gold, just tae see. The deposit keeps the hall clear for folk who mean tae trade." },
+        { id = "hd_default", text = "Ever seen a single linen scrap listed at a hundred gold? Ye would, every hour, wi'out the deposit, for every fool in the city would try it just tae see. The deposit keeps the hall clear for folk who mean tae trade." },
       },
       choices = {
         { text = "A fair rule keeps a fair market.", next = "BACK", reply = "That's it exactly. The house is only as good as the folk who list in it.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -338,7 +338,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Because half the Commons would love to know who's buying what, and the other half would love to know for how much! After Gnomeregan I learned to keep the things that matter where nobody else can read them, and so far nobody's managed it." },
+        { id = "xrogue_default", text = "Gnomeregan taught me to keep the things that matter where nobody else can read them, and so far nobody's managed it! Half the Commons would love to know who's buying what, and the other half would love to know for how much." },
       },
       choices = {
         { text = "Clever. Your secrets are safe from me.", next = "BACK", reply = "Thank you, very kind, and I'll keep my ledger in cipher anyway, purely out of habit and not at all because of you.", fx = { align = { honor = 1 } } },
@@ -364,7 +364,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Next question! I've a column waiting, and a column with nothing in it is a terrible waste of good ruled paper." },
-        { id = "h_again2", text = "Go on, I can listen and carry a column of figures at the same time." },
+        { id = "h_again2", text = "I can listen and carry a column of figures at the same time, so do ask." },
       },
       choices = {
         { text = "Show me what's for sale.", next = "BUSINESS" },
@@ -431,7 +431,7 @@ P:NPC {
 
     k_refugee = {
       lines = {
-        { id = "kr_default", text = "Then you know the smell of the air down there that last week, and I'm sorry you do. We don't talk about it much in the Commons, do we, but it's good to see another face that got out." },
+        { id = "kr_default", text = "So you were there, that last week, and you know the smell of the air down there. I'm sorry you do. We don't talk about it much in the Commons, do we, but it's good to see another face that got out." },
       },
       choices = {
         { text = "We'll go back. I'm sure of it.", next = "BACK", fx = { affinity = 2, learn = { "gnomeregan" } } },
@@ -548,7 +548,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than the warriors, I'd say, though they're more polite about it an' they always pay. One o' the Silver Hand lads from the Mystic Ward buys half my bread every week an' gives it away in the Forlorn Cavern, so I've stopped askin' why." } },
+      lines = { { id = "xapala_default", text = "Even more than the warriors, I'd say, though they're more polite about it an' they always pay. One o' the Silver Hand lads from the Mystic Ward buys half my bread every week an' gives it away in the Forlorn Cavern, so I've stopped askin' why." } },
       choices = {
         { text = "Feeding the poor is a paladin's work. I'd do the same.", next = "BACK", reply = "Bless ye, for that's what the Silver Hand lad says, an' he's the best customer I have, so ye're in fine company.", fx = { align = { light = 1 } } },
         { text = "Charity's fine, but the Cavern folk should earn their bread.", next = "BACK", reply = "Some o' them do, an' some o' them cannae, an' I'll no' be the one tellin' them which is which, so I'll keep sellin' bread.", fx = { align = { light = -1 } } },
@@ -586,7 +586,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else, love? There's a queue behind ye." },
-        { id = "h_again2", text = "Go on, love, an' have ye eaten today? Ye look peaky tae me." },
+        { id = "h_again2", text = "Have ye eaten today, love? Ye look peaky tae me. Still, what's on yer mind?" },
       },
       choices = {
         { text = "Let me see your wares.", next = "BUSINESS" },
@@ -704,7 +704,7 @@ P:NPC {
       choices = {
         { text = "A charter should mean every member truly stands together.", next = "BACK", reply = "That's the spirit o' the thing, an' it's why I make every founder sign in person.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Pad the charter with names. Nobody checks who's really in it.", next = "BACK", reply = "I check, friend, an' I've struck off more padded charters than ye'd believe.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Then we'll register properly, fee, crest and all.", next = "BACK", reply = "That's what I like tae hear, an' I'll write it in my best hand, so the old families have somethin' handsome tae grumble at.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then we'll register properly, fee, crest and all.", next = "BACK", reply = "Grand! I'll write it in my best hand, so the old families have somethin' handsome tae grumble at.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The earth doesn't need a guild charter, Jondor.", next = "BACK", reply = "No, but the Senate does, an' they'll want tae know who ye are when ye come marchin' through the Commons in matchin' cloaks.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -761,7 +761,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than ye'd think, for a band o' healers that goes tae Loch Modan or the Wetlands together brings back more soldiers than it buries. I'll write ye down if ye like, but pick a name wi' some spine in it, an' none o' this 'Gentle Hands' business." } },
+      lines = { { id = "xapriest_default", text = "Plenty, for a band o' healers that goes tae Loch Modan or the Wetlands together brings back more soldiers than it buries. I'll write ye down if ye like, but pick a name wi' some spine in it, an' none o' this 'Gentle Hands' business." } },
       choices = {
         { text = "A gentle name for gentle work. I'll keep the soft names.", next = "BACK", reply = "Gentle an' true, then. A healers' guild wi' a soft name has never lacked for friends in a hard place.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A guild of healers should sound like it could fight, too.", next = "BACK", reply = "Ha, there's sense in that, an' I'll find ye a name that sounds like it could swing a mace, if ye ever need it to.", fx = { align = { light = -1 } } },
@@ -783,7 +783,7 @@ P:NPC {
         { id = "xmage_default", text = "Some o' the best, for they're used tae keepin' a great many things in their heads at once, an' a guild's mostly that. The trouble is they forget the warriors need feedin' too, so if ye start one, put a dwarf in charge o' the supper." },
       },
       choices = {
-        { text = "I'd lead fairly and see everyone fed.", next = "BACK", reply = "That's what I like tae hear, an' I'll write ye down as guild master if ye like, for fed warriors are loyal warriors.", fx = { align = { order = 1 } } },
+        { text = "I'd lead fairly and see everyone fed.", next = "BACK", reply = "Fed warriors are loyal warriors, an' I'll write ye down as guild master on the strength o' that alone.", fx = { align = { order = 1 } } },
         { text = "A guild should follow the cleverest. That's me.", next = "BACK", reply = "Ha, every mage says that, an' every guild that follows one ends up very well read an' very hungry, so mind the rations.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
@@ -805,8 +805,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've written guilds o' paladins an' guilds o' hunters, but never a guild o' dwarves who talk tae the rocks. Give it time, an' I'll be writin' one." },
       },
       again = {
-        { id = "h_again", text = "What else would ye know about runnin' a company o' friends?" },
-        { id = "h_again2", text = "Go on, friend. Guilds are my favourite subject." },
+        { id = "h_again", text = "Runnin' a company o' friends is half the joy o' life. Is there more ye'd know of it?" },
+        { id = "h_again2", text = "Guilds are my favourite subject, friend, so keep the questions comin'." },
       },
       choices = {
         { text = "I'd like to see about a guild.", next = "BUSINESS" },
@@ -847,7 +847,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because one adventurer can clear a trogg den, but it takes a dozen friends who trust each other tae walk intae Blackrock Mountain an' come out again. A guild's how ye find that dozen." },
+        { id = "wh_default", text = "Blackrock Mountain, lad, that's why. It takes a dozen friends who trust each other tae walk in there an' come out again, an' a guild's how ye find that dozen. One adventurer can clear a trogg den, an' not much more." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "dark_iron" } } } },
     },
@@ -1015,8 +1015,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I'd love tae make ye a tabard, though I'm no' sure what colours the elements prefer. Earth's brown, I suppose, but fire's a bonny red." },
       },
       again = {
-        { id = "h_again", text = "What else about crests an' colors can I tell ye?" },
-        { id = "h_again2", text = "Ask, then. I've a hem tae finish." },
+        { id = "h_again", text = "Crests an' colours are my whole trade, so I've plenty more tae tell." },
+        { id = "h_again2", text = "I've a hem tae finish, but I can listen while I sew." },
       },
       choices = {
         { text = "Let me see your tabards.", next = "BUSINESS" },
@@ -1213,7 +1213,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anythin' else about the Vault ye'd like tae know?" },
-        { id = "h_again2", text = "Ask what ye like. Discretion is part o' the service." },
+        { id = "h_again2", text = "Discretion is part o' the service, so put yer question how ye like." },
       },
       choices = {
         { text = "I need my vault.", next = "BUSINESS" },

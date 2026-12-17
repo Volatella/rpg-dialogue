@@ -62,7 +62,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the orcs hit the wagons on the Lakeridge Highway, and the drivers won't go out again until someone clears the road. If a warrior cleared it, I'd have casks in a week, and I'd remember who to thank." } },
+      lines = { { id = "xwarcl_default", text = "Clear that road, and I'd have casks in a week and remember who to thank. The orcs hit the wagons on the Lakeridge Highway, and the drivers won't go out again till someone does." } },
       choices = {
         { text = "I'll clear the road. Lakeshire deserves its ale.", next = "BACK", reply = "Lakeshire does, and I'll drink to you when the casks roll in. Light knows the town needs a reason to cheer.", fx = { align = { honor = 1 } } },
         { text = "I'll clear it, but I'll want the first cask.", next = "BACK", reply = "The first cask, eh? I'll tell you what, I'll raise the first glass in your name, which is the best a dry barkeep can offer.", fx = { align = { honor = -1 } } },
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Mostly, though a dry bar makes for short tempers, and I've had two scuffles this week over the last of the milk. The Marshal's lads are good boys, but they've nowhere to put their fear except on each other." } },
       choices = {
         { text = "They need discipline. The Marshal should come down hard.", next = "BACK", reply = "He might, but I'd rather they had a drink and a laugh. Discipline doesn't fill a mug.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them brawl a little. It's better than breaking.", next = "BACK", reply = "That's what I think, as long as they don't break my stools. I've only got the six left.", fx = { align = { order = -1 } } },
+        { text = "Let them brawl a little. It's better than breaking.", next = "BACK", reply = "I think so too, as long as they don't break my stools. I've only got the six left.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Daniels?", next = "BACK" },
       },
     },
@@ -162,7 +162,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The stool's yours as long as you want it." },
-        { id = "h_again2", text = "Go on, I'm listening; a barkeep's half ears anyway." },
+        { id = "h_again2", text = "I'm listening; a barkeep's half ears anyway." },
       },
       choices = {
         { text = "I brought Keeshan home, Daniels.", next = "dd_keeshan_d", when = { questDone = TODO_QUEST("Missing In Action") } },
@@ -235,7 +235,7 @@ P:NPC {
       choices = { { text = "He's right.", next = "BACK", fx = { affinity = 2 } } },
     },
     moonshine = {
-      lines = { { id = "mo_default", text = "Then you know what I'm missing. Darkshire's moonshine could strip paint, and some nights that's what Lakeshire needs." } },
+      lines = { { id = "mo_default", text = "You know what I'm missing. Darkshire's moonshine could strip paint, and some nights that's what Lakeshire needs." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },
     nightelf = {
@@ -385,8 +385,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and tired, I'd say. Sit down, love. Folk here have had a hard time with orcs, so if anyone stares, you send them to me." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for you? The kettle's on and Narnie's asleep." },
-        { id = "h_again2", text = "Go on. Narnie's listening too, though she'll pretend she isn't." },
+        { id = "h_again", text = "The kettle's on and Narnie's asleep." },
+        { id = "h_again2", text = "Narnie's listening too, though she'll pretend she isn't." },
       },
       choices = {
         { text = "A room, please.", next = "BUSINESS" },

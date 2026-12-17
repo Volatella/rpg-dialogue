@@ -47,8 +47,8 @@ P:NPC {
           text = "Don't tell me! You're here about the Ashbringer! Yes... yes... no! My mistake, completely different glowing person." },
       },
       again = {
-        { id = "h_again", text = "What else? I already know, of course, but I like to hear you say it." },
-        { id = "h_again2", text = "Go on, ask. I'll pretend to be surprised." },
+        { id = "h_again", text = "I already know, of course, but I like to hear you say it." },
+        { id = "h_again2", text = "I'll pretend to be surprised." },
       },
       choices = {
         { text = "You're a soothsayer? Really?", next = "sooth" },

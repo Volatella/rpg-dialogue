@@ -48,8 +48,8 @@ P:NPC {
           text = "A {g:priest|priestess} of Elune, I think, though the light's poor here. You may think me strange, a kaldorei learning a human faith, but I've found the two don't argue as much as you'd expect." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice down when you ask it." },
-        { id = "h_again2", text = "Go on. The tower isn't going anywhere, more's the pity." },
+        { id = "h_again", text = "Keep your voice down when you ask it." },
+        { id = "h_again2", text = "The tower isn't going anywhere, more's the pity." },
       },
       choices = {
         { text = "What was the Tower of Althalaxx, before the warlocks came?", next = "ba_tower" },
@@ -95,7 +95,7 @@ P:NPC {
     },
     ba_to_raze = {
       lines = {
-        { id = "batr_default", text = "That's what Delgren wants, and I agree with him. Some places are too poisoned to save. Better a pile of rubble than a door the next cult can open." },
+        { id = "batr_default", text = "Delgren wants the same, and I agree with him. Some places are too poisoned to save. Better a pile of rubble than a door the next cult can open." },
       },
       choices = {
         { text = "Then let's make rubble.", next = "BACK", fx = { affinity = 1 } },
@@ -144,7 +144,7 @@ P:NPC {
     },
 
     stay = {
-      lines = { { id = "st_default", text = "Because the day I leave will be the day they do something worth seeing, and I'll have missed it. Elissa will be cross, I know, and she'll be right to be." } },
+      lines = { { id = "st_default", text = "Elissa will be cross, I know, and she'll be right to be. But the day I leave will be the day they do something worth seeing, and I'll have missed it." } },
       choices = {
         { text = "Duty first. A report late is a report wasted.", next = "BACK", reply = "You are probably right, and Elissa would agree with you. I will send the report, and stay a little longer anyway.", fx = { align = { order = 1 } } },
         { text = "You're right to stay. Trust your instincts.", next = "BACK", reply = "Thank you, though Elissa will be cross with both of us. I want to see what they do when they think no one is watching.", fx = { align = { order = -1 } } },
@@ -289,7 +289,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else before you go east?" },
-        { id = "h_again2", text = "Ask, then. The road is quiet today, for once." },
+        { id = "h_again2", text = "For once the road is quiet today." },
       },
       choices = {
         { text = "What happened at Ameth'Aran?", next = "ruin" },
@@ -336,7 +336,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because the Sentinels keep the memory of these ruins for Darnassus, and we've lost so much of it already. If a tablet says why a city fell, it's worth a few bruises to have it read before the moss eats the words." } },
+      lines = { { id = "wh_default", text = "Bruises heal, but moss eats words for good. A tablet that says why a city fell is worth a few bruises to have read in time. The Sentinels keep the memory of these ruins for Darnassus, and we've lost so much of it already." } },
       choices = {
         { text = "I'll read them carefully, then.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

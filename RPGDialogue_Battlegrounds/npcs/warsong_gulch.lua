@@ -84,8 +84,8 @@ P:NPC {
           text = "You speak, at least, rather than burn. Say what you came to say, and then go back down the gulch to your mill." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? The orcs will not wait on our talk." },
-        { id = "h_again2", text = "Speak, then, while the gulch is quiet." },
+        { id = "h_again", text = "Is there more you would know? The orcs will not wait on our talk." },
+        { id = "h_again2", text = "The gulch is quiet for now, so let us use it." },
       },
       choices = {
         { text = { normal = "Why do the Sentinels fight over this gulch?", polite = "If I may ask, why do the Sentinels hold this gulch?", blunt = "Why fight over this gulch?" }, next = "why" },
@@ -169,7 +169,7 @@ P:NPC {
 
     kin = {
       lines = {
-        { id = "ki_default", text = "Then you have heard the forest cry out when the axes bite, as I have, and you know this is no game of banners for us. Fight here as you would fight for Darnassus, for it is the same war." },
+        { id = "ki_default", text = "You have heard the forest cry out when the axes bite, as I have, and you know this is no game of banners for us. Fight here as you would fight for Darnassus, for it is the same war." },
       },
       choices = {
         { text = "I will, and Elune guide my blade.", next = "BACK", fx = { affinity = 1 } },
@@ -266,7 +266,7 @@ P:NPC {
           text = "You are a long way from the Hold, little Alliance. Say your piece, and I may let you walk back to it." },
       },
       again = {
-        { id = "h_again", text = "What else? The elves won't wait for us to finish talking." },
+        { id = "h_again", text = "The elves won't wait for us to finish talking. Be brief." },
         { id = "h_again2", text = "Speak, {class}, and then fight." },
       },
       choices = {
@@ -584,7 +584,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I guard the Warsong banner, and the elves have taken it past me only when they came in numbers. When they come again, stand beside me and they will not take it at all." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your eyes on the doors while you ask." },
+        { id = "h_again", text = "Keep your eyes on the doors while you ask." },
         { id = "xh_again2", text = "You are back. Good, there is always room by the banner for another axe." },
       },
       choices = {
@@ -618,7 +618,7 @@ P:NPC {
     },
     fights = {
       lines = {
-        { id = "fi_default", text = "More than I can count, and I have the scars to show for most of them. Every one of them was worth it, because the banner is still here." },
+        { id = "fi_default", text = "Too many to count, and I have the scars to show for most of them. Every one of them was worth it, because the banner is still here." },
       },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
@@ -630,7 +630,7 @@ P:NPC {
       narr = "He spits on the sawdust floor and leans on the haft of his axe.",
       lines = { { id = "xwh_default", text = "The Horde needs timber, and the forests of Ashenvale have it. The elves say every tree is sacred, and we say a Horde without lumber freezes, so here we are." } },
       choices = {
-        { text = "The elves have the right of it. Some trees are sacred.", next = "BACK", reply = "Then you are standing in the wrong mill, {class}.", fx = { align = { order = -1 } } },
+        { text = "The elves have the right of it. Some trees are sacred.", next = "BACK", reply = "Wrong mill for that talk, {class}.", fx = { align = { order = -1 } } },
         { text = "The Horde must survive. Cut what we need.", next = "BACK", reply = "Lok'tar! That is how a warrior speaks.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -640,7 +640,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xorc = {
-      lines = { { id = "xor_default", text = "Then you know Grom's war cry, and you know it means something here. Stand by the banner and roar it when the elves come, and they will remember the Warsong." } },
+      lines = { { id = "xor_default", text = "You know Grom's war cry, and you know it means something here. Stand by the banner and roar it when the elves come, and they will remember the Warsong." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
   },

@@ -42,12 +42,12 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Celes Earthborne, of the Cenarion Circle. My study is the soil of this glade and what sleeps in it, which is slow work, and I am told I have grown slow in the doing of it." } },
       again = {
-        { id = "h_again", text = "What else would you ask of the earth and its keepers?" },
-        { id = "h_again2", text = "Speak, and I will listen as I listen to the ground." },
+        { id = "h_again", text = "The earth and its keepers have more to tell, if you would hear it." },
+        { id = "h_again2", text = "I will listen as I listen to the ground." },
       },
       choices = {
         { text = "What sleeps in the soil?", next = "soil" },
-        { text = "Why is Moonglade so peaceful?", next = "peace" },
+        { text = "The glade feels very peaceful. How is it kept so?", next = "peace" },
         { text = "Horde and Alliance both walk here.", next = "both" },
         { text = "What can the soil teach a druid that a trainer can't?", next = "d_soil", when = { class = "DRUID" } },
         { text = "How long have you served the Circle?", next = "ylong" },
@@ -70,7 +70,7 @@ P:NPC {
       choices = { { text = "Let us speak of something else.", next = "BACK" } },
     },
     peace = {
-      lines = { { id = "p_default", text = "Because Keeper Remulos wills it so, and because the wardens enforce his will without exception. The glade has been a sanctuary of the druids since long before your wars, and it will be one after them." } },
+      lines = { { id = "p_default", text = "Keeper Remulos wills it so, and the wardens enforce his will without exception. The glade was a sanctuary of the druids long before your wars, and it will be one after them." } },
       choices = { { text = "Let us speak of something else.", next = "BACK" } },
     },
     both = {
@@ -115,7 +115,7 @@ P:NPC {
     plant2 = {
       lines = { { id = "pl2_default", text = "They do, in the Stormrage Barrow Dens, walking the Dream while their bodies rest, and the soil must be kept sound above them. As for the Riverbends, Moren says the flowers remind him of Mulgore in spring. I am glad to grow them, though I have never seen Mulgore." } },
       choices = {
-        { text = "I'm a druid. I'll tread softly over the barrows.", next = "BACK", reply = "Then you understand already what most visitors never do. Elune keep you.", when = { class = "DRUID" } },
+        { text = "I'm a druid. I'll tread softly over the barrows.", next = "BACK", reply = "You understand already what most visitors never do. Elune keep you.", when = { class = "DRUID" } },
         { text = "I'd like to talk about something else, Celes.", next = "BACK" },
       },
     },
@@ -130,7 +130,7 @@ P:NPC {
     },
     w_seed2 = {
       lines = {
-        { id = "w_seed2_default", text = "Because it remembers a world that is gone, and I do not know what it would grow into here. Keeper Remulos says it will wake when it is ready, and not before, and that I should be patient. I have been patient for four hundred years. I can be patient a while longer." },
+        { id = "w_seed2_default", text = "Four hundred years I have been patient with it, and I can be patient a while longer. It remembers a world that is gone, and I do not know what it would grow into here. The Keeper says it will wake when it is ready, and not before." },
         { id = "w_seed2_w1", when = { class = "DRUID" }, text = "You may feel it yourself, if you sit by the lake at dawn and do not try. Most young druids try too hard, and the seed goes quiet when they do." },
       },
       choices = {
@@ -215,7 +215,7 @@ P:NPC {
     d_kin = {
       big = true,
       lines = {
-        { id = "dr_mr_default", text = "Then you know the glade a little, and you will know it better each time you come home. I came north to learn from those who kept the old ways longest, and I have found that they learn from us as well, though some of them would rather not say so aloud." },
+        { id = "dr_mr_default", text = "You know the glade a little, and you will know it better each time you come home. I came north to learn from those who kept the old ways longest, and I have found that they learn from us as well, though some of them would rather not say so aloud." },
         { id = "dr_mr_tauren", when = { race = "Tauren" }, text = "Then we are kin twice over, by the Bluff and by the Circle. Hamuul sends his students up the long road knowing some of the elves will look at them sideways, and he sends them anyway, because the Earth Mother's children must learn to share the grass." },
         { id = "dr_mr_elf", when = { race = "NightElf" }, text = "Then you are one of those who kept the old ways, and I am one of those who came late to them. Some of your elders still look at my people sideways on the benches, and I have never once held it against them, for ten thousand years is a long time to be alone." },
       },
@@ -228,8 +228,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Moren Riverbend. I came north from Mulgore to learn the old ways of the druids from those who have kept them longest, and I have stayed because there is more to learn here than one life will hold." } },
       again = {
-        { id = "h_again", text = "What else would you hear of the river and the glade?" },
-        { id = "h_again2", text = "Speak. There is no hurry beside this lake." },
+        { id = "h_again", text = "More of the river and the glade?" },
+        { id = "h_again2", text = "There is no hurry beside this lake." },
       },
       choices = {
         { text = "What have the night elves taught you?", next = "taught" },
@@ -384,8 +384,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Mylentha Riverbend. My kinsman Moren came to study with the Circle, and I came to see that he did not starve while he did it, and somewhere along the way the glade became my home as well." } },
       again = {
-        { id = "h_again", text = "What else would you ask of a druid's daughter?" },
-        { id = "h_again2", text = "Speak. Nighthaven is quiet, and I have time to listen." },
+        { id = "h_again", text = "Have you more to ask a druid's daughter?" },
+        { id = "h_again2", text = "Nighthaven is quiet, and I have time to listen." },
       },
       choices = {
         { text = "How do the night elves treat you?", next = "elves" },

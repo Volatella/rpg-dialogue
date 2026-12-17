@@ -48,7 +48,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because Ogtinc has seen what their magic did to this land, and it did not end well for them, or for the land. The Circle watches the ruins, and Ogtinc watches the Circle's fire, and he would rather you came back to it alive than walked into the ruins looking for power." } },
+      lines = { { id = "xmage_default", text = "It did not end well for them, or for the land; Ogtinc has seen what their magic did here. The Circle watches the ruins, and Ogtinc watches the Circle's fire, and he would rather you came back to it alive than walked into the ruins looking for power." } },
       choices = {
         { text = "Knowledge isn't evil. I'll study it, but carefully.", next = "BACK", reply = "Carefully is the right word, and Ogtinc is glad you said it. The Highborne were careful too, at the start.", fx = { align = { order = -1 } } },
         { text = "I'll leave the ruins be. The Circle knows best here.", next = "BACK", reply = "Ogtinc is glad, and the Circle will be too. The ruins have done enough harm.", fx = { affinity = 1, align = { order = 1 } } },
@@ -154,8 +154,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, but one of the dead ones. Ogtinc has seen your kind fight the dead, but never the dead fight with the Light, and Ogtinc does not know what to think." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The ruins will wait; they have waited a long time." },
-        { id = "h_again2", text = "Speak. I listen better than I talk, my brothers used to say." },
+        { id = "h_again", text = "The ruins will wait; they have waited a long time." },
+        { id = "h_again2", text = "I listen better than I talk, my brothers used to say." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask. The ghosts below are loud tonight, and I would rather hear you." },
       },
       choices = {
@@ -197,7 +197,7 @@ P:NPC {
     tribe = {
       big = true,
       lines = {
-        { id = "tr_default", text = "Because they went angry and sick, one by one, and the ones who did not were told to hunt the ones who did. I would not hunt my brothers, and I could not watch them hunted. The Circle gave me a third way: to fight the sickness itself, so that one day there would be nothing left to hunt." },
+        { id = "tr_default", text = "Brothers hunting brothers; that was the choice they gave me. My tribe went angry and sick, one by one, and the ones who did not were told to hunt the ones who did, and I would not hunt them, nor watch them hunted. The Circle gave me a third way: to fight the sickness itself, so that one day there would be nothing left to hunt." },
       },
       choices = {
         { text = "That took courage.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -234,7 +234,7 @@ P:NPC {
       },
     },
     coursers_why = {
-      lines = { { id = "cw_default", text = "Because what lets them resist the poison lives in their blood and glands, and that is the cure Felwood needs. It grieves me; the Circle holds the courser sacred, and each one we kill weakens its spirit a little." } },
+      lines = { { id = "cw_default", text = "It grieves me, {class}. The Circle holds the courser sacred, and each one we kill weakens its spirit a little, but what lets them resist the poison lives in their blood and glands, and that is the cure Felwood needs." } },
       choices = {
         { text = "Is there no other way?", next = "coursers_names" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -259,7 +259,7 @@ P:NPC {
       },
     },
     circle_poison = {
-      lines = { { id = "cp_default", text = "Because a cure that has never met the sickness does not know how to fight it. The ichor of undeath is a wretched thing to hold, and I wash my paws twice after, but the salve is stronger for it." } },
+      lines = { { id = "cp_default", text = "Ogtinc washes his paws twice after holding the ichor of undeath, for it is a wretched thing. But a cure that has never met the sickness does not know how to fight it, and the salve is stronger for it." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     circle_drake = {
@@ -307,7 +307,7 @@ P:NPC {
       },
     },
     priest_why = {
-      lines = { { id = "pw_default", text = "Because some of what we must gather is undead, and a priest walks among the dead with less harm than a druid does. And because the Circle believes that whoever heals, heals; the name of the power is less important than the hands." } },
+      lines = { { id = "pw_default", text = "Some of what we must gather is undead, and a priest walks among the dead with less harm than a druid does. And the Circle believes that whoever heals, heals. The name of the power matters less than the hands." } },
       choices = { { text = "Then count on my hands.", next = "BACK", fx = { affinity = 2 } } },
     },
     priest_path = {
@@ -320,7 +320,7 @@ P:NPC {
       },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "Then you will hunt as a hunter should. The courser's perfect antlers for its confidence, the wavethrasher's scales for its strength, and at the end, a drake. Each prey teaches you something the last one could not." } },
+      lines = { { id = "hu_default", text = "Now you will hunt as a hunter should. The courser's perfect antlers for its confidence, the wavethrasher's scales for its strength, and at the end, a drake. Each prey teaches you something the last one could not." } },
       choices = {
         { text = "I hunt to learn.", next = "BACK", fx = { affinity = 2, trait = { patient = 1 } } },
         { text = "I hunt for the trophy, Ogtinc.", next = "BACK", fx = { affinity = -1, trait = { proud = 1 } } },
@@ -499,7 +499,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because I keep a list of customers who went looking for dragonscale and didn't come back, and it's longer than I'd like. The blue dragons over the ruins don't care what your spirits say about it, so you'd best ask your elements for luck before you ask them for anything else." } },
+      lines = { { id = "xhsham_default", text = "I keep a list of customers who went looking for dragonscale and didn't come back, and it's longer than I'd like. The blue dragons over the ruins don't care what your spirits say about it. Ask your elements for luck before you ask them for anything else." } },
       choices = {
         { text = "The spirits will guide me. I'll be careful with the dragons.", next = "BACK", reply = "Good, and I hope they guide you well, because the dragons won't. I'll keep your name off the list if I can.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take what scales I need and come back for more.", next = "BACK", reply = "More? You'll be lucky to get the first lot. I'll have the ink ready.", fx = { align = { order = -1 } } },
@@ -508,7 +508,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because your kind walk up to the dragon and hit it, and the dragon breathes, and then I add a name to my list. The ones who come back are the ones who brought a dozen friends and a priest, and even they come back singed." } },
+      lines = { { id = "xwarcl_default", text = "Here's how it goes: your kind walk up to the dragon and hit it, the dragon breathes, and I add a name to my list. The ones who come back are the ones who brought a dozen friends and a priest, and even they come back singed." } },
       choices = {
         { text = "Then I'll go with friends and a plan. Bravery isn't foolishness.", next = "BACK", reply = "There's a warrior who'll come back, and I'm glad of it. Bring the friends by the shop after, and we'll see about those scales.", fx = { align = { order = 1 } } },
         { text = "I'll take my chances alone. Glory doesn't share well.", next = "BACK", reply = "Then I'll write your name now and save myself the trouble. Glory doesn't skin dragons, friend.", fx = { align = { order = -1 } } },
@@ -541,7 +541,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Every last one, and the list is longer than I'd like, though shorter than my competitor's in Stormwind. Leatherworking is a trade for the living, so I'll teach you what you need and hope your name never goes on that parchment." } },
       choices = {
         { text = "I'll be careful. I don't want to be on that list.", next = "BACK", reply = "Good, because I'd hate to add a mage; they always look so surprised. Bring a friend who can take a hit.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A good mage doesn't die to dragons.", next = "BACK", reply = "That's what the last three said, friend. Their names are on the second page.", fx = { align = { order = -1 } } },
+        { text = "A good mage doesn't die to dragons.", next = "BACK", reply = "Ha! Brave words, friend. The last three spoke them too, and their names are on the second page.", fx = { align = { order = -1 } } },
         { text = "I'll take my chances.", next = "BACK" },
       },
     },
@@ -619,13 +619,13 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest of the Horde, in my camp! Well, dragons don't care about banners and neither do I, so welcome, though I'll offer my condolences before you go hunting anything with scales." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, eh? You'll be the one to ask, then: does it sting, wearing dragonscale when you can turn into a bear and grow your own hide?" },
       },
-      again = { { id = "h_again", text = "What else? I've a hide soaking, so make it quick." },
-                { id = "h_again2", text = "Go on, I'm listening, and so's the dragon whelp up on the ridge, probably." } },
+      again = { { id = "h_again", text = "I've a hide soaking, so make it quick." },
+                { id = "h_again2", text = "I'm listening, and so's the dragon whelp up on the ridge, probably." } },
       choices = {
         { text = "Hunting dragons takes caution as much as courage.", next = "BACK", reply = "That's the best lesson I teach, and few learn it before their funeral.", fx = { align = { order = 1 } } },
         { text = "Fortune favors the reckless, not the careful.", next = "BACK", reply = "Fortune favors the reckless right into the dragon's mouth. I'll write your name down.", fx = { align = { order = -1 } } },
         { text = "You really keep a list of the dead?", next = "dd_dragons", when = { killed = { name = { "Dragonspawn", "Scalebane", "Magelord" }, min = 20 } } },
-        { text = "Why work out here, of all places?", next = "why" },
+        { text = "A tannery all the way out here?", next = "why" },
         { text = "Is dragonscale worth the danger?", next = "scale" },
         { text = "Show me what you teach.", next = "BUSINESS" },
         { text = "Can a rogue really steal a dragon's scales?", next = "xrogue", when = { class = "ROGUE" } },
@@ -642,7 +642,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the dragonkin are near, the scales are fresh, and nobody in Stormwind wants a tannery next door. The blue dragons' servants guard the lake south of here, and the green ones are never far away, so I've plenty of material." } },
+      lines = { { id = "w_default", text = "Have you ever lived beside a tannery? Nobody in Stormwind wants one next door. Out here the dragonkin are near and the scales are fresh, with the blue dragons' servants guarding the lake south of here and the green ones never far away, so I've plenty of material." } },
       choices = {
         { text = "Don't they come for you?", next = "why_list" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -725,7 +725,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because Kim'jael is a goblin of business, not a goblin of punching, and also because they had swords and I had a stuffed chicken. You have a sword, so you see how this works out better for everybody, especially me." } },
+      lines = { { id = "xwarcl_default", text = "Kim'jael is a goblin of business, not a goblin of punching! Also, they had swords and I had a stuffed chicken. You have a sword, so you see how this works out better for everybody, especially me." } },
       choices = {
         { text = "I'll get it back because it's right, not for your coin.", next = "BACK", reply = "Not for coin? Partner, you're a terrible {g:businessman|businesswoman}, and I love you for it. I'll owe you one, which is a very rare thing.", fx = { align = { honor = 1 } } },
         { text = "I'll get it back, but the price just went up.", next = "BACK", reply = "Of course it did, of course it did, everybody's a businessman when Kim'jael's in trouble. Fine, fine, name your price.", fx = { align = { honor = -1 } } },
@@ -782,7 +782,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because my equipment's still out there, partner, and a goblin doesn't walk away from that much good gear just because somebody pointed a knife at him, not on my mother's ledger. Besides, I've been stabbed at by better than a few sulky elves, though I'll admit I can't remember when." } },
+      lines = { { id = "xapriest_default", text = "Not on my mother's ledger, partner! A goblin doesn't walk away from that much good gear just because somebody pointed a knife at him, and I've been stabbed at by better than a few sulky elves, though I'll admit I can't remember when." } },
       choices = {
         { text = "Then I'll help you get it back, fair and square.", next = "BACK", reply = "Fair and square, partner, that's my favourite way. Well, my second favourite, after profitable.", fx = { align = { honor = 1 } } },
         { text = "Take back twice what they took. They owe you that.", next = "BACK", reply = "Now you're speaking my language, partner! Twice back, interest included.", fx = { align = { honor = -1 } } },
@@ -835,7 +835,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Talk fast, partner, because every minute here costs me a little and I'm keeping count." },
-        { id = "h_again2", text = "Go on, go on. I'm all ears, and the ears are worth a fortune." },
+        { id = "h_again2", text = "I'm all ears, partner, and the ears are worth a fortune." },
       },
       choices = {
         { text = "Is Azshara cursed, Kim'jael, or just unlucky for you?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -960,8 +960,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because they watched the Horizon Scout go down with half our crew aboard, and they still hear the naga singing at night. They're good men, but they've seen enough monsters for one lifetime, and they'd rather not wake to see that thing sitting by the fire." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because they watched the Horizon Scout go down with half our crew aboard, and they still hear the naga singing at night. Every man on this beach has gone quiet since your demon walked up, and they've seen enough monsters for one lifetime, so I'd ask you to send it away before they reach for their swords." },
+        { id = "xlock_default", text = "Half our crew went down with the Horizon Scout while the rest watched, and they still hear the naga singing at night. They're good men, but they've seen enough monsters for one lifetime, and they'd rather not wake to see that thing sitting by the fire." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They watched the Horizon Scout go down with half our crew aboard, and they still hear the naga singing at night. Every man on this beach has gone quiet since your demon walked up. I'd ask you to send it away before they reach for their swords." },
       },
       choices = {
         { text = "I'll keep what follows me away from your crew, Captain.", next = "BACK", reply = "Thank you, and they'll thank you too, though they won't say it. They've had enough of monsters.", fx = { affinity = 1, align = { light = 1 } } },
@@ -986,7 +986,7 @@ P:NPC {
         { id = "wbl_default", text = "Gladly, and I'll put my bosun beside you, because he's the only one of my crew who can still swing an axe straight. The naga come up out of the surf at night, so stand with your back to the fire and your eyes on the waves." },
       },
       choices = {
-        { text = "I'll hold until your crew is safe.", next = "BACK", reply = "Then you'll have my thanks and my bosun's. We'll hold together until dawn.", fx = { align = { honor = 1 }, affinity = 2 } },
+        { text = "I'll hold until your crew is safe.", next = "BACK", reply = "You'll have my thanks for it, and my bosun's. We'll hold together until dawn.", fx = { align = { honor = 1 }, affinity = 2 } },
         { text = "Better to strike their camp before they come.", next = "BACK", reply = "Bold, and maybe right, but I can't spare the crew for it. If you go, go with my blessing.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1036,8 +1036,8 @@ P:NPC {
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest! Horde or not, I'd hoped for one, because I've sailors on this beach who need more than bandages, and prayers are all I've got left to offer them." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep one eye on the valley while we talk." },
-        { id = "h_again2", text = "Go on. Talking keeps the crew's spirits up, even if it's only me doing it." },
+        { id = "h_again", text = "Keep one eye on the valley while we talk." },
+        { id = "h_again2", text = "Chatter keeps the crew's spirits up, even if it's only me doing it." },
       },
       choices = {
         { text = "What happened to your ship?", next = "wreck" },
@@ -1186,7 +1186,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than I'd like. From up there ye can see every naga camp along the shore, an' there's somethin' big sleepin' in the bay that I've seen twice now an' have no wish tae see again. The hippogryphs at Talrendis won't fly over the water after dark either, an' I'm startin' tae think they're right." },
+        { id = "xhuntcl_default", text = "Too much for my likin'. From up there ye can see every naga camp along the shore, an' there's somethin' big sleepin' in the bay that I've seen twice now an' have no wish tae see again. The hippogryphs at Talrendis won't fly over the water after dark either, an' I'm startin' tae think they're right." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than I'd like. From up there ye can see every naga camp along the shore, an' ye can bring {pet} along some day to see them too, if it doesn't mind heights." },
       },
       choices = {
@@ -1227,7 +1227,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Fear's a strong word for a dwarf, but I'll admit I fly higher over the Spitelash than I'd like anyone in Ironforge tae hear about. They've sorceresses down there throwin' spells at anythin' that moves, an' a gyrocopter's no' built tae dodge." } },
       choices = {
         { text = "Fly low and proud. Show them Ironforge isn't afraid.", next = "BACK", reply = "Ha! Easy for ye tae say, wi' yer feet on the ground. I'll fly as low as my nerves allow, which isnae very.", fx = { align = { honor = 1 } } },
-        { text = "Stay high and let them waste their spells on empty sky.", next = "BACK", reply = "That's what I do, an' I'll keep doin' it. Let 'em throw their spells at the clouds.", fx = { align = { honor = -1 } } },
+        { text = "Stay high and let them waste their spells on empty sky.", next = "BACK", reply = "Aye, that's my whole plan, an' I'll keep at it. Let 'em throw their spells at the clouds.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

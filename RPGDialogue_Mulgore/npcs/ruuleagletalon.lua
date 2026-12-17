@@ -43,8 +43,8 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Windfury", min = 20 } }, text = "The Windfury along the cliffs have fewer voices this season, and the herders are grateful. That's a lesson the harpies will remember longer than you will." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask your teacher? Let the wind be at your back while you think." },
-        { id = "h_again2", text = "Go on. I've time for the young, always." },
+        { id = "h_again", text = "Let the wind be at your back while you think, and tell your teacher what else you need." },
+        { id = "h_again2", text = "I've time for the young, always." },
       },
       choices = {
         { text = "Why the Windfury harpies?", next = "harpies" },
@@ -120,7 +120,7 @@ P:NPC {
     pet_harpy = {
       lines = { { id = "pet_harpy_d", text = "It can, and gladly, but harpies fight from the air and your companion fights from the ground. Let your beast hold their attention while you strike, {class}, and keep it close, for a harpy will lead it away to the cliffs if she can." } },
       choices = {
-        { text = "My companion won't wander.", next = "BACK", reply = "Then you have trained it well, and I'll trust your word." },
+        { text = "My companion won't wander.", next = "BACK", reply = "It's trained well, then, and I'll trust your word." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -150,7 +150,7 @@ P:NPC {
     ready = {
       lines = { { id = "r_default", text = "When you can fight something faster than you and come back with a lesson instead of just a wound. The Barrens and the Needles are beyond our hills, and they're not patient with fools, though the Earth Mother is." } },
       choices = {
-        { text = "I'd rather learn than bleed.", next = "BACK", reply = "Then you're wiser than most who come through Bloodhoof. Keep that thought, and the Barrens will teach you gently, mostly.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'd rather learn than bleed.", next = "BACK", reply = "Wiser than most who come through Bloodhoof, you are. Keep that thought, and the Barrens will teach you gently, mostly.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sometimes bleeding is how you learn.", next = "BACK", reply = "Sometimes it is, and I've the scars to prove it. Just make sure you bleed for the lesson and not for your pride.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

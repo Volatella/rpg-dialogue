@@ -131,8 +131,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Keep your gear well and I'll judge you fairly. The Silver Hand fought the orcs and all their dark arts in the Second War, so you'll understand why I look twice." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly, and I'll answer the same way." },
-        { id = "h_again2", text = "Go on. The Light is patient, though I am somewhat less so." },
+        { id = "h_again", text = "Put it plainly, and I'll answer the same way." },
+        { id = "h_again2", text = "The Light is patient, though I am somewhat less so." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "PALADIN" } },
@@ -161,7 +161,7 @@ P:NPC {
       big = true,
       lines = { { id = "hd_default", key = true, text = "What it always did, with fewer of us to stand for it. Lordaeron took our best. The rest of us hold the line they left." } },
       choices = {
-        { text = "Then I'll help hold it.", next = "BACK", reply = "Then you're welcome, and you'll find it heavier than it looks. Every hand helps bear it.", fx = { affinity = 2, align = { light = 1, order = 1 } } },
+        { text = "Then I'll help hold it.", next = "BACK", reply = "You're welcome, and you'll find it heavier than it looks. Every hand helps bear it.", fx = { affinity = 2, align = { light = 1, order = 1 } } },
         { text = "The line's not my burden, and I'll find my own fight.", next = "BACK", reply = "Then find it, and fight it well. The line will be here, thinner, when you come back.", fx = { align = { order = -1 } } },
         { text = "Some say the Hand died with Uther.", next = "uther", fx = { trait = { skeptical = 1 } } },
         { text = "What does the Hand swear?", next = "hand_oath" },
@@ -215,7 +215,7 @@ P:NPC {
       lines = { { id = "tr_default", text = "Then begin with sacrifice. High Priest Rohan in Ironforge keeps an exorcism censer you'll need. Pay him well for it; his coin feeds Ironforge's poorest." } },
       choices = {
         { text = "The cost doesn't matter.", next = "BACK", reply = "It does to Rohan's poor, so don't pretend otherwise. Go, and pay him what's fair.", fx = { affinity = 2, align = { light = 1 }, trait = { generous = 1 } } },
-        { text = "I'll pay what it's worth and not a copper more.", next = "BACK", reply = "Then you'll pay what's fair, and Rohan will thank you. Coin in Ironforge's poor-box is a kind of prayer.", fx = { align = { light = -1 } } },
+        { text = "I'll pay what it's worth and not a copper more.", next = "BACK", reply = "Rohan will thank you for a fair price. Coin in Ironforge's poor-box is a kind of prayer.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -273,14 +273,14 @@ P:NPC {
       },
     },
     practise_enjoy = {
-      lines = { { id = "practise_enjoy_l", text = "Because the Scarlet Crusade enjoys it, and look at them. Judge as a surgeon cuts, and wash your hands after." } },
+      lines = { { id = "practise_enjoy_l", text = "The Scarlet Crusade enjoys it. Look at them. Judge as a surgeon cuts, and wash your hands after." } },
       choices = { { text = "Let me take this another way, my lord.", next = "BACK", fx = { learn = { "scarlet_crusade" } } } },
     },
     weapon = {
       big = true,
       lines = { { id = "weapon_l", text = "It's whatever you make of it, which is exactly the danger. Uther used it as a shield more often than a hammer, and the ones who forgot it wear Scarlet now and burn villages in Tirisfal." } },
       choices = {
-        { text = "Then I'll carry it as a shield.", next = "BACK", reply = "Then you'll be a paladin Uther would have known. Carry it well.", fx = { affinity = 1, align = { light = 2 } } },
+        { text = "Then I'll carry it as a shield.", next = "BACK", reply = "Uther would have known a paladin like that. Carry it well.", fx = { affinity = 1, align = { light = 2 } } },
         { text = "The undead don't need shielding. They need breaking.", next = "BACK", reply = "They need breaking, aye, and the living need shielding from the breaking. Remember which is which.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Someone here must teach the other way.", next = "weapon_who" },
       },
@@ -544,7 +544,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} has the look of a creature that's been loved. The Light notices that sort of thing, I think, and so do I." },
       },
       choices = {
-        { text = "I give thanks for every life I take.", next = "BACK", reply = "Then you know more about faith than half my congregation. The Light honours that.", fx = { align = { light = 1 } } },
+        { text = "I give thanks for every life I take.", next = "BACK", reply = "You know more about faith than half my congregation. The Light honours that.", fx = { align = { light = 1 } } },
         { text = "Thanks don't feed anyone. A clean shot does.", next = "BACK", reply = "A clean shot is a mercy, friend, and I'll grant you that. But I hope you give thanks anyway, in your own way.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -553,7 +553,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "We pray for strength, I think, and you pray for understanding, and the Light gives each of us what the other asked for. I've never been sure I've earned my name, but I've learned that the Light rarely waits for anyone to earn anything." } },
       choices = {
-        { text = "Grace is given, Arthur, not earned. That's the whole of it.", next = "BACK", reply = "That's what the old priests used to say, and I believe it on my better days. Thank you for reminding me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Grace is given, Arthur, not earned. That's the whole of it.", next = "BACK", reply = "The old priests used to say so, and I believe it on my better days. Thank you for reminding me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "We earn what we're given, Arthur. Nothing comes for free.", next = "BACK", reply = "Then I'll keep trying to earn mine, friend, though I suspect I never will.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -578,8 +578,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Kneel a moment, if you like, whatever you pray to. A shaman is still welcome here, though I confess I don't quite know how to bless you." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I'm in no hurry at all." },
-        { id = "h_again2", text = "Go on. The candles will wait." },
+        { id = "h_again", text = "I'm in no hurry at all, friend." },
+        { id = "h_again2", text = "Candles can wait; tell me more." },
       },
       choices = {
         { text = "You've served here a long while, by the look of you.", next = "served" },
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "forgive_l", text = "I believe it can, and I've seen men who didn't deserve it receive it anyway. Whether a paladin should be the one to offer it is a harder question, and I've never answered it to my own satisfaction." } },
       choices = {
-        { text = "We should offer mercy first, always.", next = "BACK", reply = "That's what I believe, and what I pray to keep believing. Mercy first, and then we'll see.", fx = { affinity = 1, align = { light = 2 } } },
+        { text = "We should offer mercy first, always.", next = "BACK", reply = "I believe the same, and I pray to keep believing it. Mercy first, and then we'll see.", fx = { affinity = 1, align = { light = 2 } } },
         { text = "Some deeds put a man beyond mercy.", next = "BACK", reply = "Maybe some do, friend, but I've never been brave enough to name which. I leave that to the Light.", fx = { align = { light = -1, order = 1 } } },
         { text = "Who didn't deserve it?", next = "forgive_who" },
       },
@@ -669,7 +669,7 @@ P:NPC {
       },
     },
     grayson_know = {
-      lines = { { id = "grayson_know_l", text = "Because I kneel two pews behind him, and he prays aloud when he thinks the hall is empty. Don't tell him I told you." } },
+      lines = { { id = "grayson_know_l", text = "I kneel two pews behind him, and he prays aloud when he thinks the hall is empty. Don't tell him I told you." } },
       choices = { { text = "Your secret's safe.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -821,7 +821,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "There's a sour heat about ye that I know from bad iron. I'll no' forge for what ye keep, but I'll sell ye a dagger, an' that's as far as my anvil goes." },
       },
       again = {
-        { id = "h_again", text = "What else? The forge doesnae wait." },
+        { id = "h_again", text = "Quick, then; the forge doesnae wait." },
         { id = "h_again2", text = "Aye? Out with it." },
       },
       choices = {
@@ -867,7 +867,7 @@ P:NPC {
       },
     },
     barding_price = {
-      lines = { { id = "bp_default", text = "More than ye've got. An' it's no' just coin; the makings will drag ye across half of Azeroth. Come back when Shadowbreaker sends ye." } },
+      lines = { { id = "bp_default", text = "Ye've no' got that much. An' it's no' just coin; the makings will drag ye across half of Azeroth. Come back when Shadowbreaker sends ye." } },
       choices = { { text = "I'll save.", next = "BACK", fx = { trait = { cautious = 1 } } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     buyers = {
@@ -961,7 +961,7 @@ P:NPC {
       },
       choices = {
         { text = "The clerks were right to take them, Milton.", next = "BACK", reply = "I suppose they were, and I've told myself so every winter since. I still miss the bindings, mind you.", fx = { align = { order = 1 } } },
-        { text = "Half a library is no library at all, Milton.", next = "BACK", reply = "That's what I said to the clerks, very quietly, after they'd left. You're a braver reader than I am.", fx = { align = { order = -1 } } },
+        { text = "Half a library is no library at all, Milton.", next = "BACK", reply = "I said the same to the clerks, very quietly, after they'd left. You're a braver reader than I am.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Milton.", next = "BACK" },
       },
     },
@@ -1228,7 +1228,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because nobody believes it once they've seen my wife's stairs, I suppose, and because a man in my trade hears all kinds of things across a counter. I pass a few of them on, to the right people, and there it stops, so far as anyone at my counter knows." } },
+      lines = { { id = "xapala_default", text = "Nobody believes it once they've seen my wife's stairs, I suppose. And a man in my trade hears all kinds of things across a counter. I pass a few of them on, to the right people, and there it stops, so far as anyone at my counter knows." } },
       choices = {
         { text = "Then I'll ask no more. Some service must stay quiet.", next = "BACK", reply = "Thank you. A quiet man is a long-lived man, friend, and I'd like to grow old making cheese.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Secrets rot a city. I'd sooner everything were said openly.", next = "BACK", reply = "Perhaps, friend, but a city where everything's said openly is a city the Defias already own. Better a few quiet men.", fx = { align = { order = -1 } } },
@@ -1321,7 +1321,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     rogue = {
-      lines = { { id = "r_default", text = "Then you know the first rule. We don't say so, especially in shops with the door open. Try the cheddar." } },
+      lines = { { id = "r_default", text = "You know the first rule, then. We don't say so, especially in shops with the door open. Try the cheddar." } },
       choices = { { text = "Lovely cheddar.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } } },
     },
   },

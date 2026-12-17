@@ -55,7 +55,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {
-      lines = { { id = "prej_b_default", text = "Then you're wiser than most who walk out of that tower. The wild doesn't ask you to master it, only to listen, and the listening takes longer than any spell." } },
+      lines = { { id = "prej_b_default", text = "Wiser than most who walk out of that tower, then. The wild doesn't ask you to master it, only to listen, and the listening takes longer than any spell." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_calm = {
@@ -93,7 +93,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because my people once drank too deeply of it, and the world still remembers the wound, though few of the young ever learn why. I don't ask you to put your magic down, only to remember that it has a cost the world pays, and not always you." } },
+      lines = { { id = "xmage_default", text = "Ask the sea what lies where Zin-Azshari stood. My people once drank too deeply of magic, and the world still remembers the wound, though few of the young ever learn why. I don't ask you to put your magic down, only to remember that it has a cost the world pays, and not always you." } },
       choices = {
         { text = "I'll use it carefully, Sheldras, and remember the cost.", next = "BACK", reply = "That is all I ask, and more than most of your Quarter would give. Elune guide your hands.", fx = { align = { light = 1 } } },
         { text = "The arcane is a tool. The world can bear it.", next = "BACK", reply = "My ancestors said the same, the night before the Well tore the world apart. I hope you are wiser than they were.", fx = { align = { light = -1 } } },
@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every creature can, though warriors find it hardest, because they live in the place where rage and discipline meet. The Sentinels of my people learn to let their fury go silent before they draw their glaives, and they fight the better for it." } },
       choices = {
-        { text = "I'll learn to fight with a calm heart.", next = "BACK", reply = "Then you will learn in a season what took me a century under Elune's moon. The Sentinels would welcome a warrior who carries it.", fx = { align = { order = 1 } } },
+        { text = "I'll learn to fight with a calm heart.", next = "BACK", reply = "You will learn in a season what took me a century under Elune's moon. The Sentinels would welcome a warrior who carries it.", fx = { align = { order = 1 } } },
         { text = "My anger is my strength. I won't silence it.", next = "BACK", reply = "Then guard it well, and know it may one day guard you no longer. Rage has no loyalty.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Everything that burns must rest, or it burns out, and I've seen your kind wear themselves thin in the name of duty. Even the moon wanes, and Elune is no weaker for it." } },
       choices = {
         { text = "Duty needs discipline, and discipline needs rest. You're right.", next = "BACK", reply = "You learn more quickly than most of your order. Rest tonight, then, and burn brightly tomorrow.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Evil doesn't rest, Sheldras, and neither will I.", next = "BACK", reply = "Then you will burn out, young paladin, and evil will have one less foe to fear. I hope you prove me wrong.", fx = { align = { order = -1 } } },
+        { text = "Evil doesn't rest, Sheldras, and neither will I.", next = "BACK", reply = "A flame that never rests burns out, young paladin, and evil will have one less foe to fear. I hope you prove me wrong.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -155,8 +155,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who listens to the earth. The druids would call it kin to our own path, though rougher. Welcome to the Park." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask beneath the leaves?" },
-        { id = "h_again2", text = "Go on. The trees and I are in no hurry." },
+        { id = "h_again", text = "Is there more you would ask beneath the leaves?" },
+        { id = "h_again2", text = "The trees and I are in no hurry." },
       },
       choices = {
         { text = "You don't care for mages, do you, Sheldras?", next = "prej", when = { prejudiced = true } },
@@ -192,7 +192,7 @@ P:NPC {
       },
       again = {
         { id = "dr_road_again", text = "Another stretch of the road? The bell won't ring for a while yet." },
-        { id = "dr_road_again2", text = "Go on. The trees and I are still listening." },
+        { id = "dr_road_again2", text = "We are still listening, the trees and I." },
       },
       choices = {
         { text = "Can I really step from this Park to Moonglade?", next = "d_glade", when = { minLevel = 10 } },
@@ -252,7 +252,7 @@ P:NPC {
       choices = { { text = "I'll settle for gardening. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     city = {
-      lines = { { id = "c_default", text = "Because the Alliance is a long word for a short friendship, and someone must stand in it and listen. The humans need to see that we're not ghosts in the trees, and I need to remember that walls aren't only prisons." } },
+      lines = { { id = "c_default", text = "The Alliance is a long word for a short friendship, and someone must stand in it and listen. The humans need to see that we're not ghosts in the trees, and I need to remember that walls aren't only prisons." } },
       choices = {
         { text = "Are you welcome here?", next = "city_welcome" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -314,7 +314,7 @@ P:NPC {
       },
     },
     practise_own = {
-      lines = { { id = "practise_own_l", text = "Because the beast never doubts, and you do. Some of my people stayed too long in the wild shapes, once, and forgot how to come back at all." } },
+      lines = { { id = "practise_own_l", text = "The beast never doubts, and you do. Some of my people stayed too long in the wild shapes, once, and forgot how to come back at all." } },
       choices = { { text = "I'll remember.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     war = {
@@ -348,7 +348,7 @@ P:NPC {
           text = "A human hunter, and that is still rare enough that I'll stop to say so. The beast is better behaved than the pigeons; a hunter and a druid only argue over how much to take from a forest." },
       },
       choices = {
-        { text = "I take only what I need.", next = "BACK", reply = "Then you and I want the same thing, and we will not argue. Go with the forest's blessing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I take only what I need.", next = "BACK", reply = "We want the same thing, you and I, and we will not argue. Go with the forest's blessing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I take what the hunt gives me.", next = "BACK", reply = "The hunt gives a great deal to those who do not ask how much. Take care it does not ask for something back.", fx = { align = { order = -1 } } },
       },
     },
@@ -428,7 +428,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Perhaps, if you can tell me why the grave moss outside the Slaughtered Lamb grows twice the size of any in Elwynn's crypts, though I see the moss at my feet is leaning toward your servant already. I suspect the answer, and I do not like it, but a herbalist should know what feeds the things she studies." },
       },
       choices = {
-        { text = "I'll tell you what I know, and leave the moss alone.", next = "BACK", reply = "Then you are more sensible than I feared. Leave the moss to me, and I will let you know what feeds it.", fx = { align = { light = 1 } } },
+        { text = "I'll tell you what I know, and leave the moss alone.", next = "BACK", reply = "More sensible than I feared. Leave the moss to me, and I will let you know what feeds it.", fx = { align = { light = 1 } } },
         { text = "Whatever feeds it is my business, Shylamiir.", next = "BACK", reply = "Then I will find out on my own, as I always do, and I will not thank you for the trouble.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Shylamiir.", next = "BACK" },
       },
@@ -530,7 +530,7 @@ P:NPC {
     },
     dalaran = {
       big = true,
-      lines = { { id = "d_default", text = "Because nobody else has seen what centuries of mana in the soil does to a living thing, and the Kirin Tor won't tell anyone. Knowledge kept behind a barrier is knowledge wasted, and I don't care how many archmagi disagree." } },
+      lines = { { id = "d_default", text = "Knowledge kept behind a barrier is knowledge wasted, and I don't care how many archmagi disagree. No one else has seen what centuries of mana in the soil do to a living thing, and the Kirin Tor won't tell anyone." } },
       choices = {
         { text = "Agreed. Knowledge shouldn't be locked away.", next = "dalaran_more", fx = { align = { order = -1 } } },
         { text = "The Kirin Tor have their reasons.", next = "dalaran_more", fx = { align = { order = 1 } } },

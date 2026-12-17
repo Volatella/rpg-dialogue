@@ -57,7 +57,7 @@ P:NPC {
     },
     x3_seen2 = {
       lines = {
-        { id = "x3_seen2_1", text = "Because I've spent all my learning on what a demon wants, and none on what it feels like to stand before one with no chalk between us. Mistress Pruitt says the fear is useful so long as it stays in your knees and out of your voice, and I'd like to know beforehand which part of me it will choose." },
+        { id = "x3_seen2_1", text = "Honestly? All my learning is about what a demon wants, and none of it about standing before one with no chalk between us. Mistress Pruitt says the fear is useful so long as it stays in your knees and out of your voice. I'd like to know beforehand which part of me it will choose." },
       },
       choices = {
         { text = "You'll find out soon enough. Something else.", next = "BACK" },
@@ -112,7 +112,7 @@ P:NPC {
         { id = "yh_human", when = { race = "Human" }, text = "A living human at a demon lesson in the Undercity. Either you're very brave or very lost, and Mistress Pruitt will want to know which before I say another word." },
       },
       again = {
-        { id = "h_again", text = "Ask quickly, before she summons the next one and I have to look clever." },
+        { id = "h_again", text = "Quickly, before she summons the next one and I have to look clever." },
         { id = "h_again2", text = "Something else? I can listen to you and to her at once, provided neither of you says anything difficult." },
       },
       choices = {
@@ -217,7 +217,7 @@ P:NPC {
     },
     x3_front2 = {
       lines = {
-        { id = "x3_front2_1", text = "That's what Houser says, word for word, and I'm starting to think every soldier in the world agreed on it before I was born. Fine, then, I'll find out, and when I do, I'll come and tell you whether you were right not to warn me." },
+        { id = "x3_front2_1", text = "Houser says the same, word for word, and I'm starting to think every soldier in the world agreed on it before I was born. Fine, then, I'll find out, and when I do, I'll come and tell you whether you were right not to warn me." },
       },
       choices = {
         { text = "I'll look forward to it. Something else.", next = "BACK" },
@@ -273,8 +273,8 @@ P:NPC {
         { id = "yh_orc", when = { race = "Orc" }, text = "An orc, watching me drill? Don't tell Houser you saw my footwork, he'll say I've shamed the whole Undercity in front of the Horde." },
       },
       again = {
-        { id = "h_again", text = "Go on, then. I can listen and strike at once, and the dummy won't mind." },
-        { id = "h_again2", text = "What else? The sergeant is looking the other way for the moment." },
+        { id = "h_again", text = "I can listen and strike at once, and the dummy won't mind." },
+        { id = "h_again2", text = "The sergeant is looking the other way for the moment. Quick." },
       },
       choices = {
         { text = "What is Sergeant Houser like?", next = "houser" },
@@ -368,7 +368,7 @@ P:NPC {
     },
     x3_pick = {
       lines = {
-        { id = "x3_pick_1", text = "Go on, then, everybody else does, and they're all as wrong as I am. Edward or Tyler, friend, and say it loudly, so Chloe can hear you and scowl." },
+        { id = "x3_pick_1", text = "Everybody else has a pick, and they're all as wrong as I am. Edward or Tyler, friend, and say it loudly, so Chloe can hear you and scowl." },
       },
       choices = {
         { text = "Edward. Reach and patience win.", next = "BACK", reply = "A sensible choice, and mine too, which means we're both doomed. Chloe, hear that? Another for Edward!" },
@@ -433,7 +433,7 @@ P:NPC {
         { id = "yh_orc", when = { race = "Orc" }, text = "An orc at the rail! Now here's someone who knows a proper fight. Tell me, which way are you betting?" },
       },
       again = {
-        { id = "h_again", text = "Go on, but talk while I watch, because I'll not turn my back on the sand." },
+        { id = "h_again", text = "Talk while I watch, because I'll not turn my back on the sand." },
         { id = "h_again2", text = "Out with it, then, and quickly, because the next pair are already chalking their blades and I mean to see the first cut." },
       },
       choices = {
@@ -580,7 +580,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     yslow = {
-      lines = { { id = "yslow_x", text = "Because a Forsaken who stops gets asked questions by people with more authority than you. Keep walking, and you keep working. Keep working, and the Society keeps you whole." } },
+      lines = { { id = "yslow_x", text = "Keep walking, and you keep working. Keep working, and the Society keeps you whole. A Forsaken who stops gets asked questions by people with more authority than you." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     hello = {
@@ -589,7 +589,7 @@ P:NPC {
         { id = "yh_alch", when = { profession = "Alchemy" }, text = "An alchemist. Your hands are stained wrong for Society work. Walk with me, if you must talk." },
       },
       again = {
-        { id = "h_again", text = "Ask the next one. I've another flight of stairs before I'm rid of this satchel." },
+        { id = "h_again", text = "I've another flight of stairs before I'm rid of this satchel." },
         { id = "h_again2", text = "Well? I can spare you as far as the next archway." },
       },
       choices = {
@@ -676,7 +676,7 @@ P:NPC {
         { id = "d2_yarly2_1", text = "He is, on timing, and I am, on cause, and between us we've called most of the war's turns a week early. Nobody ever asks us, of course, because who takes advice from auctioneers?" },
       },
       choices = {
-        { text = "I might.", next = "BACK", reply = "Then you're wiser than most captains. Buy iron before the next push." },
+        { text = "I might.", next = "BACK", reply = "Wiser than most captains, then. Buy iron before the next push." },
         { text = "Let me ask you something else.", next = "BACK" },
       },
     },
@@ -713,8 +713,8 @@ P:NPC {
         { id = "h_default", text = "Auctioneer Stockton. I call the lots like the others, but I also keep track of them, and you'd be surprised how much of the world you can read off a price list if you look at it every day." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I've figures for nearly everything." },
-        { id = "h_again2", text = "Ask away. Knowledge keeps better than most of what I sell." },
+        { id = "h_again", text = "Figures I have for nearly everything, so try me." },
+        { id = "h_again2", text = "Knowledge keeps better than most of what I sell." },
       },
       choices = {
         { text = "An honest auction lets every bidder see the same price.", next = "BACK", reply = "Every bidder sees it, friend. Whether they understand it is their own affair.", fx = { align = { honor = 1 } } }, -- dp_stance

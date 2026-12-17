@@ -90,7 +90,7 @@ P:NPC {
     },
     xcl_sm = {
       big = true,
-      lines = { { id = "xcl_sm_default", text = "Then you've seen the Crusade at its proudest, with its great halls and banners and libraries and inquisitors. They built that place to be their answer to the plague, and it held more prisoners than prayers, and I knew some of the Forsaken they dragged inside." } },
+      lines = { { id = "xcl_sm_default", text = "You've seen the Crusade at its proudest, then, with its great halls and banners and libraries and inquisitors. They built that place to be their answer to the plague, and it held more prisoners than prayers, and I knew some of the Forsaken they dragged inside." } },
       choices = {
         { text = "They fought hard for their halls. I'll grant them that much.", next = "BACK", reply = "So did the Scourge, and I grant it nothing either. Admire their halls if you must, but don't let it slow your blade.", fx = { align = { honor = 1 } } },
         { text = "They deserved no mercy, and I showed them none.", next = "BACK", reply = "Good, because they'd have shown you less. The Monastery will learn that its walls are only stone.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -105,7 +105,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Mend my Deathguard when the Crusade's arrows find them, because a corpse that cannot feel its wounds will walk until it falls apart. Beyond that, I want the zealots to see that faith did not die with Lordaeron, and that it answers to the Dark Lady now." } },
+      lines = { { id = "xhpriest_default", text = "A corpse that cannot feel its wounds will walk until it falls apart, so mend my Deathguard when the Crusade's arrows find them. Beyond that, I want the zealots to see that faith did not die with Lordaeron, and that it answers to the Dark Lady now." } },
       choices = {
         { text = "I'll keep your Deathguard standing, Executor. That's duty enough.", next = "BACK", reply = "Duty is all I ask of anyone in Brill. Keep them walking and I'll keep them pointed at the Crusade.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My prayers serve me first, Executor, and your soldiers second.", next = "BACK", reply = "Then make sure there's enough left over for my soldiers, priest. I don't keep anyone in Brill who serves only themselves.", fx = { align = { order = -1 } } },
@@ -197,7 +197,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something further? Be brief; the Crusade is not." },
-        { id = "h_again2", text = "Go on. I can spare a moment between reports." },
+        { id = "h_again2", text = "I can spare a moment between reports." },
       },
     },
     xorig_scarlet = {
@@ -313,7 +313,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The Deathguard will fight beside anything that kills Crusaders, and lightning kills them well enough. Only keep your spirits clear of my lines, because my soldiers have had their fill of voices in their heads." } },
       choices = {
-        { text = "I'll fight inside your lines and keep to your orders.", next = "BACK", reply = "Then you'll be welcome among my soldiers, shaman. Order is what keeps them from becoming Scourge again.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll fight inside your lines and keep to your orders.", next = "BACK", reply = "Keep to them, and you'll be welcome among my soldiers, shaman. Order is what keeps them from becoming Scourge again.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements don't take orders, Executor, and neither do I.", next = "BACK", reply = "Then keep yourself and your spirits well clear of my lines, because I'll not have my soldiers frightened by anything except me.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -536,7 +536,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Brill has a place for anyone who's useful to it, and you'd be very useful against the Crusade's patrols, since they'll hesitate before striking at the Light. Just remember the town belongs to the Dark Lady, and the Light is a guest in it, however long it stays." } },
+      lines = { { id = "xfpala_default", text = "Useful folk are welcome in Brill, paladin, and you'd be very useful against the Crusade's patrols, since they'll hesitate before striking at the Light. Just remember the town belongs to the Dark Lady, and the Light is a guest in it, however long it stays." } },
       choices = {
         { text = "I serve Brill and the Dark Lady. The Light serves with me.", next = "BACK", reply = "Good. Keep that order straight in your head and we'll get along nicely.", fx = { align = { order = 1 } } },
         { text = "The Light is no one's guest. It goes where it wills.", next = "BACK", reply = "Then I hope it wills to stay in Brill, paladin, because I've already written you into the accounts.", fx = { align = { order = -1 } } },
@@ -670,7 +670,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my spells off your square, Magistrate.", next = "BACK", reply = "Splendid. My thatch thanks you, and so do I.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll practise where I like, Magistrate.", next = "BACK", reply = "Then you'll practise in front of the Deathguard, and they're not known for their patience. Do keep it modest.", fx = { align = { order = -1 } } },
+        { text = "I'll practise where I like, Magistrate.", next = "BACK", reply = "You'll practise in front of the Deathguard, and they're not known for their patience. Do keep it modest.", fx = { align = { order = -1 } } },
         { text = "How did you take Brill back, Magistrate?", next = "brill" },
       },
     },
@@ -874,7 +874,7 @@ P:NPC {
       },
       choices = {
         { text = "Write me a list. I'll bring back exactly that.", next = "BACK", reply = "A list, at last, a hunter after my own heart! Exactly what's written, and nothing chewed.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll bring what I kill. Sort it yourself.", next = "BACK", reply = "Then you'll get paid for what I can use and nothing more. I'm not running a butcher's.", fx = { align = { order = -1 } } },
+        { text = "I'll bring what I kill. Sort it yourself.", next = "BACK", reply = "I'll pay for what I can use and nothing more. I'm not running a butcher's.", fx = { align = { order = -1 } } },
       },
     },
     purpose = {
@@ -1363,7 +1363,7 @@ P:NPC {
         { text = "Then look all you like, Renee.", next = "fl_yes", fx = { affinity = 1, trait = { charming = 1 }, npcFlag = { set = { "ren_fl_yes" }, clear = { "ren_fl_no" } } } },
         { text = "No pulse? Then how would I ever know you liked me?", next = "fl_pulse" },
         { text = "Doesn't a warm-blooded guest make you nervous?", next = "fl_warm", when = { race = { "Orc", "Troll", "Tauren" } } },
-        { text = "You're sweet, but I'm not looking for company.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "ren_fl_no" }, clear = { "ren_fl_yes" } } }, reply = "Then you'll have a room and a quiet drink and no fuss from me, love. The friendly ear stays on offer, though." },
+        { text = "You're sweet, but I'm not looking for company.", next = "BACK", fx = { trait = { reserved = 1 }, npcFlag = { set = { "ren_fl_no" }, clear = { "ren_fl_yes" } } }, reply = "A room and a quiet drink, love, and no fuss from me. The friendly ear stays on offer, though." },
         { text = "I'd sooner not be stared at, Renee.", next = "BACK", fx = { trait = { stern = 1 }, npcFlag = { set = { "ren_fl_no", "ren_fl_rebuff" }, clear = { "ren_fl_yes" } } }, reply = "Fair enough, love. I'll stare at the glasses instead; they never complain." },
       },
     },
@@ -1414,7 +1414,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because sure people do terrible things and sleep fine afterwards, and I prefer pouring for someone who still wonders. You're dead and the Light still answers you, so I'd think you'd have more questions than anyone in this room." } },
+      lines = { { id = "xfpala_default", text = "Give me someone who still wonders, love. The sure ones do terrible things and sleep fine afterwards, and you're dead and the Light still answers you, so I'd think you'd have more questions than anyone in this room." } },
       choices = {
         { text = "I'm sure of the Light. That certainty keeps me standing.", next = "BACK", reply = "Then I hope it keeps you standing a long while, love. Just don't be surprised if you meet someone just as sure on the other side of a Scarlet blade.", fx = { align = { order = 1 } } },
         { text = "I'm not sure of anything, and I think that's wiser.", next = "BACK", reply = "Oh, I like you better already. Sit down, love, and I'll pour you something you can't taste.", fx = { align = { order = -1 } } },
@@ -1618,7 +1618,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because anyone travelling these roads alive is taken for a Scarlet sooner or later, and I'd rather say it first than have it said for me. And a paladin of the Forsaken would know better than anyone what the Crusade does to the people it decides are unclean." } },
+      lines = { { id = "xfpala_default", text = "Better I say it first than have it said for me: anyone travelling these roads alive is taken for a Scarlet sooner or later. And a paladin of the Forsaken would know better than anyone what the Crusade does to the people it decides are unclean." } },
       choices = {
         { text = "I believe you, Eleanor. The road's hard enough without suspicion.", next = "BACK", reply = "Thank you, and I'll admit it's a relief to hear it from someone with a sword. Sit by the fire a while, if you like.", fx = { align = { light = 1 } } },
         { text = "Saying it first is exactly what a Scarlet spy would do.", next = "BACK", reply = "Then I suppose I can't win, can I? Watch me as long as you like, {class}, and you'll see nothing but a woman and her campfire.", fx = { align = { light = -1 } } },
@@ -1627,7 +1627,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Because I knelt in their chapels once, in Lordaeron, before they decided that every grieving face belonged to a spy. I keep my own small prayers now, by the fire and away from them, and I find the habit hard to break and harder to explain." } },
+      lines = { { id = "xhpriest_default", text = "I knelt in their chapels once, in Lordaeron, before they decided that every grieving face belonged to a spy. I keep my own small prayers now, by the fire and away from them, and I find the habit hard to break and harder to explain." } },
       choices = {
         { text = "Keep your prayers, Eleanor. The Crusade doesn't own them.", next = "BACK", reply = "No, they don't, and it's taken me years to believe it. Thank you for saying it aloud.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Every Crusader prays too. Your prayers prove nothing.", next = "BACK", reply = "They do, and I've heard them pray over pyres, so I know better than most. I'll keep mine quiet all the same, because they're mine.", fx = { align = { light = -1 } } },
@@ -1639,7 +1639,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Back to the fire and face to the dark, and never let the fire grow so bright that you can't see past it. A good camp is a small fort, {class}, and I've watched soldiers forget that the moment they sit down." } },
       choices = {
         { text = "Then I'll take the first watch tonight.", next = "BACK", reply = "Good, then I'll sleep easier than I have in weeks. Wake me if the fire burns down, or if anything with red tabards walks by.", fx = { align = { order = 1 } } },
-        { text = "I'd rather the fire roared, and let whatever comes, come.", next = "BACK", reply = "Then you'll be the first thing they see, {class}, and the last thing you'll see is them. I'd rather you kept it small.", fx = { align = { order = -1 } } },
+        { text = "I'd rather the fire roared, and let whatever comes, come.", next = "BACK", reply = "You'll be the first thing they see, {class}, and the last thing you'll see is them. I'd rather you kept it small.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1658,8 +1658,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because the Scarlet Crusade patrols the roads past Brill, and they'd see a warlock's fire from the monastery and come looking. A small fire, well banked and out of the wind, is all you need, and it keeps both of us out of their sight." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because the Crusade patrols the roads past Brill, and they'd see a warlock's fire from the monastery, and they'd see that thing of yours even sooner. Keep it down behind a small fire, well banked and out of the wind, and it keeps all three of us out of their sight." },
+        { id = "xwarlock_default", text = "Have you any idea how far a warlock's fire shows from the monastery? The Scarlets patrol the roads past Brill and they'd come looking. A small fire, well banked and out of the wind, is all you need, and it keeps both of us out of their sight." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The Crusade patrols the roads past Brill, and they'd see a warlock's fire from the monastery, and that thing of yours even sooner. Keep it down behind a small fire, well banked and out of the wind, and it keeps all three of us out of their sight." },
       },
       choices = {
         { text = "Then I'll keep my fires small and hidden.", next = "BACK", reply = "Good, and you'll find it keeps you warmer than you'd think. The Crusade's scouts look for smoke, not warmth.", fx = { align = { order = 1 } } },
@@ -1725,7 +1725,7 @@ P:NPC {
     },
     druid_q = {
       big = true,
-      lines = { { id = "dq_default", text = "Because somebody ought to sit by a fire in it and call it a camp rather than a battlefield. The woods are sick, but they aren't dead, and I've watched a deer drink from Brightwater Lake at dawn as though nobody had told it about the plague." } },
+      lines = { { id = "dq_default", text = "Last spring I watched a deer drink from Brightwater Lake at dawn, as though nobody had told it about the plague. The woods are sick, but they aren't dead, and somebody ought to sit by a fire in them and call it a camp rather than a battlefield." } },
       choices = {
         { text = "Then I'll help them heal, a little at a time.", next = "BACK", reply = "That's all any of us can do, and it's more than most bother with. I'll keep my fires small so I don't undo your work.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some of it is past healing, Eleanor. I've seen it.", next = "BACK", reply = "Some of it is, I know, but I've seen enough deer at dawn to keep hoping. Leave me my hope, if you would.", fx = { align = { light = -1 } } },

@@ -99,8 +99,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Hammerfall, gate watch. Naebody goes north through Dun Algaz wi'out me seein' their face first, so that somebody can say who they were if they dinnae come back.", fx = { learn = { "dragonmaw" } } } },
       again = {
-        { id = "h_again", text = "What else? The gate's no' goin' tae watch itself." },
-        { id = "h_again2", text = "Speak up, an' quick; there's a cart comin' through the tunnel." },
+        { id = "h_again", text = "The gate's no' goin' tae watch itself, so make it quick." },
+        { id = "h_again2", text = "Quick, there's a cart comin' through the tunnel." },
       },
       choices = {
         { text = "Every traveller through the gate should be named and counted.", next = "BACK", reply = "Aye, so that somebody can say who they were if they dinnae come back.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Mountaineer Luxst. The others guard the gate, an' I guard the ground in front of it, out as far as a ball will carry true." } },
       again = {
         { id = "h_again", text = "Aye? I'm listenin', though I'll no' look round." },
-        { id = "h_again2", text = "Go on, then. I can listen an' watch the road both." },
+        { id = "h_again2", text = "I can listen an' watch the road both, so speak up." },
       },
       choices = {
         { text = "A marksman should fire only on his captain's word.", next = "BACK", reply = "Aye, for a shot fired wrong cannae be called back, an' that's the whole of it.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "Sparing a child was right, orc or not.", next = "BACK", reply = "Aye. I'd do it again, an' that worries me less than it should.", fx = { align = { light = 1 } } },
-        { text = "Every orc grows up. That boy will kill dwarves.", next = "BACK", reply = "That's what Rockgar said. It's what I think on, some nights.", fx = { align = { light = -1 } } },
+        { text = "Every orc grows up. That boy will kill dwarves.", next = "BACK", reply = "Rockgar said the same. It's what I think on, some nights.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -423,7 +423,7 @@ P:NPC {
         { id = "x6_supply2_l0", text = "Rats, damp, an' a carter wi' a thirst, in that order, an' nane o' them will own up. I've stopped writin' tae the Magistrate about it, for his clerk writes back the same polite letter every time an' I've three o' them pinned above my bunk." },
       },
       choices = {
-        { text = "Better a short cart than none at all.", next = "BACK", reply = "That's what the Magistrate's clerk says, near word for word." },
+        { text = "Better a short cart than none at all.", next = "BACK", reply = "The Magistrate's clerk says so, near word for word." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -447,7 +447,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Morran. I stand my watch like the rest, an' I keep the station's count besides, for somebody has tae know what went up that road an' what came back." } },
       again = {
-        { id = "h_again", text = "What else? I've a column tae finish." },
+        { id = "h_again", text = "I've a column tae finish, but yer question comes first." },
         { id = "h_again2", text = "Aye, go on, an' I'll count while ye talk." },
       },
       choices = {
@@ -622,13 +622,13 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Mountaineer Yuttha. Hammerfall asks folk where they're goin', an' I ask how they are, an' between us we cover the matter." } },
       again = {
-        { id = "h_again", text = "What else can I tell ye, friend?" },
+        { id = "h_again", text = "Can I tell ye somethin' more, friend?" },
         { id = "h_again2", text = "Aye, go on, I like a chat, an' Hammerfall's no' much o' one." },
       },
       choices = {
         { text = "Every guard at Algaz is doing their duty to Ironforge.", next = "BACK", reply = "Aye, an' that's what I tell myself when I'm missin' the warm halls an' my mam's cookin'.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "If you miss home, just go. Nobody can really stop you.", next = "BACK", reply = "That's no' how it works, an' ye know it. Somebody has tae ask folk how they are.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why are you so cheerful here?", next = "yyut_cheer" },
+        { text = "You're awfully cheerful for a border post.", next = "yyut_cheer" },
         { text = "An elf feels welcome, thank you.", next = "yyut_elf", when = { race = "NightElf" } },
         { text = "Will you go back to Thelsamar?", next = "yyut_chair" },
         { text = "Where should I go from here?", next = "where" },
@@ -656,7 +656,7 @@ P:NPC {
     },
     yyut_cheer = {
       lines = {
-        { id = "yyyut_cheer_d", text = "Because the folk who come out o' that tunnel have just walked through the Dragonmaw's back yard, an' they need somebody tae tell them they're safe now. Hammerfall's good at many things, but makin' folk feel safe isnae one o' them." },
+        { id = "yyyut_cheer_d", text = "Ye've no' seen their faces yet. Folk come out o' that tunnel having just walked through the Dragonmaw's back yard, an' they need somebody tae tell them they're safe now. Hammerfall's good at many things, but makin' folk feel safe isnae one o' them." },
       },
       choices = {
         { text = "Do you ever feel afraid here?", next = "yyut_afraid" },
@@ -788,8 +788,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Zwarn. I've the cold corner o' the station, where the wind comes straight down from Dun Algaz carryin' the smell o' orc fires, an' it's told me nothin' good yet." } },
       again = {
-        { id = "h_again", text = "What else? Ask while there's time." },
-        { id = "h_again2", text = "Go on, it'll pass the hour, an' it might be my last, so make it a good question." },
+        { id = "h_again", text = "There's never as much time as ye think, so use it." },
+        { id = "h_again2", text = "It'll pass the hour, an' it might be my last, so make it a good question." },
       },
       choices = {
         { text = "Keep to your post and trust the station's orders.", next = "BACK", reply = "I do, an' I'll keep doin' it till the night they come, which is likely tonight.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -822,7 +822,7 @@ P:NPC {
     },
     yzwa_sure = {
       lines = {
-        { id = "yyzwa_sure_d", text = "Because I was at Grim Batol when the Dragonmaw held it, a prisoner for three weeks in the year the war ended. I saw what they do wi' captives, an' I saw how many of them there were, an' they didnae all die when the dragons flew off." },
+        { id = "yyzwa_sure_d", text = "Three weeks a prisoner at Grim Batol, in the year the war ended, while the Dragonmaw held it. I saw what they do wi' captives, an' I saw how many of them there were, an' they didnae all die when the dragons flew off." },
       },
       choices = {
         { text = "You were a prisoner?", next = "yzwa_prisoner" },
@@ -961,7 +961,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Ganin. I walk from Algaz Station up tae the North Gate Pass an' back, which makes me the nearest thing tae a town crier these hills have got." } },
       again = {
-        { id = "h_again", text = "What else d'ye want tae hear? Or tell, I'm no' fussy." },
+        { id = "h_again", text = "D'ye want tae hear more? Or tell, I'm no' fussy." },
         { id = "h_again2", text = "Aye, go on! Whatever ye tell me, I'll have it at the North Gate by supper." },
       },
       choices = {
@@ -1037,7 +1037,7 @@ P:NPC {
     },
     ygan_crier = {
       lines = {
-        { id = "yygan_crier_d", text = "Because the station has nae courier an' the outpost has nae bird, so news either walks wi' me or it doesnae walk. I've carried word o' weddin's, deaths, debts an' one very rude letter, an' I never read them, mostly." },
+        { id = "yygan_crier_d", text = "Who else would? The station has nae courier an' the outpost has nae bird, so news walks wi' me or no' at all. I've carried word o' weddin's, deaths, debts an' one very rude letter, an' I never read them, mostly." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1141,7 +1141,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Brokk. My patrol ends at the mouth o' Dun Algaz, where I stand a minute so the orcs can see I'm no' afraid o' them, an' then I walk back.", fx = { learn = { "dragonmaw" } } } },
       again = {
-        { id = "h_again", text = "What else? Speak up, I've a pass tae walk." },
+        { id = "h_again", text = "Get on wi' it, I've a pass tae walk." },
         { id = "h_again2", text = "Aye, out wi' it, an' if it's a challenge, my answer's aye." },
       },
       choices = {
@@ -1311,7 +1311,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Dokkin. I walk the tunnel, an' I listen while I walk, for in here ye'll hear trouble long before a lantern shows it tae ye." } },
       again = {
-        { id = "h_again", text = "What else? Low, mind; the tunnel carries a voice further than ye'd think." },
+        { id = "h_again", text = "Keep it low, mind; the tunnel carries a voice further than ye'd think." },
         { id = "h_again2", text = "Hush a moment. Nae, it's only water. Go on." },
       },
       choices = {
@@ -1481,7 +1481,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Naarh. Other guards keep a gate or a road, an' I keep the feet o' kings, which I hold tae be the highest post in Loch Modan." } },
       again = {
-        { id = "h_again", text = "Ask what else ye will." },
+        { id = "h_again", text = "Ye've more questions? I've answers." },
         { id = "h_again2", text = "Aye, go on, traveller." },
       },
       choices = {
@@ -1552,7 +1552,7 @@ P:NPC {
     },
     ynaa_nine = {
       lines = {
-        { id = "yynaa_nine_d", text = "Because I was born in the shadow o' these statues, in a farmstead that's gone now, an' my father brought me here every year on the day o' the kings' victory. I promised him I'd guard them when he couldnae, an' I keep my promises." },
+        { id = "yynaa_nine_d", text = "My father brought me here every year on the day o' the kings' victory. I was born in the shadow o' these statues, in a farmstead that's gone now, an' I promised him I'd guard them when he couldnae. I keep my promises." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1656,7 +1656,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Tyraw. I was Ironforge garrison till the spring, an' now I guard a valley where the liveliest thing is two statues, an' they dinnae say much." } },
       again = {
-        { id = "h_again", text = "What else? Dinnae rush off." },
+        { id = "h_again", text = "Dinnae rush off. There's more tae talk about, surely." },
         { id = "h_again2", text = "Aye, go on, I've all day, more's the pity." },
       },
       choices = {
@@ -1831,8 +1831,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Kalmir. I walk the valley floor an' read what's crossed it in the night, an' the Captain decides what tae do about it." } },
       again = {
-        { id = "h_again", text = "What else? I'm losin' the light on these." },
-        { id = "h_again2", text = "Go on, but keep tae the stones while ye talk; ye're near the prints." },
+        { id = "h_again", text = "I'm losin' the light on these, so be quick." },
+        { id = "h_again2", text = "Keep tae the stones while ye talk; ye're near the prints." },
       },
       choices = {
         { text = "A tracker reports what she finds and lets the captain decide.", next = "BACK", reply = "Aye, that's the right way of it. I read the ground, an' he reads the war.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -1870,7 +1870,7 @@ P:NPC {
     },
     ykal_why = {
       lines = {
-        { id = "yykal_why_d", text = "Because the boar never meant me harm, an' the troggs do. I tracked tae feed my family once, but when the Stonesplinters came up I found I'd rather track tae keep families fed, an' this valley's fed half o' Loch Modan for centuries." },
+        { id = "yykal_why_d", text = "A boar never meant me harm, but a trogg does. I tracked tae feed my family once; when the Stonesplinters came up I found I'd rather track tae keep families fed, an' this valley's fed half o' Loch Modan for centuries." },
       },
       choices = {
         { text = "Are the troggs getting cleverer?", next = "ykal_clever" },
@@ -1893,7 +1893,7 @@ P:NPC {
       },
       choices = {
         { text = "The Captain's right. Keep the rifles home.", next = "BACK", reply = "Aye, he's the Captain an' I'm a tracker. I'll keep readin' the mud.", fx = { align = { order = 1 } } },
-        { text = "Strike first. Find their leader before they come.", next = "BACK", reply = "That's what I'd do, if the green on my shoulder were a captain's.", fx = { align = { order = -1 } } },
+        { text = "Strike first. Find their leader before they come.", next = "BACK", reply = "I'd do it, if the green on my shoulder were a captain's.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2001,7 +2001,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Zaren. I've the road from the valley up tae the crossroad, an' I walk it against the sun, tae see if I can be there an' back before the shadow leaves the west tower." } },
       again = {
-        { id = "h_again", text = "What else? Quick now!" },
+        { id = "h_again", text = "Quick now! Anythin' more?" },
         { id = "h_again2", text = "Aye, go on, I can spare ye a breath, maybe two if ye're quick." },
       },
       choices = {
@@ -2010,7 +2010,7 @@ P:NPC {
         { text = "Have you always been a runner?", next = "yzar_runner" },
         { text = "Race me to the crossroad, then.", next = "yzar_race", when = { race = "NightElf" } },
         { text = "What happened with the boulder?", next = "yzar_boulder" },
-        { text = "Why race your own patrol?", next = "race" },
+        { text = "You seem to be racing your own patrol.", next = "race" },
         { text = "What's at the crossroad?", next = "cross" },
         { text = "Who's the fastest dwarf you know?", next = "w2_fast" },
         { text = "Show me the times scratched on your rifle stock.", next = "x6_times" },
@@ -2019,7 +2019,7 @@ P:NPC {
       },
     },
     race = {
-      lines = { { id = "r_default", text = "Because a patrol that comes by at the same hour every day is a patrol the troggs can set their supper by. If I'm early one day an' earlier the next, they never know when I'm due, an' it keeps my legs from goin' tae sleep." } },
+      lines = { { id = "r_default", text = "A patrol that comes by at the same hour every day is a patrol the troggs can set their supper by. Early one day an' earlier the next, an' they never know when I'm due, an' it keeps my legs from goin' tae sleep besides." } },
       choices = {
         { text = "Has it ever caught them out?", next = "caught" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -2045,7 +2045,7 @@ P:NPC {
     yzar_brother = {
       narr = "For once Zaren slows, and her breath comes a little ragged.",
       lines = {
-        { id = "yyzar_brother_d", text = "More than I'll say tae his face when he's home. He's at the Alliance front somewhere north o' Arathi, an' his letters stopped a month back. The Captain says the post is slow, an' I run faster so I dinnae have tae think about it." },
+        { id = "yyzar_brother_d", text = "Every day, though I'll no' say it tae his face when he's home. He's at the Alliance front somewhere north o' Arathi, an' his letters stopped a month back. The Captain says the post is slow, an' I run faster so I dinnae have tae think about it." },
       },
       choices = {
         { text = "What if the news is bad?", next = "yzar_bad" },
@@ -2186,7 +2186,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Veek. I've the road from the valley back tae the South Gate Pass, where the tunnel comes through from Dun Morogh, an' I've had it longer than some o' the stones have been laid." } },
       again = {
-        { id = "h_again", text = "What else, then? There's nae rush." },
+        { id = "h_again", text = "There's nae rush, friend." },
         { id = "h_again2", text = "Aye, go on, I've a pipe tae finish anyway." },
       },
       choices = {
@@ -2243,7 +2243,7 @@ P:NPC {
       },
       choices = {
         { text = "Go home. Your son needs his father.", next = "BACK", reply = "Aye, maybe he does. I'll write him tonight, an' see what the pipe says.", fx = { align = { honor = 1 } } },
-        { text = "Stay on the road. The young ones need you more.", next = "BACK", reply = "That's what I tell myself, every mornin'. It's good tae hear somebody agree.", fx = { align = { honor = -1 } } },
+        { text = "Stay on the road. The young ones need you more.", next = "BACK", reply = "I tell myself so every mornin'. It's good tae hear somebody agree.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

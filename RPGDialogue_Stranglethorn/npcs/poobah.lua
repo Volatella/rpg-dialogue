@@ -92,8 +92,8 @@ P:NPC {
           text = "Horde colours, how wonderful! I don't suppose Thunder Bluff knows I'm missing? No? Well, they will once I've told the story properly." },
       },
       again = {
-        { id = "h_again", text = "What else? A princess is always ready to hold court, even on sand." },
-        { id = "h_again2", text = "Go on, I'm listening, though I must keep one ear turned to the trees for that monkey, the way a calf learns to listen for wolves." },
+        { id = "h_again", text = "A princess is always ready to hold court, even on sand." },
+        { id = "h_again2", text = "I'm listening, though I must keep one ear turned to the trees for that monkey, the way a calf learns to listen for wolves." },
       },
       choices = {
         { text = "Princess of what, exactly?", next = "princess" },

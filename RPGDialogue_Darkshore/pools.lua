@@ -31,7 +31,7 @@ P:Pool {
     { id = "l_murkdeep", when = { questDone = TODO_QUEST("WANTED: Murkdeep!") }, text = "Murkdeep's gone, they say, and the fishing boats went out at dawn for the first time in weeks." },
   },
   choices = {
-    { text = "Darkshore needs every ally. Welcome them gladly.", next = "END", reply = "Then you think as Thundris does. I will try to be more patient with the dwarves.", fx = { align = { order = 1 } } },
+    { text = "Darkshore needs every ally. Welcome them gladly.", next = "END", reply = "Thundris thinks the same. I will try to be more patient with the dwarves.", fx = { align = { order = 1 } } },
     { text = "Kaldorei lands should stay kaldorei.", next = "END", reply = "Many of us feel the same, though Glynda would never say it aloud.", fx = { align = { order = -1 } } },
     { text = "What threatens the town most?", next = "END", reply = "The sickness in the land, I think. Furbolgs and murlocs can be fought. A sickness has to be understood first." },
     { text = "Elune keep you.", next = "END", fx = { standing = { auberdine = 1 } } },

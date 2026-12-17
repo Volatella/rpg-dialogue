@@ -146,7 +146,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "If they do, they speak quietly, which suits this house well. These hills have watched a king betray his own people and the Syndicate rise out of what was left, and I imagine the spirits have learned, as I have, to choose their confidants carefully." } },
       choices = {
         { text = "Then whatever they tell me here, I'll keep in confidence, my lord.", next = "BACK", reply = "Discretion becomes a shaman, I think. The spirits of these hills have kept my secrets for years, and I'd hate for them to start gossiping now.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Secrets are currency. I'd sell what the spirits tell me.", next = "BACK", reply = "Then you'll find a ready buyer in this house, and a very unforgiving one if the goods turn out to be counterfeit.", fx = { align = { honor = -1 } } },
+        { text = "Secrets are currency. I'd sell what the spirits tell me.", next = "BACK", reply = "This house will be a ready buyer, and a very unforgiving one if the goods turn out to be counterfeit.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -170,8 +170,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because a demon is the one guest who cannot be bribed, flattered or frightened, and those are the three tools my house relies upon. The Syndicate has dabbled in darker help, I'm told, and I would know if you were their messenger." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because a demon is the one guest who cannot be bribed, flattered or frightened, and yours has been studying my doors since you walked in. The Syndicate has dabbled in darker help, I'm told, so tell your servant to keep its eyes on the carpet while you convince me you aren't their messenger." },
+        { id = "xlock_default", text = "My house runs on three tools: the bribe, the compliment and the knife at the pillow. A demon cannot be bought, flattered or frightened, which makes it the one guest I cannot manage. The Syndicate has dabbled in darker help, I'm told, and I would know if you were their messenger." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "My house runs on three tools: the bribe, the compliment and the knife at the pillow, and yours has been studying my doors since you walked in as if it knew none of them would work. The Syndicate has dabbled in darker help, I'm told, so tell your servant to keep its eyes on the carpet while you convince me you aren't their messenger." },
       },
       choices = {
         { text = "I serve no Syndicate. What I bind answers to me alone.", next = "BACK", reply = "Good. Then you're the one guest I needn't worry about, so long as your creatures stay exactly as loyal as you claim.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -221,17 +221,17 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something further? Speak plainly; this house dislikes wasted words." },
-        { id = "h_again2", text = "Go on. The fire is warm and I have a little time." },
+        { id = "h_again2", text = "The fire is warm and I have a little time." },
       },
     },
     syndicate = {
       lines = {
-        { id = "sy_default", text = "Because they are thieves who call themselves an army, and they serve Alterac's disgraced nobles who sold their own kingdom to the Horde. Assassins should have masters with better taste than that." },
+        { id = "sy_default", text = "They are thieves who call themselves an army, in the pay of the very nobles who sold Alterac to the Horde. Assassins, at the least, should have masters with better taste." },
       },
       choices = {
         { text = "The nobles who lead them must be the worse lot.", next = "perenolde" },
         { text = "Thieves are thieves. You're no different, my lord.", next = "BACK", reply = "Perhaps, but I choose my contracts and they choose their kings, and that's all the difference in the world. Mine has never sold a kingdom.", fx = { affinity = -1, align = { order = 1 } } },
-        { text = "Every trade needs a few rules. I'll respect yours.", next = "BACK", reply = "Then you'll be welcome here, and you'll leave with all the fingers you came in with. Ravenholdt has a long memory for polite guests, and a longer one for the other kind.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Every trade needs a few rules. I'll respect yours.", next = "BACK", reply = "Welcome, then, and you'll leave with all the fingers you came in with. Ravenholdt has a long memory for polite guests, and a longer one for the other kind.", fx = { affinity = 2, align = { order = -1 } } },
       },
     },
     perenolde = {
@@ -690,7 +690,7 @@ P:NPC {
         { text = "Do you think the Light hears your captors, Gol'dir?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I can't free you today. I'm sorry.", next = "END" },
       },
-      again = { { id = "h_again", text = "What else? The guards come back at dusk, and the one with the limp likes to kick the bars, so be quick." } },
+      again = { { id = "h_again", text = "The guards come back at dusk, and the one with the limp likes to kick the bars, so be quick." } },
     },
     taken = {
       lines = {

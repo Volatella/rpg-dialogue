@@ -1586,7 +1586,7 @@ P:Pool { id = "fondness_trainer", role = "trainer", askOnly = true, topics = {
     { id = "f3", text = "Come back and tell me how my lessons served you out there, good or bad. I want to know." },
   },
   friendship = {
-    { id = "fr1", text = "More than a pupil now. A friend, and a credit to me. I'm proud of you." },
+    { id = "fr1", text = "A pupil no longer. A friend, and a credit to me. I'm proud of you." },
     { id = "fr2", text = "Teacher and student first, but friends now, and I'm glad of the change." },
     { id = "fr3", text = "I've had a great many students and very few friends among them. You're one of the few." },
   },

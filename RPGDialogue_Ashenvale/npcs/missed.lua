@@ -34,7 +34,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more do you ask of Krolg?" },
-        { id = "h_again2", text = "Speak, friend. The fire is warm, and Krolg has few visitors." },
+        { id = "h_again2", text = "The fire is warm, friend, and Krolg has few visitors." },
       },
       choices = {
         { text = "What happened to the Foulweald?", next = "foulweald" },
@@ -168,7 +168,7 @@ P:NPC {
         { id = "h_default", text = "I am Anilia, a daughter of Cenarius, and I was the keeper of his Branch. The satyrs caught me in these woods and their lord Geltharis tore it from my hands, and I fear they have done for me in the taking." },
       },
       again = {
-        { id = "h_again", text = "Ask quickly, friend, while I can still answer." },
+        { id = "h_again", text = "Hurry, friend, while I can still answer." },
         { id = "h_again2", text = "I am still here, a little. What would you know?" },
       },
       choices = {

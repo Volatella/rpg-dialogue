@@ -91,8 +91,8 @@ P:NPC {
           text = "A rogue, eh? Then ye'll know how powder walks off a cart wi' nobody seein' it go, an' I'd like tae hear yer opinion." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a letter tae Ironforge half written, but it'll keep." },
-        { id = "h_again2", text = "Go on, ask. Questions are cheaper than blastpowder, an' they dinnae go missin' off carts." },
+        { id = "h_again", text = "I've a letter tae Ironforge half written, but it'll keep. What's yer next question?" },
+        { id = "h_again2", text = "Questions are cheaper than blastpowder, an' they dinnae go missin' off carts, so fire away." },
         { id = "h_again3", text = "Anythin' more, friend? Mind the inkpot, for I've knocked it over twice today an' half my map's gone blue." },
       },
       choices = {
@@ -220,7 +220,7 @@ P:NPC {
 
     rogue = {
       lines = {
-        { id = "ro_default", text = "That's what I'm askin' you! Somebody who knows the barrels, the road an' the hour the carts leave, I'd say, an' that's a short list o' good dwarves." },
+        { id = "ro_default", text = "I'm askin' you! Somebody who knows the barrels, the road an' the hour the carts leave, I'd say, an' that's a short list o' good dwarves." },
       },
       choices = {
         { text = "Then it's one of your own.", next = "powder_who" },

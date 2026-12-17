@@ -66,7 +66,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "Then you and I keep the same ledger, dwarf, though yours has more pages in it than mine." } },
+      lines = { { id = "op_r4_default", text = "The same ledger, dwarf, you and I, though yours has more pages in it than mine." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_r5 = {
@@ -77,7 +77,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I guard it fiercely. Velinde Starsong, a priestess who was also a Sentinel, went missing, and I will not let her be forgotten. Your spirits might find her where we cannot." } },
       choices = {
-        { text = "Then I will help you search, Thyn'tel.", next = "BACK", reply = "Then you have my thanks, shaman, and my trust for as long as you keep looking. Velinde would be glad of any help at all.", fx = { align = { honor = 1 } } },
+        { text = "Then I will help you search, Thyn'tel.", next = "BACK", reply = "You have my thanks, shaman, and my trust for as long as you keep looking. Velinde would be glad of any help at all.", fx = { align = { honor = 1 } } },
         { text = "Some memories should fade.", next = "BACK", reply = "Perhaps some should, but not hers, and not while I still command the Sentinels. I will remember her for both of us.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -95,7 +95,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "In Ashenvale, where the Warsong push their logging camps deeper every season and our archers cannot hold the clearings alone. A warrior who stands firm in front of our bows is worth ten who chase orcs into the trees." } },
       choices = {
-        { text = "I'll stand before your archers and hold.", next = "BACK", reply = "Then you will be the first warrior my archers have ever thanked. Stand firm, and they will keep the Warsong off you.", fx = { align = { order = 1 } } },
+        { text = "I'll stand before your archers and hold.", next = "BACK", reply = "My archers have never once thanked a warrior, and you may be the first. Stand firm, and they will keep the Warsong off you.", fx = { align = { order = 1 } } },
         { text = "I'll chase the orcs back to their camps.", next = "BACK", reply = "Chase them and you will find their camps are larger than you thought. Hold the clearing, and let the arrows do the chasing.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -134,11 +134,11 @@ P:NPC {
     },
     watch_tb = {
       lines = {
-        { id = "wtb_default", text = "Then you've seen the furbolgs come down out of the hills and the water turn wrong along the coast, and you didn't run from it. Sentinel Glynda still keeps that watch, and she'd tell you herself that she misses the ones who left it." },
+        { id = "wtb_default", text = "So you've seen the furbolgs come down out of the hills and the water turn wrong along the coast, and you didn't run from it. Sentinel Glynda still keeps that watch, and she'd tell you herself that she misses the ones who left it." },
       },
       choices = {
         { text = "I'll go back when I'm stronger.", next = "BACK", reply = "Good, because a watch kept by someone half-ready is worse than no watch at all. The Sentinels will be glad to see you return.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I left because one watch wasn't enough.", next = "BACK", reply = "Then you saw more than most do, and I respect you for going. Come back when the furbolgs need answering.", fx = { align = { honor = -1 } } },
+        { text = "I left because one watch wasn't enough.", next = "BACK", reply = "Fair. You saw more than most do, and I respect you for going. Come back when the furbolgs need answering.", fx = { align = { honor = -1 } } },
       },
     },
     xdruid = {
@@ -187,8 +187,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I weigh my words, especially about my Sentinels, so your spirits may speak freely, but I will not." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it worth the time; the borders of Ashenvale do not guard themselves." },
-        { id = "h_again2", text = "Go on. I'll answer what I can, and keep silent on the rest, as Tyrande would wish." },
+        { id = "h_again", text = "Make it worth the time; the borders of Ashenvale do not guard themselves." },
+        { id = "h_again2", text = "I'll answer what I can, and keep silent on the rest, as Tyrande would wish." },
       },
       choices = {
         { text = "How do you see the orcs, Commander?", next = "op_ask" },
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "Healing and fighting belong together.", next = "BACK", reply = "They do, and Velinde lived that truth better than anyone. Perhaps that is why I miss her so.", fx = { align = { order = -1 }, affinity = 1 } },
-        { text = "A healer should keep out of the fighting.", next = "BACK", reply = "Then you have never seen a priestess hold a line at Hyjal. Our healers bleed beside us, and they always have.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
+        { text = "A healer should keep out of the fighting.", next = "BACK", reply = "Clearly you have never seen a priestess hold a line at Hyjal. Our healers bleed beside us, and they always have.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
       },
     },
     duty = {
@@ -393,7 +393,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "In Ashenvale, more than once, and I learned that a warrior who knows a healer is behind her fights twice as boldly. Stand your ground when the fighting starts, though, because a healer who runs leaves everyone exposed." } },
       choices = {
         { text = "I'll stand my ground with the wounded, whatever comes.", next = "BACK", reply = "Then the warriors will fight twice as boldly for you, and so will I. Stand with them, priest, and they will never forget it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If the fight turns, I'll save myself first.", next = "BACK", reply = "Then you will live, and the wounded will not, and you will remember that longer than any fight. I would not want to carry it.", fx = { align = { honor = -1 } } },
+        { text = "If the fight turns, I'll save myself first.", next = "BACK", reply = "You will live, and the wounded will not, and you will remember that longer than any fight. I would not want to carry it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -424,7 +424,7 @@ P:NPC {
         { id = "xrogue_default", text = "To stand your ground once the shadows are gone, because they always go eventually. I've seen rogues die in Ashenvale because they knew everything about the first strike and nothing at all about the tenth." },
       },
       choices = {
-        { text = "Then teach me the tenth. I'll stand my ground.", next = "BACK", reply = "Then you will survive what most rogues do not. Come back, and we will begin.", fx = { align = { honor = 1 } } },
+        { text = "Then teach me the tenth. I'll stand my ground.", next = "BACK", reply = "Most rogues do not survive what you have just promised to face. Come back, and we will begin.", fx = { align = { honor = 1 } } },
         { text = "If I strike well enough, there's no tenth.", next = "BACK", reply = "There is always a tenth, rogue, and the ones who believe otherwise are buried in Ashenvale. Learn it anyway.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -524,8 +524,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I guard Teldrassil's moonwells as my mothers guarded the wells of old, so show me resolve before you go near them." },
       },
       again = {
-        { id = "h_again", text = "What else, warrior? Speak quickly; the Terrace doesn't sit still." },
-        { id = "h_again2", text = "Go on, warrior; I have time for one more question, and Elune knows I have heard most of them." },
+        { id = "h_again", text = "Quickly, warrior; the Terrace doesn't sit still." },
+        { id = "h_again2", text = "I have time for one more question, warrior, and Elune knows I have heard most of them." },
       },
       choices = {
         { text = "What makes a warrior, to you?", next = "warrior" },
@@ -571,7 +571,7 @@ P:NPC {
     },
     vorlus = {
       lines = {
-        { id = "vo_default", text = "Because the moonwells are holy, and a satyr in one is a filth in our goddess's cup. Young warriors eager to keep Teldrassil free of corruption are what this tree needs most." },
+        { id = "vo_default", text = "A satyr in a moonwell is filth in our goddess's cup. Young warriors eager to keep Teldrassil free of corruption are what this tree needs most, and the wells are where they should begin." },
       },
       choices = {
         { text = "Then the well must be cleansed.", next = "BACK", reply = "It must, and every warrior who cleanses one does the goddess a service. I remember each of them.", fx = { align = { light = 1 }, learn = { "satyrs" } } },
@@ -603,8 +603,8 @@ P:NPC {
           text = "You've already passed one, at the moonwell. The next will be harder, because they always are, and that is the point." },
       },
       choices = {
-        { text = "Then I'll never turn back.", next = "BACK", reply = "Then you will be either very great or very dead, warrior. I hope you choose your battles well.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
-        { text = "I'll turn back when it's wise, and live.", next = "BACK", reply = "Then you will live long, and that is no small thing. Some of my best students turned back from the drowned temple once and went in again a year later.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
+        { text = "Then I'll never turn back.", next = "BACK", reply = "Never? That road ends very great or very dead, warrior. I hope you choose your battles well.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
+        { text = "I'll turn back when it's wise, and live.", next = "BACK", reply = "A long life, then, and that is no small thing. Some of my best students turned back from the drowned temple once and went in again a year later.", fx = { align = { honor = -1 }, trait = { cautious = 1 } } },
       },
     },
     el_stance = {
@@ -656,7 +656,7 @@ P:NPC {
     },
     el_allies2 = {
       lines = {
-        { id = "ea2_default", text = "Because I stood on the shore when the Highborne sailed east, and they did not go sorrowing; they went clutching their spells and promising to build again. They did build again, and now their mages walk the halls of Stormwind while ours are buried in the Temple's records as a warning." },
+        { id = "ea2_default", text = "The Highborne did not go sorrowing when they sailed east; I stood on the shore and watched them. They went clutching their spells and promising to build again. They did build again, and now their mages walk the halls of Stormwind while ours are buried in the Temple's records as a warning." },
       },
       choices = {
         { text = "Then you'll hate me too, for I'm a mage.", next = "el_mage", when = { class = "MAGE" } },
@@ -863,12 +863,12 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the last time anything with that stink came near a forge in this city, the coals went out and wouldn't light again for a week. That was just a rumour, perhaps, but I can't afford to lose a week of work on a rumour." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the last time anything with that stink came near a forge in this city, the coals went out and wouldn't light again for a week, and mine have started to sputter with yours on the step. That was only a rumour before, perhaps, but I can't afford to lose a week of work proving it." },
+        { id = "xlock_default", text = "Ask anyone on this terrace about the week the coals went out. Something with that stink came near a forge in this city, and they wouldn't light again for seven days. It may only be a rumour, but I can't afford to lose a week of work on a rumour." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last time anything with that stink came near a forge in this city, the coals went out and wouldn't light again for a week, and mine have started to sputter with yours on the step. It was only a rumour before, perhaps, but I can't afford to lose a week of work proving it." },
       },
       choices = {
         { text = "It can wait outside. I won't cost you a week.", next = "BACK", reply = "Thank you, and the coals thank you too. A week without fire is a long time for a smith.", fx = { align = { order = 1 } } },
-        { text = "It goes where I go, smith.", next = "BACK", reply = "Then you will both go somewhere else, for my forge does not like it. I will not risk the coals.", fx = { align = { order = -1 } } },
+        { text = "It goes where I go, smith.", next = "BACK", reply = "Both of you may go somewhere else, for my forge does not like it. I will not risk the coals.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -927,8 +927,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I have friends in every forge, even Ironforge's, so tell me, do your fire spirits enjoy elunite?" },
       },
       again = {
-        { id = "h_again", text = "Ask on, then, while the elunite cools; it takes its time and so may you." },
-        { id = "h_again2", text = "Ask away, friend; the iron's still heating." },
+        { id = "h_again", text = "The elunite cools slowly; it takes its time and so may you." },
+        { id = "h_again2", text = "The iron's still heating, friend, so there's time." },
       },
       choices = {
         { text = "Can you repair my gear?", next = "BUSINESS" },
@@ -940,7 +940,7 @@ P:NPC {
         { text = "What would elunite do for a warrior's blade?", next = "warrior_m", when = { class = "WARRIOR" } },
         { text = "Do you mind working on a mage's gear?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Could elunite make a better arrowhead, Mathiel?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
-        { text = "Why must my companion wait outside the forge?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "My companion has to wait outside the forge?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "Do you really pray over your smithing, Mathiel?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "What would you do to a paladin's hammer, Mathiel?", next = "xapala", when = { class = "PALADIN" } },
         { text = "Does a smith's work trouble the Circle, Mathiel?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
@@ -1129,7 +1129,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_ariasta_default", text = "That they will be trusted to hold, and that no one will thank them for it, because a warrior who holds well is only noticed when they fall. Tell your companion that I said they are seen, and that it matters." } },
       choices = {
-        { text = "I'll thank them, then. They've earned it every time.", next = "BACK", reply = "Then you are rarer than you know, and they will remember it. A word of thanks goes a long way on a long watch.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll thank them, then. They've earned it every time.", next = "BACK", reply = "You are rarer than you know, and they will remember it. A word of thanks goes a long way on a long watch.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Holding is a warrior's work. Thanks won't change that.", next = "BACK", reply = "It is, and you have the right of it. Still, a warrior is a person too, and persons need thanks.", fx = { align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1147,7 +1147,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "The spirit is the will to stand when standing is hardest, and I have seen priestesses stand at Hyjal when the warriors around them fell. A blade has nothing to do with it, though the young ones never believe me." } },
       choices = {
-        { text = "Then I'll stand when standing is hardest.", next = "BACK", reply = "Then you have a warrior's spirit in a priest's robe, and I would stand beside you gladly. Come back when you need training.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll stand when standing is hardest.", next = "BACK", reply = "A warrior's spirit in a priest's robe. I would stand beside you gladly. Come back when you need training.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A healer's place is behind the line, not on it.", next = "BACK", reply = "Your place is wherever the dying are, and sometimes that is the line. I have seen priestesses hold it when no one else could.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1168,7 +1168,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some of it, perhaps, but your spirit lives in the bow and in your bond with the wild, and that is no lesser strength. Your {pet} carries a warrior's spirit, I think, more than you do, and that is high praise from me." },
       },
       choices = {
-        { text = "My beast and I trust each other. I need nothing else.", next = "BACK", reply = "Then you are strong already, hunter, and I will not try to change that. I have seen how your companion watches your back when you are not looking.", fx = { align = { light = 1 } } },
+        { text = "My beast and I trust each other. I need nothing else.", next = "BACK", reply = "I believe it, hunter, and I will not try to change that. I have seen how your companion watches your back when you are not looking.", fx = { align = { light = 1 } } },
         { text = "Strength is strength. I'll take it where I find it.", next = "BACK", reply = "You will, I am sure, but strength found in others leaves when they do. Find some of your own too.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1191,7 +1191,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I think you've borrowed courage from something that will want it back with interest, and the lender is standing beside you, watching my students train as if it were taking notes. My students earn their strength with every blow, and you've signed a contract for yours, which is a very different thing." },
       },
       choices = {
-        { text = "Then I'll earn mine too, one bruise at a time.", next = "BACK", reply = "Then you will be the first warlock I have ever trained, and I will train you gladly. Come back tomorrow.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll earn mine too, one bruise at a time.", next = "BACK", reply = "Ha! I have never trained a warlock, and you may be the first. I will train you gladly. Come back tomorrow.", fx = { align = { honor = 1 } } },
         { text = "Borrowed strength still wins, Bladesinger.", next = "BACK", reply = "It wins until it is called back, and then you will stand alone. I would rather you were ready.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1208,7 +1208,7 @@ P:NPC {
     },
     stances2 = {
       lines = {
-        { id = "st2_default", text = "Because a berserker gives up his guard to strike harder, and the young ones like that far too much. Learn to stand first; then, if you still want to throw your shield away, I'll show you how to do it properly." },
+        { id = "st2_default", text = "The young ones love the berserker far too much, for he gives up his guard to strike harder. Learn to stand first; then, if you still want to throw your shield away, I'll show you how to do it properly." },
       },
       choices = { { text = "I'll learn to stand first.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1219,8 +1219,8 @@ P:NPC {
       },
       choices = {
         { text = "A warrior fights with honor.", next = "BACK", reply = "She does. You understand.", fx = { align = { honor = 1 } } },
-        { text = "Victory matters more than honor.", next = "BACK", reply = "Then you are no warrior.", fx = { align = { honor = -1 } } },
-        { text = "My mind is my guard now. I've kept it.", next = "BACK", reply = "Then you have learned the hardest lesson on this Terrace without me. I am glad.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Victory matters more than honor.", next = "BACK", reply = "No warrior would say so.", fx = { align = { honor = -1 } } },
+        { text = "My mind is my guard now. I've kept it.", next = "BACK", reply = "Without me, you have learned the hardest lesson on this Terrace. I am glad.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "In the stance, I don't think. I strike.", next = "BACK", reply = "That is exactly what I feared, and exactly what it is for. Come back to me if it frightens you.", fx = { align = { order = -1 } } },
         { text = "What happened at Hyjal, Bladesinger?", next = "ar_hyjal" },
       },
@@ -1433,7 +1433,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because Tyrande and the Archdruid wouldn't have one, and no kaldorei mage has dared ask in ten thousand years. If you want lessons, Stormwind or Ironforge will have them, and meanwhile you're welcome to admire the city as a visitor." },
+        { id = "xmage_default", text = "No kaldorei mage has dared ask in ten thousand years, and Tyrande and the Arch Druid wouldn't have one if they did. If you want lessons, Stormwind or Ironforge will have them, and meanwhile you're welcome to admire the city as a visitor." },
       },
       choices = {
         { text = "That's fair. It's your city, and your choice.", next = "BACK", reply = "It is, and I am glad to hear you say so. The High Priestess will be pleased.", fx = { align = { order = 1 } } },
@@ -1492,7 +1492,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More news? I've plenty to tell!" },
-        { id = "h_again2", text = "Ask away; a crier never runs dry." },
+        { id = "h_again2", text = "A crier never runs dry, so try me." },
       },
       choices = {
         { text = "You've been crying my rank around the city, Herald?", next = "dd_rank", when = { pvpRank = 6 } },
@@ -1533,7 +1533,7 @@ P:NPC {
       },
       choices = {
         { text = "Our own continent comes first.", next = "BACK", reply = "It does, and the Cenarion Circle would agree with you. Un'Goro and Feralas are our own concern.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I'll go wherever the reward is.", next = "BACK", reply = "Then you will find plenty of work, and plenty of coin. Feralas alone could keep you busy for a year.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "I'll go wherever the reward is.", next = "BACK", reply = "Oh, there's plenty of that, and plenty of coin besides. Feralas alone could keep you busy for a year.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "What's in the Feralas ruins?", next = "kalimdor2" },
       },
     },
@@ -1551,7 +1551,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go where the dying are.", next = "BACK", reply = "Then go to Chillwind Camp, and Elune walk with you. They need you more than anyone.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "I'll go where my own people need me.", next = "BACK", reply = "Then you will find plenty of work close to home. The Sentinels in Ashenvale need healers too.", fx = { align = { light = -1 } } },
+        { text = "I'll go where my own people need me.", next = "BACK", reply = "There's work enough close to home, I promise. The Sentinels in Ashenvale need healers too.", fx = { align = { light = -1 } } },
       },
     },
     strange = {
@@ -1630,7 +1630,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "They look up to anyone in shining armor, but a paladin who carries themselves well gives them something worth copying. Be kind to them when they stare, because some of them will remember it longer than you will." } },
       choices = {
-        { text = "I'll try to give them something worth copying.", next = "BACK", reply = "Then you already have, by trying. The children will notice.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll try to give them something worth copying.", next = "BACK", reply = "By trying, you already have. The children will notice.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Their heroes are their own business, not mine.", next = "BACK", reply = "Perhaps they are, but they will watch you anyway. You might as well give them something worth seeing.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1736,7 +1736,7 @@ P:NPC {
     },
     heroes = {
       lines = {
-        { id = "he_default", text = "Because some of the ones who buy bread from me come back with stories the whole Terrace repeats. I can't tell which ones by looking, so I treat you all the same." },
+        { id = "he_default", text = "Who can say which of you it will be? Some who buy bread from me come back with stories the whole Terrace repeats, and I can't tell which by looking, so I treat you all the same." },
       },
       choices = {
         { text = "That's a generous way to see people.", next = "BACK", reply = "It is the only way I know how to see them. Most of them surprise me, in the end.", fx = { align = { order = -1 }, affinity = 2 } },
@@ -1760,7 +1760,7 @@ P:NPC {
     },
     w_boats2 = {
       lines = {
-        { id = "w_boats2_default", text = "Because they buy it to look like adventurers, and then they find that the Gnarlpine near Dolanaar do not care how anyone looks. The ones who come back buy bandages first, and I always sell them gladly, because they came back." },
+        { id = "w_boats2_default", text = "Looks, at first. They buy it to seem like adventurers, and then they find the Gnarlpine near Dolanaar do not care how anyone looks. The ones who come back buy bandages first, and I always sell them gladly; they came back." },
       },
       choices = {
         { text = "You care for your customers.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -1904,7 +1904,7 @@ P:NPC {
     xcl_kraul = {
       big = true,
       lines = {
-        { id = "xcl_kraul_default", text = "Then you've seen what Heralath only wrote about: the thorns, the quilboar priests, and Charlga Razorflank at the heart of it all. He believed the quilboar could be talked with if only someone took the time to learn their gods, and I'd like to believe he was right, even now." },
+        { id = "xcl_kraul_default", text = "You've seen what Heralath only wrote about: the thorns, the quilboar priests, and Charlga Razorflank at the heart of it all. He believed the quilboar could be talked with if only someone took the time to learn their gods, and I'd like to believe he was right, even now." },
         { id = "xcl_kraul_after", when = { questDone = TODO_QUEST("Mortality Wanes") }, text = "Then you've walked the same tunnels he died in, and you went further than he ever could. He believed the quilboar could be talked with if someone only learned their gods, and the Kraul answered him the way it answers everyone." },
       },
       choices = {
@@ -2159,7 +2159,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Oh, could you make the leather dry faster? I'm only joking, mostly, though Faldron says patience is half of it and I've never had much patience." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! My teachers Faldron and Telonis are the finest artists in Darnassus, and I wonder, do your spirits make art?" },
       },
-      again = { { id = "h_again", text = "What else? Ask me quickly before Faldron gives me something to sew." } },
+      again = { { id = "h_again", text = "Hurry, before Faldron gives me something to sew." } },
       choices = {
         { text = "Leather is a fine material.", next = "BACK", reply = "It is! Finally, someone agrees!", fx = { align = { order = 1 } } },
         { text = "Leather is for peasants.", next = "BACK", reply = "Oh. Well, I suppose you've never worn good leather, then.", fx = { align = { order = -1 } } },

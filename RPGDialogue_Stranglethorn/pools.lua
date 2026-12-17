@@ -35,7 +35,7 @@ P:Pool {
         { id = "h_rep", when = { reputation = { faction = "Booty Bay", min = "honored" } }, text = "Hey, it's you! The Baron's people speak well of you, which means I speak well of you, since he signs my wages, so what can I do for you, pal?" },
       },
       again = {
-        { id = "a_clock", text = "What else? Time is money, friend, and I'm on the clock." },
+        { id = "a_clock", text = "Clock's ticking, friend, and I get paid by the hour, so talk." },
         { id = "a_ship", text = "Anything else? Make it quick, pal, because there's a ship coming in and ships mean fights and fights mean overtime." },
       },
       choices = {
@@ -92,13 +92,13 @@ P:Pool {
         { id = "tr_default", text = "The Bloodsail Buccaneers, always the Bloodsail. They've wanted this port ever since they first sailed into the bay, and every so often they try their luck on the piers with their cutlasses out, and we try ours with the cannons, and the cannons win." },
       },
       choices = {
-        { text = "Why do they want it so badly?", next = "trouble_deep" },
+        { text = "What makes Booty Bay worth all that trouble?", next = "trouble_deep" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     trouble_deep = {
       lines = {
-        { id = "td_default", text = "Because whoever holds Booty Bay holds the trade of the whole southern sea, pal, and the Bloodsail would rather steal it than earn it. Fleet Master Seahorn's the one to see if you want to make them pay, since he's always hiring hands." },
+        { id = "td_default", text = "It's simple math, pal. Whoever holds Booty Bay holds the trade of the whole southern sea, and the Bloodsail would rather steal it than earn it. Fleet Master Seahorn's the one to see if you want to make them pay, since he's always hiring hands." },
       },
       choices = {
         { text = "I might pay him a visit.", next = "BACK", fx = { trait = { brave = 1 } } },

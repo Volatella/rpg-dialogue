@@ -112,14 +112,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll go in downwind and take the wolves first.", next = "BACK", reply = "Do that and the orcs lose their noses on the walls, which is half their watch. I'd come with you if my legs were up to it.", fx = { align = { honor = 1 } } },
-        { text = "The wolves are only beasts. I want the orcs.", next = "BACK", reply = "Then you'll have the wolves on your back while you fight them, and I've seen how that ends. Kill the beasts first, whatever you think of them.", fx = { align = { honor = -1 } } },
+        { text = "The wolves are only beasts. I want the orcs.", next = "BACK", reply = "Beasts or not, the wolves will be on your back while you fight, and I've seen how that ends. Kill them first.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Corporal.", next = "BACK" },
       },
     },
     xmage = {
       lines = { { id = "xma_default", text = "I'd have welcomed it, though the shadowcasters in Stonewatch would have heard you three floors up. Everything I learned in that keep says the Blackrock respect power, and they hate a mage who can match theirs." } },
       choices = {
-        { text = "I'll face their casters openly and beat them.", next = "BACK", reply = "That's what I hoped a mage would say, and those casters deserve it more than anyone. Make them feel every bit of what they did to that keep.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll face their casters openly and beat them.", next = "BACK", reply = "I hoped a mage would say it, and those casters deserve it more than anyone. Make them feel every bit of what they did to that keep.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll pick them off before they see me.", next = "BACK", reply = "Smart, and the safer way by far, because a dead mage helps nobody. They never saw much from those towers anyway.", fx = { align = { honor = -1 } } },
         { text = "How did Stonewatch fall?", next = "fall" },
       },
@@ -167,8 +167,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I spent a long while in Blackrock hands and heard their shamans chanting every night, so don't take it ill if I don't smile." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep it short, if you would; my head's still ringing." },
-        { id = "h_again2", text = "Go on, talk. It keeps me awake, and awake is good." },
+        { id = "h_again", text = "Keep it short, if you would; my head's still ringing." },
+        { id = "h_again2", text = "Talk. It keeps me awake, and awake is good." },
       },
       choices = {
         { text = "Gath'Ilzogg is dead, Corporal. I saw to it.", next = "dd_keeshan_g", when = { killed = { name = "Gath'Ilzogg" } } },

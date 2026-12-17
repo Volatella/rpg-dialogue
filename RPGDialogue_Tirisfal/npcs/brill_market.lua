@@ -91,8 +91,8 @@ P:NPC {
         { id = "h_scourge", when = { race = "Scourge" }, text = "One of the newly risen, and in need of everything, I expect. The dead go through thread like nothing else, because none of us notice when we've torn something." },
       },
       again = {
-        { id = "h_again", text = "What else? I've stock to count, and the cart's late again." },
-        { id = "h_again2", text = "Go on, then, but make it quick." },
+        { id = "h_again", text = "I've stock to count, and the cart's late again, so be brief." },
+        { id = "h_again2", text = "Quickly, then; I've a counter to mind." },
         { id = "h_again3", text = "Is there more? Ask it while I'm measuring, I can do both." },
       },
       choices = {
@@ -241,8 +241,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Take your time, and mind the step on the way out." },
-        { id = "h_again2", text = "Go on, I've nowhere to be." },
-        { id = "h_again3", text = "What else can I tell you, dear? I do like a chat between customers." },
+        { id = "h_again2", text = "I've nowhere to be, dear, so take your time." },
+        { id = "h_again3", text = "I do like a chat between customers, dear." },
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
@@ -271,7 +271,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because somebody has to, and because a town with a shop in it is a town, and a town without one is just a graveyard with ideas. The Dark Lady gave us our minds back, and I'd like to use mine for something besides grieving." } },
+      lines = { { id = "w_default", text = "My mother always said a town with a shop in it is a town, and a town without one is just a graveyard with ideas. The Dark Lady gave us our minds back, and I'd like to use mine for something besides grieving." } },
       choices = {
         { text = "Do the other Forsaken agree?", next = "why_stance" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -348,7 +348,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've feed to measure, and the hounds can count it better than I can." },
-        { id = "h_again2", text = "Go on. The beasts don't mind the talk." },
+        { id = "h_again2", text = "The beasts don't mind the talk." },
       },
       choices = {
         { text = "I'd like to stable a companion.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -379,7 +379,7 @@ P:NPC {
       lines = { { id = "hs_default", text = "I would, if I'm honest. A living horse knows your voice, and a dead one only knows the reins, and I miss being known." } },
       choices = {
         { text = "A loyal beast is worth more than a tireless one.", next = "BACK", reply = "Now there's somebody who's sat a good horse in their time. I'll groom these ones all the same, though they can't feel it, because I'd hate to forget how.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A horse that never tires is all I need.", next = "BACK", reply = "Then you'll be well served, and you'll never have to feed one or walk it cool after a hard ride. I only hope you never find out what you're missing.", fx = { align = { light = -1 } } },
+        { text = "A horse that never tires is all I need.", next = "BACK", reply = "It'll serve you well, and you'll never have to feed one or walk it cool after a hard ride. I only hope you never find out what you're missing.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

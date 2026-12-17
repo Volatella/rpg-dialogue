@@ -103,7 +103,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else on your mind? Take your time, nothin' here is in a hurry." },
-        { id = "h_again2", text = "Go on, I'm listenin', though one ear's always on the bobber." },
+        { id = "h_again2", text = "I'm listenin', though one ear's always on the bobber." },
       },
       choices = {
         { text = "Why fish, if you don't enjoy it?", next = "why" },

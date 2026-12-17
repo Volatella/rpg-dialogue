@@ -72,7 +72,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a potion's a patient thing, and every mage who's tried to hurry one with a fireball has blown the lid off my best still. Pomeroy still finds bits of copper in the herb beds from the last one." } },
+      lines = { { id = "xmage_default", text = "See the dent in that copper lid? Every mage who's tried to hurry a potion with a fireball has blown the top off my best still. A potion's a patient thing, and Pomeroy still finds bits of copper in the herb beds from the last one." } },
       choices = {
         { text = "Patience in the craft. I'll leave my spells out of it.", next = "BACK", reply = "Thank you, truly, because the still is only just repaired. A potion rewards patience the way a fireball never will.", fx = { align = { order = 1 } } },
         { text = "If a spell does it faster, the risk is worth it.", next = "BACK", reply = "Then do it at your own bench, a long way from mine. I've only just got the soot off the ceiling.", fx = { align = { order = -1 } } },
@@ -82,8 +82,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because one of the cellar students from Goldshire once bought three ounces of it and told me it was for his garden, and I've never seen a garden that needed that much killing. I'll sell you healing draughts all day, but the poisons stay up there." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because a warlock's student from Goldshire once bought three ounces of it and told me it was for his garden, and I've never seen a garden that needed that much killing. Your servant has been reading my top shelf since you came in, which is exactly why the poisons stay up there." },
+        { id = "xlock_default", text = "Three ounces, for his garden, said one of the cellar students from Goldshire. I've never seen a garden that needed that much killing, so I'll sell you healing draughts all day, but the poisons stay up there." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Your servant has been reading my top shelf since you came in, and that's the trouble exactly. A warlock's student from Goldshire once bought three ounces of nightshade for his garden, he said, and I've never seen a garden that needed that much killing." },
       },
       choices = {
         { text = "That's a wise rule, Mallory. Keep the poisons high.", next = "BACK", reply = "I'm glad you see it, because not everyone with your sort of books does. Healing draughts are on the low shelf, and you're welcome to them.", fx = { align = { light = 1 } } },
@@ -102,9 +102,9 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than they'd admit, because the Light doesn't always answer when you're tired and bleeding. I once sold a paladin a dozen healing potions and asked if he was going to war, and he said no, he was going to Westfall, which I suppose is much the same these days." } },
+      lines = { { id = "xapala_default", text = "Quietly, they do, because the Light doesn't always answer when you're tired and bleeding. I once sold a paladin a dozen healing potions and asked if he was going to war, and he said no, he was going to Westfall, which I suppose is much the same these days." } },
       choices = {
-        { text = "Then I'll carry extra, for those who can't afford them.", next = "BACK", reply = "Then you're a better sort of paladin than most I've sold to. The farmers in Westfall could use every one of them.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll carry extra, for those who can't afford them.", next = "BACK", reply = "That's a kinder sort of paladin than most I've sold to. The farmers in Westfall could use every one of them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Potions are for me. Others can buy their own.", next = "BACK", reply = "They can, if they've the silver, and most of them haven't. Still, it's your coin, so I'll sell them to you and keep my opinions to myself.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -127,8 +127,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Hold on, I'm stirring. Fire, water and earth are all in my cauldron, so I'd guess your spirits know a little alchemy." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the green flask; it isn't finished." },
-        { id = "h_again2", text = "Go on. I can stir and talk, though not always both well." },
+        { id = "h_again", text = "Mind the green flask while you ask; it isn't finished." },
+        { id = "h_again2", text = "I can stir and talk, though not always both well." },
       },
       choices = {
         { text = "Teach me alchemy.", next = "BUSINESS" },
@@ -283,7 +283,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the best ones go to Mallory for the gate guards' draughts, and a guard on his feet does more good than a spell on a page. You can have the second best, and they'll still write better than anything you'd buy in Stormwind." } },
+      lines = { { id = "xmage_default", text = "A guard on his feet does more good than a spell on a page, so the best ones go to Mallory for the gate guards' draughts. You can have the second best, and they'll still write better than anything you'd buy in Stormwind." } },
       choices = {
         { text = "The guards come first. The second best will do me fine.", next = "BACK", reply = "That's a generous view from a mage, and I'll pick you the best of the second best. The guards will be grateful, even if they never know it.", fx = { align = { order = 1 } } },
         { text = "My research matters more than a guard's sore feet.", next = "BACK", reply = "Then I hope your research keeps the gate shut when the wolves come. Second best is still what you're getting, friend.", fx = { align = { order = -1 } } },
@@ -326,8 +326,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The hillsides here are friends of mine, so I wonder if your earth spirits know them too." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? I've roots drying and nowhere to be." },
-        { id = "h_again2", text = "Ask whatever you like, dear; the roots on the rack won't mind waiting." },
+        { id = "h_again", text = "I've roots drying and nowhere to be, dear." },
+        { id = "h_again2", text = "The roots on the rack won't mind waiting, dear, so take your time." },
       },
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },

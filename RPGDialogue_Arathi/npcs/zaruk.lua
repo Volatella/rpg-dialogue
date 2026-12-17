@@ -65,7 +65,7 @@ P:NPC {
     },
     opn_elements_r_power = {
       lines = {
-        { id = "opn_elements_r_power", text = "Then you see what the rest of this camp is too loud to see. Come back when Drum Fel is not watching, and we will speak of strength in a quieter voice." },
+        { id = "opn_elements_r_power", text = "You see what the rest of this camp is too loud to see. Come back when Drum Fel is not watching, and we will speak of strength in a quieter voice." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -97,7 +97,7 @@ P:NPC {
           text = "You should not be here, and I have nothing to say to you. Leave Hammerfall before someone louder than I notices." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Ask it softly, for the Lady's business is not shouted in an orc fort." },
+        { id = "h_again", text = "Softly, for the Lady's business is not shouted in an orc fort." },
         { id = "h_again2", text = "I am listening, {class}. The stones are, too." },
       },
       choices = {
@@ -122,7 +122,7 @@ P:NPC {
     lady_why = {
       big = true,
       lines = {
-        { id = "lw_default", text = "Because she is greater than they are, and the lesser always chain the greater when they can. When she is free, she will confront her captors, and they will regret their wardship of her." },
+        { id = "lw_default", text = "The lesser always chain the greater when they can, and she is greater than all of them. When she is free, she will confront her captors, and they will regret their wardship of her." },
       },
       choices = {
         { text = "Some prisons exist for a good reason, Zaruk.", next = "BACK", reply = "For the lesser, perhaps, who fear what they can't measure. I would not expect you to understand yet; few do.", fx = { align = { order = 1 } } },
@@ -149,7 +149,7 @@ P:NPC {
     hammer_end = {
       big = true,
       lines = {
-        { id = "he_default", text = "Because it is coming whether we welcome it or not, and the old powers under the world are stirring. Better to kneel before them early than be crushed when they wake." },
+        { id = "he_default", text = "It is coming whether we welcome it or not. The old powers under the world are stirring. Better to kneel before them early than be crushed when they wake." },
       },
       choices = {
         { text = "I'd rather fight the end than kneel to it.", next = "BACK", reply = "Fight it, then, and see how long a blade lasts against the ending of the world. I will pray for you, in my way.", fx = { align = { light = 1 }, opinion = { twilights_hammer = "defy" } } },

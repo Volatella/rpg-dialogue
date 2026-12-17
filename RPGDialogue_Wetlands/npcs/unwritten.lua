@@ -105,7 +105,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "why_default", text = "Because my wife Sida's there, an' we've had words, an' I'll not be the first to say sorry. She knows where I am if she wants me." } },
+      lines = { { id = "why_default", text = "We've had words, Sida an' me, an' I'll not be the first tae say sorry. She knows where I am if she wants me." } },
       choices = {
         { text = "What did you argue about?", next = "argue" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -218,7 +218,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "Grugelm, mountaineer of Ironforge, and I guard Dun Algaz with that great lump Rharen. The pass is the only road between Loch Modan and the Wetlands, and the Dragonmaw would dearly love to own it." } },
-      again = { { id = "h_again", text = "What else, {g:lad|lass}? Say it plain; the pass doesn't watch itself." } },
+      again = { { id = "h_again", text = "Say it plain, {g:lad|lass}; the pass doesn't watch itself." } },
       choices = {
         { text = "A pass this important should be held by strict orders.", next = "BACK", reply = "Aye, an' that's how we've held it, though Rharen thinks the orders are optional.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A good guard trusts his own judgement over any order.", next = "BACK", reply = "That's the sort o' talk Rharen likes, an' ye'll notice he's the one who keeps gettin' in trouble.", fx = { align = { order = -1 } } }, -- dp_stance
@@ -254,7 +254,7 @@ P:NPC {
     },
     xpass = {
       narr = "He slaps the rough stone of the gate with a gloved hand.",
-      lines = { { id = "xpa_default", text = "Because if the Dragonmaw take Dun Algaz, they cut Ironforge off from Menethil and every ship to Kalimdor. There's not much glory in a tunnel, but there's a great deal of importance." } },
+      lines = { { id = "xpa_default", text = "There's not much glory in a tunnel, but there's a great deal of importance. Should the Dragonmaw take Dun Algaz, they cut Ironforge off from Menethil and every ship to Kalimdor." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xraid = {
@@ -628,7 +628,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Aman. I was set to watch over what lies beneath, long before your kingdoms raised their walls. I do not speak of what I guard, so do not ask it." },
       },
       again = {
-        { id = "h_again", text = "Speak, then. The earth has patience, and so do I." },
+        { id = "h_again", text = "The earth has patience, and so do I." },
         { id = "xh_again2", text = "The stones are listening, small one. Ask, if you must." },
       },
       choices = {
@@ -652,7 +652,7 @@ P:NPC {
       lines = { { id = "di_default", text = "The dwarves dig because they wish to know where they came from. It is a worthy wish, and a dangerous one. Some doors are shut for a reason." } },
       choices = {
         { text = "Every truth deserves to be uncovered.", next = "BACK", reply = "So the young always say. The old ones keep their doors shut.", fx = { align = { order = -1 } } },
-        { text = "Some secrets are better left buried.", next = "BACK", reply = "Then you are wiser than most who come here.", fx = { align = { order = 1 } } },
+        { text = "Some secrets are better left buried.", next = "BACK", reply = "Wiser than most who come here.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -675,7 +675,7 @@ P:NPC {
     xwhat = {
       lines = { { id = "xwa_default", text = "A watcher, set in place, and that is all you need to know. A name is a small thing to give, and I have given it, so do not ask for more." } },
       choices = {
-        { text = "Answers should be given freely, to all who ask.", next = "BACK", reply = "Then you would make a poor guardian, and an honest friend.", fx = { align = { order = -1 } } },
+        { text = "Answers should be given freely, to all who ask.", next = "BACK", reply = "A poor guardian you would make, and an honest friend.", fx = { align = { order = -1 } } },
         { text = "A guardian keeps its silence. I respect that.", next = "BACK", reply = "You see the shape of things, small one. That is rare.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -717,7 +717,7 @@ P:NPC {
         { id = "yaman_ystop_d", text = "Perhaps. A watcher may turn away, but he may not strike, or so I was made. Some guardians are made otherwise, and I have wondered if they are the wiser. You choose, small one, for you have the hands I lack." },
       },
       choices = {
-        { text = "A guardian should strike when the danger is plain.", next = "BACK", reply = "Then you would be a harder watcher than I am. Perhaps the world needs both.", fx = { align = { order = 1 } } },
+        { text = "A guardian should strike when the danger is plain.", next = "BACK", reply = "Harder than I am, then. Perhaps the world needs both kinds of watcher.", fx = { align = { order = 1 } } },
         { text = "Turning him away was enough. You kept your purpose.", next = "BACK", reply = "So I have told myself, for a long time. It is good to hear it from another.", fx = { align = { order = -1 } } },
       },
     },

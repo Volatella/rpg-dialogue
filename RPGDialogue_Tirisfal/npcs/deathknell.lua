@@ -180,8 +180,8 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "A fair few, because a mind that has heard the Lich King's voice isn't easily frightened by a demon's, and yours hasn't frightened me yet. Maximillion teaches it here and I bury the ones who fail his lessons, so study hard, and tell your servant I've no interest in its opinion of my graves." },
       },
       choices = {
-        { text = "I'll master it slowly, and keep to the rules.", next = "BACK", reply = "That's what they all say on their first day, but I'll believe you a little more than most. Study hard, and I'll keep my shovel dry.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules are for the ones who end up in your graves, Mordo.", next = "BACK", reply = "That's what the last three said, and I buried every one of them. I'll dig your hole a little deeper, just in case.", fx = { align = { order = -1 } } },
+        { text = "I'll master it slowly, and keep to the rules.", next = "BACK", reply = "Everyone says so on their first day, but I'll believe you a little more than most. Study hard, and I'll keep my shovel dry.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Rules are for the ones who end up in your graves, Mordo.", next = "BACK", reply = "The last three said the same, and I buried every one of them. I'll dig your hole a little deeper, just in case.", fx = { align = { order = -1 } } },
         { text = "What happened to all of us, Mordo?", next = "what" },
       },
     },
@@ -225,7 +225,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_deaths = {
-      lines = { { id = "dd_deaths_default", text = "Then you become what you see shambling through the fields, mindless and hungry, held up by nothing but the Scourge's leftover will. That is why I teach the newly risen to guard their minds, and why I would rather you died less often." } },
+      lines = { { id = "dd_deaths_default", text = "You become what you see shambling through the fields, mindless and hungry, held up by nothing but the Scourge's leftover will. That is why I teach the newly risen to guard their minds, and why I would rather you died less often." } },
       choices = {
         { text = "I'll die as often as it takes. The cause is worth it.", next = "BACK", reply = "Brave words, and the Dark Lady will gladly spend them. Only make sure there is still a mind in there to hear her thanks.", fx = { align = { order = -1 } } },
         { text = "Then I'll be more careful. My mind is all I have left.", next = "BACK", reply = "Wise, and rarer than it should be among the newly risen. Guard it as you'd guard a blade.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -344,7 +344,7 @@ P:NPC {
         { id = "svbpa_default", text = "Some of them walk the fields around Brill still, mindless. Some rose as I did, with their wits, and serve the Dark Lady. And some are buried in that churchyard, at rest. I envied those, once. I find I no longer do." },
       },
       choices = {
-        { text = "Why not?", next = "BACK", reply = "Because the dead at rest cannot take revenge. I can.", fx = { affinity = 1 } },
+        { text = "Why not?", next = "BACK", reply = "The dead at rest cannot take revenge. I can.", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -444,7 +444,7 @@ P:NPC {
       },
       choices = {
         { text = "For the Dark Lady.", next = "BACK", reply = "For the Dark Lady, and may every one of us remember who broke our chains.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "I serve myself now, not the Dark Lady.", next = "BACK", reply = "Then you're freer than most of us dare to be, and you'll find it a cold road. Just don't let the Lich King mistake it for an invitation.", fx = { align = { order = -1 } } },
+        { text = "I serve myself now, not the Dark Lady.", next = "BACK", reply = "Freer than most of us dare to be, and you'll find it a cold road. Just don't let the Lich King mistake it for an invitation.", fx = { align = { order = -1 } } },
         { text = "And what do we want?", next = "want" },
         { text = "Do the new risen ask you about the Light?", next = "op_the_light" },
       },
@@ -455,7 +455,7 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "Then you woke with what the Dark Lady needs most, warrior. Prayers can come later, or not at all; the Scarlets won't wait for you to find your faith." } },
+      lines = { { id = "xhwar_default", text = "Excellent. You woke with what the Dark Lady needs most, warrior. Prayers can come later, or not at all; the Scarlets won't wait for you to find your faith." } },
       choices = {
         { text = "Maybe I'll find the Light again, someday.", next = "BACK", reply = "Perhaps you will, and perhaps it'll burn you like it burns Aramis. Fight first, and look for gods afterward if you still want them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll fight for her, and leave the gods out of it.", next = "BACK", reply = "Wisely chosen, warrior, because the gods were never much help on the walls. The Dark Lady at least shows up for her soldiers.", fx = { align = { light = -1 } } },
@@ -463,7 +463,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because spirits have opinions, and I've had enough of things with opinions about me. The shadow asks nothing and judges nothing, and after the Light I find that restful; your elements may be kinder, but I'd rather not wait to find out." } },
+      lines = { { id = "xhsham_default", text = "Restful, that's what the shadow is: it asks nothing and judges nothing, and after the Light I find that a comfort. Spirits have opinions, and I've had enough of things with opinions about me; your elements may be kinder, but I'd rather not wait to find out." } },
       choices = {
         { text = "The spirits judge fairly. You might be surprised, Sarvis.", next = "BACK", reply = "Surprised is the one thing I'd rather not be again. Still, if they're fair, you'll tell me, and I'll think about it.", fx = { align = { light = 1 } } },
         { text = "Suits me. I'll take power that asks nothing back.", next = "BACK", reply = "Spoken like a true convert to the shadow. It asks nothing now, mind, but it keeps very good accounts.", fx = { affinity = 1, align = { light = -1 } } },
@@ -649,14 +649,14 @@ P:NPC {
     },
     w3_watch = {
       lines = {
-        { id = "w3_watch_1", text = "Because it shows them what they were spared, and what they'll become if they lose their nerve. Every Deathguard in Tirisfal learned it here, by that crypt, and every one of them stands a little straighter for it." },
+        { id = "w3_watch_1", text = "Every Deathguard in Tirisfal learned it here, by that crypt, and every one of them stands a little straighter for it. They see what they were spared, and what they'll become if their nerve fails." },
       },
       choices = {
         { text = "Understood, Executor. Something else.", next = "BACK" },
       },
     },
     dd_war = {
-      lines = { { id = "dd_war_default", text = "Then you've seen what they are when there are more than a handful of them, all hymns and fire. Tell me, did any of them say anything to you before the end?" } },
+      lines = { { id = "dd_war_default", text = "So you've seen what they are when there are more than a handful of them, all hymns and fire. Tell me, did any of them say anything to you before the end?" } },
       choices = {
         { text = "They called me an abomination. I made them regret it.", next = "BACK", reply = "Good. Let them learn that the abomination answers back, and that it remembers every word.", fx = { align = { light = -1 } } },
         { text = "They begged the Light for help. Part of me pitied them.", next = "BACK", reply = "Pity is a living habit, and a dangerous one in Tirisfal. Keep it if you must, but keep it well away from the field.", fx = { align = { light = 1 } } },
@@ -745,7 +745,7 @@ P:NPC {
       },
     },
     hate = {
-      lines = { { id = "ha_default", text = "Because we remind them what the plague did, and it's easier to burn us than to look at us. I don't need them to understand; I need them gone." } },
+      lines = { { id = "ha_default", text = "I don't need them to understand; I need them gone. We remind them what the plague did, and it's easier to burn us than to look at us." } },
       choices = { { text = "Then they'll be gone.", next = "BACK", fx = { affinity = 2, trait = { stern = 1 }, learn = { "scarlet_crusade" } } } },
     },
     xhsham = {
@@ -843,7 +843,7 @@ P:NPC {
   nodes = {
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Because the pain is how I know it's still there, and I'd sooner burn than feel nothing at all. Sarvis thinks I'm a fool, and perhaps I am, but a forge hurts the iron too, and nobody calls the blade foolish afterward." } },
+      lines = { { id = "xhpriest_default", text = "A forge hurts the iron too, and nobody calls the blade foolish afterward. The pain is how I know the Light is still there, and I'd sooner burn than feel nothing at all; Sarvis thinks I'm a fool, and perhaps I am." } },
       choices = {
         { text = "Then burn, Aramis. The Light is worth the pain.", next = "BACK", reply = "It is, and you understand it better than most of the priests in this chapel. Burn with me, then, and let the forge make something of us both.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light abandoned us. Let it go and stop burning.", next = "BACK", reply = "Perhaps it did, but I didn't abandon it, and that's all I've got left to give. I'll keep burning, thank you.", fx = { align = { light = -1 } } },
@@ -866,7 +866,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Patience, I'd say, and loyalty, which your {pet} plainly has in plenty. A beast that stays beside a dead master teaches the rest of us something about faith, whether you meant it to or not." },
       },
       choices = {
-        { text = "Then I'll keep that faith, and keep my beast close.", next = "BACK", reply = "Then you'll be the most faithful creature in this graveyard, and your beast the second. Go well, {class}.", fx = { align = { light = 1 } } },
+        { text = "Then I'll keep that faith, and keep my beast close.", next = "BACK", reply = "The most faithful creature in this graveyard, you'll be, and your beast the second. Go well, {class}.", fx = { align = { light = 1 } } },
         { text = "Faith is for priests, Aramis. I hunt to eat.", next = "BACK", reply = "That's honest, and I'll not argue with an empty stomach. But I'll pray for good hunting anyway, whether you like it or not.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -916,8 +916,8 @@ P:NPC {
         { text = "The Light left me when I died, and I'm done with it.", next = "END", reply = "Then go your way, and I'll not hold it against you. I only hope you find something else that answers as faithfully.", fx = { align = { light = -1 } } },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The church is quiet, and I've learned to like quiet." },
-        { id = "h_again2", text = "Go on. Questions are the only prayer some of us can manage now." },
+        { id = "h_again", text = "The church is quiet, and I've learned to like quiet." },
+        { id = "h_again2", text = "Questions are the only prayer some of us can manage now." },
       },
     },
     pain = {
@@ -926,7 +926,7 @@ P:NPC {
         { id = "pn_default", text = "No, it doesn't ease, but you learn its shape. In the first month I couldn't lay on hands without falling to my knees; now I fall to one knee, and I count that as progress. The day it stops hurting, I'll worry that I've stopped feeling the Light at all." },
       },
       choices = {
-        { text = "Then I'll bear it, and keep faith.", next = "BACK", reply = "Then you'll be a stronger paladin than I am, and I'll be glad to see it. Kneel when you must, and stand when you can.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Then I'll bear it, and keep faith.", next = "BACK", reply = "You'll be a stronger paladin than I am, and I'll be glad to see it. Kneel when you must, and stand when you can.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "If it hurts this much, maybe it's telling us to stop.", next = "BACK", reply = "Maybe it is, and maybe it's telling us we're still alive enough to feel it. I've chosen to hear it the second way.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "What helps, when it's worst?", next = "pain_helps" },
       },
@@ -936,10 +936,10 @@ P:NPC {
       choices = { { text = "Then I'll give it away.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } } },
     },
     knight = {
-      lines = { { id = "kn_default", text = "Then you carry more than the rest of us. You took vows to protect Lordaeron, and Lordaeron is gone, and so are most of the brothers who heard you swear them. I'd say your vows outlived the kingdom, if you choose to keep them." } },
+      lines = { { id = "kn_default", text = "You carry more than the rest of us. You took vows to protect Lordaeron, and Lordaeron is gone, and so are most of the brothers who heard you swear them. I'd say your vows outlived the kingdom, if you choose to keep them." } },
       choices = {
-        { text = "Then I'll keep them too.", next = "BACK", reply = "Then you're my {g:brother|sister} in more than the Light, and I'm glad of it. We'll guard what's left of Lordaeron together.", fx = { affinity = 3, align = { honor = 1 } } },
-        { text = "The vows died with the kingdom, Aramis.", next = "BACK", reply = "Then you're freer than I am, and I don't envy you. Some promises are worth keeping after there's nobody left to hold you to them.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Then I'll keep them too.", next = "BACK", reply = "My {g:brother|sister}, in more than the Light, and I'm glad of it. We'll guard what's left of Lordaeron together.", fx = { affinity = 3, align = { honor = 1 } } },
+        { text = "The vows died with the kingdom, Aramis.", next = "BACK", reply = "Freer than I am, perhaps, and I don't envy you. Some promises are worth keeping after there's nobody left to hold you to them.", fx = { affinity = -1, align = { honor = -1 } } },
       },
     },
     crusade = {
@@ -981,7 +981,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "I don't know your Earth Mother, but I've heard your elders mean to find a cure for the Forsaken and ask nothing for it. If she bids you mend what's broken without asking what shape it's in, then I think she and the Light would understand each other." } },
       choices = {
         { text = "Then we serve the same mercy under different names.", next = "BACK", reply = "I like that thought very much, and I'll carry it with me to the next poor soul I tend. Walk well, druid.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Mercy is a luxury. I mend what serves the Horde.", next = "BACK", reply = "Then you're more of a soldier than a healer, and I suppose the Horde needs both. Just don't forget the mending, when the fighting's done.", fx = { align = { light = -1 } } },
+        { text = "Mercy is a luxury. I mend what serves the Horde.", next = "BACK", reply = "More soldier than healer, I see, and I suppose the Horde needs both. Just don't forget the mending, when the fighting's done.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

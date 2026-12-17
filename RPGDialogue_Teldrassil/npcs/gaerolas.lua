@@ -51,8 +51,8 @@ P:NPC {
           text = "A druid. Then you understand what it means to me that my brothers and sisters lie dreaming beneath the earth with only me to guard them." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Speak plainly; I have no strength for riddles." },
-        { id = "h_again2", text = "Go on. Talking keeps my mind off the wound." },
+        { id = "h_again", text = "Plainly, please; I have no strength for riddles. What would you know?" },
+        { id = "h_again2", text = "Talking keeps my mind off the wound." },
       },
       choices = {
         { text = "Who are the druids you guard?", next = "sleeping" },
@@ -93,7 +93,7 @@ P:NPC {
           text = "There was one, Oben Rageclaw, whose body the furbolg shaman stole while his spirit dreamed. You set him free, I am told, and I owe you for that more than I can say." },
       },
       choices = {
-        { text = "I'll go into the barrow and find out.", next = "BACK", reply = "Then you are braver than any of my brothers who went before you. Go carefully, and bring word back to me if you can.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll go into the barrow and find out.", next = "BACK", reply = "Braver than any of my brothers who went before you. Go carefully, and bring word back to me if you can.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If he serves the furbolgs now, he's an enemy.", next = "BACK", reply = "If he does, then he is lost to us, and I will grieve him. But be sure before you strike, for he was one of ours once.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -187,7 +187,7 @@ P:NPC {
     },
     w_duty2 = {
       lines = {
-        { id = "w_duty2_default", text = "Because a barrow den is very quiet, and quiet is where a warden starts to doubt. The song keeps me awake and keeps me honest. And once, years ago, one of the sleepers smiled at the third verse, and I have sung it every night since." },
+        { id = "w_duty2_default", text = "Once, years ago, one of the sleepers smiled at the third verse, and I have sung it every night since. A barrow den is very quiet, and quiet is where a warden starts to doubt. The song keeps me awake and keeps me honest." },
         { id = "w_duty2_w1", when = { class = "DRUID" }, text = "You may sleep there one day, as I said. If you do, I hope your warden sings, and sings badly, as I do." },
       },
       choices = {

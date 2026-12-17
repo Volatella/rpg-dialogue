@@ -75,12 +75,12 @@ P:NPC {
     curly = {
       lines = { { id = "c_default", text = "He's my partner, strong as an ox with the sense of a smaller one. I've found two gray hairs this month, and both have his name on them." } },
       choices = {
-        { text = "Why keep working with him?", next = "curly_why" },
+        { text = "What keeps you working with him?", next = "curly_why" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     curly_why = {
-      lines = { { id = "cw_default", text = "Because he'd do the same for me, and because nobody else will hold the other end of the saw." } },
+      lines = { { id = "cw_default", text = "Somebody has to hold the other end of the saw, and nobody else will. He'd do the same for me." } },
       choices = { { text = "That's a good reason.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     raids = {
@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdr_default", text = "Not mine, no, they're Turner's, or the Brotherhood's, or Stormwind's if anyone there remembers us. But the keep needs walls and the walls need timber, and every tree I fell is a soldier I don't have to bury." } },
       choices = {
-        { text = "Walls first. The forest will grow back.", next = "BACK", reply = "That's what Turner says, and he's the one paying. The forest's patient, I suppose.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Walls first. The forest will grow back.", next = "BACK", reply = "Turner says so, and he's the one paying. The forest's patient, I suppose.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Take what you need, and not one tree more.", next = "BACK", reply = "I'd like that, and so would the deer. Tell Turner, though, not me.", fx = { align = { order = -1 } } },
       },
     },
@@ -164,7 +164,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmg_default", text = "Because I spend it all on Curly. Every tree he fells lands a foot from his head, and every time I think, well, there goes another bit of luck." },
+        { id = "xmg_default", text = "Curly gets all of it. Every tree he fells lands a foot from his head, and every time I think, well, there goes another bit of luck." },
       },
       choices = {
         { text = "Luck runs out. Teach him to fell properly.", next = "BACK", reply = "I've tried, and he nods, and then a tree lands a foot from his head again. You try.", fx = { affinity = 1, align = { order = 1 } } },
@@ -243,7 +243,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. Go on, then, tell me I'm cutting down your cousins; Hurley already warned me you lot would." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, standing still. Everybody here works, so if your spirits can carry a log, put them to it." },
       },
-      again = { { id = "h_again", text = "What else? Daylight's money, so be quick." } },
+      again = { { id = "h_again", text = "Daylight's money, so be quick." } },
       choices = {
         { text = "Is it safe, logging this far out?", next = "safe" },
         { text = "Working for the Brotherhood can't pay much.", next = "brotherhood" },
@@ -291,7 +291,7 @@ P:NPC {
       },
     },
     bh_ask_pay = {
-      lines = { { id = "bqp_default", text = "That's what my head says, and my purse says otherwise, every month. Fine; Brant gets his silver, and I get to complain about it, which is half the pleasure." } },
+      lines = { { id = "bqp_default", text = "My head says so, and my purse says otherwise, every month. Fine; Brant gets his silver, and I get to complain about it, which is half the pleasure." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     bh_ask_peace = {
@@ -307,7 +307,7 @@ P:NPC {
       choices = { { text = "That's fair.", next = "BACK", fx = { affinity = 1 } } },
     },
     farmhand = {
-      lines = { { id = "f_default", text = "Then you know how long a day is out here. Grab a saw if you get bored; I pay in stew." } },
+      lines = { { id = "f_default", text = "Long day out here, isn't it? Grab a saw if you get bored; I pay in stew." } },
       choices = { { text = "Maybe I will.", next = "BACK", fx = { affinity = 2 } } },
     },
     xwarrior = {
@@ -356,7 +356,7 @@ P:NPC {
         { id = "xap_default", text = "Looked after? They're fed, they're paid, mostly, and they're alive, which out here is the best I can do. If you want to do better, there's a bucket and bandages by the saw pit." },
       },
       choices = {
-        { text = "Then I'll do better. Show me the bucket.", next = "BACK", reply = "Then you're welcome to try, and you'll find the bucket by the stumps. The lads will be grateful.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll do better. Show me the bucket.", next = "BACK", reply = "Try, by all means. The bucket's by the stumps, and the lads will be grateful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fed and paid is enough. Grown men mend.", next = "BACK", reply = "That's my view too, mostly. They're tougher than they look.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -364,7 +364,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmg_default", text = "Because the whole camp is dry timber and sawdust, and one careless spark puts me out of business by suppertime. The cultists tried it once, and the lads put it out with their lunch." },
+        { id = "xmg_default", text = "Dry timber and sawdust, the whole camp, and one careless spark puts me out of business by suppertime. The cultists tried it once, and the lads put it out with their lunch." },
       },
       choices = {
         { text = "Fair. I'll keep my spells cold here.", next = "BACK", reply = "Thank you. Cold spells I can live with, and so can the sawdust.", fx = { affinity = 1, align = { order = 1 } } },
@@ -484,7 +484,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because the house is still standing, and nobody else is going to keep it that way." } },
+      lines = { { id = "s_default", text = "Somebody's got to keep the house standing, and nobody else is going to." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
     farholde = {
@@ -549,7 +549,7 @@ P:NPC {
     xapriest = {
       big = true,
       lines = {
-        { id = "xap_default", text = "Because of the reapers, mostly, and the road's not safe besides. It's been a long time without a rest-day sermon, and I miss it more than I'd have guessed." },
+        { id = "xap_default", text = "Between the reapers and the road, nobody risks the walk now. It's been a long time without a rest-day sermon, and I miss it more than I'd have guessed." },
       },
       choices = {
         { text = "Then I'll say a few words for you, right here.", next = "BACK", reply = "Would you? It's been so long since anyone did. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
@@ -585,7 +585,7 @@ P:NPC {
         { id = "xdr_default", text = "Good and dark, the best around Farholde. It's only the reapers that keep us off it, and the weeds have taken whatever rows the reapers haven't." },
       },
       choices = {
-        { text = "Then it can be saved. I'll help clear it.", next = "BACK", reply = "Then you're the first who's said so in a year. Thank you, truly.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then it can be saved. I'll help clear it.", next = "BACK", reply = "First who's said so in a year. Thank you, truly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let the weeds have it. It's past saving.", next = "BACK", reply = "Maybe it is, but I'll not give it up yet. My father planted these rows.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -647,8 +647,8 @@ P:NPC {
         { id = "h_human", when = { race = "Human", faction = "Alliance" }, text = "A Stormwind face out here, and not in Brotherhood colours either. I was a Stormwind lad myself once, before I learned there's better money on the water than under a king." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, because the tide won't wait and neither will I." },
-        { id = "h_again2", text = "Go on, then, ask away, though I'll charge for the good answers." },
+        { id = "h_again", text = "Make it quick, because the tide won't wait and neither will I." },
+        { id = "h_again2", text = "I'll charge for the good answers, mind." },
       },
       choices = {
         { text = "What sort of goods do you carry?", next = "cargo" },
@@ -782,7 +782,7 @@ P:NPC {
     },
     job_why = {
       lines = {
-        { id = "jw_default", text = "Because everyone on this coast knows my face, and nobody knows yours yet. That's worth more to me than you'd think, friend, and it won't last long, so let's make use of it." },
+        { id = "jw_default", text = "Your face is the one nobody on this coast knows yet, friend, and mine they all do. That's worth more to me than you'd think, and it won't last long, so let's make use of it." },
       },
       choices = {
         { text = "All right, I'll take your special.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Smuggler's Special") } },
@@ -794,7 +794,7 @@ P:NPC {
         { id = "ro_default", text = "Ha! Course you do, and I'll wager you've opened a few you shouldn't have. Keep your fingers off mine, friend, and we'll get along fine, because I've a soft spot for folk in the trade." },
       },
       choices = {
-        { text = "Thieves keep faith with thieves. Your crates are safe.", next = "BACK", reply = "That's what I like to hear, though I'll count them after you've gone all the same.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Thieves keep faith with thieves. Your crates are safe.", next = "BACK", reply = "I like to hear it, though I'll count them after you've gone all the same.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Safe until someone pays me more than you.", next = "BACK", reply = "Now that's honest, and I can't fault you for it. I'd only ask that you tell me the price first, so I can match it.", fx = { align = { honor = -1 }, trait = { witty = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

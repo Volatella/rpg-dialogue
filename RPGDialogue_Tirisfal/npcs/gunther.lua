@@ -79,7 +79,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? I've had years of silence, so I can certainly spare a moment more." },
-        { id = "h_again2", text = "Go on. The zombies won't interrupt; I've taught them that much." },
+        { id = "h_again2", text = "The zombies won't interrupt; I've taught them that much." },
       },
       choices = {
         { text = "Why do you live out here alone?", next = "alone" },
@@ -200,7 +200,7 @@ P:NPC {
     },
 
     kirin = {
-      lines = { { id = "ki_default", text = "Then you know the smell of the Violet Citadel's library and the sound of a tutor sighing at your handwriting. I'd given up thinking I'd ever speak to anyone who remembered either." } },
+      lines = { { id = "ki_default", text = "You know the smell of the Violet Citadel's library, and the sound of a tutor sighing at your handwriting. I'd given up thinking I'd ever speak to anyone who remembered either." } },
       choices = {
         { text = "I remember the sighing best of all.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
         { text = "Dalaran's gone, Gunther, and you should let it go.", next = "BACK", fx = { affinity = -1 } },

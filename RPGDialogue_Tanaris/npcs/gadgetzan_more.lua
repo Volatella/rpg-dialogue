@@ -51,8 +51,8 @@ P:NPC {
           text = "Whoa, whoa, a customer who's already half ghost! No offense, pal, I mean that as a professional compliment." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? My assimilator's warming up." },
-        { id = "h_again2", text = "Ask away, the questions don't cost ya, but the gadgets sure do." },
+        { id = "h_again", text = "My assimilator's warming up, pal, so what'll it be?" },
+        { id = "h_again2", text = "Questions don't cost ya, but the gadgets sure do." },
       },
       choices = {
         { text = "What's a ghost revealer for?", next = "revealer" },
@@ -214,8 +214,8 @@ P:NPC {
           text = "A gnome in my shop! Relax, pal, I sell to both sides of the Raceway, though between you and me, your side's drivers at least wear helmets." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk, but don't lean on the counter, it's full of seaforium." },
-        { id = "h_again2", text = "Ask away, friend. Questions don't explode, mostly." },
+        { id = "h_again", text = "Talk, but don't lean on the counter; it's full of seaforium." },
+        { id = "h_again2", text = "Fire away, friend; questions don't explode, mostly." },
         { id = "h_again_b1", text = "Something else? Sure, pal, only stay on your side of the counter." },
       },
       choices = {
@@ -440,8 +440,8 @@ P:NPC {
           text = "Yer a bit soft fer what I'm sellin', and I mean that in the nicest way I know, which ain't very nice. Come back when ya can swing a thorium bar without wincin'." },
       },
       again = {
-        { id = "h_again", text = "What else? I ain't got all day, and neither does the forge." },
-        { id = "h_again2", text = "Speak up, I'm a busy dwarf." },
+        { id = "h_again", text = "I ain't got all day, and neither does the forge." },
+        { id = "h_again2", text = "I'm a busy dwarf, so get to it." },
       },
       choices = {
         { text = "What's this hot deal?", next = "deal" },
@@ -576,8 +576,8 @@ P:NPC {
           text = "A gnome, eh? Look, I know where your heart's leanin', but think about it: a gnome who builds goblin bombs, now that's a story they'd tell for years in Ironforge." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Every minute's a minute you're not blowing something up." },
-        { id = "h_again2", text = "Go on, the pitch is free, the schemata ain't." },
+        { id = "h_again", text = "Every minute's a minute you're not blowing something up, pal." },
+        { id = "h_again2", text = "The pitch is free, the schemata ain't." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { profession = "Engineering" } },
@@ -731,7 +731,7 @@ P:NPC {
           text = "Oh! A Horde visitor, in Gadgetzan, of course, everyone's welcome here. The transporter doesn't care what you are, though it might care how much you've eaten." },
       },
       again = {
-        { id = "h_again", text = "What else? I can explain the transporter again, there are diagrams!" },
+        { id = "h_again", text = "Want me to explain the transporter again? There are diagrams!" },
         { id = "h_again2", text = "Yes, yes? Ask anything, I love questions." },
       },
       choices = {
@@ -802,14 +802,14 @@ P:NPC {
       },
     },
     works_beacon = {
-      lines = { { id = "wb_default", text = "Because without one the beam doesn't know where to stop, and you could come out anywhere, in the sea or the sky or the middle of a dune. The beacon here in Gadgetzan is the anchor, and only a gnomish engineer has the training to build one." } },
+      lines = { { id = "wb_default", text = "Without one the beam doesn't know where to stop, and you could come out anywhere: in the sea, in the sky, in the middle of a dune! The beacon here in Gadgetzan is the anchor, and only a gnomish engineer has the training to build one." } },
       choices = {
         { text = "Why only gnomish engineers?", next = "works_gnomish" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     works_gnomish = {
-      lines = { { id = "wg_default", text = "Because a goblin would sell it, take it apart to see which bit explodes, and then sell the pieces! Gnomish engineering is about making things that work beautifully, and the transporter needs that sort of patience, and a lot of very small screwdrivers." } },
+      lines = { { id = "wg_default", text = "Ever seen what a goblin does with a fine machine? Sells it, takes it apart to see which bit explodes, and then sells the pieces! Gnomish engineering is about making things that work beautifully, and the transporter needs that sort of patience, and a lot of very small screwdrivers." } },
       choices = {
         { text = "Can we turn to something else, Jhordy?", next = "BACK" },
         { text = "Goodbye, Jhordy.", next = "END" },
@@ -919,8 +919,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else, pal? Talk's free, right up until it ain't." },
-        { id = "hello_again2", text = "Go on, buddy, I'm listening, and I'm also counting stock." },
-        { id = "hello_again3", text = "Ask, ask, but lean on the counter and you've bought it." },
+        { id = "hello_again2", text = "Counting stock and listening, buddy. I'm a professional." },
+        { id = "hello_again3", text = "Lean on the counter and you've bought it; questions, though, come free." },
       },
       choices = {
         { text = "Show me your armor.", next = "BUSINESS" },
@@ -1090,14 +1090,14 @@ P:NPC {
         { id = "x8_count_2", when = { class = "ROGUE" }, text = "I count everybody twice, and you, pal, I'll count three times, no offence. Once in, once out, once more to check the vault. Now tell me, purely for the ledger, what would ya say you're worth?" },
       },
       choices = {
-        { text = "More than any gold in that vault.", next = "BACK", reply = "That's what they all say, pal. I'll put ya down as \"priceless, unverified.\"", fx = { trait = { brave = 1 } } },
+        { text = "More than any gold in that vault.", next = "BACK", reply = "They all say so, pal. I'll put ya down as \"priceless, unverified.\"", fx = { trait = { brave = 1 } } },
         { text = "Not much, honestly.", next = "BACK", reply = "Then I'll put ya down as \"growth potential,\" which is the nicest thing a banker can say.", fx = { trait = { kind = 1 } } },
         { text = "Why do you need to know?", next = "x8_count2" },
       },
     },
     x8_count2 = {
       lines = {
-        { id = "x8_count2_1", text = "Because a banker who knows what his customers think they're worth knows what loans to offer 'em. You'd be surprised, pal, how many folks walk in here thinkin' they're worth a fortune and walk out owin' one." },
+        { id = "x8_count2_1", text = "You'd be surprised how many folks walk in here thinkin' they're worth a fortune and walk out owin' one. Business, pal: a banker who knows what his customers think they're worth knows what loans to offer 'em." },
       },
       choices = {
         { text = "I'll keep my own count, thanks.", next = "BACK" },
@@ -1111,7 +1111,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Anything further, valued customer? The window's open." },
-        { id = "hello_again2", text = "Go on, pal. Questions are a free service, for the present." },
+        { id = "hello_again2", text = "Questions are a free service, pal, for the present." },
         { id = "hello_again3", text = "Yes? I'm listening, and I'm counting, and I never lose my place." },
       },
       choices = {
@@ -1164,7 +1164,7 @@ P:NPC {
     },
     safe_stops = {
       lines = {
-        { id = "safe_stops_default", text = "Then you fill out a claim form, pal, in triplicate, and the Cartel's adjusters look into it. In forty years nobody's had to, which is lucky, because I've never been able to find the form." },
+        { id = "safe_stops_default", text = "You fill out a claim form, pal, in triplicate, and the Cartel's adjusters look into it. In forty years nobody's had to, which is lucky, because I've never been able to find the form." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1299,8 +1299,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "I'd like to talk about something else, pal? I got nowhere to be." },
-        { id = "hello_again2", text = "Go on, friend. The line's quiet anyhow." },
-        { id = "hello_again3", text = "Ask away, pal, only keep it low, because the yellowtail spook easier than I do." },
+        { id = "hello_again2", text = "The line's quiet anyhow, friend. Ask." },
+        { id = "hello_again3", text = "Keep it low, pal, because the yellowtail spook easier than I do." },
       },
       choices = {
         { text = "What's fresh today?", next = "BUSINESS" },
@@ -1502,9 +1502,9 @@ P:NPC {
         { id = "hello_4", when = { questDone = TODO_QUEST("Yuka Screwspigot") }, text = "So ya found Yuka, and she's found where Ribbly's hiding. Whatever she asks of ya next, pal, remember that it was his own choice to stiff the family." },
       },
       again = {
-        { id = "hello_again1", text = "What else, pal? I've got creditors to dodge." },
-        { id = "hello_again2", text = "Ask quick. Every knock on that door costs me a year off my life." },
-        { id = "hello_again3", text = "Go on, pal, I'm listening, and if that's a knock at the door, you never saw me." },
+        { id = "hello_again1", text = "I've got creditors to dodge, pal." },
+        { id = "hello_again2", text = "Quick, now. Every knock on that door costs me a year off my life." },
+        { id = "hello_again3", text = "Keep talking, pal, and if that's a knock at the door, you never saw me." },
       },
       choices = {
         { text = "What did Ribbly do, exactly?", next = "ribbly" },
@@ -1579,13 +1579,13 @@ P:NPC {
       },
       choices = {
         { text = "He's still your brother. Find a way to spare him.", next = "BACK", reply = "Don't think I ain't been up nights over it. If ya come up with a way that also pays the fella with the wrench, I'm all ears.", fx = { align = { light = 1 } } },
-        { text = "He made his choice. Debts have to be answered.", next = "BACK", reply = "That's what Yuka says, word for word. I guess that's why she went east and I stayed here.", fx = { align = { light = -1 } } },
+        { text = "He made his choice. Debts have to be answered.", next = "BACK", reply = "Yuka says it word for word. I guess that's why she went east and I stayed here.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     port = {
       lines = {
-        { id = "port_default", text = "Because every ship from Booty Bay ties up at this dock, and if Ribbly ever runs for the sea, he runs through me. Also the Security Chief don't allow debt collectors on the pier, which I appreciate more every day." },
+        { id = "port_default", text = "The Security Chief don't allow debt collectors on the pier, for one, which I appreciate more every day. And every ship from Booty Bay ties up at this dock, so if Ribbly ever runs for the sea, he runs through me." },
       },
       choices = {
         { text = "So you're hiding as much as waiting.", next = "port_hiding" },

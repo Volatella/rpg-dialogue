@@ -62,7 +62,7 @@ P:NPC {
     },
     dd_mcbride_2 = {
       lines = {
-        { id = "dd_mcbride_2a", text = "Because the army's gone to the borders, and the Stonemasons' money went with it, and what's left is me and a handful of guards stretched across half of Elwynn. People like you are the difference, and I won't pretend otherwise." },
+        { id = "dd_mcbride_2a", text = "Count the soldiers in Goldshire sometime; it won't take you long. The army's gone to the borders, the Stonemasons' money went with it, and what's left is me and a handful of guards stretched across half of Elwynn, so people like you are the difference." },
       },
       choices = { { text = "Understood, Marshal. Something else.", next = "BACK" } },
     },
@@ -97,7 +97,7 @@ P:NPC {
     },
     xpt_dughan = {
       big = true,
-      lines = { { id = "xpt_dughan_default", text = "Because Stormwind's soldiers are guarding Stormwind, and the rest are in Redridge or on the road to Lakeshire, or watching the Stockade. So I've a handful of guards and whatever good-hearted adventurers wander through, and you'd be surprised how far that goes." } },
+      lines = { { id = "xpt_dughan_default", text = "Name me a barracks with men to spare, and I'll march there myself. Stormwind's soldiers are guarding Stormwind, and the rest are in Redridge, on the road to Lakeshire or watching the Stockade. So I've a handful of guards and whatever good-hearted adventurers wander through, and you'd be surprised how far that goes." } },
       choices = {
         { text = "The Crown should do its duty and garrison Elwynn properly.", next = "BACK", reply = "It should, and I've written as much to Stormwind more times than I can count. The answer's always the same, so I make do with you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Folk like us do the job better than any garrison.", next = "BACK", reply = "Some days I'd agree with you, and some days I'd rather have a dozen men who follow orders. Today you're what I've got.", fx = { align = { order = -1 } } },
@@ -140,8 +140,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because someone in Stormwind with more braid than me decided you're useful, and with the king missing and half my guards marched off, I've no men spare to argue. I'll leave it alone so long as nothing comes up those stairs that didn't go down them." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because someone in Stormwind with more braid than me decided you're useful, and with the king missing and half my guards marched off, I've no men spare to argue. I see you've brought one of your creatures up those stairs already, so keep it at your heel in my town hall and we'll get along." },
+        { id = "xlock_default", text = "Someone in Stormwind with more braid on his shoulders than me decided you're useful, that's how. With the king missing and half my guards marched off, I've no men spare to argue, so I'll leave it alone so long as nothing comes up those stairs that didn't go down them." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Orders, from someone in Stormwind with more braid than me who decided you're useful. With the king missing and half my guards marched off, I've no men spare to argue. I see you've brought one of your creatures up those stairs already, so keep it at your heel in my town hall and we'll get along." },
       },
       choices = {
         { text = "Nothing will come up those stairs while I'm down there.", next = "BACK", reply = "That's all I ask, and I'll hold you to it. My guards have enough to worry about.", fx = { align = { light = 1 } } },
@@ -159,7 +159,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I'd like and fewer than I feared, and all of them were too young for it. The army's away and the gnolls know it, so I send farm boys to do soldiers' work, and then I write to their mothers." } },
+      lines = { { id = "xapriest_default", text = "Too many, and fewer than I feared, and all of them too young for it. The army's away and the gnolls know it, so I send farm boys to do soldiers' work, and then I write to their mothers." } },
       choices = {
         { text = "Let me help you write those letters, Marshal.", next = "BACK", reply = "That's kind of you, and I'll take you up on it. The words don't come easy any more.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Soldiers die, Marshal. That's what the uniform is for.", next = "BACK", reply = "Spoken like someone who's never had to write the letter. I'll thank you to keep that to yourself.", fx = { align = { light = -1 } } },
@@ -170,7 +170,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Westbrook, if you ask me, where Deputy Rainer's holding the border with what's left after the kingdom sent its soldiers abroad. Or Hogger's camp, if you're feeling bold, though bold is how most of the names on my notices got there." } },
       choices = {
-        { text = "I'll go where you send me, Marshal. That's the oath.", next = "BACK", reply = "That's what I hoped to hear. Westbrook first, and mind Hogger's lot on the way.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll go where you send me, Marshal. That's the oath.", next = "BACK", reply = "Spoken like a soldier. Westbrook first, and mind Hogger's lot on the way.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go where the Light leads me, not where you point.", next = "BACK", reply = "Then I hope the Light leads you to Westbrook, because that's where you're needed. Go well.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Marshal.", next = "BACK" },
       },
@@ -430,7 +430,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Light's sake, the last shamans I saw were burning farms for the Horde, but I need hands, and yours look steady." },
       },
       again = {
-        { id = "h_again", text = "What else? The desk isn't getting any emptier." },
+        { id = "h_again", text = "Out with it; the desk isn't getting any emptier." },
         { id = "h_again2", text = "Next, and quickly, now." },
         { id = "h_again3", when = { townStanding = { town = "goldshire", min = 30 } }, text = "Go on; for you, I've a minute more." },
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "Manners, and in this office! Most folk bang on the desk and shout, so you've earned a minute more than they get." },
@@ -812,8 +812,8 @@ P:NPC {
         { id = "dxs_warm", when = { disposition = { min = 70 } }, text = "For you I'll put the pen down, which I don't do for the Regent's couriers. Ask what you like." },
       },
       again = {
-        { id = "dxs_again", text = "What else? I've a report to sign, but it'll keep a minute." },
-        { id = "dxs_again2", text = "Go on, and be quick about it, because McBride's runner is due." },
+        { id = "dxs_again", text = "I've a report to sign, but it'll keep a minute. What is it?" },
+        { id = "dxs_again2", text = "Be quick about it, because McBride's runner is due." },
         { id = "dxs_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "You keep saying 'Marshal' as though you mean it. I'll admit I like the sound of it more than a man of my years should." },
       },
       choices = {
@@ -955,7 +955,7 @@ P:NPC {
         { id = "dxmi_default", text = "That's the very question that's been sitting on my desk a fortnight. Some of the farm families south of town want to arm their hands and ride the roads themselves, the way Stoutmantle does in Westfall, and I've to say yes or no by the month's end, so what would you tell me?" },
       },
       choices = {
-        { text = "Keep the law in the Guard's hands, Marshal.", next = "BACK", reply = "That's what my gut says too, though my gut's never had to hold a county with six men. I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep the law in the Guard's hands, Marshal.", next = "BACK", reply = "My gut says the same, though my gut's never had to hold a county with six men. I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them arm. Folk have a right to defend their own.", next = "BACK", reply = "That's the other half of my gut talking, and the louder half some nights. I'll weigh it before the month's out.", fx = { align = { order = -1 } } },
         { text = "What will you tell them?", next = "dg_militia2" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -994,7 +994,7 @@ P:NPC {
 
     dg_watch = {
       lines = {
-        { id = "dxw_default", text = "Then you know how it works: the Trade District gets the lanterns and the halberds, and the rest of the kingdom gets a letter. Tell me, did your sergeants ever mention Elwynn without sighing?" },
+        { id = "dxw_default", text = "You'll know how it works, then: the Trade District gets the lanterns and the halberds, and the rest of the kingdom gets a letter. Tell me, did your sergeants ever mention Elwynn without sighing?" },
       },
       choices = {
         { text = "Only to complain about the mud on the road.", next = "dg_watch2", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -1039,7 +1039,7 @@ P:NPC {
     },
     dg_novice = {
       lines = {
-        { id = "dxn_default", text = "Then you'll know the brothers better than I do, and you'll know McBride sends every recruit down to me with a note on how they behaved in chapel. Northshire's quieter than Goldshire and I expect you miss it, though I'd be grateful for a prayer for my guards before you go back." },
+        { id = "dxn_default", text = "Northshire, eh? You'll know the brothers better than I do, and you'll know McBride sends every recruit down to me with a note on how they behaved in chapel. It's quieter than Goldshire and I expect you miss it, though I'd be grateful for a prayer for my guards before you go back." },
       },
       choices = {
         { text = "I'll pray for them, Marshal.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },

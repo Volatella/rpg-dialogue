@@ -245,8 +245,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Cragg. I've stood guard on this town through two wars an' the quiet between, an' I'll tell ye for nothin' that the quiet was harder on the knees." } },
       again = {
-        { id = "h_again", text = "What else? Speak tae my good side." },
-        { id = "h_again2", text = "Go on, I'm no' goin' anywhere quickly, an' the knee says it'll rain if I try." },
+        { id = "h_again", text = "Talk tae my good side, an' ask what ye like." },
+        { id = "h_again2", text = "I'm no' goin' anywhere quickly, an' the knee says it'll rain if I try." },
       },
       choices = {
         { text = "The old ways of the watch have kept Thelsamar standing.", next = "BACK", reply = "They have, through two wars. The young ones laugh at the drills, but the drills are why they're alive tae laugh.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -412,7 +412,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Dalk. I mind the town an' I mind the sky over it, an' I'll confess the sky gets the better part o' my attention." } },
       again = {
-        { id = "h_again", text = "What else? Hold on, that's only a buzzard. Go on." },
+        { id = "h_again", text = "Hold on, that's only a buzzard. Right, ye were sayin'?" },
         { id = "h_again2", text = "Aye, I'm listenin', wi' one ear anyway; the other's for wingbeats." },
       },
       choices = {
@@ -572,7 +572,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Fazgard. That ridge tae the west is where they'll come from when they come, an' I've said so tae the Captain, the Magistrate an' anybody else who'll stand still.", fx = { learn = { "troggs" } } } },
       again = {
-        { id = "h_again", text = "What else? Be quick, I dinnae like takin' my eyes off it." },
+        { id = "h_again", text = "Be quick, I dinnae like takin' my eyes off it." },
         { id = "h_again2", text = "Aye? Speak, but I'm keepin' my eyes on that ridge while ye do." },
       },
       choices = {
@@ -741,7 +741,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Mountaineer Harn. I take the night watch when they'll let me, because a town tells ye more about itself in the dark than it ever does at noon." } },
       again = {
         { id = "h_again", text = "Was there more? I'm in nae hurry." },
-        { id = "h_again2", text = "Go on, I'm listenin'. Ye'll find I hear more than most folk, an' say less." },
+        { id = "h_again2", text = "I'm listenin'. Ye'll find I hear more than most folk, an' say less." },
       },
       choices = {
         { text = "A town stays safe when everyone keeps to the watch rota.", next = "BACK", reply = "It does. A quiet town is a well-ordered one, an' I've a great fondness for quiet.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -908,7 +908,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Mountaineer Janha. The others watch the hills for troggs, an' I watch the counters, because a town can be robbed from the inside as well as the out." } },
       again = {
         { id = "h_again", text = "Somethin' else? Keep yer hands where I can see them an' ask away." },
-        { id = "h_again2", text = "Go on, an' I'll be watchin' that hand ye've got in yer pocket." },
+        { id = "h_again2", text = "I'll be watchin' that hand ye've got in yer pocket while ye talk." },
       },
       choices = {
         { text = "A town's laws protect the shopkeeper and the customer both.", next = "BACK", reply = "Exactly that, an' it's why I stand in here instead o' up on the hill wi' the others.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -1058,7 +1058,7 @@ P:NPC {
     },
     x6_cook2 = {
       lines = {
-        { id = "x6_cook2_l0", text = "That's what my mam said, an' then she gave up an' sent me tae the Guard. Some dwarves are born tae make food an' some are born tae praise it, an' I'm the second sort an' proud of it." },
+        { id = "x6_cook2_l0", text = "My mam said the same, an' then she gave up an' sent me tae the Guard. Some dwarves are born tae make food an' some are born tae praise it, an' I'm the second sort an' proud of it." },
       },
       choices = {
         { text = "Someone has to do the praising. Ask you something else?", next = "BACK" },
@@ -1092,7 +1092,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Kamdar, at yer service. I guard this side o' the square, an' it's pure chance that it's the side Vidra Hearthstove's chimney blows across." } },
       again = {
-        { id = "h_again", text = "What else? Talkin' keeps my mind off my belly." },
+        { id = "h_again", text = "Talkin' keeps my mind off my belly, so keep talkin'." },
         { id = "h_again2", text = "Aye, go on, friend, an' if ye've a crust on ye, now would be the time." },
       },
       choices = {
@@ -1230,7 +1230,7 @@ P:NPC {
         { id = "x6_hired_l0", text = "Aye, ye've heard right. Kadrell pays bounties out o' the town purse tae any hand wi' a blade, an' they go up the ridge an' kill troggs, an' then they leave. I'll grant they're useful." },
       },
       choices = {
-        { text = "Hired blades are no substitute for a sworn garrison.", next = "BACK", reply = "That's what I've written tae Ironforge, in triplicate. Nae answer yet.", fx = { align = { order = 1 } } },
+        { text = "Hired blades are no substitute for a sworn garrison.", next = "BACK", reply = "I've written tae Ironforge sayin' just that, in triplicate. Nae answer yet.", fx = { align = { order = 1 } } },
         { text = "Free blades get more done than any drilled garrison.", next = "BACK", reply = "They get it done the once. A garrison's there the next night as well.", fx = { align = { order = -1 } } },
         { text = "Do any of them stay on afterwards?", next = "x6_hired2" },
       },
@@ -1263,8 +1263,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Modax. I drill what's left o' this garrison every mornin' at first light, an' I stand my own watch after, so ye'll forgive me if I've nae patience for slouchin'." } },
       again = {
-        { id = "h_again", text = "What else? Stand up straight when ye ask it." },
-        { id = "h_again2", text = "Go on, an' be brief, an' square that buckle while ye speak." },
+        { id = "h_again", text = "Stand up straight when ye ask it." },
+        { id = "h_again2", text = "Be brief, an' square that buckle while ye speak." },
       },
       choices = {
         { text = "Drilling every morning is what keeps a garrison alive.", next = "BACK", reply = "At last, somebody who understands it! Ye'd make a fine Mountaineer, if ye stood up straight.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -1311,7 +1311,7 @@ P:NPC {
     ymod_front = {
       narr = "Modax straightens even further, which you would not have thought possible.",
       lines = {
-        { id = "yymod_front_d", text = "Because I was ordered tae stay an' drill whatever was left, an' an order's an order. I'll no' pretend it didnae sting, watchin' my company march out wi'out me, but somebody has tae turn bairns intae soldiers." },
+        { id = "yymod_front_d", text = "Orders, an' an order's an order. I'll no' pretend it didnae sting, watchin' my company march out wi'out me, but somebody has tae stay an' turn bairns intae soldiers." },
       },
       choices = {
         { text = "Are they soldiers yet?", next = "ymod_yet" },
@@ -1432,7 +1432,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Mountaineer Ozmok. I've the lochside watch, which suits me, for there's little comes out o' the water that a patient dwarf cannae see comin' a long way off." } },
       again = {
         { id = "h_again", text = "Aye? Take yer time, the loch's no' goin' anywhere." },
-        { id = "h_again2", text = "Go on, then. Slowly, mind; there's nae rush by the water." },
+        { id = "h_again2", text = "Slowly, mind; there's nae rush by the water." },
       },
       choices = {
         { text = "A patient watch at your post beats any amount of running about.", next = "BACK", reply = "Aye, it does. The loch shows ye everythin' in the end, if ye only stay put an' look.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -1477,7 +1477,7 @@ P:NPC {
       },
     },
     xstrike = {
-      lines = { { id = "xst_default", text = "That's what Captain Rugelfuss would like, aye, an' I'd go if he asked. But a hasty dwarf makes more trouble than he stops, an' the dam's engineer keeps sayin' it's sound." } },
+      lines = { { id = "xst_default", text = "Captain Rugelfuss would like that, aye, an' I'd go if he asked. But a hasty dwarf makes more trouble than he stops, an' the dam's engineer keeps sayin' it's sound." } },
       choices = {
         { text = "Strike now, before they strike first.", next = "BACK", reply = "Bold words. I'll pass them on, though slowly, as is my way.", fx = { align = { honor = -1 } } },
         { text = "Wait and watch. Patience wins the long fight.", next = "BACK", reply = "A dwarf after my own heart. The loch teaches the same.", fx = { align = { honor = 1 } } },
@@ -1590,8 +1590,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Roghan. I've three bairns o' my own in that house wi' the green door, so I guard this street as if my family lived on it, because they do." } },
       again = {
-        { id = "h_again", text = "What else? Quick, mind, I promised wee Tibbin I'd look at his kite." },
-        { id = "h_again2", text = "Go on, friend, I'm listenin', though I'll keep one eye on the street; the bairns are out." },
+        { id = "h_again", text = "Quick, mind, I promised wee Tibbin I'd look at his kite." },
+        { id = "h_again2", text = "I'm listenin', friend, though I'll keep one eye on the street; the bairns are out." },
       },
       choices = {
         { text = "Keeping the town's rules is how we keep the children safe.", next = "BACK", reply = "That's it exactly. Every rule I enforce, I'm thinkin' o' the green door while I do it.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -1616,7 +1616,7 @@ P:NPC {
     },
     cellar = {
       lines = { { id = "c_default", text = "One did, last winter, an' my eldest found it sittin' on the tattie sacks eatin' a candle. She chased it out wi' a ladle before I'd my boots on, which made me proud an' aged me ten years." } },
-      choices = { { text = "She sounds like a Mountaineer already.", next = "BACK", fx = { affinity = 1 }, reply = "That's what frightens me, friend. Go on, what else?" } },
+      choices = { { text = "She sounds like a Mountaineer already.", next = "BACK", fx = { affinity = 1 }, reply = "Aye, an' that's what frightens me, friend. Go on, what else?" } },
     },
     why = {
       lines = { { id = "w_default", text = "I was a mason, an' a contented one, till the troggs came up an' the Reserve went north the same year. Somebody had tae stand here, an' I found I couldnae lay stone while other dwarves' sons did it for me." } },
@@ -1758,12 +1758,12 @@ P:NPC {
       lines = { { id = "h_default", text = "Mountaineer Swarth. I'm no' much for talk, so ask what ye need an' I'll answer what I can." } },
       again = {
         { id = "h_again", text = "Is there more? Say it plain, then." },
-        { id = "h_again2", text = "Go on, then, if ye must." },
+        { id = "h_again2", text = "Make it quick, if ye must." },
       },
       choices = {
         { text = "Strangers should state their business before entering a town.", next = "BACK", reply = "Aye, they should, an' it's a rare thing tae hear one o' them say so.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "A free traveller owes no guard an explanation.", next = "BACK", reply = "Then the free traveller can find another town tae sleep in.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why do you trust powder over people?", next = "yswa_trust" },
+        { text = "You seem to trust powder more than people.", next = "yswa_trust" },
         { text = "I'm a dwarf. Do I pass your inspection?", next = "yswa_dwarf", when = { race = "Dwarf" } },
         { text = "Where is the powder store?", next = "yswa_powder" },
         { text = "You don't care for visitors, do you?", next = "visitors" },
@@ -1796,7 +1796,7 @@ P:NPC {
     },
     yswa_trust = {
       lines = {
-        { id = "yyswa_trust_d", text = "Because powder does what it's told an' people dinnae. I trusted a cousin once, a Bronzebeard born an' raised, an' he sold the plans o' the Thandol Span tae a Dark Iron agent for a purse o' gold. I've no' trusted easy since." },
+        { id = "yyswa_trust_d", text = "I trusted a cousin once, a Bronzebeard born an' raised, an' he sold the plans o' the Thandol Span tae a Dark Iron agent for a purse o' gold. Powder does what it's told. People dinnae, an' I've no' trusted easy since." },
       },
       choices = {
         { text = "What happened to your cousin?", next = "yswa_cousin" },
@@ -1884,7 +1884,7 @@ P:NPC {
     },
     x6_read2 = {
       lines = {
-        { id = "x6_read2_l0", text = "That's what I'd like tae think, an' it's what the notes daren't say. Jern says one matched rune is a coincidence an' ten is a theory, an' they've found seven, so I'm countin'." },
+        { id = "x6_read2_l0", text = "I'd like tae think so, an' it's what the notes daren't say. Jern says one matched rune is a coincidence an' ten is a theory, an' they've found seven, so I'm countin'." },
       },
       choices = {
         { text = "Three more and it's a theory. Good luck.", next = "BACK" },
@@ -1931,7 +1931,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Uthan. I guard the League's door, an' I'd be on the other side of it if my father hadnae been a Mountaineer an' his father before him.", fx = { learn = { "explorers_league" } } } },
       again = {
-        { id = "h_again", text = "What else? I've plenty o' questions myself, if ye run short." },
+        { id = "h_again", text = "I've plenty o' questions myself, if ye run short." },
         { id = "h_again2", text = "Aye, go on! An' if ye've seen anythin' carved, tell me first, before Torren hears." },
       },
       choices = {
@@ -2113,7 +2113,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Wuar. I keep the road through town clear, which means shoutin' at riders, an' I keep an eye on the stable, which means I get tae see some decent company." } },
       again = {
-        { id = "h_again", text = "What else? Out wi' it." },
+        { id = "h_again", text = "Out wi' it." },
         { id = "h_again2", text = "Aye, go on, but keep yer beast on a short rein while ye talk." },
       },
       choices = {
@@ -2241,13 +2241,13 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Stenn. My patrol runs from the town's edge tae a white stone on the north road, which is six hundred an' twelve paces, an' then it runs back again." } },
       again = {
-        { id = "h_again", text = "What else? We've a few paces left before I turn." },
+        { id = "h_again", text = "We've a few paces left before I turn, so talk." },
         { id = "h_again2", text = "Aye, go on, an' walk while ye talk." },
       },
       choices = {
         { text = "A patrol walked the same way every day is one you can trust.", next = "BACK", reply = "Aye, it's dull, but it's dull the way a good wall is dull, an' I can live wi' that.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Change your route now and then. Troggs learn your habits.", next = "BACK", reply = "Ach, they might, but the Captain doesnae like surprises any more than the troggs do.", fx = { align = { order = -1 } } }, -- dp_stance
-        { text = "Why such a short patrol?", next = "short" },
+        { text = "Your patrol barely leaves town.", next = "short" },
         { text = "Does anything ever happen on it?", next = "happen" },
         { text = "What do you think about on your walk?", next = "xthink" },
         { text = "Who's Mountaineer Flint?", next = "xflint" },
@@ -2296,7 +2296,7 @@ P:NPC {
       },
     },
     short = {
-      lines = { { id = "s_default", text = "Because Mountaineer Flint has the road beyond the stone, all the way tae Algaz, an' the Captain wants a rifle within a shout o' the town at every hour. I'm the shout, ye might say." } },
+      lines = { { id = "s_default", text = "The Captain wants a rifle within a shout o' the town at every hour, an' Mountaineer Flint has the road beyond the stone, all the way tae Algaz. I'm the shout, ye might say." } },
       choices = {
         { text = "Do you ever go past the stone?", next = "past" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -2420,7 +2420,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mountaineer Flint. I've the north road from the white stone tae Algaz Station, an' everythin' that crosses it is my affair, whether it's on two legs, four or eight." } },
       again = {
-        { id = "h_again", text = "What else? Talk as we go." },
+        { id = "h_again", text = "Talk as we go." },
         { id = "h_again2", text = "Aye, quickly, an' keep pace or I'll leave ye talkin' tae the air." },
       },
       choices = {

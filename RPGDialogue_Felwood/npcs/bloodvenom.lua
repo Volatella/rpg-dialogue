@@ -456,7 +456,7 @@ P:NPC {
       choices = {
         { text = "What do the elements tell you about this forest, Trull?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What's out in Winterspring?", next = "winterspring" },
-        { text = "Why does Orgrimmar care about owlbeasts?", next = "why" },
+        { text = "What does Orgrimmar want with owlbeasts?", next = "why" },
         { text = "What is this post, anyway?", next = "post" },
         { text = "The alchemist seems to be up to something.", next = "winna", when = { heardLine = "winna.h_default" } },
         { text = "That glowing necklace looks like no owlbeast trinket.", next = "nara", when = { questDone = TODO_QUEST("Guarding Secrets") } },
@@ -491,7 +491,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because the night elves have had this continent to themselves for ten thousand years, and we've had it for a few. Whatever they've hidden, the Horde should know about it before it surprises us." },
+        { id = "wy_default", text = "The night elves have had this continent to themselves for ten thousand years, and we've had it for a few. Whatever they've hidden in these woods, I'd rather the Horde found it first than met it on the road." },
       },
       choices = {
         { text = "And if it's something sacred?", next = "why_sacred" },
@@ -537,7 +537,7 @@ P:NPC {
     },
     druid = {
       lines = {
-        { id = "d_default", text = "Then you'd know better than me what makes a wildkin angry, and I'd like to hear it. Write it down, slowly, and I'll see it gets to Orgrimmar." },
+        { id = "d_default", text = "You'd know better than me what makes a wildkin angry, and I'd like to hear it. Write it down, slowly, and I'll see it gets to Orgrimmar." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 2 } } },
     },

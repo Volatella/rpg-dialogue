@@ -38,7 +38,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask quickly, before I remember another thing I've run out of." },
-        { id = "h_again2", text = "Go on, I'm only counting thread." },
+        { id = "h_again2", text = "I'm only counting thread." },
       },
       choices = {
         { text = "I'll be patient with your shortages. You're doing your best.", next = "BACK", reply = "Oh, thank you! That's the kindest thing anyone's said all week.", fx = { align = { honor = 1 } } },
@@ -65,9 +65,9 @@ P:NPC {
     },
 
     w9_home2 = {
-      lines = { { id = "w9_home2_d", text = "Because nobody else applied, mostly, and because the one time I left for a week, the Hold ran out of flux and Vargus was so cross that the anvil cracked. I'm not saying it was my fault, but I'm not saying it wasn't, either." } },
+      lines = { { id = "w9_home2_d", text = "Ask Vargus about the week I left. The Hold ran out of flux and he was so cross that the anvil cracked. I'm not saying it was my fault, but I'm not saying it wasn't, either. Also, nobody else applied." } },
       choices = {
-        { text = "The Hold needs you.", next = "BACK", reply = "That's what everyone says, and nobody brings salt." },
+        { text = "The Hold needs you.", next = "BACK", reply = "Everyone says so, and nobody brings salt." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -79,14 +79,14 @@ P:NPC {
       },
     },
     goblin_road = {
-      lines = { { id = "gr_default", text = "That's what I tell myself on the good days, and then I feel terrible for being cross with him. On the bad days I'm sure he's selling my thread to the cult at double the price." } },
+      lines = { { id = "gr_default", text = "I tell myself so on the good days, and then I feel terrible for being cross with him. On the bad days I'm sure he's selling my thread to the cult at double the price." } },
       choices = {
         { text = "Give him the benefit of the doubt.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "I'd assume the worst of a goblin.", next = "BACK", fx = { trait = { skeptical = 1 } } },
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the Circle asked, and because soldiers and druids need needles too, though nobody thinks of it until a cloak tears. Someone has to keep the small things coming." } },
+      lines = { { id = "w_default", text = "Nobody thinks of needles until a cloak tears. The Circle asked, and soldiers and druids need them too, so someone has to keep the small things coming." } },
       choices = { { text = "Small things matter.", next = "BACK", fx = { affinity = 1 } } },
     },
     low = {

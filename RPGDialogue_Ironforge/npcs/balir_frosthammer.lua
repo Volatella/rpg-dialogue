@@ -51,8 +51,8 @@ P:NPC {
           text = "A warrior, an' just the sort I need. Pick up an axe, lift it high, an' bring it down on a trogg." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, for they could come back any night." },
-        { id = "h_again2", text = "Ask away. I'll keep one eye on the hill while ye do." },
+        { id = "h_again", text = "Say yer piece quick, for they could come back any night." },
+        { id = "h_again2", text = "I'll keep one eye on the hill while ye talk, if ye dinnae mind." },
       },
       choices = {
         { text = "Something seems to have gone wrong at the western camp.", next = "camp" },
@@ -120,7 +120,7 @@ P:NPC {
       },
       choices = {
         { text = "Pulled everyone back behind Anvilmar's walls. Lives first.", next = "BACK", reply = "Aye, an' I tell myself the same every night, but Anvilmar's walls didnae save the lads already out at the camp, an' that's what keeps me up.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Held the camp. Running teaches the troggs that it works.", next = "BACK", reply = "That's what my gut said, an' I didnae listen, so maybe ye're right, an' maybe that's why the troggs keep comin' back hungrier every time.", fx = { align = { honor = -1 } } },
+        { text = "Held the camp. Running teaches the troggs that it works.", next = "BACK", reply = "My gut said the same, an' I didnae listen, so maybe ye're right, an' maybe that's why the troggs keep comin' back hungrier every time.", fx = { align = { honor = -1 } } },
         { text = "I'd rather not say.", next = "BACK" },
       },
     },

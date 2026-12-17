@@ -41,8 +41,8 @@ P:NPC {
         { id = "h_erad_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Deviate Eradication"), days = 3 } }, text = "The caverns are quieter, and I thank you. It won't last, because the nightmare breeds them faster than we can thin them, but quiet is a gift down here." },
       },
       again = {
-        { id = "h_again", text = "Ask, then. Talking keeps me from listening to the caverns." },
-        { id = "h_again2", text = "Ask, but keep your voice down." },
+        { id = "h_again", text = "Talking keeps me from listening to the caverns, so please, keep on." },
+        { id = "h_again2", text = "Keep your voice down, whatever you have to say." },
       },
       choices = {
         { text = "What happened to Naralex?", next = "naralex" },
@@ -145,7 +145,7 @@ P:NPC {
     oases2 = {
       lines = { { id = "oa2_default", text = "Not while he sleeps. Wake Naralex, and the water might run clean again in a season or two, and the beasts might go back to being only beasts. Leave him dreaming, and the green will keep creeping until the whole of the Barrens is the caverns' garden." } },
       choices = {
-        { text = "I'm a druid. I'll do what I can to wake him.", next = "BACK", reply = "Then you'll carry the Circle's hope down there with you. Come back alive; we've lost enough druids to that dream.", when = { class = "DRUID" } },
+        { text = "I'm a druid. I'll do what I can to wake him.", next = "BACK", reply = "The Circle's hope goes down there with you. Come back alive; we've lost enough druids to that dream.", when = { class = "DRUID" } },
         { text = "I'd like to talk about something else, Ebru.", next = "BACK" },
       },
     },
@@ -199,8 +199,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've hides to scrape." },
-        { id = "h_again2", text = "What else, {class}?" },
-        { id = "h_again3", text = "Go on. The hide will not get any worse for waiting, and neither will I." },
+        { id = "h_again2", text = "Is there more, {class}?" },
+        { id = "h_again3", text = "The hide will not get any worse for waiting, and neither will I." },
       },
       choices = {
         { text = "What do the hides tell you?", next = "hides" },
@@ -287,7 +287,7 @@ P:NPC {
       },
     },
     cave2 = {
-      lines = { { id = "ca2_default", text = "Because nobody else knows what the caverns were like before, and so nobody else can tell how far they've turned. I'm the measure, for what I'm worth. When someone finally goes down to wake him, they'll want to know which changes are his nightmare and which were always there." } },
+      lines = { { id = "ca2_default", text = "Who else remembers the caverns as they were? Nobody, so nobody else can tell how far they've turned. I'm the measure, for what I'm worth. When someone finally goes down to wake him, they'll want to know which changes are his nightmare and which were always there." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "wailing_caverns" } } } },
     },
     druid = {
@@ -358,7 +358,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Is there more, little one?" },
         { id = "h_again2", text = "The wind is patient, and so am I. Ask." },
-        { id = "h_again3", text = "Speak, little one. I have been listening to the ground all day, and a voice is welcome." },
+        { id = "h_again3", text = "I have been listening to the ground all day, little one, and a voice is welcome." },
       },
       choices = {
         { text = "What signs come from the caverns?", next = "signs" },
@@ -413,7 +413,7 @@ P:NPC {
       },
     },
     depths = {
-      lines = { { id = "d_default", text = "Then you have seen him, or seen where he sleeps. Did the land feel any different when you came out, lighter perhaps? I would like to believe it did." } },
+      lines = { { id = "d_default", text = "*her eyes brighten* You have seen him, or seen where he sleeps. Did the land feel any different when you came out, lighter perhaps? I would like to believe it did." } },
       choices = {
         { text = "It felt lighter, like something down there had changed.", next = "BACK", fx = { affinity = 2 } },
         { text = "It felt the same. I'm sorry.", next = "BACK", fx = { affinity = 1 } },
@@ -456,7 +456,7 @@ P:NPC {
       choices = { { text = "That is fairly said. Something else.", next = "BACK" } },
     },
     kaldorei = {
-      lines = { { id = "ka_default", text = "Then you are harder on your kin than I am, little one. I have heard it is the way of your people to judge your own most sternly, having lived long enough to see every mistake repeated. Perhaps that is wisdom. I am younger, and I still hope." } },
+      lines = { { id = "ka_default", text = "You are harder on your kin than I am, little one. I have heard it is the way of your people to judge your own most sternly, having lived long enough to see every mistake repeated. Perhaps that is wisdom. I am younger, and I still hope." } },
       choices = { { text = "Hope, then, for both of us. Something else.", next = "BACK" } },
     },
     shaman = {
@@ -517,14 +517,14 @@ P:NPC {
         { id = "h_cleared", when = { cleared = "Wailing Caverns" }, text = "You came back. I feel him stirring more each time someone reaches his chamber, as if the nightmare loosens a little with every blow struck against it." },
       },
       again = {
-        { id = "h_again", text = "What else? We should not wait long; even the kaldorei cannot outlast a nightmare." },
-        { id = "h_again2", text = "Ask quickly, because the nightmare is stirring." },
-        { id = "h_again3", text = "Speak, friend. Your voice is the first in a long time that was not an echo or a hiss." },
+        { id = "h_again", text = "We should not wait long, for even the kaldorei cannot outlast a nightmare." },
+        { id = "h_again2", text = "Be brief, because the nightmare is stirring." },
+        { id = "h_again3", text = "Your voice is the first in a long time that was not an echo or a hiss, friend." },
       },
       choices = {
         { text = "How will you wake him?", next = "wake" },
         { text = "What happened to the other disciples?", next = "others" },
-        { text = "Why did you stay?", next = "stay" },
+        { text = "And yet you stayed.", next = "stay" },
         { text = "The Fang leaders are dead.", next = "leaders", when = { cleared = "Wailing Caverns" } },
         { text = "Let's begin.", next = "BUSINESS" },
         { text = "You've been alone down here a long while.", next = "alone" },
@@ -568,7 +568,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because he would have stayed for me. He brought us here to heal a land that wasn't even ours, and if I left him to rot in his own dream, I'd be no disciple at all." } },
+      lines = { { id = "s_default", text = "Leave him to rot in his own dream? Then I'd be no disciple at all. He brought us here to heal a land that wasn't even ours, and he would have stayed for me." } },
       choices = {
         { text = "Then let's get him out.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -590,7 +590,7 @@ P:NPC {
     },
     wrong3 = {
       big = true,
-      lines = { { id = "wr3_default", text = "Then you fight it, and I do not stop singing, whatever you see happen to me. If the song breaks he sinks deeper than before, and no one will reach him again. I am asking you to guard a stranger who may not be able to thank you. I know what that asks." } },
+      lines = { { id = "wr3_default", text = "Fight it, and I will not stop singing, whatever you see happen to me. If the song breaks he sinks deeper than before, and no one will reach him again. I am asking you to guard a stranger who may not be able to thank you. I know what that asks." } },
       choices = {
         { text = "Sing. Nothing will reach you while I stand.", next = "BACK", reply = "Then I can begin without fear, for the first time since the others turned. Elune's light on you, friend.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "If it goes badly, I'll save myself first.", next = "BACK", reply = "That is honest, and I will not reproach you for it. Stay as long as you can, and I will sing as fast as the rite allows.", fx = { align = { honor = -1 } } },
@@ -629,7 +629,7 @@ P:NPC {
       choices = { { text = "Cairne would hear him. Something else.", next = "BACK" } },
     },
     forsaken = {
-      lines = { { id = "fo_default", text = "Then you understand better than the living do, and I am sorry for how you came by it. He is not dead, but he has been taken from himself, and I am told your people know that road. Help me bring him back along it." } },
+      lines = { { id = "fo_default", text = "You understand better than the living do, and I am sorry for how you came by it. He is not dead, but he has been taken from himself, and I am told your people know that road. Help me bring him back along it." } },
       choices = { { text = "No one should be kept from themselves. Something else.", next = "BACK" } },
     },
   },

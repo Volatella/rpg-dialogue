@@ -65,7 +65,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "With Deadwood feathers, and with patience, for the Timbermaw count deeds over many seasons, not over one fight. A warrior who kills one Deadwood is a stranger with a sharp axe, but one who keeps coming back is a friend." } },
       choices = {
-        { text = "Then I'll keep coming back until the Timbermaw call me friend.", next = "BACK", reply = "Then you will be called friend in time, and Grazle will be the first to say it. Grazle has waited longer for less.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll keep coming back until the Timbermaw call me friend.", next = "BACK", reply = "You will be called friend in time, and Grazle will be the first to say it. Grazle has waited longer for less.", fx = { align = { honor = 1 } } },
         { text = "I'll kill enough Deadwood to buy your trust quickly.", next = "BACK", reply = "Quick trust is thin trust, outsider. The Timbermaw do not sell it by the feather.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Grazle.", next = "BACK" },
       },
@@ -99,7 +99,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll prove it. The Deadwood deserve justice.", next = "BACK", reply = "Then Grazle will watch you prove it. The Deadwood camps are south, and they are not hard to find.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I owe the Timbermaw nothing. Let me through.", next = "BACK", reply = "Then you will walk around, outsider, for Grazle does not open the door to those who owe nothing.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "I owe the Timbermaw nothing. Let me through.", next = "BACK", reply = "Walk around, outsider, for Grazle does not open the door to those who owe nothing.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'll think about it.", next = "BACK" },
       },
     },
@@ -123,7 +123,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because most outsiders come to take, wood or furs or a short path through our tunnels, and they say whatever opens the door. Grazle would rather hear a hard truth spoken plainly than a soft lie, so speak plainly, paladin." } },
+      lines = { { id = "xapala_default", text = "Speak plainly, paladin; Grazle would rather hear a hard truth than a soft lie. Most outsiders come to take: wood, or furs, or a short path through our tunnels. They say whatever opens the door." } },
       choices = {
         { text = "I'll always speak plainly to the Timbermaw.", next = "BACK", reply = "Then Grazle will listen, and the elders will too. Grazle is tired of sweet talk from strangers.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A soft word opens more doors than a hard truth.", next = "BACK", reply = "Soft words opened them before, and the Deadwood came through. Grazle prefers the hard truth.", fx = { align = { honor = -1 } } },
@@ -172,7 +172,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "Grazle will hear another question, if it is a short one." },
-        { id = "h_again2", text = "Speak. Grazle listens." },
+        { id = "h_again2", text = "Grazle listens." },
       },
       choices = {
         { text = "The Timbermaw call me friend now, Grazle.", next = "dd_friend", when = { reputation = { faction = "Timbermaw Hold", min = "friendly" } } },
@@ -219,7 +219,7 @@ P:NPC {
     },
     outsiders = {
       lines = {
-        { id = "outsiders_default", text = "Because the elves call furbolgs beasts and the orcs call us targets, and few come to Felwood to make friends. Grazle judges by deeds, so show Grazle yours." },
+        { id = "outsiders_default", text = "What do the elves call furbolgs, outsider? Beasts. And the orcs call us targets. Few come to Felwood to make friends. Grazle judges by deeds, so show Grazle yours." },
       },
       choices = {
         { text = "What do outsiders get wrong about furbolgs?", next = "op_ask" },
@@ -389,8 +389,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, but Nafien smells the dead on you. Nafien has heard your kind fight the dead, so he wonders how one of the dead came to fight them." },
       },
       again = {
-        { id = "h_again1", text = "What else? Nafien watches the gate while he listens." },
-        { id = "h_again2", text = "Speak, then. Nafien is listening." },
+        { id = "h_again1", text = "Nafien watches the gate while he listens." },
+        { id = "h_again2", text = "Nafien is listening." },
       },
       choices = {
         { text = "What did the Deadwood do to their totems?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -491,9 +491,9 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the Almighty's enemies are many and his arms are, admittedly, short. The Shadow Council at Jaedenar think Niby is a joke, and when Niby has his way, a large warrior will explain to them why they are wrong." } },
+      lines = { { id = "xwarcl_default", text = "Behold these arms, mortal! Mighty, and admittedly short, and the Almighty's enemies are many. The Shadow Council at Jaedenar think Niby is a joke. When Niby has his way, a large warrior will explain to them why they are wrong." } },
       choices = {
-        { text = "I don't fight for warlocks, little or almighty.", next = "BACK", reply = "Then you are a fool, and a large one, and Niby will remember it when he rules everything. Off you go.", fx = { align = { honor = 1 } } },
+        { text = "I don't fight for warlocks, little or almighty.", next = "BACK", reply = "A fool, and a large one, and Niby will remember it when he rules everything. Off you go.", fx = { align = { honor = 1 } } },
         { text = "I'll fight for anyone who pays, even a very small warlock.", next = "BACK", reply = "Splendid! Niby will pay you in glory, and possibly a shiny thing Impsy found. Mostly glory.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Niby.", next = "BACK" },
       },
@@ -582,7 +582,7 @@ P:NPC {
         { text = "Do the elements still have any power here, Niby?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You're planning something, Niby.", next = "power" },
         { text = "There's an imp with you.", next = "impsy" },
-        { text = "Why camp in Felwood?", next = "felwood" },
+        { text = "Of all places, you camp in Felwood?", next = "felwood" },
         { text = "I could use a fellow warlock's knowledge, if the price is right.", next = "warlock", when = { class = "WARLOCK" } },
         { text = "If you're so mighty, why are you camped in a ruin?", next = "xmage", when = { class = "MAGE" } },
         { text = "What would the Almighty want stolen?", next = "xrogue", when = { class = "ROGUE" } },
@@ -604,7 +604,7 @@ P:NPC {
     },
     power2 = {
       lines = {
-        { id = "power2_default", text = "Because power is power, mortal, whatever shape it comes in, and the warlocks of your cities know it even if the priests pretend not to. Some mortals say the Legion's leavings should be destroyed, and some say they should be used." },
+        { id = "power2_default", text = "Ask any warlock in your cities, mortal! Power is power, whatever shape it comes in, and they know it, even if the priests pretend not to. Some mortals say the Legion's leavings should be destroyed. Wiser mortals say they should be used." },
       },
       choices = {
         { text = "Fel power should be destroyed, not used.", next = "BACK", reply = "Destroyed? How wasteful, and how very priestly of you. Niby will keep his share, thank you.", fx = { align = { light = 1 }, trait = { righteous = 1 } } },
@@ -621,7 +621,7 @@ P:NPC {
     },
     felwood = {
       lines = {
-        { id = "felwood_default", text = "Because Stormwind exiled the Almighty and cannot reach him here, mortal, and because the druids are too busy weeping over trees to bother me. Also the view of the burning bits is lovely at night." },
+        { id = "felwood_default", text = "The view, mortal! The burning bits are lovely at night. Also, Stormwind exiled the Almighty, and Stormwind cannot reach him here, and the druids are too busy weeping over trees to bother me." },
       },
       choices = {
         { text = "I suppose that's a reason.", next = "BACK" },

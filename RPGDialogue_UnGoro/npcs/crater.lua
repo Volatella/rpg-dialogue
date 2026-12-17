@@ -74,10 +74,10 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than another rifle would, some days. A scout who can slip past a devilsaur without stirring it can warn a camp before the raptors reach it, and my last two scouts were brave and loud, and I buried them both." } },
+      lines = { { id = "xrogue_default", text = "Some days, more than another rifle would. A scout who can slip past a devilsaur without stirring it can warn a camp before the raptors reach it, and my last two scouts were brave and loud, and I buried them both." } },
       choices = {
         { text = "A good scout slips past the beast. Fighting it is a fool's job.", next = "BACK", reply = "That's the scout I need, and the expedition will thank you. Slip past and bring back what you see.", fx = { align = { honor = -1 } } },
-        { text = "I'd rather face a beast than creep around it.", next = "BACK", reply = "Then you'll have a short career in this crater, so you will. Brave's grand, but a live scout's better.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd rather face a beast than creep around it.", next = "BACK", reply = "A short career in this crater, so it'll be. Brave's grand, but a live scout's better.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
@@ -86,13 +86,13 @@ P:NPC {
       lines = { { id = "xmage_default", text = "I've watched a mage freeze a whole raptor pack in the mud, so I know it works. But mana runs dry and I've never yet run out of shot, so I'd want both, and I'd want the mage standing behind my rifle." } },
       choices = {
         { text = "Then hire mages. The expedition needs proper guards.", next = "BACK", reply = "I'd hire every mage in Stormwind if Williden's coffers allowed it. As it is, I'll take whoever walks through the gate.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Every scholar ought to learn to defend themselves.", next = "BACK", reply = "That's what I keep telling them, and some of them even listen. One clouted a raptor with an atlas last week, and it worked, mostly.", fx = { align = { order = -1 } } },
+        { text = "Every scholar ought to learn to defend themselves.", next = "BACK", reply = "A few of them even listen. One clouted a raptor with an atlas last week, and it worked, mostly.", fx = { align = { order = -1 } } },
         { text = "Let's leave spells be.", next = "BACK" },
       },
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I like to count, and I count every one of them. We lost both base camps, and some of the folk who were there we never found, so I don't know whether to pray for them or keep looking." } },
+      lines = { { id = "xapriest_default", text = "Too many, and I count every one of them. We lost both base camps, and some of the folk who were there we never found, so I don't know whether to pray for them or keep looking." } },
       choices = {
         { text = "Keep looking, and pray as you search. Hope costs nothing.", next = "BACK", reply = "I'll keep looking, and I'll try the praying, for whatever good it does. Thank you for the hope, it's in short supply up here.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Mourn them and move on. The crater doesn't give back its dead.", next = "BACK", reply = "It doesn't, and I know it, but I can't stop counting all the same. Moving on is harder than it sounds.", fx = { align = { light = -1 } } },
@@ -130,7 +130,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "You walk like someone who's tracked big game, and in Un'Goro that's the only kind there is. Talk to me before you go down past the ridge." },
       },
-      again = { { id = "h_again", text = "What else? I've got a patrol soon." }, { id = "h_again2", text = "Ask away, quickly." } },
+      again = { { id = "h_again", text = "I've got a patrol soon, so ask." }, { id = "h_again2", text = "Make it quick, and stand still while I look at you." } },
       choices = {
         { text = "Is the Fire Plume as wild as it looks from up here?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "The raptors here look dangerous.", next = "druid_q", when = { class = "DRUID" } },
@@ -175,7 +175,7 @@ P:NPC {
     },
     s_1 = {
       lines = { { id = "s_1_l", text = "Williden won't give up, and part of me admires him for it. The other part wonders how many more we'll lose." } },
-      choices = { { text = "Keep going. Discovery is worth the risk.", next = "BACK", reply = "That's what Williden says, and you two would get along. I'll keep going, but I'll keep counting too.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Pull out before you lose anyone else.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
+      choices = { { text = "Keep going. Discovery is worth the risk.", next = "BACK", reply = "Williden says so, and you two would get along. I'll keep going, but I'll keep counting too.", fx = { affinity = 1, align = { order = 1 } } }, { text = "Pull out before you lose anyone else.", next = "BACK", fx = { affinity = -1, align = { order = -1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
   topics = {
@@ -209,7 +209,7 @@ P:NPC {
   nodes = {
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because he is the greatest of the crater's raptors, and he has taught me more than any elder on the plains. To hunt him is to honour him, and I would not have him fall to a fireball thrown from a distance, for that is no hunt at all." } },
+      lines = { { id = "xmage_default", text = "He is the greatest of the crater's raptors, and he has taught me more than any elder on the plains. To hunt him is to honour him. I would not have him fall to a fireball thrown from a distance, for that is no hunt at all." } },
       choices = {
         { text = "Then I'll leave him to you. He deserves an honest hunt.", next = "BACK", reply = "You understand, then, and I am grateful. An honest hunt is the only way to thank such a teacher.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A dead raptor is a dead raptor, however it falls.", next = "BACK", reply = "To the crater, perhaps, but not to me. How a teacher falls is the last lesson he gives.", fx = { align = { honor = -1 } } },
@@ -218,9 +218,9 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because Lar'korwi, the great raptor, has killed every hunter who came at him in haste. I have watched him for many moons, learning where he drinks and where he sleeps, and when I am ready, I will face him, but I will not rush, and neither should you." } },
+      lines = { { id = "xapala_default", text = "Many moons I have watched Lar'korwi, the great raptor, learning where he drinks and where he sleeps, and he has killed every hunter who came at him in haste. When I am ready, I will face him, but I will not rush, and neither should you." } },
       choices = {
-        { text = "Patience wins the hunt. I'll learn from you.", next = "BACK", reply = "Then you are already wiser than the ones who came before you. Sit with me at the water, and watch how he moves.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience wins the hunt. I'll learn from you.", next = "BACK", reply = "Already wiser than the ones who came before you. Sit with me at the water, and watch how he moves.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Waiting gives the beast time to kill again.", next = "BACK", reply = "It does, and every day I wait, I carry that weight. But a hasty hunter feeds Lar'korwi, and that helps no one.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -256,7 +256,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because that is how the lesson ends, with the student proving what he has learned. I take no pleasure in it, but I will honor him with the hunt and waste nothing he leaves behind." } },
+      lines = { { id = "dq_default", text = "The student proves what he has learned; that is how the lesson ends. I take no pleasure in it, but I will honor him with the hunt and waste nothing he leaves behind." } },
       choices = {
         { text = "That is the way of the hunt. Honor him well.", next = "BACK", reply = "I will, with every step of the hunt. That is my promise to him.", fx = { align = { honor = 1 } } },
         { text = "A teacher should be thanked, not hunted.", next = "BACK", reply = "Thanked, yes, and the hunt is my thanks. You will understand, perhaps, when you have had such a teacher.", fx = { align = { honor = -1 } } },
@@ -276,7 +276,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The great raptor hides in the ferns and strikes from them, and no one calls him dishonorable. I would only ask that you take what you kill with respect, whether you killed it in the open or from behind a fern." } },
       choices = {
-        { text = "A kill is a kill. The prey doesn't care how it died.", next = "BACK", reply = "Then you hunt as the raptor does, and I will not call it shame. Only honor what you kill, as he does, and waste none of it.", fx = { align = { honor = -1 } } },
+        { text = "A kill is a kill. The prey doesn't care how it died.", next = "BACK", reply = "The raptor hunts that way, and I will not call it shame. Only honor what you kill, as he does, and waste none of it.", fx = { align = { honor = -1 } } },
         { text = "I'd rather meet my quarry face to face.", next = "BACK", reply = "Then we hunt alike, you and I. Face to face is the honest way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Tell me something else.", next = "BACK" },
       },
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "Power is power. I use whatever answers me.", next = "BACK", reply = "Power answers many, warlock, and not all who answer are friends. Use it carefully, under the Earth Mother's sky.", fx = { align = { light = -1 } } },
-        { text = "I keep it leashed. I know the danger better than you.", next = "BACK", reply = "Then you are wiser than most who carry it. Keep it leashed, and the crater will tolerate you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I keep it leashed. I know the danger better than you.", next = "BACK", reply = "Wiser than most who carry it. Keep it leashed, and the crater will tolerate you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "We should speak of other things.", next = "BACK" },
       },
     },
@@ -314,7 +314,7 @@ P:NPC {
           text = "A hunter. Then you will understand why I have spent so long in the ferns watching one raptor, and why I am not ashamed of it." },
         { id = "h_dd_devilsaur", tags = { "news" }, when = { killed = { name = "Devilsaur", min = 20 } }, text = "The devilsaurs walk more carefully through the jungle now, and I have seen why: their tracks end where yours begin. You have hunted the greatest beasts of this crater, and I would hear how." },
       },
-      again = { { id = "h_again", text = "Ask, and I'll answer while I watch the treeline for raptors." }, { id = "h_again2", text = "Speak, hunter." } },
+      again = { { id = "h_again", text = "I'll answer while I watch the treeline for raptors." }, { id = "h_again2", text = "Say it, hunter." } },
       choices = {
         { text = "Does the Earth Mother speak differently in this crater?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Why hunt your own teacher, Torwa?", next = "druid_q", when = { class = "DRUID" } },
@@ -340,7 +340,7 @@ P:NPC {
         { id = "dd_devilsaur_1", text = "I came here to learn from these beasts, and the devilsaur has taught me most of all, because it fears nothing and wastes nothing. A hunter who takes one should take its lesson too, and thank the Earth Mother for the meat and the hide, or the hunt is only a killing." },
       },
       choices = {
-        { text = "I thank the Earth Mother for each one I take.", next = "BACK", reply = "Then you hunt as the tauren hunt, whatever your blood. The crater will remember you kindly, and so will I.", fx = { align = { light = 1 } } },
+        { text = "I thank the Earth Mother for each one I take.", next = "BACK", reply = "The tauren hunt so, whatever your blood. The crater will remember you kindly, and so will I.", fx = { align = { light = 1 } } },
         { text = "A kill is a kill. The beast doesn't care.", next = "BACK", reply = "The beast doesn't, perhaps, but the land does. Walk lightly in Un'Goro, friend, because it is older than either of us and it keeps count.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Torwa.", next = "BACK" },
       },
@@ -353,8 +353,8 @@ P:NPC {
         { id = "th_bait", when = { questDone = TODO_QUEST("The Bait for Lar'korwi") }, text = "You brought me Lar'korwi's head, and I have not yet decided whether to thank you or mourn with you. Sit, hunter, and ask what you would; the crater has more to teach than one raptor." },
       },
       again = {
-        { id = "th_again", text = "What else? Speak softly; the ferns have ears, and most of them have teeth." },
-        { id = "th_again2", text = "Ask, hunter. I will answer while I watch." },
+        { id = "th_again", text = "Softly; the ferns have ears, and most of them have teeth." },
+        { id = "th_again2", text = "My eyes stay on the jungle, hunter, but I will answer." },
       },
       choices = {
         { text = "How do you hunt a raptor that leads others?", next = "t_lar" },
@@ -380,7 +380,7 @@ P:NPC {
       lines = { { id = "tl2_default", text = "It is a trick, and he would play the same one on me if he could, for raptors drive their prey into the open as well. The Earth Mother made us both hunters, and the honor is in the respect, not in pretending the hunt is fair." } },
       choices = {
         { text = "Respect matters more than fairness. I see that.", next = "t_hunt", reply = "Then you will hunt well here, and come home. Thank him when he falls.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'd rather meet him in the open, on even terms.", next = "t_hunt", reply = "Then you will meet him on his terms, which are not even. I hope your bones are honored as you would honor his.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather meet him in the open, on even terms.", next = "t_hunt", reply = "He will meet you on his terms, which are not even. I hope your bones are honored as you would honor his.", fx = { align = { honor = 1 } } },
         { text = "Back to the hunt.", next = "t_hunt" },
       },
     },
@@ -475,14 +475,14 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A sap that numbs whatever it touches, which is how they catch the insects. Larion thinks it would make a terrible weapon, and I think it would make a wonderful medicine, so we argue about it every night, and I suppose you'd side with him." } },
       choices = {
-        { text = "Medicine first. A poison like that could do terrible harm.", next = "BACK", reply = "That's what I keep telling Larion! He sketched a numbing dart last night, and I made him burn the drawing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Medicine first. A poison like that could do terrible harm.", next = "BACK", reply = "Tell Larion! He sketched a numbing dart last night, and I made him burn the drawing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A numbing poison? I'd pay well for that, Muigin.", next = "BACK", reply = "Pay well? Oh, I don't sell poison, friend, it's against everything I believe. Ask Larion, he might sell you some out of spite.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because they eat insects, and sometimes fingers, and they grow faster near the crater's crystals than anywhere else in the world. Larion says they're dangerous and I say they're fascinating, and we're both right, but I'd never have discovered half of what I know if I'd listened to him." } },
+      lines = { { id = "xapala_default", text = "Oh, they're fascinating! They eat insects, and sometimes fingers, and they grow faster near the crater's crystals than anywhere else in the world. Larion says they're dangerous, and we're both right, but I'd never have discovered half of what I know if I'd listened to him." } },
       choices = {
         { text = "Curiosity is a virtue, but caution is wiser.", next = "BACK", reply = "You sound like Larion, and that's not a compliment, though you mean well. I'll be careful, I promise.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You're right to follow your curiosity, Muigin.", next = "BACK", reply = "Oh, thank you! If I'd listened to Larion, I'd never have learned that they close up at dusk like little fists.", fx = { align = { order = -1 } } },
@@ -491,7 +491,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a bloodpetal feels the ground through its roots, and a nervous body shakes it far more than a steady one! A warrior who keeps still in his boots is as safe as a stone, so I always ask the steady ones to hold the basket." } },
+      lines = { { id = "xwarcl_default", text = "Keep still in your boots and you're as safe as a stone! A bloodpetal feels the ground through its roots, and a nervous body shakes it far more than a steady one, so I always ask the steady ones to hold the basket." } },
       choices = {
         { text = "Steadiness is a warrior's best armour. I won't flinch.", next = "BACK", reply = "That's the spirit, and the bloodpetals will respect you for it. Steady feet, steady hands, and no lashing.", fx = { align = { order = 1 } } },
         { text = "If a plant lashes at me, I'll cut it to the roots.", next = "BACK", reply = "Cut them to the roots? Oh, please don't, they're only plants, and they're only hungry. Stand still instead.", fx = { align = { order = -1 } } },
@@ -505,7 +505,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Do keep {pet} away from the red blooms, please, because the lashers have a taste for fur, and I'd hate to have to write it up as a scientific observation." },
       },
       choices = {
-        { text = "Even dangerous plants have their place. Leave them be.", next = "BACK", reply = "That's what I always say! Without the lashers, the whole Refuge would be ankle-deep in beetles.", fx = { align = { light = 1 } } },
+        { text = "Even dangerous plants have their place. Leave them be.", next = "BACK", reply = "I always say so! Without the lashers, the whole Refuge would be ankle-deep in beetles.", fx = { align = { light = 1 } } },
         { text = "Anything that eats beasts should be burned out.", next = "BACK", reply = "Burned? Oh, that's awful, and very wasteful. They're only doing what they were made to do.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -524,7 +524,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Heat from below, water from the springs and something in the soil I can't name, all pushing them to grow faster than anything I studied back home. The bloodpetals bite, the vines strangle, and some of the bigger ones get up and walk about, which Larion insists is perfectly natural." } },
       choices = {
         { text = "Wild growth needs pruning. Study it, then control it.", next = "BACK", reply = "Control it? Oh, I'm not sure we can, but studying it is a wonderful start. Let's begin there.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Life this wild should be left to grow as it will.", next = "BACK", reply = "That's what I think too, though Larion calls me soft for it. Let them grow, and let us watch.", fx = { align = { order = -1 } } },
+        { text = "Life this wild should be left to grow as it will.", next = "BACK", reply = "Larion calls me soft for thinking so, but I do. Let them grow, and let us watch.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -568,7 +568,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter! I do hope your beast isn't hungry, because half of what grows in this crater would happily eat it right back." },
       },
-      again = { { id = "h_again", text = "What else?" }, { id = "h_again2", text = "Ask me about the plants!" } },
+      again = { { id = "h_again", text = "Anything more?" }, { id = "h_again2", text = "Plants! Tell me you want to hear about the plants!" } },
       choices = {
         { text = "Why do the crater's plants grow so fierce?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "I've never seen bloodpetals before.", next = "b1_1" },
@@ -730,7 +730,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter? Then you must know how to get out of here, buddy, because I've been following my own footprints in circles for days." },
       },
-      again = { { id = "h_again", text = "What else, buddy? I'm listening, barely, and I'm not charging for it." }, { id = "h_again2", text = "Go on, I'm just resting my eyes." } },
+      again = { { id = "h_again", text = "I'm listening, buddy, barely, and I'm not charging for it." }, { id = "h_again2", text = "I'm just resting my eyes, so talk away." } },
       choices = {
         { text = "What drove you so far into the crater, Ringo?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You look like you've been lost a while.", next = "b1_1" },
@@ -837,12 +837,12 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because the water can boil a raptor's foot clean off, which is a selling point I'm still working on. The big beasts won't come near it, but the little lizards love lying on the warm rocks, and I've started charging them rent in my head." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because the water can boil a raptor's foot clean off. {pet} looks like it'd enjoy a warm soak, so keep it well back from the hot ones, because I don't have the paperwork to explain a boiled companion." },
+        { id = "xhuntcl_default", text = "Ever seen a raptor's foot boiled clean off? That water does it, which is a selling point I'm still working on. The big beasts won't come near it, but the little lizards love lying on the warm rocks, and I've started charging them rent in my head." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That water can boil a raptor's foot clean off, pal. {pet} looks like it'd enjoy a warm soak, so keep it well back from the hot ones. I don't have the paperwork to explain a boiled companion." },
       },
       choices = {
         { text = "The springs belong to the crater. They aren't yours to sell.", next = "BACK", reply = "Not mine? Chum, I found 'em first, and the crater doesn't have a lawyer. I'll keep sellin', thanks.", fx = { align = { honor = 1 } } },
-        { text = "Anything that warm should turn a profit. Sell it.", next = "BACK", reply = "That's what I keep sayin', friend! Warm water, hot profits, and a raptor foot or two as a warning.", fx = { align = { honor = -1 } } },
+        { text = "Anything that warm should turn a profit. Sell it.", next = "BACK", reply = "Now you're talkin', friend! Warm water, hot profits, and a raptor foot or two as a warning.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -920,7 +920,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" },
           text = "A hunter! Just the customer I need, pal, because the springs keep scaring off the beasts, and I'd love to know if it's the heat or the smell before I print the brochure." },
       },
-      again = { { id = "h_again", text = "What else, friend? Ask quick, because every minute I stand here talkin' is a minute I'm not selling." }, { id = "h_again2", text = "Talk quick, pal, because the springs won't wait and neither will my investors." } },
+      again = { { id = "h_again", text = "Quick, friend, because every minute I stand here talkin' is a minute I'm not selling." }, { id = "h_again2", text = "Talk quick, pal, because the springs won't wait and neither will my investors." } },
       choices = {
         { text = "What makes the Golakka springs boil, anyway?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You really mean to sell a hot spring?", next = "druid_q", when = { class = "DRUID" } },

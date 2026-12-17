@@ -37,10 +37,10 @@ P:NPC {
   nodes = {
     d_father = {
       big = true,
-      lines = { { id = "dr_cv_default", text = "Then you've seen him patient, which is how he wears his grief. I write to him of everything but Celebras, and his letters come back with Moonglade's soil pressed between the pages, which is the only way he has ever known to say he misses us." } },
+      lines = { { id = "dr_cv_default", text = "You've seen him patient, then, which is how he wears his grief. I write to him of everything but Celebras, and his letters come back with Moonglade's soil pressed between the pages, which is the only way he has ever known to say he misses us." } },
       choices = {
         { text = "Tell him, Cavindra. He'd rather grieve than not know.", next = "BACK", reply = "You may be right, and I've written the letter a dozen times and burned it every time. Perhaps the thirteenth will reach him.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Wait until Celebras is free. Then send him good news.", next = "BACK", reply = "That's what I've told myself, and it's a comfort to hear someone else say it. Help me make it true, then.", fx = { align = { honor = -1 } } },
+        { text = "Wait until Celebras is free. Then send him good news.", next = "BACK", reply = "I've told myself the same, and it's a comfort to hear someone else say it. Help me make it true, then.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Cavindra.", next = "BACK" },
       },
     },
@@ -60,8 +60,8 @@ P:NPC {
           text = "You're brave to come this far, but you're not strong enough for what's inside. Please, go back and grow stronger, and then come and find me; I'll still be here." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm sorry, I keep looking at the tunnel." },
-        { id = "h_again2", text = "Ask me anything. It helps to talk; it keeps the whispers out." },
+        { id = "h_again", text = "I'm sorry, I keep looking at the tunnel. What were you saying?" },
+        { id = "h_again2", text = "Talking helps; it keeps the whispers out." },
       },
       choices = {
         { text = "What happened to Celebras?", next = "celebras" },

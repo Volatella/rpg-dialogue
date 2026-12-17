@@ -30,7 +30,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Celebras, son of Zaetar, who was the son of Cenarius. When my father fell, the earth-mother's hate came down upon all his children, and I lost myself in it for longer than I can measure." },
       },
-      again = { { id = "h_again", text = "Ask what you will. I have had a long silence." } },
+      again = { { id = "h_again", text = "I have had a long silence, and I would break it." } },
       choices = {
         { text = "What will you do, once you're free of this place?", next = "ce_after" },
         { text = "Who was Zaetar?", next = "zaetar" },
@@ -122,7 +122,7 @@ P:NPC {
       },
     },
     scepter_why = {
-      lines = { { id = "sw_default", text = "Because the long way runs through rot and spore and Theradras' children, and every friend who walks it alone comes back less than they went in. My father would not want his tomb to cost so much to visit." } },
+      lines = { { id = "sw_default", text = "My father would not want his tomb to cost so much to visit. The long way runs through rot and spore and Theradras' children, and every friend who walks it alone comes back less than they went in." } },
       choices = {
         { text = "That's a gift few would think to give.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -168,7 +168,7 @@ P:NPC {
       },
     },
     cenarius_why = {
-      lines = { { id = "cw_default", text = "Because she was grieving too, and a demigod who wars on grief only makes more of it. He chose to mourn instead of strike, and I have never decided whether that was wisdom or weakness." } },
+      lines = { { id = "cw_default", text = "Wisdom or weakness, I have never decided. She was grieving too, and a demigod who wars on grief only makes more of it, so he chose to mourn instead of strike." } },
       choices = {
         { text = "Wisdom, I think.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },

@@ -61,8 +61,8 @@ P:NPC {
           text = "Ah, the one with sense, who sees the Forsaken for what they are. Thrall's a great orc, but he trusts too easily, and that's how the Horde gets hurt." },
       },
       again = {
-        { id = "h_again", text = "What else? I've steel to oil, so be quick about it." },
-        { id = "h_again2", text = "Go on, then. You've more questions than a grunt on his first day." },
+        { id = "h_again", text = "Hand me that rag while you think. I've steel to oil, and it won't wait on talk." },
+        { id = "h_again2", text = "You've more questions than a grunt on his first day. Let's hear the next one." },
         { id = "h_again_dead", when = { race = "Scourge" }, text = "Still here, Forsaken? Ask, then, since the stall's quiet and I've nothing better to do." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "You talk like a grunt, straight out and no bowing. That's how orcs spoke before half this city learned its manners from Undercity clerks." },
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "Save the pleases and thank-yous for the Undercity, where the dead like their manners. Here you say what you want and you pay for it." },
@@ -104,7 +104,7 @@ P:NPC {
     },
     ga_axe_carry = {
       lines = {
-        { id = "gaac_default", text = "Because my shoulder isn't what it was, and that axe deserves an arm that won't fail it. I sell steel to young grunts now. Every one of them gets told the same: don't buy a blade you can't swing on your worst day." },
+        { id = "gaac_default", text = "Look at how I lift this arm. The shoulder isn't what it was, and that axe deserves an arm that won't fail it. I sell steel to young grunts now, and every one of them gets told the same: don't buy a blade you can't swing on your worst day." },
       },
       choices = {
         { text = "That's good advice.", next = "BACK", fx = { affinity = 1 } },
@@ -156,7 +156,7 @@ P:NPC {
     },
     forsaken_why = {
       lines = {
-        { id = "fw_default", text = "Because I've seen what the plague does. I was still in Lordaeron when it came, and I watched the dead climb out of the grain towns, and nobody can tell me which of them woke up one morning and decided to be friends." },
+        { id = "fw_default", text = "I was still in Lordaeron when the plague came. I watched the dead climb out of the grain towns. Nobody can tell me which of them woke up one morning and decided to be friends." },
         { id = "fw_defended", when = { npcFlag = "defended_dead" },
           text = "Hard as anyone, aye, and they'd fight us just as hard if their queen said so. I was in Lordaeron when the plague came, and I watched the dead get up out of the grain towns, so don't tell me what they are." },
         { id = "fw_agreed", when = { npcFlag = "agreed_dead" },
@@ -221,7 +221,7 @@ P:NPC {
       choices = {
         { text = "Our own shamans talk to spirits too. What's the difference?", next = "trolls_push" },
         { text = "Agreed. A real warrior doesn't need tricks.", next = "BACK", reply = "That's it exactly, and you're the first who's agreed with me in a week. Strength in the arm, and the ancestors behind it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A hex that wins the fight is as good as an axe.", next = "BACK", reply = "That's what the trolls say too, and I can't argue with a win. Still feels like cheating to me, though.", fx = { align = { honor = -1 } } },
+        { text = "A hex that wins the fight is as good as an axe.", next = "BACK", reply = "The trolls say it too, and I can't argue with a win. Still feels like cheating to me, though.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

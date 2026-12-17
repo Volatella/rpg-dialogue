@@ -120,7 +120,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else before ye go in?" },
-        { id = "h_again2", text = "Ask away. The tunnel's no' goin' anywhere." },
+        { id = "h_again2", text = "The tunnel's no' goin' anywhere, an' neither am I." },
       },
       choices = {
         { text = "What's waiting in the pass?", next = "pass" },

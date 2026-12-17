@@ -79,7 +79,7 @@ P:NPC {
           text = "I am Harlon Thornguard, armorer and shieldsmith of Auberdine. Darkshore's a hard coast these days, and I make sure those who walk it have something between them and the teeth." },
       },
       again = {
-        { id = "h_again3", text = "Ask it. I can talk and fit a strap at the same time." },
+        { id = "h_again3", text = "I can talk and fit a strap at the same time." },
         { id = "h_again", text = "Anything else? The shields won't brace themselves." },
         { id = "h_again2", text = "What more do you need, now? Speak up, the forge is loud." },
       },
@@ -225,7 +225,7 @@ P:NPC {
       lines = { { id = "in_default", text = "Every morning, dear. Innkeeper Shaussiy takes two baskets before the first boat, and Taldan pours the drink to go with them. Between the three of us and Allyndia at her stall, nobody leaves Auberdine hungry, which is more than I can say for where they're going." } },
       choices = {
         { text = "Fresh bread every morning is a gift to this town.", next = "BACK", reply = "It's my small part, dear. Thank you for saying so.", fx = { align = { light = 1 } } },
-        { text = "Bread's bread. Doesn't matter who bakes it.", next = "BACK", reply = "Then you can bake your own. Pay, please.", fx = { align = { light = -1 } } },
+        { text = "Bread's bread. Doesn't matter who bakes it.", next = "BACK", reply = "Bake your own, then. Pay, please.", fx = { align = { light = -1 } } },
         { text = "Shaussiy hears everything, you said.", next = "inn2" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -244,7 +244,7 @@ P:NPC {
     coast2 = {
       lines = { { id = "co2_default", text = "He doesn't tell bakers, but he sends for the Temple and for the druids both, and those two don't share a table unless they must. Whatever it is, it's old, and it was here before Auberdine was." } },
       choices = {
-        { text = "Then the Temple and the druids must work as one.", next = "BACK", reply = "That's what I say, dear, and nobody asks me. Perhaps they'll listen to you.", fx = { align = { order = 1 } } },
+        { text = "Then the Temple and the druids must work as one.", next = "BACK", reply = "I say so too, dear, and nobody asks me. Perhaps they'll listen to you.", fx = { align = { order = 1 } } },
         { text = "Leave the elders to argue. Folk here should arm themselves.", next = "BACK", reply = "Some already have, quietly. I keep a rolling pin by the door, for what that's worth.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -263,9 +263,9 @@ P:NPC {
           text = "I am Kyndri, and I bake for Auberdine and for everyone who comes off the boats. Sailors from Menethil, pilgrims from Rut'theran, Sentinels off patrol: they all eat bread, whatever else they disagree about." },
       },
       again = {
-        { id = "h_again3", text = "Ask away, dear. I've a batch rising, and it won't want me for a quarter hour." },
+        { id = "h_again3", text = "I've a batch rising, dear, and it won't want me for a quarter hour." },
         { id = "h_again", text = "Anything else? The oven's hot." },
-        { id = "h_again2", text = "What else, dear?" },
+        { id = "h_again2", text = "Was there something more, dear?" },
       },
       choices = {
         { text = "Let me see your bread.", next = "BUSINESS" },
@@ -369,7 +369,7 @@ P:NPC {
     boats = {
       lines = { { id = "bo_default", text = "I stand where the pier meets the town, so I can hardly help it. Thamarian tells them which boat is which, Gwennyth Bly'Leggonde tells them what has washed ashore this week, and then they come to me because both of those are hungry news." } },
       choices = {
-        { text = "A town is only as good as its welcome.", next = "BACK", reply = "That's what I always say! And Auberdine is the best.", fx = { align = { light = 1 } } },
+        { text = "A town is only as good as its welcome.", next = "BACK", reply = "I always say so! And Auberdine is the best.", fx = { align = { light = 1 } } },
         { text = "A town's only as good as its defenses.", next = "BACK", reply = "Well, the Sentinels see to that. I see to the food.", fx = { align = { light = -1 } } },
         { text = "What has washed ashore this week?", next = "boats2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -408,9 +408,9 @@ P:NPC {
           text = "I am Allyndia, and I keep the travelers of Auberdine fed and watered. Fruit, cheese, a little meat when the hunters bring it, and the coldest water on the coast." },
       },
       again = {
-        { id = "h_again3", text = "Go on, I love a question. The cheese will keep, and so will I." },
+        { id = "h_again3", text = "I love a question. The cheese will keep, and so will I." },
         { id = "h_again", text = "Anything else, friend? The stew is hot and the night is long in Auberdine." },
-        { id = "h_again2", text = "What else can I bring you? There is still bread from this morning." },
+        { id = "h_again2", text = "There is still bread from this morning, if you want something more." },
       },
       choices = {
         { text = "Show me your food.", next = "BUSINESS" },
@@ -436,7 +436,7 @@ P:NPC {
     mind = {
       lines = { { id = "mi_default", text = "Some of the elders do, and they grumble about axes and noise. But I like it; Auberdine was very quiet for a very long time, and I think we'd forgotten how to talk to strangers." } },
       choices = {
-        { text = "Strangers bring new ideas. Good for you.", next = "BACK", reply = "That's what I keep telling the elders. They keep not listening.", fx = { align = { order = -1 } } },
+        { text = "Strangers bring new ideas. Good for you.", next = "BACK", reply = "Exactly! The elders keep not listening, though.", fx = { align = { order = -1 } } },
         { text = "Your elders have reason to be careful.", next = "BACK", reply = "They do, I suppose. Ten thousand years of careful is still a lot of careful.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -458,7 +458,7 @@ P:NPC {
         { id = "ss_default", text = "My mother, mostly, and Barithras across the square, who says the world is shorter for us now than it used to be and I shouldn't waste it on boats. I tell him that's exactly why I should go, and he looks at me as if I'd knocked over one of his jars." },
       },
       choices = {
-        { text = "Go. The world won't wait for you any longer.", next = "BACK", reply = "That's what I keep saying, and you said it better. Perhaps the next boat, then, if Kyndri will mind my stall.", fx = { align = { order = -1 } } },
+        { text = "Go. The world won't wait for you any longer.", next = "BACK", reply = "You said it better than I ever have. Perhaps the next boat, then, if Kyndri will mind my stall.", fx = { align = { order = -1 } } },
         { text = "Your elders remember the Sundering. Listen to them.", next = "BACK", reply = "I do listen, I promise, but they remember the Sundering so hard there's no room left for anything else. Somebody has to remember Stormwind.", fx = { align = { order = 1 } } },
         { text = "What would you see first?", next = "sail_first" },
       },
@@ -619,7 +619,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes? Ask, only do keep your sleeves away from the dye pots while you do." },
         { id = "h_again", text = "Anything else? There's a fresh bolt of storm blue just in." },
-        { id = "h_again2", text = "What else would you like to look at? Everything here is ready to wear." },
+        { id = "h_again2", text = "Everything here is ready to wear, so look as long as you like." },
       },
       choices = {
         { text = "Show me your wares.", next = "BUSINESS" },
@@ -746,7 +746,7 @@ P:NPC {
         { id = "x5_bears2_default", text = "Some say so, and some say they should be left to heal on their own. I only know I won't buy a sick hide, and I've told every hunter in Auberdine." },
       },
       choices = {
-        { text = "Cull them before it spreads.", next = "BACK", reply = "That's what the hunters say, and I can't say they're wrong.", fx = { align = { light = -1 } } },
+        { text = "Cull them before it spreads.", next = "BACK", reply = "The hunters say so, and I can't say they're wrong.", fx = { align = { light = -1 } } },
         { text = "Let the druids try to heal them first.", next = "BACK", reply = "I'd like that, if the druids have the time.", fx = { align = { light = 1 } } },
         { text = "Hard choices. Another question.", next = "BACK" },
       },
@@ -755,13 +755,13 @@ P:NPC {
       lines = { { id = "hu_default", text = "Every one, and I know them by their cuts. The Sentinels skin clean and fast, the dwarves skin as if they were mining, and the young ones off the boat from Teldrassil apologise to the animal first, which I don't discourage." } },
       choices = {
         { text = "A clean cut shows a good hunter.", next = "BACK", reply = "It does. I can tell a lot about someone by their skinning.", fx = { align = { honor = 1 } } },
-        { text = "A hide is a hide, however you cut it.", next = "BACK", reply = "Then you'll get a poor price for a poor cut. Move along.", fx = { align = { honor = -1 } } },
+        { text = "A hide is a hide, however you cut it.", next = "BACK", reply = "A poor cut gets a poor price. Move along.", fx = { align = { honor = -1 } } },
         { text = "Do they bring you news from the hills?", next = "hunters2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     hunters2 = {
-      lines = { { id = "hu2_default", text = "More than the Sentinels get, sometimes. It was a hunter who first told me the bears had gone foam-mouthed near the dens, a full season before Tharnariun Treetender began asking travelers to put the worst of them down. I told him, and to his credit he listened." } },
+      lines = { { id = "hu2_default", text = "Often better than the Sentinels get. It was a hunter who first told me the bears had gone foam-mouthed near the dens, a full season before Tharnariun Treetender began asking travelers to put the worst of them down. I told him, and to his credit he listened." } },
       choices = {
         { text = "Culling them is cruel, sick or not.", next = "BACK", reply = "Crueller to leave them raving in the brush, I think. But I'm glad it troubles you, because it ought to.", fx = { align = { light = 1 } } },
         { text = "A rabid beast is a danger. Put them down.", next = "BACK", reply = "That's Tharnariun's view, and mine. Just do it cleanly, and don't bring me the hide.", fx = { align = { light = -1 } } },
@@ -793,9 +793,9 @@ P:NPC {
           text = "I am Mavralyn, and I sell leather armor and the makings of it. The hunters of Darkshore bring me their hides, and the travelers buy what I make of them." },
       },
       again = {
-        { id = "h_again3", text = "Ask it. I've a hide in the brine and nothing to do but wait on it." },
+        { id = "h_again3", text = "My hide's in the brine, and I've nothing to do but wait on it." },
         { id = "h_again", text = "Anything else? Speak up; I can hear you over the scraping." },
-        { id = "h_again2", text = "What else? I have hides to brine before the tide turns." },
+        { id = "h_again2", text = "I have hides to brine before the tide turns, but ask." },
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
@@ -848,7 +848,7 @@ P:NPC {
       },
       choices = {
         { text = "A clean cut is its own thanks.", next = "BACK", fx = { align = { order = 1 } }, reply = "Perhaps. I still say mine aloud, and she still rolls her eyes." },
-        { text = "The beast deserves a word.", next = "BACK", fx = { align = { order = -1 } }, reply = "That's what I tell her. She says I'm talking to leather." },
+        { text = "The beast deserves a word.", next = "BACK", fx = { align = { order = -1 } }, reply = "I tell her so. She says I'm talking to leather." },
         { text = "I had something else on my mind, Mavralyn.", next = "BACK" },
       },
     },
@@ -906,7 +906,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Yes! Ask, I'm only soldering." },
-        { id = "h_again2", text = "Go on, go on, I can talk and count at the same time, usually." },
+        { id = "h_again2", text = "I can talk and count at the same time, usually! Ask, ask!" },
         { id = "h_again3", text = "Something else? Hold this wire while you ask. Not that end." },
       },
       choices = {
@@ -1137,9 +1137,9 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("One Shot. One Kill.") }, text = "I had one arrow left for their chieftain, and you gave me the moment to place it. That is the whole of what happened here, and I have told it so to my commander." },
       },
       again = {
-        { id = "h_again", text = "Ask, quickly." },
-        { id = "h_again2", text = "Speak. I am listening for them, not for you." },
-        { id = "h_again3", text = "What else? Keep your voice down; the furbolgs hear farther than you think." },
+        { id = "h_again", text = "Be quick." },
+        { id = "h_again2", text = "I am listening for them, not for you." },
+        { id = "h_again3", text = "Keep your voice down; the furbolgs hear farther than you think." },
       },
       choices = {
         { text = "How did the furbolgs catch a Sentinel?", next = "caught" },
@@ -1185,7 +1185,7 @@ P:NPC {
     },
     word2 = {
       lines = {
-        { id = "word2_default", text = "Then you will carry it. I say that plainly, so there is no doubt later. Maestra's Post lies beyond the border, the first lodge on the road. Give it to Sentinel Onaeya and no one else." },
+        { id = "word2_default", text = "You will carry it. I say that plainly, so there is no doubt later. Maestra's Post lies beyond the border, the first lodge on the road. Give it to Sentinel Onaeya and no one else." },
       },
       choices = {
         { text = "To Onaeya, and no one else. Something else.", next = "BACK" },
@@ -1219,7 +1219,7 @@ P:NPC {
     },
     xnelf = {
       lines = {
-        { id = "xnelf_default", text = "Because there was no one to send with me. Glynda has eight Sentinels for the whole coast. You know how thin we are stretched, or you soon will. That is why your being here matters, whatever leathers you wear." },
+        { id = "xnelf_default", text = "There was no one to send with me. Glynda has eight Sentinels for the whole coast. You know how thin we are stretched, or you soon will, and that is why your being here matters, whatever leathers you wear." },
       },
       choices = {
         { text = "Then I'm glad I took this road. Something else.", next = "BACK", fx = { learn = { "sentinels" } } },
@@ -1332,9 +1332,9 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Therylune's Escape") }, text = "The cult will have moved its sentries by now, and learned nothing else from losing me. I told the Sentinels all I saw. It was less than I went for, and more than I should like to know." },
       },
       again = {
-        { id = "h_again", text = "Ask, but softly. They pass this way every quarter hour." },
-        { id = "h_again2", text = "What else? Quickly, and low." },
-        { id = "h_again3", text = "Speak. I am listening for footsteps as well as for you." },
+        { id = "h_again", text = "Softly. They pass this way every quarter hour." },
+        { id = "h_again2", text = "Quickly, then, and keep your voice low." },
+        { id = "h_again3", text = "Half my listening is for footsteps, but the rest is yours." },
       },
       choices = {
         { text = "What is the Master's Glaive?", next = "glaive" },
@@ -1495,7 +1495,7 @@ P:NPC {
         { id = "x5_harlon2_default", text = "Whether a blade ought to be quenched in moonwell water or plain sea water, mostly. He says the moonwell's holy and I say it's wet, and neither of us has budged in a decade." },
       },
       choices = {
-        { text = "Holy water won't make a blade better.", next = "BACK", reply = "That's what I keep tellin' him, aye!", fx = { align = { light = -1 } } },
+        { text = "Holy water won't make a blade better.", next = "BACK", reply = "Aye! I keep tellin' him exactly that!", fx = { align = { light = -1 } } },
         { text = "Maybe the moonwell knows something.", next = "BACK", reply = "Och, ye're on his side, then. Well, I'll forgive ye.", fx = { align = { light = 1 } } },
         { text = "Somethin' else, then.", next = "BACK" },
       },
@@ -1524,8 +1524,8 @@ P:NPC {
         { id = "h_smith", when = { profession = "Blacksmithing" }, text = "Ye know the trade already. There's more I can show ye when ye've the ore for it. Elisa Steelhand has the coal and flux, right there, and she'll no' cheat ye." },
       },
       again = {
-        { id = "h_again", text = "Ask away. I can talk through a hammer." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}. The iron needs a minute anyway." },
+        { id = "h_again", text = "Talk's nae trouble; I can talk through a hammer." },
+        { id = "h_again2", text = "The iron needs a minute anyway, {g:lad|lass}." },
         { id = "h_again3", text = "Somethin' else? Mind the sparks." },
       },
       choices = {
@@ -1600,7 +1600,7 @@ P:NPC {
     },
     xsmith = {
       lines = {
-        { id = "xsmith_default", text = "Because ye're quenchin' in sea air, {g:lad|lass}, and the wet takes the heat off too quick on one side. Bring it back up to cherry and let it cool slow in the ash before ye quench at all. I lost a week o' work to that when I first came." },
+        { id = "xsmith_default", text = "Ye're quenchin' in sea air, {g:lad|lass}, an' the wet takes the heat off too quick on one side. Bring it back up tae cherry an' let it cool slow in the ash before ye quench at all. I lost a week o' work tae that when I first came." },
       },
       choices = {
         { text = "Slow in the ash first. Thank you. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -1686,7 +1686,7 @@ P:NPC {
     },
     x5_cloak2 = {
       lines = {
-        { id = "x5_cloak2_default", text = "Because it reminds me that good work outlasts its maker, if it's done well enough. My students will forget my lessons, but their robes will be worn long after." },
+        { id = "x5_cloak2_default", text = "My students will forget my lessons, but their robes will be worn long after. Good work outlasts its maker, if it's done well enough, and that cloak reminds me of it." },
       },
       choices = {
         { text = "Then your students are lucky to have you.", next = "BACK" },
@@ -1787,7 +1787,7 @@ P:NPC {
     },
     xtailor = {
       lines = {
-        { id = "xtailor_default", text = "Because you are pulling the thread to close the seam, when the seam should close itself. Smaller stitches, less tension, and press it flat with a warm stone before you turn it. And wax your thread. On this coast, unwaxed thread swells and then shrinks." },
+        { id = "xtailor_default", text = "Stop hauling on it! You are pulling the thread to close the seam, when the seam should close itself. Smaller stitches, less tension, and press it flat with a warm stone before you turn it. And wax your thread; on this coast, unwaxed thread swells and then shrinks." },
       },
       choices = {
         { text = "Smaller, looser, waxed. Thank you. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -1820,7 +1820,7 @@ P:NPC {
     },
     w_satisfied2 = {
       lines = {
-        { id = "w_satisfied2_default", text = "Because a tailor who is satisfied has stopped looking, and I was afraid I would never look again. I unpicked one stitch at the hem, on purpose, and resewed it slightly worse, so that I would always have something to correct. She wore it for four hundred years." },
+        { id = "w_satisfied2_default", text = "I unpicked one stitch at the hem, on purpose, and resewed it slightly worse, so that I would always have something to correct. A tailor who is satisfied has stopped looking, and I was afraid I would never look again. She wore it for four hundred years." },
         { id = "w_satisfied2_w1", when = { profession = "Tailoring" }, text = "You sew yourself, so you may think me mad. But one day you will finish something perfect, and then you will understand." },
       },
       choices = {
@@ -1894,8 +1894,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Deep Ocean, Vast Sea") }, text = "The ledgers balance again, and my brother's stopped writin' me letters in red ink. I owe ye a debt that's no' on any invoice." },
       },
       again = {
-        { id = "h_again", text = "Ask away! Talk's the one thing I dinnae charge for." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}." },
+        { id = "h_again", text = "Chatter's the one thing I dinnae charge for!" },
+        { id = "h_again2", text = "Aye, {g:lad|lass}, what's next?" },
         { id = "h_again3", text = "Somethin' else? I've all day, the boat's late again." },
       },
       choices = {
@@ -2092,8 +2092,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Thelgrum Stonehammer. My kinsman Kurdram teaches the minin', and I sell what ye need to do it. We came over thinkin' a whole new continent must be full o' ore, and found the elves had never so much as scratched it." },
       },
       again = {
-        { id = "h_again", text = "Ask away. Trade's slow till the boat's in." },
-        { id = "h_again2", text = "Go on, then. Kurdram's off teachin', so I've time." },
+        { id = "h_again", text = "Trade's slow till the boat's in, so I've time." },
+        { id = "h_again2", text = "Kurdram's off teachin', so I've time." },
         { id = "h_again3", text = "Somethin' else? I'm only sortin' wedges." },
       },
       choices = {
@@ -2135,7 +2135,7 @@ P:NPC {
       },
       choices = {
         { text = "They've a point. Take only what's needed.", next = "BACK", reply = "Aye, well, I need a fair bit. But I fill my holes after, which is more than some.", fx = { align = { order = 1 } } },
-        { text = "Ore in the ground helps no one. Dig.", next = "BACK", reply = "That's what I say! I'll have it carved over the door.", fx = { align = { order = -1 } } },
+        { text = "Ore in the ground helps no one. Dig.", next = "BACK", reply = "Ha! I'll have that carved over the door.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -2254,7 +2254,7 @@ P:NPC {
       },
       choices = {
         { text = "Supplying the tailors is honest, steady work.", next = "BACK", reply = "It is. And steady work suits me well.", fx = { align = { order = 1 } } },
-        { text = "Tailoring is a waste of good time.", next = "BACK", reply = "Then you will not need my thread. Good day.", fx = { align = { order = -1 } } },
+        { text = "Tailoring is a waste of good time.", next = "BACK", reply = "You will not need my thread. Good day.", fx = { align = { order = -1 } } },
         { text = "Show me your supplies.", next = "BUSINESS" },
         { text = "The boats aren't reliable, I take it.", next = "boats" },
         { text = "Who buys the most from you?", next = "buyers" },
@@ -2376,7 +2376,7 @@ P:NPC {
     },
     w_stop2 = {
       lines = {
-        { id = "w_stop2_default", text = "Because Auberdine depends on boats that are turning back more often, and a town that cannot clothe itself is only a waiting room. I have bought a small loom from Gorbold, and it is in my back room, and I look at it every evening and do nothing." },
+        { id = "w_stop2_default", text = "Auberdine depends on boats that are turning back more often, and a town that cannot clothe itself is only a waiting room. I have bought a small loom from Gorbold. It is in my back room, and I look at it every evening and do nothing." },
         { id = "w_stop2_w1", when = { profession = "Tailoring" }, text = "You sew; perhaps you weave as well. If you ever have an evening, come and tell me how to begin again. I have forgotten more than I like." },
       },
       choices = {
@@ -2435,8 +2435,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Jaelysia, and I keep the stable for Auberdine. Hunters leave their companions with me when they take the boat or go where a beast cannot follow, and I see that each is fed, walked and spoken to until its hunter returns." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? Softly, the owl is sleeping." },
-        { id = "h_again2", text = "Go on. I can listen while I fill the troughs." },
+        { id = "h_again", text = "Hush a little, for the owl is sleeping." },
+        { id = "h_again2", text = "Troughs need filling, but I can listen while I work." },
         { id = "h_again3", text = "Something more? The old saber at the end likes company." },
       },
       choices = {

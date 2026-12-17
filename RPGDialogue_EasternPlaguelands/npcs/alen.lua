@@ -53,7 +53,7 @@ P:NPC {
     hu_alen = {
       lines = {
         { id = "hual_default", key = true,
-          text = "Because I'm human, and so were they, and because I keep finding things in there. A wedding ring, a tin soldier, a Stratholme baker's mark on a belt buckle, and I can't burn those, so I put them in a box under the cart." },
+          text = "I'm human, and so were they, and I keep finding things in there. A wedding ring. A tin soldier. A Stratholme baker's mark on a belt buckle. I can't burn those, so I put them in a box under the cart." },
       },
       choices = {
         { text = "What do you mean to do with the box?", next = "hu_alen_2" },
@@ -68,7 +68,7 @@ P:NPC {
       },
       choices = {
         { text = "They deserve a name and a stone, not a pit.", next = "BACK",
-          reply = "That's what I keep telling the paladins, and they keep handing me a shovel. Thanks for agreeing with me, anyway; it doesn't happen often.",
+          reply = "I keep telling the paladins so, and they keep handing me a shovel. Thanks for agreeing with me, anyway; it doesn't happen often.",
           fx = { align = { light = 1 }, opinion = { undeath = "mourn" } } },
         { text = "Dead is dead. Burn it all and move on.", next = "BACK",
           reply = "Spoken like someone who's never had to do the burning. You're probably right, mind, and I'm still keeping the box.",
@@ -106,14 +106,14 @@ P:NPC {
           text = "A paladin, eh? Ashbringer this, Ashbringer that, all you lot ever talk about. Never heard of it, myself, and stop asking." },
       },
       again = {
-        { id = "h_again", text = "What else? The pit isn't going to fill itself. Well, actually, out here it does, which is the whole trouble." },
-        { id = "h_again2", text = "Go on, then. I've got a minute before the next cart comes." },
+        { id = "h_again", text = "The pit isn't going to fill itself. Well, actually, out here it does, which is the whole trouble." },
+        { id = "h_again2", text = "I've got a minute before the next cart comes." },
       },
       choices = {
         { text = "You've got a list with my name on it?", next = "dd_deaths", when = { deaths = { min = 10 } } },
         { text = "Tell me about the pit.", next = "pit" },
         { text = "Who's Egan?", next = "egan", when = { any = { { questActive = TODO_QUEST("The Restless Souls") }, { questDone = TODO_QUEST("The Restless Souls") } } } },
-        { text = "Why do you stay at a job you hate?", next = "job" },
+        { text = "You clearly hate this job. Yet here you are.", next = "job" },
         { text = "You don't seem to hate the Scourge's victims.", next = "souls", when = { questDone = TODO_QUEST("Zaeldarr the Outcast") } },
         { text = "Can I bless the pit before you fill it again?", next = "bless", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "Show me what you're selling.", next = "BUSINESS" },
@@ -163,7 +163,7 @@ P:NPC {
     },
 
     job = {
-      lines = { { id = "jo_default", text = "Because nobody else would do it, and the Dawn feeds me, and the pit never asks how my day went. Also I lost a bet, but that's a longer story and it doesn't make me look good." } },
+      lines = { { id = "jo_default", text = "Three reasons: nobody else would do it, the Dawn feeds me, and the pit never asks how my day went. Also I lost a bet, but that's a longer story and it doesn't make me look good." } },
       choices = {
         { text = "Tell me the bet.", next = "job_bet" },
         { text = "I would rather hear about something else.", next = "BACK" },

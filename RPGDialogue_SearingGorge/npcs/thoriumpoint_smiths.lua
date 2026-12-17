@@ -49,7 +49,7 @@ P:NPC {
           text = "Aye, I'm still at it. The forge doesnae care what hour it is, an' neither do I, for I've not slept a full night since I was a lad." },
       },
       again = {
-        { id = "h_again", text = "What else? I've metal coolin', so be quick about it." },
+        { id = "h_again", text = "I've metal coolin', so be quick about it." },
         { id = "h_again2", text = "Out with it, an' loud, for the bellows drown a soft voice an' I'll not stop pumpin' them for ye." },
       },
       choices = {
@@ -263,8 +263,8 @@ P:NPC {
           text = "I keep a tally o' who goes down an' who comes back, an' ye're on both sides o' it more than once. That's a strange thing tae write in an ore book, an' I've had tae start a new column for ye." },
       },
       again = {
-        { id = "h_again", text = "What else? The carts don't push themselves." },
-        { id = "h_again2", text = "Go on, I'm listenin' an' countin' at the same time." },
+        { id = "h_again", text = "The carts don't push themselves, so make it quick." },
+        { id = "h_again2", text = "I'm listenin' an' countin' at the same time." },
       },
       choices = {
         { text = "You keep a column for my deaths, Scrange?", next = "dd_sc_deaths", when = { deaths = { min = 10 } } },
@@ -291,7 +291,7 @@ P:NPC {
     },
     work_cauldron = {
       lines = {
-        { id = "wc_default", text = "Because the best seams are down there, an' our kin hold them for the Firelord. I send six lads at a time, never fewer, an' I make them walk back the long way, round the Slag Pit, so nobody follows them home." },
+        { id = "wc_default", text = "Our own kin hold the best seams down there, for the Firelord. I send six lads at a time, never fewer, an' I make them walk back the long way, round the Slag Pit, so nobody follows them home." },
       },
       choices = {
         { text = "You take good care of them.", next = "BACK", fx = { affinity = 2 } },

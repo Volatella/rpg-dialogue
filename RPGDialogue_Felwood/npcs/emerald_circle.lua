@@ -37,7 +37,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_kk_default", text = "Patience, mostly, and a strong stomach, and a willingness to sit with a furbolg who'd rather bite you than talk. The Emerald Circle doesn't care whether you came from Darnassus or Thunder Bluff, only whether you'll stay when the Deadwood come howling over the ridge." } },
       choices = {
-        { text = "I'll stay. This forest needs druids who stay.", next = "BACK", reply = "Then you'll be the third this year who said so, and I'm hoping you'll be the first who means it. There's a bedroll by the east wall.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stay. This forest needs druids who stay.", next = "BACK", reply = "You're the third this year to say so, and I'm hoping you'll be the first who means it. There's a bedroll by the east wall.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll help, but I won't die for a lost forest.", next = "BACK", reply = "Honest, at least, and honesty's in short supply out here. Help, then, and leave when you must; the forest won't hold it against you, and neither will I.", fx = { align = { honor = -1 } } },
         { text = "Why do the Circle's cities send so few?", next = "d_circle2" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -60,7 +60,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've an hour before the light goes and I can't read." },
-        { id = "h_again2", text = "Go on. I'm a better listener than the furbolgs, at least." },
+        { id = "h_again2", text = "I'm a better listener than the furbolgs, at least." },
       },
       choices = {
         { text = "What's wrong with the Winterfall?", next = "winterfall" },
@@ -123,7 +123,7 @@ P:NPC {
     },
 
     deadwood = {
-      lines = { { id = "dw_default", text = "Because the corruption got into them through the water and the wood, and it took everything except their anger. They used to be a gentle tribe, and that's the part I find hardest, that the gentlest fell first." } },
+      lines = { { id = "dw_default", text = "Through the water and the wood, that's how the corruption got into them, and it took everything except their anger. They were a gentle tribe once. That's the part I find hardest: the gentlest fell first." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
@@ -135,7 +135,7 @@ P:NPC {
       },
     },
     friend = {
-      lines = { { id = "fr_default", text = "Then you've done what most of the Circle never manages. Go to the hold and let them feed you honey, and don't refuse it, because a Timbermaw takes a refused meal very personally." } },
+      lines = { { id = "fr_default", text = "You've done what most of the Circle never manages. Go to the hold and let them feed you honey, and don't refuse it, because a Timbermaw takes a refused meal very personally." } },
       choices = { { text = "I'll eat the honey, then.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     cenarius = {

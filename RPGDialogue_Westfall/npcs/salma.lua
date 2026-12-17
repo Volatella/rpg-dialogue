@@ -144,7 +144,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A few onions and a row of okra behind the house, and they come up small and bitter in this dust. Saldean says the earth's given up, but I tell him it's only tired, the same as the rest of us." } },
       choices = {
-        { text = "Keep sowing your rows. Steady work brings the soil back.", next = "BACK", reply = "That's what I tell Saldean, and he never listens. Steady and patient, like a pot on the boil.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep sowing your rows. Steady work brings the soil back.", next = "BACK", reply = "I tell Saldean so, and he never listens. Steady and patient, like a pot on the boil.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the wild herbs take that plot. They know this dust better.", next = "BACK", reply = "Herbs would be nice, dear, but you can't make a stew of herbs alone. I'll keep my onions.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -275,7 +275,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! There's stew on the stove for anyone hungry, shaman or no. Sit down and eat." },
       },
       again = {
-        { id = "h_again", text = "What else, then? Sit yourself down and ask while I stir." },
+        { id = "h_again", text = "Sit yourself down while I stir." },
         { id = "h_again2", text = "Anything more? The pot won't mind waiting, or not much." },
       },
       choices = {

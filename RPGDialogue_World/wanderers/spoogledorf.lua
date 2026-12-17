@@ -46,9 +46,9 @@ P:NPC {
           text = "Look at you! You've seen a few things since you last climbed those stairs, I can tell by how you stand. Uber Town could use someone like you." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time. The ledgers can wait, they always do." },
-        { id = "h_again2", text = "Ask away. Nobody else asks an old gnome anything except the way to the tram." },
-        { id = "h_again3", text = "Go on, then. I like a good talk more than a good sum, and I like a good sum a great deal." },
+        { id = "h_again", text = "I've time. The ledgers can wait, they always do." },
+        { id = "h_again2", text = "Nobody else asks an old gnome anything except the way to the tram, so please, carry on." },
+        { id = "h_again3", text = "Please, keep talking. I like a good talk more than a good sum, and I like a good sum a great deal." },
       },
       choices = {
         { text = "Where does a name like Spoogledorf come from?", next = "name" },

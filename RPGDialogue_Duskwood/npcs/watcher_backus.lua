@@ -102,8 +102,8 @@ P:NPC {
           text = "Worst hour of the night to be on this road. The worgen come down from the hills, and the dead come up out of Raven Hill, and I'm stuck between the two." },
       },
       again = {
-        { id = "h_again", text = "What else? Say it close and quiet, friend; the trees on this road have ears I don't trust." },
-        { id = "h_again2", text = "Go on, but watch the trees while you talk." },
+        { id = "h_again", text = "Say it close and quiet, friend; the trees on this road have ears I don't trust." },
+        { id = "h_again2", text = "Watch the trees while you talk." },
       },
       choices = {
         { text = "Stitches won't walk your road again, Backus.", next = "dd_backus_s", when = { killed = { name = "Stitches" } } },
@@ -129,11 +129,11 @@ P:NPC {
     },
     secret_why = {
       big = true,
-      lines = { { id = "sw_default", text = "Because it's bigger than Darkshire, and the council would sit on it for a month arguing, and Trias moves faster. Tell me straight, do you think I'm doing wrong?" },
+      lines = { { id = "sw_default", text = "The council would sit on it for a month arguing, and Trias moves faster; this is bigger than Darkshire. Tell me straight, do you think I'm doing wrong?" },
       },
       choices = {
         { text = "Yes. Your oath is to the Watch first.", next = "BACK", reply = "Maybe so, and if the commander ever finds out, I'll tell her the same thing I told you. But the Defias don't wait on oaths, and I'd rather be wrong and useful.", fx = { align = { order = 1 } } },
-        { text = "No. Do what works, and let the council argue.", next = "BACK", reply = "That's what I tell myself on the long walks out here, and it's good to hear it in someone else's voice. Just keep my name out of it, as we agreed.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "No. Do what works, and let the council argue.", next = "BACK", reply = "I tell myself so on the long walks out here, and it's good to hear it in someone else's voice. Just keep my name out of it, as we agreed.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I'm not one to judge.", next = "BACK" },
       },
     },
@@ -146,7 +146,7 @@ P:NPC {
       },
     },
     trias_cheese = {
-      lines = { { id = "tc_default", text = "That's what the sign says, and I'd keep believing it, if I were you. Some questions are safer left unasked in Stormwind." },
+      lines = { { id = "tc_default", text = "The sign says so, and I'd keep believing it, if I were you. Some questions are safer left unasked in Stormwind." },
       },
       choices = { { text = "Understood. Something else.", next = "BACK", fx = { trait = { discreet = 1 } } } },
     },

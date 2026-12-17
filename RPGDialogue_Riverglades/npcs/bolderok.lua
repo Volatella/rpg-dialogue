@@ -293,7 +293,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Little one has more questions? Jom-jom will try to answer." },
         { id = "h_again2", text = "Jom-jom is listening. Jom-jom is also watching for robe men." },
-        { id = "h_again3", text = "Ask, little one, but ask quiet." },
+        { id = "h_again3", text = "Quiet, little one, if you got more to ask." },
       },
       choices = {
         { text = "Who was your friend?", next = "friend" },
@@ -331,7 +331,7 @@ P:NPC {
     },
     alone = {
       lines = {
-        { id = "al_default", text = "Because Clugfist would say no, and Clugfist says no very loudly. Jom-jom is big, so Jom-jom thought it would be easy." },
+        { id = "al_default", text = "Jom-jom is big! Jom-jom thought it would be easy. And Clugfist would say no, very loudly, so Jom-jom did not ask." },
       },
       choices = {
         { text = "That can't have been easy.", next = "alone_easy" },

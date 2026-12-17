@@ -98,7 +98,7 @@ P:NPC {
     },
     d2_guns = {
       lines = {
-        { id = "d2_guns_1", text = "Because a gun tells the whole forest where you are, and a deathstalker's whole trade is that nobody knows where she is. Faerleia's people go into Pyrewood at night, and one shot would bring every worgen in the village down on them." },
+        { id = "d2_guns_1", text = "A gun tells the whole forest where you are, and a deathstalker's trade is that nobody knows where she is. Faerleia's people creep into Pyrewood at night. One shot and every worgen in the village would come down on them." },
       },
       choices = {
         { text = "And in an open fight?", next = "d2_guns2" },
@@ -155,7 +155,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask while the glue dries." },
-        { id = "h_again2", text = "Go on, then. I can talk and string a bow at once." },
+        { id = "h_again2", text = "I can talk and string a bow at once." },
       },
       choices = {
         { text = "A bowyer should tell a buyer when a draw is too heavy.", next = "BACK", reply = "I always do, even when it costs me the sale. A torn shoulder never made anyone a better shot.", fx = { align = { honor = 1 } } }, -- dp_stance

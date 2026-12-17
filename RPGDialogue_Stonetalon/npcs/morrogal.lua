@@ -52,8 +52,8 @@ P:NPC {
           text = "Child of the Earth Mother, you'll feel it in your hooves before I say a word. The ground here is not easy, and I cannot yet say why." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? I am listening, to you and to the stone both." },
-        { id = "h_again2", text = "Ask. Talking helps me think, and the earth is in no hurry." },
+        { id = "h_again", text = "I am listening, {class}, to you and to the stone both." },
+        { id = "h_again2", text = "Talking helps me think, and the earth is in no hurry." },
       },
       choices = {
         { text = "What are the earthen?", next = "earthen" },
@@ -80,7 +80,7 @@ P:NPC {
     },
     earthen_fear = {
       lines = {
-        { id = "ef_default", text = "Because a thing that can shape mountains can unshape them, {class}. An earthen woken by kobolds, hungry and half mad from its sleep, is not a thing I want walking out into Stonetalon." },
+        { id = "ef_default", text = "Hands that shape mountains can unshape them, {class}. An earthen woken by kobolds, hungry and half mad from its sleep, is not a thing I want walking out into Stonetalon." },
       },
       choices = {
         { text = "Do you know what the titans wanted?", next = "earthen_titans" },
@@ -202,7 +202,7 @@ P:NPC {
         { id = "go_default", text = "Not yet, no, and I have weighed that, as the Earth Mother weighs the seasons. But when he wakes he'll be weak, and after that he won't, and I'll not gamble Stonetalon on hoping he wakes kind." },
       },
       choices = {
-        { text = "Better to strike first than mourn later.", next = "BACK", reply = "That's what Maggran would say, and he's buried more braves than I have. I'll hear you, though it sits heavy on me.", fx = { align = { light = -1 } } },
+        { text = "Better to strike first than mourn later.", next = "BACK", reply = "Maggran would say so, and he's buried more braves than I have. I'll hear you, though it sits heavy on me.", fx = { align = { light = -1 } } },
         { text = "It feels wrong to slay a sleeper.", next = "BACK", reply = "It does, and I'm glad someone else feels it. The Earth Mother does not love a blow struck in the dark, even at a monster.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

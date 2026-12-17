@@ -50,13 +50,13 @@ P:NPC {
           text = "Your people thank me politely and then go back to their crypts, and I don't blame them. A forest is a slow promise, and the dead have heard a great many promises." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? I'm in no hurry, and neither are the trees." },
-        { id = "h_again2", text = "Go on, friend. I was only listening to the pines." },
+        { id = "h_again", text = "I'm in no hurry, and neither are the trees." },
+        { id = "h_again2", text = "I was only listening to the pines, friend. Speak." },
         { id = "h_again3", when = { race = "Tauren" }, text = "Ask what you like, child of the plains. It's good to talk in our own way for a while." },
       },
       choices = {
         { text = "What's wrong with Silverpine?", next = "forest" },
-        { text = "Why would a tauren help the Forsaken?", next = "why" },
+        { text = "A tauren, helping the Forsaken? I didn't expect that.", next = "why" },
         { text = "What did Tonga's shell tell you?", next = "shell", when = { questDone = TODO_QUEST("Mura Runetotem") } },
         { text = "What did you ask Tonga to send?", next = "shell_before", when = { ["not"] = { questDone = TODO_QUEST("Mura Runetotem") } } },
         { text = "How do the Forsaken treat you here?", next = "neighbours" },
@@ -94,7 +94,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "w_default", text = "Because Cairne Bloodhoof gave his word to the Warchief, and the Warchief gave his to the Dark Lady, and a Runetotem keeps the words her elders give. Also because a forest is a forest, whoever lives in it, and this one is crying out." } },
+      lines = { { id = "w_default", text = "Cairne Bloodhoof gave his word to the Warchief, the Warchief gave his to the Dark Lady, and a Runetotem keeps the words her elders give. And a forest is a forest, whoever lives in it. This one is crying out." } },
       choices = {
         { text = "Do all the tauren feel that way?", next = "why_tauren" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -198,7 +198,7 @@ P:NPC {
       },
     },
     home_back = {
-      lines = { { id = "hb_default", text = "Because Mulgore doesn't need me, and this place does. The Earth Mother gave us the plains, but I don't think she meant for us to stay inside them forever, and somebody of our people ought to be here when the Forsaken finally ask for help." } },
+      lines = { { id = "hb_default", text = "Mulgore does not need me, and this place does. The Earth Mother gave us the plains, but I do not think she meant us to stay inside them forever. Someone of our people should be here when the Forsaken finally ask for help." } },
       choices = {
         { text = "I'm glad it's you, Mura.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -262,7 +262,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a long walk ahead and I'd like to start it before dark." },
-        { id = "h_again2", text = "Go on, then. I always have time for a friend, or something like a friend." },
+        { id = "h_again2", text = "I always have time for a friend, or something like a friend." },
       },
       choices = {
         { text = "Do you ever read the letters you carry?", next = "as_read" },
@@ -401,7 +401,7 @@ P:NPC {
 
     satchel = {
       lines = {
-        { id = "sa_default", text = "Then you know it holds the post, and a spare pair of socks, and a very old biscuit. I'd be grateful if you kept that knowledge to yourself, since it's a private biscuit." },
+        { id = "sa_default", text = "You know it holds the post, and a spare pair of socks, and a very old biscuit. I'd be grateful if you kept that knowledge to yourself, since it's a private biscuit." },
         { id = "sa_quest", when = { questActive = TODO_QUEST("The Deathstalkers") }, text = "Do you, now? Then you'll know there's a letter of introduction in it with my name on, and that it introduces me, and nobody else, to people you won't ever meet." },
       },
       choices = {

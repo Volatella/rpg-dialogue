@@ -31,8 +31,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because they'd throw it, and you with it, somewhere over Stranglethorn, and I'd have to explain that to the flight master in Booty Bay. They smell things the rest of us can't, and the smell on your sort sets them screaming in the roost all night." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because they'd throw it, and you with it, somewhere over Stranglethorn, and they're halfway to trying now just from seeing it on the roost steps. They smell things the rest of us can't, so take your demon down the hill before they start screaming, or nobody in Darkshire sleeps tonight." },
+        { id = "xlock_default", text = "Somewhere over Stranglethorn they'd throw it, and you with it, and I'd have to explain that to the flight master in Booty Bay. Gryphons smell things the rest of us can't, and the smell on your sort sets them screaming in the roost all night." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Look at them. They're halfway to throwing it over Stranglethorn now, and you with it, just from seeing it on the roost steps. They smell things the rest of us can't. Take your demon down the hill before they start screaming, or nobody in Darkshire sleeps tonight." },
       },
       choices = {
         { text = "Then it walks. Your birds know best.", next = "BACK", reply = "Thank you, truly, and the birds will thank you by not screaming. There's a decent road east, if you keep to it.", fx = { align = { order = 1 } } },
@@ -74,8 +74,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because they howl from every side at once, and a gryphon can't see where the danger's coming from in this dark. I've lost two birds to bolting this year, and both of them were good, steady flyers before." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because they howl from every side at once, and a gryphon can't see where the danger's coming from in this dark. Your {pet} has my birds watching it too, {class}, so keep it on the far side of the roost." },
+        { id = "xhuntcl_default", text = "Two good, steady flyers lost to bolting this year. Wolves howl from every side at once, and in this dark a gryphon can't tell where the danger's coming from." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wolves howl from every side at once, and in this dark a gryphon can't tell where the danger's coming from. Your {pet} has my birds watching it too, {class}, so keep it on the far side of the roost." },
       },
       choices = {
         { text = "I'll hunt the wolves near the roost so the birds can rest.", next = "BACK", reply = "Would you? Then I'll sleep through a night for once, and so will they. Thank you.", fx = { align = { honor = 1 } } },
@@ -129,7 +129,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The birds want their supper." },
-        { id = "h_again2", text = "Go on, then, since it's quiet in here for once." },
+        { id = "h_again2", text = "It's quiet in here for once, so ask away." },
       },
       choices = {
         { text = "I need a flight.", next = "BUSINESS" },
@@ -148,7 +148,7 @@ P:NPC {
       },
     },
     a = {
-      lines = { { id = "a_default", text = "Because they can't see through the canopy, and a gryphon that can't see the ground is a frightened gryphon. They fly high over Duskwood and they don't come down until Darkshire's lamps are under them." } },
+      lines = { { id = "a_default", text = "Only Darkshire's lamps bring them down. A gryphon that can't see the ground is a frightened gryphon, and nothing sees through that canopy, so they fly high over Duskwood until the lamps are under them." } },
       choices = {
         { text = "You must have lost a gryphon or two.", next = "a2" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -204,7 +204,7 @@ P:NPC {
       choices = {
         { text = "A blade should be sold for what it is, not what it promises.", next = "BACK", reply = "That's why I tell every buyer no sword is enough for these woods. They buy one anyway, but at least they know.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell them the blade's blessed; frightened folk pay more.", next = "BACK", reply = "Frightened folk who trust a lie end up in Tranquil Gardens. I'll not have their ghosts blaming my forge.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Then I'll fight with honest steel and lightning both.", next = "BACK", reply = "Then you'll last longer than most, and I'll sell you the steel to do it with. The lightning's your business.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll fight with honest steel and lightning both.", next = "BACK", reply = "Both? You'll last longer than most, and I'll sell you the steel to do it with. The lightning's your business.", fx = { align = { honor = 1 } } },
         { text = "If nothing's ever enough, there's no point bothering.", next = "BACK", reply = "Then don't bother, and see how long you last. I'll keep selling to the ones who do.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -227,7 +227,7 @@ P:NPC {
         { id = "xmage_default", text = "A short blade, always, because spells run out and a worgen doesn't wait for you to catch your breath. I sold a dagger to a mage from Stormwind last autumn, and he laughed at me, and he came back a month later and bought a second one without saying a word." },
       },
       choices = {
-        { text = "Then I'll buy the dagger, Gavin, and learn to use it.", next = "BACK", reply = "Then you'll be the first mage who listened the first time. Keep it close, and keep it sharp.", fx = { align = { order = 1 } } },
+        { text = "Then I'll buy the dagger, Gavin, and learn to use it.", next = "BACK", reply = "The first mage who listened the first time! Keep it close, and keep it sharp.", fx = { align = { order = 1 } } },
         { text = "If my spells run out, a dagger won't save me.", next = "BACK", reply = "It might, if you stop laughing long enough to draw it. The one from Stormwind learned that.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Gavin.", next = "BACK" },
       },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "xrogue_default", text = "They'll bite, if you put them in the right place, which is under the arm or behind the knee, and not in the back like your lot always want to. A worgen's back is all muscle and fur, and the last man who tried it is buried up by the cemetery road." },
       },
       choices = {
-        { text = "Then I'll face it and go for the knee.", next = "BACK", reply = "Then you'll come back, which is more than the last one did. The knee, remember.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll face it and go for the knee.", next = "BACK", reply = "Face first, knee first, and you'll come back, which is more than the last one did.", fx = { align = { honor = 1 } } },
         { text = "The back has always served me, Gavin.", next = "BACK", reply = "It has, I'm sure, against men. Worgen are another matter, and I'll say a word at your grave.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Gavin.", next = "BACK" },
       },
@@ -309,8 +309,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Swords and axes, and none of them enough against what's in the wood. Your lightning might help." },
       },
       again = {
-        { id = "h_again", text = "What else?" },
-        { id = "h_again2", text = "Ask. I'm only grinding an edge." },
+        { id = "h_again", text = "Something more?" },
+        { id = "h_again2", text = "I'm only grinding an edge." },
       },
       choices = {
         { text = "Show me your weapons.", next = "BUSINESS" },

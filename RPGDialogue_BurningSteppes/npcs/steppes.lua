@@ -102,7 +102,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because the earth was my Flight's long before your people learned to speak to it, and it remembers whom it served first. Pray to your spirits as much as you like, little one, but when the mountain shakes, ask yourself whose breath is moving it." } },
+      lines = { { id = "xhsham_default", text = "Ask yourself, little one, when the mountain shakes, whose breath is moving it. The earth was my Flight's long before your people learned to speak to it, and it remembers whom it served first. Pray to your spirits as much as you like." } },
       choices = {
         { text = "The elements serve no master, dragon. Not even yours.", next = "BACK", reply = "Brave words, little one, and the earth has heard braver from shamans now buried beneath it. We shall see whom it obeys when it is asked.", fx = { align = { honor = 1 } } },
         { text = "Then perhaps your Flight and I could come to terms.", next = "BACK", reply = "Terms? Mortals always want terms when they glimpse the size of what they face. Bring me something useful first, and then we shall discuss them.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -128,7 +128,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "You are still here, mortal, and still talking. Go on, then; amuse me." },
-        { id = "h_again2", text = "Speak. My patience is long, but my appetite is longer." },
+        { id = "h_again2", text = "My patience is long, but my appetite is longer." },
       },
       choices = {
         { text = "What are you?", next = "who" },
@@ -186,7 +186,7 @@ P:NPC {
     },
 
     devour = {
-      lines = { { id = "d_default", text = "Because a dead mortal fetches me nothing, and a living one might fetch me a hoard. Do not mistake my patience for affection, little one." } },
+      lines = { { id = "d_default", text = "A living mortal might fetch me a hoard, and a dead one fetches me nothing. Do not mistake my patience for affection, little one." } },
       choices = {
         { text = "Charming. Let's move on.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I'm not afraid of you.", next = "BACK", fx = { trait = { brave = 1 }, affinity = -1 } },

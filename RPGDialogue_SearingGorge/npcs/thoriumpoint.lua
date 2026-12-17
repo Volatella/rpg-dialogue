@@ -179,7 +179,7 @@ P:NPC {
     },
     dd_of_rep = {
       lines = {
-        { id = "dd_of_rep1", text = "Because ye've brought us what we asked for an' never once asked what it was for, which is more than Thaurissan's heirs ever gave us. The Brotherhood remembers who comes back, an' ye've come back often enough that the smiths have stopped hidin' their good tongs when ye walk in." },
+        { id = "dd_of_rep1", text = "Ye came back, that's the whole of it. Ye've brought us what we asked for an' never once asked what it was for, which is more than Thaurissan's heirs ever gave us, an' the smiths have stopped hidin' their good tongs when ye walk in." },
       },
       choices = {
         { text = "Your Brotherhood has earned my trust in return.", next = "BACK", reply = "Then we're square, an' that's the best a Dark Iron can say tae anyone. Mind ye keep it so.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -420,7 +420,7 @@ P:NPC {
       },
     },
     prej_why = {
-      lines = { { id = "prejwhy_default", text = "Because the Firelord doesnae let ye sit down, an' I mean that true. We worked the forges till our hands blistered for a fire spirit who'd have burnt us without a thought, an' when the Brotherhood walked out, I walked wi' them." } },
+      lines = { { id = "prejwhy_default", text = "Have ye ever stood at a forge till yer hands blistered, for a fire spirit who'd burn ye without a thought? The Firelord doesnae let ye sit down, an' I mean that true. When the Brotherhood walked out, I walked wi' them." } },
       choices = {
         { text = "That took courage. More than Ironforge credits.", next = "BACK", reply = "Thank ye, friend, though it didnae feel like courage at the time. It felt like bein' too tired tae carry one more cart.", fx = { align = { light = 1 } } },
         { text = "You served Ragnaros once. Some will never forget it.", next = "BACK", reply = "Some won't, an' I've made my peace wi' it. I'll sit down, all the same.", fx = { align = { light = -1 } } },
@@ -517,7 +517,7 @@ P:NPC {
       again = { { id = "h_again", text = "Aye? Ask quick, I've just got comfy." } },
       choices = {
         { text = "What keeps you up on those long nights?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "Why are you always resting?", next = "resting" },
+        { text = "You never seem to be on your feet, Hansel.", next = "resting" },
         { text = "Lolo seems an easy enough master to work for.", next = "lolo" },
         { text = "What's the worst beast out in the Gorge?", next = "lizards" },
         { text = "What did you do inside the mountain?", next = "mountain" },
@@ -535,7 +535,7 @@ P:NPC {
       },
     },
     resting = {
-      lines = { { id = "r_default", text = "Because for a long time I couldnae. Down in the mountain ye stood till ye dropped, so now I sit when I like, an' every time I sit, it's a wee bit o' freedom." } },
+      lines = { { id = "r_default", text = "Down in the mountain ye stood till ye dropped. For a long time I couldnae sit at all, so now I sit when I like, an' every time I do, it's a wee bit o' freedom." } },
       choices = {
         { text = "Then sit, Hansel. You've earned the chair.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -651,7 +651,7 @@ P:NPC {
     },
     dw_why = {
       lines = {
-        { id = "dw_why_default", text = "Because we're smiths, no' slaves, an' the Firelord's no' a master any dwarf should have. Thaurissan called Ragnaros up tae win a war against Ironforge, an' he lost the war an' gained a god who's been workin' our people tae death ever since." },
+        { id = "dw_why_default", text = "Smiths, no' slaves, that's what we are, an' the Firelord's no' a master any dwarf should have. Thaurissan called Ragnaros up tae win a war against Ironforge, an' he lost the war an' gained a god who's been workin' our people tae death ever since." },
       },
       choices = {
         { text = "What happened to Thaurissan?", next = "dw_why2" },
@@ -951,7 +951,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "In blood, as my father paid, and in fear, so that they remember who came for them. You're a warrior, so you understand that some debts are only settled with steel, and that is all I will say of it." } },
       choices = {
         { text = "Vengeance won't bring your father back, Kalaran.", next = "BACK", reply = "No, it won't, and I know it. But it will let me sleep, and that's all I'm asking for.", fx = { align = { light = 1 } } },
-        { text = "Then we'll settle the debt in blood together.", next = "BACK", reply = "Then you're the arm I've been waiting for. Bring me what I ask, and we'll see it done.", fx = { align = { light = -1 } } },
+        { text = "Then we'll settle the debt in blood together.", next = "BACK", reply = "You're the arm I've been waiting for. Bring me what I ask, and we'll see it done.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1052,7 +1052,7 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR" }, text = "A warrior. Good, for I need a strong arm against the Dark Iron, and one that won't hesitate when the moment comes to strike." },
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter. Then you know how to follow a quarry for days and wait for the right moment, which is a skill I have had to learn." },
       },
-      again = { { id = "h_again", text = "What else? We have work to do." } },
+      again = { { id = "h_again", text = "Say it, and then we move. We have work to do." } },
       choices = {
         { text = "Tell me about your father.", next = "father" },
         { text = "Which Dark Iron? The Brotherhood?", next = "which" },

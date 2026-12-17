@@ -170,7 +170,7 @@ P:Pool {
       },
       choices = {
         { text = "Nothing. Kindness doesn't need paying back.", next = "BACK", reply = "Then it is a strange coin, master, and I will hold it carefully until I understand what it buys.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "Loyalty. That's what praise buys from a servant.", next = "BACK", reply = "Then you have paid twice, master, because you had my loyalty already. I will keep the second payment with the first.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Loyalty. That's what praise buys from a servant.", next = "BACK", reply = "You have paid twice, master, because you had my loyalty already. I will keep the second payment with the first.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:Pool {
     binding_fight = {
       narr = "It lifts one shackled fist and looks at it, turning it slowly in the air.",
       lines = {
-        { id = "bf_default", text = "Because that is the binding, master. I came through the circle wild, and you had to strike me down before you could call me back as a servant. You did both, and I have been yours since." },
+        { id = "bf_default", text = "You struck me down, master, and then you called me back as a servant. I came through the circle wild, and you did both. That is the binding, and I have been yours since." },
       },
       choices = {
         { text = "So I had to beat you before you'd obey.", next = "binding_circle" },
@@ -460,7 +460,7 @@ P:Pool {
         { id = "ec_default", text = "There is the Burning Blade, and the cultists who want to bring the Legion back, and the ones in the Scholomance who serve the dead. They have voidwalkers too, master, and when we fight them, I am fighting myself, and I always win." },
       },
       choices = {
-        { text = "Why do you always win?", next = "BACK", reply = "Because theirs are held by fear, master, and I am held by you, and there is a difference, though I could not tell you what it weighs.", fx = { affinity = 1, learn = { "scholomance" } } },
+        { text = "Why do you always win?", next = "BACK", reply = "Theirs are held by fear, master. I am held by you. There is a difference, though I could not tell you what it weighs.", fx = { affinity = 1, learn = { "scholomance" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -522,7 +522,7 @@ P:Pool {
       },
       choices = {
         { text = "They were enemies. Their souls are mine to spend.", next = "BACK", reply = "Then spend them, master, and I will try to be worth the price, though nobody ever asks the shard.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
-        { text = "I don't spend them lightly. They were people once.", next = "BACK", reply = "Then you are a rarer kind of warlock than most, master. I will remember that they were people.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I don't spend them lightly. They were people once.", next = "BACK", reply = "A rarer kind of warlock than most, master. I will remember that they were people.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -659,7 +659,7 @@ P:Pool {
       },
       choices = {
         { text = "Dalaran's ban was cowardice. Power belongs to whoever can hold it.", next = "BACK", reply = "You can hold a great deal of it, master. I have felt how much, from the inside of the chain.", fx = { align = { order = -1 }, learn = { "dalaran" } } },
-        { text = "The Kirin Tor had reason. I'll keep my doors careful.", next = "BACK", reply = "Then you are a careful warlock, master, and careful warlocks are the ones who live long enough to be old.", fx = { align = { order = 1 }, learn = { "dalaran" } } },
+        { text = "The Kirin Tor had reason. I'll keep my doors careful.", next = "BACK", reply = "Careful warlocks are the ones who live long enough to be old, master. Be one.", fx = { align = { order = 1 }, learn = { "dalaran" } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -731,7 +731,7 @@ P:Pool {
       big = true,
       narr = "It is quiet for a long time, and when it speaks, it speaks very softly, for something so large.",
       lines = {
-        { id = "ae_default", text = "Then you will want more, master, and one day you will have enough, and one day after that there will be something larger than you in the circle. I will be standing between you and it, and I will not ask whether you were right." },
+        { id = "ae_default", text = "One day you will want more, master, and one day you will have enough, and one day after that there will be something larger than you in the circle. I will be standing between you and it, and I will not ask whether you were right." },
       },
       choices = {
         { text = "Power is the only safety a warlock ever has.", next = "BACK", reply = "Then I will help you gather it, master, and I will be the last of your safety when the rest has gone.", fx = { align = { order = -1 }, trait = { stern = 1 } } },
@@ -807,7 +807,7 @@ P:Pool {
         { id = "xo_default", text = "I know, master. Gul'dan's warlocks drank the life out of Draenor to feed their spells, and the land died under them, and your people came through the Dark Portal looking for a new one. You carry their craft, but you were not there." },
       },
       choices = {
-        { text = "I'll use their power without repeating their crimes.", next = "BACK", reply = "Then you will be the first of your people to try it, master, or nearly. Thrall's Horde is watching you to see if it can be done, and so am I.", fx = { align = { light = 1 }, learn = { "thrall" } } },
+        { text = "I'll use their power without repeating their crimes.", next = "BACK", reply = "Few of your people have tried it, master, and fewer managed. Thrall's Horde is watching you to see if it can be done, and so am I.", fx = { align = { light = 1 }, learn = { "thrall" } } },
         { text = "Draenor was weak. The strong took what they needed.", next = "BACK", reply = "Then I hope you never meet anything stronger, master, though if you do, I will be in front of it.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -844,10 +844,10 @@ P:Pool {
     xhuman_wrong = {
       big = true,
       lines = {
-        { id = "xhw_default", text = "Because I see you when no one else does, master. I have watched you give your bread to a beggar in Westfall and set a lost child on the right road, with me looming behind you so that she ran the whole way. A monster would not have bothered to point." },
+        { id = "xhw_default", text = "I see you when no one else does, master. I watched you give your bread to a beggar in Westfall, and set a lost child on the right road, with me looming behind you so that she ran the whole way. A monster would not have bothered to point." },
       },
       choices = {
-        { text = "Stormwind needs warlocks, whether it admits it or not.", next = "BACK", reply = "Then you will be the warlock it needs, master, and I will be the thing behind you that nobody looks at.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "Stormwind needs warlocks, whether it admits it or not.", next = "BACK", reply = "Be the warlock it needs, master, and I will be the thing behind you that nobody looks at.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "The king's law is the law. I'll keep my head down.", next = "BACK", reply = "Then I will keep mine down too, master, though it is very large and hard to hide.", fx = { align = { order = 1 }, trait = { witty = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -874,7 +874,7 @@ P:Pool {
       big = true,
       narr = "It is still for a long moment, and the shadows at its edges draw in tight.",
       lines = {
-        { id = "gr_default", text = "Then you will need many shards, master, and a circle drawn very carefully, and you will need me in front of you when the thing comes through. The infernal is only stone and fire, but the doomguard remembers the Legion, and it will try to kill you before you can bind it." },
+        { id = "gr_default", text = "Many shards, master, and a circle drawn very carefully, and me in front of you when the thing comes through. The infernal is only stone and fire, but the doomguard remembers the Legion, and it will try to kill you before you can bind it." },
       },
       choices = {
         { text = "Will you be jealous, if I keep a doomguard?", next = "BACK", reply = "No, master. The doomguard will want to kill you every moment it serves you, and I will not, so I think I will still be the one standing closest.", fx = { trait = { witty = 1 } } },

@@ -111,7 +111,7 @@ P:NPC {
 
     jp_why = {
       lines = {
-        { id = "jpw_default", narr = "He picks one up and lets it run across the back of his rotting hand.", text = "Because they lived. The plague came through, the city fell, the Scourge walked every street, and the roaches carried on as if nothing had happened. I respect that. Most of us didn't manage it half so well." },
+        { id = "jpw_default", narr = "He picks one up and lets it run across the back of his rotting hand.", text = "Name one other thing that came through it untroubled. The plague came, the city fell, the Scourge walked every street, and the roaches carried on as if nothing had happened. I respect that. Most of us didn't manage it half so well." },
       },
       choices = {
         { text = "That's oddly inspiring.", next = "jp_wh_inspire" },
@@ -158,7 +158,7 @@ P:NPC {
       },
     },
     roaches = {
-      lines = { { id = "ro_default", text = "Because they're the only thing that lived through the plague without complaining. Rats got sick, dogs went mad, birds fell out of the sky, and the roaches just carried on, and I respect that." } },
+      lines = { { id = "ro_default", text = "Rats got sick, dogs went mad, birds fell out of the sky, and the roaches just carried on without a word of complaint. Nothing else lived through the plague like that. I respect it." } },
       choices = {
         { text = "You seem to see something of yourself in them.", next = "roaches_self" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -173,7 +173,7 @@ P:NPC {
     },
     roaches_alone = {
       big = true,
-      lines = { { id = "ra_default", text = "That's what all of us want down here, if we're honest, and most of us aren't. The Dark Lady gave us our minds back, and I'd like to spend mine on something that doesn't hurt." } },
+      lines = { { id = "ra_default", text = "All of us want that down here, if we're honest, and most of us aren't. The Dark Lady gave us our minds back, and I'd like to spend mine on something that doesn't hurt." } },
       choices = {
         { text = "The past is gone. You're right to leave it.", next = "BACK", reply = "Gone, aye, and I'm happy to let it lie. The roaches don't ask me about it, which is why I like them.", fx = { align = { light = -1 } } },
         { text = "Hiding from it won't make it hurt less.", next = "BACK", reply = "Maybe not, but it hurts less down here among the roaches. I'll go back up when I'm ready, if I'm ever ready.", fx = { align = { light = 1 } } },
@@ -379,7 +379,7 @@ P:NPC {
       },
     },
     shades_blue = {
-      lines = { { id = "sb_default", text = "Then you and I understand each other perfectly, and you're welcome at my table whenever you like. Capital blue, I think, with a little silver at the cuff." } },
+      lines = { { id = "sb_default", text = "Ah, you and I understand each other perfectly, and you're welcome at my table whenever you like. Capital blue, I think, with a little silver at the cuff." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     shades_red = {
@@ -518,7 +518,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a ledger that's begging to be balanced, and the dead keep dreadful accounts." },
-        { id = "h_again2", text = "Go on. Whatever you ask, I'll keep as carefully as the vaults, and twice as quietly." },
+        { id = "h_again2", text = "Whatever you ask, I'll keep as carefully as the vaults, and twice as quietly." },
       },
       choices = {
         { text = "What happens to a vault when its owner dies for good?", next = "om_heirs" },
@@ -574,11 +574,11 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     keep_nothing = {
-      lines = { { id = "kn_default", text = "Then you're a poor customer for a bank, and probably a happier person than most of mine. I'll not hold it against you." } },
+      lines = { { id = "kn_default", text = "A poor customer for a bank, then, and probably a happier person than most of mine. I'll not hold it against you." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     keep_forgot = {
-      lines = { { id = "kf_default", text = "Then you've a clean vault and a clean slate, and that's a rare thing in the Undercity. If anything ever comes back to you, bring it here, and I'll keep it safe until you're ready for it." } },
+      lines = { { id = "kf_default", text = "A clean vault and a clean slate, and that's a rare thing in the Undercity. If anything ever comes back to you, bring it here, and I'll keep it safe until you're ready for it." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -668,7 +668,7 @@ P:NPC {
     },
     gv_ap_dark = {
       lines = {
-        { id = "gvad_default", text = "That's what the apothecary said, nearly word for word, and it sounded more convincing coming from him. Still, the Scourge doesn't breathe, and I can't help noticing that a mist only troubles things that do." },
+        { id = "gvad_default", text = "The apothecary said the same, nearly word for word, and it sounded more convincing coming from him. Still, the Scourge doesn't breathe, and I can't help noticing that a mist only troubles things that do." },
       },
       choices = {
         { text = "Then let them aim it at the Scarlets.", next = "BACK", reply = "I'll leave the aiming to the Society. I only make the nozzles." },
@@ -700,8 +700,8 @@ P:NPC {
         { id = "h_notengineer", when = { ["not"] = { profession = "Engineering" } }, text = "You're not an engineer, are you? Pity. Still, mind the bench, it's just been varnished, and the varnish is flammable." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got a fuse burning, but it's a long one." },
-        { id = "h_again2", text = "Go on, ask! I can see a question burning on your face like a short fuse." },
+        { id = "h_again", text = "I've got a fuse burning, but it's a long one. What else?" },
+        { id = "h_again2", text = "I can see a question burning on your face like a short fuse!" },
         { id = "h_again3", text = "Where was I? Oh, yes, you were asking things, and I was answering them. Carry on!" },
       },
       choices = {
@@ -773,7 +773,7 @@ P:NPC {
       },
     },
     magic = {
-      lines = { { id = "ma_default", text = "Because your fireball is gone the moment you've cast it, and my dynamite sits in a crate in Brill for months, waiting patiently for the right Scourge. Besides, anyone can say a word and make a flame, but it takes real love to build one by hand." } },
+      lines = { { id = "ma_default", text = "Love, that's the difference! Anyone can say a word and make a flame, but it takes real love to build one by hand. Your fireball's gone the moment you've cast it, and my dynamite sits in a crate in Brill for months, waiting patiently for the right Scourge." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
@@ -885,7 +885,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'll be here until the next explosion, and so will the wall." },
-        { id = "h_again2", text = "Go on. I've nowhere to be, and if Graham's fuse is as long as he says, neither have you." },
+        { id = "h_again2", text = "Nowhere to be for me, and if Graham's fuse is as long as he says, neither have you." },
       },
       choices = {
         { text = "Sell good powder, even if cheaper stuff would turn more profit.", next = "BACK", reply = "Bad powder kills the customer, and dead customers don't come back. Well, rarely.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -941,7 +941,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tally_loud = {
-      lines = { { id = "tl_default", text = "That's what they all say, just before the wall gets another mark. Stand twice as far back as you think you need to, and then take one more step for me." } },
+      lines = { { id = "tl_default", text = "They all say so, just before the wall gets another mark. Stand twice as far back as you think you need to, and then take one more step for me." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     tally_secret = {
@@ -954,7 +954,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     deaths = {
-      lines = { { id = "dt_default", text = "Then you've the right attitude for this shop, and I'll not waste my breath on warnings, which suits me, since I haven't any breath. Just try not to do it near my shelves; the spirit healers don't mend copper tubing." } },
+      lines = { { id = "dt_default", text = "The right attitude for this shop, then, and I'll not waste my breath on warnings, which suits me, since I haven't any breath. Just try not to do it near my shelves; the spirit healers don't mend copper tubing." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
   },
@@ -1055,14 +1055,14 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? These hides won't scrape themselves, and Dan's no help today." },
-        { id = "h_again2", text = "Go on, then, but I'm working while you talk. A hide doesn't wait for conversation." },
+        { id = "h_again2", text = "I'm working while you talk. A hide doesn't wait for conversation." },
       },
       choices = {
         { text = "A tanner shouldn't waste any part of a hide he's taken.", next = "BACK", reply = "Good. The beast gave it all, and the least we can do is use it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Take the best strip and throw the rest in the canal.", next = "BACK", reply = "And that's why the canal smells as it does. I'd teach you otherwise.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'd guess you miss the smell of the tannery.", next = "smell" },
         { text = "What hides do you work now?", next = "hides" },
-        { text = "Why do you keep running your thumb over that hide?", next = "thumb" },
+        { text = "You keep running your thumb over that hide.", next = "thumb" },
         { text = "What do you think of Brisboise, the tailor?", next = "tailor" },
         { text = "I'm a druid. I wear a bear sometimes.", next = "druid", when = { class = "DRUID" } },
         { text = "Teach me leatherworking.", next = "BUSINESS", when = { profession = "Leatherworking" } },
@@ -1086,7 +1086,7 @@ P:NPC {
     },
 
     thumb = {
-      lines = { { id = "th_default", text = "Because I can't smell it, so I read it by hand instead. A good hide tells you how the beast lived and how it died, and a bad one tells you who skinned it, and it's usually some fool in a hurry." } },
+      lines = { { id = "th_default", text = "No nose left, so my thumb does the smelling. A good hide tells you how the beast lived and how it died, and a bad one tells you who skinned it, and it's usually some fool in a hurry." } },
       choices = {
         { text = "What does a bad skinner do wrong?", next = "thumb_bad" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1109,7 +1109,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     thumb_none = {
-      lines = { { id = "tn_default", text = "Then you're wearing somebody else's work and never thanking them for it, like most folk. Mind you look after those boots, at least." } },
+      lines = { { id = "tn_default", text = "Somebody else's work on your feet, and never a word of thanks for it, like most folk. Mind you look after those boots, at least." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
 
@@ -1181,13 +1181,13 @@ P:NPC {
         { id = "bbll_default", text = "Once, when the first banner was hung in the Royal Quarter, and she looked at it for a very long while without saying a word. I've decided that silence from a banshee is the highest praise there is, because the alternative doesn't bear thinking about." },
       },
       choices = {
-        { text = "Silence from her sounds like praise indeed.", next = "BACK", reply = "That's what I keep telling Arthur Moore, and he keeps laughing at me.", fx = { affinity = 1 } },
+        { text = "Silence from her sounds like praise indeed.", next = "BACK", reply = "I keep telling Arthur Moore so, and he keeps laughing at me.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     bb_li_hem = {
       lines = {
-        { id = "bblh_default", text = "Because it wouldn't hang straight, and a crooked banner over a throne room is a sort of insult, isn't it? In the end I sewed lead shot into the hem, the way we used to weight the old king's curtains, and it has hung like a plumb line ever since." },
+        { id = "bblh_default", text = "Lead shot in the hem fixed it in the end, the way we used to weight the old king's curtains. Until then it wouldn't hang straight, and a crooked banner over a throne room is a sort of insult, isn't it? It has hung like a plumb line ever since." },
       },
       choices = {
         { text = "You really do think of everything.", next = "BACK", reply = "Not everything, my dear, only the hems. Hems are where everyone else stops thinking.", fx = { affinity = 1 } },
@@ -1270,7 +1270,7 @@ P:NPC {
       },
     },
     dead = {
-      lines = { { id = "de_default", text = "Because we fall apart, my dear, and someone has to hold us together. A good robe hides a great deal, and the Forsaken have a great deal to hide." } },
+      lines = { { id = "de_default", text = "Look at us, my dear: we come apart at the seams, and someone has to hold us together. A good robe hides a great deal, and the Forsaken have a great deal to hide." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -1308,7 +1308,7 @@ P:NPC {
     },
 
     caster = {
-      lines = { { id = "ca2_default", text = "Then you're my favourite sort of customer, because you can't escape me. A spellcaster's robe should move like smoke when you cast, and if yours flaps like a sail, you come and see me." } },
+      lines = { { id = "ca2_default", text = "Oh, my favourite sort of customer, because you can't escape me. A spellcaster's robe should move like smoke when you cast, and if yours flaps like a sail, you come and see me." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },

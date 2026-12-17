@@ -47,7 +47,7 @@ P:NPC {
     },
     op_gnomeregan_r1 = {
       lines = {
-        { id = "op_gnomeregan_r1", text = "That's what I think too! A-Me 01 would help, if she weren't busy getting dented in the jungle." },
+        { id = "op_gnomeregan_r1", text = "Yes! A-Me 01 would help, if she weren't busy getting dented in the jungle." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -91,8 +91,8 @@ P:NPC {
         { id = "h_dd_flyer", when = { questDone = TODO_QUEST("Shizzle's Flyer") }, text = "Shizzle's been bragging that you fetched the scales for his flyer, and now he's sure he'll be out of the crater by spring. I've looked at the design, and I'd give it one flight, maybe two, but I hope he proves me wrong." },
       },
       again = {
-        { id = "h_again", text = "What else? I love questions almost as much as I love gears, and nearly as much as a good dark ale." },
-        { id = "h_again2", text = "Ask away! A-Me can't answer back yet, so I'm glad of the company." },
+        { id = "h_again", text = "I love questions almost as much as I love gears, and nearly as much as a good dark ale." },
+        { id = "h_again2", text = "A-Me can't answer back yet, so I'm glad of the company!" },
       },
       choices = {
         { text = "Why build a mechanical ape?", next = "ape" },
@@ -168,9 +168,9 @@ P:NPC {
     },
     next_stance = {
       big = true,
-      lines = { { id = "ns_default", text = "That's what Hol'anyee asked me, though less politely, and I didn't have a good answer. What would you do, if you could learn something nobody has ever known, and the only price was bothering some apes?" } },
+      lines = { { id = "ns_default", text = "Hol'anyee asked me the same, though less politely, and I didn't have a good answer. What would you do, if you could learn something nobody has ever known, and the only price was bothering some apes?" } },
       choices = {
-        { text = "Send A-Me 02. Knowledge builds a better world.", next = "BACK", reply = "That's what I'd like to believe, and you've made me feel much better about the blueprints. A-Me 02 it is, with stronger shoulders this time.", fx = { align = { order = 1 } } },
+        { text = "Send A-Me 02. Knowledge builds a better world.", next = "BACK", reply = "I'd like to believe so, and you've made me feel much better about the blueprints. A-Me 02 it is, with stronger shoulders this time.", fx = { align = { order = 1 } } },
         { text = "Let the apes be. Not every door needs opening.", next = "BACK", reply = "Maybe you're right, and I'll tell A-Me you said so. I'm keeping the blueprints anyway, rolled up under my cot, just in case.", fx = { align = { order = -1 } } },
         { text = "I'd need to think on that.", next = "BACK" },
       },

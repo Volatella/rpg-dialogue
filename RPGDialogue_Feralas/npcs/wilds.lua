@@ -114,7 +114,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Now don't ye be tellin' me the fruit out here belongs to the forest, because I've asked the forest, and it didnae object." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin in the jungle, an' a Forsaken one at that! Put down that hammer a moment an' have a mug, though I've no idea whether ye can taste it." },
       },
-      again = { { id = "h_again", text = "What else, {g:lad|lass}? The mash won't stir itself, and by my beard, it's nearly ready." }, { id = "h_again2", text = "Ask away, I'm only half busy." } },
+      again = { { id = "h_again", text = "The mash won't stir itself, {g:lad|lass}, and by my beard, it's nearly ready. Quick, now." }, { id = "h_again2", text = "Fire away, I'm only half busy." } },
       choices = {
         { text = "Why brew all the way out here?", next = "b1_1" },
         { text = "What's your best brew?", next = "b2_1" },
@@ -135,7 +135,7 @@ P:NPC {
       },
     },
     b1_1 = {
-      lines = { { id = "b1_1_l", text = "Because Feralas grows things ye can't find anywhere else, and a brewer chases flavor the way a hunter chases game. I've found berries here that'd make a Thunderbrew weep." } },
+      lines = { { id = "b1_1_l", text = "Berries, lad! I've found berries out here that'd make a Thunderbrew weep. Feralas grows things ye can't find anywhere else, and a brewer chases flavor the way a hunter chases game." } },
       choices = { { text = "Isn't picking out here dangerous?", next = "b1_2" }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     b1_2 = {
@@ -208,7 +208,7 @@ P:NPC {
   nodes = {
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a giant you fight is a giant that steps on you, boss, and a giant you shrink is a giant you can study, sell or put in a jar! Mind you, I still need somebody big and brave to get close enough to zap 'em, which is where you come in, at a very competitive rate." } },
+      lines = { { id = "xwarcl_default", text = "Ever been stepped on by a giant, boss? I'd rather not be. A giant you shrink is a giant you can study, sell or put in a jar. Mind you, I still need somebody big and brave to get close enough to zap 'em, which is where you come in, at a very competitive rate." } },
       choices = {
         { text = "I'd sooner face a giant honestly than zap it.", next = "BACK", reply = "Honestly, boss? That's very noble, and also very flat, which is what you'll be when it sits on you.", fx = { align = { honor = 1 } } },
         { text = "Shrink it, then smash it. The easy way works fine.", next = "BACK", reply = "Now you're talkin', boss, and I'll throw in a discount on the zapping if you do the smashing.", fx = { align = { honor = -1 } } },
@@ -246,7 +246,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because I'm the brains of this operation, boss, and brains don't get stepped on. You're the feet, and quiet feet at that, so you're the one who gets close enough to zap, and I'm the one who counts what's left." } },
+      lines = { { id = "xrogue_default", text = "Division of labour, boss. I'm the brains of this operation, and brains don't get stepped on. You're the feet, and quiet feet at that. So you get close enough to zap, and I count what's left." } },
       choices = {
         { text = "I'll do it. Someone has to be brave.", next = "BACK", reply = "That's the spirit, boss, and I'll be right here keeping count and cheering from a safe distance.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Brave is for fools. Pay me double.", next = "BACK", reply = "Ha, now you're thinkin' like a goblin, boss, and I'll pay you one and a half, which is double by goblin math.", fx = { align = { honor = -1 } } },
@@ -291,7 +291,7 @@ P:NPC {
           text = "A hunter! Ever thought of taming something that used to be forty feet tall? After my zapper, boss, there's a few around here that are just the right size, and I'm not even chargin' a finder's fee." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Now before you start with the righteous fury, pal, I want to point out that a shrunken giant is a giant that isn't stomping anybody, which is basically charity with a profit margin." },
       },
-      again = { { id = "h_again", text = "What else, boss? Clock's tickin', and every tick costs me a copper, plus interest." }, { id = "h_again2", text = "More questions? Sure, pal, those are free, which is the only free thing on this beach." } },
+      again = { { id = "h_again", text = "Clock's tickin', boss, and every tick costs me a copper, plus interest." }, { id = "h_again2", text = "More questions? Sure, pal, those are free, which is the only free thing on this beach." } },
       choices = {
         { text = "Must you fight the giants, Zorbin?", next = "druid_q", when = { class = "DRUID" } },
         { text = "What giants are giving you trouble, Zorbin?", next = "b1_1" },
@@ -495,7 +495,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Grimtotem", min = 20 } }, text = "The Grimtotem around the cages have grown fewer and more nervous, and I know why. Free the creatures while their keepers are still afraid of you." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The Grimtotem have shamans too, and they use them to cage the creatures of this forest, so prove to me you're different." },
       },
-      again = { { id = "h_again", text = "Ask, and speak gently; the creatures of these woods startle at loud voices, as the kaldorei once startled at the first axes." }, { id = "h_again2", text = "Ask, but quietly." } },
+      again = { { id = "h_again", text = "Gently, now; the creatures of these woods startle at loud voices, as the kaldorei once startled at the first axes." }, { id = "h_again2", text = "Keep it quiet, please." } },
       choices = {
         { text = "Why do the Grimtotem cage them?", next = "b1_1" },
         { text = "You seem at home in these forests, Kindal.", next = "b2_1" },
@@ -517,7 +517,7 @@ P:NPC {
     },
     xorig_track = {
       lines = {
-        { id = "xtr_default", text = "Then you have walked more of these woods than I have, and you will know the hills where the yetis keep their caves. I have seen Grimtotem hunters up there with empty cages, and I would like a tracker's eyes to tell me where they take them. Will you keep watch for me?" },
+        { id = "xtr_default", text = "You have walked more of these woods than I have, and you will know the hills where the yetis keep their caves. I have seen Grimtotem hunters up there with empty cages, and I would like a tracker's eyes to tell me where they take them. Will you keep watch for me?" },
       },
       choices = {
         { text = "I'll tell you anything I find.", next = "BACK", fx = { affinity = 2 } },
@@ -545,7 +545,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "Then you understand why I can't simply walk away. Cenarius gave us this charge, and I mean to keep it." } },
+      lines = { { id = "x_1_l", text = "You understand why I can't simply walk away. Cenarius gave us this charge, and I mean to keep it." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     s_1 = {
@@ -591,7 +591,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They speak to no one, and that is the trouble. They were proud in life and prouder now, but if the earth here remembers what they did, it may answer you." } },
       choices = {
-        { text = "Let the dead rest. I won't disturb them.", next = "BACK", reply = "Then you are wiser than many who come here. The last scholar who went in to question them came out without his voice.", fx = { align = { light = 1 } } },
+        { text = "Let the dead rest. I won't disturb them.", next = "BACK", reply = "Wiser than many who come here. The last scholar who went in to question them came out without his voice.", fx = { align = { light = 1 } } },
         { text = "If they know something, I'll make them talk.", next = "BACK", reply = "Then be careful, because the Highborne were proud in life, and they do not take kindly to being commanded in death.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -600,7 +600,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Old magic, and the echoes of those who used it too freely, and things that should have died with Eldre'Thalas. A warrior who goes in must remember that not every enemy there bleeds, and that some of them were once our own people." } },
       choices = {
-        { text = "Some places should stay sealed. I'll guard the entrances.", next = "BACK", reply = "Then you will be the wall I need, and Elune will be glad of a warrior who knows when not to enter.", fx = { align = { order = 1 } } },
+        { text = "Some places should stay sealed. I'll guard the entrances.", next = "BACK", reply = "Elune will be glad of a warrior who knows when not to enter. You will be the wall I need.", fx = { align = { order = 1 } } },
         { text = "Whatever's in there, I'll cut my way through it.", next = "BACK", reply = "Then go with Elune, but remember that not every enemy there bleeds, and some of them will smile at you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -676,7 +676,7 @@ P:NPC {
     xcl_dm = {
       big = true,
       lines = {
-        { id = "xcl_dm_default", text = "Then you've seen what our ancestors made of their own city, and what it made of them. The satyr Alzzin sank his roots into the eastern gardens and twisted every living thing there to his liking, and I have stood at the edge of those gardens many nights wondering whether the trees still remember being trees." },
+        { id = "xcl_dm_default", text = "You've seen what our ancestors made of their own city, and what it made of them. The satyr Alzzin sank his roots into the eastern gardens and twisted every living thing there to his liking, and I have stood at the edge of those gardens many nights wondering whether the trees still remember being trees." },
       },
       choices = {
         { text = "They remember. The Circle could heal them, given time.", next = "BACK", reply = "Then I hope you are right, and that the Circle sends someone patient enough to try.", fx = { affinity = 1, align = { light = 1 } } },
@@ -714,7 +714,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman among the Sentinels. The Highborne ruins here are full of spirits that never found rest, and I wonder whether they'd speak to you." },
         { id = "h_dd_cages", tags = { "news" }, when = { questDone = TODO_QUEST("Freedom for All Creatures") }, text = "Kindal says the Grimtotem cages are standing empty and the creatures have gone back to the forest, and that you were the one who opened the doors. Elune smiles on that kind of work, and so do I." },
       },
-      again = { { id = "h_again", text = "What else? The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "Speak, friend." } },
+      again = { { id = "h_again", text = "The ruins have waited ten thousand years to tell their story; they can wait while you ask." }, { id = "h_again2", text = "I am listening, friend." } },
       choices = {
         { text = "Can the land around the ruins be healed?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Which ruins do you watch over, Angelas?", next = "b1_1" },
@@ -836,7 +836,7 @@ P:NPC {
       },
       choices = {
         { text = "Victory is all that matters in war.", next = "BACK", reply = "Victory is everything, yes. But I have seen braves win in ways that kept them from sleeping for years afterward, and I would not wish that on you.", fx = { align = { honor = -1 } } },
-        { text = "I'll use my power to protect Mojache.", next = "BACK", reply = "Then you are welcome beside me, and I will trust your power as long as it guards the camp.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll use my power to protect Mojache.", next = "BACK", reply = "Welcome beside me, and I will trust your power as long as it guards the camp.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let us speak of other things.", next = "BACK" },
       },
     },
@@ -857,7 +857,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. I trust a newcomer only as far as their blade has proven, and yours has proven nothing to me yet, Light or no Light." },
         { id = "h_dd_gordunni", tags = { "news" }, when = { killed = { name = "Gordunni", min = 40 } }, text = "The hunters say the Gordunni don't come down to the river so often now, and that you're the reason. The camp breathes a little easier, friend, and so do I." },
       },
-      again = { { id = "h_again", text = "What else do you seek? Ask, and the fire will listen with me." }, { id = "h_again2", text = "Speak, friend." } },
+      again = { { id = "h_again", text = "Whatever you seek, the fire will listen with me." }, { id = "h_again2", text = "Is there more, friend?" } },
       choices = {
         { text = "Should I fight the ogres as a hunter would?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Tell me of the Gordunni.", next = "b1_1" },
@@ -990,7 +990,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Something I can't see, which bothers me, since I like to judge a thing by its hide. The Light holds you together the way good stitching holds armor, I think, and I'd not want to be the one who tests the seams." } },
       choices = {
         { text = "The Light holds me together. I trust it.", next = "BACK", reply = "Then trust it, and I will trust it too, though I will not be the one to test the stitching.", fx = { align = { light = 1 } } },
-        { text = "My own will holds me. The Light only helps.", next = "BACK", reply = "Then your will must be very strong, little one, and I would not want to stand against it.", fx = { align = { light = -1 } } },
+        { text = "My own will holds me. The Light only helps.", next = "BACK", reply = "Your will must be very strong, little one, and I would not want to stand against it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1019,7 +1019,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Your leathers are loud, little one, and a rogue in loud leather is a rogue who doesn't live long. The hides from these forests are soft and strong, and armor worked from them moves like the wind and whispers like the grass." } },
       choices = {
-        { text = "Quality is worth the wait.", next = "BACK", reply = "Then you will have the finest leather in Feralas, though you may wait a while for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Quality is worth the wait.", next = "BACK", reply = "The finest leather in Feralas will be yours, though you may wait a while for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll make do with what I've got.", next = "BACK", reply = "Then make do, little one, but come back when you are ready, and I will make you something worth wearing.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -1059,10 +1059,10 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid. You wear the hide of the bear when you choose, so you'll hardly need mine, but I'd be glad to hear what you think of my work." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken in plate. You'll not want my leather, I suppose, but I'd like to know what keeps one of the dead walking, since it isn't anything I can stitch." },
       },
-      again = { { id = "h_again", text = "Anything else, friend? The hides will keep, as the Earth Mother keeps us." }, { id = "h_again2", text = "Ask away." } },
+      again = { { id = "h_again", text = "Anything else, friend? The hides will keep, as the Earth Mother keeps us." }, { id = "h_again2", text = "What's on your mind now?" } },
       choices = {
         { text = "Armor worthy of hunters honours the beast.", next = "BACK", reply = "It does. Hadoken would agree.", fx = { align = { honor = 1 } } },
-        { text = "Armor is armor. Just make it strong.", next = "BACK", reply = "Then you will never wear anything I make.", fx = { align = { honor = -1 } } },
+        { text = "Armor is armor. Just make it strong.", next = "BACK", reply = "Not in anything I make, you won't.", fx = { align = { honor = -1 } } },
         { text = "What makes a good hide?", next = "b1_1" },
         { text = "So you know Hadoken.", next = "b2_1" },
         { text = "Is it wrong to hunt for profit?", next = "s_1" },

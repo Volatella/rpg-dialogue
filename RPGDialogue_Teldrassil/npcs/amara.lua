@@ -64,8 +64,8 @@ P:NPC {
           text = "You are a long way from your own lands, and this road is not for you. Turn back the way you came, and quickly." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask, {class}? Speak while we ride, and keep one eye on the trees, as every Sentinel learns to." },
-        { id = "h_again2", text = "Ask, and then let me return to watching the trees. The Gnarlpine are patient, and they wait for us to look away." },
+        { id = "h_again", text = "Talk while we ride, {class}, and keep one eye on the trees, as every Sentinel learns to." },
+        { id = "h_again2", text = "Quickly, and then let me return to watching the trees. The Gnarlpine are patient, and they wait for us to look away." },
       },
       choices = {
         { text = "The Gnarlpine fight differently since Ursal died.", next = "dd_ursal", when = { questDone = TODO_QUEST("Ursal the Mauler") } },
@@ -82,7 +82,7 @@ P:NPC {
 
     road = {
       lines = {
-        { id = "ro_default", text = "Because this road is how Dolanaar eats, and how the Temple hears from the rest of the island, and how our young walk to the city for their first lessons. A road nobody guards becomes a road nobody uses." },
+        { id = "ro_default", text = "A road nobody guards becomes a road nobody uses. This one is how Dolanaar eats, how the Temple hears from the rest of the island, and how our young walk to the city for their first lessons." },
       },
       choices = {
         { text = "Why have the Gnarlpine turned to ambush?", next = "road_why" },
@@ -105,7 +105,7 @@ P:NPC {
       },
       choices = {
         { text = "The road comes first. I'll do what's needed.", next = "BACK", reply = "The road does come first, and I am glad you understand it. Do what you must, and I will do the praying for both of us.", fx = { align = { light = -1 } } },
-        { text = "I'll fight them, but I'll pray for them too.", next = "BACK", reply = "Then you have the heart of a {g:priest|priestess} under that {class}'s gear, and Elune will see it. Go gently, even with a blade drawn.", fx = { align = { light = 1 } } },
+        { text = "I'll fight them, but I'll pray for them too.", next = "BACK", reply = "There is a {g:priest|priestess}'s heart under that {class}'s gear, and Elune will see it. Go gently, even with a blade drawn.", fx = { align = { light = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

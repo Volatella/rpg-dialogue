@@ -38,8 +38,8 @@ P:NPC {
         { id = "h_active", when = { questActive = TODO_QUEST("The Pariah's Instructions") }, text = "Read my instructions well. Maraudon is a tomb my people guard, and only the most devout are ever allowed inside; you are neither, and that is exactly why it must be you." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak, outsider. I have no tribe to hear me but you." },
-        { id = "h_again2", text = "Ask. An exile has more time than he wants." },
+        { id = "h_again", text = "I have no tribe to hear me but you, outsider." },
+        { id = "h_again2", text = "An exile has more time than he wants." },
       },
       choices = {
         { text = "Why were you cast out?", next = "exile" },
@@ -97,7 +97,7 @@ P:NPC {
       },
     },
     druid_cen = {
-      lines = { { id = "druid_cen_d", text = "Then you honour my grandsire, druid, and you would not like what his grandchildren have become. Your order looks on us as beasts, and I cannot entirely blame it, but remember that the forest's blood runs in us too." } },
+      lines = { { id = "druid_cen_d", text = "You honour my grandsire, druid, and you would not like what his grandchildren have become. Your order looks on us as beasts, and I cannot entirely blame it, but remember that the forest's blood runs in us too." } },
       choices = {
         { text = "Then the Circle owes you a hearing.", next = "BACK", reply = "Owes is a strong word. I would settle for a hearing freely given." },
         { text = "I'll remember it. Something else.", next = "BACK" },
@@ -114,7 +114,7 @@ P:NPC {
       big = true,
       lines = { { id = "eb_default", text = "Though exiled as a heretic, my beliefs still ring true, and that alone drives me onward. The centaur should be proud of their heritage; it is time we started acting like it." } },
       choices = {
-        { text = "A people united is stronger. You're right.", next = "BACK", reply = "Then you see what my brothers will not. Help me make them see it.", fx = { align = { order = 1 } } },
+        { text = "A people united is stronger. You're right.", next = "BACK", reply = "Yes. You see what my brothers will not. Help me make them see it.", fx = { align = { order = 1 } } },
         { text = "United centaur would be a danger to everyone.", next = "BACK", reply = "To those who hunt us, perhaps. Better a strong people than a hundred starving warbands.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -190,8 +190,8 @@ P:NPC {
         { id = "h_active", when = { questActive = TODO_QUEST("Twisted Evils") }, text = "Bring me the theradric crystal carvings you find in Maraudon, and I'll make it worth your while. Once I have them, I will be able to... study them." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, darling, I have notes to burn... to write, I mean." },
-        { id = "h_again2", text = "Go on, ask, darling. I'll decide whether you deserve an answer once I hear the question." },
+        { id = "h_again", text = "Make it quick, darling. I have notes to burn... to write, I mean." },
+        { id = "h_again2", text = "Darling, I'll decide whether you deserve an answer once I hear the question." },
       },
       choices = {
         { text = "What are you looking for in Maraudon?", next = "carvings" },
@@ -250,7 +250,7 @@ P:NPC {
       },
     },
     hut = {
-      lines = { { id = "hu_default", text = "Because no one comes out here, and no one asks questions. The Undercity's apothecaries and I had a small disagreement about what's worth studying, so I found a quieter place." } },
+      lines = { { id = "hu_default", text = "Quiet suits my work, and no one out here asks questions. The Undercity's apothecaries and I had a small disagreement about what's worth studying, so I found a quieter place." } },
       choices = {
         { text = "What disagreement?", next = "hut_disagree" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -352,8 +352,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Speak softly, the old one is sleeping." },
-        { id = "h_again", text = "What else? The beasts can wait a moment." },
-        { id = "h_again2", text = "Ask, and speak low. The young kodo spooks at loud voices, and I have only just got her settled." },
+        { id = "h_again", text = "The beasts can wait a moment." },
+        { id = "h_again2", text = "Keep your voice low. The young kodo spooks at loud voices, and I have only just got her settled." },
       },
       choices = {
         { text = "Every creature deserves kindness, even in Desolace.", next = "BACK", reply = "Especially in Desolace. Here, kindness is rare.", fx = { align = { light = 1 } } },
@@ -467,7 +467,7 @@ P:NPC {
     sea_inland = {
       big = true,
       lines = {
-        { id = "sea_inland_d", text = "Because inland is where the centaur are, and the demons beyond them. A kodo with a dry hide is unhappy, and a kodo in a Kolkar pot is dead, so I choose the salt." },
+        { id = "sea_inland_d", text = "A kodo with a dry hide is unhappy, and a kodo in a Kolkar pot is dead. Inland is where the centaur are, and the demons beyond them, so I choose the salt." },
       },
       choices = {
         { text = "Safety first. They'll forgive the salt.", next = "BACK", reply = "So I tell them, in the evenings. I think the old ones believe me.", fx = { align = { order = 1 } } },
@@ -538,8 +538,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ya? Keep your voice down, somethin' be nibblin'." },
-        { id = "h_again", text = "What else, mon? The tide's comin' in." },
-        { id = "h_again2", text = "Ask, ask. I got all day, mon, and so do de fish." },
+        { id = "h_again", text = "De tide's comin' in, mon, but I got a minute." },
+        { id = "h_again2", text = "Me and de fish both got all day, mon." },
       },
       choices = {
         { text = "Patience is the best bait.", next = "BACK", reply = "Ha! Dat be de first lesson, and you already know it. Good.", fx = { align = { order = 1 } } },
@@ -649,7 +649,7 @@ P:NPC {
     },
     home_why = {
       lines = {
-        { id = "home_why_d", text = "Because Sen'jin Village looks across the water at what we lost, every single mornin'. Here I look at a different sea, and I can pretend I chose it." },
+        { id = "home_why_d", text = "Every single mornin' in Sen'jin Village, you look across de water at what we lost. Here I look at a different sea, and I can pretend I chose it." },
       },
       choices = {
         { text = "That's an honest answer.", next = "BACK", fx = { affinity = 1 } },
@@ -718,8 +718,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ya? Talk, I can cut and listen." },
-        { id = "h_again", text = "What else, mon? The knife be gettin' bored." },
-        { id = "h_again2", text = "Go on, mon. I keep my eyes on de knife and my ears on you." },
+        { id = "h_again", text = "Dis knife be gettin' bored, mon." },
+        { id = "h_again2", text = "Eyes on de knife and ears on you, mon, dat's how I work." },
       },
       choices = {
         { text = "A good skinner wastes nothing of the beast.", next = "BACK", reply = "Dat be right. Waste is an insult to de kill.", fx = { align = { honor = 1 } } },
@@ -773,7 +773,7 @@ P:NPC {
     },
     worth_grave = {
       big = true,
-      lines = { { id = "wg_default", text = "Because the spirits be watchin', and the tauren here would never forgive you. Some skinners don't care, and they sell those hides in Orgrimmar like dey be anythin' else." } },
+      lines = { { id = "wg_default", text = "Ya want de tauren here to never forgive you? De spirits be watchin' dat ground. Some skinners don't care, and dey sell those hides in Orgrimmar like dey be anythin' else." } },
       choices = {
         { text = "Some places should be left alone.", next = "BACK", reply = "Right, mon. You got sense.", fx = { align = { light = 1 } } },
         { text = "A hide is a hide. The dead don't need it.", next = "BACK", reply = "Say dat to a tauren, mon, and see what happens, but not in my village.", fx = { align = { light = -1 } } },
@@ -893,8 +893,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Speak, the glue needs a moment to take." },
-        { id = "h_again", text = "What else? I have a haft to wrap." },
-        { id = "h_again2", text = "Ask, friend, and keep your hands off the hafts on the rack. The glue is still deciding whether to hold." },
+        { id = "h_again", text = "I have a haft to wrap, but my ears are free." },
+        { id = "h_again2", text = "Mind the hafts on the rack, friend; the glue is still deciding whether to hold." },
       },
       choices = {
         { text = "A well-made mace honors the one who made it.", next = "BACK", reply = "Yes! You understand craft. Few do.", fx = { align = { honor = 1 } } },
@@ -1073,8 +1073,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Talk away, the rings won't oil themselves but they'll wait." },
-        { id = "h_again", text = "What else? Mind the oil pot." },
-        { id = "h_again2", text = "Go on, friend, ask away. I've an hour of oiling ahead of me and nobody to complain to but the rings." },
+        { id = "h_again", text = "Mind the oil pot while you ask." },
+        { id = "h_again2", text = "I've an hour of oiling ahead of me, friend, and nobody to complain to but the rings." },
       },
       choices = {
         { text = "Captain Pentigast keeps the post in good order.", next = "BACK", reply = "He does, though don't tell him I said so. He'd get a big head.", fx = { align = { order = 1 } } },
@@ -1108,7 +1108,7 @@ P:NPC {
         { id = "w7_mail2_l2", when = { race = "Human" }, text = "Every winter I mean to. You'll know how it is, I expect: you leave Stormwind for a season's coin, and the season turns into years, and then Stormwind's moved on without you and nobody saved your stool at the Pig and Whistle." },
       },
       choices = {
-        { text = "Stormwind will still be there.", next = "BACK", reply = "That's what worries me, friend. It'll be there, and I won't." },
+        { text = "Stormwind will still be there.", next = "BACK", reply = "That's the worry, friend. It'll be there, and I won't." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1175,7 +1175,7 @@ P:NPC {
       },
       choices = {
         { text = "He's right. Mail does rattle.", next = "BACK", fx = { trait = { witty = 1 } } },
-        { text = "Loud armour has saved more lives than quiet leaves.", next = "BACK", reply = "That's what I should have said! I'll use it next time, and I'll not credit you.", fx = { affinity = 1 } },
+        { text = "Loud armour has saved more lives than quiet leaves.", next = "BACK", reply = "Ha! I should have said that! I'll use it next time, and I'll not credit you.", fx = { affinity = 1 } },
       },
     },
     stormwind = {
@@ -1189,7 +1189,7 @@ P:NPC {
     },
     last = {
       lines = {
-        { id = "last_d", text = "Then you want it heavy at the shoulder and oiled twice a week, and you want to pay for the riveted rings and not the butted ones. The Kolkar fight with spears, and a spear finds a cheap ring the way water finds a crack." },
+        { id = "last_d", text = "Heavy at the shoulder, then, and oiled twice a week, and you pay for the riveted rings and not the butted ones. The Kolkar fight with spears, and a spear finds a cheap ring the way water finds a crack." },
       },
       choices = {
         { text = "Riveted it is.", next = "BACK" },
@@ -1198,7 +1198,7 @@ P:NPC {
     },
     smith = {
       lines = {
-        { id = "smith_d", text = "Then you've my sympathy, because there's no duller work than drawing wire. I buy mine by the coil from Ironforge these days and pretend I don't miss the forge." },
+        { id = "smith_d", text = "You've my sympathy, because there's no duller work than drawing wire. I buy mine by the coil from Ironforge these days and pretend I don't miss the forge." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1259,8 +1259,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Speak gently, the mare is newly calmed." },
-        { id = "h_again", text = "What else would you know? Ask it gently, for the saber in the far stall is only pretending to sleep." },
-        { id = "h_again2", text = "Ask, if you wish, for I have time." },
+        { id = "h_again", text = "Gently, now, for the saber in the far stall is only pretending to sleep." },
+        { id = "h_again2", text = "There is time, if you wish to talk." },
       },
       choices = {
         { text = "A companion's comfort should come first.", next = "BACK", reply = "That is the rule I keep. Few travelers think of it.", fx = { align = { light = 1 } } },
@@ -1446,8 +1446,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Book of the Ancients") }, text = "The Book lies on my table, and I have barely slept since you brought it. Whatever becomes of this land, you have put a weapon in the right hands." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I answer what I safely can." },
-        { id = "h_again2", text = "Ask. My reading will wait a little longer." },
+        { id = "h_again", text = "Whatever I can safely answer, I will." },
+        { id = "h_again2", text = "My reading will wait a little longer." },
         { id = "h_again3", text = "Yes? Speak plainly; I have a ward half-drawn and I would rather not lose my place." },
       },
       choices = {
@@ -1512,7 +1512,7 @@ P:NPC {
     },
     tower = {
       lines = {
-        { id = "tower_d", text = "Because the Highborne who raised Ethel Rethor chose the site for its strength in the arcane, and that strength remains. The naga are their descendants, in a sense, and they resent a human reading over their shoulder." },
+        { id = "tower_d", text = "Strength, of the arcane sort. The Highborne who raised Ethel Rethor chose the site for it, and it remains. The naga are their descendants, in a sense, and they resent a human reading over their shoulder." },
       },
       choices = {
         { text = "How do you hold them off?", next = "tower_hold" },
@@ -1635,8 +1635,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Ghost-o-plasm Round Up") }, text = "Eight jars, all glowin', none cracked. You're a professional, friend. Now if only I could buy back what the Maraudine took as easy as that." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money, but I got a little of both." },
-        { id = "h_again2", text = "Go on, ask, I'm only countin' jars." },
+        { id = "h_again", text = "Time's money, pal, but I got a little of both." },
+        { id = "h_again2", text = "Spit it out, pal, I'm only countin' jars." },
         { id = "h_again3", text = "Yeah, yeah, what is it, pal? Talk fast, the jars are glowin' and that's never a good sign for long." },
       },
       choices = {
@@ -1710,7 +1710,7 @@ P:NPC {
         { id = "magram_gelkis_d", text = "Then the Gelkis got themselves a supplier, friend! I'm a neutral party. If the two clans wanna outbid each other over a jar of spook-juice, it'd be rude of me to interfere." },
       },
       choices = {
-        { text = "Fair enough. Their feud isn't your doing.", next = "BACK", reply = "That's what I say! I didn't start the war, pal, I'm just providin' refreshments.", fx = { align = { honor = -1 } } },
+        { text = "Fair enough. Their feud isn't your doing.", next = "BACK", reply = "Exactly! I didn't start the war, pal, I'm just providin' refreshments.", fx = { align = { honor = -1 } } },
         { text = "Arming both sides of a war is filthy work.", next = "BACK", reply = "Arming? It's jars, pal! ...Fine, yeah, I heard it as I said it. I still got overhead.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1814,8 +1814,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Bone Collector") }, text = "Beautiful! Look at the grain on that. Friend, ya done good, and I ain't even gonna ask how many ghosts ya had to outrun." },
       },
       again = {
-        { id = "h_again", text = "What else, what else? I got a rhythm goin'." },
-        { id = "h_again2", text = "Ask, pal, I can jig and listen." },
+        { id = "h_again", text = "Don't mind the dancin', I got a rhythm goin'!" },
+        { id = "h_again2", text = "Jiggin' and listenin' at the same time, pal, that's talent." },
         { id = "h_again3", text = "Yeah, pal? Talk, talk, I'm still movin' but the ears are open for business." },
       },
       choices = {
@@ -1980,7 +1980,7 @@ P:NPC {
     },
     sneak = {
       lines = {
-        { id = "sneak_d", text = "That's what I like to hear! Go at midday when the dust's up, stay low, and don't take the skulls, friend, never the skulls. The rest they'll let slide if you're quick." },
+        { id = "sneak_d", text = "Now you're talkin'! Go at midday when the dust's up, stay low, and don't take the skulls, friend, never the skulls. The rest they'll let slide if you're quick." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -2030,15 +2030,15 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "I am Narv Hidecrafter. Orcs make hard, plain leather that lasts, and I respect it. Sit, and I will show you what a little more patience adds." },
       },
       again = {
-        { id = "h_again", text = "What else? I listen while the hide soaks." },
-        { id = "h_again2", text = "Ask. There is no hurry in this work." },
+        { id = "h_again", text = "I listen while the hide soaks." },
+        { id = "h_again2", text = "This work has no hurry in it." },
         { id = "h_again3", text = "Yes? Speak, but keep your voice level; a hide stretched too tight can split at a shout." },
       },
       choices = {
         { text = "Nothing of the beast should be wasted.", next = "BACK", reply = "Yes. That is the first lesson, and the last.", fx = { align = { honor = 1 } } },
-        { text = "Take only what sells. The rest is just weight.", next = "BACK", reply = "Then you have learned nothing from me, and you never will.", fx = { align = { honor = -1 } } },
+        { text = "Take only what sells. The rest is just weight.", next = "BACK", reply = "You have learned nothing from me, and you never will.", fx = { align = { honor = -1 } } },
         { text = "Teach me leatherworking.", next = "BUSINESS" },
-        { text = "Why speak to a hide before cutting it?", next = "speak" },
+        { text = "You spoke to that hide before you cut it.", next = "speak" },
         { text = "What leather does Desolace give?", next = "leather" },
         { text = "Do you ever work kodo hide, so near the graveyard?", next = "kodo" },
         { text = "Who else keeps this post?", next = "post" },
@@ -2078,7 +2078,7 @@ P:NPC {
     },
     speak = {
       lines = {
-        { id = "speak_d", text = "Because it was alive, and I am about to change it for ever. I tell it what it will become and who will wear it, and I have found that my hands are steadier after." },
+        { id = "speak_d", text = "I owe it that much. It was alive, and I am about to change it for ever, so I tell it what it will become and who will wear it, and I have found that my hands are steadier after." },
       },
       choices = {
         { text = "Does it ever answer?", next = "speak_answer" },
@@ -2210,8 +2210,8 @@ P:NPC {
         { id = "h_crafter", when = { profession = { "Leatherworking", "Tailoring", "Blacksmithing", "Alchemy" } }, text = "I be Lah'Mawhani. I see de stains on your fingers, so don't pretend you only came to look; tell me de craft, and I find de shelf." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I got time, and you got coin." },
-        { id = "h_again2", text = "Ask, ask. Talk be free, it's de only thing here dat is." },
+        { id = "h_again", text = "You got coin, mon, and I got time." },
+        { id = "h_again2", text = "Talk be free, mon, it's de only thing here dat is." },
         { id = "h_again3", text = "Ya, mon? Quick, before somebody else drips on my thread." },
       },
       choices = {
@@ -2382,8 +2382,8 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "I be Mai'Lahii. Tauren don't fish much, I know, but de ones who try it out here don't ever go back to chasin' plainstriders, so watch yourself." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De tide's slow today, so I got time." },
-        { id = "h_again2", text = "Ask. I be only mendin' net." },
+        { id = "h_again", text = "Slow tide today, mon, so I got time." },
+        { id = "h_again2", text = "Mendin' net be all I'm doin', so talk." },
         { id = "h_again3", text = "Ya, mon? Talk while I tie, my fingers don't need my ears." },
       },
       choices = {
@@ -2555,8 +2555,8 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "I be Wulan. You far from de plains, child, and Sikewa will tell you what she tell herself: the sea be only a very flat prairie, and you grow used to it." },
       },
       again = {
-        { id = "h_again", text = "What else, child? I only be sortin' salt." },
-        { id = "h_again2", text = "Ask, mon, and hand me dat jar while you do." },
+        { id = "h_again", text = "Sortin' salt be easy work, child, so I can talk." },
+        { id = "h_again2", text = "Hand me dat jar while we talk, mon." },
         { id = "h_again3", text = "Yes, child? Out with it; de salt not gonna sort itself while you stand there thinkin'." },
       },
       choices = {
@@ -2729,8 +2729,8 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" }, text = "I be Tukk. You be wantin' arrows or shot, hunter, and plenty, because de kodo out dere take a lot of convincin' and de scorpids take more." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De tide's not goin' anywhere fast." },
-        { id = "h_again2", text = "Ask away, mon, I be countin' torches but I can count and listen at once." },
+        { id = "h_again", text = "Dat tide not goin' anywhere fast, mon." },
+        { id = "h_again2", text = "Countin' torches is easy, mon; I can count and listen at once." },
         { id = "h_again3", text = "Ya, mon?" },
       },
       choices = {
@@ -2921,8 +2921,8 @@ P:NPC {
         { id = "h_smith", when = { profession = { "Blacksmithing", "Mining" } }, text = "I be Hae'Wilani, axecrafter. You know de forge, so you know what it means when I say I do dis with driftwood charcoal and a sea wind in de bellows." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while de steel cools." },
-        { id = "h_again2", text = "Go on, mon, I can hammer and hear." },
+        { id = "h_again", text = "Talk while de steel cools." },
+        { id = "h_again2", text = "I can hammer and hear, mon." },
         { id = "h_again3", text = "Ya? Speak up, mon, de bellows be louder dan you." },
       },
       choices = {
@@ -2951,8 +2951,8 @@ P:NPC {
     },
     w7_best2 = {
       lines = {
-        { id = "w7_best2_l1", text = "Because a smith needs somethin' to beat, mon. Every axe I make, I hold it up next to dat one, and every one comes out a little short, and dat keeps me hungry. De day I make a better one, I give de old one to whoever needs it most." },
-        { id = "w7_best2_l2", when = { class = "WARRIOR" }, text = "Because I haven't met de warrior it belongs to yet, mon. Maybe one day somebody walks in and stands right, and I take it off de wall without thinkin', but it won't be today, so don't stand any straighter." },
+        { id = "w7_best2_l1", text = "Sell it? Den what would I beat, mon? Every axe I make, I hold it up next to dat one, and every one comes out a little short, and dat keeps me hungry. De day I make a better one, I give de old one to whoever needs it most." },
+        { id = "w7_best2_l2", when = { class = "WARRIOR" }, text = "I haven't met de warrior it belongs to yet, mon. Maybe one day somebody walks in and stands right, and I take it off de wall without thinkin', but it won't be today, so don't stand any straighter." },
       },
       choices = {
         { text = "That's a smith's pride.", next = "BACK" },
@@ -2969,7 +2969,7 @@ P:NPC {
     },
     only = {
       lines = {
-        { id = "only_d", text = "Because de axe is honest, mon. A sword asks you to be clever and a mace asks you to be strong, but an axe asks for both and forgives neither, and I like a thing dat don't flatter." },
+        { id = "only_d", text = "Ever been lied to by a sword, mon? A sword asks you to be clever and a mace asks you to be strong, but an axe asks for both and forgives neither. De axe is honest, and I like a thing dat don't flatter." },
       },
       choices = {
         { text = "Who taught you the craft?", next = "only_taught" },
@@ -2998,7 +2998,7 @@ P:NPC {
       big = true,
       narr = "She turns a half-finished axe head over in the tongs and holds it up against the grey light.",
       lines = {
-        { id = "sea_inland_d", text = "Because dis is where de axes be needed. Dere's naga in de water and demons at Mannoroc and centaur everywhere between, and de fishers here had nothin' but gaffs till I came. A good forge far away is no use to dem." },
+        { id = "sea_inland_d", text = "Look at de fishers' hands, mon. Dey had nothin' but gaffs till I came, with naga in de water and demons at Mannoroc and centaur everywhere between. A good forge far away is no use to dem, so here it stays." },
       },
       choices = {
         { text = "A smith belongs where the need is greatest.", next = "BACK", reply = "Dat's how I see it, mon. I complain about de forge all day, and I'd not move it one step.", fx = { align = { light = 1 } } },

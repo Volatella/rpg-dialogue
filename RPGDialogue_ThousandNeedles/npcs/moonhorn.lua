@@ -46,7 +46,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've still got a lift to watch." },
-        { id = "h_again2", text = "Ask quickly. The centaur don't wait for us to finish talking." },
+        { id = "h_again2", text = "Be quick; the centaur don't wait for us to finish talking." },
       },
       choices = {
         { text = "What are the centaur doing?", next = "centaur" },
@@ -84,7 +84,7 @@ P:NPC {
       },
     },
     view_fires = {
-      lines = { { id = "view_fires_d", text = "More than last season, and last season was more than the one before it. I tell Longhorn each morning and he writes it down, and between the two of us we've got a tally that frightens me." } },
+      lines = { { id = "view_fires_d", text = "Worse than last season, and last season was worse than the one before it. I tell Longhorn each morning and he writes it down, and between the two of us we've got a tally that frightens me." } },
       choices = {
         { text = "Then the tally should go to Thunder Bluff.", next = "BACK", reply = "Longhorn sent it. Whether anyone at the Bluff reads it is another matter." },
         { text = "I have another question for you.", next = "BACK" },
@@ -139,7 +139,7 @@ P:NPC {
       choices = { { text = "Long may that last.", next = "BACK", fx = { affinity = 1 } } },
     },
     kin = {
-      lines = { { id = "k_default", text = "Because they don't think like us anymore. Cairne brought the tribes together, and the Grimtotem came because they had to, and they've been waiting ever since for a reason to leave." } },
+      lines = { { id = "k_default", text = "Cairne brought the tribes together, and the Grimtotem came because they had to. They've been waiting ever since for a reason to leave, and they don't think like us anymore." } },
       choices = {
         { text = "The tribes should stay united.", next = "BACK", reply = "That is what Cairne wants, and I want it too, though I fear the Grimtotem have never truly wanted it at all.", fx = { affinity = 1, align = { light = 1 }, learn = { "grimtotem" } } },
         { text = "Let them go, if they want to.", next = "BACK", reply = "Perhaps it would be better, but if they leave, they will not leave quietly, and the plains will bleed for it.", fx = { align = { light = -1 }, learn = { "grimtotem" } } },

@@ -105,8 +105,8 @@ P:NPC {
         { id = "h_default", text = "I am Ghok'kah. A Horde that cannot mend its own tents and banners is not an army, it is a mob in the rain, and so I keep this village in thread." },
       },
       again = {
-        { id = "h_again", text = "What else do you want to know? Ask it straight, {class}, the way a warrior should." },
-        { id = "h_again2", text = "Speak, I am only sorting needles." },
+        { id = "h_again", text = "Say it straight, {class}, the way a warrior should." },
+        { id = "h_again2", text = "I am only sorting needles." },
       },
       choices = {
         { text = "Who buys thread in an ogre village?", next = "who" },
@@ -285,7 +285,7 @@ P:NPC {
         { id = "h_default", text = "Ogg'marr cuts the meat for all of Brackenwall, ogres and orcs and anybody with teeth. If it walks in the swamp or swims in it, Ogg'marr can make it fit on a plate." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while Ogg'marr chops." },
+        { id = "h_again", text = "Ogg'marr chops. You talk." },
         { id = "h_again2", text = "Ogg'marr is listening, mostly. The other part of Ogg'marr is thinking about lunch." },
       },
       choices = {
@@ -456,7 +456,7 @@ P:NPC {
         { id = "h_default", text = "I am Kagoro. You found hoofprints in the ash of the human inn, and Krog wants to know whose hooves made them, so I am going to ask the ground." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, but quickly; when the light goes, the mud keeps its secrets until morning." },
+        { id = "h_again", text = "Quickly, then; when the light goes, the mud keeps its secrets until morning." },
         { id = "h_again2", text = "Ask, but ask it walking." },
       },
       choices = {
@@ -517,7 +517,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     care = {
-      lines = { { id = "c_default", text = "Because the humans of Theramore will blame the Horde for those deaths, and we did not do it. There is no honor in burning a mother and her child, and I will find who did so that the shame falls where it belongs." } },
+      lines = { { id = "c_default", text = "There is no honor in burning a mother and her child, and the Horde did not do it. Yet the humans of Theramore will lay those deaths at our feet. I will find who did, so that the shame falls where it belongs." } },
       choices = { { text = "Then I hope you find them.", next = "BACK", reply = "I will. The ground has never lied to me yet.", fx = { affinity = 1 } } },
     },
   },
@@ -562,8 +562,8 @@ P:NPC {
           text = "My badge, in the ashes of the Shady Rest? So that's where it went. I can see what you're thinking, and you can stop, because I'm a deserter and a thief and I am no burner of children." },
       },
       again = {
-        { id = "h_again", text = "What else? Quietly, damn it; I've heard boots on the boardwalk twice since dawn, and neither time were they friendly." },
-        { id = "h_again2", text = "Go on, but I'm watching the reeds while you talk." },
+        { id = "h_again", text = "Quietly, damn it; I've heard boots on the boardwalk twice since dawn, and neither time were they friendly." },
+        { id = "h_again2", text = "I'm watching the reeds while you talk, so make it worth the risk." },
       },
       choices = {
         { text = "Every man deserves a chance to clear his name.", next = "BACK", reply = "Thank you. That means more than you know.", fx = { align = { honor = 1 } } },
@@ -667,7 +667,7 @@ P:NPC {
       },
     },
     ogres2 = {
-      lines = { { id = "og2_default", text = "Because the men at Lost Point were hungry and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace. I called it supper, and he showed me the door." } },
+      lines = { { id = "og2_default", text = "Supper, that's what it was. The men at Lost Point were hungry, and Theramore had forgotten we existed. I'm not proud of it, and I'm not ashamed either. Balos called it a breach of the peace, and he showed me the door." } },
       choices = {
         { text = "I'm Horde. The Stonemaul may not forgive you easily.", next = "BACK", reply = "Then don't tell them where I am, and I'll not tell Theramore where you were. Fair?", when = { faction = "Horde" } },
         { text = "I have another question for you, Reethe.", next = "BACK" },

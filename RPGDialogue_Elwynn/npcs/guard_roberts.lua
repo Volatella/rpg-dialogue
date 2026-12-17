@@ -84,7 +84,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask it slow; the leg sets the pace round here, not me." },
-        { id = "h_again2", text = "Ask away. It takes my mind off the leg." },
+        { id = "h_again2", text = "It takes my mind off the leg, so keep talking." },
       },
       choices = {
         { when = { ["not"] = { questDone = TODO_QUEST("Garments of the Light") } }, text = "You look like you've taken a beating.", next = "hurt" },
@@ -120,12 +120,12 @@ P:NPC {
       },
       choices = {
         { text = "The truth. Don't send men chasing ghosts.", next = "BACK", reply = "The truth, then, and I'll take the barracks' jokes on the chin. Better they laugh at me than some poor lads go tramping round the hills after bandits who were never there.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Say it was the Defias. Pride's worth a small lie.", next = "BACK", reply = "That's what I was hoping you'd say, and I'll thank you not to tell Dughan otherwise. A man's got to keep some dignity when he's been beaten by a lake.", fx = { align = { honor = -1 } } },
+        { text = "Say it was the Defias. Pride's worth a small lie.", next = "BACK", reply = "Bless you for saying it, and I'll thank you not to tell Dughan otherwise. A man's got to keep some dignity when he's been beaten by a lake.", fx = { align = { honor = -1 } } },
         { text = "I'd rather not get involved.", next = "BACK" },
       },
     },
     carried = {
-      lines = { { id = "c_default", text = "Because I told them not to, and they listened, which is the first time that's ever happened. I'll walk back into Goldshire on my own legs, or not at all." },
+      lines = { { id = "c_default", text = "First time they've ever listened to me, and it had to be today. I told them not to. I'll walk back into Goldshire on my own legs, or not at all." },
       },
       choices = {
         { text = "That's stubborn, not brave.", next = "BACK", fx = { trait = { stern = 1 } } },

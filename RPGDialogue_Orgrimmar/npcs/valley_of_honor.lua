@@ -42,8 +42,8 @@ P:NPC {
         { id = "h_vet", when = { honorKills = { min = 100 } }, text = "Brakgul Deathbringer, and I know your work, because the scouts bring me the names of those who come home bloody. The gulch has room for you again whenever you want it." },
       },
       again = {
-        { id = "h_again", text = "What else? The Sentinels aren't going to wait for us." },
-        { id = "h_again2", text = "Ask, then, but ask quickly. Deeds are won in the gulch, not in this valley." },
+        { id = "h_again", text = "The Sentinels aren't going to wait for us, so if there's more, out with it." },
+        { id = "h_again2", text = "Quickly, then. Deeds are won in the gulch, not in this valley." },
       },
       choices = {
         { text = "What happens in Warsong Gulch?", next = "gulch" },
@@ -123,7 +123,7 @@ P:NPC {
     },
     trees = {
       big = true,
-      lines = { { id = "tr_default", text = "Because Orgrimmar is built of timber as much as stone, and Durotar doesn't grow any worth cutting. The Warchief would rather trade for it than take it, but the night elves don't trade with orcs, so the Outriders take it and the gulch decides who keeps it." } },
+      lines = { { id = "tr_default", text = "Orgrimmar is built of timber as much as stone, and Durotar doesn't grow any worth cutting. The Warchief would rather trade for it than take it, but the night elves don't trade with orcs. So the Outriders take it, and the gulch decides who keeps it." } },
       choices = {
         { text = "The city needs wood. That's reason enough.", next = "BACK", reply = "It is, for me, and for the Warchief too, though he'd rather trade. Ashenvale has timber to spare.", fx = { align = { order = 1 }, opinion = { ashenvale = "necessary" } } },
         { text = "We should find another way than more war.", next = "BACK", reply = "Find it, then, and I'll be the first to cheer. Until then, the Outriders cut, and we guard them.", fx = { align = { order = -1 }, opinion = { ashenvale = "wrong" } } },
@@ -242,8 +242,8 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "Kildar, and you've got the look of an orc whose grandfather rode to war. The wolves can smell it, I swear, so let's see whether you've got his seat as well." },
       },
       again = {
-        { id = "h_again", text = "What else do you want to know? The wolves are getting restless." },
-        { id = "h_again2", text = "Speak up, and don't mind the growling; it's the black one in the end pen, and he growls at me too." },
+        { id = "h_again", text = "Those wolves are getting restless, so let's not keep them long." },
+        { id = "h_again2", text = "Don't mind the growling; it's the black one in the end pen, and he growls at me too." },
       },
       choices = {
         { text = "What happens to a wolf too old to ride?", next = "ki_old" },
@@ -299,7 +299,7 @@ P:NPC {
       },
     },
     wolves = {
-      lines = { { id = "wo_default", text = "Because we always have, back on Draenor where the Frostwolves raised them from pups. A wolf isn't a horse; he chooses you as much as you choose him, and he'll bite whoever comes for you without being told." } },
+      lines = { { id = "wo_default", text = "The Frostwolves raised them from pups back on Draenor, and we always have. A wolf isn't a horse. He chooses you as much as you choose him, and he'll bite whoever comes for you without being told." } },
       choices = {
         { text = "What happened to the wolves after the war?", next = "wolves_camps" },
         { text = "Let me take this another way, Kildar.", next = "BACK" },
@@ -330,7 +330,7 @@ P:NPC {
     },
     learn_cost = {
       big = true,
-      lines = { { id = "lc_default", text = "Because a wolf eats like three grunts and lives as long as one, and every pup that dies in training is gold gone. I'd rather turn away ten riders than give a wolf to one fool who'll ride him into the ground." } },
+      lines = { { id = "lc_default", text = "Eats like three grunts, lives as long as one. Every pup that dies in training is gold gone, and I'd rather turn away ten riders than give a wolf to one fool who'll ride him into the ground." } },
       choices = {
         { text = "Good, the wolves deserve careful riders.", next = "BACK", reply = "They do. Ride him gently, and he'll carry you from here to the Thousand Needles without a whimper.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A wolf is a mount, so sell it to whoever can pay.", next = "BACK", reply = "Then go buy one from a goblin, and see how long it lasts. My wolves go to riders, not purses.", fx = { align = { order = -1 } } },
@@ -399,9 +399,9 @@ P:NPC {
         { id = "h_islander_done", when = { class = "WARRIOR", questDone = TODO_QUEST("The Affray") }, text = "You've learned the berserker's stance from Klannoc, I see, and you still breathe before you swing. Good, because rage that waits is worth twice the rage that doesn't." },
       },
       again = {
-        { id = "h_again", text = "What else? There are recruits waiting." },
-        { id = "h_again2", text = "Ask, then. Grezz can shout at the recruits a while longer." },
-        { id = "h_again3", text = "Go on, and take a breath first. Questions come out better that way." },
+        { id = "h_again", text = "There are recruits waiting, so ask your next question quickly." },
+        { id = "h_again2", text = "Grezz can shout at the recruits a while longer. What is it?" },
+        { id = "h_again3", text = "Take a breath first. Questions come out better that way." },
       },
       choices = {
         { text = "How do you and Grezz split the work?", next = "grezz" },
@@ -468,7 +468,7 @@ P:NPC {
       lines = { { id = "sb_default", text = "It costs you your guard, because you'll take more from every blow while you deal more with every swing. That's why I don't like it much, and why I make sure every warrior I send to Fray Island knows how to step back out of it." } },
       choices = {
         { text = "Then I'll step out of it before the rage owns me.", next = "BACK", reply = "Good, and do it early, because it never feels like the right time.", fx = { align = { order = 1 } } },
-        { text = "If the rage owns me, so much the worse for them.", next = "BACK", reply = "That's what the old Horde said, and the Legion was glad to hear it.", fx = { align = { order = -1 } } },
+        { text = "If the rage owns me, so much the worse for them.", next = "BACK", reply = "The old Horde said the same, and the Legion was glad to hear it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -489,7 +489,7 @@ P:NPC {
     w_anger = {
       big = true,
       lines = {
-        { id = "wan_default", text = "Then you know what I knew when Grukar stood me in the rain. Tell me plainly, though, because it matters: did you strike because you chose to, or because the anger chose for you?" },
+        { id = "wan_default", text = "I knew that feeling when Grukar stood me in the rain. Tell me plainly, though, because it matters: did you strike because you chose to, or because the anger chose for you?" },
         { id = "wan_orc", when = { race = "Orc" }, text = "Then you've felt the thing every orc of my generation feels, the old heat that the demon blood left behind. Tell me plainly: did you choose to strike, or did it choose for you?" },
       },
       choices = {
@@ -506,7 +506,7 @@ P:NPC {
       },
     },
     frostwolf_rain = {
-      lines = { { id = "fr_default", text = "Because I'd struck a recruit who laughed at me, and he said a warrior who can't stand still can't stand at all. I stood there until dark with the water running down my face, and somewhere in the middle of it the anger ran out with the rain." } },
+      lines = { { id = "fr_default", text = "A recruit laughed at me, and I struck him. He said a warrior who can't stand still can't stand at all. I stood there until dark with the water running down my face, and somewhere in the middle of it, the anger ran out with the rain." } },
       choices = {
         { text = "Is Grukar still alive?", next = "frostwolf_home" },
         { text = "I have another question for you.", next = "BACK" },
@@ -538,7 +538,7 @@ P:NPC {
     },
     cause = {
       big = true,
-      lines = { { id = "ca_default", text = "That's what every recruit asks me in the end, and they all want me to say strength. I tell them a warrior of the Horde fights so that the orcs behind the walls never see another camp, and the ones who fight for songs and glory don't usually last. What do you fight for?" } },
+      lines = { { id = "ca_default", text = "Every recruit asks me that in the end, and they all want me to say strength. I tell them a warrior of the Horde fights so that the orcs behind the walls never see another camp, and the ones who fight for songs and glory don't usually last. What do you fight for?" } },
       choices = {
         { text = "For the Horde. My people come first.", next = "BACK", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "For myself. Glory and gold are reason enough.", next = "BACK", fx = { align = { honor = -1 } } },
@@ -600,7 +600,7 @@ P:NPC {
       },
     },
     sy_sh_week = {
-      lines = { { id = "sy_sh_week_l", text = "Because by the third day they stop thinking about it, and by the seventh they reach for it without looking. That's the only way to learn anything properly, and it's how I learned every weapon on that rack." } },
+      lines = { { id = "sy_sh_week_l", text = "Watch them on the seventh day: they reach for it without looking. By the third they stop thinking about it. That's the only way to learn anything properly, and it's how I learned every weapon on that rack." } },
       choices = {
         { text = "And do they keep it after the week?", next = "BACK", reply = "Half of them do, and the other half come back with a dent somewhere they'd rather not show me.", fx = { affinity = 1 } },
         { text = "There's something else I wanted to ask.", next = "BACK" },
@@ -635,7 +635,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I have blades to oil." },
-        { id = "h_again2", text = "What else? And loosen that grip, you're strangling the poor thing." },
+        { id = "h_again2", text = "And loosen that grip, you're strangling the poor thing. Now, what is it?" },
       },
       choices = {
         { text = "What do you think of shields?", next = "sy_shield" },
@@ -651,7 +651,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because the best axe in the world breaks, and when it does, you pick up whatever's lying on the ground. If you know how to use it, you live, and if you don't, you become a lesson for the next recruit." } },
+      lines = { { id = "wy_default", text = "Axes break, even the best one in the world. When it does, you pick up whatever's lying on the ground. Know how to use it, and you live. Don't, and you become a lesson for the next recruit." } },
       choices = {
         { text = "You sound like that's happened to you.", next = "why_self" },
         { text = "I have another question for you.", next = "BACK" },
@@ -698,7 +698,7 @@ P:NPC {
       choices = {
         { text = "It's the kind of weapon my father carried.", next = "ju_father", fx = { align = { order = 1 } } },
         { text = "Whatever kills fastest. I don't care for tradition.", next = "ju_fast", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Because it looks fierce, mostly.", next = "ju_looks", fx = { affinity = -1, trait = { witty = 1 } } },
+        { text = "It looks fierce, mostly.", next = "ju_looks", fx = { affinity = -1, trait = { witty = 1 } } },
       },
     },
     ju_father = {
@@ -714,11 +714,11 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     axe_only = {
-      lines = { { id = "ao_default", text = "Because one day that axe will stick fast in a shield, and you'll hear my voice saying I told you so. A warrior who knows one weapon is half a warrior, however good the half is." } },
+      lines = { { id = "ao_default", text = "Mastered it, have you? One day that axe will stick fast in a shield, and you'll hear my voice saying I told you so. A warrior who knows one weapon is half a warrior, however good the half is." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     rogue_mace = {
-      lines = { { id = "rm_default", text = "Because a dagger needs an opening, and a mace makes one. Any rogue in the Cleft could knock a man senseless with a good mace, if they'd stop admiring their knives long enough to learn." } },
+      lines = { { id = "rm_default", text = "Rogues and their knives! A dagger needs an opening, and a mace makes one. Any rogue in the Cleft could knock a man senseless with a good mace, if they'd stop admiring their knives long enough to learn." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
   },
@@ -763,7 +763,7 @@ P:NPC {
       },
     },
     hn_fo_sad = {
-      lines = { { id = "hn_fo_sad_l", text = "Because the sword knew the hand when it be warm, mon, and now the hand be cold and it don't understand why. One Forsaken girl carried her father's blade, and it wept rust every morning until she gave it a new name." } },
+      lines = { { id = "hn_fo_sad_l", text = "One Forsaken girl carried her father's blade, mon, and it wept rust every morning until she gave it a new name. De sword knew de hand when it be warm, and now de hand be cold and it don't understand why." } },
       choices = {
         { text = "What name did she give it?", next = "BACK", reply = "She never told me, mon, and that be how I knew she got it right.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -796,8 +796,8 @@ P:NPC {
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "Hanashi, and you be a shaman, so you already hear the spirits in the stone and the wind. The spirit in your mace be quieter than those, but it be there if you listen." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? The spirits be waiting." },
-        { id = "h_again2", text = "Go on, I got time. A staff teach you patience, if it teach you nothing else." },
+        { id = "h_again", text = "De spirits be waiting, mon, but dey can wait a little more." },
+        { id = "h_again2", text = "I got time. A staff teach you patience, if it teach you nothing else." },
       },
       choices = {
         { text = "Do the Forsaken ever come to learn from you?", next = "hn_forsaken" },
@@ -882,7 +882,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     troll_isles = {
-      lines = { { id = "ti_default", text = "Then you remember the smell of the sea in the morning, before the sea witch came. We carry it with us, and Sen'jin Village sits close enough to the water that the old spirits still find us." } },
+      lines = { { id = "ti_default", text = "You remember the smell of the sea in the morning, before the sea witch came. We carry it with us, and Sen'jin Village sits close enough to the water that the old spirits still find us." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -958,8 +958,8 @@ P:NPC {
         { id = "zb_pet", when = { pet = { type = "Beast" } }, text = "{pet} has more to learn, and it be keen, I can see it in the ears. Ask what you want about its learning, and I'll answer for it, since it can't answer for itself." },
       },
       again = {
-        { id = "zb_again", text = "What else about your beast? It be listening too, you know." },
-        { id = "zb_again2", text = "Go on, mon. The beasts be patient, so I be patient." },
+        { id = "zb_again", text = "Your beast be listening too, you know. What more about it?" },
+        { id = "zb_again2", text = "De beasts be patient, mon, so I be patient too. Ask." },
       },
       choices = {
         { text = "Why can't my beast learn everything at once?", next = "z_points" },
@@ -971,7 +971,7 @@ P:NPC {
       },
     },
     z_points = {
-      lines = { { id = "zp_default", text = "Because a beast's head only holds so much, mon, and it holds more the more it trusts you. A new beast has room for a bite and a growl, and a beast that would die for you has room for much more, so feed it and fight beside it, and its mind grows with its loyalty." } },
+      lines = { { id = "zp_default", text = "Trust, mon. A new beast has room for a bite and a growl, no more. A beast dat would die for you has room for much more, so feed it and fight beside it, and its mind grows with its loyalty." } },
       choices = {
         { text = "So loyalty is strength, for a beast.", next = "z_beast", reply = "For a beast, mon, and for a hunter too, though hunters argue about it more.", fx = { affinity = 1 } },
         { text = "Back to the beast.", next = "z_beast" },
@@ -1043,7 +1043,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     prefer = {
-      lines = { { id = "pr_default", text = "Because a beast never lies to me about being hungry. But you asked me one, so I'll ask you one: what do you feed your beast, mon?" } },
+      lines = { { id = "pr_default", text = "Hungry is hungry, mon, and a beast never lies to me about it. But you asked me one, so I'll ask you one: what do you feed your beast?" } },
       choices = {
         { text = "Whatever it likes best, even if it costs me.", next = "fd_best", fx = { affinity = 1, trait = { generous = 1 } } },
         { text = "Whatever's cheapest. It eats or it goes hungry.", next = "fd_cheap", fx = { affinity = -1, trait = { greedy = 1 } } },
@@ -1107,7 +1107,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Kaja, keeper of Boomstick Imports. Most of my people trust a spear or a bow, but I learned the thunder-stick from the goblins of Ratchet, and now I sell guns for every purse and shot by the bag." },
         { id = "h_hunter", when = { class = "HUNTER" }, text = "Kaja, at your service, and you are a hunter, so you need shot, and lots of it, because a hunter without shot is only a pet owner with a stick. Let us talk numbers." },
       },
-      again = { { id = "h_again", text = "What else, friend? The plains are wide, but my afternoon is not." } },
+      again = { { id = "h_again", text = "The plains are wide, friend, but my afternoon is not." } },
       choices = {
         { text = "Where do your guns come from?", next = "where" },
         { text = "Orcs don't seem to like guns much.", next = "orcs" },
@@ -1293,8 +1293,8 @@ P:NPC {
         { id = "h_engineer", when = { profession = "Engineering" }, text = "Jin'sora, and I can smell the black powder on you from here, so you be one of the gun-makers. I'll sell to you anyway, because I be a patient troll, but don't touch the strings with those hands." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I got strings to wax." },
-        { id = "h_again2", text = "Ask quick, mon, before Kaja fire off another one and I forget what I was sayin'." },
+        { id = "h_again", text = "I got strings to wax, mon, but I can talk while I do it." },
+        { id = "h_again2", text = "Quick, mon, before Kaja fire off another one and I forget what I was sayin'." },
       },
       choices = {
         { text = "Do you still hunt with your own bows?", next = "js_hunt" },
@@ -1315,7 +1315,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "A bow be quiet, a bow don't blow up in your face, and a bow you can fix yourself in the middle of the jungle. A gun breaks, and you need a goblin to fix it, and then you owe that goblin money forever." } },
       choices = {
         { text = "Quiet and simple. A bow is the hunter's way.", next = "BACK", reply = "That be the hunter's way, mon, and the jungle's way too. A bow never blow up in your face.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A gun hits harder. I'll take the noise.", next = "BACK", reply = "Then you'll be owin' a goblin forever, mon. Enjoy the noise.", fx = { align = { order = -1 } } },
+        { text = "A gun hits harder. I'll take the noise.", next = "BACK", reply = "You'll be owin' a goblin forever, mon. Enjoy the noise.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1379,7 +1379,7 @@ P:NPC {
       },
     },
     warrior = {
-      lines = { { id = "wa_default", text = "Because sometimes the thing you want to hit be on the other side of a river, and shouting at it don't work. Shoot it once, mon, and it come running to you, which a warrior like anyway." } },
+      lines = { { id = "wa_default", text = "Ever shout at somethin' across a river, mon? It don't work. Shoot it once and it come running to you, which a warrior like anyway." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },

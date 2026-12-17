@@ -38,7 +38,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Every tavern keeper from here to the Trade District drinks on his promises, and I keep the tally. He calls it good business, and I call it the reason I go grey." } },
       choices = {
-        { text = "Keep your tally. Promises poured should be promises paid.", next = "BACK", reply = "That's what I keep telling him, and he pours anyway. You'd make a better wine merchant than my brother.", fx = { align = { honor = 1 } } },
+        { text = "Keep your tally. Promises poured should be promises paid.", next = "BACK", reply = "I keep telling him the very same, and he pours anyway. You'd make a better wine merchant than my brother.", fx = { align = { honor = 1 } } },
         { text = "Let him pour. Generous men bring custom back.", next = "BACK", reply = "Generous men go broke too, friend, and slowly. I'll keep my tally, all the same.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll pay for my bottle and say thank you.", next = "BACK", reply = "Thank you. You're the first from that end of town who's said it.", fx = { align = { honor = 1 } } },
-        { text = "Renato gives tickets away. I'll take one.", next = "BACK", reply = "Then you'll be the hundredth, and I'll write it in the tally with the rest.", fx = { align = { honor = -1 } } },
+        { text = "Renato gives tickets away. I'll take one.", next = "BACK", reply = "You'll be the hundredth, and I'll write it in the tally with the rest.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Suzetta.", next = "BACK" },
       },
     },
@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Give them a corner and they'd take the whole hillside and the cellar with it, because a boar has no idea of sharing. Still, Roberto says the old vines grew better when the woods came closer, and I've never known him to be wrong about grapes." } },
       choices = {
-        { text = "The vines are yours. Fence the boars out and keep them out.", next = "BACK", reply = "That's what I'd do, but Roberto won't hear of it. He'd sooner talk to the boars.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The vines are yours. Fence the boars out and keep them out.", next = "BACK", reply = "Fencing them out is exactly what I'd do, but Roberto won't hear of it. He'd sooner talk to the boars.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The boars were there first. Leave them their corner and plant elsewhere.", next = "BACK", reply = "Elsewhere, {g:he|she} says, as if we had a second hillside. I'll tell Roberto you agree with him.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -145,7 +145,7 @@ P:NPC {
     },
 
     tickets = {
-      lines = { { id = "t_default", text = "This month, sixty-one. I keep a tally, because if I didn't, he'd hand out the whole cellar and call it marketing." } },
+      lines = { { id = "t_default", text = "This month, sixty-one. I keep a tally; left to himself, he'd hand out the whole cellar and call it marketing." } },
       choices = {
         { text = "I doubt it works, though.", next = "tickets_work" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -167,7 +167,7 @@ P:NPC {
       },
     },
     roberto_lakeshire = {
-      lines = { { id = "rl_default", text = "Because Barkeep Daniels has taste and no merchants willing to brave the road. With the orcs about, his cellar runs dry and he has to beg travellers to carry a cask up for him.",
+      lines = { { id = "rl_default", text = "Poor Barkeep Daniels! He has taste and no merchants willing to brave the road, and with the orcs about his cellar runs dry, so the dear man begs travellers to carry a cask up for him.",
         fx = { learn = { "blackrock" } } } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -306,7 +306,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Just the one, dearie, and he came home with a broken nose and a story that got longer every winter. He always said the hardest part of soldiering was standing still while everyone else ran about." } },
       choices = {
         { text = "Standing your ground is the hardest thing there is.", next = "BACK", reply = "It is, and my Harold knew it. He'd have liked you, I think.", fx = { align = { order = 1 } } },
-        { text = "Better to charge in than stand guarding an empty bridge.", next = "BACK", reply = "Then you'd have been the broken nose, dearie, and the story'd be about you.", fx = { align = { order = -1 } } },
+        { text = "Better to charge in than stand guarding an empty bridge.", next = "BACK", reply = "Oh, you'd have been the broken nose, dearie, and the story'd be about you.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
       },
       choices = {
         { text = "The wolves only take what they need to live, Emma.", next = "BACK", reply = "They do, and my father never blamed them. He just shot them.", fx = { align = { light = 1 } } },
-        { text = "A wolf that takes sheep should be put down, plain and simple.", next = "BACK", reply = "That's what my father said, and he wasn't wrong. Still, I miss the howling some nights.", fx = { align = { light = -1 } } },
+        { text = "A wolf that takes sheep should be put down, plain and simple.", next = "BACK", reply = "My father said the same, and he wasn't wrong. Still, I miss the howling some nights.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -456,7 +456,7 @@ P:NPC {
     },
 
     north = {
-      lines = { { id = "n_default", text = "Then you know, and I don't have to say any of it. Carry on, dearie, and don't let them tell you to forget, because they all do, sooner or later." } },
+      lines = { { id = "n_default", text = "You know, then, and I don't have to say any of it. Carry on, dearie, and don't let them tell you to forget, because they all do, sooner or later." } },
       choices = {
         { text = "I won't forget.", next = "BACK", reply = "Good. That's all I ask of anybody.", fx = { affinity = 3, align = { honor = 1 } } },
         { text = "Forgetting's how some of us survived.", next = "BACK", reply = "Maybe so, dearie, but I'm too old for it now. I'll keep remembering.", fx = { align = { honor = -1 } } },
@@ -520,7 +520,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Hard roads or hard weather, and they won't say which. A tailor learns to read an order the way you might read the wind, and this one smells of trouble." } },
       choices = {
-        { text = "Then sew what they ask and keep your ears open.", next = "BACK", reply = "That's what I'll do, dear. My ears are as sharp as my needles.", fx = { align = { order = 1 } } },
+        { text = "Then sew what they ask and keep your ears open.", next = "BACK", reply = "I'll do just that, dear. My ears are as sharp as my needles.", fx = { align = { order = 1 } } },
         { text = "The nobles hoard while the rest of us guess. Ask them outright.", next = "BACK", reply = "Ask them? They'd send me back with a bill for the asking. I'll keep guessing.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -614,7 +614,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Corbett, don't you dare sit down." },
-        { id = "h_again2", text = "What else? I can talk with pins in my mouth, mostly." },
+        { id = "h_again2", text = "I can talk with pins in my mouth, mostly. What is it?" },
       },
       choices = {
         { text = "Let me see your clothes.", next = "BUSINESS" },
@@ -728,7 +728,7 @@ P:NPC {
         { text = "A fisherman earns his catch with patience, not shortcuts.", next = "BACK", reply = "That's it exactly. The canal rewards the ones who sit and wait, and nobody else.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A net across the whole canal catches more than any patience.", next = "BACK", reply = "Aye, and the guards would haul you out by the collar before supper, friend.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Patience catches more than force ever will, Arnold.", next = "BACK", reply = "That it does, and the fish will agree with you. Sit down a while.", fx = { align = { order = 1 } } },
-        { text = "Sometimes you have to rush the water to get anything.", next = "BACK", reply = "Then you'll scare off everything in the canal. Try it my way first.", fx = { align = { order = -1 } } },
+        { text = "Sometimes you have to rush the water to get anything.", next = "BACK", reply = "Rush it and you'll scare off everything in the canal. Try it my way first.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -805,7 +805,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Patience, mostly, and that the biggest fish doesn't always fight the hardest. Some of the young knights come down here wound tight as a bowstring, and an hour on the bank does them more good than a week of drill." } },
       choices = {
-        { text = "A calm mind serves duty better than a restless one.", next = "BACK", reply = "That's what I tell the young knights, and they rarely listen. You might.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A calm mind serves duty better than a restless one.", next = "BACK", reply = "I tell the young knights the same, and they rarely listen. You might.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A paladin's place is in the fight, not on a canal bank.", next = "BACK", reply = "Maybe so, but the fight comes faster when you're wound tight. Sit a while.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -827,8 +827,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman by the water, now. Sit a while. I hear your sort and the fish might have a word or two in common." },
       },
       again = {
-        { id = "h_again", text = "What else? There's no rush; the fish certainly aren't in one." },
-        { id = "h_again2", text = "Go on, then, I'm listening." },
+        { id = "h_again", text = "There's no rush; the fish certainly aren't in one." },
+        { id = "h_again2", text = "Pull up a crate and say your piece. I'm listening." },
       },
       choices = {
         { text = "Teach me to fish.", next = "BUSINESS" },
@@ -937,7 +937,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Bit o' both, guv, an' it changes with the weather. The truth is the farm took itself, what with the Defias an' the drought, but nobody tips a man for a drought." } },
       choices = {
         { text = "Then tell the truth, Morris. It's harder, but it's yours.", next = "BACK", reply = "Yours, aye, and nobody pays for it. Still, you're kinder than most.", fx = { align = { honor = 1 } } },
-        { text = "Keep the orcs. A good story feeds you better than the truth.", next = "BACK", reply = "That's what I've always said, guv. The orcs have done right by me.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Keep the orcs. A good story feeds you better than the truth.", next = "BACK", reply = "Couldn't agree more, guv. The orcs have done right by me.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1022,7 +1022,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, guv? I've nowhere to be, as ye can see." },
-        { id = "h_again2", text = "Go on, then, ask. Questions are free, unlike bread." },
+        { id = "h_again2", text = "Questions are free, unlike bread, so ask all you want." },
       },
       choices = {
         { text = "You don't look like you were born to begging.", next = "farm" },
@@ -1147,7 +1147,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because he always says there's no fish, and if I sneak up on him with a big one he'll fall right in the canal! Then he'll have to say there's fish, because he'll be sitting with them." } },
+      lines = { { id = "xrogue_default", text = "You know what he always says? \"No fish, Billy.\" So if I sneak up with a big one, he'll fall right in the canal, and then he'll have to say there's fish, 'cause he'll be sitting with them." } },
       choices = {
         { text = "Win fair, Billy, and show him the fish while he's looking.", next = "BACK", reply = "Fair's harder, but all right. He'd still fall in from surprise, though.", fx = { align = { honor = 1 } } },
         { text = "Sneak up and dunk him, and he'll never doubt you again.", next = "BACK", reply = "Yes! I'll do it tomorrow, and you'll be able to hear the splash from the Keep.", fx = { align = { honor = -1 } } },
@@ -1333,7 +1333,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Enough that I've stopped calling it an accident, though not so much that anyone above me will listen. The Defias have friends on these docks and I've a fair idea which crates they favour, but a clerk's guess isn't evidence." } },
       choices = {
         { text = "Then give SI:7 your guesses and let them find the evidence.", next = "BACK", reply = "I have, and they said thank you very much and nothing else. I'll keep guessing.", fx = { align = { order = 1 } } },
-        { text = "Mind your ledger, clerk, and let the crates fall where they fall.", next = "BACK", reply = "That's what my superiors say. Easy for them; it's not their ledger.", fx = { align = { order = -1 } } },
+        { text = "Mind your ledger, clerk, and let the crates fall where they fall.", next = "BACK", reply = "My superiors say the same. Easy for them; it's not their ledger.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1445,7 +1445,7 @@ P:NPC {
       },
     },
     gatehouse_believe = {
-      lines = { { id = "gb_default", text = "I believe in an accurate ledger and a quiet life, and those two things only go together if I don't open the crates. You'd do well to keep the same habit." } },
+      lines = { { id = "gb_default", text = "I believe in an accurate ledger and a quiet life, and the crates stay shut to keep both. You'd do well to keep the same habit." } },
       choices = {
         { text = "Understood.", next = "BACK", fx = { trait = { discreet = 1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },

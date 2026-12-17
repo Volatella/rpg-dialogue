@@ -130,8 +130,8 @@ P:NPC {
         { id = "h_found", when = { questDone = TODO_QUEST("The Lost Pilot") }, text = "Ye found him, an' I thank ye for it, though I'd hoped for different news. There was a bear, a big one, an' I know its name: Mangeclaw." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm still watchin' the hills." },
-        { id = "h_again2", text = "Go on, then. I've nothin' but time at this post." },
+        { id = "h_again", text = "Still watchin' the hills, but my ears are free. Anythin' more?" },
+        { id = "h_again2", text = "I've nothin' but time at this post, so ask whatever ye like." },
       },
       choices = {
         { text = "Tell me about your missing pilot.", next = "pilot", when = { ["not"] = { questDone = TODO_QUEST("The Lost Pilot") } } },
@@ -222,9 +222,9 @@ P:NPC {
         { id = "h_default", text = "Dargh Trueaim, hunter trainer. The Farstriders have hunted Loch Modan since before Thelsamar had a wall, an' I teach the young ones how tae do it right." },
       },
       again = {
-        { id = "h_again3", text = "Ask it, then. I can talk an' watch the wind at the same time." },
-        { id = "h_again", text = "What else? The light's good for shootin', an' I'd like tae get back to it." },
-        { id = "h_again2", text = "Go on, then." },
+        { id = "h_again3", text = "I can talk an' watch the wind at the same time." },
+        { id = "h_again", text = "The light's good for shootin', an' I'd like tae get back to it. Was there more?" },
+        { id = "h_again2", text = "Right, I'm listenin'." },
       },
       choices = {
         { text = "A fair hunter gives the beast a fair chance.", next = "BACK", reply = "Aye, that's the Farstrider way: a clean shot an' nae cruelty, an' the hills will provide.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -248,7 +248,7 @@ P:NPC {
         { id = "hp_default", text = "Ye'll leave the Loch wi' a beast at yer heel an' the Hawk on yer shoulder, an' ye'll come back through, as they all do, older an' louder. Somewhere past thirty ye'll learn tae play dead, at forty ye'll trade yer leather for mail, an' after that the road runs tae places the Farstriders only tell stories about." },
         { id = "hp_low", when = { maxLevel = 15 }, text = "Ye're at the Loch, which means ye're at the start, so learn the wind an' the crocolisks before ye fret about the rest. Keep the Hawk up, keep a sting on whatever ye're shootin', an' feed yer beast before ye feed yerself." },
       },
-      again = { { id = "hp_again", text = "What else? The wind's turnin'." } },
+      again = { { id = "hp_again", text = "Feel that? The wind's turnin', so speak while it does." } },
       choices = {
         { text = "How do I read the wind for a long shot?", next = "hp_wind" },
         { text = "Is playing dead worth learning?", next = "hp_feign", when = { minLevel = 20 } },
@@ -447,8 +447,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "More questions? Wonderful! Stand on this side of the rail, though, the other one's wet." },
-        { id = "h_again", text = "What else? I've a sluice gate to check, but I can talk!" },
-        { id = "h_again2", text = "Go on, ask me anything!" },
+        { id = "h_again", text = "I've a sluice gate to check, but I can talk! I can always talk! What's next?" },
+        { id = "h_again2", text = "Try me! I've opinions on nearly everything, and facts on some of it!" },
       },
       choices = {
         { text = "An engineer should credit everyone whose work they build on.", next = "BACK", reply = "Yes, yes! Proper attribution is the foundation of all good science, and all good dams!", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -476,12 +476,12 @@ P:NPC {
       big = true,
       lines = { { id = "db_default", text = "Not if we keep it maintained, and not unless someone tried to blow it up, which the Dark Irons would love to do. Should we guard it more heavily, do you think, or trust the stone?" } },
       choices = {
-        { text = "More guards. The Dark Irons are always plotting.", next = "BACK", reply = "That's what I've told the Chief Engineer, and he agrees, mostly.", fx = { align = { order = 1 } } },
+        { text = "More guards. The Dark Irons are always plotting.", next = "BACK", reply = "I've told the Chief Engineer the same, and he agrees, mostly.", fx = { align = { order = 1 } } },
         { text = "Trust the stone. Dwarven work doesn't fail.", next = "BACK", reply = "That's very trusting, and probably right, but I worry anyway.", fx = { align = { order = -1 } } },
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because Tinker Town's full, and because the dam is the finest piece of engineering in Khaz Modan! Where better to learn than in the middle of it?" } },
+      lines = { { id = "wh_default", text = "Have you seen the dam? It's the finest piece of engineering in Khaz Modan, and Tinker Town's full anyway! Where better to learn than in the middle of it?" } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     crew = {
@@ -615,8 +615,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Walk wi' me if ye've more tae ask, for the loaves get nae fresher standin' still." },
-        { id = "h_again", text = "What else? I've a long road ahead." },
-        { id = "h_again2", text = "Go on, I've a minute, though the loaves are coolin' in the basket." },
+        { id = "h_again", text = "I've a long road ahead, so let's no' waste the breath. Somethin' more?" },
+        { id = "h_again2", text = "The loaves are coolin' in the basket, but I can spare ye a minute." },
       },
       choices = {
         { text = "Day-old bread should be sold as day-old, not fresh.", next = "BACK", reply = "Aye, an' it is, every loaf. A baker's word ought tae be as good as his crust.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "rb_default", text = "Brave or daft, my wife says, an' she's no' sure which. Would ye do it, if it was yer living?" } },
       choices = {
-        { text = "Yes. The mountaineers need you.", next = "BACK", reply = "That's what I tell her, an' ye're a good sort for sayin' it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Yes. The mountaineers need you.", next = "BACK", reply = "I tell her so, an' ye're a good sort for sayin' it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "No. Not worth dying for bread.", next = "BACK", reply = "Hmph. Ye'd be hungry, then, an' so would they.", fx = { align = { light = -1 } } },
       },
     },
@@ -735,7 +735,7 @@ P:NPC {
     },
     w2_winter_boots = {
       lines = {
-        { id = "w2_winter_boots_l0", text = "That's what Daryl said last winter, an' he came back in January wi' his toes the colour o' a gnome's beard. I sold him the boots at full price, an' I'd do it again." },
+        { id = "w2_winter_boots_l0", text = "Daryl said the same last winter, an' he came back in January wi' his toes the colour o' a gnome's beard. I sold him the boots at full price, an' I'd do it again." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -747,8 +747,8 @@ P:NPC {
         { id = "h_skin", when = { profession = "Skinning" }, text = "Xandar Goodbeard. Ye've a skinnin' knife on yer belt, so ye'll want salt for the hides, an' I've a barrel o' it just in from Thelsamar." },
       },
       again = {
-        { id = "h_again", text = "What else? I've nowhere tae be but behind this counter." },
-        { id = "h_again2", text = "Go on, ask, I like a bit o' talk between sales." },
+        { id = "h_again", text = "I've nowhere tae be but behind this counter, so ask what ye like." },
+        { id = "h_again2", text = "I like a bit o' talk between sales, so dinnae be shy." },
         { id = "h_again3", text = "Aye? I'm listenin', an' combin', but mostly listenin'." },
       },
       choices = {
@@ -904,8 +904,8 @@ P:NPC {
         { id = "h_bow", when = { race = "NightElf" }, text = "Irene Sureshot, gunsmith. Ye'll be wantin' Cliff Hadin an' his bows, I expect, an' I'll no' take it personal. Come back when ye're ready tae be heard as well as felt." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, I've a barrel coolin'." },
-        { id = "h_again2", text = "Go on, ask. I'll tell ye straight, same as I'd tell ye a barrel's bent." },
+        { id = "h_again", text = "Be quick about it, for I've a barrel coolin'." },
+        { id = "h_again2", text = "Whatever it is, I'll tell ye straight, same as I'd tell ye a barrel's bent." },
         { id = "h_again3", text = "Aye? Speak up over the porch, somebody's testin' a fowler." },
       },
       choices = {
@@ -1060,7 +1060,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm only waxing a string." },
-        { id = "h_again2", text = "Go on. There's no hurrying this glue anyway." },
+        { id = "h_again2", text = "There's no hurrying this glue anyway." },
         { id = "h_again3", text = "Yes? Take your time; I always do." },
       },
       choices = {
@@ -1219,7 +1219,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a jerkin half stitched." },
-        { id = "h_again2", text = "Go on, I can sew and talk." },
+        { id = "h_again2", text = "Needle's moving and my ears are open. I can sew and talk at once." },
         { id = "h_again3", text = "Yes? Ask, and pass me that awl while you're there." },
       },
       choices = {
@@ -1248,7 +1248,7 @@ P:NPC {
     },
     ks_trogg = {
       lines = {
-        { id = "ks_trogg_1", text = "Because a trogg isn't a beast, whatever the dwarves say, and I'll not wear what used to walk on two feet. They come up out of the earth by Stonesplinter, and the mountaineers fight them every week, but I'll have no part of their skins." },
+        { id = "ks_trogg_1", text = "Whatever the dwarves say, a trogg is no beast, and I'll not wear what used to walk on two feet. They come up out of the earth by Stonesplinter, and the mountaineers fight them every week, but I'll have no part of their skins." },
       },
       choices = {
         { text = "That's a fair line to draw.", next = "BACK", fx = { affinity = 1 } },
@@ -1357,8 +1357,8 @@ P:NPC {
         { id = "h_tailor", when = { profession = "Tailoring" }, text = "Aldren Cordon, clothier, an' I see ye sew. Then ye'll understand what it is tae make a good shirt for a dwarf who'll wipe his knife on it." },
       },
       again = {
-        { id = "h_again", text = "What else? Hold still while ye ask, I've a pin in my mouth." },
-        { id = "h_again2", text = "Go on, I'm only foldin'." },
+        { id = "h_again", text = "Hold still while ye ask, I've a pin in my mouth." },
+        { id = "h_again2", text = "Dinnae mind me, I'm only foldin'. What is it?" },
         { id = "h_again3", text = "Aye? Ask away, an' mind the bolts on the bench." },
       },
       choices = {
@@ -1414,7 +1414,7 @@ P:NPC {
     },
     ac_respect = {
       lines = {
-        { id = "ac_respect_1", text = "More than they'll admit, when there's a wedding or a feast. The rest o' the year they want warm an' dry, an' for that it's wool, every time, for it stays warm even when it's wet through." },
+        { id = "ac_respect_1", text = "Only when there's a wedding or a feast, an' then more than they'll admit. The rest o' the year they want warm an' dry, an' for that it's wool, every time, for it stays warm even when it's wet through." },
       },
       choices = {
         { text = "Warm when wet. That's the secret.", next = "BACK" },
@@ -1422,7 +1422,7 @@ P:NPC {
       },
     },
     hunters = {
-      lines = { { id = "hu_default", text = "More than they'd admit. A cloak, mostly, in a colour that'll no' show against the hillside, an' wool socks by the dozen. Marek Ironheart buys a new shirt every spring an' tells nobody, an' I've been sworn tae secrecy, so ye didnae hear it from me." } },
+      lines = { { id = "hu_default", text = "Aye, more than they'd admit. A cloak, mostly, in a colour that'll no' show against the hillside, an' wool socks by the dozen. Marek Ironheart buys a new shirt every spring an' tells nobody, an' I've been sworn tae secrecy, so ye didnae hear it from me." } },
       choices = {
         { text = "Your secret's safe.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "What colour hides a hunter best?", next = "hunters_colour" },
@@ -1518,8 +1518,8 @@ P:NPC {
         { id = "h_cloth", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, text = "Gothor Brumn, armorer. Ye'll no' be wantin' a hauberk, I take it, for ye'd fold up under one. There's Rann Flamespinner for cloth, though I'll talk if ye've a mind." },
       },
       again = {
-        { id = "h_again", text = "What else? I've rings tae rivet." },
-        { id = "h_again2", text = "Go on. An' while ye talk, let me see that dent in yer shield." },
+        { id = "h_again", text = "I've rings tae rivet, but they'll keep. Anythin' else?" },
+        { id = "h_again2", text = "While ye talk, let me see that dent in yer shield." },
         { id = "h_again3", text = "Aye? Ask, an' dinnae lean on the shields." },
       },
       choices = {
@@ -1673,8 +1673,8 @@ P:NPC {
         { id = "h_smith", when = { profession = "Blacksmithing" }, text = "Nillen Andemar, macecrafter, an' ye're a smith yerself, by the burns. Then tell me, why does every apprentice want tae make swords, when a mace is twice the work an' half the breakage?" },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the edge o' the walkway while ye think." },
-        { id = "h_again2", text = "Go on, ask. I've the whole afternoon, a fine view, an' a hammer in my hand." },
+        { id = "h_again", text = "Mind the edge o' the walkway while ye think o' the next one." },
+        { id = "h_again2", text = "I've the whole afternoon, a fine view, an' a hammer in my hand, so what's yer question?" },
         { id = "h_again3", text = "Aye? Speak up over the water." },
       },
       choices = {
@@ -1729,7 +1729,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because an edge needs a gap an' a mace makes its own. Mail, plate, a trogg's thick head, it's all the same tae a pound o' iron on the end o' a stick. Ye never have tae sharpen it, an' it doesnae care if ye hit wi' the wrong side." } },
+      lines = { { id = "wy_default", text = "Ever tried tae find a gap in a trogg's skull? A mace makes its own. Mail, plate, thick heads, it's all the same tae a pound o' iron on the end o' a stick, an' it never needs sharpenin' nor cares which side ye hit wi'." } },
       choices = {
         { text = "It's a brute's weapon, some would say.", next = "why_brute" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1745,7 +1745,7 @@ P:NPC {
       },
     },
     dam = {
-      lines = { { id = "da_default", text = "Because this is where the customers stand. The mountaineers on the wall cannae leave their posts tae walk tae Thelsamar, so I bring the rack tae them. Chief Engineer Hinderweir lets me set up so long as I keep clear o' the sluice housin'." } },
+      lines = { { id = "da_default", text = "Look up at the wall. Those mountaineers cannae leave their posts tae walk tae Thelsamar, so I bring the rack tae them. Chief Engineer Hinderweir lets me set up so long as I keep clear o' the sluice housin'." } },
       choices = {
         { text = "Has the dam seen much fighting?", next = "dam_fight" },
         { text = "I would rather hear about something else.", next = "BACK" },

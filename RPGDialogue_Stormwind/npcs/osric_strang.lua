@@ -65,8 +65,8 @@ P:NPC {
           text = "You've a way of getting things out of me I'd rather keep in, so mind what you ask today." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a hauberk to rivet, but it'll keep a while." },
-        { id = "h_again2", text = "Go on, then. Talking's cheaper than plate, and I'm in no hurry." },
+        { id = "h_again", text = "I've a hauberk to rivet, but it'll keep a while. Ask." },
+        { id = "h_again2", text = "Talking's cheaper than plate, and I'm in no hurry." },
         { id = "h_again_nelf", when = { race = "NightElf" }, text = "Anything else, or are we done?" },
       },
       choices = {
@@ -154,7 +154,7 @@ P:NPC {
 
     shop = {
       lines = {
-        { id = "s_default", text = "Because nothing I sell will make you immune to anything, and I'll not lie to a customer. Good plate limits the damage, that's all, and a man who tells you otherwise has never been hit by an orc's axe." },
+        { id = "s_default", text = "Immune? I'll not lie to a customer, and nothing I sell will do that. Good plate limits the damage, that's all, and a man who tells you otherwise has never been hit by an orc's axe." },
       },
       choices = {
         { text = "You've been hit by one, then?", next = "shop_scar" },
@@ -339,7 +339,7 @@ P:NPC {
     xelf = {
       big = true,
       lines = {
-        { id = "xe_default", text = "Because when the Horde came through the Dark Portal and burned my city, your people were asleep under your trees. Mine bled for every mile from Elwynn to Blackrock, and I'll not pretend you were beside us." },
+        { id = "xe_default", text = "When the Horde came through the Dark Portal and burned my city, your people were asleep under your trees. Mine bled for every mile from Elwynn to Blackrock, and I'll not pretend you were beside us." },
       },
       choices = {
         { text = "We fought the Legion at Hyjal. Beside orcs.", next = "xelf_hyjal" },
@@ -378,7 +378,7 @@ P:NPC {
 
     xrefugee = {
       lines = {
-        { id = "xr_default", text = "Then you'll have smelled the camps on the wind and heard the guards' horns at night. Your folk took us in when Stormwind burned, and we paid it back with soldiers and a fence. Tell me, what did your people make of the orcs behind that wire?" },
+        { id = "xr_default", text = "You'll have smelled the camps on the wind and heard the guards' horns at night. Your folk took us in when Stormwind burned, and we paid it back with soldiers and a fence. Tell me, what did your people make of the orcs behind that wire?" },
       },
       choices = {
         { text = "We pitied them, behind the wire.", next = "BACK", reply = "Pity's cheap when there's wire between you and the thing you pity. Still, it's more than most of your neighbours spared them, I'd wager.", fx = { align = { light = 1 } } },

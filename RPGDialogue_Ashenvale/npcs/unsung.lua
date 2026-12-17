@@ -134,7 +134,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask away." },
-        { id = "h_again2", text = "Go on, I've time between carts. The last one came in with a wheel off and furbolg teeth marks in the flour sacks." },
+        { id = "h_again2", text = "Plenty of time between carts. The last one came in with a wheel off and furbolg teeth marks in the flour sacks." },
       },
       choices = {
         { text = "Keeping Astranaar stocked keeps it alive.", next = "BACK", reply = "It does. Every bag and loaf matters.", fx = { align = { order = 1 } } },
@@ -315,7 +315,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Not much, though the Sentinels tell me I should, since they fight in the open under Elune's eye. The orcs who killed my friends at the lumber camps didn't give them a fair fight, so I won't weep if you don't give them one." } },
       choices = {
-        { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "Then you're a better soul than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight them fairly. That's what separates us from them.", next = "BACK", reply = "A better soul than me, and I'll not argue. Elune would approve.", fx = { align = { honor = 1 } } },
         { text = "They earned a knife in the dark. I'll give it.", next = "BACK", reply = "They did, and I'll not stop you. Just don't tell the Sentinels I said so.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -381,8 +381,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Orc shamans call lightning down on Astranaar's scouts, so don't be surprised if I flinch at your totems." },
       },
       again = {
-        { id = "h_again", text = "What else? I've blades to sharpen." },
-        { id = "h_again2", text = "Speak, then. This edge is chipped from some Warsong grunt's skull, and it wants work." },
+        { id = "h_again", text = "These blades want sharpening, but ask." },
+        { id = "h_again2", text = "This edge is chipped from some Warsong grunt's skull, and it wants work, so talk while I hone it." },
       },
       choices = {
         { text = "A good blade can save a Sentinel's life.", next = "BACK", reply = "It can. That is why I forge.", fx = { align = { light = 1 } } },
@@ -604,7 +604,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Because nothing in Ashenvale is truly black except the burned ground round the Warsong camps, and a black cloak stands out like a crow on snow under these trees. The scouts who go out for the Sentinels wear green and grey, and I've never once spotted them in the forest, which is rather the point." },
+        { id = "xrogue_default", text = "Nothing in Ashenvale is truly black except the burned ground round the Warsong camps. A black cloak under these trees stands out like a crow on snow. The Sentinels' scouts wear green and grey, and I've never once spotted them in the forest, which is rather the point." },
       },
       choices = {
         { text = "Green, then. I'll learn from the Sentinels' scouts.", next = "BACK", reply = "Good, and the scouts will help you choose. Green is the colour of Ashenvale.", fx = { align = { order = 1 } } },
@@ -629,7 +629,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Take your time; we kaldorei rarely hurry a guest." },
-        { id = "h_again2", text = "Ask what you like; it's quiet today, and every cloak I own is still damp from last week's rain." },
+        { id = "h_again2", text = "It's quiet today, and every cloak I own is still damp from last week's rain, so stay and talk." },
       },
       choices = {
         { text = "Even cloth armor has its purpose.", next = "BACK", reply = "It does. It keeps the rain off, at least.", fx = { align = { light = 1 } } },
@@ -770,7 +770,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "The young ones come in starving after a week in the woods, and the old ones swear they don't need my bread and then eat three loaves. The forest feeds them less than it used to, with the Foulweald gone sour and the orcs scaring off the game." } },
       choices = {
         { text = "I'll pay for my bread and leave the forest's food alone.", next = "BACK", reply = "Thank you, dear, and the forest will be glad of it. The deer need what's left.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The forest's food is free. I won't pay for bread.", next = "BACK", reply = "Then you'll go hungry, dear, because the forest has nothing left to give. My bread is cheaper than starving.", fx = { align = { honor = -1 } } },
+        { text = "The forest's food is free. I won't pay for bread.", next = "BACK", reply = "Hungry, then, dear, because the forest has nothing left to give. My bread is cheaper than starving.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -824,7 +824,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than they should, because they leave in a hurry and come back worse. If you're walking their way, take some bread for whoever you meet." } },
+      lines = { { id = "xapala_default", text = "Too many, because they leave in a hurry and come back worse. If you're walking their way, take some bread for whoever you meet." } },
       choices = {
         { text = "I'll carry bread for every patrol I meet.", next = "BACK", reply = "Bless you, dear, and the patrols will thank you. Here, take a sack.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll carry enough for myself, and no more.", next = "BACK", reply = "Fair enough, dear, but here's an extra roll, just in case. You never know who you'll meet.", fx = { align = { order = -1 } } },
@@ -839,7 +839,7 @@ P:NPC {
       },
       choices = {
         { text = "Be careful, Maliynn. Not everyone like me is as kind.", next = "BACK", reply = "I know, dear, and I'm careful. But a hungry customer is still a hungry customer.", fx = { align = { light = 1 } } },
-        { text = "There's nothing to fear. What I keep is only a tool.", next = "BACK", reply = "That's what they all say, dear, and the cheese still goes missing. Keep it out of the pantry.", fx = { align = { light = -1 } } },
+        { text = "There's nothing to fear. What I keep is only a tool.", next = "BACK", reply = "They all say so, dear, and the cheese still goes missing. Keep it out of the pantry.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -860,7 +860,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? There's more in the oven, and the moonberries are fresh." },
-        { id = "h_again2", text = "Go on, I'm listening, and eat while you talk. Mind the bones in the stew, for the fish put up a fight." },
+        { id = "h_again2", text = "I'm listening, and eat while you talk. Mind the bones in the stew, for the fish put up a fight." },
       },
       choices = {
         { text = "Feeding Astranaar is a worthy task.", next = "BACK", reply = "It is! The Sentinels would starve without me.", fx = { align = { light = 1 } } },

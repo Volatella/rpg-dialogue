@@ -89,9 +89,9 @@ P:NPC {
           text = "You are young yet for Zul'Gurub, stranger, and de priests there would make a small meal of you. Still, listen, for one day you will be ready, and Molthor will still be waiting." },
       },
       again = {
-        { id = "h_again", text = "Ask, then. My people have kept de histories since before your kingdoms had names." },
+        { id = "h_again", text = "My people have kept de histories since before your kingdoms had names, so there is much to tell." },
         { id = "h_again2", text = "What more? De tide is slow tonight, and so am I." },
-        { id = "h_again3", text = "Speak. I have crossed an ocean to be listened to, so I will listen in return, as de old ways ask." },
+        { id = "h_again3", text = "I have crossed an ocean to be listened to, so I will listen in return, as de old ways ask." },
       },
       choices = {
         { text = "Who are the Zandalar, exactly?", next = "zandalar" },
@@ -118,7 +118,7 @@ P:NPC {
       },
     },
     zandalar_leave = {
-      lines = { { id = "zl_default", text = "Because a priest of the old ways reads de signs, and the signs have turned red. When the Gurubashi priests called Hakkar back into dis world, every loa who still loves the trolls cried out, and the Zandalar heard them across the whole sea." } },
+      lines = { { id = "zl_default", text = "De signs have turned red. When de Gurubashi priests called Hakkar back into dis world, every loa who still loves de trolls cried out, and de Zandalar heard dem across de whole sea. A priest of de old ways does not ignore such a cry." } },
       choices = {
         { text = "Then tell me about this Hakkar.", next = "hakkar" },
         { text = "Let me take this another way, Emissary.", next = "BACK" },
@@ -173,7 +173,7 @@ P:NPC {
       },
     },
     yojamba = {
-      lines = { { id = "yj_default", text = "Because it is close enough to see de smoke of Zul'Gurub's fires and far enough dat de priests' servants must swim to reach us. Water has always been kind to de Zandalar, stranger, and it keeps de jungle honest." } },
+      lines = { { id = "yj_default", text = "Water always been kind to de Zandalar, stranger. It keeps de jungle honest. From Yojamba we see de smoke of Zul'Gurub's fires, and de priests' servants must swim to reach us." } },
       choices = { { text = "Let's speak of something else, Emissary.", next = "BACK" } },
     },
     molthor_ask = {
@@ -212,7 +212,7 @@ P:NPC {
 
     bay = {
       lines = {
-        { id = "by_default", text = "Because every ship in de South Seas puts in at dis harbour, and every ship carries heroes, or fools who will become heroes if dey live. De goblins charge me a docking fee to stand still, which my people find very strange, but we pay it." },
+        { id = "by_default", text = "Every ship in de South Seas puts in at dis harbour, and every ship carries heroes, or fools who will become heroes if dey live. De goblins charge me a docking fee to stand still. My people find dat very strange, but we pay it." },
       },
       choices = {
         { text = "What do you make of the goblins?", next = "bay_goblins" },
@@ -309,8 +309,8 @@ P:NPC {
           text = "Word is you followed old Captain Cortello's riddle all the way to the end, scholar, and there was a real chest at the bottom. Do you know what that does to my business, having a real one out there making mine look bad?" },
       },
       again = {
-        { id = "h_again", text = "What else, scholar? Ask away, because questions are free and answers are priced to sell." },
-        { id = "h_again2", text = "Go on, scholar, I've got a whole drawer of answers and most of 'em are in alphabetical order." },
+        { id = "h_again", text = "Questions are free, scholar, and answers are priced to sell." },
+        { id = "h_again2", text = "There's a whole drawer of answers here, scholar, and most of 'em are in alphabetical order." },
         { id = "h_again3", text = "Still browsing? A scholar after my own heart, and my own stock, I hope." },
       },
       choices = {
@@ -468,9 +468,9 @@ P:NPC {
           text = "You're an engineer, sport, I can smell the powder on you from here! Tell me about rockets, any rockets, and I'll stand here and listen all day." },
       },
       again = {
-        { id = "h_again", text = "What else, sport? The shelves ain't goin' anywhere, but my patience has a price." },
-        { id = "h_again2", text = "Go on, sport, I've got time, and nobody's come in to lose anything in an hour." },
-        { id = "h_again3", text = "Ask me anything, sport, except where my eyebrows went, because I'm still sore about it." },
+        { id = "h_again", text = "These shelves ain't goin' anywhere, sport, but my patience has a price." },
+        { id = "h_again2", text = "I've got time, sport, and nobody's come in to lose anything in an hour." },
+        { id = "h_again3", text = "Anything you like, sport, except where my eyebrows went, because I'm still sore about it." },
       },
       choices = {
         { text = "How does a Lost and Found work, exactly?", next = "shop" },
@@ -626,8 +626,8 @@ P:NPC {
           text = "You've a good pair of shoulders for hauling line, shipmate, and a better pair for swinging a cutlass. If the reeds don't keep you busy, the Bloodsail will." },
       },
       again = {
-        { id = "h_again", text = "What else, shipmate? The tide's not turning for an hour yet." },
-        { id = "h_again2", text = "Go on, ask, shipmate. I've stories enough to fill a hold." },
+        { id = "h_again", text = "The tide's not turning for an hour yet, shipmate, so spin me a question." },
+        { id = "h_again2", text = "Pull up a barrel, shipmate. I've stories enough to fill a hold." },
         { id = "h_again3", text = "Still here? Good, I like company that doesn't need paying." },
       },
       choices = {
@@ -653,7 +653,7 @@ P:NPC {
       },
     },
     reed_why = {
-      lines = { { id = "rw_default", text = "Because the beds are crawling with murlocs, shipmate, and worse things further out, and a captain who loses a hand cutting reeds is a captain who can't hold a wheel. Besides, my crew are sailors, and you couldn't pay a sailor to wade where he can't see the bottom." } },
+      lines = { { id = "rw_default", text = "The beds are crawling with murlocs, shipmate, and worse further out, and a captain who loses a hand cutting reeds can't hold a wheel. Besides, my crew are sailors. You couldn't pay a sailor to wade where he can't see the bottom." } },
       choices = { { text = "Let's speak of something else, Bloads.", next = "BACK" } },
     },
     reed_more = {
@@ -673,7 +673,7 @@ P:NPC {
     },
     marque_pirate = {
       big = true,
-      lines = { { id = "mp_default", text = "That's what the Bloodsail call me, and I'll own it on a dark night. But I don't burn villages or sell prisoners, shipmate, and the paper says so, and I keep to every line of it." } },
+      lines = { { id = "mp_default", text = "The Bloodsail call me so, and I'll own it on a dark night. But I don't burn villages or sell prisoners, shipmate, and the paper says so, and I keep to every line of it." } },
       choices = {
         { text = "The paper's what makes it right. Keep to it.", next = "BACK", reply = "Aye, and it's the paper that'll keep me off a gibbet when I'm old, shipmate. A pirate with rules lives a good deal longer than one without.", fx = { align = { order = 1 } } },
         { text = "Paper or no paper, you're still a pirate.", next = "BACK", reply = "Maybe so, shipmate, and I'll not lose sleep over the word. But ask the Bloodsail what kind of pirate sinks their reeds, and you'll get a different answer.", fx = { align = { order = -1 } } },
@@ -715,7 +715,7 @@ P:NPC {
       },
     },
     raiders_join = {
-      lines = { { id = "rj_default", text = "Because a Blackwater crew answers to Seahorn, and the Saltpenny answers to me, shipmate. I've had masters before, and I left Westfall to be done with them." } },
+      lines = { { id = "rj_default", text = "I left Westfall to be done with masters, shipmate. A Blackwater crew answers to Seahorn, and the Saltpenny answers to me." } },
       choices = { { text = "I'd like to talk about something else, Bloads.", next = "BACK" } },
     },
 
@@ -778,8 +778,8 @@ P:NPC {
           text = "There's the one who ran the caravan road and came back, partner! I've put your name in my good ledger, which is a short book with a lot of empty pages." },
       },
       again = {
-        { id = "h_again", text = "What else, partner? Talk while I count crates." },
-        { id = "h_again2", text = "Go on, partner, but keep it short, because mules eat whether I'm listenin' or not." },
+        { id = "h_again", text = "Talk while I count crates, partner; I won't lose my place, probably." },
+        { id = "h_again2", text = "Keep it short, partner, because mules eat whether I'm listenin' or not." },
         { id = "h_again3", text = "Still here? Then pick up a crate while you ask, partner, and we'll call it even." },
       },
       choices = {
@@ -931,8 +931,8 @@ P:NPC {
           text = "That beast of yours is welcome aboard, passenger, as long as it doesn't eat the other passengers or my lunch. The last cat that crossed with us ate a whole pot of chowder, and frankly I respected it." },
       },
       again = {
-        { id = "h_again", text = "What else, passenger? The Fancy's not in yet, so we've got time." },
-        { id = "h_again2", text = "Go on, passenger, ask away, but if it's about chowder, I'll need a while." },
+        { id = "h_again", text = "We've got time, passenger, since the Fancy's not in yet." },
+        { id = "h_again2", text = "What's on your mind, passenger? If it's chowder, I'll need a while." },
         { id = "h_again3", text = "Still waiting on the ship? Good, so am I, passenger." },
       },
       choices = {

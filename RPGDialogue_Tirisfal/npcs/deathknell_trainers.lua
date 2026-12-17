@@ -50,12 +50,12 @@ P:NPC {
           text = "You're not one of mine, so I've nothing to teach you. You can stand there all the same, provided you don't step on the chalk." },
       },
       again = {
-        { id = "h_again", text = "What else? I won't repeat myself, so listen properly this time." },
-        { id = "h_again2", text = "Ask, then. My circle can wait a little longer, though it sulks." },
+        { id = "h_again", text = "Listen properly this time, because I won't repeat myself." },
+        { id = "h_again2", text = "My circle can wait a little longer, though it sulks." },
       },
       choices = {
         { text = "Train me. I've tasted enough to want the rest.", next = "BUSINESS", when = { class = "WARLOCK" } },
-        { text = "Why skulls?", next = "skulls" },
+        { text = "What makes skulls so useful?", next = "skulls" },
         { text = "What is an imp, really?", next = "imp" },
         { text = "What comes after the imp?", next = "after", when = { class = "WARLOCK" } },
         { text = "You keep a small bag of grey stones on your belt.", next = "shards", when = { class = "WARLOCK" } },
@@ -68,7 +68,7 @@ P:NPC {
     },
 
     skulls = {
-      lines = { { id = "s_default", text = "Because the Rattlecages were bound to the Scourge's will, and the bone remembers being bound. Give a demon an anchor that already knows obedience, and the binding takes far more easily than it would on a clean bone." } },
+      lines = { { id = "s_default", text = "Bone remembers. The Rattlecages were bound to the Scourge's will, and a demon given an anchor that already knows obedience takes the binding far more easily than it would on a clean bone." } },
       choices = {
         { text = "So we use the Scourge's own work against it.", next = "skulls_stance" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -265,12 +265,12 @@ P:NPC {
         { id = "h_default", key = true, text = "David Trias. I teach the quiet arts in Deathknell, to the risen who woke up with light fingers and no memory of how they got them. The memory doesn't matter; the fingers do." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm listening, and I'm always listening." },
-        { id = "h_again2", text = "Ask on. My lessons don't run to schedules." },
+        { id = "h_again", text = "I'm listening. I'm always listening." },
+        { id = "h_again2", text = "Lessons here don't run to schedules, so carry on." },
       },
       choices = {
         { text = "A rogue should never cut the purse of someone who can't spare it.", next = "BACK", reply = "No, and the best of us never have. There's plenty of rich men left to rob in Lordaeron.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A purse is a purse. Rich or poor, I'll take it.", next = "BACK", reply = "Then you'll take a beggar's last copper and call it skill, and I'll call it something else.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A purse is a purse. Rich or poor, I'll take it.", next = "BACK", reply = "You'll take a beggar's last copper and call it skill, and I'll call it something else.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS", when = { class = "ROGUE" } },
         { text = "What do you teach first?", next = "first" },
         { text = "Do the dead make good rogues?", next = "dead" },
@@ -347,7 +347,7 @@ P:NPC {
       choices = { { text = "I'll learn to breathe quietly, then.", next = "BACK", fx = { affinity = 1 } } },
     },
     xwarrior = {
-      lines = { { id = "xw_default", text = "Then you'll make a fine distraction while my students go round the back. Every good rogue needs a loud friend, and I mean that more kindly than it sounds." } },
+      lines = { { id = "xw_default", text = "Perfect, you'll make a fine distraction while my students go round the back. Every good rogue needs a loud friend, and I mean that more kindly than it sounds." } },
       choices = { { text = "Happy to be the loud friend.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
   },
@@ -387,8 +387,8 @@ P:NPC {
         { id = "h_scroll", when = { questReady = TODO_QUEST("Glyphic Scroll") }, text = "You've brought the scroll, I see, and the glyphs on it are mine, though my hand has grown shakier since I died. Sit down and I'll show you what it says, and then we'll set fire to something." },
       },
       again = {
-        { id = "h_again", text = "What else? Don't let me wander off about Dalaran again." },
-        { id = "h_again2", text = "Ask, then. I'm better at answers than lessons." },
+        { id = "h_again", text = "Don't let me wander off about Dalaran again. What is it?" },
+        { id = "h_again2", text = "I'm better at answers than lessons." },
       },
       choices = {
         { text = "A mage should share what he learns, not hoard it like Dalaran.", next = "BACK", reply = "Yes, exactly that. The Kirin Tor hoarded their secrets, and Lordaeron died for want of them.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -423,15 +423,15 @@ P:NPC {
       big = true,
       lines = { { id = "mp_default", text = "At eight, yes, and it's the first spell that will truly frighten you, because it works on people. I've watched the Scarlet recruits in the fields and wondered which of them I'd have known in life, and I find a sheep easier to look at than a corpse." } },
       choices = {
-        { text = "A sheep is kinder. I'll use it where I can.", next = "BACK", reply = "Then you've kept something the plague usually takes first. Hold onto it.", fx = { align = { light = 1 } } },
+        { text = "A sheep is kinder. I'll use it where I can.", next = "BACK", reply = "You've kept something the plague usually takes first. Hold onto it.", fx = { align = { light = 1 } } },
         { text = "They'd burn me without a thought. I'll return the favor.", next = "BACK", reply = "They would, and you may. Only don't pretend you're teaching them anything by it.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     m_water = {
-      lines = { { id = "mw_default", text = "Because the orcs who visit the Undercity need it, and because conjuring something out of nothing is the first proof that magic is still yours after everything else was taken. I cried, the first time, or did whatever we do instead of crying." } },
+      lines = { { id = "mw_default", text = "I cried, the first time, or did whatever we do instead of crying. Conjuring something out of nothing is the first proof that magic is still yours after everything else was taken, and the orcs who visit the Undercity need the water besides." } },
       choices = {
-        { text = "I'll make it for whoever's thirsty, then.", next = "BACK", reply = "Then you'll be welcome in every camp in the Horde, which is more than most of us can say.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll make it for whoever's thirsty, then.", next = "BACK", reply = "Every camp in the Horde will welcome you, which is more than most of us can say.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The living can find their own water.", next = "BACK", reply = "They can, and they'll remember that you made them. The dead need friends more than the living do.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -499,7 +499,7 @@ P:NPC {
       },
     },
     frost = {
-      lines = { { id = "fr_default", text = "Because fire wants to happen and frost has to be coaxed, a slow drawing-down of warmth until the air gives up. The dead have an advantage there, I've noticed, since we haven't much warmth left to argue with." } },
+      lines = { { id = "fr_default", text = "Coaxing, mostly. Fire wants to happen, but frost is a slow drawing-down of warmth until the air gives up, and the dead have an advantage there, I've noticed, since we haven't much warmth left to argue with." } },
       choices = { { text = "That's a cold sort of comfort.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     xmemory = {

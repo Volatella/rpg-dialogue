@@ -50,8 +50,8 @@ P:NPC {
           text = "One of the Circle, come into the barrow! Mind the shaman, because they would take your bear's shape for their own if they could, the same as they took mine." },
       },
       again = {
-        { id = "h_again", text = "Ask what you like. I am in no hurry, which is the one advantage of being dead-ish." },
-        { id = "h_again2", text = "Go on, friend; spirits have time for conversation." },
+        { id = "h_again", text = "I am in no hurry, which is the one advantage of being dead-ish." },
+        { id = "h_again2", text = "Sit, friend; spirits have time for conversation." },
       },
       choices = {
         { text = "How did the shaman take your body from you?", next = "ritual" },
@@ -90,7 +90,7 @@ P:NPC {
       },
       choices = {
         { text = "Fools with knives still need stopping.", next = "BACK", reply = "They do, and I will not ask you to stay your hand when the knives come out. Only remember that their madness was put upon them.", fx = { align = { light = -1 } } },
-        { text = "Then I'll spare the shaman I can.", next = "BACK", reply = "Then you carry more mercy than I could, after what they did to me. The Gnarlpine that live may yet remember who they were.", fx = { align = { light = 1 } } },
+        { text = "Then I'll spare the shaman I can.", next = "BACK", reply = "You carry more mercy than I could, after what they did to me. The Gnarlpine that live may yet remember who they were.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "furbolgs" } } },
       },
     },

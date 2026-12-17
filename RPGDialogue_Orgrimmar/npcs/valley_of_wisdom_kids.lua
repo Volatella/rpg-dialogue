@@ -52,7 +52,7 @@ P:NPC {
       },
     },
     mi_grow2 = {
-      lines = { { id = "mi_grow2_l", text = "That's what Mogra said, and then she hit me with a stick, so maybe she's right. Father says I have to learn a trade first anyway, and I said riding is a trade, and he said not the way I do it." } },
+      lines = { { id = "mi_grow2_l", text = "Mogra said so too, and then she hit me with a stick, so maybe she's right. Father says I have to learn a trade first anyway, and I said riding is a trade, and he said not the way I do it." } },
       choices = {
         { text = "Your father has a point.", next = "mi_grow3" },
         { text = "I had something else on my mind, Migi.", next = "BACK" },
@@ -87,6 +87,46 @@ P:NPC {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
+    mgh_hold = {
+      lines = {
+        { id = "mgh_hold_l", narr = "He glances at the great doors of the Hold and drops his voice to a very loud whisper.", text = "Once! Only once, and only a little way. Puk dared me, so I went in behind a grunt with a big shield, and I saw the throne and all the banners, and then a guard picked me up by my belt and carried me out like a sack of turnips." },
+      },
+      choices = {
+        { text = "Did you see Thrall himself?", next = "mgh_thrall" },
+        { text = "What did your father say about it?", next = "mgh_father" },
+        { text = "The guards are right. Children don't belong in the Hold.", next = "mgh_rules", fx = { align = { order = 1 } } },
+        { text = "Good for you. A brave orc goes where he's dared.", next = "mgh_dare", fx = { align = { order = -1 } } },
+        { text = "Let me ask you something else, Migi.", next = "BACK" },
+      },
+    },
+    mgh_thrall = {
+      lines = { { id = "mgh_thrall_l", text = "I think so! There was somebody really big talking to the shamans by the fire, and he had a hammer bigger than me, and he looked right at me and he didn't even look angry. Mogra says it was only a guard, but Mogra wasn't there, so she doesn't get to say." } },
+      choices = {
+        { text = "If he had a hammer like that, it may well have been him.", next = "BACK", reply = "I knew it! I'm telling Mogra you said so, and she has to believe a grown-up.", fx = { affinity = 1 } },
+        { text = "I'll let you get back to your war.", next = "BACK" },
+      },
+    },
+    mgh_father = {
+      lines = { { id = "mgh_father_l", text = "He didn't say anything for a really long time, which is worse than shouting. Then he said that when I'm grown I can walk in through the front like a proper warrior, and until then I have to earn it by eating my lunch. I don't think those two things go together, but I said yes anyway." } },
+      choices = {
+        { text = "Your father sounds wise. Eat your lunch, warrior.", next = "BACK", reply = "Everybody says that! All right, I'll eat it, but only because warriors have to be strong.", fx = { affinity = 1 } },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    mgh_rules = {
+      lines = { { id = "mgh_rules_l", text = "The guard said nearly the same words. But how am I supposed to know what it's like inside if nobody lets me look? I wasn't going to steal the throne, I only wanted to see it." } },
+      choices = {
+        { text = "One day you'll walk in as a warrior, and they'll welcome you.", next = "BACK", reply = "Do you really think so? I'll stand up very straight, and I won't even look at the guard who carried me.", fx = { affinity = 1 } },
+        { text = "Go on, then, back to your game.", next = "BACK" },
+      },
+    },
+    mgh_dare = {
+      lines = { { id = "mgh_dare_l", text = "I said that! Puk didn't even get past the doors, so I'm braver than him, and that means I get to be war chief in the game for a whole week. Don't tell my father you said that, though, all right?" } },
+      choices = {
+        { text = "Your secret is safe with me, war chief.", next = "BACK", reply = "Lok'tar! You can be my second in command, and that means you guard the Barrens.", fx = { affinity = 1 } },
+        { text = "I'd better let you get back to winning.", next = "BACK" },
+      },
+    },
     hello = {
       hub = true,
       lines = {
@@ -106,6 +146,7 @@ P:NPC {
         { id = "h_again2", text = "All right, one more question, and then you have to watch me win." },
       },
       choices = {
+        { text = "Have you ever been inside Grommash Hold?", next = "mgh_hold" },
         { text = "What game are you playing?", next = "game" },
         { text = "Have you eaten today, Migi?", next = "lunch" },
         { text = "Who are your friends?", next = "friends" },
@@ -229,7 +270,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Quickly, it's nearly my turn." },
-        { id = "h_again2", text = "What else? I can talk and plan at the same time, you know." },
+        { id = "h_again2", text = "I can talk and plan at the same time, you know. Grown-ups always think I can't." },
       },
       choices = {
         { text = "How do you win this game?", next = "rules" },
@@ -254,7 +295,7 @@ P:NPC {
     charge = {
       big = true,
       lines = {
-        { id = "ch_default", text = "Because I'm the best at it, and because I'm the only one who remembers all the rules. Brog says that's not why, he says it's because I shout loudest. Is it better to be the best or the loudest?" },
+        { id = "ch_default", text = "I'm the best at it! And I'm the only one who remembers all the rules. Brog says that's not why, he says I just shout loudest. Is it better to be the best or the loudest?" },
       },
       choices = {
         { text = "The best. Lead because you're good at it.", next = "BACK", reply = "The best, I knew it! I'm going to tell Brog you said so, and he'll have to stop shouting.", fx = { align = { order = 1 } } },
@@ -293,7 +334,7 @@ P:NPC {
       },
     },
     board = {
-      lines = { { id = "bo_default", text = "Because my uncle's in Ashenvale with the Warsong, cutting down trees for the Horde, so that patch is where the real war is. The scratch in the dirt is the river, and the pebbles are the night elves, and they're always hiding." } },
+      lines = { { id = "bo_default", text = "That's where the real war is! My uncle's in Ashenvale with the Warsong, cutting down trees for the Horde. The scratch in the dirt is the river, and the pebbles are the night elves, and they're always hiding." } },
       choices = {
         { text = "What does your uncle say about it?", next = "board_uncle" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -422,7 +463,7 @@ P:NPC {
     },
     shaman = {
       lines = {
-        { id = "sh_default", text = "Because the Warchief's a shaman, and he didn't win by hitting people the hardest. My grandmother says he listened to the spirits until they listened back, and I think that's the best thing anyone can do." },
+        { id = "sh_default", text = "My grandmother says the Warchief listened to the spirits until they listened back. He's a shaman, and he didn't win by hitting people the hardest. I think that's the best thing anyone can do." },
       },
       choices = {
         { text = "Do you hear the spirits, Puk?", next = "spirits" },
@@ -560,8 +601,8 @@ P:NPC {
           text = "I'm Brog, and I play the night elves. Are you a tauren? My uncle says your people are friends with the trees too, so you'd probably be on my side if you played." },
       },
       again = {
-        { id = "br_h_again", text = "What else? My elves are hiding, so I've got time." },
-        { id = "br_h_again2", text = "Go on, ask, nobody's moving till Migi finishes arguing." },
+        { id = "br_h_again", text = "My elves are hiding, so I've got time for another question." },
+        { id = "br_h_again2", text = "Nobody's moving till Migi finishes arguing, so you can ask whatever you want." },
       },
       choices = {
         { text = "Why play the night elves?", next = "br_elves" },
@@ -575,7 +616,7 @@ P:NPC {
       },
     },
     br_elves = {
-      lines = { { id = "br_el_l", text = "Because nobody else would, and a war's no good if there's only one side, so I said I'd do it. And then I started to like them, because they hide in the trees and wait, and they're cleverer than Migi's wolves, which isn't hard." } },
+      lines = { { id = "br_el_l", text = "Nobody else would, and a war's no good with only one side, so I said I'd do it. Then I started to like them. They hide in the trees and wait, and they're cleverer than Migi's wolves, which isn't hard." } },
       choices = {
         { text = "Don't the others tease you for it?", next = "br_elves2" },
         { text = "Somebody has to be the enemy.", next = "br_elves2" },
@@ -585,13 +626,13 @@ P:NPC {
     br_elves2 = {
       lines = { { id = "br_el2_l", text = "Migi calls me a tree-hugger, and Mogra says I'm a traitor when she's losing, but she gave me a walking tree, so she can't mean it. Is it wrong, do you think, for an orc to play the other side?" } },
       choices = {
-        { text = "An orc should fight for the Horde, even in games.", next = "br_elves3", reply = "That's what Migi says, and he's not usually right about things, but you sound like you mean it.", fx = { align = { order = 1 } } },
-        { text = "It's your game. Play whoever you like.", next = "br_elves3", reply = "That's what I said! I'm going to tell Mogra a real grown-up agrees with me.", fx = { align = { order = -1 } } },
+        { text = "An orc should fight for the Horde, even in games.", next = "br_elves3", reply = "Migi says so too, and he's not usually right about things, but you sound like you mean it.", fx = { align = { order = 1 } } },
+        { text = "It's your game. Play whoever you like.", next = "br_elves3", reply = "Ha, I knew it! I'm going to tell Mogra a real grown-up agrees with me.", fx = { align = { order = -1 } } },
         { text = "Why does it matter so much to you?", next = "br_elves3" },
       },
     },
     br_elves3 = {
-      lines = { { id = "br_el3_l", text = "Because Mogra's uncle and my uncle are both in Ashenvale, and they tell it differently, and I want to know which one's true. My uncle says the night elves were only protecting their trees, and that the forest was theirs first, and he says it very quietly, so I think he means it." } },
+      lines = { { id = "br_el3_l", text = "Both our uncles are in Ashenvale, mine and Mogra's, and they tell it differently, and I want to know which one's true. My uncle says the night elves were only protecting their trees, and that the forest was theirs first. He says it very quietly, so I think he means it." } },
       choices = {
         { text = "Your uncle sounds like a thoughtful orc.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else, then.", next = "BACK" },
@@ -765,7 +806,7 @@ P:NPC {
       },
     },
     th_need2 = {
-      lines = { { id = "th_ne2_l", text = "Because the dirt's cold in the morning and hot in the afternoon, and Mogra sits on the map by accident and rubs out Ashenvale. Eight would do it, I think, one each and a table and the throne, and a spare, because Brog will want one for his night elves." } },
+      lines = { { id = "th_ne2_l", text = "Have you sat in it at midday? It's cold in the morning and hot in the afternoon, and Mogra sits on the map by accident and rubs out Ashenvale. Eight would do it, I think: one each, and a table, and the throne, and a spare, since Brog will want one for his night elves." } },
       choices = {
         { text = "Children ought to learn to make do.", next = "th_need3", reply = "Making do is what we've been doing, and look at Migi's knees.", fx = { align = { order = 1 } } },
         { text = "A good camp needs good seats. Fair enough.", next = "th_need3", reply = "That's exactly what I said! You understand war camps.", fx = { align = { order = -1 } } },
@@ -813,7 +854,7 @@ P:NPC {
       big = true,
       lines = { { id = "th_mo2_l", text = "Brog says that too, and he says I should make a rule that the one with the ideas is in charge. But Mogra's better at telling people what to do, and I'm better at thinking of things, so isn't it best if we both do what we're good at?" } },
       choices = {
-        { text = "Yes. Each to their own strength, like a good warband.", next = "BACK", reply = "That's what I think! Mogra can shout, and I'll think, and Migi can charge, and Puk can heal everybody.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Yes. Each to their own strength, like a good warband.", next = "BACK", reply = "I think so too! Mogra can shout, and I'll think, and Migi can charge, and Puk can heal everybody.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Whoever has the ideas should hold the reins.", next = "BACK", reply = "Maybe, but if I said so, Mogra would shout for a week. I'll keep it as a secret rule.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

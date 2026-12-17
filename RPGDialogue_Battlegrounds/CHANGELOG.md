@@ -1,5 +1,8 @@
 # RPG Dialogue: Battlegrounds
 
+## 1.11.0 (2026-12-17): Small Hours
+- Many NPCs answer in their own voice instead of the same "Because..." cadence.
+
 ## 1.10.0 (2026-12-01): Small Lives, Long Roads
 - New branches for quest NPCs.
 

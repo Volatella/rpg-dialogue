@@ -78,7 +78,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The Dawn welcomes anyone who stands against the Scourge, and you stand with the Light besides, which is more than many of my knights can say on a bad day. Some of them will look at you and see what they lost, and you'll have to forgive them that, because it's grief, not hatred." } },
       choices = {
-        { text = "I'll forgive them. Grief is something I understand.", next = "BACK", reply = "Then you're a better soul than many of my knights. Some of them buried whole families in Andorhal, so I'll trust you with the ones who struggle.", fx = { align = { light = 1 } } },
+        { text = "I'll forgive them. Grief is something I understand.", next = "BACK", reply = "A better soul than many of my knights, then. Some of them buried whole families in Andorhal, so I'll trust you with the ones who struggle.", fx = { align = { light = 1 } } },
         { text = "Their grief is theirs to carry. I'll not bend for it.", next = "BACK", reply = "That's your right, and I won't ask you to. Only keep your blade sheathed when they glare.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The Dawn asks for a strong arm and a clear conscience, and the Light is welcome but never required. Some of the best I've known were soldiers of Lordaeron's old army who simply refused to stop fighting when their kingdom did." } },
       choices = {
-        { text = "Then I'll fight for the Dawn as Lordaeron's soldiers did.", next = "BACK", reply = "Then you're welcome here. Half my sergeants once wore Lordaeron's colours, and you'll find good company among them.", fx = { align = { order = 1 } } },
+        { text = "Then I'll fight for the Dawn as Lordaeron's soldiers did.", next = "BACK", reply = "Welcome, soldier. Half my sergeants once wore Lordaeron's colours, and you'll find good company among them.", fx = { align = { order = 1 } } },
         { text = "I fight for myself, my lord, though the Dawn may follow.", next = "BACK", reply = "The Dawn won't mind, so long as you're pointed at the Scourge. Welcome, {class}.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, my lord.", next = "BACK" },
       },
@@ -124,7 +124,7 @@ P:NPC {
     dd_darrow = {
       lines = {
         { id = "dd_darrow_1",
-          text = "Because Darrowshire stood when the Scourge came, with farmers and a handful of paladins, and it fell, and nobody came. The men who later founded the Dawn were busy elsewhere, and some of us have carried that ever since." },
+          text = "Darrowshire stood when the Scourge came, with farmers and a handful of paladins, and it fell, and nobody came. The men who later founded the Dawn were busy elsewhere. Some of us have carried that ever since." },
         { id = "dd_darrow_2",
           text = "Joseph Redpath and Davil Lightfire bought the rest of the Eastweald a day with their lives. Now their spirits can rest, and an old soldier like me can stop looking south when the wind turns." },
       },
@@ -164,7 +164,7 @@ P:NPC {
     hu_tyr_x = {
       lines = {
         { id = "hutyrx_default", key = true,
-          text = "Because the plague made no distinction, and the Dawn shouldn't either. Humans lost a kingdom here, but we didn't lose it alone, and we won't win it back alone; I would rather have one honest dwarf beside me than a hundred men who think the Light belongs to them." },
+          text = "The plague made no distinction, and the Dawn shouldn't either. Humans lost a kingdom here, but we didn't lose it alone, and we won't win it back alone. I would rather have one honest dwarf beside me than a hundred men who think the Light belongs to them." },
       },
       choices = {
         { text = "Not every human here agrees with you, my lord.", next = "BACK",
@@ -206,7 +206,7 @@ P:NPC {
         { id = "h_shamancl", when = { class = "SHAMAN" }, text = "A shaman, and welcome to Light's Hope. The Dawn asks no one which crown they serve, {class}, and we've learned that the spirits of the land are as much the Scourge's enemy as the Light is." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken. I left the Silver Hand when it became the Crusade, and I never imagined the Light would still answer the dead it failed to save, but here you stand, and I'm glad of it." },
       },
-      again = { { id = "h_again", text = "What else? Speak freely; the chapel keeps no secrets from its own." } },
+      again = { { id = "h_again", text = "The chapel keeps no secrets from its own, so say what you will." } },
       choices = {
         { text = "What is that dark citadel in the sky?", next = "ty_naxx" },
         { text = "Why does the Dawn owe Darrowshire a debt?", next = "dd_darrow", when = { questDone = TODO_QUEST("The Battle of Darrowshire") } },
@@ -352,7 +352,7 @@ P:NPC {
       },
     },
     squire = {
-      lines = { { id = "sq_default", text = "Then you're one of hundreds who were halfway to something when the ground fell away, so finish it here. The Dawn knights people; we just don't make a fuss about it." } },
+      lines = { { id = "sq_default", text = "You're one of hundreds who were halfway to something when the ground fell away, so finish it here. The Dawn knights people; we just don't make a fuss about it." } },
       choices = {
         { text = "I'd like that, my lord.", next = "BACK", reply = "Then kneel, when you're ready, and we'll see it done properly.", fx = { affinity = 3, align = { light = 1 } } },
         { text = "I'll fight beside the Dawn, but I don't need a title.", next = "BACK", reply = "Nor do any of us, truly. Fight beside us, and you'll be one of ours regardless.", fx = { align = { order = -1 } } },
@@ -363,7 +363,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     priest_dawn = {
-      lines = { { id = "pd2_default", text = "More than it needs swords. A sword stops the dead; a healer keeps the living from joining them. Stay a while at the chapel, priest, and Leonid and the wounded will both be glad of you." } },
+      lines = { { id = "pd2_default", text = "Even more than it needs swords. A sword stops the dead; a healer keeps the living from joining them. Stay a while at the chapel, priest, and Leonid and the wounded will both be glad of you." } },
       choices = {
         { text = "I'll stay a while.", next = "BACK", reply = "Thank you. Leonid will be glad, and so will the wounded; they ask for news more than they ask for bandages.", fx = { affinity = 3, align = { light = 2 }, standing = { light_hope = 2 } } },
         { text = "The wounded will keep, and my place is out on the fields, burning the dead.", next = "BACK", reply = "Burn them, then, and bring back the wounded you find on the way. Both are the Dawn's work.", fx = { align = { light = -2 } } },
@@ -581,7 +581,7 @@ P:NPC {
       },
     },
     op_the_light_r1 = {
-      lines = { { id = "optl_r1", text = "That's what I pray for, and it means a great deal to hear it from someone else. Perhaps I'm not the last, then, only the first." } },
+      lines = { { id = "optl_r1", text = "I pray for that, and it means a great deal to hear it from someone else. Perhaps I'm not the last, then, only the first." } },
       choices = { { text = "I had something else on my mind, Revered.", next = "BACK" } },
     },
     op_the_light_r2 = {
@@ -594,7 +594,7 @@ P:NPC {
     },
     xpt_priest = {
       big = true,
-      lines = { { id = "xpt_priest_default", text = "Because so many died here holding it, and died in faith, that the ground itself remembers, and the dead cannot rise where the Light has been paid for so dearly. I tell the young priests that the chapel is a prayer that never ended." } },
+      lines = { { id = "xpt_priest_default", text = "The ground itself remembers, {class}. So many died here holding this chapel, and died in faith, that the dead cannot rise where the Light has been paid for so dearly. I tell the young priests that this chapel is a prayer that never ended." } },
       choices = {
         { text = "Then faith is the strongest weapon we have against them.", next = "BACK", reply = "It is, and the dead fear it more than any blade. I have felt that fear myself, on my first morning in the chapel, and I was glad of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Faith didn't save those who died here. Better steel might have.", next = "BACK", reply = "Perhaps it might have, and I won't dismiss the thought. But faith kept the ground clean after they fell.", fx = { align = { light = -1 } } },
@@ -625,14 +625,14 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "It feels like kinship, which is the cruellest thing the Scourge left me. The plague in the soil and the plague in my bones answer to the same masters, and I mean to see both cut off from them." } },
       choices = {
-        { text = "Then turn what you are against it.", next = "BACK", reply = "That's what I mean to do. If the Scourge made me, then I'll be its undoing.", fx = { align = { light = 1 } } },
+        { text = "Then turn what you are against it.", next = "BACK", reply = "Every day. If the Scourge made me, then I'll be its undoing.", fx = { align = { light = 1 } } },
         { text = "What's made of plague can never cleanse it.", next = "BACK", reply = "Perhaps not, but I'll try all the same. The Light has worked stranger things.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the Banshee Queen gave me back my mind, and I didn't think it right to hand it straight back to her. I owe her my freedom, and I'll never speak against her, but the Dawn fights the Scourge for everyone, and that's a cause I can carry without looking over my shoulder." } },
+      lines = { { id = "xrogue_default", text = "The Banshee Queen gave me back my mind, and it seemed wrong to hand it straight back to her. I owe her my freedom, and I'll never speak against her. But the Dawn fights the Scourge for everyone, and that's a cause I can carry without looking over my shoulder." } },
       choices = {
         { text = "A free mind should serve the many. You chose well.", next = "BACK", reply = "Thank you. I'll serve them as well as I can, for as long as the Light keeps answering.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You owe the Dark Lady more than you've given her.", next = "BACK", reply = "Perhaps I do, and I'll repay her when the Scourge is gone. For now, the Dawn needs me.", fx = { align = { light = -1 } } },
@@ -651,7 +651,7 @@ P:NPC {
     dd_zael = {
       lines = {
         { id = "dd_zael_1",
-          text = "Because I might have ended up in it, if things had gone a little differently, and so might many of the Dawn's own. Those trolls weren't stealing corpses for food alone; whatever they carried off had a way of walking again." },
+          text = "I might have ended up in it, had things gone a little differently, and so might many of the Dawn's own. Those trolls weren't stealing corpses for food alone. Whatever they carried off had a way of walking again." },
         { id = "dd_zael_2",
           text = "I know what it is to be raised against your will, friend. I would not wish it on the meanest beggar in Lordaeron, and so I'm glad that door is closed, at least on this hill." },
       },

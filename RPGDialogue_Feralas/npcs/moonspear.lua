@@ -103,7 +103,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Make it quick; the naga have had ten thousand years to plan, and I will not hand them another hour." },
-        { id = "h_again2", text = "Go on. I can spare a moment more, Elune grant me patience." },
+        { id = "h_again2", text = "I can spare a moment more, Elune grant me patience." },
       },
       choices = {
         { text = "What are the naga up to?", next = "naga" },
@@ -195,7 +195,7 @@ P:NPC {
     },
     ally_why = {
       lines = {
-        { id = "aw_default", text = "Because the High Priestess believes we cannot stand alone against what is coming, and she saw Hyjal with clearer eyes than mine. I obey her and I would die for her, but I am still allowed to count the cost." },
+        { id = "aw_default", text = "I obey the High Priestess, and I would die for her. She believes we cannot stand alone against what is coming, and she saw Hyjal with clearer eyes than mine. I am still allowed to count the cost." },
       },
       choices = {
         { text = "And what does the General think?", next = "ally_shandris" },
@@ -382,7 +382,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something else? I'm happy to put the book down; it's waited a few centuries, it can wait a few minutes more." },
-        { id = "h_again2", text = "Ask away. I've been talking to parchment all morning." },
+        { id = "h_again2", text = "Please, keep talking. I've been talking to parchment all morning." },
       },
       choices = {
         { text = "What do you make of the relic?", next = "relic", when = { questDone = TODO_QUEST("Delivering the Relic") } },
@@ -455,7 +455,7 @@ P:NPC {
       choices = {
         { text = "Your husband doesn't seem to agree.", next = "ally_latro" },
         { text = "Kaldorei and humans together are stronger than either alone.", next = "BACK",
-          reply = "That's what the High Priestess believes, and what I believe, and what Latro believes on the rare days when he's had enough sleep. Elune bless you for saying it aloud here.",
+          reply = "The High Priestess believes it, and so do I, and so does Latro on the rare days when he's had enough sleep. Elune bless you for saying it aloud here.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { alliance = "trust" } } },
         { text = "Proud or not, your people did fine alone for ten thousand years.", next = "BACK",
           reply = "Did we? We slept, and the world went on without us, and we woke to orcs in Ashenvale and demons on Hyjal. I'm not sure I'd call that fine.",
@@ -478,7 +478,7 @@ P:NPC {
       },
       choices = {
         { text = "The young should go. The world won't wait for them.", next = "BACK",
-          reply = "That's what I tell them, very quietly, when Latro isn't near. Two have already asked the hippogryph master about Theramore.",
+          reply = "I tell them so, very quietly, when Latro isn't near. Two have already asked the hippogryph master about Theramore.",
           fx = { align = { order = -1 } } },
         { text = "Someone has to watch the beach. Duty comes first.", next = "BACK",
           reply = "Spoken like my husband, and you're not wrong, either of you. I only wish duty didn't always look like the same stretch of sand.",
@@ -492,7 +492,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll ask the League to send you their journals.", next = "BACK", fx = { affinity = 1 } },
-        { text = "He's right. We do dig too much.", next = "BACK", reply = "Then you're the first dwarf I've met who admits it, and I'll tell him so. He'll be insufferable for a week." },
+        { text = "He's right. We do dig too much.", next = "BACK", reply = "The first dwarf I've met who admits it! I'll tell him so, and he'll be insufferable for a week." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

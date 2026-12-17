@@ -88,7 +88,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "That's the question that keeps me up at night, for they're no' diggin' for the joy of it. Their sorcerers bound fire tae their will once, an' look what came o' that, so I'd sooner the Stones sat in a League case in Ironforge than in their hands." } },
       choices = {
         { text = "Some old power should stay locked away.", next = "BACK", reply = "Aye, my thinkin' exactly, an' I'll see them under glass in Ironforge. Bless ye.", fx = { align = { order = 1 } } },
-        { text = "Power belongs to whoever has the wit to use it.", next = "BACK", reply = "That's what Thaurissan thought, an' look what came o' it. Mind yer wit, friend.", fx = { align = { order = -1 } } },
+        { text = "Power belongs to whoever has the wit to use it.", next = "BACK", reply = "Thaurissan thought the same, an' look what came o' it. Mind yer wit, friend.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Dorius.", next = "BACK" },
       },
     },
@@ -113,11 +113,11 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because nobody rightly knows what the Stones are, an' the Dark Irons want them badly enough tae kill my diggers over them. If there's power in them, I'd sooner it went tae Ironforge than intae anythin' wi' horns, an' I'll no' apologize for sayin' so." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because nobody rightly knows what the Stones are, an' the Dark Irons want them badly enough tae kill my diggers over them. An' now there's a demon standin' at my dig site starin' at the cases like it knows, so if there's power in them, it's goin' tae Ironforge an' no' tae that." },
+        { id = "xlock_default", text = "The Stones, friend. Nobody rightly knows what they are, an' the Dark Irons want them badly enough tae kill my diggers over them. If there's power in them, I'd sooner it went tae Ironforge than intae anythin' wi' horns, an' I'll no' apologize for sayin' so." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Nobody rightly knows what the Stones are, an' the Dark Irons want them badly enough tae kill my diggers over them. An' now there's a demon standin' at my dig site starin' at the cases like it knows, so if there's power in them, it's goin' tae Ironforge an' no' tae that." },
       },
       choices = {
-        { text = "Then the Stones go to Ironforge's scholars, and nowhere else.", next = "BACK", reply = "That's what I'd hoped tae hear. The League will thank ye for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then the Stones go to Ironforge's scholars, and nowhere else.", next = "BACK", reply = "Just what I'd hoped tae hear. The League will thank ye for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If they hold power, I'd study them myself, Dorius.", next = "BACK", reply = "Study them yerself, is it? I'll keep an eye on ye, then, an' on the Stones.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Dorius.", next = "BACK" },
       },
@@ -144,7 +144,7 @@ P:NPC {
           text = "Ye've been killin' Dark Irons all over this Gorge, I hear. It'll no' bring my team back, but I'll sleep a wee bit better knowin' the ones who took them are fewer." },
       },
       again = {
-        { id = "h_again", text = "What else? We cannae linger here long." },
+        { id = "h_again", text = "We cannae linger here long." },
         { id = "h_again2", text = "Quickly, friend, ask an' then keep yer eyes on the ridge." },
       },
       choices = {
@@ -197,7 +197,7 @@ P:NPC {
       },
     },
     team_wait = {
-      lines = { { id = "tw_default", text = "Because help from Ironforge takes months, an' my lads havenae got months. If I'm a fool for goin', then I'm a fool." } },
+      lines = { { id = "tw_default", text = "Months, that's how long Ironforge takes, an' my lads havenae got months. If I'm a fool for goin', then I'm a fool." } },
       choices = {
         { text = "A leader goes after his people. You're right.", next = "team_end", fx = { align = { honor = 1 } } },
         { text = "Dead leaders save no one. Wait for an army.", next = "team_end", fx = { align = { honor = -1 } } },

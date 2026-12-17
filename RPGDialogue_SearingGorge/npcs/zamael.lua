@@ -66,8 +66,8 @@ P:NPC {
           text = "You wear the Horde's colours, and once that would have been reason enough for me to hate you. Now I am a ghost in a cage, and I will take any listener Elune sends." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear? I have little but time and memory." },
-        { id = "h_again2", text = "Ask, mortal. The cage keeps me, but not my tongue." },
+        { id = "h_again", text = "I have little but time and memory, and you are welcome to both." },
+        { id = "h_again2", text = "The cage keeps me, mortal, but not my tongue." },
       },
       choices = {
         { text = "I wish to hear your tale.", next = "tale" },
@@ -143,7 +143,7 @@ P:NPC {
     },
     prayer_forgive = {
       lines = {
-        { id = "pf_default", text = "Because I have not earned it, and asking would be one more lie in a life with too many. It matters little that my faith was rekindled after all I did, but the prayer must be heard, and absolution is the last thing I expect." },
+        { id = "pf_default", text = "Forgiveness is a thing earned, and I have not earned it; asking would be one more lie in a life with too many. It matters little that my faith was rekindled after all I did. The prayer must be heard, and absolution is the last thing I expect." },
       },
       choices = {
         { text = "That honesty is worth something.", next = "BACK", reply = "Perhaps, and it is all I have left to give. Thank you for hearing it, {g:brother|sister}.", fx = { align = { honor = 1 } } },

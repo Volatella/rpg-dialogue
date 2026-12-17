@@ -48,7 +48,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because they called my father a thief and he went to his grave with it, and a river doesn't change what was said. You can preach about sharing all you like, but the vines are mine and so is the grudge." } },
+      lines = { { id = "xdruid_default", text = "A river doesn't change what was said. They called my father a thief, and he went to his grave with it. You can preach about sharing all you like, but the vines are mine and so is the grudge." } },
       choices = {
         { text = "The river takes no sides, and neither should the families it feeds.", next = "BACK", reply = "Easy for an outsider to say, with no father's name to clear. Come back when somebody's called your kin a thief.", fx = { align = { order = 1 } } },
         { text = "Keep your grudge, then. Some wrongs shouldn't be forgiven.", next = "BACK", reply = "At last, somebody with sense! You'd fit in fine on this side of the fence, I'll say that.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "No, and I didn't say that, so don't go telling the Stonefields I did. But a strong arm walking the fence line now and then would remind certain people that the Maclures aren't to be trifled with." } },
       choices = {
-        { text = "I'll not take sides in your feud, Pa.", next = "BACK", reply = "Then you're wiser than half of Goldshire, and I'll not ask again. Mind the Stonefields don't try to rope you in either.", fx = { align = { honor = 1 } } },
+        { text = "I'll not take sides in your feud, Pa.", next = "BACK", reply = "Wiser than half of Goldshire, you are, and I'll not ask again. Mind the Stonefields don't try to rope you in either.", fx = { align = { honor = 1 } } },
         { text = "I'll walk the fence for you, Pa. Let them see me.", next = "BACK", reply = "Now there's a stranger after my own heart. Walk slow past their side, and make sure Ma Stonefield's watching.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -127,7 +127,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, on my land. Well, I've an opinion on that, as I have on most things, so mind the vines." },
       },
       again = {
-        { id = "h_again", text = "What else? I've vines to see to before dark." },
+        { id = "h_again", text = "I've vines to see to before dark, so say what you came to say." },
         { id = "h_again2", text = "Out with it. I've not got all day, and the grapes have even less." },
         { id = "h_again3", when = { questActive = TODO_QUEST("Young Lovers") }, text = "Well? You keep looking toward the river. There's nothing over there but Stonefields." },
       },
@@ -297,7 +297,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Plenty, and they drink it faster than anyone. A warrior coming back from Fargodeep wants a bottle to forget the kobolds, and I'm happy to sell it, though I'd not say so in front of Pa." } },
       choices = {
         { text = "I'll drink to the ones who didn't come back.", next = "BACK", reply = "I'll pour a glass to that, and one for them besides. Half the lads who bought a bottle on their way to Fargodeep never came back for a second.", fx = { align = { light = 1 } } },
-        { text = "I'll drink to forget the lot of them.", next = "BACK", reply = "Then you'll want two bottles, and I'll not ask what you're forgetting. Don't tell Pa where you got them.", fx = { align = { light = -1 } } },
+        { text = "I'll drink to forget the lot of them.", next = "BACK", reply = "You'll want two bottles, and I'll not ask what you're forgetting. Don't tell Pa where you got them.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -336,7 +336,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Ma does, every night, and Pa says the words loud enough for both of them. I've started praying too, that Pa never finds out where Maybell goes of an evening, and I'm not sure that's a prayer anyone up there would care to answer." } },
       choices = {
         { text = "Secrets fester in a family. Tell him, Joshua.", next = "BACK", reply = "Tell him? He'd lock her in the cellar and go after Tommy Joe with a pitchfork. I'll keep praying, thank you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Keep her secret. Love's worth protecting.", next = "BACK", reply = "That's what I tell myself, every night. I'm glad to hear someone else say it.", fx = { align = { order = -1 } } },
+        { text = "Keep her secret. Love's worth protecting.", next = "BACK", reply = "I tell myself the same, every night. I'm glad to hear someone else say it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Joshua.", next = "BACK" },
       },
     },
@@ -370,7 +370,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Pa's watching, so I'd best look busy." },
-        { id = "h_again2", text = "Go on, I've a moment before the next cart comes up." },
+        { id = "h_again2", text = "I've a moment before the next cart comes up, so ask away." },
       },
       choices = {
         { text = "Let me see what you're selling.", next = "BUSINESS" },

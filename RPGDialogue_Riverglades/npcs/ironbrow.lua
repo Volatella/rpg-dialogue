@@ -48,7 +48,7 @@ P:NPC {
         { id = "x8_stone2_1", text = "They've tried, an' I lost a sledge an' a good cart tae the Hammer last spring. Now I don't cut a block without two riders sittin' on the ridge above me, an' Demar grumbles about the cost of it every time he signs the order." },
       },
       choices = {
-        { text = "A cut block is worth two riders.", next = "BACK", reply = "That's what I told him, near enough, though I used louder words." },
+        { text = "A cut block is worth two riders.", next = "BACK", reply = "I told him so, near enough, though I used louder words." },
       },
     },
     x8_build = {
@@ -63,7 +63,7 @@ P:NPC {
     },
     x8_build2 = {
       lines = {
-        { id = "x8_build2_1", text = "Because I've watched riders come back in the dark wi' wounded across their saddles, an' lose the road in the rain a hundred yards from the gate. A light on a tower would save more lives than any wall I'll ever lay, an' that's the truth of it." },
+        { id = "x8_build2_1", text = "A hundred yards from the gate, that's where I've watched riders lose the road in the rain, wi' wounded across their saddles. A light on a tower would save more lives than any wall I'll ever lay, an' that's the truth of it." },
       },
       choices = {
         { text = "That's a mason with a soldier's heart.", next = "BACK", reply = "Don't tell the Brotherhood. They'll want me tae ride next.", fx = { affinity = 1 } },
@@ -94,8 +94,8 @@ P:NPC {
           text = "Working late, aye. Mortar doesn't care if it's dark, and neither do the Hammer's raiders, so the wall gets done when the wall gets done." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I work; I can do both." },
-        { id = "h_again2", text = "Go on, then. The wall's listening too, and it's heard worse." },
+        { id = "h_again", text = "Talk while I work; I can do both." },
+        { id = "h_again2", text = "The wall's listening too, and it's heard worse." },
       },
       choices = {
         { text = "The raiders have been quieter. You've noticed?", next = "dd_quiet", when = { killed = { name = "Twilight", min = 40 } } },

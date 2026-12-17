@@ -44,7 +44,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm saving my voice, but I can spare a few words." },
-        { id = "h_again2", text = "Ask away, friend, but quietly, if you would." },
+        { id = "h_again2", text = "Quietly, friend, if you would." },
       },
       choices = {
         { text = "What do you announce?", next = "announce" },
@@ -97,7 +97,7 @@ P:NPC {
         { text = "Courage won't stop a corpse. Get them proper soldiers.", next = "BACK", fx = { align = { order = 1 } },
           reply = "You'd have to ask Stormwind for those, and Stormwind hasn't answered a letter of ours in years." },
         { text = "Courage is enough. Townsfolk defend their own best.", next = "BACK", fx = { align = { order = -1 } },
-          reply = "That's what I tell them when I ring the bell, and I almost believe it myself." },
+          reply = "I tell them so when I ring the bell, and I almost believe it myself." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -205,8 +205,8 @@ P:NPC {
           text = "Back for more lessons? Splendid! You're getting good, I can tell, you've stopped flinching at the sparks." },
       },
       again = {
-        { id = "h_again", text = "What else? I'll keep tinkering while we talk, if you don't mind." },
-        { id = "h_again2", text = "Go on, I'm listening, at about sixty percent capacity, with the rest of me on this lens." },
+        { id = "h_again", text = "I'll keep tinkering while we talk, if you don't mind." },
+        { id = "h_again2", text = "I'm listening, at about sixty percent capacity, with the rest of me on this lens." },
       },
       choices = {
         { text = "A good engineer shows the guild every flaw in a design.", next = "BACK", reply = "Exactly right! Half the accidents in Gnomeregan came from somebody hiding a cracked valve, and I was standing next to most of them.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -261,7 +261,7 @@ P:NPC {
       lines = { { id = "gh_default", text = "Third level, east workshops, near the pressure valves that always whistled in the winter! Did you get out in the first wave or the second? I was the second, and I left a half-finished gyroscope on my bench that I still think about." } },
       choices = {
         { text = "First wave. I barely had time to grab my tools.", next = "BACK", fx = { affinity = 1 },
-          reply = "Then you were luckier than most, and I'm glad of it. Tinker Town must feel cramped, but it's home for now." },
+          reply = "Lucky, then, luckier than most, and I'm glad of it. Tinker Town must feel cramped, but it's home for now." },
         { text = "I'd rather not talk about it.", next = "BACK",
           reply = "No, no, of course not. Forgive an old exile his chatter." },
       },
@@ -358,7 +358,7 @@ P:NPC {
     },
     x6_shelf2 = {
       lines = {
-        { id = "x6_shelf2_l0", text = "Because it's his, and because if I poured it away I'd never learn what he was making. I take it out on the anniversary of the night he went into the Brightwood and look at it, and then I put it back, and that's all the mourning I've ever done for him." },
+        { id = "x6_shelf2_l0", text = "It's his. Pour it away and I'd never learn what he was making. Every year, on the night he went into the Brightwood, I take it out and look at it, and then I put it back. That's all the mourning I've ever done for him." },
       },
       choices = {
         { text = "That's a strange way to remember someone.", next = "BACK" },
@@ -394,7 +394,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Lean into the shadow and say it soft; the lamplight carries gossip." },
-        { id = "h_again2", text = "Ask, but softly." },
+        { id = "h_again2", text = "Softly, please." },
       },
       choices = {
         { text = "Even with poison, you should look your enemy in the eye.", next = "BACK", reply = "Some do, I'm told, and most of them are buried on Raven Hill. I only sell the vials; what you do with them is between you and the Light.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -415,7 +415,7 @@ P:NPC {
 
     why = {
       big = true,
-      lines = { { id = "wh_default", text = "Because the commander tolerates me and the councilman doesn't, and a corner behind a building keeps everyone's conscience clean. Poison is a coward's weapon, some say, and I've noticed the ones who say it rarely come back from Raven Hill." } },
+      lines = { { id = "wh_default", text = "Some say poison is a coward's weapon, and I've noticed the ones who say it rarely come back from Raven Hill. The commander tolerates me and the councilman doesn't, so a corner behind a building keeps everyone's conscience clean." } },
       choices = {
         { text = "Poison is dishonorable. I'd rather fight fair.", next = "BACK", reply = "Then fight fair, and I hope Duskwood returns the courtesy. Should you change your mind after a night on the Raven Hill road, my corner will still be here.", fx = { align = { honor = 1 } } },
         { text = "Fair fights are for people who like losing.", next = "BACK", reply = "You'd be surprised how few people in Darkshire will say that aloud, though plenty of them buy as if they believed it. Mind the vials; they don't care whose hands they're in.", fx = { align = { honor = -1 } } },
@@ -444,7 +444,7 @@ P:NPC {
       },
     },
     te_fate = {
-      lines = { { id = "tef_default", text = "That's what the Watch wrote in their book, and I've never found a reason to argue with it. I still keep his scales, though, and I weigh every dose on them, so in a way he's still minding the shop." } },
+      lines = { { id = "tef_default", text = "The Watch wrote it in their book, and I've never found a reason to argue with it. I still keep his scales, though, and I weigh every dose on them, so in a way he's still minding the shop." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 

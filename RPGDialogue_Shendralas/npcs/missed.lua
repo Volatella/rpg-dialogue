@@ -44,7 +44,7 @@ P:NPC {
         { id = "h_free", when = { questDone = TODO_QUEST("Free Knot!") }, text = "Knot Thimblejack, free goblin, on account of you. I'm only waitin' for a quiet moment to slip out, so if there's anything you still want to know about these lugs, ask it quick." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I ain't goin' anywhere, obviously." },
+        { id = "h_again", text = "I ain't goin' anywhere, pal, obviously." },
         { id = "h_again2", text = "Keep talkin', but watch the door for me." },
       },
       choices = {
@@ -217,8 +217,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "This is Mizzle, called the Crafty, because Mizzle is the only Gordok who never wanted to be king. Kings come and kings get smashed, but somebody must remember the rules and count the tribute, and that somebody keeps his head." } },
       again = {
-        { id = "h_again", text = "What else does the king want to know?" },
-        { id = "h_again2", text = "Ask Mizzle, king. Mizzle knows everything in this place." },
+        { id = "h_again", text = "Does the king want to know more?" },
+        { id = "h_again2", text = "Mizzle knows everything in this place, king." },
       },
       choices = {
         { text = "How can I be king? I'm not an ogre.", next = "king" },
@@ -279,8 +279,8 @@ P:NPC {
   
     ynever = {
       lines = {
-        { id = "ythecra_ynever_d", text = "Because kings get smashed, boss! Every one. Mizzle watched his own father become king and get smashed in one moon. Mizzle decided to be the one who says 'you are king now' instead. Nobody smashes the one who says it." },
-        { id = "ythecra_ynever_v0", when = { race = { "Orc", "Troll" } }, text = "Because kings get smashed, boss! You are Horde, you know how it goes with chiefs. Mizzle decided to be the one who names the king, not the one who sits." },
+        { id = "ythecra_ynever_d", text = "Kings get smashed, boss! Every one! Mizzle watched his own father become king and get smashed inside one moon. So Mizzle decided to be the one who says 'you are king now' instead. Nobody smashes that one." },
+        { id = "ythecra_ynever_v0", when = { race = { "Orc", "Troll" } }, text = "Kings get smashed, boss! You are Horde, you know how it goes with chiefs. Mizzle is the one who names the king, not the one who sits." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -297,7 +297,7 @@ P:NPC {
     },
     yhide = {
       lines = {
-        { id = "ythecra_yhide_d", text = "Because he was nice to Mizzle once, a long time ago. Gordok law says smash the old king, always. But Mizzle thinks law is for ogres who cannot think. Is Mizzle wrong, boss?" },
+        { id = "ythecra_yhide_d", text = "Gordok law says smash the old king, always. But he was nice to Mizzle once, a long, long time ago, and Mizzle thinks law is for ogres who cannot think. Is Mizzle wrong, boss?" },
       },
       choices = {
         { text = "The law is the law. Old kings must go.", next = "BACK", reply = "Hmm. Maybe the king is right. Mizzle will think about it. Slowly.", fx = { align = { order = 1 } } },

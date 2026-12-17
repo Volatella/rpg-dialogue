@@ -38,9 +38,9 @@ P:NPC {
   nodes = {
     xpt_shaw = {
       big = true,
-      lines = { { id = "xpt_shaw_default", text = "Because trust is how the Defias got into this city in the first place, through masons the nobles were happy to cheat and then forgot about. I don't doubt your friends, {name}; I doubt everyone, which is what the king's coin pays me for." } },
+      lines = { { id = "xpt_shaw_default", text = "I doubt everyone, {name}; it's what the king's coin pays me for, and your friends are no exception. The Defias got into this city on trust, through masons the nobles were happy to cheat and then forgot about." } },
       choices = {
-        { text = "I'll keep trusting them. A company without trust breaks first.", next = "BACK", reply = "Then you'll have a strong company, right up until the day you don't. I hope I'm never reading your name in a report.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep trusting them. A company without trust breaks first.", next = "BACK", reply = "A strong company, right up until the day it isn't. I hope I'm never reading your name in a report.", fx = { align = { honor = 1 } } },
         { text = "You're right. I'll mind what I say around them.", next = "BACK", reply = "Good. You needn't stop trusting them, only stop telling them everything. There's a difference, and it keeps people breathing.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -83,7 +83,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "When something needs to be broken in a hurry, yes, though we prefer people who can do it without being seen. A warrior who can keep their mouth shut is rarer than one who can swing, and worth more to me." } },
       choices = {
         { text = "I can keep quiet when the kingdom needs it.", next = "BACK", reply = "Then we may have use for you yet. Don't ask how we'll find you; we will.", fx = { align = { order = 1 } } },
-        { text = "I don't sneak. If I break something, people will know.", next = "BACK", reply = "Then you're no good to me, but you might be very good to the guard. There's honest work for loud people too.", fx = { align = { order = -1 } } },
+        { text = "I don't sneak. If I break something, people will know.", next = "BACK", reply = "No good to me, then, but you might be very good to the guard. There's honest work for loud people too.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -92,7 +92,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I trust their honesty, which is not the same thing as trusting their judgement. A paladin will tell me exactly what he saw, and then he'll want to arrest everyone in it, which is usually the moment my work ends." } },
       choices = {
         { text = "Justice should be done in the open, Master Shaw.", next = "BACK", reply = "It should, and most days it is. My work is making sure there's an open left to do it in.", fx = { align = { honor = 1 } } },
-        { text = "Some work can't be done in daylight. I understand that.", next = "BACK", reply = "Then you're a rarer paladin than most. Keep that to yourself, or the Cathedral will start to worry about you.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Some work can't be done in daylight. I understand that.", next = "BACK", reply = "Rarer than most paladins, then. Keep that to yourself, or the Cathedral will start to worry about you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -143,8 +143,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman in Stormwind. I have a note on you already, of course, but I'd like to hear your own account of who taught you." },
       },
       again = {
-        { id = "h_again", text = "Go on. I've ten minutes, and I've already spent two of them on you." },
-        { id = "h_again2", text = "What else? Keep it quiet; the walls here are thin on purpose." },
+        { id = "h_again", text = "I've ten minutes, and I've already spent two of them on you." },
+        { id = "h_again2", text = "Keep it quiet; the walls here are thin on purpose." },
         { id = "h_again3", when = { class = "ROGUE" }, text = "Something else? Ask it as if someone's listening. Someone usually is." },
       },
       choices = {
@@ -182,7 +182,7 @@ P:NPC {
       lines = { { id = "hp_default", text = "You probably can. Keep your eyes open and your mouth shut, and we'll find you when we need you. Don't come looking." } },
       choices = {
         { text = "Understood.", next = "BACK", reply = "Good. You'd be surprised how few people hear the second half of that.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll come looking whenever I please, Shaw.", next = "BACK", reply = "Then you'll find nothing, and you'll find it very slowly. I'd save your boots.", fx = { align = { order = -1 } } },
+        { text = "I'll come looking whenever I please, Shaw.", next = "BACK", reply = "You'll find nothing, and you'll find it very slowly. I'd save your boots.", fx = { align = { order = -1 } } },
         { text = "You'll have a hard time finding me.", next = "help_find" },
       },
     },
@@ -246,7 +246,7 @@ P:NPC {
       choices = {
         { text = "And the court?", next = "court" },
         { text = "Good answer.", next = "BACK", reply = "I've had a lot of practice giving it. Most people don't bother to listen to the end.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The crown and the court are the same snake, to my eye.", next = "BACK", reply = "Then you've not looked closely, though I'll grant the court has its fangs. Mind who hears you say it.", fx = { align = { order = -1 } } },
+        { text = "The crown and the court are the same snake, to my eye.", next = "BACK", reply = "Look closer, though I'll grant the court has its fangs. Mind who hears you say it.", fx = { align = { order = -1 } } },
       },
     },
     court = {
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "p_default", text = "People tell priests what they'd never tell me: grief, guilt, a brother home with too much coin. I'd never ask you to repeat a confession, only to listen well." } },
       choices = {
         { text = "I won't spy for you.", next = "priest_refuse", fx = { align = { light = 1, honor = 1 } } },
-        { text = "Listening is half my work anyway.", next = "BACK", reply = "Then you'll be good at the other half too. Bring me anything that sounds like coin from nowhere.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Listening is half my work anyway.", next = "BACK", reply = "Good. The other half comes easier after that. Bring me anything that sounds like coin from nowhere.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
     priest_refuse = {
@@ -389,7 +389,7 @@ P:NPC {
       },
     },
     skyfile_thin = {
-      lines = { { id = "skyfile_thin_l", text = "Because a thin file is a guess wearing a uniform. I've buried agents who trusted guesses, and I won't bury any of your people on account of one." } },
+      lines = { { id = "skyfile_thin_l", text = "A thin file is a guess wearing a uniform. I've buried agents who trusted guesses, and I won't bury any of your people on account of one." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     watchers = {
@@ -579,7 +579,7 @@ P:NPC {
         { text = "True mastery of the arcane comes only from years of study.", next = "BACK", reply = "Precisely, and the Sanctum's shelves are full of the proof, should you care to read it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A spell stolen from another's notes burns just as hot.", next = "BACK", reply = "It does, right up until it burns you, because you never learned why it works.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then I'll practise it until it's instinct.", next = "BACK", reply = "Good, and then practise it some more, because instinct fades if you don't feed it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd rather have the statue, Magus.", next = "BACK", reply = "Then you'll have to die heroically for it, and I'd much rather you didn't, so practise the counterspell anyway.", fx = { align = { order = -1 } } },
+        { text = "I'd rather have the statue, Magus.", next = "BACK", reply = "Statues are for the ones who die heroically, and I'd much rather you didn't, so practise the counterspell anyway.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Magus.", next = "BACK" },
       },
     },
@@ -615,7 +615,7 @@ P:NPC {
       lines = { { id = "jew_default", text = "Then let me see it. A true core and a clean binding, and she's put a little of her temper into it, which I'd expect. Use it when you're empty and only then, because a mage who reaches for the wand first has forgotten what the rest of the art is for." } },
       choices = {
         { text = "The wand's for the empty moments. I understand.", next = "BACK", reply = "Good, and I'll write to Tabetha that you listened, which will annoy her enormously.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll use whatever works first, Magus.", next = "BACK", reply = "Then you'll be a very good wand and a rather poor mage. I'd hoped for the other way round.", fx = { align = { order = -1 } } },
+        { text = "I'll use whatever works first, Magus.", next = "BACK", reply = "A very good wand and a rather poor mage, that's what that makes you. I'd hoped for the other way round.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Magus.", next = "BACK" },
       },
     },
@@ -646,7 +646,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because they were built to recognise arcane power, and yours is something older that they've no word for. The kaldorei put the arcane aside long ago, I'm told, and the wards seem to know it." } },
+      lines = { { id = "xdruid_default", text = "Old magic confuses them, I think. They were built to recognise arcane power, and yours is something older that they've no word for. The kaldorei put the arcane aside long ago, I'm told, and the wards seem to know it." } },
       choices = {
         { text = "My people put the arcane aside for good reason, Magus.", next = "BACK", reply = "They did, and I've read the histories of the Highborne. I'd still rather understand a fire than bury it.", fx = { align = { order = 1 } } },
         { text = "Every power has its use. My people were too quick to fear it.", next = "BACK", reply = "That's a rare thing for a kaldorei to say, and I'll remember it. Come to the Sanctum some evening and we'll argue properly.", fx = { affinity = 1, align = { order = -1 } } },
@@ -733,7 +733,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? Stay outside the circles while you ask." },
-        { id = "h_again2", text = "Ask, and ask precisely, if you can manage it." },
+        { id = "h_again2", text = "Be precise, if you can manage it." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE" } },
@@ -781,7 +781,7 @@ P:NPC {
       },
     },
     recluse_from = {
-      lines = { { id = "rf_default", text = "That's what I mean to find out, so catch them in the coffers I gave you, and we'll study how they slipped through. Closing the door is easy, but knowing who opened it isn't." } },
+      lines = { { id = "rf_default", text = "I mean to find out, so catch them in the coffers I gave you, and we'll study how they slipped through. Closing the door is easy, but knowing who opened it isn't." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     danger = {
@@ -948,7 +948,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because we take openly what they only study from a safe distance, and they'd rather not admit the two paths share a door. Every mage who's read too far into a forbidden book knows exactly what waits at the bottom of the stairs." } },
+      lines = { { id = "xmage_default", text = "Envy, mostly. We take openly what they only study from a safe distance, and they'd rather not admit the two paths share a door. Every mage who's read too far into a forbidden book knows exactly what waits at the bottom of the stairs." } },
       choices = {
         { text = "Some doors should stay shut, Darkbinder.", next = "BACK", reply = "Then keep them shut, mage, and wonder for the rest of your life what was behind them.", fx = { align = { light = 1 } } },
         { text = "Any door worth having is worth opening, Darkbinder.", next = "BACK", reply = "Now there's a mage I could teach something. Come down whenever you tire of the Sanctum's politeness.", fx = { align = { light = -1 } } },
@@ -960,7 +960,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every warlock needs something between himself and his enemies, and most of us summon it. A living shield remembers your face afterwards, though, which is a cost I've learned to weigh." } },
       choices = {
         { text = "I'd stand for anyone who fought on our side.", next = "BACK", reply = "Good, and remember you said so when the thing standing beside you has horns.", fx = { align = { light = 1 } } },
-        { text = "I'd never stand for a warlock. Find your own shield.", next = "BACK", reply = "Then you'll fall alone, warrior, and so will I, and at least we'll both know why.", fx = { align = { light = -1 } } },
+        { text = "I'd never stand for a warlock. Find your own shield.", next = "BACK", reply = "We'll both fall alone, warrior, and at least we'll both know why.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
     },
@@ -990,7 +990,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The crown knows what it chooses to know, and it chooses very carefully. We've been useful to Stormwind more than once, and a kingdom with so many enemies can't afford to throw away a useful weapon." } },
       choices = {
         { text = "The crown's law allows you, so I'll respect it, for now.", next = "BACK", reply = "For now is a fair term. The crown will keep allowing it, as long as we keep being useful.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Laws that shelter demon-binders are no laws of mine.", next = "BACK", reply = "Then you've a long war ahead of you, paladin, and the crown won't be on your side of it.", fx = { align = { order = -1 } } },
+        { text = "Laws that shelter demon-binders are no laws of mine.", next = "BACK", reply = "A long war lies ahead of you, paladin, and the crown won't be on your side of it.", fx = { align = { order = -1 } } },
         { text = "We'll come back to the crown.", next = "BACK" },
       },
     },
@@ -1100,7 +1100,7 @@ P:NPC {
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     surena_why = {
-      lines = { { id = "sw_default", text = "Because a Defias rogue named Erlan Drudgemoor told her she was wasted in a cellar, and she believed him because she wanted to. You'll find them both at the Brackwell pumpkin patch in Elwynn, and I'll want the choker back without a scratch on it." } },
+      lines = { { id = "sw_default", text = "Young apprentices hear sweet words louder than spells. A Defias rogue named Erlan Drudgemoor told her she was wasted in a cellar, and she believed him, as people do when they want to. You'll find them both at the Brackwell pumpkin patch in Elwynn, and I'll want the choker back without a scratch on it." } },
       choices = {
         { text = "Do you want her dead?", next = "surena_dead" },
         { text = "I'll bring it back.", next = "BACK" },
@@ -1230,7 +1230,7 @@ P:NPC {
     },
     family_lie = {
       big = true,
-      lines = { { id = "fl_default", text = "Then you're already practising the first lesson, and you're better at it than most. Only don't come to believe your own story, because a warlock who forgets what he is gets reminded by his demon." } },
+      lines = { { id = "fl_default", text = "Good, you're already practising the first lesson, and you're better at it than most. Only don't come to believe your own story, because a warlock who forgets what he is gets reminded by his demon." } },
       choices = {
         { text = "A lie that keeps them safe is no sin.", next = "BACK", reply = "I've told myself the same for twenty years, and nobody has yet proved me wrong.", fx = { align = { honor = -1 } } },
         { text = "One day I'll tell them the truth.", next = "BACK", reply = "Pick the day carefully, and bring someone who can talk faster than you.", fx = { align = { honor = 1 } } },
@@ -1277,7 +1277,7 @@ P:NPC {
       lines = { { id = "master_l", text = "Whoever forgets first. The demon never forgets what it is, so the work is all on your side: remember, every hour, that it hates you, and that it's yours." } },
       choices = {
         { text = "Then I'll never forget it hates me, or that it's mine.", next = "BACK", reply = "Good. Say it every morning, and you'll outlive most who come through that door.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little freedom makes a demon more useful.", next = "BACK", reply = "That's what Surena said. Go on, then, and when the Watch asks me who taught you, I'll say I never met you.", fx = { align = { order = -1 } } },
+        { text = "A little freedom makes a demon more useful.", next = "BACK", reply = "Surena said the same. Go on, then, and when the Watch asks me who taught you, I'll say I never met you.", fx = { align = { order = -1 } } },
         { text = "It might stop hating me one day.", next = "master_hate" },
       },
     },
@@ -1287,7 +1287,7 @@ P:NPC {
     },
     gnome_lock = {
       lines = {
-        { id = "gnome_lock_l", text = "Then you learned from the books nobody was guarding when the city fell, and the books didn't tell you what they cost their last owners. I'll teach you that part, at least." },
+        { id = "gnome_lock_l", text = "So you learned from the books nobody was guarding when the city fell, and the books didn't tell you what they cost their last owners. I'll teach you that part, at least." },
         { id = "gnome_lock_texts", when = { origin = "gnome_forbidden_texts" },
           text = "You took them off the shelves while everyone else was running, I'd guess, and I've had three gnomes down here with the same story. The books didn't tell you what they cost their last owners, so I will." },
       },
@@ -1370,7 +1370,7 @@ P:NPC {
   nodes = {
     dd_allison_h = {
       lines = {
-        { id = "dd_allison_h_a", text = "Then you'll hear your own story told back to you before the night's out, and it'll be wrong in three places. The carter swore Hogger stood ten feet tall and spoke Common, which I very much doubt." },
+        { id = "dd_allison_h_a", text = "You'll hear your own story told back to you before the night's out, and it'll be wrong in three places. The carter swore Hogger stood ten feet tall and spoke Common, which I very much doubt." },
       },
       choices = {
         { text = "Let them tell it however they like. It's done.", next = "dd_allison_h2", fx = { align = { honor = 1 } } },
@@ -1397,7 +1397,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Newly rich, newly poor, and everything between, love. A dwarf who talks to the wind is hardly the strangest, but you might be the politest." } },
       choices = {
-        { text = "Then I'll keep up my manners and pay my tab.", next = "BACK", reply = "Then you're welcome back any time, love, and the window table's yours if it's free.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll keep up my manners and pay my tab.", next = "BACK", reply = "Welcome back any time, love, and the window table's yours if it's free.", fx = { align = { honor = 1 } } },
         { text = "Strange guests pay double, I'd wager. Charge them for it.", next = "BACK", reply = "Double? I'd lose half my custom. Strange guests pay the same as anyone, so long as they don't break the furniture.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1409,7 +1409,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They do, quietly, and they tip well and break nothing, though they usually leave their companions down at the Lamb rather than bringing them up to my bar. I'd ask that yours keeps its distance from the hearth, love, because the last time a room smelled of sulphur I had it scrubbed twice and it still lingered." },
       },
       choices = {
-        { text = "No circles on your floorboards, Allison. You have my word.", next = "BACK", reply = "Then you're welcome here, love, and I'll thank you not to prove me wrong.", fx = { align = { order = 1 } } },
+        { text = "No circles on your floorboards, Allison. You have my word.", next = "BACK", reply = "Good enough for me, love, and I'll thank you not to prove me wrong.", fx = { align = { order = 1 } } },
         { text = "Your floorboards will survive, Allison. Probably.", next = "BACK", reply = "Probably, is it? Mind you're right, love, because I'll be checking under the rug in the morning.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Allison.", next = "BACK" },
       },
@@ -1428,7 +1428,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "They try, love, especially on market days when everyone's just been paid, but I've a nose for them now. I don't call the guards, mostly, because I'd rather pour them a bowl of stew and tell them to come back when they can pay for it." } },
       choices = {
         { text = "Call the guards, Allison, because thieves should answer to the law.", next = "BACK", reply = "Maybe I should, love, but a hungry thief with a full belly doesn't come back hungry. I'll think on it.", fx = { align = { order = 1 } } },
-        { text = "A bowl of stew does more good than the Stockade.", next = "BACK", reply = "That's what I keep telling the guard captain, and he keeps telling me I'm soft. Maybe we're both right.", fx = { align = { order = -1 } } },
+        { text = "A bowl of stew does more good than the Stockade.", next = "BACK", reply = "I keep telling the guard captain the same, and he keeps telling me I'm soft. Maybe we're both right.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1513,7 +1513,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Hello, love. A shaman! Do your spirits drink? Because the Gilded Rose has a fine ale and no rule against anything that pays." },
       },
       again = {
-        { id = "h_again", text = "What else, love? I've bread in the oven." },
+        { id = "h_again", text = "Sit a minute, love; I've bread in the oven." },
         { id = "h_again2", text = "Anything more? The kettle's always on." },
       },
       choices = {
@@ -1545,7 +1545,7 @@ P:NPC {
       },
     },
     news_westfall = {
-      lines = { { id = "nw_default", text = "Because bread costs more every month, and everybody knows where the wheat used to come from. Nobody says it at breakfast; they just butter thinner.",
+      lines = { { id = "nw_default", text = "Look in my bread basket, love: the loaves get smaller and dearer every month, and everybody knows where the wheat used to come from. Nobody says it at breakfast. They just butter thinner.",
         fx = { learn = { "westfall" } } } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -1554,7 +1554,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     westfall = {
-      lines = { { id = "w_default", text = "Then you eat first. That's the rule in this house for anyone from Westfall. Don't argue with me; nobody wins that." } },
+      lines = { { id = "w_default", text = "Westfall? You eat first. That's the rule in this house for anyone from Westfall. Don't argue with me; nobody wins that." } },
       choices = { { text = "I wouldn't dare.", next = "BACK", fx = { affinity = 2 } } },
     },
     kaldorei = {

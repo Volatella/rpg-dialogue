@@ -97,7 +97,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Keep walking with me, then. What else did you want?" },
-        { id = "h_again2", text = "Go on, I'm listening, though I'll keep pacing if it's all the same to you." },
+        { id = "h_again2", text = "I'm listening, though I'll keep pacing if it's all the same to you." },
       },
       choices = {
         { text = "Why do you pace like that?", next = "pacing" },
@@ -134,7 +134,7 @@ P:NPC {
     },
     peace = {
       big = true,
-      lines = { { id = "pe_default", text = "Because one day the war will end, or it won't, and the difference may be whether some human lord believes we still bargain with demons. Thrall has had his fill of fighting, I think, and Keldran means to make peace a little easier to reach when the time comes." },
+      lines = { { id = "pe_default", text = "Keep your voice down and I'll tell you. Thrall has had his fill of fighting, I think, and one day the war will end, or it won't. The difference may be whether some human lord believes we still bargain with demons. Keldran means to make peace a little easier to reach when the time comes." },
       },
       choices = {
         { text = "Then I'll help. Peace is worth the quiet work.", next = "BACK", reply = "Keldran will be glad of the help. He's been carrying letters to the coast alone for longer than he'd admit.", fx = { affinity = 1, align = { light = 1 } } },
@@ -216,7 +216,7 @@ P:NPC {
     },
     x4_deso2 = {
       lines = {
-        { id = "x4_deso2_1", text = "Because nobody goes there who has a choice, and because demons find the land easy to bend once it's already broken. If you go, take Maurin's advice over mine, since he knows how they think." },
+        { id = "x4_deso2_1", text = "Broken land bends easily, and demons know it. Nobody goes to Desolace who has a choice. If you go, take Maurin's advice over mine. He knows how they think." },
       },
       choices = {
         { text = "I'll go when I'm ready.", next = "BACK", reply = "Good. Go quietly, and come back with names, not trophies.", fx = { trait = { brave = 1 } } },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "x4_ward2_1", text = "Cultists, most likely, and perhaps something older that they've woken. I can renew the seals, but I can't stop what's behind them from wanting out. A mage or warlock could tell you more than I can." },
       },
       choices = {
-        { text = "I'm a warlock. I've felt what stirs down there.", when = { class = "WARLOCK" }, next = "BACK", reply = "Then you know why I set them. Tell me if it ever feels stronger." },
+        { text = "I'm a warlock. I've felt what stirs down there.", when = { class = "WARLOCK" }, next = "BACK", reply = "You know why I set them, then. Tell me if it ever feels stronger." },
         { text = "I'll watch the seals when I pass.", next = "BACK", reply = "Do. Two pairs of eyes catch what one misses." },
         { text = "Then the seals are only a delay.", next = "BACK", reply = "Everything is a delay, in this work. The trick is to make it a long one." },
       },
@@ -255,7 +255,7 @@ P:NPC {
       },
     },
     w2locks2 = {
-      lines = { { id = "w2l2_default", text = "Because a ward-maker should live beside the fire he means to contain. If a warlock of the Cleft ever reaches further than the Warchief allows, I would like to be the first to notice, and the last to be surprised by it." } },
+      lines = { { id = "w2l2_default", text = "Where else should a ward-maker live but beside the fire he means to contain? If a warlock of the Cleft ever reaches further than the Warchief allows, I would like to be the first to notice, and the last to be surprised by it." } },
       choices = { { text = "A sensible place to stand, then.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     hello = {
@@ -267,12 +267,12 @@ P:NPC {
           text = "Desolace is south of the Charred Vale, past Stonetalon, and Takata Steelblade waits at Ghost Walker Post above the Kodo Graveyard. Don't linger among the bones, because the dead there are restless." },
       },
       again = {
-        { id = "h_again", text = "Ask what you need to, {class}. I would rather you understood the work than simply did it." },
+        { id = "h_again", text = "I would rather you understood the work than simply did it, {class}." },
         { id = "h_again2", text = "There's more, I can see it in your face. Go on." },
       },
       choices = {
         { text = "What work do you have in Desolace?", next = "plan" },
-        { text = "Why does it matter what the Alliance believes?", next = "why" },
+        { text = "What does it matter what the Alliance believes?", next = "why" },
         { text = "Does the Warchief know about this?", next = "thrall" },
         { text = "What sort of magic do you study?", next = "magic" },
         { text = "I hear a Forsaken warlock works for you. Who is Maurin?", next = "maurin", when = { race = "Scourge" } },
@@ -294,7 +294,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Keldran?", next = "BACK" } },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because the Alliance is pushing deeper into Kalimdor every season, and they draw conclusions from what they find. If they decide the Horde has bargained with the Burning Legion again, no ambassador in Theramore will ever take our word for anything." } },
+      lines = { { id = "wh_default", text = "The Alliance pushes deeper into Kalimdor every season, and they draw conclusions from what they find. Let them decide the Horde has bargained with the Burning Legion again, and no ambassador in Theramore will ever take our word for anything." } },
       choices = {
         { text = "So you're doing this for peace with them.", next = "peace" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -408,7 +408,7 @@ P:NPC {
       },
     },
     tz_pirates2 = {
-      lines = { { id = "tz_pirates2_l", text = "Because the goblins of Ratchet trade with them, and the Warchief wants the goblins happy, so the Horde looks the other way. The Hand doesn't look away, it only waits until no one is watching." } },
+      lines = { { id = "tz_pirates2_l", text = "Ratchet. The goblins there trade with them, and the Warchief wants the goblins happy, so the Horde looks the other way. The Hand doesn't look away. It only waits until no one is watching." } },
       choices = {
         { text = "The Horde should root out every traitor, whatever it costs.", next = "BACK", reply = "Now you sound like one of us. Keep that fire, and the Hand will find a use for it.", fx = { align = { order = -1 } } },
         { text = "The Warchief's peace with Ratchet matters more.", next = "BACK", reply = "Spoken like a diplomat. The Warchief would approve, and I'll pretend I didn't hear it.", fx = { align = { order = 1 } } },
@@ -427,7 +427,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? You're still here, so ask." },
-        { id = "h_again2", text = "Speak plainly, recruit. The Hand doesn't reward hesitation." },
+        { id = "h_again2", text = "The Hand doesn't reward hesitation, recruit. Say it plainly." },
       },
       choices = {
         { text = "What is the Shattered Hand?", next = "hand" },
@@ -464,7 +464,7 @@ P:NPC {
       },
     },
     satchel = {
-      lines = { { id = "sa_default", text = "Then you'll find out how to open it, because that's the second test, and the one that matters. Anyone can kill a fat troll on a beach, but the Hand wants people who can get into what's been shut." } },
+      lines = { { id = "sa_default", text = "You'll find out how to open it, because that's the second test, and the one that matters. Anyone can kill a fat troll on a beach, but the Hand wants people who can get into what's been shut." } },
       choices = { { text = "Can we turn to something else, Therzok?", next = "BACK" } },
     },
     thrall = {
@@ -578,8 +578,8 @@ P:NPC {
           text = "Them white claws you bring make the finest blades me sell this year, and the buyers be very happy. You make Jes'rimon look good, and he not forget it." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Jes'rimon got time for a friend of the Hand." },
-        { id = "h_again2", text = "Ask, ask. The worst me can say is no, and me rarely say it to good customers." },
+        { id = "h_again", text = "Jes'rimon got time for a friend of de Hand, mon." },
+        { id = "h_again2", text = "De worst me can say is no, and me rarely say it to good customers." },
       },
       choices = {
         { text = "You admit you work for the Shattered Hand?", next = "hand" },

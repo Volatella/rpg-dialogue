@@ -42,8 +42,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the naga are in the water and the elves are on the cliffs, and a camp that drinks dies in its sleep. I lost friends to that mage's betrayal, and I'll not lose more because someone was too drunk to hold a sword, so you'll get milk, and you'll thank me for it." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the naga are in the water and the elves are on the cliffs, and a camp that drinks dies in its sleep. I lost friends to that mage's betrayal, and I'll not lose more to a drunk, so you'll get milk, and your demon can drink nothing at all, because I don't know what it does." },
+        { id = "xlock_default", text = "Look where we're camped. Naga in the water, elves on the cliffs, and a camp that drinks dies in its sleep. I lost friends to that mage's betrayal, and I'll not lose more because someone was too drunk to hold a sword. You'll get milk, and you'll thank me for it." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Look where we're camped. Naga in the water, elves on the cliffs, and a camp that drinks dies in its sleep. I lost friends to that mage's betrayal, and I'll not lose more to a drunk. You'll get milk, and your demon can drink nothing at all, since I don't know what it does." },
       },
       choices = {
         { text = "A clear head is wise here. Milk it is.", next = "BACK", reply = "Good. Milk never stabbed anyone in the back, which is more than I can say for that mage.", fx = { affinity = 1, align = { order = 1 } } },
@@ -53,7 +53,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a drunk warrior is a dead warrior when the naga come up the shore at night, and Ag'tor has buried enough of us already. He wants this camp sharp, and so do I, so drink your milk and keep your head." } },
+      lines = { { id = "xwarcl_default", text = "The naga come up the shore at night, and they don't wait for a warrior to sober up. Ag'tor has buried enough of us already. He wants this camp sharp, and so do I, so drink your milk and keep your head." } },
       choices = {
         { text = "Then milk it is. A clear head keeps a warrior alive.", next = "BACK", reply = "That's the answer, and Ag'tor would say the same. Keep your head clear and your axe sharp.", fx = { align = { order = 1 } } },
         { text = "A warrior fights better with a little fire in the belly.", next = "BACK", reply = "Fire in the belly, and naga in the bedroll. Not in my camp, warrior.", fx = { align = { order = -1 } } },
@@ -83,7 +83,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because Ag'tor needs sharp eyes on the woods and steady hands on the axes, and grog gives neither. A rogue knows that better than most, I'd say, since one slip in the dark is all it takes." } },
+      lines = { { id = "xrogue_default", text = "One slip in the dark is all it takes, and a rogue knows that better than most. Ag'tor needs sharp eyes on the woods and steady hands on the axes, and grog gives neither." } },
       choices = {
         { text = "You're right. A clear head saves lives.", next = "BACK", reply = "Good. Tell that to the grunts by the fire, because they think I'm their mother.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little grog never hurt anyone.", next = "BACK", reply = "Tell that to the grunt who fell asleep on watch last spring. We buried him the next week.", fx = { affinity = -1, align = { order = -1 } } },
@@ -101,7 +101,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "Because a drunk orc on watch is a dead orc, and we've buried enough of those already. Everyone curses me for it, priests included, but I'll be cursed by the living sooner than mourned by the dead." } },
+      lines = { { id = "xhcast_default", text = "Everyone curses me for it, priests included. Let them. I'll be cursed by the living sooner than mourned by the dead, and a drunk orc on watch is a dead one." } },
       choices = {
         { text = "Sharp eyes keep a camp alive. You're right.", next = "BACK", reply = "Good. You'll live longer, priest, and so will the ones you heal.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A little grog never hurt anyone's courage.", next = "BACK", reply = "Courage gets orcs killed, if it comes out of a bottle. Not in my camp.", fx = { align = { order = -1 } } },
@@ -153,15 +153,15 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The bread's going stale while we talk, and a grunt can taste stale bread even in the middle of a battle." },
-        { id = "h_again2", text = "Ask, then. I've nothing better to do until supper." },
+        { id = "h_again2", text = "Until supper, I've nothing better to do." },
       },
       choices = {
-        { text = "Feeding the camp well keeps it fighting well.", next = "BACK", reply = "That's what I tell Ag'tor, and he listens, for once.", fx = { align = { order = 1 } } },
+        { text = "Feeding the camp well keeps it fighting well.", next = "BACK", reply = "I tell Ag'tor as much, and he listens, for once.", fx = { align = { order = 1 } } },
         { text = "A real warrior eats what he kills.", next = "BACK", reply = "Then go and kill something, and stop bothering my cooking.", fx = { align = { order = -1 } } },
         { text = "Ag'tor hadn't been eating?", next = "dd_betrayed", when = { questDone = TODO_QUEST("Betrayed") } },
         { text = "They say the land around Valormok is cursed.", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Let me see your goods.", next = "BUSINESS" },
-        { text = "Why no grog in an orc camp?", next = "grog" },
+        { text = "An orc camp with no grog? Who decided that?", next = "grog" },
         { text = "Your food must come from somewhere far off.", next = "supply" },
         { text = "Why no grog in your camp?", next = "xrogue", when = { class = "ROGUE", faction = "Horde" } },
         { text = "Keeping the camp supplied must be hard.", next = "xmage", when = { class = "MAGE", faction = "Horde" } },
@@ -175,7 +175,7 @@ P:NPC {
       },
     },
     grog = {
-      lines = { { id = "gr_default", text = "Because a drunk sentry is a dead sentry, and this camp has buried enough orcs already. The elves at the Thalassian camp killed good warriors who never saw them coming, and I won't sell anything that makes that easier." } },
+      lines = { { id = "gr_default", text = "I've dug the graves of good warriors who never saw the elves coming, out of the Thalassian camp. I won't sell anything that makes that easier. Milk keeps a sentry's eyes open. Grog closes them." } },
       choices = {
         { text = "Jediga won't thank you for it.", next = "grog_jediga" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -259,7 +259,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my blades sharp and my kills clean, Gruul.", next = "BACK", reply = "Good. A clean kill and a sharp knife, that's a hunter worth respecting.", fx = { align = { light = 1 } } },
-        { text = "A dull knife hurts more. Sometimes that's the point.", next = "BACK", reply = "Then you're a crueller hunter than I'd like, and I'll not sharpen for it. Clean kills, or none.", fx = { align = { light = -1 } } },
+        { text = "A dull knife hurts more. Sometimes that's the point.", next = "BACK", reply = "I'll not sharpen for a crueller hunter than I'd like. Clean kills, or none.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -304,7 +304,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because their mage led us out here and then turned on us, and the elves in these woods have been picking off orcs ever since. You might speak for the forest, tauren, but the elves speak for it too, with arrows, and I'd sooner give you something sharp than hear you defend them." } },
+      lines = { { id = "xdruid_default", text = "Arrows, tauren. That's how the elves in these woods speak for the forest, and they've been picking off orcs ever since that mage led us out here and turned on us. I'd sooner give you something sharp than hear you defend them." } },
       choices = {
         { text = "Not every elf betrayed you. Judge the mage, not her kind.", next = "BACK", reply = "Maybe not, tauren, but they all walk the same woods. I'll judge the mage first and the rest after.", fx = { align = { light = 1 } } },
         { text = "They chose their side. Sharpen the axes, Gruul.", next = "BACK", reply = "They did, and the axes are always sharp. Lok'tar, tauren.", fx = { affinity = 1, align = { light = -1 } } },
@@ -344,8 +344,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. Bring me that hammer, because the elves who killed our warriors won't care what you pray to, and neither will the edge." },
       },
       again = {
-        { id = "h_again", text = "Ask what you came to ask, and I'll keep the whetstone moving while you do." },
-        { id = "h_again2", text = "Speak, but quickly. I have blades to finish, and the dead of this camp are still waiting to be avenged." },
+        { id = "h_again", text = "I'll keep the whetstone moving while you talk." },
+        { id = "h_again2", text = "Be quick, though. I have blades to finish, and the dead of this camp are still waiting to be avenged." },
       },
       choices = {
         { text = "A blade is only as honorable as the hand that holds it.", next = "BACK", reply = "True words. Valormok needs more who think like you.", fx = { align = { honor = 1 } } },

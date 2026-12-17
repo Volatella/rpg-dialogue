@@ -56,8 +56,8 @@ P:NPC {
           text = "The earth under the post is quiet for the first time in my life, and the shaman say the centaur's mother is dead below Maraudon. I don't know whether to give thanks or to brace for what the clans do without her." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask, {class}? The spirits are patient, and so am I." },
-        { id = "h_again2", text = "Speak. The wind carries nothing away here that it doesn't bring back." },
+        { id = "h_again", text = "The spirits are patient, {class}, and so am I." },
+        { id = "h_again2", text = "Here the wind carries nothing away that it doesn't bring back, so talk freely." },
       },
       choices = {
         { text = "Why turn the clans on each other?", next = "plan" },
@@ -74,7 +74,7 @@ P:NPC {
 
     plan = {
       lines = {
-        { id = "pl_default", text = "Because we are few out here and they are many, and every brave I lose to a centaur raid is a brave I cannot replace. If the Magram kill Gelkis for us, or the Gelkis kill Magram, then the Horde keeps its warriors and the clans pay the price." },
+        { id = "pl_default", text = "We are few out here and they are many, and every brave I lose to a centaur raid is a brave I cannot replace. Let the Magram kill the Gelkis for us, or the Gelkis the Magram. The Horde keeps its warriors, and the clans pay the price." },
       },
       choices = {
         { text = "Isn't that dishonourable?", next = "plan_honour" },
@@ -89,7 +89,7 @@ P:NPC {
       },
       choices = {
         { text = "Better a clever peace than an honest grave.", next = "BACK", reply = "That is my thinking too, and the Earth Mother would rather see her children alive and clever than proud and buried.", fx = { align = { honor = -1 } } },
-        { text = "I'd rather face them openly, blade to blade.", next = "BACK", reply = "Then you and Takata will get along, and I will not stop either of you, but I will count the graves afterwards.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather face them openly, blade to blade.", next = "BACK", reply = "Takata will like you, and I will not stop either of you, but I will count the graves afterwards.", fx = { align = { honor = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -315,8 +315,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes, friend? There is stew if you have changed your mind." },
-        { id = "h_again", text = "What else? There's still bread, if you're only asking to be polite." },
-        { id = "h_again2", text = "Go on, ask. I'm good company while you eat." },
+        { id = "h_again", text = "There's still bread, if you're only asking to be polite." },
+        { id = "h_again2", text = "I'm good company while you eat." },
       },
       choices = {
         { text = "Keeping the post fed is a noble work.", next = "BACK", reply = "It's not glamorous, but it matters. Thank you for noticing.", fx = { align = { honor = 1 } } },
@@ -495,7 +495,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm counting spools, and I keep losing my place." },
-        { id = "h_again2", text = "Ask, then, but quickly. Light's going." },
+        { id = "h_again2", text = "Be quick, then, for the light's going." },
       },
       choices = {
         { text = "Peace with the Magram is worth protecting.", next = "BACK", reply = "It is. Every day without arrows is a good day to trade.", fx = { align = { light = 1 } } },
@@ -523,8 +523,8 @@ P:NPC {
     },
     w7_price2 = {
       lines = {
-        { id = "w7_price2_l1", text = "Because a hide taken by someone who knew what they were doing will be worked into something that lasts, and a scavenged one might have come from the graveyard. I'll not buy the dead's skins and sell them on to Narv; he'd know, and he'd never forgive me." },
-        { id = "w7_price2_l2", when = { profession = "Skinning" }, text = "Because you can tell a clean cut from a hacked one, as I can, and a hacked hide splits in Narv's hands. Bring me clean work and I'll always pay you as if you were one of the braves." },
+        { id = "w7_price2_l1", text = "Narv would know, that's why. A hide taken by someone skilled gets worked into something that lasts, and a scavenged one might have come from the graveyard. I'll not buy the dead's skins and sell them on to him; he'd never forgive me." },
+        { id = "w7_price2_l2", when = { profession = "Skinning" }, text = "You can tell a clean cut from a hacked one, as I can, and a hacked hide splits in Narv's hands. Bring me clean work and I'll always pay you as if you were one of the braves." },
       },
       choices = {
         { text = "Fair dealing.", next = "BACK", reply = "It's the only kind that lasts at a post this small." },
@@ -533,7 +533,7 @@ P:NPC {
     },
     w7_price3 = {
       lines = {
-        { id = "w7_price3_l1", text = "Then you'd make a poor trader and a worse neighbour. Every merchant at this post knows who brings what, and we'd all go hungry if we pretended otherwise." },
+        { id = "w7_price3_l1", text = "You'd make a poor trader and a worse neighbour. Every merchant at this post knows who brings what, and we'd all go hungry if we pretended otherwise." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -550,7 +550,7 @@ P:NPC {
     kodo_bone = {
       lines = { { id = "kodo_bone_d", text = "Needles, hooks, handles and buttons, and powder for the alchemists who come through on their way to Maraudon. The braves won't touch it themselves, because they say the graveyard bones belong to the Earth Mother, so I'm the one who buys and the one who sells." } },
       choices = {
-        { text = "Someone has to do the work nobody likes.", next = "BACK", reply = "That's what I tell myself, and it's even true some days." },
+        { text = "Someone has to do the work nobody likes.", next = "BACK", reply = "I tell myself so, and it's even true some days." },
         { text = "Another question, then.", next = "BACK" },
       },
     },
@@ -579,7 +579,7 @@ P:NPC {
     forsaken_g = {
       lines = { { id = "forsaken_g_d", text = "Some of them do, and you'll forgive them for it. They've seen what walks out on that plain at night, so a {g:dead man|dead woman} at my counter in daylight takes a moment to get used to." } },
       choices = {
-        { text = "I'm the kind that pays in coin.", next = "BACK", reply = "Then you're the kind I'm glad to see, whatever the braves think." },
+        { text = "I'm the kind that pays in coin.", next = "BACK", reply = "The best kind, whatever the braves think. I'm glad to see you." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "Strong, Gordo, like you.", next = "BACK", reply = "Then us and you can carry things together! Gordo will take the heavy end, because Gordo is bigger.", fx = { trait = { brave = 1 } } },
-        { text = "The clever kind, I hope.", next = "BACK", reply = "Then you can count the lights in Brill for us, because one of us cannot count past four.", fx = { trait = { witty = 1 } } },
+        { text = "The clever kind, I hope.", next = "BACK", reply = "Good! You can count the lights in Brill for us, because one of us cannot count past four.", fx = { trait = { witty = 1 } } },
         { text = "What's the difference between strong and useful?", next = "x3_strong2" },
       },
     },
@@ -147,7 +147,7 @@ P:NPC {
     },
 
     us = {
-      lines = { { id = "us_default", text = "Because Gordo is lots of people stitched together, and it is rude to only talk for one. Sometimes the arm on the left wants to go home, but us does not know where home was." } },
+      lines = { { id = "us_default", text = "It is rude to only talk for one, when Gordo is lots of people stitched together. Sometimes the arm on the left wants to go home, but us does not know where home was." } },
       choices = {
         { text = "Do you remember any of them?", next = "us_remember" },
         { text = "Let me ask you about something else, Gordo.", next = "BACK" },

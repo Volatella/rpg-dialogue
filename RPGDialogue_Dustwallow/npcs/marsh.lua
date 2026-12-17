@@ -30,7 +30,7 @@ P:NPC {
   nodes = {
     tb_wand = {
       big = true,
-      lines = { { id = "tbw_default", text = "Because a wand is a little vessel that holds a mage's spare breath, and it learns the hand that gathered it. Jade holds the charge, a lightning-struck bramble gives it a spark, and an old book tells me how to bind the two without blowing my roof off, and I want you to have touched every piece." } },
+      lines = { { id = "tbw_default", text = "I want you to have touched every piece, that's why. A wand is a little vessel that holds a mage's spare breath, and it learns the hand that gathered it. Jade holds the charge, a lightning-struck bramble gives it a spark, and an old book tells me how to bind the two without blowing my roof off." } },
       choices = {
         { text = "Gathering it myself is the honest way.", next = "BACK", reply = "It is, dear, and you'll be able to say so in every tavern in the Alliance, which is half the pleasure of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A wand's a tool. I'd sooner buy one and save the bother.", next = "BACK", reply = "Then Ardwyn Cailen in Stormwind will sell you a very polite one, and you'll never know what you missed.", fx = { align = { honor = -1 } } },
@@ -111,7 +111,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Plenty, as it happens, because the raptors from the fens don't wait for me to finish an incantation. My students run their errands with a fighter beside them when they've any sense, and the ones who don't come back singed." } },
       choices = {
-        { text = "I'll guard any caster gladly. That's what a sword is for.", next = "BACK", reply = "Then you'll be popular with my students, and I'll send the next one out with you. Mind the raptors, they go for the robes first.", fx = { align = { honor = 1 } } },
+        { text = "I'll guard any caster gladly. That's what a sword is for.", next = "BACK", reply = "My students will love you for that, and I'll send the next one out with you. Mind the raptors, they go for the robes first.", fx = { align = { honor = 1 } } },
         { text = "Mages ought to fight their own battles, Tabetha.", next = "BACK", reply = "Some of us do, and some of us come back singed. I'd rather my students came back whole, if it's all the same to you.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -188,9 +188,9 @@ P:NPC {
     },
     xlock3 = {
       big = true,
-      lines = { { id = "xlock3_default", text = "That's what Menara used to say, and what Dalaran's warlocks said before the Kirin Tor threw them out, and what the dreadful old orcs said at the Dark Portal. I don't doubt someone has to, dear, I only wonder why it's always the cleverest ones who volunteer." } },
+      lines = { { id = "xlock3_default", text = "Menara used to say so, dear, and so did Dalaran's warlocks before the Kirin Tor threw them out, and so did the dreadful old orcs at the Dark Portal. I don't doubt someone has to, I only wonder why it's always the cleverest ones who volunteer." } },
       choices = {
-        { text = "Because the clever ones know what's at stake.", next = "BACK", reply = "Perhaps, and perhaps they only like being the one who knows. I'll grant you the benefit of the doubt, since you've been polite about my frog.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Then let it be someone who knows what's at stake.", next = "BACK", reply = "Perhaps, and perhaps they only like being the one who knows. I'll grant you the benefit of the doubt, since you've been polite about my frog.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "You're right. It's a road I should walk carefully.", next = "BACK", reply = "Carefully, and with someone who'll tell you when you've gone too far. Every warlock I ever liked had one of those, and the rest didn't last.", fx = { align = { light = 1 } } },
         { text = "Let's not argue over tea.", next = "BACK" },
       },
@@ -218,7 +218,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because I won't live behind Theramore's walls, and in some minds that makes a mage either mad or dangerous. Lady Jaina trusts me well enough to send her students out here, which ought to settle it, though it never quite does." } },
+      lines = { { id = "xapala_default", text = "Ask anyone in Theramore and they'll tell you that a mage who won't live behind the walls must be either mad or dangerous. Lady Jaina trusts me well enough to send her students out here, which ought to settle it, though it never quite does." } },
       choices = {
         { text = "Jaina's trust is good enough for me.", next = "BACK", reply = "I'm glad to hear it, and so would she be. It's nice to be trusted by someone, for a change.", fx = { align = { order = 1 } } },
         { text = "A mage alone with this much power should be watched.", next = "BACK", reply = "Watch me, then, and you'll see a great deal of tea and very little power. I'm not the danger in this marsh.", fx = { align = { order = -1 } } },
@@ -254,7 +254,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "There's a chill on you the ley pool won't like. Please don't spill anything fel near my house, because I've only just finished cleaning it." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You'll be wanting to know whether a woman living alone in the swamp with all this mana is up to anything wicked, and the answer, dear, is no." },
       },
-      again = { { id = "h_again", text = "What else, dear? Visitors are so rare out here that I'm glad of every question." }, { id = "h_again2", text = "Ask away, dear, because I've all the time in the world and nobody to spend it on." } },
+      again = { { id = "h_again", text = "Visitors are so rare out here that I'm glad of every question, dear." }, { id = "h_again2", text = "I've all the time in the world, dear, and nobody to spend it on." } },
       choices = {
         { text = "Does all your magic out here disturb the marsh's spirits?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What does all the mana in this swamp do to a spellcaster?", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
@@ -350,7 +350,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "They might, or they might just stare long enough for you to leave. Nobody in Theramore listens to old Jarl, and nobody there would listen to you either, so we've got that in common, you and me." } },
       choices = {
         { text = "I'll keep the peace and stay clear of Theramore.", next = "BACK", reply = "That's the sensible thing, and I'll not tell anyone you were here. Nobody listens to old Jarl anyway.", fx = { align = { order = 1 } } },
-        { text = "Let them try. I'll answer any blade.", next = "BACK", reply = "Then you'll answer a great many of them, I'd wager. Sit on my porch a while, and let them forget you.", fx = { align = { order = -1 } } },
+        { text = "Let them try. I'll answer any blade.", next = "BACK", reply = "You'll be answering a great many of them, I'd wager. Sit on my porch a while, and let them forget you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -380,7 +380,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Ghost lights, I reckon, or something wearing them, out past the burned inn on the road where nobody goes anymore. The Theramore lot say it's swamp gas, but swamp gas doesn't hum, and that's what I heard." } },
       choices = {
         { text = "I believe you, Jarl. I'll go and look.", next = "BACK", reply = "Finally, someone who listens. Go careful, and take a torch, because whatever it is doesn't like light.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Probably swamp gas. You've been out here too long.", next = "BACK", reply = "That's what they all say, and maybe they're right. But swamp gas doesn't hum, and I know what I heard.", fx = { align = { honor = -1 } } },
+        { text = "Probably swamp gas. You've been out here too long.", next = "BACK", reply = "Maybe so, and maybe they're right. But swamp gas doesn't hum, and I know what I heard.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -389,7 +389,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "There are lights over the water at night and voices where nobody's standing, and the Theramore lot call me mad for mentioning it. I've lived here longer than they have, so I'll trust my own eyes over their sneers any day." } },
       choices = {
         { text = "Trust your eyes, Jarl. The marsh shows you true.", next = "BACK", reply = "It does, if you watch it long enough. Thank you for not laughing at me.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Lights and voices? The marsh water's gone to your head.", next = "BACK", reply = "That's what the Theramore lot say too, and they've been here half as long. Suit yourself, but watch the water at night.", fx = { align = { honor = -1 } } },
+        { text = "Lights and voices? The marsh water's gone to your head.", next = "BACK", reply = "The Theramore lot say the same, and they've been here half as long. Suit yourself, but watch the water at night.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -433,7 +433,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because they're too busy guarding the Lady's walls, that's why, and nobody guards old Jarl. Swamp Eye sees what comes up from the south at night, and if they ever cared to ask him, he'd tell them, but they never do." } },
+      lines = { { id = "xapala_default", text = "Ha! Those paladins are too busy guarding the Lady's walls, and nobody guards old Jarl. Swamp Eye sees what comes up from the south at night, and if they ever cared to ask him, he'd tell them, but they never do." } },
       choices = {
         { text = "Then I'll ask, and I'll pass it on to Theramore.", next = "BACK", reply = "Would you? Swamp Eye would be glad of it, and so would I. Come sit, and I'll tell you what we've seen.", fx = { align = { order = 1 } } },
         { text = "You're right to keep it to yourself. Theramore ignores you.", next = "BACK", reply = "I'm glad someone understands. Swamp Eye and I will keep our own counsel, then.", fx = { align = { order = -1 } } },
@@ -467,7 +467,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN", faction = "Alliance" }, text = "A paladin, clanking up to my door! Swamp Eye's seen your sort in Theramore, all polished and proper, and he's yet to see one come out here and sit in the mud." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, clanking up to my door, and a dead one at that! Swamp Eye's seen paladins in Theramore, and they'd run you through before they asked your name." },
       },
-      again = { { id = "h_again", text = "What else? Speak up, I'm watching the reeds." }, { id = "h_again2", text = "Anything more? Make it quick." } },
+      again = { { id = "h_again", text = "I'm watching the reeds, so talk while I do." }, { id = "h_again2", text = "Anything more? Make it quick." } },
       choices = {
         { text = "Do the spirits of this marsh ever trouble you, Jarl?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "I've seen strange lights over the water out here.", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },
@@ -501,7 +501,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Because it's quiet and nobody bothers me, or nobody used to. Now I get soldiers, adventurers and every curious soul in Kalimdor knocking on my door." } },
+      lines = { { id = "b2_1_l", text = "Quiet, that's why. Nobody bothered me out here, used to be. Now I get soldiers, adventurers and every curious soul in Kalimdor knocking on my door." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -611,7 +611,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Clan only smash and eat, and Ogron get tired of smash and eat. Ogron want to be more, maybe even help people, so Ogron leave, and now Theramore people look at Ogron funny, but some of them say thank you." } },
       choices = {
         { text = "Choosing kindness takes courage. The Light honors that, Ogron.", next = "BACK", reply = "Ogron not know the Light, but Ogron glad it honors Ogron. Thank you, friend.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Ogres don't change. I'll believe it when I see it.", next = "BACK", reply = "Then you watch, and Ogron show you. Ogron patient, like turtle.", fx = { align = { light = -1 } } },
+        { text = "Ogres don't change. I'll believe it when I see it.", next = "BACK", reply = "You watch, and Ogron show you. Ogron patient, like turtle.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -761,7 +761,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "Mostly it hides the road, and whoever's on it, which is the trouble. Since the inn burned, every shape in the fog looks like a Horde raider to my lads, and I'm the one who tells them it's only a heron." } },
       choices = {
         { text = "Shooting at shapes in fog is how wars start.", next = "BACK", reply = "It is, and I tell my lads that every night. A heron's no Horde raider, however big it looks in the fog.", fx = { align = { honor = 1 } } },
-        { text = "Better a dead heron than a dead guard.", next = "BACK", reply = "That's what my lads say, and I can't fault them for it. Still, a dead heron is a waste of an arrow.", fx = { align = { honor = -1 } } },
+        { text = "Better a dead heron than a dead guard.", next = "BACK", reply = "Can't fault you, and my lads would cheer you for it. Still, a dead heron is a waste of an arrow.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -776,7 +776,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because there's one tower, three men and miles of marsh, and things come out of the fog faster than we can light the brazier. A ward would warn us at least, though I'd settle for the Archmage remembering we exist." } },
+      lines = { { id = "xmage_default", text = "Have you seen the fog roll in at dusk? One tower, three men and miles of marsh, and things come out of that fog faster than we can light the brazier. A ward would warn us at least, though I'd settle for the Archmage remembering we exist." } },
       choices = {
         { text = "I'll remind Tervosh myself. You deserve better than this post.", next = "BACK", reply = "Would you? I'd be grateful, truly, and so would the lads. A ward would let us sleep.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A soldier who needs a ward isn't watching hard enough.", next = "BACK", reply = "Easy to say from the road, and harder from the tower at night. Stand a watch with us sometime, and see.", fx = { align = { light = -1 } } },
@@ -943,7 +943,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Mok'Morokk not scared! Mok'Morokk boss! But dead things should stay dead, and shiny things should stay shiny, and you is both, so Mok'Morokk keep one eye on you." } },
       choices = {
         { text = "Keep your eye on me, Overlord. I'll serve Brackenwall well.", next = "BACK", reply = "Good, small shiny dead one. Mok'Morokk keep both eyes on you, then, for being so nice.", fx = { align = { order = 1 } } },
-        { text = "I don't answer to an ogre, shiny or not.", next = "BACK", reply = "Then you not answer to Mok'Morokk, and Mok'Morokk not feed you. Fair trade!", fx = { align = { order = -1 } } },
+        { text = "I don't answer to an ogre, shiny or not.", next = "BACK", reply = "No answer, no food! Mok'Morokk not feed you. Fair trade!", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -998,8 +998,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because demon do what boss says, and Stonemaul ogres argue all day about the food. A demon would carry the meat, smash the black dragon's children, and never once ask Mok'Morokk for more gold." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because demon do what boss says, like that one at your feet, and Stonemaul ogres argue all day about the food. Mok'Morokk want one just like it, to carry meat and smash dragon children and never ask for more gold, so you tell Mok'Morokk how much it cost." },
+        { id = "xlock_default", text = "Stonemaul ogres argue all day about the food! Demon only does what boss says. A demon would carry the meat, smash the black dragon's children, and never once ask Mok'Morokk for more gold." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Demon do what boss says, like that one at your feet. Stonemaul ogres argue all day about the food. Mok'Morokk want one just like it, to carry meat and smash dragon children and never ask for more gold, so you tell Mok'Morokk how much it cost." },
       },
       choices = {
         { text = "Demons serve no one for long, Overlord. Trust your ogres.", next = "BACK", reply = "Hmph. Ogres argue, but ogres not eat Mok'Morokk. Maybe you right.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1051,7 +1051,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "Ha! Dead thing that shines! Mok'Morokk never see that before, and Mok'Morokk see lots of things." },
         { id = "h_dd_firemane", tags = { "news" }, when = { killed = { name = "Firemane", min = 30 } }, text = "You smash the Firemane! The black dragon's little lizard-men, they burn Stonemaul huts, and now they lie in the mud where they belong. Mok'Morokk likes you more now." },
       },
-      again = { { id = "h_again", text = "What else you want?" }, { id = "h_again2", text = "Speak! Mok'Morokk hungry." } },
+      again = { { id = "h_again", text = "You want more from Mok'Morokk?" }, { id = "h_again2", text = "Speak! Mok'Morokk hungry." } },
       choices = {
         { text = "Do the Stonemaul miss their old home?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "Do the Stonemaul have shamans of their own?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -1167,7 +1167,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That they are not simply wild beasts, and that something in the Wyrmbog wants the Stonemaul gone from this marsh entirely. The black dragon killed our chieftain, and I have studied every scale and claw your kind have brought back since. Your {pet} keeps looking south, toward the Wyrmbog." },
       },
       choices = {
-        { text = "Then I'll hunt the brood until the Stonemaul are avenged.", next = "BACK", reply = "Then you will have my gratitude, and the overlord's, if he remembers it. Bring me every scale you find.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll hunt the brood until the Stonemaul are avenged.", next = "BACK", reply = "The Stonemaul will thank you, and the overlord too, if he remembers it. Bring me every scale you find.", fx = { align = { honor = 1 } } },
         { text = "Your chieftain's death isn't my fight, advisor.", next = "BACK", reply = "No, it is not, and I would never ask it of you. Still, the brood threatens more than the Stonemaul, as you will learn.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1234,7 +1234,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE", faction = "Horde" }, text = "You walk like a shadow, small one, and Draz'Zilb notices shadows, because the overlord's enemies use them and so does Draz'Zilb." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken who commands the Light. Curious, very curious, and the overlord will not understand it, so I will have to explain it to him slowly." },
       },
-      again = { { id = "h_again", text = "Draz'Zilb hears you, small one. Ask your next question and be clever about it." }, { id = "h_again2", text = "Ask, and I shall answer if I can." } },
+      again = { { id = "h_again", text = "Draz'Zilb hears you, small one. Ask your next question and be clever about it." }, { id = "h_again2", text = "I shall answer if I can." } },
       choices = {
         { text = "Why did shamans make the Stonemaul trust the orcs?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "What do the Stonemaul need most, Draz'Zilb?", next = "xhcast", when = { class = "PRIEST", race = { "Orc", "Troll", "Scourge" } } },

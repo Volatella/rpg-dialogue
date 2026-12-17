@@ -69,8 +69,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Darn Talongrip. I came to these mountains with my mate to scout for the Warchief, and the spiders of Sishir Canyon took her from me, so now I stand here and wait for the day I am strong enough to go in after them." } },
       again = {
-        { id = "h_again", text = "What else, {class}? Speak plainly." },
-        { id = "h_again2", text = "Ask. I am not going anywhere until the canyon is clean." },
+        { id = "h_again", text = "Say it plainly, {class}." },
+        { id = "h_again2", text = "I am not going anywhere until the canyon is clean." },
       },
       choices = {
         { text = "Tell me about the spiders.", next = "spiders" },
@@ -210,14 +210,14 @@ P:NPC {
         { id = "x8_look_2", when = { profession = { "Herbalism", "Skinning" } }, text = "Someone who takes from the wild for their trade, for the green of herbs or the blood of beasts is on your hands. Tell me honestly, what have you taken from the forests you walked through to come here?" },
       },
       choices = {
-        { text = "Only what I needed, and no more.", next = "BACK", reply = "Then you are welcome here, for that is the whole of what the forest asks.", fx = { affinity = 1, trait = { kind = 1 } } },
+        { text = "Only what I needed, and no more.", next = "BACK", reply = "Welcome, for that is the whole of what the forest asks.", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Whatever I wanted. The wild is vast.", next = "BACK", reply = "It was vast, once. Ask the Charred Vale how vast it remains.", fx = { trait = { skeptical = 1 } } },
         { text = "Why do you ask?", next = "x8_look2" },
       },
     },
     x8_look2 = {
       lines = {
-        { id = "x8_look2_1", text = "Because every traveller who stands at this gate has taken something to reach it, even if only a path through the trees. I do not judge the taking, only the thought that comes with it, and you have given me yours." },
+        { id = "x8_look2_1", text = "No one reaches this gate without taking something, even if only a path through the trees. I do not judge the taking, only the thought that comes with it, and you have given me yours." },
       },
       choices = {
         { text = "Then I hope I've answered well.", next = "BACK" },
@@ -227,8 +227,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Kordurus, a son of the forest lord's line, and the keeping of this gate was given to me. Behind me the druids of the peak take their counsel, and before me lies a mountain that is being cut and burned a little more with every moon." } },
       again = {
-        { id = "h_again", text = "What else would you ask of the gate?" },
-        { id = "h_again2", text = "Speak. I have stood here long enough to be patient." },
+        { id = "h_again", text = "The gate hears you. What more would you ask of it?" },
+        { id = "h_again2", text = "Long have I stood here; patience comes easily now." },
       },
       choices = {
         { text = "What is the Talon Den?", next = "den" },
@@ -248,7 +248,7 @@ P:NPC {
       lines = { { id = "w5_druids_l", text = "That the mountain is dying a tree at a time, and that the Venture Company does not hear the words \"slow down\". Some argue for war. Some argue for patience. Keeper Albagorm listens to all of them and says little, which frustrates the young ones." } },
       choices = {
         { text = "Which do you argue for?", next = "w5_druids2" },
-        { text = "I am of the Circle. I'll stand with whatever the Keeper decides.", next = "BACK", when = { class = "DRUID" }, reply = "Then you are welcome behind the gate, druid. The Keeper values those who wait for counsel." },
+        { text = "I am of the Circle. I'll stand with whatever the Keeper decides.", next = "BACK", when = { class = "DRUID" }, reply = "The Keeper values those who wait for counsel. You are welcome behind the gate, druid." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -307,7 +307,7 @@ P:NPC {
     ydruid = {
       lines = {
         { id = "yydruid_v0", when = { class = "DRUID" }, text = "Then you are welcome, druid. Tell the council the Gatekeeper greets them, and that the Venture camps have moved another league north." },
-        { id = "yydruid_d", text = "Then you are welcome at the gate, and you may pass when the council allows. Tell them the Gatekeeper sends his greetings, and that the Venture camps have moved another league north." },
+        { id = "yydruid_d", text = "A druid is always welcome at the gate, and you may pass when the council allows. Tell them the Gatekeeper sends his greetings, and that the Venture camps have moved another league north." },
       },
       choices = {
         { text = "May I ask you something else?", next = "BACK" },

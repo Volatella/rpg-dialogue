@@ -62,8 +62,8 @@ P:NPC {
           text = "You're one of the kaldorei. I've heard your people don't care for arcane magic, so it's very brave of you to climb my stairs at all." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask me anything; I've got all afternoon and only one rod to polish." },
-        { id = "h_again2", text = "Go on, then. I like questions; they make me feel like a proper teacher." },
+        { id = "h_again", text = "Oh, I've got all afternoon and only one rod to polish. Ask me anything." },
+        { id = "h_again2", text = "Another question? I like questions; they make me feel like a proper teacher." },
         { id = "h_again3", text = "Anything else? Just don't touch the blue jar. Nobody knows what's in the blue jar." },
       },
       choices = {
@@ -319,7 +319,7 @@ P:NPC {
         { id = "qg_default", text = "It's good for the Cordells' purse. But it means the whole city leans on a handful of tired people up a lot of stairs, and if Lucan catches a cold the guard's bracers go bare for a fortnight." },
       },
       choices = {
-        { text = "The crown should pay for more enchanters.", next = "BACK", reply = "That's what I keep saying, but the crown would rather buy another wall than a second enchanter, and walls don't catch colds, I suppose.", fx = { align = { order = 1 } } },
+        { text = "The crown should pay for more enchanters.", next = "BACK", reply = "I keep saying so, but the crown would rather buy another wall than a second enchanter, and walls don't catch colds, I suppose.", fx = { align = { order = 1 } } },
         { text = "Leave the crown out. The shops manage themselves.", next = "BACK", reply = "They manage, if you count Lucan asleep on his workbench at midnight as managing. I'd count it as a warning, but nobody asked me.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -336,7 +336,7 @@ P:NPC {
 
     xmage = {
       lines = {
-        { id = "xm_default", text = "Because your spells fade when you stop thinking about them, and mine don't. You can freeze a man solid, which I can't, but by morning he's thawed. A good enchantment outlives the enchanter." },
+        { id = "xm_default", text = "Try it sometime and watch it fade. Your spells last only as long as you keep thinking about them, and mine don't need me at all. You can freeze a man solid, which I can't, but by morning he's thawed. A good enchantment outlives the enchanter." },
       },
       choices = {
         { text = "Then you're doing the more lasting work.", next = "BACK", fx = { affinity = 1 } },

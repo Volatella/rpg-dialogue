@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Good mail, first and foremost, fitted at the shoulders, and a sturdy helm before you spend a copper on gauntlets. I've seen young warriors spend their wages on a fancy breastplate and walk around Westfall with their heads bare." } },
       choices = {
         { text = "I'll buy sensibly and cover my chest first.", next = "BACK", reply = "There's a sensible warrior. Chest first, and you'll live to buy the gauntlets.", fx = { align = { order = 1 } } },
-        { text = "I'll buy whatever looks the most impressive.", next = "BACK", reply = "Then you'll look very fine on the way to the Cathedral graveyard, friend. Chest first, please.", fx = { align = { order = -1 } } },
+        { text = "I'll buy whatever looks the most impressive.", next = "BACK", reply = "You'll look very fine on the way to the Cathedral graveyard, friend. Chest first, please.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -104,7 +104,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because a plate that's been prayed over carries a little of the Light into the fight, and because my mother did it before me. The Cathedral says it's only superstition, but my customers come back alive, and that's all I need." } },
+      lines = { { id = "xapriest_default", text = "My mother did it before me, and her mother before her. A plate that's been prayed over carries a little of the Light into the fight. The Cathedral says it's only superstition, but my customers come back alive, and that's all I need." } },
       choices = {
         { text = "Every prayer carries weight, Agustus. Keep blessing them.", next = "BACK", reply = "I will, friend, and I'm glad someone in this city still believes it. Theresa says I'm old-fashioned.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's the steel that saves them, Agustus, not the prayer.", next = "BACK", reply = "The steel does the work, aye, and the prayer does whatever the Light sees fit. I'll keep both.", fx = { align = { light = -1 } } },
@@ -113,7 +113,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because armour is a promise that the wearer will stand where others can't, and a promise is a righteous thing. The paladins understand that better than anyone, and so my best pieces go to them." } },
+      lines = { { id = "xapala_default", text = "Paladins understand promises better than anyone. Armour is a promise that the wearer will stand where others can't, and a promise is a righteous thing, so my best pieces go to them." } },
       choices = {
         { text = "A paladin's armour is a vow made in steel.", next = "BACK", reply = "That's it exactly, friend. You understand armour better than half the smiths in this square.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It's only steel, Agustus. The vow is in the wearer.", next = "BACK", reply = "In the wearer, aye, and the steel just reminds him. I'll keep praying over it all the same.", fx = { align = { honor = -1 } } },
@@ -137,8 +137,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Armour is a prayer in steel, you know. Does a shaman pray, or simply ask?" },
       },
       again = {
-        { id = "h_again", text = "Ask, friend, while the Cathedral bells are quiet and I can hear you." },
-        { id = "h_again2", text = "Go on, I've time for a customer who asks questions." },
+        { id = "h_again", text = "The Cathedral bells are quiet, friend, so I can hear you now." },
+        { id = "h_again2", text = "I've time for a customer who asks questions." },
       },
       choices = {
         { text = "Show me your armour.", next = "BUSINESS" },
@@ -157,7 +157,7 @@ P:NPC {
       },
     },
     name = {
-      lines = { { id = "n_default", text = "Because armour is a promise, friend: that the one wearing it will stand when others run. I like to think every piece I sell goes out to keep that promise in the Light's name." } },
+      lines = { { id = "n_default", text = "Every piece I sell goes out to keep a promise in the Light's name, friend: that the one wearing it will stand when others run. That's how I like to think of it, anyway." } },
       choices = {
         { text = "Your armour looks almost blessed.", next = "name2" },
         { text = "I have another question for you.", next = "BACK" },
@@ -218,7 +218,7 @@ P:NPC {
         { text = "Robes for the clergy should be sold fairly, for the Light's sake.", next = "BACK", reply = "Gently said, and true, and the clergy have always trusted us for it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the priests double; the Cathedral pays for it anyway.", next = "BACK", reply = "And the Cathedral feeds the poor of Old Town with what's left, so I'll not.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Kindness is kindness, Theresa. I'll take your blessing gladly.", next = "BACK", reply = "Then hold still, dear, and I'll say it now. Kindness travels well, whatever road you take.", fx = { align = { light = 1 } } },
-        { text = "Blessings are cheap. I'd rather have a good robe.", next = "BACK", reply = "Then you'll have both, dear, because I'll bless the robe anyway. It costs me nothing.", fx = { align = { light = -1 } } },
+        { text = "Blessings are cheap. I'd rather have a good robe.", next = "BACK", reply = "You'll have both, dear, because I'll bless the robe anyway. It costs me nothing.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -254,8 +254,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the last customer from the Lamb who bought one from me wore it to a sermon in the Cathedral, and one of the Archbishop's deacons nearly fainted. I sell to anyone with honest coin, but I've learned to keep the shelves tidy and the colours apart." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the last warlock who bought one wore it to a sermon and nearly made a deacon faint, and he hadn't even brought anything like your demon along. I sell to anyone with honest coin, but I've learned to keep the colours apart, so I'd ask it to keep well away from the white vestments." },
+        { id = "xlock_default", text = "The last customer from the Lamb who bought one from me wore it to a sermon in the Cathedral, and one of the Archbishop's deacons nearly fainted. I sell to anyone with honest coin, but I've learned to keep the shelves tidy and the colours apart." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last warlock who bought one wore it to a sermon and nearly made a deacon faint, and he hadn't even brought anything like your demon along. I sell to anyone with honest coin, but I've learned to keep the colours apart, so I'd ask it to keep well away from the white vestments." },
       },
       choices = {
         { text = "Wearing it to a sermon was cruel. I'd never do that.", next = "BACK", reply = "Thank you, dear. The deacon has never quite forgiven me, but I appreciate the thought.", fx = { align = { light = 1 } } },
@@ -480,7 +480,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and a dwarf! The beasts like you already, I can tell. Most folk they don't trust." },
       },
       again = {
-        { id = "h_again", text = "What else? The ram in the third stall wants his supper." },
+        { id = "h_again", text = "Hurry it along; the ram in the third stall wants his supper." },
         { id = "h_again2", text = "Aye, go on, then." },
       },
       choices = {
@@ -508,7 +508,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because hunters come through here on their way to everywhere, and somebody's got to look after the beasts they can't take along. The humans were happy to let a dwarf do it, and I was happy to be asked." } },
+      lines = { { id = "w_default", text = "Somebody's got tae mind the beasts the hunters cannae take along, an' hunters come through here on their way tae everywhere. The humans were happy tae let a dwarf do it, an' I was happy tae be asked." } },
       choices = {
         { text = "Do you miss Ironforge?", next = "why2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -578,7 +578,7 @@ P:NPC {
       },
       choices = {
         { text = "Lilliam's right. Keep to your accidental explosions.", next = "BACK", reply = "Lilliam's always right, which is very annoying. Accidental explosions it is.", fx = { align = { order = 1 } } },
-        { text = "Measure it, Billibub. Notes are cheap.", next = "BACK", reply = "That's what I said! Lilliam said the notes would be the first thing to burn. She's probably right.", fx = { align = { order = -1 } } },
+        { text = "Measure it, Billibub. Notes are cheap.", next = "BACK", reply = "I said so! Lilliam said the notes would be the first thing to burn. She's probably right.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Billibub.", next = "BACK" },
       },
     },
@@ -665,8 +665,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your elements make things explode? Because I have parts that explode beautifully." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a gyromatic thingamajig that needs looking at." },
-        { id = "h_again2", text = "Ask away, ask away!" },
+        { id = "h_again", text = "I've a gyromatic thingamajig that needs looking at, so make it snappy." },
+        { id = "h_again2", text = "Questions, questions, I love questions!" },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -694,13 +694,13 @@ P:NPC {
     boom2 = {
       lines = { { id = "b2_default", text = "The guards tell me that every month, and I tell them progress is noisy. What do you think, should a city tolerate a little noise for a lot of progress?" } },
       choices = {
-        { text = "Yes. Invention is worth a few singed eyebrows.", next = "BACK", reply = "That's what I keep telling the guards! You can have my eyebrows as proof.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Yes. Invention is worth a few singed eyebrows.", next = "BACK", reply = "Try telling the guards! You can have my eyebrows as proof.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "No. Safety first, especially in a city.", next = "BACK", reply = "Oh, you sound just like Lilliam. Fine, fine, I'll test the big ones outside the walls.", fx = { align = { order = 1 }, affinity = -1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because Ironforge already has more engineers than it has walls to blow holes in, and Stormwind has hardly any! Besides, the tram brings my stock straight here, and I get to watch the humans flinch." } },
+      lines = { { id = "w_default", text = "Ironforge already has more engineers than it has walls to blow holes in, and Stormwind has hardly any! Besides, the tram brings my stock straight here, and I get to watch the humans flinch." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },

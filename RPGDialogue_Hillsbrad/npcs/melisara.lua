@@ -102,8 +102,8 @@ P:NPC {
           text = "You are in the wrong town, and I am in no mood. Leave." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly." },
-        { id = "h_again2", text = "Ask, and then go. The ogres are waiting." },
+        { id = "h_again", text = "Say it plainly." },
+        { id = "h_again2", text = "Be quick, and then go. The ogres are waiting." },
       },
       choices = {
         { text = "What is the Crown of Will?", next = "crown" },
@@ -187,7 +187,7 @@ P:NPC {
 
     bound = {
       lines = {
-        { id = "bo_default", text = "Then you know why the crown matters, and why no ogre will wear it while I exist. We were puppets once, all of us, and the Dark Lady freed us; I will not see that freedom used against her." },
+        { id = "bo_default", text = "Remember, then, why the crown matters, and why no ogre will wear it while I exist. We were puppets once, all of us, and the Dark Lady freed us; I will not see that freedom used against her." },
       },
       choices = {
         { text = "Never again. I'll bring you Mug'thol's head.", next = "BACK", fx = { affinity = 2 } },

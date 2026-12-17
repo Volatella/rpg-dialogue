@@ -115,7 +115,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else, or shall I saddle one for ye?" },
-        { id = "h_again2", text = "Ask away; the birds aren't going anywhere till I say so." },
+        { id = "h_again2", text = "The birds aren't going anywhere till I say so." },
       },
       choices = {
         { text = "A gryphon deserves a careful rider.", next = "BACK", reply = "Aye, it does. Most folk forget.", fx = { align = { light = 1 } } },
@@ -147,7 +147,7 @@ P:NPC {
     },
     birds_why = {
       lines = {
-        { id = "bw_default", text = "Because a boat to Menethil takes days and a gryphon to safe roost takes hours, and the Lady sends a lot of letters. Theramore sits alone at the end of the world, and these birds are half of what keeps it tied to the rest." },
+        { id = "bw_default", text = "Ever taken the boat to Menethil? It takes days, a gryphon takes hours, and the Lady sends a great many letters. Theramore sits alone at the end of the world, and these birds are half of what keeps it tied to the rest." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
@@ -243,7 +243,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It couldn't hurt, and it might help. The marsh feeds this whole island, so if the spirits want a word of thanks before supper, I'll put a bowl aside." } },
       choices = {
-        { text = "Thank the land that feeds you. Always.", next = "BACK", reply = "That's what my mother always said, and she never went hungry. A bowl for the spirits, then, and I'll put it by the window.", fx = { align = { light = 1 } } },
+        { text = "Thank the land that feeds you. Always.", next = "BACK", reply = "My mother always said so, and she never went hungry. A bowl for the spirits, then, and I'll put it by the window.", fx = { align = { light = 1 } } },
         { text = "The marsh feeds us because we take from it.", next = "BACK", reply = "It does, and it gets tired of being taken from, I'd wager. A little thanks never cost the kitchen anything.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -253,7 +253,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Ask any sergeant in Theramore whether he'd rather have a full company or a fed one, and he'll tell you they're the same thing. A man on hard bread fights for an hour, but a man on tortoise soup fights till supper, and then he wants seconds." } },
       choices = {
         { text = "Feed the line and it holds. You're right, Morgan.", next = "BACK", reply = "That's the whole of it, and I'll have it carved over my door someday. Ask any sergeant which he'd rather lose, his cook or his whetstone.", fx = { align = { order = 1 } } },
-        { text = "A real warrior fights the same hungry or full.", next = "BACK", reply = "Then you've never stood a double watch on hard bread, friend. Try my soup first, and tell me if you still believe it.", fx = { align = { order = -1 } } },
+        { text = "A real warrior fights the same hungry or full.", next = "BACK", reply = "You've never stood a double watch on hard bread, friend. Try my soup first, and tell me if you still believe it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -351,12 +351,12 @@ P:NPC {
         { id = "h_dd_pagle", when = { questDone = TODO_QUEST("Nat Pagle, Angler Extreme") }, text = "I hear you've been fishing with Nat Pagle out on that island of his, and that he actually let you catch something. If you ever bring back more than you can eat, my pot has room for it, and I won't ask how much he drank while you fished." },
       },
       again = {
-        { id = "h_again", text = "What else, while it simmers?" },
-        { id = "h_again2", text = "Go on, I can stir and listen both." },
+        { id = "h_again", text = "It's simmering, so there's time for more." },
+        { id = "h_again2", text = "I can stir and listen both." },
       },
       choices = {
         { text = "What does the marsh give that feeds Theramore?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
-        { text = "Why tortoise soup?", next = "soup" },
+        { text = "Tortoise soup, of all things?", next = "soup" },
         { text = "Who eats your cooking?", next = "eaters" },
         { text = "The marsh can't be easy on a cook.", next = "marsh" },
         { text = "I know a thing or two about stews.", next = "x_cook", when = { profession = "Cooking" } },
@@ -375,7 +375,7 @@ P:NPC {
     },
     soup = {
       lines = {
-        { id = "s_default", text = "Because it's hot, it's filling and it keeps, and on an island in a swamp that's everything you want. Mudrock tongue's tough as leather until it's stewed half a day, and then it melts." },
+        { id = "s_default", text = "On an island in a swamp, you want food that's hot, filling and keeps, and tortoise is all three. Mudrock tongue's tough as leather until it's stewed half a day, and then it melts." },
       },
       choices = {
         { text = "Is it true you put bugs in it?", next = "soup_bugs" },
@@ -524,7 +524,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More often than my training ever prepared me for, because the scouts bring their wolves and cats to me when the marsh fever takes them. A bite is a bite and a fever is a fever, and I've found the stitches hold just as well in fur. Let me see {pet}'s paws a moment." },
       },
       choices = {
-        { text = "Every creature that's hurt deserves your care, Doctor.", next = "BACK", reply = "That's what I've come to believe too, against all my training. Fur or skin, a stitch is a stitch.", fx = { align = { light = 1 } } },
+        { text = "Every creature that's hurt deserves your care, Doctor.", next = "BACK", reply = "I've come to believe it too, against all my training. Fur or skin, a stitch is a stitch.", fx = { align = { light = 1 } } },
         { text = "Your time should go to soldiers, not animals.", next = "BACK", reply = "I'd agree, if the scouts didn't weep over their wolves. Besides, a healthy wolf brings back a healthy scout.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -552,7 +552,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "More than the Archmage would like me to say. A misjudged fireball burns the caster as easily as the target, and a frost spell held too long will take a finger. I bandage them, I tell them to be careful, and they come back the next month with the other hand." } },
+      lines = { { id = "xmage_default", text = "Oftener than the Archmage would like me to say. A misjudged fireball burns the caster as easily as the target, and a frost spell held too long will take a finger. I bandage them, I tell them to be careful, and they come back the next month with the other hand." } },
       choices = {
         { text = "I'll practice with care. Recklessness helps no one.", next = "BACK", reply = "Good, then I'll see you less often, and that's the best compliment a physician can pay. Mind the frost.", fx = { align = { order = 1 } } },
         { text = "Power has a price. A few burns are part of learning.", next = "BACK", reply = "A few, yes, and I'll bandage them. But some young mages learn the price with their fingers, and I can't stitch those back.", fx = { align = { order = -1 } } },
@@ -585,7 +585,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Quickly, I've dressings to change." },
-        { id = "h_again2", text = "Ask, but keep washing while you do." },
+        { id = "h_again2", text = "Keep washing while you talk." },
       },
       choices = {
         { text = "I'd like to train.", next = "BUSINESS" },
@@ -661,7 +661,7 @@ P:NPC {
     },
     x_healer = {
       lines = {
-        { id = "xh_default", text = "Because your healing is a gift, but you are not endless, and on a bad day you'll run dry before the wounded do. A bandage asks nothing of your spirit, so learn both and use the cheaper one first." },
+        { id = "xh_default", text = "Magic runs dry; linen does not. Your healing is a gift, but you are not endless, and on a bad day you'll empty before the wounded do. Learn both, and use the cheaper one first." },
       },
       choices = {
         { text = "Wise advice, Doctor.", next = "BACK", fx = { affinity = 1 } },

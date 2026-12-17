@@ -159,8 +159,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Darkshore's coast is more dangerous than Teldrassil's and more generous for it, and I'd wager your water spirits agree." },
       },
       again = {
-        { id = "h_again", text = "What else? The fish won't get any fresher while we talk." },
-        { id = "h_again2", text = "Go on, then. Shaussiy won't mind as long as you buy something." },
+        { id = "h_again", text = "The fish won't get any fresher while we talk." },
+        { id = "h_again2", text = "Shaussiy won't mind, as long as you buy something." },
       },
       choices = {
         { text = "Murkdeep won't sink any more of your boats.", next = "dd_murk", when = { questDone = TODO_QUEST("WANTED: Murkdeep!") } },
@@ -191,7 +191,7 @@ P:NPC {
     },
     coast2 = {
       lines = {
-        { id = "co2_default", text = "Because the fish are worth it, and because Auberdine has to eat whether the coast is safe or not. We didn't build a town on this shore to be chased off the beach by murlocs." },
+        { id = "co2_default", text = "Chased off the beach by murlocs? Not us. We didn't build a town on this shore for that, and Auberdine has to eat whether the coast is safe or not. The fish are worth it." },
       },
       choices = {
         { text = "That's the right spirit. Hold your ground.", next = "BACK", reply = "That's the only spirit Auberdine has ever known. My grandfather fished this shore, murlocs and all, and so will I.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -209,7 +209,7 @@ P:NPC {
     },
     inn = {
       lines = {
-        { id = "in_default", text = "Because the travelers coming off the boats come here first, tired and hungry and in no mood to walk the docks. Innkeeper Shaussiy cooks with my fish, and I sell the rest to whoever smells it." },
+        { id = "in_default", text = "Innkeeper Shaussiy cooks with my fish, and I sell the rest to whoever smells it. Travelers off the boats come here first, tired and hungry and in no mood to walk the docks." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -277,7 +277,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Thread, for one, because you'll tear your gear on the brambles before any furbolg touches you, and bags to carry the spoils you take. I can't sell you courage, though, so I'll trust you to bring your own." } },
       choices = {
         { text = "Thread and bags. You're right, I'll stock up.", next = "BACK", reply = "Good, and you'll thank me when the brambles start tearing. I've sold more thread this season than in the last three.", fx = { align = { order = 1 } } },
-        { text = "I travel light. Spoils can stay where they fall.", next = "BACK", reply = "Then you'll leave a lot of good loot lying in the moss, warrior, and the murlocs will thank you.", fx = { align = { order = -1 } } },
+        { text = "I travel light. Spoils can stay where they fall.", next = "BACK", reply = "A lot of good loot left lying in the moss, warrior. The murlocs will thank you.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -316,9 +316,9 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because you spend your supplies on everyone else and forget yourselves, and then you're bleeding on the road with nothing left. I'd feel much better if you bought a few extra, for your own sake." } },
+      lines = { { id = "xapriest_default", text = "Priests! You spend your supplies on everyone else and forget yourselves, and then you're bleeding on the road with nothing left. Buy a few extra, for your own sake; I'd feel much better." } },
       choices = {
-        { text = "I'll carry extra and share it where it's needed.", next = "BACK", reply = "Then you're a kinder priest than most, and wiser too. Take a little extra for yourself as well.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll carry extra and share it where it's needed.", next = "BACK", reply = "Kinder than most priests, and wiser too. Take a little extra for yourself as well.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll keep my supplies for myself this time.", next = "BACK", reply = "That's sensible, and I'll not argue it. You'll be no use to anyone fainting by the roadside.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -356,11 +356,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'd rather you asked now than wished you had later." },
-        { id = "h_again2", text = "Go on. Have you checked your water skin?" },
+        { id = "h_again2", text = "Have you checked your water skin?" },
       },
       choices = {
         { text = "It's wise to be prepared before the road.", next = "BACK", reply = "Yes! Thank you. So few people listen.", fx = { align = { order = 1 } } },
-        { text = "I'll manage with what I have.", next = "BACK", reply = "That's what they all say, and then they come back. Please, go.", fx = { align = { order = -1 } } },
+        { text = "I'll manage with what I have.", next = "BACK", reply = "Everyone says so, and then they come back. Please, go.", fx = { align = { order = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "Travelers must forget all sorts of things.", next = "forget" },
         { text = "Why do you worry so much?", next = "worry" },
@@ -387,7 +387,7 @@ P:NPC {
     },
     worry = {
       lines = {
-        { id = "wo_default", text = "Because I see them leave and I don't always see them come back. There's something wrong in this forest, the furbolgs and the beasts and the cultists in the hills, and I can't fix any of it, but I can make sure no one goes out hungry." },
+        { id = "wo_default", text = "No one goes out hungry from my counter, that much I can promise. I see them leave, and I don't always see them come back. There's something wrong in this forest, the furbolgs and the beasts and the cultists in the hills, and I can't fix any of it, but I can do that." },
       },
       choices = {
         { text = "Worrying won't save anyone. Courage will.", next = "worry2" },
@@ -465,10 +465,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than they'd admit, because a clear head keeps you alive longer than a brave one when the furbolgs come out of the trees. The Sentinels drink my juice before they patrol, and not one of them has complained." } },
+      lines = { { id = "xwarcl_default", text = "Plenty, more than they'd admit, because a clear head keeps you alive longer than a brave one when the furbolgs come out of the trees. The Sentinels drink my juice before they patrol, and not one of them has complained." } },
       choices = {
         { text = "Clear head, steady hand. I'll take a cup.", next = "BACK", reply = "Good. I've watched too many sailors stagger off the Bravery and straight into the sea.", fx = { align = { order = 1 } } },
-        { text = "I'd rather have something stronger.", next = "BACK", reply = "Then you'll need to take the boat to Menethil, I'm afraid. I sell juice and water, mostly.", fx = { align = { order = -1 } } },
+        { text = "I'd rather have something stronger.", next = "BACK", reply = "You'll need to take the boat to Menethil for that, I'm afraid. I sell juice and water, mostly.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -500,7 +500,7 @@ P:NPC {
       },
       choices = {
         { text = "Just asking. Juice is fine.", next = "BACK", reply = "Juice is lovely, and it keeps better on the road than ale ever did. Moonberry, perhaps?", fx = { align = { honor = 1 } } },
-        { text = "I'll find it myself, then.", next = "BACK", reply = "Then you'll find it on the boats, and good luck to you. I'll not point the way.", fx = { align = { honor = -1 } } },
+        { text = "I'll find it myself, then.", next = "BACK", reply = "Suit yourself. You'll find it on the boats, and I'll not point the way.", fx = { align = { honor = -1 } } },
         { text = "Why nothing strong?", next = "strong" },
       },
     },
@@ -547,7 +547,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Sit, have a sip of moonberry juice, and ask." },
-        { id = "h_again2", text = "Go on, I'm listening, as patient as the moon on the water." },
+        { id = "h_again2", text = "I'm listening, as patient as the moon on the water." },
       },
       choices = {
         { text = "The Sentinels are wise to keep the drink mild.", next = "BACK", reply = "They are. A clear head is a safe head on these shores.", fx = { align = { order = 1 } } },
@@ -644,7 +644,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because a bear doesn't need a sword, I suppose, and the Circle teaches that steel should come last. I respect that, though I've seen enough of the Blackwood to keep a blade by my bed all the same." } },
+      lines = { { id = "xdruid_default", text = "The Circle teaches that steel should come last, and I suppose a bear doesn't need a sword. I respect that, though I've seen enough of the Blackwood to keep a blade by my bed all the same." } },
       choices = {
         { text = "The Circle's right. Steel should come after every other way.", next = "BACK", reply = "It should, and I respect the Circle for it. But a bear can't always reach the enemy.", fx = { align = { honor = 1 } } },
         { text = "Whatever wins the fight is the right weapon.", next = "BACK", reply = "That's a smith's answer, and I agree with it. Keep it quiet in Darnassus, though.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -655,7 +655,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That you've been hit and kept fighting, which is all I ask of a customer. Darkshore will add a few more, so carry a blade you trust, because the furbolgs don't give second chances." } },
       choices = {
-        { text = "Each scar was a lesson. I learned from them.", next = "BACK", reply = "Then you're a warrior worth arming. The furbolgs will happily add a few more lessons.", fx = { align = { order = 1 } } },
+        { text = "Each scar was a lesson. I learned from them.", next = "BACK", reply = "A warrior worth arming. The furbolgs will happily add a few more lessons.", fx = { align = { order = 1 } } },
         { text = "Each scar was a fight I walked away from.", next = "BACK", reply = "That's a fine way to look at it, and a lucky one. May you walk away from many more.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -706,8 +706,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Something heavy, for the bears and the furbolgs both, and the strength to swing it twice. Your order fights for others, they say, so you'd best be sure your weapon is worthy of them." } },
       choices = {
-        { text = "My weapon serves those who can't protect themselves.", next = "BACK", reply = "Then you're a paladin worth arming, and I'll find you something heavy. The bears won't like it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "My weapon serves me, and nobody else.", next = "BACK", reply = "Then you're a paladin worth watching, and I'll still sell you something heavy. Use it well.", fx = { align = { honor = -1 } } },
+        { text = "My weapon serves those who can't protect themselves.", next = "BACK", reply = "Good. I'll find you something heavy, paladin, and the bears won't like it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "My weapon serves me, and nobody else.", next = "BACK", reply = "Worth watching, a paladin like that. I'll still sell you something heavy. Use it well.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -735,8 +735,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Show me your hands, for scars tell me more than words, and your spirits may have given you some." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick; the satyrs in the hills don't wait on talk." },
-        { id = "h_again2", text = "Ask, if you've something to ask." },
+        { id = "h_again", text = "Make it quick; the satyrs in the hills don't wait on talk." },
+        { id = "h_again2", text = "If you've something to ask, I'm here." },
       },
       choices = {
         { text = "A good blade must be earned, not just bought.", next = "BACK", reply = "Yes. You understand my people's ways better than most.", fx = { align = { honor = 1 } } },
@@ -858,7 +858,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I miss it every day, but I like being the loudest voice on the docks. Some old-timers at home grumble about dwarves talking to spirits, but yours would fit right in here." } },
       choices = {
         { text = "Good beer and good work go together.", next = "BACK", reply = "Aye, they do! You're a sensible one.", fx = { align = { order = 1 } } },
-        { text = "A smith should work, not drink.", next = "BACK", reply = "Then you've never worked a forge in this drizzle. Pay up.", fx = { align = { order = -1 } } },
+        { text = "A smith should work, not drink.", next = "BACK", reply = "Ye've never worked a forge in this drizzle. Pay up.", fx = { align = { order = -1 } } },
         { text = "We dwarves stick together, Elisa.", next = "BACK", reply = "Aye, we do, and it's good tae hear a proper voice on these docks. Come by any time.", fx = { align = { honor = 1 } } },
         { text = "The old-timers have a point. Spirits aren't dwarvish.", next = "BACK", reply = "They do, and I'll not argue it. But a dwarf's a dwarf, whatever they pray to.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -869,7 +869,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "One or two have had words with me, politely enough, about the smoke and where the fuel comes from. I ship my coal in from Ironforge and don't touch your forests, so I told them to save their worry for the furbolgs." } },
       choices = {
         { text = "Smoke is still smoke. Keep the forges small near the groves.", next = "BACK", reply = "Aye, and I do, mostly. The druids are polite about it, which is somehow worse than shoutin'.", fx = { align = { order = 1 } } },
-        { text = "Your trade is your own business. Burn what you like.", next = "BACK", reply = "That's what I keep tellin' the druids, but they don't listen. Thank ye anyway.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Your trade is your own business. Burn what you like.", next = "BACK", reply = "I keep tellin' the druids so, but they don't listen. Thank ye anyway.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -916,7 +916,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I'd admit at home, because these woods are strange, and the elves pray to their Moon and I pray to the Light and somehow we both get by. You'll find good folk on either side if you look." } },
+      lines = { { id = "xapriest_default", text = "Oh, plenty, more than I'd admit at home, because these woods are strange, and the elves pray to their Moon and I pray to the Light and somehow we both get by. You'll find good folk on either side if you look." } },
       choices = {
         { text = "The Light and Elune can share a shore.", next = "BACK", reply = "Aye, they can, and they do, most days. I pray tae both on a bad night.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll keep to my own faith, thank you.", next = "BACK", reply = "Fair enough, and so will I. But it's nice tae have company.", fx = { align = { light = -1 } } },
@@ -935,8 +935,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the last wee horror I saw set a whole sack o' coal alight back in Ironforge just tae watch it burn, an' I'm no' payin' tae ship more across the sea. Besides, the elves already think my forge is a sin against the trees, so I dinnae need yer friend helpin' them prove it." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the last one I saw set a whole sack o' coal alight back in Ironforge just tae watch it burn, an' yer {pet} is lookin' at my coal pile the same way right now. Walk it back tae the road, because the elves already think my forge is a sin against the trees." },
+        { id = "xlock_default", text = "Ye know what the last wee horror I saw did? Set a whole sack o' coal alight back in Ironforge just tae watch it burn, an' I'm no' payin' tae ship more across the sea. Besides, the elves already think my forge is a sin against the trees, so I dinnae need yer friend helpin' them prove it." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last one I saw set a whole sack o' coal alight back in Ironforge just tae watch it burn, an' yer {pet} is lookin' at my coal pile the same way right now. Walk it back tae the road. The elves already think my forge is a sin against the trees." },
       },
       choices = {
         { text = "Right. It'll stay well back.", next = "BACK", reply = "Good, and my coal thanks ye. Ironforge was bad enough.", fx = { align = { order = 1 } } },
@@ -963,7 +963,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, then? Speak up, {g:lad|lass}, the forge is loud!" },
-        { id = "h_again2", text = "What else? I've time for a chat." },
+        { id = "h_again2", text = "Pull up a stool; I've time for a chat." },
       },
       choices = {
         { text = "What do folk back home make of King Magni?", next = "op_ask" },

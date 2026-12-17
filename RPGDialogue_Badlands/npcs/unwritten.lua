@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "One path, walked to the end, is the only way to master anything.", next = "BACK", reply = "Spoken like a crafter, and a stubborn one. Good. Stubborn hands make good armour.", fx = { align = { order = 1 } } },
-        { text = "I'd rather know a little of everything.", next = "BACK", reply = "Then you will know a little, and wear armour that fits a little. That is your choice, not mine.", fx = { align = { order = -1 } } },
+        { text = "I'd rather know a little of everything.", next = "BACK", reply = "A little of everything, and armour that fits a little. That is your choice, not mine.", fx = { align = { order = -1 } } },
         { text = "I'll think on it while we talk.", next = "BACK" },
       },
     },
@@ -98,8 +98,8 @@ P:NPC {
         { id = "yh_tauren", when = { race = "Tauren" }, text = "A tauren, in dragon country. Your people know hides. Sit, and see what a black whelp's scale does under the knife." },
       },
       again = {
-        { id = "h_again", text = "What else, then? The fire will not wait forever." },
-        { id = "h_again2", text = "Speak, but keep it short; whelp hide stiffens if it sits too long." },
+        { id = "h_again", text = "The fire will not wait forever, so say it." },
+        { id = "h_again2", text = "Keep it short; whelp hide stiffens if it sits too long." },
       },
       choices = {
         { text = "How did you earn the name Dragoneye?", next = "name" },
@@ -252,7 +252,7 @@ P:NPC {
         { id = "yh_orc", when = { race = "Orc" }, text = "I am Nuzrak, executioner of Kargath. An orc, good. You know the weight of blood, then. Speak plainly, {g:brother|sister}, and I will answer the same." },
         { id = "yh_tauren", when = { race = "Tauren" }, text = "I am Nuzrak, executioner of Kargath. A tauren, far from the plains. The Badlands will not be kind to your hooves, but my axe will not trouble you unless you give it cause." },
       },
-      again = { { id = "h_again", text = "What else, {class}? Speak, and choose your words as carefully as I choose my strokes." } },
+      again = { { id = "h_again", text = "Choose your words, {class}, as carefully as I choose my strokes." } },
       choices = {
         { text = "Whom have you executed?", next = "traitors" },
         { text = "What do you know of the Dark Irons below?", next = "darkiron" },
@@ -280,7 +280,7 @@ P:NPC {
     },
 
     w9_names2 = {
-      lines = { { id = "w9_names2_d", text = "Because a traitor is still an orc, and an orc's name should be spoken by someone, even if it is only the one who ended him. When I die, someone else can burn the hafts, and the names will go with the smoke, which is the old way." } },
+      lines = { { id = "w9_names2_d", text = "A traitor is still an orc, and an orc's name should be spoken by someone, even if only by the one who ended him. When I die, another will burn the hafts, and the names will go up with the smoke. That is the old way." } },
       choices = {
         { text = "That is honourable.", next = "BACK", reply = "It is the only honour my work allows. I keep it close." },
         { text = "I have another question for you.", next = "BACK" },

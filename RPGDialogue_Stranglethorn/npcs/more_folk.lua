@@ -94,9 +94,9 @@ P:NPC {
           text = "You are Alliance, in Grom'gol. Speak softly, and do not touch anything in my satchel, because some of it bites." },
       },
       again = {
-        { id = "h_x_again1", text = "What else? The kingsblood will wait a little." },
-        { id = "h_again", text = "What else? The leaves are drying, and I must turn them." },
-        { id = "h_again2", text = "Ask, then. I have patience, if not much time." },
+        { id = "h_x_again1", text = "Kingsblood can wait a little. Speak." },
+        { id = "h_again", text = "The leaves are drying, and I must turn them. Talk while I work." },
+        { id = "h_again2", text = "I have patience, if not much time, so let us use it well." },
       },
       choices = {
         { text = "A healer should be told plainly which herbs can kill.", next = "BACK", reply = "Yes. A herb that heals at one dose kills at three, and a healer who does not know that is a poisoner by accident.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -164,7 +164,7 @@ P:NPC {
     },
     depend = {
       lines = {
-        { id = "depend_1", text = "More than the grunts admit. Far Seer Mok'thardin takes my liferoot for the wounded, and Kin'weelay takes my worst weeds for his own purposes, and Mudduk takes whatever is left for the pot." },
+        { id = "depend_1", text = "Plenty, more than the grunts admit. Far Seer Mok'thardin takes my liferoot for the wounded, and Kin'weelay takes my worst weeds for his own purposes, and Mudduk takes whatever is left for the pot." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -277,9 +277,9 @@ P:NPC {
           text = "You are Alliance. I do not sell to you, and the grunts at the gate let you in by mistake, so be brief." },
       },
       again = {
-        { id = "h_x_again1", text = "What else? I have a rack to turn before the damp sets in." },
-        { id = "h_again", text = "What else? I have mould to scrape." },
-        { id = "h_again2", text = "Speak. My brushes can wait a moment." },
+        { id = "h_x_again1", text = "I have a rack to turn before the damp sets in, so speak quickly." },
+        { id = "h_again", text = "Mould to scrape, always mould. Ask while I scrape it." },
+        { id = "h_again2", text = "My brushes can wait a moment while you talk." },
       },
       choices = {
         { text = "Sell only cloth that's dry; damp goods cheat the buyer.", next = "BACK", reply = "That is my whole trade, keeping it dry. Anything that smells of the river goes in the fire, not on the table.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -309,7 +309,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     plate = {
-      lines = { { id = "pl_default", text = "Because a warrior in plate in this heat cooks like a boar on a spit. The smiths in Orgrimmar sell the heavy stuff to those who insist, and I sell to those who have already tried it once." } },
+      lines = { { id = "pl_default", text = "Have you seen a warrior in plate in this heat? He cooks like a boar on a spit. The smiths in Orgrimmar sell the heavy stuff to those who insist. I sell to those who have already tried it once." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     coward = {
@@ -405,7 +405,7 @@ P:NPC {
       },
     },
     x7_fruit2 = {
-      lines = { { id = "x7_fruit2_l", text = "Because they are young and they think a warning is a challenge. I sell more bread the week after a zeppelin brings new grunts than in any other week, because none of them can keep anything else down." } },
+      lines = { { id = "x7_fruit2_l", text = "Young grunts hear a warning and think it is a challenge. The week after a zeppelin brings new ones, I sell more bread than in any other week. None of them can keep anything else down." } },
       choices = {
         { text = "So the red fruit is good for business.", next = "BACK", reply = "Do not say that near Squibby, or he will start selling them." },
         { text = "Let me take this another way, Nargatt.", next = "BACK" },
@@ -452,9 +452,9 @@ P:NPC {
           text = "Alliance, here? You are brave or lost. I will not sell to you, but I will tell you the river water will make you sick." },
       },
       again = {
-        { id = "h_x_again1", text = "What else? The bread will not stay fresh while we talk." },
-        { id = "h_again", text = "What else? Talk while I count the barrels." },
-        { id = "h_again2", text = "Ask. Food is quick to sell, but talk is free." },
+        { id = "h_x_again1", text = "The bread will not stay fresh while we talk, so be brief." },
+        { id = "h_again", text = "Talk while I count the barrels; I can do both." },
+        { id = "h_again2", text = "Food is quick to sell, but talk is free, so stay and talk." },
       },
       choices = {
         { text = "Clean water should be sold fair; men die without it.", next = "BACK", reply = "Yes, and I boil every jug of it myself. I could charge more, but a dead grunt buys nothing.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -473,7 +473,7 @@ P:NPC {
       },
     },
     water = {
-      lines = { { id = "wa_default", text = "Because I boil it, and the river does not. The river has crocolisks in it, and dead things upstream, and troll filth from the ruins, and a man who drinks it spends the next day in a ditch." } },
+      lines = { { id = "wa_default", text = "Drink from the river and you spend the next day in a ditch. It has crocolisks in it, and dead things upstream, and troll filth from the ruins. I boil mine." } },
       choices = {
         { text = "Where does the clean water come from?", next = "source" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -581,9 +581,9 @@ P:NPC {
           text = "You are no hunter, and you have no beast, so I have nothing to teach you. But you may talk, if you like animals." },
       },
       again = {
-        { id = "h_x_again1", text = "Speak quickly, because your beast is pulling at its lead and wants to be out hunting again." },
-        { id = "h_again", text = "What else? A raptor in the pen is waiting for its lesson." },
-        { id = "h_again2", text = "Speak; the beasts are patient, even if I am not." },
+        { id = "h_x_again1", text = "Be brief, because your beast is pulling at its lead and wants to be out hunting again." },
+        { id = "h_again", text = "A raptor in the pen is waiting for its lesson, so ask quickly." },
+        { id = "h_again2", text = "The beasts are patient, even if I am not, so say your piece." },
       },
       choices = {
         { text = "Train a beast with patience, never with the whip.", next = "BACK", reply = "Good. A whipped beast obeys until the day it bites, and in this jungle that day always comes.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -606,7 +606,7 @@ P:NPC {
         { id = "hp_default", text = "The same as anywhere, but harder, because the jungle makes beasts hungry and nervous. Feed it before every hunt, mend it when it bleeds, and do not let it die if you can help it, because each time it dies it trusts you a little less." },
         { id = "hp_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} is panting, hunter, and the heat here is cruel to any beast that was not born in it. Feed it, give it water, and do not let it die for you if you can help it, because each time it dies it trusts you a little less." },
       },
-      again = { { id = "hp_again", text = "Ask, and I will answer, but look how your companion paces. It wants teaching, not talking." } },
+      again = { { id = "hp_again", text = "Look how your companion paces while we talk. It wants teaching, not talking, but I will answer." } },
       choices = {
         { text = "What should I feed a beast here?", next = "hp_feed" },
         { text = "What happens if my beast leaves me?", next = "hp_leave" },
@@ -655,7 +655,7 @@ P:NPC {
       lines = { { id = "hu_default", text = "Hunger brings it to you, but it does not keep it. I have seen beasts stand over a fallen hunter for a day and a night, with meat in reach, and not eat." } },
       choices = {
         { text = "Then the bond is real. That's worth honouring.", next = "BACK", reply = "It is. Honour it, and your beast will honour you.", fx = { align = { light = 1 } } },
-        { text = "Loyalty is useful. Feelings don't matter.", next = "BACK", reply = "Then you will never understand why your beast does what it does. A pity, but it will still fight for you.", fx = { align = { light = -1 } } },
+        { text = "Loyalty is useful. Feelings don't matter.", next = "BACK", reply = "You will never understand why your beast does what it does. A pity, but it will still fight for you.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -743,9 +743,9 @@ P:NPC {
           text = "You are Alliance, and you are in the wrong camp. Nesingwary's humans are to the north, if you want to hunt with them." },
       },
       again = {
-        { id = "h_x_again1", text = "Ask, hunter, but ask before dusk, because I do my teaching while there is still light to aim by." },
-        { id = "h_again", text = "What else? The jungle is waiting." },
-        { id = "h_again2", text = "Speak, hunter. I have time until dusk." },
+        { id = "h_x_again1", text = "Let us finish before dusk, hunter, because I teach while there is still light to aim by." },
+        { id = "h_again", text = "The jungle is waiting, and it does not wait well. Ask." },
+        { id = "h_again2", text = "There is time until dusk, hunter, and I will spend some of it on you." },
       },
       choices = {
         { text = "Hunt for food and for the fight, never for trophies.", next = "BACK", reply = "Yes! The humans at Nesingwary's camp shoot tigers to hang on their walls, but an orc hunts to eat and to test himself.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -782,7 +782,7 @@ P:NPC {
       lines = { { id = "hpt_default", text = "You let it think it is winning. Lay your trap where it will come, send your beast to meet it, and when it turns on you, drop and lie still until it turns back to your beast. Then you rise and finish it, and you thank its spirit, because it was a better hunter than you for most of the fight." } },
       choices = {
         { text = "I'll honour every beast I kill.", next = "BACK", reply = "Good. That is the difference between us and Nesingwary's men.", fx = { align = { honor = 1 } } },
-        { text = "A dead tiger needs no thanks.", next = "BACK", reply = "Then you will hunt like the humans to the north, and the jungle will notice.", fx = { align = { honor = -1 } } },
+        { text = "A dead tiger needs no thanks.", next = "BACK", reply = "The humans to the north hunt like that, and the jungle will notice.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -823,7 +823,7 @@ P:NPC {
       },
     },
     ground = {
-      lines = { { id = "gr_default", text = "Because everything here hunts, and everything here is hunted. Tigers, raptors, crocolisks, trolls; the jungle makes a hunter sharper than any plain ever could." } },
+      lines = { { id = "gr_default", text = "Tigers, raptors, crocolisks, trolls: everything here hunts, and everything here is hunted. The jungle makes a hunter sharper than any plain ever could." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     nesingwary = {
@@ -977,9 +977,9 @@ P:NPC {
         { id = "hello_2", when = { class = { "MAGE", "PRIEST", "WARLOCK", "ROGUE", "DRUID" } }, text = "I am Krakk, and I sell mail and plate. You could not lift most of what hangs here, and I do not say it to shame you; every clan needs those who strike from behind the shield wall." },
       },
       again = {
-        { id = "hello_again1", text = "What else? I have rust to scour." },
-        { id = "hello_again2", text = "Speak. I can listen and work." },
-        { id = "hello_again3", text = "Ask, then, but stand where I can see your armour while you do." },
+        { id = "hello_again1", text = "I have rust to scour. Talk while I scour it." },
+        { id = "hello_again2", text = "Work and listening go together fine, so talk while I hammer." },
+        { id = "hello_again3", text = "Stand where I can see your armour while you talk, and I'll tell you what's wrong with it." },
       },
       choices = {
         { text = "An armourer should tell a warrior plainly when the plate is weak.", next = "BACK", reply = "I do, with this hammer, and the ring tells the truth even when I do not want to hear it. A warrior should know before the troll does.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1143,7 +1143,7 @@ P:NPC {
       },
     },
     d6_skins2 = {
-      lines = { { id = "d6_skins2_a", text = "Because a trainer who leaves his bench to hunt is not teaching, and the Horde needs leatherworkers more than it needs one more hunter. Kragg's students bring me what they can, and when they bring me too little, I buy from the goblins and say nothing kind about it." } },
+      lines = { { id = "d6_skins2_a", text = "Hunters hunt; trainers teach. The Horde needs leatherworkers more than one more hunter, and a trainer who leaves his bench is not teaching. Kragg's students bring me what they can. When they bring too little, I buy from the goblins and say nothing kind about it." } },
       choices = {
         { text = "Then I'll bring you hides when I'm out there.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1156,13 +1156,13 @@ P:NPC {
         { id = "hello_2", when = { profession = "Leatherworking" }, text = "I am Brawn. You know the trade already, so I will not flatter you; whatever you were taught elsewhere, the jungle will show you what was left out." },
       },
       again = {
-        { id = "hello_again1", text = "What else? The hides are drying." },
-        { id = "hello_again2", text = "Speak. My hands are busy, but my ears are not." },
-        { id = "hello_again3", text = "Ask, and keep your hands off the hides while you do." },
+        { id = "hello_again1", text = "The hides are drying, and I have time while they do." },
+        { id = "hello_again2", text = "These hands are busy, but my ears are not, so carry on." },
+        { id = "hello_again3", text = "Mind the hides while we talk, and I'll answer what I can." },
       },
       choices = {
         { text = "Make every seam well, even on gear for the lowliest grunt.", next = "BACK", reply = "Yes. A grunt's jerkin should be as good as a chieftain's, because the grunt is the one who stands in front.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A rough seam's good enough for gear that gets cut apart anyway.", next = "BACK", reply = "Then you work like a human peasant, and the jerkin will fail you like one. Do it again, properly.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A rough seam's good enough for gear that gets cut apart anyway.", next = "BACK", reply = "A human peasant works that way, and the jerkin will fail you like one. Do it again, properly.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me leatherworking.", next = "BUSINESS" },
         { text = "What hides are worth working here?", next = "hides" },
         { text = "Hragran says you threw a jerkin into the sea.", next = "jerkin" },
@@ -1335,8 +1335,8 @@ P:NPC {
         { id = "hello_2", when = { faction = "Horde" }, text = "Jaxin Chong, alchemy trainer. Horde coin, Alliance coin, it all dissolves the same in aqua regia, pal, so step up and let's see what you already know." },
       },
       again = {
-        { id = "hello_again1", text = "What else, pal? Talk fast, the flask's nearly at temperature." },
-        { id = "hello_again2", text = "Go on, go on, I can stir and listen." },
+        { id = "hello_again1", text = "Talk fast, pal, because the flask's nearly at temperature." },
+        { id = "hello_again2", text = "Keep talking; I can stir and listen at once." },
         { id = "hello_again3", text = "Yeah? Ask, but stand back a step." },
       },
       choices = {
@@ -1472,7 +1472,7 @@ P:NPC {
     },
 
     d6_mith = {
-      lines = { { id = "d6_mith_a", text = "Because it is light enough to fight in and hard enough to trust, and no other metal gives you both. Iron is heavy and honest, and truesilver is beautiful and difficult, but mithril forgives a good smith and punishes a lazy one, which is what an Order wants." } },
+      lines = { { id = "d6_mith_a", text = "It is light enough to fight in and hard enough to trust, and no other metal gives you both. Iron is heavy and honest, truesilver beautiful and difficult. Mithril forgives a good smith and punishes a lazy one, which is exactly what an Order wants." } },
       choices = {
         { text = "I wear plate every day. What makes mithril better?", next = "d6_mith2", when = { class = "WARRIOR" } },
         { text = "Where does Booty Bay get its mithril?", next = "d6_mith2" },
@@ -1513,8 +1513,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "The Order keeps a careful ledger of what is owed it. Is there anything further you wish to ask?" },
-        { id = "hello_again2", text = "Go on. I've time, between ships." },
-        { id = "hello_again3", text = "Ask. Briefly, if it isn't about steel." },
+        { id = "hello_again2", text = "Between ships, I've time enough for you." },
+        { id = "hello_again3", text = "If it's about steel, take all day; if not, keep it brief." },
       },
       choices = {
         { text = "What is the Mithril Order?", next = "order" },
@@ -1585,7 +1585,7 @@ P:NPC {
     },
     port = {
       lines = {
-        { id = "port_1", text = "Because every smith on two continents passes through this port sooner or later, for ore or for passage. The trainers in the great cities know to send their best to me, and the Baron doesn't care who stands on his boardwalk so long as they pay for their supper." },
+        { id = "port_1", text = "Sooner or later, every smith on two continents passes through this port, for ore or for passage. The trainers in the great cities know to send their best to me, and the Baron doesn't care who stands on his boardwalk so long as they pay for their supper." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1688,9 +1688,9 @@ P:NPC {
         { id = "hello_2", when = { profession = "Fishing" }, text = "Riggle Bassbait, Fishmaster, and you fish, so listen close. Sunday afternoon, forty Speckled Tastyfish, first one back to this dock wins, and there's rare fish out there worth a prize of their own if your line finds 'em." },
       },
       again = {
-        { id = "hello_again1", text = "What else, champ? I've got a crowd to imagine." },
-        { id = "hello_again2", text = "Go on, go on, the fish aren't goin' anywhere till Sunday." },
-        { id = "hello_again3", text = "Ask away, pal, but if it ain't about fish I might have to make somethin' up!" },
+        { id = "hello_again1", text = "Make it snappy, champ, I've got a crowd to imagine." },
+        { id = "hello_again2", text = "Take your time; the fish aren't goin' anywhere till Sunday." },
+        { id = "hello_again3", text = "Fire away, pal, but if it ain't about fish I might have to make somethin' up!" },
       },
       choices = {
         { text = "How does the tournament work?", next = "works" },
@@ -1760,7 +1760,7 @@ P:NPC {
     },
     baron = {
       lines = {
-        { id = "baron_1", text = "Because every angler who comes for the contest eats in his taverns, sleeps in his inn and repairs their boots at his smith. The prizes cost a little and the port takes in a lot, and the Baron likes any sum that comes out that way round." },
+        { id = "baron_1", text = "Every angler who comes for the contest eats in his taverns, sleeps in his inn and gets their boots fixed at his smith. The prizes cost a little, the port takes in a lot, and the Baron likes any sum that comes out that way round." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1860,7 +1860,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Was there something else? Quietly, if you would." },
-        { id = "hello_again2", text = "Go on, but keep an eye over my shoulder for me." },
+        { id = "hello_again2", text = "Would you keep an eye over my shoulder for me while we talk?" },
         { id = "hello_again3", text = "Yes? Yes, what is it?" },
       },
       choices = {
@@ -2039,7 +2039,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Anything else? I've a fuse running, but it's a long one." },
-        { id = "hello_again2", text = "Go on, I'm listening with at least sixty percent of my attention!" },
+        { id = "hello_again2", text = "Proceed! I'm listening with at least sixty percent of my attention!" },
         { id = "hello_again3", text = "Yes? Ask, ask, I don't mind." },
       },
       choices = {
@@ -2220,7 +2220,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else? The kettle wants watching." },
-        { id = "hello_again2", text = "Ask away, friend. The pot wants stirring by hand now that Krazek's contraption has given up, so I've nothing but time." },
+        { id = "hello_again2", text = "Pull up a log, friend. The pot wants stirring by hand now that Krazek's contraption has given up, so I've nothing but time." },
         { id = "hello_again3", text = "Aye, what is it?" },
       },
       choices = {
@@ -2276,7 +2276,7 @@ P:NPC {
         { id = "wasted_1", text = "That's kind, I suppose, but look at it from the fire. A man who's fought his old friends all day and comes back to a hot bowl has one thing in the world that's gone right. I'd not trade that post for a kitchen in Stormwind." },
       },
       choices = {
-        { text = "You're doing as much for this camp as any sword.", next = "BACK", reply = "That's what the Lieutenant says, when the stew's good. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "You're doing as much for this camp as any sword.", next = "BACK", reply = "The Lieutenant says so, when the stew's good. Thank you.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "They need another fighter more than they need a cook.", next = "BACK", reply = "I take my turn on the wall, friend. Then I come back and they still want feeding.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

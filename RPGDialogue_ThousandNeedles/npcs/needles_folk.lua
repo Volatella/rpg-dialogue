@@ -34,7 +34,7 @@ P:NPC {
         { id = "dd_fa_default", text = "They are, and the wind makes them worse, pushing at your back when you least expect it. Our people have lived on these heights for a long time, and even we lose someone to the canyon every few seasons. Were you trying to take a shortcut, or did the wind take you?" },
       },
       choices = {
-        { text = "A shortcut. The lifts are too slow.", next = "BACK", reply = "Then you're like every young brave who thinks the canyon is a friend. It isn't, so next time, take the lift, or take a wind rider.", fx = { align = { order = -1 } } },
+        { text = "A shortcut. The lifts are too slow.", next = "BACK", reply = "Every young brave thinks the canyon is a friend. It isn't, so next time, take the lift, or take a wind rider.", fx = { align = { order = -1 } } },
         { text = "The wind. I'll respect it more now.", next = "BACK", reply = "Good, because the wind deserves respect, and it rewards those who give it. May the Earth Mother catch you next time, if you fall again.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Nyse.", next = "BACK" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not at all, because teleporting is a fine trick, but you miss the view. Flying over the Needles at sunset is something no spell can give you, and I'd say that's worth the fare by itself." } },
       choices = {
-        { text = "The journey matters as much as arriving.", next = "BACK", reply = "Then you will love flying, and I will see you in the saddle at sunset, when the mesas turn red.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The journey matters as much as arriving.", next = "BACK", reply = "You will love flying, and I will see you in the saddle at sunset, when the mesas turn red.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I just need to get there fast.", next = "BACK", reply = "Then my riders will get you there fast, but I hope you will look down once, because the Needles are worth seeing.", fx = { align = { order = 1 } } },
         { text = "Let me ask something else.", next = "BACK" },
       },
@@ -117,8 +117,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin at the top of my mesa. The riders don't know what to make of you, so stand still and let them look." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The wind is changing, and the riders feel it in their wings before I do." },
-        { id = "h_again2", text = "Speak, friend. The riders can wait a little longer; they're sunning themselves anyway." },
+        { id = "h_again", text = "Is there more you'd ask? The wind is changing, and the riders feel it in their wings before I do." },
+        { id = "h_again2", text = "The riders can wait a little longer, friend; they're sunning themselves anyway." },
       },
       choices = {
         { text = "I fell off a mesa, Nyse. The edges are treacherous.", next = "dd_falling", when = { deathCause = "falling" } },
@@ -137,7 +137,7 @@ P:NPC {
       },
     },
     mesa = {
-      lines = { { id = "m_default", text = "Because the centaur can't climb it, and the Galak have hated our people for as long as anyone remembers. Up here, with the lifts drawn and the bridges watched, we can sleep at night." } },
+      lines = { { id = "m_default", text = "Up here, with the lifts drawn and the bridges watched, we can sleep at night. The centaur can't climb it, and the Galak have hated our people for as long as anyone remembers." } },
       choices = {
         { text = "Can there ever be peace with the centaur?", next = "mesa_centaur" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -249,13 +249,13 @@ P:NPC {
       lines = { { id = "xlock_default", text = "That's a mercy for both of us, I think. The animals here are gentle, and they've done nothing to deserve the fear your servants bring, so keep them on your side of the mesa and we'll stay friends." }, { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's a mercy for both of us, I think, though look, the mesa's gone quiet since your servant came up the path. The animals here are gentle and have done nothing to deserve that fear, so keep it on your side of the mesa and we'll stay friends." } },
       choices = {
         { text = "Your beasts are safe. I'll keep my distance.", next = "BACK", reply = "Then we are friends, and I will keep a pail of water for you whenever you come up the lift.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "What serves me goes where I go. That's final.", next = "BACK", reply = "Then you will have to wait at the edge of the mesa, because my beasts were here first and they have done no wrong.", fx = { align = { light = -1 } } },
+        { text = "What serves me goes where I go. That's final.", next = "BACK", reply = "Wait at the edge of the mesa, then, because my beasts were here first and they have done no wrong.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Then you'll know they can smell a lie as well as I can hear one. Come and scratch the kodo's ears if you like, and I'll think better of rogues for it." } },
+      lines = { { id = "xrogue_default", text = "They can smell a lie as well as I can hear one. Come and scratch the kodo's ears if you like, and I'll think better of rogues for it." } },
       choices = {
         { text = "Animals are better company than most people.", next = "BACK", reply = "You are right, I think, and the kodo would agree, so come and scratch his ears, and we will both be in good company.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't have time for beasts.", next = "BACK", reply = "Then the beasts will not have time for you either, and that is a lonely way to walk the plains.", fx = { align = { light = -1 } } },
@@ -417,7 +417,7 @@ P:NPC {
       },
       choices = {
         { text = "The flats were here first. The racers should mind the beasts.", next = "BACK", reply = "Oh, I agree, I really do, and I've put up three signs about the tortoises, though the goblins used two for kindling.", fx = { align = { honor = 1 } } },
-        { text = "If a beast can't dodge a car, that's its lookout.", next = "BACK", reply = "That's what the goblins say, but the vultures don't seem to mind either way, which is the creepy part.", fx = { align = { honor = -1 } } },
+        { text = "If a beast can't dodge a car, that's its lookout.", next = "BACK", reply = "The goblins say so, but the vultures don't seem to mind either way, which is the creepy part.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -432,7 +432,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Then you're the first rogue this month who isn't! Both crews pay well for a little sabotage, and I keep my best bolts locked up, so even if you were, you'd find slim pickings." } },
+      lines = { { id = "xrogue_default", text = "Not a saboteur? The first rogue this month who isn't! Both crews pay well for a little sabotage, and I keep my best bolts locked up, so even if you were, you'd find slim pickings." } },
       choices = {
         { text = "Sabotage is cheating. I won't touch it.", next = "BACK", reply = "Oh, good, that's a relief, because I'd hate to lock up the bolts again, it takes me twenty minutes every night.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sabotage is just another way to race.", next = "BACK", reply = "Well, it's certainly popular, and I'll admit the sabotaged cars make for better parts sales, but please, not on my stock.", fx = { align = { honor = -1 } } },
@@ -468,7 +468,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "More than the drivers, sometimes. The salt flats bake by noon, and the heat warps the axles, and when a storm comes in from the Needles it's like driving on glass. I sell more parts after a bad weather day than a whole month of clean racing." } },
+      lines = { { id = "xhsham_default", text = "Worse than the drivers, sometimes. The salt flats bake by noon, and the heat warps the axles, and when a storm comes in from the Needles it's like driving on glass. I sell more parts after a bad weather day than a whole month of clean racing." } },
       choices = {
         { text = "I'll leave the winds be. The racers deserve a fair track.", next = "BACK", reply = "That's very sporting of you, and I'll tell the crews, though they'll probably blame the weather anyway.", fx = { align = { order = 1 } } },
         { text = "A little weather makes the races interesting.", next = "BACK", reply = "Interesting for the crowd, maybe, but very expensive for me, and very confusing for my inventory.", fx = { align = { order = -1 } } },
@@ -515,7 +515,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The next race starts in roughly eleven minutes, give or take a flaming wheel!" },
-        { id = "h_again2", text = "Ask away! I can talk and count gears at the same time." },
+        { id = "h_again2", text = "I can talk and count gears at the same time!" },
       },
       choices = {
         { text = "Do the races harm the salt flats?", next = "xdruid", when = { class = "DRUID" } },

@@ -116,8 +116,8 @@ P:NPC {
           text = "You walk very quietly for someone in a city full of wards. Each of them noticed you, {class}, even if I almost didn't." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I'll answer what I'm permitted to, and perhaps a little more." },
-        { id = "h_again2", text = "Go on. The wards can spare me a few minutes more." },
+        { id = "h_again", text = "I'll answer what I'm permitted to, and perhaps a little more." },
+        { id = "h_again2", text = "The wards can spare me a few minutes more." },
       },
       choices = {
         { text = "What happened at the top of the Citadel?", next = "crash" },
@@ -141,7 +141,7 @@ P:NPC {
     },
     m_forsaken = {
       big = true,
-      lines = { { id = "mf_default", text = "Then you know these halls better than half my apprentices, and you'll know which of them weren't rebuilt. I won't apologize for the gates, but I've walked past your old desk, or one very like it, every day since, and thought of whoever sat there." } },
+      lines = { { id = "mf_default", text = "You know these halls better than half my apprentices, and you'll know which of them weren't rebuilt. I won't apologize for the gates, but I've walked past your old desk, or one very like it, every day since, and thought of whoever sat there." } },
       choices = {
         { text = "Then remember us. That's all I'd ask.", next = "BACK", reply = "I do, and I will. The council would rather I didn't say so aloud, so I'm saying it to you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your remembering is worth nothing to the dead.", next = "BACK", reply = "Perhaps not. It's all I have to give, and I'll go on giving it whether you take it or not.", fx = { align = { light = -1 } } },
@@ -243,7 +243,7 @@ P:NPC {
 
     dome = {
       lines = {
-        { id = "do_default", text = "Because a city behind a wall forgets what it's for. Lordaeron is gone and the Alliance is spread thin, and Dalaran can't rebuild its towers and its friendships both in the dark." },
+        { id = "do_default", text = "Lordaeron is gone and the Alliance is spread thin, and Dalaran can't rebuild its towers and its friendships both in the dark. A city behind a wall forgets what it's for." },
       },
       choices = {
         { text = "Wasn't the dome there to protect you?", next = "dome_why" },
@@ -342,7 +342,7 @@ P:NPC {
         { id = "xm2_default", text = "Then here is your first lesson, and it's free: never trust a ward you didn't check yourself. We trusted ours, and you've seen what that cost us." },
       },
       choices = {
-        { text = "I'll earn my place the proper way, through study.", next = "BACK", reply = "Then you're already wiser than half the apprentices who come through these doors. I'll make sure the right tutors hear your name.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll earn my place the proper way, through study.", next = "BACK", reply = "Already wiser than half the apprentices who come through these doors. I'll make sure the right tutors hear your name.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rules are for quiet times. Put me to work now.", next = "BACK", reply = "Spoken like someone who's never had to clean up after an eager apprentice, but very well, I'll find you work, and you'll find out how quiet times are earned.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -372,7 +372,7 @@ P:NPC {
     xhorde = {
       big = true,
       lines = {
-        { id = "xh_default", text = "Because if Dalaran falls, it takes everything with it, your Orgrimmar included, and your Warchief knows that as well as I do. I'd rather have you in my sewers under my eye than outside my walls guessing." },
+        { id = "xh_default", text = "I'd rather have you in my sewers under my eye than outside my walls guessing. Your Warchief knows as well as I do that Dalaran falling would take everything with it, your Orgrimmar included." },
       },
       choices = {
         { text = "Then we're allies, for now. I'll keep faith.", next = "BACK", reply = "Then we understand each other, and that's more than I expected from the Horde, so keep to it and you'll find me fair.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -641,7 +641,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Quickly, please; the wards in the north stair do not recast themselves." },
-        { id = "h_again2", text = "Go on, then. The ward will hold another minute." },
+        { id = "h_again2", text = "The ward will hold another minute. Quickly." },
       },
       choices = {
         { text = "You'd rather my kind weren't here, Archmage.", next = "prej", when = { prejudiced = true } },
@@ -666,7 +666,7 @@ P:NPC {
     },
     m_forsaken = {
       big = true,
-      lines = { { id = "mf_default", text = "Then you'll know we draw them clockwise, and you'll know why. I'm sorry, if that's worth anything from someone who never left; I was inside these walls when the gates shut, and I've never had to learn what it was like on the other side." } },
+      lines = { { id = "mf_default", text = "You'll know we draw them clockwise, then, and you'll know why. I'm sorry, if that's worth anything from someone who never left; I was inside these walls when the gates shut, and I've never had to learn what it was like on the other side." } },
       choices = {
         { text = "You couldn't have known. I don't blame you.", next = "BACK", reply = "That's more generous than I'd manage. Thank you, and mind the eastern rune.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "You never asked. That's the crime.", next = "BACK", reply = "No, we didn't. I'll carry that, and keep drawing my circles.", fx = { align = { light = -1 } } },
@@ -1031,7 +1031,7 @@ P:NPC {
       choices = { { text = "I'll take the apology for now.", next = "BACK", fx = { affinity = 1 } } },
     },
     xhorde = {
-      lines = { { id = "xh_default", text = "Archmage Modera let you in, and a quartermaster doesn't argue with an archmage, at least not in writing. Your coin balances my ledger the same as anyone's, and frankly my ledger isn't fussy." } },
+      lines = { { id = "xh_default", text = "Frankly, my ledger isn't fussy, and your coin balances it the same as anyone's. Archmage Modera let you in, and a quartermaster doesn't argue with an archmage, at least not in writing." } },
       choices = {
         { text = "Good to know, Archmage.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },

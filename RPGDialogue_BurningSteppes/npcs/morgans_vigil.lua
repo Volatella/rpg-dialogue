@@ -79,16 +79,16 @@ P:NPC {
     },
     xpt_company = {
       big = true,
-      lines = { { id = "xpt_company_default", text = "Then you'll fight them on their ground, which is ash and fire and slopes that favour whoever stands highest, and they always stand highest. I'd ask you to hold the road to Redridge before you go hunting glory at the Spire, because if the Vigil falls, Lakeshire is next." } },
+      lines = { { id = "xpt_company_default", text = "You'll fight them on their ground, which is ash and fire and slopes that favour whoever stands highest, and they always stand highest. I'd ask you to hold the road to Redridge before you go hunting glory at the Spire, because if the Vigil falls, Lakeshire is next." } },
       choices = {
-        { text = "We hold the road. Lakeshire's people come first.", next = "BACK", reply = "Then you've more sense than half the officers I trained with. Hold the road, and Lakeshire will never know how close it came.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "We hold the road. Lakeshire's people come first.", next = "BACK", reply = "More sense than half the officers I trained with. Hold the road, and Lakeshire will never know how close it came.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We take the fight to the Spire. Waiting never won a war.", next = "BACK", reply = "Waiting's kept this camp alive, deputy, but I'll not stop you. Bring back something I can put in a report, and bring yourselves back too.", fx = { align = { order = -1 } } },
         { text = "Why does the Vigil hold so few soldiers?", next = "xpt_company2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xpt_company2 = {
-      lines = { { id = "xpt_company2_default", text = "Because Stormwind's soldiers are spread from Westfall to Duskwood, the King's been gone a long while, and nobody in the city likes signing for men they'll never see. We hold with what we have, which is mostly stubbornness and a very good gryphon master." } },
+      lines = { { id = "xpt_company2_default", text = "Stubbornness, mostly, and a very good gryphon master; that's what holds the Vigil. Stormwind's soldiers are spread from Westfall to Duskwood, the King's been gone a long while, and nobody in the city likes signing for men they'll never see." } },
       choices = {
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -119,7 +119,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Stormwind barely sends us bread, so I've no hope at all for this land, though a druid once told me the ash makes the best soil in the world given a hundred years. I'll not be here to see it, but I'd like to think somebody will be." } },
       choices = {
         { text = "Then the Vigil should hold this ridge until the land comes back.", next = "BACK", reply = "Somebody ought to, and it seems it's us for now. I'll write that in the next report, and nobody will read it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "This ground isn't worth a soldier's life. Stormwind's right to ignore it.", next = "BACK", reply = "Then you'd hand the Blackrock a road straight to Redridge. I'll hold this ridge, worth it or not.", fx = { align = { order = -1 } } },
+        { text = "This ground isn't worth a soldier's life. Stormwind's right to ignore it.", next = "BACK", reply = "And hand the Blackrock a road straight to Redridge? I'll hold this ridge, worth it or not.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde is the greater threat. Stormwind is right.", next = "BACK", reply = "Perhaps. I'll keep writing my reports either way, and someone may read one.", fx = { align = { honor = -1 } } },
-        { text = "You're right. This mountain is the real danger.", next = "BACK", reply = "Then you're welcome at the Vigil any time, Knight, and I mean that.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "You're right. This mountain is the real danger.", next = "BACK", reply = "You're welcome at the Vigil any time, Knight, and I mean that.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let's speak of something else, Marshal.", next = "BACK" },
       },
     },
@@ -182,8 +182,8 @@ P:NPC {
           text = "A Knight's rank, I see. Stormwind's been handing those out to the ones who hold the line in the valleys, and I'd sooner have a few of them up here than all the paperwork the capital sends." },
       },
       again = {
-        { id = "h_again", text = "What else, deputy? I've got a report to write, but it'll keep; they always do." },
-        { id = "h_again2", text = "Go on. Out here a conversation is the only luxury we've got left." },
+        { id = "h_again", text = "I've got a report to write, deputy, but it'll keep; they always do." },
+        { id = "h_again2", text = "Out here a conversation is the only luxury we've got left." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away. The orcs won't move before dawn, and neither will I." },
       },
       choices = {
@@ -286,7 +286,7 @@ P:NPC {
     stormwind = {
       big = true,
       lines = {
-        { id = "s_default", text = "Because the Highlord wants proof, and proof is exactly what Windsor took into the mountain with him. Until someone carries it back, the court will go on telling itself that a few orcs in the hills are Lakeshire's problem." },
+        { id = "s_default", text = "Windsor took the proof into the mountain with him, and proof is exactly what the Highlord wants. Until someone carries it back, the court will go on telling itself that a few orcs in the hills are Lakeshire's problem." },
         { id = "s_noble", when = { origin = "human_minor_noble" },
           text = "You'd know better than I would how the House of Nobles talks about the Steppes, if it talks about them at all. Out here we've stopped waiting for the post." },
       },
@@ -417,7 +417,7 @@ P:NPC {
           text = "A dwarf with an axe, and I'll thank Ironforge for you in my next report, which they'll also not read. Take the north wall at dusk, for the worg riders test it then, and your folk never seem to tire." },
       },
       choices = {
-        { text = "I'll hold the wall, Marshal.", next = "BACK", reply = "Then you'll be the one who means it, and that counts for a great deal. North wall at dusk.", fx = { align = { order = 1 }, affinity = 2, standing = { morgans_vigil = 1 } } },
+        { text = "I'll hold the wall, Marshal.", next = "BACK", reply = "Good. Some say it and some mean it, and the ones who mean it count for a great deal. North wall at dusk.", fx = { align = { order = 1 }, affinity = 2, standing = { morgans_vigil = 1 } } },
         { text = "Walls don't win wars. Let me hit them first.", next = "BACK", reply = "Maybe not, but they keep soldiers alive long enough to win one. Hit them first if you must, and then come back behind the wall where I can see you.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Who commands the riders?", next = "enemy_spire" },
       },
@@ -440,7 +440,7 @@ P:NPC {
       },
       choices = {
         { text = "Orders or not, I'm going.", next = "BACK", reply = "I thought you'd say that, and I'll not stop you. Come back with something I can write down.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Then I'll wait for your order, Marshal.", next = "BACK", reply = "Then you'll have it when I can give it, and I hope that's soon. Thank you, deputy.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Then I'll wait for your order, Marshal.", next = "BACK", reply = "When I can give it, you'll have it, and I hope that's soon. Thank you, deputy.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "What happened to Windsor?", next = "windsor" },
       },
     },
@@ -716,7 +716,7 @@ P:NPC {
     },
     xpt_kaldorei = {
       big = true,
-      lines = { { id = "xpt_kaldorei_default", text = "Because the black dragonflight is old, older than the humans can easily imagine, and my people remember what its master did in the War of the Ancients. Someone who remembers ought to be watching from this ridge." } },
+      lines = { { id = "xpt_kaldorei_default", text = "The black dragonflight is old, older than the humans can easily imagine. My people remember what its master did in the War of the Ancients, and someone who remembers ought to be watching from this ridge." } },
       choices = {
         { text = "Old wars are best watched by those who remember them. Stay.", next = "BACK", reply = "That is my thought as well, and I am glad you share it. I will stay as long as I am needed.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The past is past. Your people should tend their own forests.", next = "BACK", reply = "The past is never past for my people, and the dragons are old enough to prove it. I will tend this forest of ash a while longer.", fx = { align = { order = -1 } } },
@@ -758,7 +758,7 @@ P:NPC {
       },
       choices = {
         { text = "I hold the leash, Helendis. I'll prove it.", next = "BACK", reply = "Then I will watch, and hope, and be glad if you do. Prove it slowly; I have time.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leashes are for the timid. I'll do as I please.", next = "BACK", reply = "Then you are the same as all the others, and I will grieve for you when it turns on you. I have done it before, more often than I would like.", fx = { align = { order = -1 } } },
+        { text = "Leashes are for the timid. I'll do as I please.", next = "BACK", reply = "The same as all the others, and I will grieve for you when it turns on you. I have done it before, more often than I would like.", fx = { align = { order = -1 } } },
         { text = "Let's speak of other things.", next = "BACK" },
       },
     },
@@ -812,8 +812,8 @@ P:NPC {
           text = "You have killed many of the black dragonkin in these hills. They are not wild beasts, whatever the soldiers think; someone feeds them and sends them out, and every one you slay is a message that someone will read." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have time, and the mountain isn't going anywhere." },
-        { id = "h_again2", text = "Ask, then. Questions are how I found everything I know here." },
+        { id = "h_again", text = "I have time, and the mountain isn't going anywhere." },
+        { id = "h_again2", text = "Questions are how I found everything I know here." },
       },
       choices = {
         { text = "Who sends the dragonkin out, Helendis?", next = "dd_hd_dk", when = { killed = { name = { "Black Dragonspawn", "Black Wyrmkin", "Black Broodling", "Black Drake" }, min = 30 } } },
@@ -930,12 +930,12 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember that, Helendis.", next = "BACK", reply = "I am glad of it, for it is a lesson most learn too late, if they learn it at all.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "A beast is a beast, and I won't waste pity on it.", next = "BACK", reply = "Then you will sleep better than I do, and perhaps that is no bad thing. Kill it cleanly, all the same.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
+        { text = "A beast is a beast, and I won't waste pity on it.", next = "BACK", reply = "You will sleep better than I do, and perhaps that is no bad thing. Kill it cleanly, all the same.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
       },
     },
 
     why = {
-      lines = { { id = "y_default", text = "Because what the black dragonflight learns here, it will try elsewhere, and on other peoples. Darnassus has long memories, and we remember what dragons did to the world once already." } },
+      lines = { { id = "y_default", text = "Darnassus has a long memory, and we remember what dragons did to the world once already. They do not keep their lessons to one mountain; what the black flight learns here, it will try elsewhere, on other peoples." } },
       choices = {
         { text = "What did they do?", next = "why_old" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -957,7 +957,7 @@ P:NPC {
       },
     },
     druid = {
-      lines = { { id = "dr_default", text = "Then you understand why I can't sleep here. Do what you can for it, druid, even if it's only to walk lightly, because no one else will." } },
+      lines = { { id = "dr_default", text = "So you understand why I can't sleep here. Do what you can for it, druid, even if it's only to walk lightly, because no one else will." } },
       choices = {
         { text = "I'll walk lightly here, Helendis.", next = "BACK", reply = "That is all I ask, druid, and more than most will give. Elune keep you.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "Let the Steppes burn. The people at the Vigil matter more to me.", next = "BACK", reply = "They matter more to me as well, but the land is what they stand on. Remember that.", fx = { align = { order = 1 } } },
@@ -1002,13 +1002,13 @@ P:NPC {
       },
       choices = {
         { text = "The side that rebelled against the prince.", next = "k_sky_shal" },
-        { text = "We kept our magic. We won't apologise for it.", next = "BACK", reply = "Then you are honest, at least, and I will not ask you to apologize. But I will remember it.", fx = { align = { order = -1 }, affinity = -2 } },
+        { text = "We kept our magic. We won't apologise for it.", next = "BACK", reply = "Honest, at least, and I will not ask you to apologize. But I will remember it.", fx = { align = { order = -1 }, affinity = -2 } },
         { text = "That quarrel is ten thousand years old. Let it rest.", next = "BACK", reply = "It is, and perhaps you are right to let it rest. I will try, though my memory is long.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
     k_sky_shal = {
       lines = {
-        { id = "xss_default", text = "Then your people paid for their courage with exile, and mine stayed and paid in other coin. Perhaps we are not so far apart, though I would still like to know why the winds took you in and not us." },
+        { id = "xss_default", text = "Your people paid for their courage with exile, and mine stayed and paid in other coin. Perhaps we are not so far apart, though I would still like to know why the winds took you in and not us." },
       },
       choices = { { text = "I'd like to talk about something else, Helendis.", next = "BACK", fx = { affinity = 2 } } },
     },
@@ -1223,7 +1223,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "My second in command, soldier, and a fine tactician when he isn't sulking, though some of the men claim they've never seen him. Now, a druid who can turn into a bear and charge a Blackrock line is exactly what this campaign needs, and I'll hear no argument about it." } },
       choices = {
         { text = "I'll fight beside you, Oralius, but on my own terms.", next = "BACK", reply = "Your own terms, soldier? I'll write them down and ignore them, as is traditional.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Give me my orders, and I'll charge where I'm told.", next = "BACK", reply = "That's what I like to hear! Charge the north slope at dawn, and I'll tell Winky.", fx = { align = { order = 1 } } },
+        { text = "Give me my orders, and I'll charge where I'm told.", next = "BACK", reply = "Splendid! Charge the north slope at dawn, and I'll tell Winky.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1325,7 +1325,7 @@ P:NPC {
       },
     },
     orders_why = {
-      lines = { { id = "ow_default", text = "Because the ogres guard the Rock, soldier, and the Rock's full of ore, and the ore feeds the Blackrock's forges. Starve the forges and the orcs fight with sticks; that's basic logistics." } },
+      lines = { { id = "ow_default", text = "Basic logistics, soldier. The ogres guard the Rock, the Rock's full of ore, and the ore feeds the Blackrock's forges. Starve the forges and the orcs fight with sticks." } },
       choices = { { text = "That's clever, sir.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } } },
     },
     orders_terror = {
@@ -1347,7 +1347,7 @@ P:NPC {
       lines = { { id = "ec_default", text = "Somebody's got to be in charge of all this, soldier, and it isn't the Marshal, bless him. Until Control answers, I give the orders, and you follow them." } },
       choices = {
         { text = "Yes, sir.", next = "BACK", reply = "Good soldier! At last, someone who understands the chain of command.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I don't take orders from you, friend.", next = "BACK", reply = "Then you'll be reported, soldier, to Control, when Control answers. Winky's taking notes.", fx = { align = { order = -1 } } },
+        { text = "I don't take orders from you, friend.", next = "BACK", reply = "You'll be reported, soldier, to Control, when Control answers. Winky's taking notes.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -1498,13 +1498,13 @@ P:NPC {
           text = "Oralius tells everyone that you killed Gor'tesh, and then he tells them again, louder. I'm glad the ogres are leaderless, but I'd be gladder if he let me work in peace." },
       },
       again = {
-        { id = "h_again", text = "What else? Sorry, I'm a little scattered today; something exploded earlier, and it wasn't even ours." },
-        { id = "h_again2", text = "Go on, I'm listening, I promise. I'm only looking at the mountain because it keeps looking at me." },
+        { id = "h_again", text = "Sorry, I'm a little scattered today; something exploded earlier, and it wasn't even ours." },
+        { id = "h_again2", text = "I'm listening, I promise. I'm only looking at the mountain because it keeps looking at me." },
       },
       choices = {
         { text = "Has anyone tried to get into the mountain yet?", next = "mages" },
         { text = "What's inside the mountain?", next = "mountain" },
-        { text = "Why would a gnome come up here?", next = "why" },
+        { text = "What brings a gnome all the way up here?", next = "why" },
         { text = "A mage needs to be careful near that much fire.", next = "mage", when = { class = "MAGE" } },
         { text = "You must think of Gnomeregan often.", next = "gnome", when = { race = "Gnome" } },
         { text = "Let me look at your mages' burns.", next = "priest", when = { class = { "PRIEST", "PALADIN", "DRUID", "SHAMAN" } } },
@@ -1557,12 +1557,12 @@ P:NPC {
       choices = { { text = "I'll be careful with the name.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     mountain_why = {
-      lines = { { id = "mw_default", text = "Because the Dark Irons are coming out of it more and more, into the Badlands and Searing Gorge and even Loch Modan, and somebody has to learn why before they arrive somewhere that matters. That somebody is apparently me." } },
+      lines = { { id = "mw_default", text = "The Dark Irons are coming out of it more and more, into the Badlands and Searing Gorge and even Loch Modan. Somebody has to learn why before they arrive somewhere that matters, and that somebody is apparently me." } },
       choices = { { text = "Then you're braver than you think.", next = "BACK", fx = { affinity = 2 } } },
     },
 
     why = {
-      lines = { { id = "y_default", text = "Because gnomes are curious, and curiosity is a terrible habit, and the expedition needed someone who knew a little about fire and a lot about measuring things. I was the only one who put up a hand, and I think I was stretching." } },
+      lines = { { id = "y_default", text = "Terrible habit, curiosity, and gnomes are riddled with it. The expedition needed someone who knew a little about fire and a lot about measuring things. I was the only one who put up a hand, and I think I was stretching." } },
       choices = {
         { text = "That's how most adventures start.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1703,7 +1703,7 @@ P:NPC {
       },
       choices = {
         { text = "Dark relics should be destroyed, not displayed.", next = "BACK", reply = "Destroyed? Darling, that's a dreadful waste. But I'll pass your opinion on to the vault.", fx = { align = { light = 1 } } },
-        { text = "A whispering chalice? I'd have kept it.", next = "BACK", reply = "Then you'd have had very lonely dinners, darling. The Count learned his lesson.", fx = { align = { light = -1 } } },
+        { text = "A whispering chalice? I'd have kept it.", next = "BACK", reply = "Very lonely dinners you'd have had, darling. The Count learned his lesson.", fx = { align = { light = -1 } } },
         { text = "Another question, then.", next = "BACK" },
       },
     },
@@ -1740,8 +1740,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! The Count would pay a fortune for anything you've carved, I suspect, because nobody in Stormwind has ever seen a Bronzebeard totem." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm cataloguing, but I can talk and count at the same time." },
-        { id = "h_again2", text = "Go on. I've had no one to talk to but Oralius and his pirate for a week." },
+        { id = "h_again", text = "I'm cataloguing, but I can talk and count at the same time." },
+        { id = "h_again2", text = "Nobody's talked to me but Oralius and his pirate for a week." },
       },
       choices = {
         { text = "What brings a Stormwind lady to the Steppes?", next = "errand" },
@@ -1819,7 +1819,7 @@ P:NPC {
       },
     },
     noble = {
-      lines = { { id = "nb_default", text = "Then you've heard the Count tell the story of every piece twice and laugh at his own jokes. Tell him I'm well, if you see him, and that I need a new pair of boots." } },
+      lines = { { id = "nb_default", text = "You've heard the Count tell the story of every piece twice and laugh at his own jokes. Tell him I'm well, if you see him, and that I need a new pair of boots." } },
       choices = { { text = "I'll pass it on.", next = "BACK", fx = { affinity = 2 } } },
     },
     priest = {
@@ -1898,7 +1898,7 @@ P:NPC {
     },
     dw_why = {
       lines = {
-        { id = "dw_why_default", text = "Because Blackrock is the Dark Irons' city and the Horde's old fortress both, and whatever's brewing under it will reach Ironforge sooner or later. Marshal Maxwell holds the Vigil, and Ironforge lends him the birds, and the ale." },
+        { id = "dw_why_default", text = "Blackrock's the Dark Irons' city an' the Horde's old fortress both, lad, an' whatever's brewin' under it will reach Ironforge sooner or later. Marshal Maxwell holds the Vigil, and Ironforge lends him the birds, and the ale." },
       },
       choices = {
         { text = "What's brewing under the mountain?", next = "dw_why2" },
@@ -1955,7 +1955,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I'll count aloud, an' each one had a name an' a temper o' its own. I bury 'em up on the ridge facin' Ironforge, an' I'll tell ye plain that I say a prayer over every one, though I'd thump any soldier who laughed." } },
+      lines = { { id = "xapriest_default", text = "Too many tae count aloud, an' each one had a name an' a temper o' its own. I bury 'em up on the ridge facin' Ironforge, an' I'll tell ye plain that I say a prayer over every one, though I'd thump any soldier who laughed." } },
       choices = {
         { text = "Nobody should laugh. A faithful creature deserves a prayer.", next = "BACK", reply = "Ye're right, an' nobody will while I'm about. Thank ye for sayin' it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It's a war. Mourn later, Borgus, and keep them flying.", next = "BACK", reply = "Aye, it's a war, but they're my birds. I'll mourn when I like, an' they'll keep flyin'.", fx = { align = { light = -1 } } },

@@ -51,7 +51,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "They stood just behind us, and when the line bent they'd step into the gap and pray loud enough to shame us back into place. I don't know what you pray to now, but a voice behind the line still matters, so learn where to stand before you learn what to say." } },
       choices = {
         { text = "I'll stand behind your line and keep it whole.", next = "BACK", reply = "Good. I saw a line hold half a night at Andorhal with one chaplain shouting behind it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll stand where I like. Lines are for soldiers.", next = "BACK", reply = "Then you'll find yourself standing alone when the Scourge comes, and a lone priest is a short fight.", fx = { align = { order = -1 } } },
+        { text = "I'll stand where I like. Lines are for soldiers.", next = "BACK", reply = "You'll find yourself standing alone when the Scourge comes, and a lone priest is a short fight.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -70,12 +70,12 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because your demon will die sooner or later, and you'll be left holding whatever's in your hand. I was a soldier once and saw what happened to the ones who trusted their magic alone, so humour me and hold the blade properly." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because your demon will die sooner or later, however sturdy it looks standing there, and you'll be left holding whatever's in your hand. I was a soldier once and saw what happened to the ones who trusted their magic alone, so send it back a few paces and hold the blade properly." },
+        { id = "xwarlock_default", text = "I was a soldier once, and I watched what happened to the ones who trusted their magic alone. Your demon will die sooner or later and you'll be left holding whatever's in your hand, so humour me and hold the blade properly." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "That demon will die sooner or later, however sturdy it looks standing there, and you'll be left holding whatever's in your hand. I was a soldier once and saw what happened to the ones who trusted their magic alone, so send it back a few paces and hold the blade properly." },
       },
       choices = {
         { text = "I'll learn it properly, Dannal. Every cut.", next = "BACK", reply = "Good. Learn the blade and the shield, and your demon can do the rest.", fx = { align = { order = 1 } } },
-        { text = "My magic is all the blade I need.", next = "BACK", reply = "That's what the last one said, and I put him in the ground myself. Humour me anyway.", fx = { align = { order = -1 } } },
+        { text = "My magic is all the blade I need.", next = "BACK", reply = "The last one said so, and I put him in the ground myself. Humour me anyway.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -111,7 +111,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I have the time; the dead do not need to sleep." },
-        { id = "h_again2", text = "Ask what you like. I have heard every question a fresh corpse can think of." },
+        { id = "h_again2", text = "I have heard every question a fresh corpse can think of." },
       },
     },
     past = {
@@ -128,7 +128,7 @@ P:NPC {
     },
     w_memory = {
       lines = {
-        { id = "wm_default", text = "Then you were a soldier, or a guardsman, or a farmer who drilled with the militia on feast days, because the body keeps what the mind lets go. Don't chase the memory itself; it won't come, and chasing it will only make you slow." },
+        { id = "wm_default", text = "You were a soldier, or a guardsman, or a farmer who drilled with the militia on feast days, because the body keeps what the mind lets go. Don't chase the memory itself; it won't come, and chasing it will only make you slow." },
       },
       choices = {
         { text = "I'd rather know who I was.", next = "w_memory2" },
@@ -196,12 +196,12 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "A weapon wouldn't hurt, since a spell takes a breath to cast and a Scarlet initiate needs only half that to reach you. Keep a staff in your hands and learn to swing it like you mean it, and you'll outlast the mages who don't." },
+        { id = "xmage_default", text = "Ever counted how long a spell takes? A breath, and a Scarlet initiate needs only half that to reach you. Keep a staff in your hands and learn to swing it like you mean it, and you'll outlast the mages who don't." },
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "Half the mages who fell in Lordaeron fell because a ghoul got close while they were still muttering, and I watched it happen more than once. Learn to step back as you cast, and you'll do better than they did." },
       },
       choices = {
         { text = "I'll learn the staff, Stern. You're right.", next = "BACK", reply = "Good. I once saw a mage with no mana left brain a ghoul with his staff, and he walked home.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My spells are protection enough, Stern.", next = "BACK", reply = "That's what the Kirin Tor thought, right up until the Scourge came through the gates. Learn the staff anyway.", fx = { align = { order = -1 } } },
+        { text = "My spells are protection enough, Stern.", next = "BACK", reply = "Dalaran's finest thought so too, right up until the Scourge came through the gates. Learn the staff anyway.", fx = { align = { order = -1 } } },
         { text = "There seem to be enemies on every side here.", next = "enemies" },
       },
     },
@@ -266,7 +266,7 @@ P:NPC {
         { text = "The will is earned by suffering, not by borrowing another's strength.", next = "BACK", reply = "Precisely. The Light offers comfort on loan, and the Shadow asks you to pay for your own. That is the difference.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Take power wherever you find it. The source doesn't matter.", next = "BACK", reply = "It matters a great deal, because borrowed power can be taken back. Ask any priest of the Light how it felt.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I fight for something bigger than myself, Cleric.", next = "BACK", reply = "Something bigger, is it? The Light was bigger too, and see how much good it did us. Keep your eyes open.", fx = { align = { light = 1 } } },
-        { text = "I believe in my own arm, Cleric. It hasn't failed me.", next = "BACK", reply = "Then you already understand the Forgotten Shadow better than most of my novices. Keep trusting it.", fx = { align = { light = -1 } } },
+        { text = "I believe in my own arm, Cleric. It hasn't failed me.", next = "BACK", reply = "Most of my novices take months to say that. Keep trusting it; it has not failed you yet.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
       },
       choices = {
         { text = "The hunt is sacred, Cleric. There's more to it than aim.", next = "BACK", reply = "Perhaps it is, for you, and I'll not tell you otherwise. Only remember that the sky doesn't draw your bow.", fx = { align = { light = 1 } } },
-        { text = "My faith is in my aim, Cleric, and nothing more.", next = "BACK", reply = "Then you've grasped the heart of it already, hunter, and you never had to sit through a sermon.", fx = { align = { light = -1 } } },
+        { text = "My faith is in my aim, Cleric, and nothing more.", next = "BACK", reply = "You've grasped the heart of it already, hunter, and you never had to sit through a sermon.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "I serve the Dark Lady's will, not only my own.", next = "BACK", reply = "The Dark Lady's will and yours walk the same road for now. Make sure you notice if they ever part.", fx = { align = { order = 1 } } },
-        { text = "I serve my own will, and nobody else's.", next = "BACK", reply = "Then you'll never kneel again, and that is all the Forgotten Shadow asks of anyone.", fx = { align = { order = -1 } } },
+        { text = "I serve my own will, and nobody else's.", next = "BACK", reply = "You'll never kneel again, and that is all the Forgotten Shadow asks of anyone.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -328,7 +328,7 @@ P:NPC {
     cult_who = {
       lines = { { id = "cw_default", text = "Its priests gather in the Undercity, and Shadow Priest Sarvis speaks for it here in Deathknell. You will find us wherever the Forsaken need reminding that they owe nothing to the gods who let them rot." } },
       choices = {
-        { text = "A faith in yourself makes sense to me.", next = "BACK", reply = "Then you're halfway home already, and the rest is practice. Come and see Sarvis when you're ready.", fx = { affinity = 2, align = { light = -1 } } },
+        { text = "A faith in yourself makes sense to me.", next = "BACK", reply = "Halfway home already, and the rest is practice. Come and see Sarvis when you're ready.", fx = { affinity = 2, align = { light = -1 } } },
         { text = "I think the Light is still there for us.", next = "BACK", reply = "It burns those of us who touch it, and it let us rot. Believe what you like, but ask yourself why it took so long to answer.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -355,14 +355,14 @@ P:NPC {
       lines = { { id = "dq_default", text = "Anything at all would have been more than the Light managed. I do not blame your goddess for my death, because she was never ours to begin with, but I would be wary of any power that lets so much die and calls it balance." } },
       choices = {
         { text = "Balance isn't cruelty. Death is part of the cycle.", next = "BACK", reply = "A cycle that ate Lordaeron whole, and calls it balance. I'll leave your goddess her cycle and keep my own counsel.", fx = { align = { light = 1 } } },
-        { text = "You're right. Only the will can be trusted.", next = "BACK", reply = "Then you've learned in a day what took me a lifetime and a death. Hold on to it.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "You're right. Only the will can be trusted.", next = "BACK", reply = "In a day you've learned what took me a lifetime and a death. Hold on to it.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Then you already understand half of what I teach, because study is only the will turned toward books. The Kirin Tor kept their secrets behind walls and oaths, and you'll find the Forgotten Shadow keeps fewer, so long as you're willing to stare into the dark long enough." },
+        { id = "xmage_default", text = "You already understand half of what I teach, then, because study is only the will turned toward books. The Kirin Tor kept their secrets behind walls and oaths, and you'll find the Forgotten Shadow keeps fewer, so long as you're willing to stare into the dark long enough." },
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "Dalaran's mages were proud of their minds, and the Scourge took those minds anyway, so I'd not lean on study alone. Whatever drew you out of the Lich King's grip was will, and you'd do well to cultivate it." },
       },
       choices = {
@@ -635,7 +635,7 @@ P:NPC {
     },
 
     contract = {
-      lines = { { id = "ct_default", text = "Because that is what they are, and the demons know it even when the students don't. A shadow bolt is a loan of the Nether's spite, a curse is a lease on a man's suffering, and a summoning is a lease on a servant, and every one of them has terms the other party is reading more carefully than you." } },
+      lines = { { id = "ct_default", text = "Contracts, every one, and the demons know it even when the students don't. A shadow bolt is a loan of the Nether's spite, a curse is a lease on a man's suffering, and a summoning is a lease on a servant, and every one of them has terms the other party is reading more carefully than you." } },
       choices = {
         { text = "And the soul shards are the payment.", next = "contract2" },
         { text = "Back to the lessons, then.", next = "BACK" },
@@ -684,7 +684,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I think everything that gives power asks for something back, and the only difference is how politely it asks. My imps want souls and your Light wants you to burn, and I'm not at all certain which of us made the better bargain." } },
       choices = {
         { text = "The Light asks for faith, not souls. There's no bargain.", next = "BACK", reply = "No bargain, you say, and yet it burns you every time you call it. I'd read that contract more closely, paladin.", fx = { align = { light = 1 } } },
-        { text = "Perhaps you're right. Power is power, whoever gives it.", next = "BACK", reply = "Then you've just learned the first lesson of my trade, and you're not even a warlock. Do come again.", fx = { align = { light = -1 } } },
+        { text = "Perhaps you're right. Power is power, whoever gives it.", next = "BACK", reply = "Congratulations. You've just learned the first lesson of my trade, and you're not even a warlock. Do come again.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -709,7 +709,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than either of us would admit in polite company, since both would eat their master if the bond ever slipped. The difference is that your beast wants to stay, and mine are counting the days." },
+        { id = "xhuntcl_default", text = "Closer than either of us would admit in polite company, since both would eat their master if the bond ever slipped. The difference is that your beast wants to stay, and mine are counting the days." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Rather a lot, though {pet} looks far happier with its arrangement than my imp ever has. Both would eat their masters if the bond slipped, but yours wants to stay, and mine are counting the days." },
       },
       choices = {
@@ -727,15 +727,15 @@ P:NPC {
       },
     },
     danger_fail = {
-      lines = { { id = "df_default", text = "Then you become a cautionary tale, and I use your name in my lessons. I already have several names, so please don't add yours to the list." } },
+      lines = { { id = "df_default", text = "You become a cautionary tale, and I use your name in my lessons. I already have several names, so please don't add yours to the list." } },
       choices = {
         { text = "Power is worth the risk.", next = "BACK", reply = "It is, if you're careful, and I'm very careful. Come and learn, and try to stay out of my lessons.", fx = { affinity = 2, align = { light = -1 } } },
-        { text = "No power is worth bargaining with demons.", next = "BACK", reply = "Then you'll never be a warlock, which is a perfectly sensible choice. I'll wish you luck elsewhere.", fx = { affinity = -2, align = { light = 1 } } },
+        { text = "No power is worth bargaining with demons.", next = "BACK", reply = "A perfectly sensible choice, and you'll never be a warlock. I'll wish you luck elsewhere.", fx = { affinity = -2, align = { light = 1 } } },
         { text = "Back to safer subjects, then.", next = "BACK" },
       },
     },
     forsaken = {
-      lines = { { id = "f_default", text = "Because the Dark Lady values anything that can be turned on the Scourge, and the Legion's servants owe the Lich King nothing. We were slaves once, so we are not afraid of using what others fear, and we read our contracts very closely indeed." } },
+      lines = { { id = "f_default", text = "We were slaves once, {class}, so we are not afraid of using what others fear. The Dark Lady values anything that can be turned on the Scourge, the Legion's servants owe the Lich King nothing, and we read our contracts very closely indeed." } },
       choices = {
         { text = "And if the Legion comes to collect?", next = "forsaken2" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -781,7 +781,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "That's what they say in Dalaran, usually just before they ask me how it's done. The arcane bends the world, and my craft invites things into it, and I've always thought mine the more honest arrangement." },
+        { id = "xmage_default", text = "They say so in Dalaran, usually just before they ask me how it's done. The arcane bends the world, and my craft invites things into it, and I've always thought mine the more honest arrangement." },
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "If you were Kirin Tor, you'll know Kel'Thuzad was once a respected member, and he learned his necromancy right under their noses. I wouldn't throw stones about manners, if I were Dalaran." },
       },
       choices = {
@@ -1011,7 +1011,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Some of it can, though it stings the poor dears like nettles, and the shadow-priests' mending is gentler on the dead. I stitched the living for twenty years, and I'll take any healing that works, whatever voice it answers to." } },
       choices = {
-        { text = "Whatever heals them is worth using, Neela.", next = "BACK", reply = "That's what I've always said, dear, and it's lovely to hear a priest agree. I'll take any mercy going.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Whatever heals them is worth using, Neela.", next = "BACK", reply = "I've always said so, dear, and it's lovely to hear a priest agree. I'll take any mercy going.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light hurts us. Leave it to the living.", next = "BACK", reply = "It does sting the poor dears, but it works, and I'd rather they stung than fell apart. Use what you like, dear.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1021,7 +1021,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "You don't, dear, not in the middle of it, so you step back when there's a breath and wrap it tight and quick. The dead can't feel how badly they're hurt, so check yourself after every scrap, whether it smarts or not." } },
       choices = {
         { text = "I'll check after every fight, Nurse. I promise.", next = "BACK", reply = "Good, and I'll be checking too, whether you like it or not. Come and see me after the next one.", fx = { align = { order = 1 } } },
-        { text = "I'll bleed later, Nurse. The fight comes first.", next = "BACK", reply = "Then you'll bleed later in my chair, dear, and I'll scold you for every stitch. Do be careful.", fx = { align = { order = -1 } } },
+        { text = "I'll bleed later, Nurse. The fight comes first.", next = "BACK", reply = "Later in my chair, dear, and I'll scold you for every stitch. Do be careful.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1040,7 +1040,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because if you're one of us you can't feel it when you're hurt, and you'll be the last to know you're bleeding, dear. And if you're living, well, the Scarlets shoot at you too, so learn to tie a bandage, and tie it tight." },
+        { id = "xmage_default", text = "One of us can't feel it when we're hurt, dear, so you'll be the last to know you're bleeding. And if you're living, well, the Scarlets shoot at you too, so learn to tie a bandage, and tie it tight." },
       },
       choices = {
         { text = "I'll learn, and bandage others too.", next = "BACK", reply = "Good, dear, because you'll be the only one in the party who can. Hold still and I'll show you the knot.", fx = { align = { light = 1 } } },
@@ -1113,7 +1113,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Then you'd best learn to stitch yourself, since you clearly don't intend to stop doing whatever it is you do. The dead don't bleed much, but a deep cut still lets the rot in, and rot is harder to mend than any wound." },
+        { id = "xrogue_default", text = "You'd best learn to stitch yourself, then, since you clearly don't intend to stop doing whatever it is you do. The dead don't bleed much, but a deep cut still lets the rot in, and rot is harder to mend than any wound." },
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "I patched up a few cutpurses in life, and they always swore they'd tripped over something. You may tell me you tripped too, if you like; I'll stitch you all the same." },
       },
       choices = {
@@ -1175,7 +1175,7 @@ P:NPC {
       },
       choices = {
         { text = "Have you tried?", next = "w3_tried" },
-        { text = "Perhaps he's waiting for the right rider.", next = "BACK", reply = "That's what I tell myself, and it's a merchant's lie, but it's a comfortable one." },
+        { text = "Perhaps he's waiting for the right rider.", next = "BACK", reply = "I tell myself so, and it's a merchant's lie, but it's a comfortable one." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1212,7 +1212,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Into it, through it and out the other side, because they've nothing left to fear and nothing left to lose. A living horse bolts when the Crusade's arrows fly, but mine just keep walking, which is a comfort when you're the one on top." } },
       choices = {
         { text = "A mount that never bolts is a soldier's best friend.", next = "BACK", reply = "It is, and you'll not find a steadier one in Lordaeron. Ride it into the Crusade's lines and it'll carry you out again.", fx = { align = { order = 1 } } },
-        { text = "I'd rather a beast with some sense of danger.", next = "BACK", reply = "Then you'll want a living horse, and you'll have to feed it and calm it and bury it eventually. Mine save you all that.", fx = { align = { order = -1 } } },
+        { text = "I'd rather a beast with some sense of danger.", next = "BACK", reply = "A living horse, in that case, and you'll have to feed it and calm it and bury it eventually. Mine save you all that.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1306,8 +1306,8 @@ P:NPC {
         { id = "xrogue_scourge", when = { race = "Scourge" }, text = "A Forsaken cutpurse on a dead horse is about the quietest thing on the Tirisfal roads, aside from a Crusade patrol that's already seen you. You'll be wanting one, I think." },
       },
       choices = {
-        { text = "I ride to strike unseen. Quiet suits me.", next = "BACK", reply = "Then you'll want the quietest one I've got, and I've got a very quiet one. The deathstalkers swear by her.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I ride openly, Zachariah. Let them see me coming.", next = "BACK", reply = "Then you'll want the tallest one, so they get a good look. I'll find you one with presence.", fx = { align = { honor = 1 } } },
+        { text = "I ride to strike unseen. Quiet suits me.", next = "BACK", reply = "The quietest one I've got, for you, and I've got a very quiet one. The deathstalkers swear by her.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I ride openly, Zachariah. Let them see me coming.", next = "BACK", reply = "Tallest one I've got, then, so they get a good look. I'll find you one with presence.", fx = { align = { honor = 1 } } },
         { text = "I'd want a living horse over a dead one.", next = "better" },
       },
     },

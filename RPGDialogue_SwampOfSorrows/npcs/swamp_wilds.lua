@@ -55,7 +55,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because I'm a trader, friend, not a soldier, and there were about twenty of them and one of me, and they had nets. A warrior like you would have scattered them in a heartbeat, which is exactly why you should be the one to get me out." } },
+      lines = { { id = "xwarcl_default", text = "With what, my ledger? I'm a trader, friend, not a soldier! There were about twenty of them and one of me, and they had nets. A warrior like you would have scattered them in a heartbeat, which is exactly why you should be the one to get me out." } },
       choices = {
         { text = "I'll free you and see you safely on your way.", next = "BACK", reply = "Bless you, friend, truly, and I'll sing your praises in every inn from here to Stormwind. Quickly, if you can manage it.", fx = { align = { honor = 1 } } },
         { text = "I'll free you once you tell me what's in that strongbox.", next = "BACK", reply = "What's in it? My life savings and a very good map, if you must know. Now get me out before they come back.", fx = { align = { honor = -1 } } },
@@ -129,7 +129,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because everything sensible runs from a paladin, friend, and I'd hoped murlocs were at least that sensible. They swarm a man the moment he looks weak, so a great shining warrior standing by my cage seems like the very thing to keep them back." } },
+      lines = { { id = "xapala_default", text = "I'd hoped murlocs had at least that much sense, friend; everything sensible runs from a paladin. They swarm a man the moment he looks weak, so a great shining warrior standing by my cage seems like the very thing to keep them back." } },
       choices = {
         { text = "I'll stand by you. No one deserves to be left here.", next = "BACK", reply = "Bless you, friend, from the bottom of my heart. Stand by me, and we'll get through this.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'm no one's bodyguard, Galen. Your cage isn't my concern.", next = "BACK", reply = "Not your concern? Then why did you stop, friend? Go on, then, and leave me to the murlocs.", fx = { align = { honor = -1 } } },
@@ -162,7 +162,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask quickly, please, before they come back." },
-        { id = "h_again2", text = "What else? I'm not going anywhere, worse luck." },
+        { id = "h_again2", text = "I'm not going anywhere, worse luck." },
       },
       choices = {
         { text = "Do the murlocs here worship anything, Galen?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -192,7 +192,7 @@ P:NPC {
     },
     caught_alone = {
       lines = {
-        { id = "cal_default", text = "Because guards cost money, and a trader who pays for guards doesn't stay a trader long. I've crossed this swamp a dozen times, and a dozen times nothing happened, until the thirteenth time." },
+        { id = "cal_default", text = "A dozen times I crossed this swamp, and a dozen times nothing happened. Guards cost money, and a trader who pays for guards doesn't stay a trader long. Then came the thirteenth." },
       },
       choices = {
         { text = "Serves you right for being cheap.", next = "caught_lesson", fx = { align = { light = -1 } } },
@@ -317,7 +317,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The ancestors cannot give what only the truth can, shaman. When I know who held back those orders, my soldiers will rest and I will follow them, but not one hour before." } },
       choices = {
-        { text = "Then I'll find the truth for you and your soldiers.", next = "BACK", reply = "Then you will have my gratitude, and theirs. Find it, shaman, and we will rest.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll find the truth for you and your soldiers.", next = "BACK", reply = "You will have my gratitude, and theirs. Find it, shaman, and we will rest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Some truths aren't worth haunting a swamp for. Let it go.", next = "BACK", reply = "Let it go? I cannot, and I would not if I could. My soldiers waited for me; I will wait for them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -356,7 +356,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because my regiment's bones lie in the Blasted Lands, where nothing grows and nothing returns to the earth, and I cannot rest until they are honored. Your elders say the earth takes back what it gave, but the land around the Portal takes nothing back, and I fear it never will." } },
+      lines = { { id = "xdruid_default", text = "Nothing returns to the earth in the Blasted Lands, and my regiment's bones lie there. I cannot rest until they are honored. Your elders say the earth takes back what it gave, but the land around the Portal takes nothing back, and I fear it never will." } },
       choices = {
         { text = "Then their bones should be carried home, to earth that still lives.", next = "BACK", reply = "Home, yes, to earth that still lives. That would be honor enough for any of them.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The dead are past honor now. Let their bones lie where they fell.", next = "BACK", reply = "Past honor? Not mine, and not theirs. I will wait for someone who still believes in it.", fx = { align = { honor = -1 } } },
@@ -385,7 +385,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you hear from a coward's ghost? Ask, and I will answer if I can." },
-        { id = "h_again2", text = "Ask, then. The dead have nothing but time." },
+        { id = "h_again2", text = "The dead have nothing but time." },
       },
       choices = {
         { text = "Shall I ask the ancestors to give you peace?", next = "xhsham", when = { class = "SHAMAN" } },

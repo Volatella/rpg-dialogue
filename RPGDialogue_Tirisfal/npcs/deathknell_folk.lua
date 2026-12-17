@@ -44,7 +44,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask quickly, before he finds my ink again." },
-        { id = "h_again2", text = "Go on, then. He's asleep, more or less, and I'd like to enjoy it." },
+        { id = "h_again2", text = "He's asleep, more or less, and I'd like to enjoy it, so ask softly." },
       },
       choices = {
         { text = "A warlock should keep his bargains, even with an imp.", next = "BACK", reply = "You should, or the imp remembers, and an imp with a grudge is the worst kind of houseguest.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -81,7 +81,7 @@ P:NPC {
       },
     },
     firstimp3 = {
-      lines = { { id = "fi3_default", text = "Then you'll go up to Brill, where Rupert Boch and Ageron Kargal keep shop in the Gallows' End, and in time Carendin Halgar will send for you from the Undercity to bind a voidwalker. You'll still call the imp now and then, because nothing else in the Nether will light your pipe for you." } },
+      lines = { { id = "fi3_default", text = "Up to Brill next, where Rupert Boch and Ageron Kargal keep shop in the Gallows' End, and in time Carendin Halgar will send for you from the Undercity to bind a voidwalker. You'll still call the imp now and then, because nothing else in the Nether will light your pipe for you." } },
       choices = {
         { text = "I'll keep him, then, for the pipe.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -261,7 +261,7 @@ P:NPC {
       big = true,
       lines = { { id = "s_default", text = "From the Undercity's tailors, mostly, and the rest from what the Deathguards bring back off the fields, washed twice and mended once. Some of it belonged to the Scarlets, and I unpick the red before I sell it, stitch by tedious stitch." } },
       choices = {
-        { text = "Spoils of war are fair. I'd wear the red proudly.", next = "BACK", reply = "Then you'll be the only one in Deathknell wearing it, and the Scarlets do love a target that announces itself. Wear it proudly, by all means, but walk quickly.", fx = { align = { honor = -1 } } },
+        { text = "Spoils of war are fair. I'd wear the red proudly.", next = "BACK", reply = "You'd be the only one in Deathknell wearing it, and the Scarlets do love a target that announces itself. Wear it proudly, by all means, but walk quickly.", fx = { align = { honor = -1 } } },
         { text = "I'd rather wear something not stripped off a corpse.", next = "BACK", reply = "So would I, but the dead are poor weavers and nobody in the Glades has kept sheep since the plague. Everything here is washed and mended, at least, which is more honesty than the Crusade ever wore.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -285,7 +285,7 @@ P:NPC {
       },
     },
     red2 = {
-      lines = { { id = "r2_default", text = "Because a coat ought to start its new life clean, the same as the ones who wear it. And because every Crusader who wore that red would've burned me, so it seems only fair to return the favour to the thread." } },
+      lines = { { id = "r2_default", text = "Every Crusader who wore that red would've burned me, so I return the favour to the thread. A coat ought to start its new life clean, the same as the ones who wear it." } },
       choices = { { text = "Fair enough, Kava.", next = "BACK", fx = { affinity = 1 } } },
     },
     shroud = {

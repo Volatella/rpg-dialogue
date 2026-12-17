@@ -60,8 +60,8 @@ P:NPC {
           text = "Oh, you I like already. You've been reading the books they burn, haven't you, and you look none the worse for it." },
       },
       again = {
-        { id = "h_again", text = "What else, little one? Zenn has all day and nowhere he's welcome." },
-        { id = "h_again2", text = "Go on, ask. I may even answer honestly, if it suits me." },
+        { id = "h_again", text = "Zenn has all day, little one, and nowhere he's welcome." },
+        { id = "h_again2", text = "I may even answer honestly, if it suits me." },
       },
       choices = {
         { text = "What business does a satyr have in this forest?", next = "business" },
@@ -181,7 +181,7 @@ P:NPC {
       },
       choices = {
         { text = "I'm nothing like you, goat. Remember that.", next = "BACK", reply = "Of course you're not, little one, and the kaldorei will believe that right up until they see what walks behind you. I will be here when they stop smiling.", fx = { align = { light = 1 } } },
-        { text = "Perhaps we do have something in common.", next = "BACK", reply = "More than you'd like to admit, I suspect. Come and visit old Zenn when Darnassus grows cold, and it will.", fx = { align = { light = -1 } } },
+        { text = "Perhaps we do have something in common.", next = "BACK", reply = "Oh, a great deal, though you'd hate to admit it, I suspect. Come and visit old Zenn when Darnassus grows cold, and it will.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

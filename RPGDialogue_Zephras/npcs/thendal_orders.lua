@@ -59,8 +59,8 @@ P:NPC {
           text = "I remember your face from the trials, pale as cloud after the sapta and still standing. The winds that sheltered us are gone, but an oath sworn to the absent is still an oath, and you swore it well." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Ask while the grove is quiet." },
-        { id = "h_again2", text = "Speak. I'm listening, which is more than the spirits do these days." },
+        { id = "h_again", text = "While the grove is quiet, there's time for more." },
+        { id = "h_again2", text = "I'm listening, which is more than the spirits do these days." },
       },
       choices = {
         { text = "How do things stand on Zephras?", next = "state" },
@@ -176,10 +176,10 @@ P:NPC {
     xwarn = {
       big = true,
       lines = {
-        { id = "xw_default", text = "Because your order's apprentices keep trampling our standing stones in the highlands, and patience is running thin on both sides. I'd rather warn you now, in the grove, than hear your name in a list of the dead later." },
+        { id = "xw_default", text = "Have you seen the highland stones lately? Your order's apprentices keep trampling them, and patience is running thin on both sides. I'd rather warn you now, in the grove, than hear your name in a list of the dead later." },
       },
       choices = {
-        { text = "I'll respect your sacred places. You have my word.", next = "BACK", reply = "Then you're wiser than your order, and I'm grateful. Winds keep you on the highland paths.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll respect your sacred places. You have my word.", next = "BACK", reply = "Wiser than your order, and I'm grateful. Winds keep you on the highland paths.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I'll go where my order needs me, warning or not.", next = "BACK", reply = "Then go carefully, and know that I warned you. I'd still rather not hear your name.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -208,7 +208,7 @@ P:NPC {
         { id = "xsa_default", text = "Nor me, initiate, nor anyone who's taken the sapta these last years, and I won't tell you otherwise to make you feel better. We drink it so the spirits will know us when they come home, not so they'll answer today, so tell me, do you still mean to keep the oath with nobody listening?" },
       },
       choices = {
-        { text = "I do. A debt doesn't lapse because the creditor's gone.", next = "BACK", reply = "Then you have the heart of a Windshaper, initiate. The spirits will know you when they return.", fx = { affinity = 3, align = { honor = 1 }, trait = { pious = 1 } } },
+        { text = "I do. A debt doesn't lapse because the creditor's gone.", next = "BACK", reply = "Spoken with the heart of a Windshaper, initiate. The spirits will know you when they return.", fx = { affinity = 3, align = { honor = 1 }, trait = { pious = 1 } } },
         { text = "I'll honor them, but I won't wait on them forever.", next = "BACK", reply = "That's honest, and I'll respect it, though it grieves me. Keep the oath as long as you can.", fx = { affinity = -1, align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "Did anyone ever hear an answer after the sapta?", next = "xsapta_heard" },
       },
@@ -294,8 +294,8 @@ P:NPC {
           text = "Your family is one of the old lines, the ones that kept the magisters' books through every drift of the isles. I've wanted a look at those books for years, and I'd settle for knowing which pages your elders say are missing." },
       },
       again = {
-        { id = "h_again", text = "What else? Knowledge never waits politely." },
-        { id = "h_again2", text = "Ask on. Every question is a step, even the foolish ones." },
+        { id = "h_again", text = "Something more? Knowledge never waits politely." },
+        { id = "h_again2", text = "Every question is a step, even the foolish ones." },
       },
       choices = {
         { text = "How bad is the danger to Zephras?", next = "danger" },
@@ -419,10 +419,10 @@ P:NPC {
     xwarn = {
       big = true,
       lines = {
-        { id = "xw_default", text = "Because Windshaper novices keep trying to heal the ley lines shut, and the High Order regards them as treasures. People have already died over it in the highlands, and I won't add a promising youngster to the count, even one of yours." },
+        { id = "xw_default", text = "People have already died over it in the highlands. Windshaper novices keep trying to heal the ley lines shut, and the High Order regards them as treasures. I won't add a promising youngster to the count, even one of yours." },
       },
       choices = {
-        { text = "I'll keep clear of your order's work. I've no wish to fight.", next = "BACK", reply = "Then you'll live longer than most of your order, and I'll be glad of it. Keep away from the highland lines.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll keep clear of your order's work. I've no wish to fight.", next = "BACK", reply = "You'll live longer than most of your order, and I'll be glad of it. Keep away from the highland lines.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If your people harm the land, I'll stand in their way.", next = "BACK", reply = "Then stand, and see how long the Windshapers' good intentions hold against a living ley line. I'll not warn you twice.", fx = { affinity = -2, align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -445,7 +445,7 @@ P:NPC {
       },
       choices = {
         { text = "To the Order, where everyone can learn from them.", next = "BACK", reply = "Good, that's what the Order needs, and what our forebears would have wanted. Bring them home.", fx = { affinity = 2, align = { order = 1 }, trait = { generous = 1 } } },
-        { text = "My line kept them alive. My line keeps what I find.", next = "BACK", reply = "Then you're no better than the line that hid them. I'd hoped for more from you.", fx = { affinity = -1, align = { order = -1 }, trait = { ambitious = 1 } } },
+        { text = "My line kept them alive. My line keeps what I find.", next = "BACK", reply = "No better than the line that hid them, then. I'd hoped for more from you.", fx = { affinity = -1, align = { order = -1 }, trait = { ambitious = 1 } } },
         { text = "Which gaps worry you most?", next = "xbooks_gap" },
       },
     },
@@ -520,7 +520,7 @@ P:NPC {
       },
       again = {
         { id = "ak_h_again", text = "Something else? Ask quietly; Ren has ears like a hawk." },
-        { id = "ak_h_again2", text = "Go on. I'm not going anywhere, or at least you won't see me go." },
+        { id = "ak_h_again2", text = "You won't see me leave, at any rate, so take your time." },
         { id = "ak_h_again3", text = "Still here? Good. Patience is the first thing I'd have taught you anyway." },
       },
       choices = {
@@ -566,7 +566,7 @@ P:NPC {
     },
     ren2 = {
       lines = {
-        { id = "ak_r2_default", text = "Because she keeps her young warriors too busy to wander into my corner, and because she's the only one in Thendal who'd notice if I went missing. We've argued every day for years, which in this village is about as near as anyone comes to friendship." },
+        { id = "ak_r2_default", text = "Years of arguing every day, which in this village is about as near as anyone comes to friendship. She keeps her young warriors too busy to wander into my corner, and she's the only one in Thendal who'd notice if I went missing." },
       },
       choices = {
         { text = "Your secret's safe with me.", next = "BACK", reply = "Of course it is. Nobody would believe you.", fx = { affinity = 1 } },
@@ -615,7 +615,7 @@ P:NPC {
     },
     xgo = {
       lines = {
-        { id = "ak_xg_default", text = "Then you know this trade better than half the people I've trained, because carrying words between those two orders takes more nerve than carrying a knife. Did either side ever tell you the whole truth?" },
+        { id = "ak_xg_default", text = "You know this trade better than half the people I've trained, because carrying words between those two orders takes more nerve than carrying a knife. Did either side ever tell you the whole truth?" },
       },
       choices = {
         { text = "Never. Both hid more than they said.", next = "BACK", reply = "Good, you were paying attention. That's worth more than any blade I could sell you.", fx = { affinity = 1, trait = { skeptical = 1 }, learn = { "two_orders" } } },
@@ -681,7 +681,7 @@ P:NPC {
       },
       again = {
         { id = "do_h_again", text = "Another question? Good; questions are the only thing in here that don't gather dust." },
-        { id = "do_h_again2", text = "Go on, I'm listening. I can read and listen at once, whatever my apprentices claim." },
+        { id = "do_h_again2", text = "I'm listening. I can read and listen at once, whatever my apprentices claim." },
       },
       choices = {
         { text = "What have our people forgotten?", next = "lost" },
@@ -847,8 +847,8 @@ P:NPC {
           text = "A druid from below the clouds, and I'd hoped one of you might find your way up here someday. There are few enough of us on Zephras that I'm glad of any company on the path." },
       },
       again = {
-        { id = "xy_h_again", text = "What else is on your mind? There's no hurry under this tree." },
-        { id = "xy_h_again2", text = "Ask away, friend. The roots and I have all afternoon." },
+        { id = "xy_h_again", text = "There's no hurry under this tree." },
+        { id = "xy_h_again2", text = "The roots and I have all afternoon, friend." },
       },
       choices = {
         { text = "Why are there so few druids among our people?", next = "few", when = { race = "Skyborne" } },
@@ -863,7 +863,7 @@ P:NPC {
     },
     few = {
       lines = {
-        { id = "xy_fe_default", text = "Because we leaned on the spirits of the wind for so long that most of us forgot the earth beneath our feet was alive as well. The Windshapers listen to the sky and the High Order reads its books, and very few think to kneel down and listen to a root." },
+        { id = "xy_fe_default", text = "When did you last kneel and listen to a root? Most of us forgot the earth beneath our feet was alive, we leaned on the wind spirits for so long. The Windshapers listen to the sky and the High Order reads its books, and very few think to listen lower." },
       },
       choices = {
         { text = "Then how did you come to it?", next = "few2" },
@@ -886,7 +886,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd choose. A people needs someone to lead it.", next = "BACK", reply = "That's fair, and I won't think less of you for it. Only don't let your order choose your friends.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
-        { text = "I'd refuse. No order owns the forest, or me.", next = "BACK", reply = "Then you've already learned what took me years. Be gentle with the ones who do choose.", fx = { affinity = 2, align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "I'd refuse. No order owns the forest, or me.", next = "BACK", reply = "It took me years to learn that. Be gentle with the ones who do choose.", fx = { affinity = 2, align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I'd change the subject, as I'm doing now.", next = "BACK", reply = "Ha! A druid's answer if ever I heard one.", fx = { trait = { witty = 1 } } },
       },
     },
@@ -901,9 +901,9 @@ P:NPC {
     },
     forms2 = {
       lines = {
-        { id = "xy_o2_default", text = "Because a tree can't run from a storm or chase its supper, so it must be patient with whatever comes, and patience is the one thing young druids never bring with them. You'll learn it too, I expect, after the forest has made you wait a few times." },
+        { id = "xy_o2_default", text = "Patience, and young druids never bring any with them. A tree can't run from a storm or chase its supper, so it must bear whatever comes. You'll learn it too, I expect, after the forest has made you wait a few times." },
         { id = "xy_o2_nightclaw", when = { origin = "skyborne_nightclaw" },
-          text = "Because a tree can't run from a storm, so it must be patient with whatever comes. The Nightclaw understood that better than anyone, I think, which is why they've never once hurried to tell the rest of us anything." },
+          text = "A tree can't run from a storm, so it must be patient with whatever comes. The Nightclaw understood that better than anyone, I think, which is why they've never once hurried to tell the rest of us anything." },
       },
       choices = {
         { text = "I'll try to be patient, then.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
@@ -943,7 +943,7 @@ P:NPC {
     },
     xcircle = {
       lines = {
-        { id = "xy_xc_default", text = "Then you've learned from our cousins who pray to the moon, and I envy you such teachers. Keep what they gave you, but listen for the wind and the stone here as well, because this isle has its own voice and doesn't speak Darnassian." },
+        { id = "xy_xc_default", text = "Our cousins who pray to the moon taught you, and I envy you such teachers. Keep what they gave you, but listen for the wind and the stone here as well, because this isle has its own voice and doesn't speak Darnassian." },
       },
       choices = {
         { text = "I'll listen for both, Xyton.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } },
@@ -952,10 +952,10 @@ P:NPC {
     },
     xbelow = {
       lines = {
-        { id = "xy_xb_default", text = "Then you walk a path your people have tended for a long while, and mine are only beginning to learn it. Tell me, do the forests below the clouds speak as plainly as I've heard they do?" },
+        { id = "xy_xb_default", text = "Your people have tended that path for a long while, and mine are only beginning to learn it. Tell me, do the forests below the clouds speak as plainly as I've heard they do?" },
       },
       choices = {
-        { text = "They speak, if you're patient enough to listen.", next = "BACK", reply = "That's what I'd hoped, and what I'd feared. Patience is what we have least of.", fx = { affinity = 2, trait = { patient = 1 } } },
+        { text = "They speak, if you're patient enough to listen.", next = "BACK", reply = "I'd hoped so, and feared it. Patience is what we have least of.", fx = { affinity = 2, trait = { patient = 1 } } },
         { text = "Plainer than this place. Your isle mumbles.", next = "BACK", reply = "It does, I'll grant you, and lately it mumbles in its sleep.", fx = { affinity = 1, trait = { witty = 1 } } },
       },
     },

@@ -48,8 +48,8 @@ P:NPC {
           text = "Her snakestone, in your hand! Knowledge be power, mon, and now I teach ya everything I know about da axe. Even da secret of Dawn's Edge, if ya be wantin' it." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Kilram be in a talkin' mood." },
-        { id = "h_again2", text = "Ask, ask. Da forge be warm and da questions be free." },
+        { id = "h_again", text = "Kilram be in a talkin' mood, mon." },
+        { id = "h_again2", text = "Da forge be warm and da questions be free." },
       },
       choices = {
         { text = "How did you get that scar?", next = "scar" },
@@ -100,7 +100,7 @@ P:NPC {
       },
     },
     axe = {
-      lines = { { id = "ax_default", text = "Because da axe chop wood, chop meat and chop enemies, and a sword only be good for one of dose. My people been swingin' axes since before da first human learn to stand up, mon, and we still be here." } },
+      lines = { { id = "ax_default", text = "A sword only be good for one thing, mon. Da axe chop wood, chop meat and chop enemies. My people been swingin' axes since before da first human learn to stand up, and we still be here." } },
       choices = { { text = "Hard to argue with that.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     rivals = {
@@ -210,7 +210,7 @@ P:NPC {
           text = "The insignia. You actually did it. It should be obvious by now that a sword is always the best choice, so come here and let me show you what a real smith can do." },
       },
       again = {
-        { id = "h_again", text = "What else? Say it plainly, and don't let my forge go cold while you think." },
+        { id = "h_again", text = "Say it plainly, and don't let my forge go cold while you think." },
         { id = "h_again2", text = "You're still standing there. Ask your question, then, and be done with it." },
         { id = "h_again_b1", text = "Ask, then, or go. I've steel waiting." },
       },
@@ -228,7 +228,7 @@ P:NPC {
       },
     },
     name = {
-      lines = { { id = "na_default", text = "Because I earned it, in Lordaeron, when the plague came and my village came back from the dead. I cut my way out with a sword I'd forged myself, and I've been cutting the Scourge ever since, whenever my hands aren't busy at the anvil." } },
+      lines = { { id = "na_default", text = "Lordaeron gave me that name, when the plague came and my village came back from the dead. I cut my way out with a sword I'd forged myself, and I've been cutting the Scourge ever since, whenever my hands aren't busy at the anvil." } },
       choices = {
         { text = "Who did you lose?", next = "name_lost" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -247,7 +247,7 @@ P:NPC {
     },
     corruption_name = {
       big = true,
-      lines = { { id = "cn_default", text = "Because it's made to kill the corrupted, and because a name should warn the one it's pointed at. Some say a blade born of the Scourge's own craft will poison the hand that holds it. I say a sword is only steel, and steel goes where you swing it." } },
+      lines = { { id = "cn_default", text = "A name ought to warn the one it's pointed at, and that blade is made to kill the corrupted. Some say a sword born of the Scourge's own craft will poison the hand that holds it. I say a sword is only steel, and steel goes where you swing it." } },
       choices = {
         { text = "Some craft is tainted. Leave it buried.", next = "BACK", reply = "Buried things have a way of digging themselves back up, and the Scourge never waited for anyone's permission. I'll keep my forge hot and my conscience my own, thank you.", fx = { align = { light = 1 } } },
         { text = "A weapon's a weapon. Use what works.", next = "BACK", reply = "Exactly so, and the dead I put this blade into will not be asking where the steel was learned. Bring me the materials, and I'll give you something they will fear.", fx = { align = { light = -1 } } },
@@ -255,7 +255,7 @@ P:NPC {
       },
     },
     sword = {
-      lines = { { id = "sw_default", text = "Because a sword asks something of the one who holds it. An axe is for chopping, and a hammer is for smashing, but a sword needs a mind behind it, and the ones who win with swords win because they thought faster." } },
+      lines = { { id = "sw_default", text = "Thinking, friend. An axe is for chopping and a hammer is for smashing, but a sword needs a mind behind it, and the ones who win with swords win because they thought faster." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     rivals = {
@@ -263,7 +263,7 @@ P:NPC {
       choices = { { text = "Your secret's safe.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     strat = {
-      lines = { { id = "st_default", text = "Then you've seen what the Baron has made of that city. I used to sell blades in its market. Now it's a slaughterhouse with a crown on top, and every soul that dies there gets up again to serve him." } },
+      lines = { { id = "st_default", text = "You've seen what the Baron has made of that city, then. I used to sell blades in its market. Now it's a slaughterhouse with a crown on top, and every soul that dies there gets up again to serve him." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "new_plague" } } } },
     },
     wall = {
@@ -378,7 +378,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, darling? I was about to dance." },
-        { id = "h_again2", text = "Go on. I'll keep my hammer down while you ask." },
+        { id = "h_again2", text = "I'll keep my hammer down while you ask." },
       },
       choices = {
         { text = "Why do you dance?", next = "dance" },
@@ -410,14 +410,14 @@ P:NPC {
       },
     },
     dance = {
-      lines = { { id = "da_default", text = "Because I can. When I first woke up in the grave, my legs wouldn't do anything but shuffle, and I spent a year teaching them to move properly again. Now they dance, and anyone who laughs gets the hammer, so nobody laughs." } },
+      lines = { { id = "da_default", text = "Have you ever woken up in a grave, darling? My legs wouldn't do anything but shuffle, and I spent a year teaching them to move properly again. Now they dance, and anyone who laughs gets the hammer, so nobody laughs." } },
       choices = {
         { text = "That's rather wonderful, Lilith.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     serenity = {
-      lines = { { id = "se_default", text = "Because it's beautiful, darling, a hammer made by people who thought they were holy, and hit very hard because of it. The Scarlet Crusade burned my neighbours in life, and I want their best hammer in the hands of a Forsaken smith, for the joke of it." } },
+      lines = { { id = "se_default", text = "For the joke of it, darling. A hammer made by people who thought they were holy, who hit very hard because of it, and who burned my neighbours in life. I want the Scarlet Crusade's best hammer in the hands of a Forsaken smith. Isn't it beautiful?" } },
       choices = {
         { text = "Revenge, then?", next = "serenity_rev" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -433,7 +433,7 @@ P:NPC {
       },
     },
     hammer = {
-      lines = { { id = "ha_default", text = "Because a hammer doesn't care about your armor, darling, or your clever footwork, or your noble lineage. It simply arrives, and then everything underneath it is different. Seril's swords need thinking, and Kilram's axes need muscle, and my hammers need nothing at all but a good swing." } },
+      lines = { { id = "ha_default", text = "It simply arrives, darling, and then everything underneath it is different. A hammer doesn't care about your armor, or your clever footwork, or your noble lineage. Seril's swords need thinking, Kilram's axes need muscle, and my hammers need nothing at all but a good swing." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     everlook = {

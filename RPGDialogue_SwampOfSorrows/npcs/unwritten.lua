@@ -56,7 +56,7 @@ P:NPC {
     },
     x8_news2 = {
       lines = {
-        { id = "x8_news2_1", text = "Then you and my young ones are the same, and that makes me feel a little better about them. Go there one day, {class}, and stand on the walls of Orgrimmar for me, so that someone from this swamp has seen it." },
+        { id = "x8_news2_1", text = "You and my young ones are the same, and that makes me feel a little better about them. Go there one day, {class}, and stand on the walls of Orgrimmar for me, so that someone from this swamp has seen it." },
       },
       choices = {
         { text = "I'll stand there for you.", next = "BACK" },
@@ -110,7 +110,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Stonard is the oldest Horde fortress on this side of the sea, built when the Horde first marched on Stormwind. We held it through the defeat and the camps, and we hold it now, even if the swamp tries to rot it out from under us." } },
-      again = { { id = "h_again", text = "What else, then? Say it before the rain gets heavier." } },
+      again = { { id = "h_again", text = "Say it before the rain gets heavier." } },
       choices = {
         { text = "You held Stonard through the internment?", next = "held" },
         { text = "What's the worst thing in this swamp?", next = "swamp" },
@@ -212,7 +212,7 @@ P:NPC {
     },
     x8_track2 = {
       lines = {
-        { id = "x8_track2_1", text = "Then you stand very still and wait for the water to tell you which way to run. Last spring the frogs went silent around me in the Sorrowmurk, and I stood there half a day until the wake of something huge slid past and away." },
+        { id = "x8_track2_1", text = "You stand very still and wait for the water to tell you which way to run. Last spring the frogs went silent around me in the Sorrowmurk, and I stood there half a day until the wake of something huge slid past and away." },
       },
       choices = {
         { text = "Sorrowmaw, perhaps?", next = "BACK", reply = "Perhaps. I didn't stay to ask its name." },
@@ -408,7 +408,7 @@ P:NPC {
     },
     x8_rain2 = {
       lines = {
-        { id = "x8_rain2_1", text = "Then you hear what I hear, and I am less alone with it. It comes from the direction of the temple every few nights, and the water spirits shy from it, and I have sent word to the Warchief's shamans in Orgrimmar." },
+        { id = "x8_rain2_1", text = "You hear what I hear, and I am less alone with it. It comes from the direction of the temple every few nights, and the water spirits shy from it, and I have sent word to the Warchief's shamans in Orgrimmar." },
       },
       choices = {
         { text = "Has Orgrimmar answered?", next = "BACK", reply = "Not yet. In Orgrimmar they are busy, and the swamp is very far away." },
@@ -455,7 +455,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I tend the spirits for Stonard, and in this swamp, the spirits of water outnumber all the rest. They are restless, because something old and wicked sleeps beneath the sunken temple." } },
-      again = { { id = "h_again", text = "What else do you wish to know? The spirits of this swamp are restless, and so am I." } },
+      again = { { id = "h_again", text = "The spirits of this swamp are restless, and so am I." } },
       choices = {
         { text = "What sleeps under the temple?", next = "temple" },
         { text = "How did shamanism return to the orcs?", next = "return" },
@@ -651,7 +651,7 @@ P:NPC {
     },
     xwhy = {
       lines = {
-        { id = "xxwhy_0", text = "Because when I stop, I remember the camps. Walking keeps me free, even in a swamp." },
+        { id = "xxwhy_0", text = "The camps, friend. They come back whenever I stop. Walking keeps me free, even in a swamp." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -757,7 +757,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because an army that knows the land beats an army that is braver, and the Horde has learned that lesson in blood. Dispatch Commander Ruag wants to know every path an enemy could use to reach us." } },
+      lines = { { id = "w_default", text = "The Horde has learned this in blood: an army that knows the land beats an army that is braver. Dispatch Commander Ruag wants to know every path an enemy could use to reach us." } },
       choices = {
         { text = "Knowledge wins wars. Your work matters.", next = "BACK", reply = "Finally, someone who understands! Tell the grunts that, they laugh at me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Courage wins wars, not parchment.", next = "BACK", reply = "Courage drowns in a bog it didn't know was there. Remember that.", fx = { align = { order = -1 } } },
@@ -875,7 +875,7 @@ P:NPC {
       },
     },
     w8_mark2 = {
-      lines = { { id = "w8_mark2_a", text = "Because they want travellers to wander into the deep places near the temple, I think, and some of them do. If you see a path with no knots at all, turn back, even if it looks dry." } },
+      lines = { { id = "w8_mark2_a", text = "To lead travellers astray, I think, into the deep places near the temple, and some of them do wander in. If you see a path with no knots at all, turn back, even if it looks dry." } },
       choices = {
         { text = "I'll look for the knots.", next = "BACK" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -915,7 +915,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I know where the ground holds and where it swallows, and I lead the caravans and the new arrivals between Stonard and the roads. More grunts have been lost to the mire than to the trolls, and that is not a joke." } },
-      again = { { id = "h_again", text = "What else do you need to know? I know every dry path through these reeds, so ask." } },
+      again = { { id = "h_again", text = "I know every dry path through these reeds, so tell me what you need." } },
       choices = {
         { text = "How do you tell firm ground from mire?", next = "ground" },
         { text = "Which road out is safest?", next = "roads" },

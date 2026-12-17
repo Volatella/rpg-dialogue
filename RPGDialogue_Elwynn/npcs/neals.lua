@@ -94,8 +94,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because a barrel of our best red went sour the very night one of Drusilla La Salle's students wandered down here, and the brothers have long memories for wine. I'm sure it was a coincidence, but I'd still rather you drank upstairs." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because a barrel of our best red went sour the very night one of Drusilla La Salle's students wandered down here, and the brothers have long memories for wine. Your {pet} is standing right beside the new casks, so I'd ask you to take it upstairs before I have to explain another one." },
+        { id = "xlock_default", text = "The brothers have long memories for wine, and a barrel of our best red went sour the very night one of Drusilla La Salle's students wandered down here. I'm sure it was a coincidence, but I'd still rather you drank upstairs." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Your {pet} is standing right beside the new casks, for one thing. A barrel of our best red went sour the very night one of Drusilla La Salle's students wandered down here, so I'd ask you to take it upstairs before I have to explain another one." },
       },
       choices = {
         { text = "I'll respect the brothers' wishes and keep to the surface.", next = "BACK", reply = "Thank you, and the brothers will thank you too, though they'll not say it. The upstairs wine's quite good.", fx = { align = { light = 1 } } },
@@ -135,7 +135,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else, friend? The bells won't ring for an hour." },
-        { id = "h_again2", text = "Go on, I'm in no hurry. I'm rarely in a hurry, up here." },
+        { id = "h_again2", text = "I'm in no hurry, friend. I'm rarely in a hurry, up here." },
       },
       choices = {
         { text = "Tell me about the Abbey.", next = "abbey" },
@@ -240,7 +240,7 @@ P:NPC {
     },
     faith_none = {
       lines = {
-        { id = "fn_default", text = "Then you're the one who walks in, for somebody else. That's what the clerics did in the First War, unarmed, and they never once hung back." },
+        { id = "fn_default", text = "You're the one who walks in, for somebody else. The clerics did the same in the First War, unarmed, and they never once hung back." },
       },
       choices = {
         { text = "Then I'll be the one who walks in.", next = "BACK", reply = "Then the Light will be glad of you, and so will I. Walk in carefully, all the same.", fx = { align = { light = 1 }, trait = { brave = 1 } } },

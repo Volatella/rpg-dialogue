@@ -54,7 +54,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     op_r2 = {
-      lines = { { id = "op_r2_default", text = "Then you and I think alike, or near enough. The Earth Mother does not ask us to cut her for walls." } },
+      lines = { { id = "op_r2_default", text = "We think alike, you and I, or near enough. The Earth Mother does not ask us to cut her for walls." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     op_r3 = {
@@ -70,13 +70,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Only if we take as the tauren do, a little and with thanks, but the Warsong's saws don't know how. I've told Splintertree as much, and they listen politely and send more axes." } },
       choices = {
         { text = "The Warchief needs lumber. We obey, but we take wisely.", next = "BACK", reply = "Wisely, yes, and with thanks, as my people take from the plains. The Earth Mother will notice the difference.", fx = { align = { order = 1 } } },
-        { text = "Then I'll stand against the axes, even if Splintertree objects.", next = "BACK", reply = "Then you have a brave heart, and the Earth Mother will walk beside you. But be gentle with Splintertree too; they are only hungry.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then I'll stand against the axes, even if Splintertree objects.", next = "BACK", reply = "A brave heart, and the Earth Mother will walk beside it. But be gentle with Splintertree too; they are only hungry.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because you are here to fight in it, and a warrior who knows what they fight for fights better. The Warsong cut and the elves strike back, and I only ask that you remember the trees were here before either of us." } },
+      lines = { { id = "xwarcl_default", text = "The Earth Mother raised these trees long before either of us came, and you are here to fight among them. A warrior who knows what they fight for fights better. The Warsong cut and the elves strike back; I ask only that you remember." } },
       choices = {
         { text = "I'll remember. The forest deserves that much.", next = "BACK", reply = "Thank you, young one. A warrior who remembers what they fight over fights better, and wounds less.", fx = { align = { light = 1 } } },
         { text = "Trees don't win wars. I'm here to fight.", next = "BACK", reply = "Perhaps they don't, but they shelter the ones who do. I hope you'll remember that, even so.", fx = { align = { light = -1 } } },
@@ -119,7 +119,7 @@ P:NPC {
       },
       choices = {
         { text = "The Horde needs the lumber. That's the end of it.", next = "BACK", reply = "It is, perhaps, for the Warchief. But the forest will remember who took more than they needed.", fx = { align = { order = 1 } } },
-        { text = "We take too much. I've seen it.", next = "BACK", reply = "Then you have honest eyes, young one. I am glad someone in Splintertree sees it.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "We take too much. I've seen it.", next = "BACK", reply = "Honest eyes, young one. I am glad someone in Splintertree sees it.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "What would you have the Warsong do?", next = "war_s" },
       },
     },
@@ -149,8 +149,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, walking in this forest! Then you see what I see, and you know how it hurts to fight the kaldorei over trees we both love." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak softly; the forest is listening, and so are the ancestors." },
-        { id = "h_again2", text = "Ask, and then go and listen to the trees a while, as a calf listens to the herd." },
+        { id = "h_again", text = "The forest is listening, and so are the ancestors, so speak softly." },
+        { id = "h_again2", text = "When we are done, go and listen to the trees a while, as a calf listens to the herd." },
       },
       choices = {
         { text = "What do you think of the logging, Senani?", next = "op_ask" },
@@ -174,7 +174,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "w_default", text = "Because loving a forest means knowing all of it, teeth included. The beasts don't hate us; they test us, and I would rather we passed." },
+        { id = "w_default", text = "The beasts do not hate us; they test us, and I would rather we passed. Loving a forest means knowing all of it, teeth included." },
       },
       choices = {
         { text = "That's a good way to see it.", next = "BACK", fx = { affinity = 2, trait = { patient = 1 } } },
@@ -207,7 +207,7 @@ P:NPC {
     hnt_tamed = {
       lines = { { id = "hta_d", text = "Not wrong, if the beast chose you as much as you chose it. The Earth Mother made the hunter and the hunted to walk together sometimes, and a beast that leaves this forest beside you is still a child of it, so let it rest under trees when you can and it will thank you." } },
       choices = {
-        { text = "It came to me freely. I'm sure of it.", next = "BACK", reply = "Then you are blessed, and so is it. Walk with the Earth Mother, both of you.", fx = { affinity = 1 } },
+        { text = "It came to me freely. I'm sure of it.", next = "BACK", reply = "Blessed, both of you. Walk with the Earth Mother.", fx = { affinity = 1 } },
         { text = "I took it because I needed it.", next = "BACK", reply = "That is honest, and honesty is a beginning. Need can become friendship, if you feed it well and ask little.", fx = { trait = { stern = 1 } } },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Kaldorei druids do, because a wagon tips over awful easy when a bear walks into the ox team. I've lost four that way this season, and I've written each one down, so I'll know who to be angry at." } },
       choices = {
         { text = "They're defending their home. I'd do the same in their place.", next = "BACK", reply = "Maybe, but I'm not in their place, I'm in mine, and mine has four dead oxen in it. Still, I'll not argue.", fx = { align = { honor = 1 } } },
-        { text = "Then the wagons need guards who'll put those bears down.", next = "BACK", reply = "That's what I keep asking for, and nobody listens. Maybe they'll listen to you.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Then the wagons need guards who'll put those bears down.", next = "BACK", reply = "I keep asking for exactly that, and nobody listens. Maybe they'll listen to you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -525,8 +525,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A druid, mon. You be listening to dis forest more than any of us, so tell me, is it angry with da Horde or only with da axes?" },
       },
       again = {
-        { id = "h_again", text = "What else you be needin', mon? Keep your voice down out here." },
-        { id = "h_again2", text = "Ask it quick, mon. Last fella who stood here chattin' took an arrow in the backside, and he still be sittin' sideways." },
+        { id = "h_again", text = "Keep your voice down out here, mon, and tell me what you be needin'." },
+        { id = "h_again2", text = "Be quick, mon. Last fella who stood here chattin' took an arrow in the backside, and he still be sittin' sideways." },
       },
       choices = {
         { text = "Do the forest spirits warn the night elf runners about you?", next = "xhsham", when = { class = "SHAMAN" } },

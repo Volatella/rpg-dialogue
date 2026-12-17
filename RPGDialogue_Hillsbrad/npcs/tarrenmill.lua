@@ -51,7 +51,7 @@ P:NPC {
     },
 
     prej = {
-      lines = { { id = "prej_default", text = "Because most of them do, in the end, or they ask to pitch their tents upwind of us. The orcs call us allies in Orgrimmar and corpses in the field, and I stopped waiting for the difference to close." } },
+      lines = { { id = "prej_default", text = "Experience. The living run, in the end, or they ask to pitch their tents upwind of us. The orcs call us allies in Orgrimmar and corpses in the field. I stopped waiting for the difference to close." } },
       choices = {
         { text = "The Horde stands together. Your contempt only widens the gap.", next = "BACK", reply = "The gap was dug by others, and I only refuse to pretend it isn't there. When the orcs stand at our side in the field and not just in speeches, I'll mind my tongue.", fx = { align = { order = 1 } } },
         { text = "Then stop waiting. The Forsaken need nobody's approval.", next = "BACK", reply = "Spoken like one of the Dark Lady's own. We earned our freedom in the Undercity's mud, and we owe no one an apology for surviving.", fx = { align = { order = -1 } } },
@@ -247,7 +247,7 @@ P:NPC {
           text = "My watchers on the hill count the Alliance soldiers you've cut down, and the tally is long enough to make Southshore nervous. Good; I want them nervous." },
       },
       again = {
-        { id = "h_again", text = "What else? Be brief about it." },
+        { id = "h_again", text = "Be brief about it." },
         { id = "h_again2", text = "Continue. You are not dismissed yet." },
       },
       choices = {
@@ -329,7 +329,7 @@ P:NPC {
     },
     xorig_militia = {
       lines = {
-        { id = "xml_default", text = "Then you've seen this war from both ends of the same hill, and few of my Deathguard can say that. Southshore's militia will be full of your old neighbors. Can I trust you to fight them?" },
+        { id = "xml_default", text = "Few of my Deathguard have seen this war from both ends of the same hill. Southshore's militia will be full of your old neighbors. Can I trust you to fight them?" },
       },
       choices = {
         { text = "All of them, if need be. They'd not hesitate over me.", next = "BACK", reply = "No, they would not, and I'm glad you remember that. Your old neighbors buried you once already, and they'd do it again.", fx = { affinity = 2, align = { honor = -1 } } },
@@ -340,7 +340,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "w_default", text = "Because this was Lordaeron, and the living drove us out of it after we died for it. We do not ask for it back. We take it back." },
+        { id = "w_default", text = "We died for Lordaeron, and the living drove us out of it anyway. We do not ask for it back. We take it back." },
       },
       choices = {
         { text = "That's fair.", next = "BACK", fx = { affinity = 2 } },
@@ -420,7 +420,7 @@ P:NPC {
     },
     forsaken = {
       lines = {
-        { id = "fs_default", text = "Then you remember the stones, and the doors that shut in your face. Good; remember them when you walk into Hillsbrad." },
+        { id = "fs_default", text = "So you remember the stones, and the doors that shut in your face. Good; remember them when you walk into Hillsbrad." },
       },
       choices = {
         { text = "I remember.", next = "BACK", fx = { affinity = 2 } },
@@ -735,7 +735,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "We poison what the humans would plant, not what we stand on, or so the Society says. I'll admit the soil around my cauldrons hasn't sprouted anything in months, and only Umpi doesn't seem to mind." } },
       choices = {
         { text = "Then keep your poisons far from these hills.", next = "BACK", reply = "They're far from my own hills, if that helps. I've no hills of my own, actually, only this cellar and a frog.", fx = { align = { light = 1 } } },
-        { text = "A weapon is a weapon. Use it.", next = "BACK", reply = "That's what Faranell says, more or less, and with more paperwork. You'd fit in nicely down in the Undercity.", fx = { align = { light = -1 } } },
+        { text = "A weapon is a weapon. Use it.", next = "BACK", reply = "Faranell says much the same, with more paperwork. You'd fit in nicely down in the Undercity.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -792,8 +792,8 @@ P:NPC {
           text = "You die rather often, {class}, and each time you return a little more stubborn. If you ever care to donate a sample from the next time, I'd be fascinated to compare it with the last." },
       },
       again = {
-        { id = "h_again", text = "What else? Not that it matters." },
-        { id = "h_again2", text = "Go on; Umpi's listening too, since she has nothing better to do." },
+        { id = "h_again", text = "Something more? Not that it matters." },
+        { id = "h_again2", text = "Umpi's listening too, since she has nothing better to do." },
       },
       choices = {
         { text = "Why poison the very land the Horde fights for?", next = "druid_q", when = { class = "DRUID" } },
@@ -907,7 +907,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "Then you'll appreciate that I'm doing in a hut what Dalaran did in towers, only with less funding and more fumes. Don't tell me what the city looked like when you left it; I'd rather not have to feel anything about it." } },
+      lines = { { id = "xma_default", text = "Splendid, a Dalaran graduate; I'm doing in a hut what Dalaran did in towers, only with less funding and more fumes. Don't tell me what the city looked like when you left it; I'd rather not have to feel anything about it." } },
       choices = {
         { text = "I won't mention it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "What are you working on?", next = "work" },
@@ -1016,7 +1016,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If they do, nobody's told me, and I'd be the first to hear, since I hear everything at this bar. The old ones say the mill wheel still turns some nights with no water behind it, but the old ones say a great many things." } },
       choices = {
-        { text = "I'll go and listen at the mill, and leave the dead in peace.", next = "BACK", reply = "Then you'll find out if the old ones are right, which nobody else has bothered to do. Mind the wheel, though; it bites.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll go and listen at the mill, and leave the dead in peace.", next = "BACK", reply = "Somebody ought to find out if the old ones are right, and nobody else has bothered. Mind the wheel, though; it bites.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Restless spirits are useful. I'll set them against Southshore.", next = "BACK", reply = "Useful, maybe, though I'd not want to be the one to ask them. The dead don't take kindly to being told what to do, as I should know.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1025,7 +1025,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "All of them, really, since this is Tarren Mill and a Southshore scout could be outside any window. The rogues sit closest to the back door, which I've always considered sensible." } },
       choices = {
-        { text = "I'll sit near the back door too. Old habits.", next = "BACK", reply = "Then you'll have good company, and you'll be the first one out if Southshore comes knocking. Sensible people, rogues.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "I'll sit near the back door too. Old habits.", next = "BACK", reply = "Good company, and first out if Southshore comes knocking. Sensible people, rogues.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll sit in the open. I've nothing to hide.", next = "BACK", reply = "Brave, or careless, and I can never tell the difference with the living. Sit where you like, then, and I'll keep the back door oiled.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Shay.", next = "BACK" },
       },
@@ -1064,7 +1064,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've all night, and every night after it." },
-        { id = "h_again2", text = "Go on. The bar won't polish itself... well, it might, in this town." },
+        { id = "h_again2", text = "The bar won't polish itself... well, it might, in this town." },
       },
       choices = {
         { text = "Is there a place to stable a beast in Tarren Mill?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },

@@ -78,8 +78,8 @@ P:NPC {
           text = "Welcome, friend of the rock. I'm Jeeda, and I sell reagents up here, and don't you worry, there's no kodo in any of these jars." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, before the green jar starts bubbling again." },
-        { id = "h_again2", text = "Go on, I'm listening. The jars can sit still for a moment." },
+        { id = "h_again", text = "Quickly, before the green jar starts bubbling again." },
+        { id = "h_again2", text = "I'm listening. The jars can sit still for a moment." },
       },
       choices = {
         { text = "Let me see what you sell.", next = "BUSINESS" },
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "Some things shouldn't be caged, Jeeda. Remember that.", next = "BACK", reply = "I'll remember it, and if he ever takes me on, I'll tell him so to his face. An orc knows what a cage is better than anyone.", fx = { align = { light = 1 } } },
-        { text = "Power is learned the hard way. He's right.", next = "BACK", reply = "That's what I tell myself when I can't sleep. I'll learn it the hard way, then, and try not to think about the crying.", fx = { align = { light = -1 } } },
+        { text = "Power is learned the hard way. He's right.", next = "BACK", reply = "I tell myself so when I can't sleep. I'll learn it the hard way, then, and try not to think about the crying.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -143,7 +143,7 @@ P:NPC {
 
     camp = {
       lines = {
-        { id = "cp_default", text = "Because everyone who goes into these mountains needs something, and the rock is the only safe roof for miles. Jayka lets me have the upstairs room, so long as nothing I mix explodes again, which happened only the once." },
+        { id = "cp_default", text = "Jayka lets me have the upstairs room, so long as nothing I mix explodes again. It happened only the once! Everyone who goes into these mountains needs something, and the rock is the only safe roof for miles." },
       },
       choices = {
         { text = "What exploded?", next = "camp2" },
@@ -274,8 +274,8 @@ P:NPC {
           text = "Ey, a Darkspear! Sit, sit, cousin, and tell me how things be in Sen'jin Village, because up here everything be rock and spider." },
       },
       again = {
-        { id = "h_again", text = "What else you want to know, mon? The fire be warm and I ain't goin' anywhere." },
-        { id = "h_again2", text = "Ask away, mon, while the spiders be sleepin'." },
+        { id = "h_again", text = "De fire be warm and I ain't goin' anywhere, mon." },
+        { id = "h_again2", text = "While de spiders be sleepin', we can talk, mon." },
       },
       choices = {
         { text = "What does Jin'Zil do with all those ingredients?", next = "dd_forestmagic", when = { questDone = TODO_QUEST("Jin'Zil's Forest Magic") } },
@@ -439,7 +439,7 @@ P:NPC {
         { id = "dd_de_default", text = "No brew keep a fool alive, mon, and no brew kill a careful one. What I give you mend the body after, but the dying itself, dat be your choice every time you charge in first. Do you charge in first?" },
       },
       choices = {
-        { text = "Always. Somebody has to, and it might as well be me.", next = "BACK", reply = "Then you keep me in business, and the spirit healers too. I'll have a draught ready when you come back.", fx = { align = { order = -1 } } },
+        { text = "Always. Somebody has to, and it might as well be me.", next = "BACK", reply = "Heh, you keep me in business, and de spirit healers too. I'll have a draught ready when you come back.", fx = { align = { order = -1 } } },
         { text = "Not anymore. I've learned to wait for my moment.", next = "BACK", reply = "Good, dat be wisdom, and wisdom cost less than my draughts. Come back anyway, mon, because I like the company.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Ken'zigla.", next = "BACK" },
       },
@@ -458,8 +458,8 @@ P:NPC {
           text = "Dogran be on his feet, they say, and cursing the quilboar already. That be the best sign there is, mon, because the dyin' don't curse." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Speak while it simmers." },
-        { id = "h_again2", text = "Ask, den. De pot don't mind, mon, and neither do I." },
+        { id = "h_again", text = "It simmers, mon, so talk while it does." },
+        { id = "h_again2", text = "Neither de pot nor me be in a hurry, mon." },
       },
       choices = {
         { text = "Can your brews keep me from dying so often?", next = "dd_deaths", when = { deaths = { min = 6 } } },
@@ -551,7 +551,7 @@ P:NPC {
     },
 
     xherb = {
-      lines = { { id = "xh_default", text = "Then you know bitterroot be bitter for a reason, mon, and that the reason be it wants to stay in the ground. Pick it at dawn, wet with the dew, and it give up more of what you want." } },
+      lines = { { id = "xh_default", text = "You know bitterroot be bitter for a reason, mon, and that the reason be it wants to stay in the ground. Pick it at dawn, wet with the dew, and it give up more of what you want." } },
       choices = {
         { text = "I'll remember that.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "I have another question for you.", next = "BACK" },

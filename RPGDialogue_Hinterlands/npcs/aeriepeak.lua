@@ -271,7 +271,7 @@ P:NPC {
           text = "My riders tell me the troll drums at Jintha'Alor and Shadra'Alor have gone quieter, an' that a stranger's been doin' the quietin'. I like a guest who leaves the Hinterlands tidier than they found it." },
       },
       again = {
-        { id = "h_again", text = "What else? Out wi' it, for I've trolls tae think about!" },
+        { id = "h_again", text = "Out wi' it, for I've trolls tae think about!" },
         { id = "h_again2", text = "Ha! More questions, an' I like a curious one, so go on." },
       },
       choices = {
@@ -677,7 +677,7 @@ P:NPC {
     },
     dw_bronze2 = {
       lines = {
-        { id = "dw_bronze2_default", text = "Because yer grandsires threw mine out o' Ironforge after the War o' the Three Hammers, an' Grim Batol was cursed under us after that. We built this place out o' nothin' on a cliff, an' now Ironforge calls us allies an' sends us its paperwork." },
+        { id = "dw_bronze2_default", text = "Ask yer grandsires. They threw mine out o' Ironforge after the War o' the Three Hammers, an' Grim Batol was cursed under us after that. We built this place out o' nothin' on a cliff, an' now Ironforge calls us allies an' sends us its paperwork." },
       },
       choices = {
         { text = "The Wildhammers stood with Ironforge in the Second War, though.", next = "BACK", reply = "Aye, we did, an' our riders fought the Horde's dragons over Khaz Modan while yer lot held the gates. Allies, then, an' cousins, but never subjects." },
@@ -994,7 +994,7 @@ P:NPC {
     dw_exile = {
       narr = "He turns his clouded eyes to the south, as if he could see past the hills.",
       lines = {
-        { id = "dw_exile_default", text = "Because the stone o' Grim Batol turned against us. The Dark Iron witch Modgud fell at its gates, an' her death poisoned the mountain, so the spirits there began tae sicken, an' my grandsire's grandsire led the clan out tae where the wind was clean." },
+        { id = "dw_exile_default", text = "The stone o' Grim Batol turned against us. The Dark Iron witch Modgud fell at its gates, an' her death poisoned the mountain. The spirits there began tae sicken, so my grandsire's grandsire led the clan out tae where the wind was clean." },
       },
       choices = {
         { text = "The Wildhammers should take Grim Batol back one day.", next = "BACK", reply = "One day, maybe, when the stone has forgotten its pain. That's no' a thing ye do wi' hammers, though Falstad would like tae try.", fx = { align = { order = 1 } } },
@@ -1189,10 +1189,10 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because it takes an' doesnae ask, the same as the Vilebranch blood rites, though cleaner. A Wildhammer asks the storm before he rides it, an' a mage grabs the lightnin' by the tail an' hopes for the best." } },
+      lines = { { id = "xmage_default", text = "A Wildhammer asks the storm before he rides it. A mage grabs the lightnin' by the tail an' hopes for the best. Their magic takes an' doesnae ask, the same as the Vilebranch blood rites, though cleaner." } },
       choices = {
         { text = "Asking first is wiser. I'll keep that in mind.", next = "BACK", reply = "Good. Ask, an' ye'll be surprised how often the world says yes. I asked the wind for my first gryphon, an' she landed on my roof the next mornin'.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Power answers to whoever's strong enough to take it.", next = "BACK", reply = "That's what the Vilebranch think too, an' look where it's led them. Mind yerself.", fx = { align = { order = -1 } } },
+        { text = "Power answers to whoever's strong enough to take it.", next = "BACK", reply = "The Vilebranch think the same, an' look where it's led them. Mind yerself.", fx = { align = { order = -1 } } },
         { text = "I'll leave the spirits be. Something else.", next = "BACK" },
       },
     },
@@ -1311,7 +1311,7 @@ P:NPC {
       },
     },
     dd_sharpbeak = {
-      lines = { { id = "dd_sharpbeak_default", text = "Because a Wildhammer an' his gryphon are bound closer than brothers, an' every rider here's lost a bird or feared it. When the trolls took young Sharpbeak, the whole Peak felt it in their bellies, an' ye gave them a reason tae smile again." } },
+      lines = { { id = "dd_sharpbeak_default", text = "Have ye ever seen a rider lose his bird? A Wildhammer an' his gryphon are bound closer than brothers. When the trolls took young Sharpbeak, the whole Peak felt it in their bellies, an' ye gave them a reason tae smile again." } },
       choices = {
         { text = "Any creature that loyal deserves rescuing. I'd do it again.", next = "BACK", reply = "Spoken like a Wildhammer, whatever ye were born. The riders'll no' forget it, an' neither will I.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "It was a job, and the Peak paid well for it.", next = "BACK", reply = "Aye, well, keep that last bit tae yerself in here, or ye'll be drinkin' alone. The birds dinnae care, but the riders do.", fx = { align = { light = -1 } } },
@@ -1341,7 +1341,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "In their own way, aye. They don't have the Moon or yer Circle, but they speak tae the winds an' the earth, an' they'd never cut down a tree without a word of thanks. Ironforge thinks it's all superstition, mind." } },
       choices = {
-        { text = "Ironforge is wrong. The Wildhammer have the right of it.", next = "BACK", reply = "That's what they'd say, aye, an' they'd buy ye a round for it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Ironforge is wrong. The Wildhammer have the right of it.", next = "BACK", reply = "They'd say so too, aye, an' they'd buy ye a round for it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Each people honours the land in their own way.", next = "BACK", reply = "That's a druid's answer if ever I heard one. The Wildhammer would agree, mostly.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

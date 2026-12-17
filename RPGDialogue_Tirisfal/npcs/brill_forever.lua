@@ -55,7 +55,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more you'd like to work through? Take your time over it." },
-        { id = "h_again2", text = "Ask what you need to. I have time, and the Light has patience." },
+        { id = "h_again2", text = "I have time, and the Light has patience." },
       },
       choices = {
         { text = "I'd like to train, Shari.", next = "BUSINESS", when = { class = "PALADIN" } },
@@ -77,7 +77,7 @@ P:NPC {
         { id = "o_default", key = true, text = "It's only through community and shared faith that we'll come into our full strength, and so we've begun a paladin order of our own here in Tirisfal. Our monastery is Bandarion Keep, on the bluffs at the edge of the Whispering Woods, and Danitha Morr leads it." },
       },
       again = {
-        { id = "o_again", text = "What else would you know of the Keep?" },
+        { id = "o_again", text = "There's more to tell of the Keep, if you want it." },
       },
       choices = {
         { text = "Who is Danitha Morr?", next = "danitha" },
@@ -137,7 +137,7 @@ P:NPC {
     why_order = {
       big = true,
       lines = {
-        { id = "wo_default", text = "Because a paladin alone in Forsaken lands is a curiosity at best and a threat at worst. Together we're an order with a purpose, and an order can prove to the Dark Lady's people that the Light in us serves them, which one stray knight could never do." },
+        { id = "wo_default", text = "One stray knight proves nothing to the Dark Lady's people; alone in Forsaken lands, a paladin is a curiosity at best and a threat at worst. Together we're an order with a purpose, and an order can prove to them that the Light in us serves them." },
       },
       choices = {
         { text = "The Forsaken need protectors. Your order should serve them.", next = "order", fx = { affinity = 1, align = { order = 1 } } },
@@ -411,7 +411,7 @@ P:NPC {
     },
     camp = {
       lines = {
-        { id = "c_default", text = "Because the fire comes first! Cooking isn't only about tasty food; it's the foundation of your camp, and once you can build a proper fire, you can set up camp anywhere out in the wilderness, rain or Scourge permitting." },
+        { id = "c_default", text = "Ha! Ask any trapper what comes first and he'll tell you: the fire! Cooking isn't only about tasty food; it's the foundation of your camp, and once you can build a proper fire, you can set up camp anywhere out in the wilderness, rain or Scourge permitting." },
       },
       choices = {
         { text = "Then I'll learn to build a proper fire.", next = "BACK", fx = { affinity = 1 } },
@@ -480,7 +480,7 @@ P:NPC {
     },
     w3_pool = {
       lines = {
-        { id = "w3_pool_1", text = "Because then one of us would have to admit the other was better at it, and neither of us is ready for that. Besides, half the fun of Brill is wondering what he knows that I don't." },
+        { id = "w3_pool_1", text = "Neither of us is ready to admit the other was better at it, that's the trouble. Besides, half the fun of Brill is wondering what he knows that I don't." },
       },
       choices = {
         { text = "I'll keep out of it. Something else.", next = "BACK" },
@@ -542,8 +542,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else you'd like to know about the neighbours? I've a new one to tell you about." },
-        { id = "h_again2", text = "Go on, I've the whole street to watch and I can still spare you an ear." },
-        { id = "h_again3", text = "What else? Ask quickly, somebody's just come out of the town hall looking guilty." },
+        { id = "h_again2", text = "I've the whole street to watch, and I can still spare you an ear." },
+        { id = "h_again3", text = "Quick, somebody's just come out of the town hall looking guilty." },
       },
       choices = {
         { text = "Who passes through Brill these days?", next = "who" },

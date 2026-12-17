@@ -51,7 +51,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Are you still here? Still looking? Ask, then, but face the wall while you do." },
-        { id = "h_again2", text = "Speak, if you must. It's been so long since anyone spoke to me kindly." },
+        { id = "h_again2", text = "It's been so long since anyone spoke to me kindly. Stay a little." },
       },
       choices = {
         { text = "What happened to you, Mary?", next = "story" },
@@ -218,8 +218,8 @@ P:NPC {
           text = "A dwarf! I don't suppose you brought a few more of your cousins? The commander would trade a month's rations for a squad of Ironforge rifles." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time; the woods keep me awake regardless." },
-        { id = "h_again2", text = "Ask, {class}. A man on watch is glad of talk." },
+        { id = "h_again", text = "I've time; the woods keep me awake regardless." },
+        { id = "h_again2", text = "A man on watch is glad of talk, {class}." },
       },
       choices = {
         { text = "I've been clearing the roads for the Watch, Dodds.", next = "dd_dodds_w", when = { questDone = TODO_QUEST("The Night Watch") } },

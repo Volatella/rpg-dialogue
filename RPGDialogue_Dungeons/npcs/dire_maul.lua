@@ -147,7 +147,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "st_default", text = "Because a library without a keeper becomes a ruin with paper in it. Someone must remember where each book belongs, and why it was written, and who was foolish enough to ignore it." } },
+      lines = { { id = "st_default", text = "Have you ever seen a library with no keeper? It becomes a ruin with paper in it. Someone must remember where each book belongs, and why it was written, and who was foolish enough to ignore it." } },
       choices = {
         { text = "Then I'll help free the city from Immol'thar.", next = "BACK", reply = "Freeing it would end the prince's hold, and perhaps my watch with it. Do it anyway. I have kept these shelves long enough to want rest.", fx = { align = { light = 1 } } },
         { text = "The prince's power could serve better hands.", next = "BACK", reply = "That is exactly what the prince said before he bound the demon. I would think carefully about whose hands you mean.", fx = { align = { light = -1 } } },
@@ -285,7 +285,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am called Ironbark. I grew here when the elves first raised these walls, and I have watched the satyrs twist my brothers into the Warpwood things you passed on your way in." },
       },
       again = {
-        { id = "h_again", text = "Speak again, small one. I am listening, slowly." },
+        { id = "h_again", text = "I am listening, small one, slowly." },
         { id = "h_again2", text = "Hmm. More words?" },
       },
       choices = {
@@ -448,7 +448,7 @@ P:NPC {
         { id = "h_nelf", when = { race = "NightElf" }, text = "You know of my people, child of the moon, though your druids would rather you forgot us. I am one of the Shen'dralar, and I have watched this city wither from within." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. I have had ten thousand years to think of the answers." },
+        { id = "h_again", text = "Ten thousand years I have had to think of the answers." },
         { id = "h_again2", text = "There is more, if you would hear it." },
       },
       choices = {
@@ -490,7 +490,7 @@ P:NPC {
     treasure = {
       lines = { { id = "t_default", text = "The Shen'dralar hid a treasure beneath the library stair, set aside for a day we hoped would never come. If you free us, it is yours, for there will be no one left to guard it." } },
       choices = {
-        { text = "I'd do it without reward.", next = "BACK", reply = "Then you are better than most who have come here, and better than many of us." },
+        { text = "I'd do it without reward.", next = "BACK", reply = "You are better than most who have come here, and better than many of us." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -609,7 +609,7 @@ P:NPC {
       },
     },
     trade = {
-      lines = { { id = "t_default", text = "Because we are few, and the demon that feeds us is weakening the pylons. Outsiders bring back what we have lost, and in time, perhaps, they will free us from what we have made." } },
+      lines = { { id = "t_default", text = "Outsiders bring back what we have lost. We are few, and the demon that feeds us is weakening the pylons; in time, perhaps, they will free us from what we have made." } },
       choices = {
         { text = "Your knowledge should be shared freely.", next = "BACK", reply = "Freely given knowledge is freely squandered. That is a lesson my people learned at great cost.", fx = { align = { order = -1 } } },
         { text = "Some knowledge is best kept guarded.", next = "BACK", reply = "Just so. Perhaps you are wiser than your boots suggest.", fx = { align = { order = 1 } } },
@@ -771,7 +771,7 @@ P:NPC {
       },
     },
     xrejoin = {
-      lines = { { id = "xre_default", text = "Because the kaldorei of Darnassus would remember who we are and what we did, and so would we. Some here say pride keeps us in these halls, and some say shame, and I have never been sure which." } },
+      lines = { { id = "xre_default", text = "Pride, some here say, keeps us in these halls, and some say shame, and I have never been sure which. The kaldorei of Darnassus would remember who we are and what we did, and so would we." } },
       choices = {
         { text = "Pride. You should swallow it and go home.", next = "BACK", reply = "Bluntly put, and perhaps true. I will not repeat it to the prince.", fx = { align = { order = -1 } } },
         { text = "You keep your vows to this place. That's honourable.", next = "BACK", reply = "Honourable, or merely stubborn. I suppose they look much the same from outside.", fx = { align = { order = 1 } } },
@@ -879,7 +879,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I am Mykos, and the lore of paladins, warlocks and hunters falls to me. An odd company of subjects, I know, but the Shen'dralar collect everything." } },
       again = {
-        { id = "h_again", text = "What else can I tell you? Few come so far into the library, and fewer still ask good questions." },
+        { id = "h_again", text = "Few come so far into the library, and fewer still ask good questions, so continue." },
         { id = "xh_again2", text = "Ah, you again. I was hoping someone would come and interrupt my cataloguing." },
       },
       choices = {
@@ -983,7 +983,7 @@ P:NPC {
     },
     x6_precious2 = {
       lines = {
-        { id = "x6_precious2_l0", text = "Because the sea it came from no longer exists, outsider, and the city on its shore lies at the bottom of a different sea. When I hold the jar, I can almost remember the smell, and that is worth more to me than any feast." },
+        { id = "x6_precious2_l0", text = "When I hold the jar, I can almost remember the smell. The sea it came from no longer exists, outsider, and the city on its shore lies at the bottom of a different sea. That is worth more to me than any feast." },
       },
       choices = {
         { text = "Then keep it sealed.", next = "BACK" },
@@ -1017,7 +1017,7 @@ P:NPC {
       },
     },
     w8_tab2 = {
-      lines = { { id = "w8_tab2_a", text = "Because it means they have forgotten what a feast was, outsider, and a people that forgets its feasts will soon forget its songs. I keep one bottle of the old wine in the cellar, for the day the demon is gone, and I do not know who I will pour it for." } },
+      lines = { { id = "w8_tab2_a", text = "One bottle of the old wine waits in the cellar for the day the demon is gone, and I do not know who I will pour it for. They have forgotten what a feast was, outsider, and a people that forgets its feasts will soon forget its songs." } },
       choices = {
         { text = "Perhaps for yourself.", next = "BACK" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1151,7 +1151,7 @@ P:NPC {
     },
     x6_why2 = {
       lines = {
-        { id = "x6_why2_l0", text = "Then you are rarer than you know, and Lydros will like you. Keep your hands off the shelves without his leave, and I will not have to show you how quickly a Zealot can cross a hall." },
+        { id = "x6_why2_l0", text = "Rarer than you know, and Lydros will like you. Keep your hands off the shelves without his leave, and I will not have to show you how quickly a Zealot can cross a hall." },
       },
       choices = {
         { text = "Understood.", next = "BACK" },
@@ -1185,10 +1185,10 @@ P:NPC {
       lines = { { id = "h_default", key = true, text = "I guard the Athenaeum for Prince Tortheldrin and the house of the Shen'dralar. Outsiders come and go now, and I watch every one of them." } },
       again = {
         { id = "h_again", text = "Is there more you wish to say, outsider?" },
-        { id = "xh_again2", text = "Speak quickly, outsider. I am watching the door as well as you." },
+        { id = "xh_again2", text = "Be quick, outsider. I am watching the door as well as you." },
       },
       choices = {
-        { text = "Why so suspicious?", next = "wary" },
+        { text = "You treat me like an enemy.", next = "wary" },
         { text = "Your prince feeds your people to a demon.", next = "prince" },
         { text = "How long have you guarded this place?", next = "xlong" },
         { text = "What threatens the Athenaeum most?", next = "xthreat" },
@@ -1202,14 +1202,14 @@ P:NPC {
       },
     },
     wary = {
-      lines = { { id = "w_default", text = "Because ogres sit in our gardens and satyrs foul our groves, and every outsider claims to come in peace. My people survived ten thousand years by trusting no one." } },
+      lines = { { id = "w_default", text = "Ten thousand years, outsider, and my people survived every one of them by trusting no one. Ogres sit in our gardens and satyrs foul our groves, and every outsider claims to come in peace." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     prince = {
       lines = { { id = "p_default", text = "The prince keeps us alive, and that is more than your kind ever did for us. Speak against him again within these walls and you will not leave them." } },
       choices = {
         { text = "Loyalty to a murderer is no virtue.", next = "BACK", reply = "Loyalty is all the Shen'dralar have left, outsider. Do not presume to judge it.", fx = { align = { order = -1 } } },
-        { text = "A guard keeps his oath. I respect that.", next = "BACK", reply = "Then you understand more than most who pass through here.", fx = { align = { order = 1 } } },
+        { text = "A guard keeps his oath. I respect that.", next = "BACK", reply = "Few who pass through here understand that much.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1334,8 +1334,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I'm Falrin Treeshaper, and I know a charm or two that most folk have long forgotten. I keep to this library because the books are here, and because the ogres who killed my brother are close enough to hate." } },
       again = {
-        { id = "h_again", text = "What else? Ask it and be done, because I've ogres to hate and little patience to spare." },
-        { id = "h_again2", text = "Go on, then, I'm listening, which is more than the Shen'dralar ever do." },
+        { id = "h_again", text = "Get it said, because I've ogres to hate and little patience to spare." },
+        { id = "h_again2", text = "I'm listening, which is more than the Shen'dralar ever do." },
       },
       choices = {
         { text = "Who is your old friend?", next = "anthion" },
@@ -1358,7 +1358,7 @@ P:NPC {
       },
     },
     anthion2 = {
-      lines = { { id = "a2_default", text = "Because I have a particular way of aggravating people, and his banner needs exactly that. Even so, I don't give out favours freely, not even to an old friend's errand runner." } },
+      lines = { { id = "a2_default", text = "Honestly? I have a particular way of aggravating people, and his banner needs exactly that. Call it charm. Even so, I don't give out favours freely, not even to an old friend's errand runner." } },
       choices = {
         { text = "Name your price, then.", next = "vendetta" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1403,7 +1403,7 @@ P:NPC {
       },
     },
     yleave = {
-      lines = { { id = "ylv_default", text = "Because the books here hold more of the Highborne's lost charms than any library in Kalimdor, and the elves who might guard them would only lock them away. Should knowledge like that be kept safe, or put to use?" } },
+      lines = { { id = "ylv_default", text = "Here's a puzzle for you. The books here hold more of the Highborne's lost charms than any library in Kalimdor, and the elves who might guard them would only lock them away. Should knowledge like that be kept safe, or put to use?" } },
       choices = {
         { text = "Lock it away. Highborne magic ruined the world.", next = "BACK", reply = "You sound like a Darnassian. I'll not argue, but I'll not stop.", fx = { align = { order = 1 } } },
         { text = "Use it. Knowledge locked up is wasted.", next = "BACK", reply = "Exactly what I tell myself, every night, in this damp room.", fx = { align = { order = -1 } } },
@@ -1486,7 +1486,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Mistwalker, an elder of the ancient ways, and each year at the Lunar Festival I wait here to greet those who seek the wisdom of their ancestors. Few come so deep into these ruins, but those who do are always remembered." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "A child of the Earth Mother, so far from the plains. I am Mistwalker, and the ancestors watch you here as surely as they do in Mulgore." },
       },
-      again = { { id = "h_again", text = "Ask, child. The festival lasts only a little while." } },
+      again = { { id = "h_again", text = "The festival lasts only a little while, child, so let us talk." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
         { text = "Why wait in a place like this?", next = "why" },
@@ -1516,11 +1516,11 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the Highborne of this city were ancestors too, foolish and proud as they were. Someone must remember them, and I would rather it be an elder than the ogres." } },
+      lines = { { id = "w_default", text = "Better an elder than the ogres. The Highborne of this city were ancestors too, foolish and proud as they were, and someone must remember them." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     coin = {
-      lines = { { id = "c_default", text = "Then you have honoured me, and I will honour you in turn. Take this coin of ancestry with my blessing, and may it carry you safely out of these halls." } },
+      lines = { { id = "c_default", text = "You have honoured me, and I will honour you in turn. Take this coin of ancestry with my blessing, and may it carry you safely out of these halls." } },
       choices = { { text = "Thank you, elder.", next = "BACK", fx = { affinity = 1 } } },
     },
     tauren = {

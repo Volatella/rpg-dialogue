@@ -65,8 +65,8 @@ P:NPC {
           text = "The Explorers' League! Your people send me rubbings of tablets now and then, and they're always smudged in the one place that matters." },
       },
       again = {
-        { id = "h_again", text = "What else? I have a moment, possibly two, before someone comes asking for something I've misfiled." },
-        { id = "h_again2", text = "Go on, ask away. It's pleasant to be asked something I can actually answer." },
+        { id = "h_again", text = "I have a moment, possibly two, before someone comes asking for something I've misfiled." },
+        { id = "h_again2", text = "How refreshing. It's pleasant to be asked something I can actually answer." },
         { id = "h_again3", text = "Anything more? Do say, before I forget what I was doing, which happens more than I'd like." },
       },
       choices = {
@@ -101,7 +101,7 @@ P:NPC {
     },
     mz_me_why = {
       lines = {
-        { id = "mzmw_default", text = "Because a kingdom that forgets how it nearly died will find a way to do it again. And because young Khadgar was his apprentice, and he would never forgive me if I let a page of it go to the fire." },
+        { id = "mzmw_default", text = "Ask any old soldier what a kingdom does once it forgets how it nearly died. It finds a way to do it again. And young Khadgar was his apprentice, and he would never forgive me if I let a page of it go to the fire." },
       },
       choices = {
         { text = "That's a good reason.", next = "BACK", reply = "One of the few I have. Mind you, the case stays locked.", fx = { affinity = 1 } },
@@ -235,7 +235,7 @@ P:NPC {
         { id = "mf_default", text = "Not forgotten, never that, only buried. Since all these strange happenings began, every lord and captain in Stormwind wants a book, a map or an opinion by Tuesday, and a quiet man at the edge of the world gets pushed to the bottom of the pile." },
       },
       choices = {
-        { text = "The man watching the Portal should come first.", next = "BACK", reply = "That's what I keep saying, but the man watching the Portal doesn't have a seat at court. I'll keep looking for those essays, I promise you.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The man watching the Portal should come first.", next = "BACK", reply = "I keep saying so, but the man watching the Portal doesn't have a seat at court. I'll keep looking for those essays, I promise you.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Stormwind's lords keep the city standing. They come first.", next = "BACK", reply = "They keep it standing, I'll grant, and they do love to remind me of it while they wait for their maps. Nethergarde can wait a day, I suppose.", fx = { align = { order = 1 } } },
         { text = "What strange happenings?", next = "happenings" },
       },
@@ -271,7 +271,7 @@ P:NPC {
     },
     dellis_why = {
       lines = {
-        { id = "dw_default", text = "Because he asked, and because there was nobody else, and because I believed a young man ought to see the world at least once. I've since revised that belief, and Dellis has revised it more firmly than I have." },
+        { id = "dw_default", text = "I was younger then, and I believed a young man ought to see the world at least once. He asked, and there was nobody else. I've since revised that belief, and Dellis has revised it more firmly than I have." },
       },
       choices = {
         { text = "He'll be better for having tried.", next = "BACK", fx = { affinity = 1 } },
@@ -300,7 +300,7 @@ P:NPC {
     -- Dangerous books
     danger = {
       lines = {
-        { id = "da_default", text = "Because some of these books aren't books at all, not really; they're spells someone wrote down and bound in leather. In the right hands they're learning, and in the wrong hands they're a fire, or worse, a door." },
+        { id = "da_default", text = "Some of these books aren't books at all, not really. They're spells someone wrote down and bound in leather. In the right hands they're learning, and in the wrong hands they're a fire, or worse, a door." },
         { id = "da_warlock", when = { class = "WARLOCK" },
           text = "You of all people know why, I think. Some of these volumes would teach you things you'd want to know, and that is precisely the trouble with them." },
       },

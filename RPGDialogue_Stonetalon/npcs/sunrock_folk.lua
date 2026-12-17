@@ -38,7 +38,7 @@ P:NPC {
         { id = "dd_fa_default", text = "It happens to everyone in Stonetalon at least once, and to the young and hurried twice. The paths are old and narrow and the wind pushes from the side, so a careless step becomes a long drop, and my riders would have carried you down for a few coins." },
       },
       choices = {
-        { text = "I'd rather climb my own way. Falling's part of it.", next = "BACK", reply = "Then you are as stubborn as the mountain, and the mountain is older than you. I suppose the spirit healer will see you again.", fx = { align = { order = -1 } } },
+        { text = "I'd rather climb my own way. Falling's part of it.", next = "BACK", reply = "As stubborn as the mountain, and the mountain is older than you. I suppose the spirit healer will see you again.", fx = { align = { order = -1 } } },
         { text = "Next time I'll pay for a wind rider.", next = "BACK", reply = "That is wise, and the riders will be glad of the work. They will only try to bite you once, as I said.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Tharm.", next = "BACK" },
       },
@@ -55,8 +55,8 @@ P:NPC {
           text = "Welcome, child of the Earth Mother; may the winds be kind to you. I am Tharm, and I keep the wind riders on this rock, as I kept them on the mesas of Thunder Bluff." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? The riders are fed, so I have a moment." },
-        { id = "h_again2", text = "Ask, then, but stand clear of that one on the end, for the west wind has put her in a mood." },
+        { id = "h_again", text = "The riders are fed, so I have a moment." },
+        { id = "h_again2", text = "Stand clear of that one on the end, for the west wind has put her in a mood." },
       },
       choices = {
         { text = "I fell from a cliff, Tharm. It happens.", next = "dd_falling", when = { deathCause = "falling" } },
@@ -258,7 +258,7 @@ P:NPC {
     },
     gv_ca_break = {
       lines = {
-        { id = "gvck_default", text = "That's what my hands want to do, every time I find a trap. I broke out of a cage myself once, long ago, and nobody gave me leave to do it. If I find their pens in the woods, I won't ask Sun Rock's permission and I won't be sorry, and the beasts won't care whose word I had." },
+        { id = "gvck_default", text = "My hands want to do exactly that, every time I find a trap. I broke out of a cage myself once, long ago, and nobody gave me leave to do it. If I find their pens in the woods, I won't ask Sun Rock's permission and I won't be sorry, and the beasts won't care whose word I had." },
       },
       choices = {
         { text = "The beasts won't care, and neither will I.", next = "BACK" },
@@ -275,8 +275,8 @@ P:NPC {
           text = "Welcome, tauren; this is your people's rock, and I only keep its stables. I'm Gereck, and if you carry a companion, I'll watch over it like one of my own wolves." },
       },
       again = {
-        { id = "h_again", text = "What else? The pens are quiet enough for now." },
-        { id = "h_again2", text = "Ask, then. The beasts don't mind talk, so long as nobody shouts." },
+        { id = "h_again", text = "The pens are quiet enough for now. Ask." },
+        { id = "h_again2", text = "Beasts don't mind talk, so long as nobody shouts." },
       },
       choices = {
         { text = "Do the goblins at Windshear Crag trouble the beasts here?", next = "gv_cages" },
@@ -296,7 +296,7 @@ P:NPC {
       lines = { { id = "w5_worst_l", text = "A wolf from the Charred Vale, half his fur burned off, who came in with a hunter who'd carried him on her back the last five miles. He wouldn't let anyone near him for a week. Now he follows me around the pens like a pup." } },
       choices = {
         { text = "What changed his mind?", next = "w5_worst2" },
-        { text = "My companion was hurt once. Patience brought him back.", next = "BACK", when = { class = "HUNTER" }, reply = "Then you know. Patience and quiet. Nothing else works." },
+        { text = "My companion was hurt once. Patience brought him back.", next = "BACK", when = { class = "HUNTER" }, reply = "You know, then. Patience and quiet. Nothing else works." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -362,7 +362,7 @@ P:NPC {
         { id = "bo_default", text = "I handled wolves for the clans before the camps, and the camps taught me what a chain does to anything with a heart. A beast who walks beside you by choice honors you, and one held only by fear shames you both, so which kind walks with you, {class}?" },
       },
       choices = {
-        { text = "Mine walks with me by choice, and I honor that.", next = "BACK", reply = "Then you're a better hunter than most, {class}. I can see it in the way it watches you, even now.", fx = { align = { light = 1 } } },
+        { text = "Mine walks with me by choice, and I honor that.", next = "BACK", reply = "A better hunter than most, {class}. I can see it in the way it watches you, even now.", fx = { align = { light = 1 } } },
         { text = "A beast follows the strongest. That's the way of things.", next = "BACK", reply = "Strength holds a beast for a while, but it doesn't keep it. I wore chains once, and the day they came off, I didn't stay.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -390,7 +390,7 @@ P:NPC {
     kodo2 = {
       lines = { { id = "kd2_default", text = "Ha! It does, and the tauren say the same about me. The caravan kodos stay with me a night before they go back down, and I rub their feet with fat and talk to them about the Barrens, which they seem to like. A beast misses the plains same as anyone." } },
       choices = {
-        { text = "I'm an orc. We'd all sooner die than turn round.", next = "BACK", reply = "Then you and the kodos will get on fine. Go on, stubborn one.", when = { race = "Orc" } },
+        { text = "I'm an orc. We'd all sooner die than turn round.", next = "BACK", reply = "Ha! You and the kodos will get on fine. Go on, stubborn one.", when = { race = "Orc" } },
         { text = "I have another question for you, Gereck.", next = "BACK" },
       },
     },

@@ -79,7 +79,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quick; the forge is getting cold." },
-        { id = "h_again2", text = "Ask, then. I'm hammering either way." },
+        { id = "h_again2", text = "I'm hammering either way, so you may as well talk." },
       },
       choices = {
         { text = "Show me your wares.", next = "BUSINESS" },
@@ -281,7 +281,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The bread won't watch itself, and the goblins will if I let them." },
-        { id = "h_again2", text = "Speak. My hands are full, not my ears." },
+        { id = "h_again2", text = "My hands are full, not my ears." },
       },
       choices = {
         { text = "Bread is for any hungry orc, even a Blackrock one.", next = "BACK", reply = "Even a Blackrock? Hmph. You have a bigger heart than me, but I won't call it a weak one.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -310,7 +310,7 @@ P:NPC {
     },
 
     w9_hands2 = {
-      lines = { { id = "w9_hands2_d", text = "Because a baker who can't feel the bread can't tell when it's done, and a burn heals, but bad bread is remembered. My mother baked in the camps with hands worse than mine, and the guards never once tasted a bad loaf from her." } },
+      lines = { { id = "w9_hands2_d", text = "Bad bread is remembered, and a burn heals. A baker who can't feel the bread can't tell when it's done. My mother baked in the camps with hands worse than mine, and the guards never once tasted a bad loaf from her." } },
       choices = {
         { text = "She taught you well.", next = "BACK", reply = "She did. Eat, and you'll taste it." },
         { text = "Let me ask you about something else.", next = "BACK" },

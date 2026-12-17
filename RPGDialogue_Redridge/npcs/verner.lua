@@ -94,8 +94,8 @@ P:NPC {
     xlock = {
       lines = { { id = "xlo_default", text = "I've heard that, and I've melted Blackrock blades that hissed in the quench like a cat in a bath. Bring me their steel if you like, but I'll be the one deciding what goes in the fire." } },
       choices = {
-        { text = "Burn the curse out and make it clean steel.", next = "BACK", reply = "That's what I meant to do, and it's good to hear one of your sort say it, strangely enough. Clean steel goes to Lakeshire's guards and nobody else.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep the hiss. A cursed edge bites deeper.", next = "BACK", reply = "Then you'll not get it from my forge, and I'll thank you not to suggest it again. I've a clean anvil and I mean to keep it.", fx = { align = { light = -1 } } },
+        { text = "Burn the curse out and make it clean steel.", next = "BACK", reply = "I meant to, and it's good to hear one of your sort say it, strangely enough. Clean steel goes to Lakeshire's guards and nobody else.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Keep the hiss. A cursed edge bites deeper.", next = "BACK", reply = "Not from my forge, and I'll thank you not to suggest it again. I've a clean anvil and I mean to keep it.", fx = { align = { light = -1 } } },
         { text = "How long have you been smithing?", next = "smith" },
       },
     },
@@ -152,8 +152,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. My forge is hot and empty; the Guard takes every scrap. Your fire spirits might like it better than I do." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk and hammer at once, though I can't promise you'll hear the talk." },
-        { id = "h_again2", text = "Go on, then. The iron's not getting any hotter while you think." },
+        { id = "h_again", text = "I can talk and hammer at once, though I can't promise you'll hear the talk." },
+        { id = "h_again2", text = "The iron's not getting any hotter while you think." },
       },
       choices = {
         { text = "Why do the wolves come so close to town?", next = "druid_talk", when = { class = "DRUID" } },
@@ -239,7 +239,7 @@ P:NPC {
       choices = {
         { text = "That must leave the town short.", next = "iron_short" },
         { text = "The Guard needs it more.", next = "BACK", reply = "I know, I know, and I tell myself that every morning. It'd go down easier if the Guard said thank you once in a while.", fx = { align = { order = 1 }, affinity = -1 } },
-        { text = "The town's horses matter as much as the Guard's boots.", next = "BACK", reply = "That's what I keep saying, and nobody ever listens to a smith. If you see the Marshal, tell him the horses want their shoes back.", fx = { align = { order = -1 } } },
+        { text = "The town's horses matter as much as the Guard's boots.", next = "BACK", reply = "I keep saying so, and nobody ever listens to a smith. If you see the Marshal, tell him the horses want their shoes back.", fx = { align = { order = -1 } } },
       },
     },
     iron_short = {
@@ -250,7 +250,7 @@ P:NPC {
       },
     },
     smith = {
-      lines = { { id = "sm_default", text = "Then you know the worst sound in the trade: a hot forge with nothing in it. Where do you get your iron, these days?" } },
+      lines = { { id = "sm_default", text = "A smith! You know the worst sound in the trade: a hot forge with nothing in it. Where do you get your iron, these days?" } },
       choices = {
         { text = "I mine my own.", next = "BACK", fx = { affinity = 2, trait = { patient = 1 } } },
         { text = "Stormwind, at a price.", next = "BACK", fx = { affinity = 1 } },

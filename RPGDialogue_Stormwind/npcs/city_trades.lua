@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Several, and you know it already, I think, because your kind always asks that before anything else. I teach which leaves kill so that people know what to avoid, and what they do with that knowledge rests on their own hearts." } },
       choices = {
-        { text = "Then I'll use what I learn to heal, not to harm.", next = "BACK", reply = "Then you are welcome in my garden, and I will teach you gladly. Few who ask about poisons say that.", fx = { align = { light = 1 } } },
+        { text = "Then I'll use what I learn to heal, not to harm.", next = "BACK", reply = "You are welcome in my garden, and I will teach you gladly. Few who ask about poisons say that.", fx = { align = { light = 1 } } },
         { text = "Knowledge of poison is a weapon like any other.", next = "BACK", reply = "It is, and that is why I teach it carefully. A weapon in a careless hand is how forests burn.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -71,7 +71,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because you'll be bleeding in a field somewhere one day, with no priest about, and a handful of the right leaves will do more than any prayer. The soldiers who listen come back; the ones who don't, I don't see again." } },
+      lines = { { id = "xwarcl_default", text = "Picture yourself bleeding in a field somewhere with no priest about. A handful of the right leaves will do more for you there than any prayer. The soldiers who listen come back, and the ones who don't, I don't see again." } },
       choices = {
         { text = "Every warrior should learn to heal themselves.", next = "BACK", reply = "Yes, and it is the first thing I would teach a Sentinel. You will thank me in some field one day.", fx = { align = { order = 1 } } },
         { text = "That's what priests and potions are for.", next = "BACK", reply = "And when the priest is dead and the potions spent, you will wish you had a pouch of leaves. Learn them anyway.", fx = { align = { order = -1 } } },
@@ -85,7 +85,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Silverleaf and peacebloom in Elwynn, briarthorn along the roads into Westfall, and mageroyal where the ground is damp. Your {pet} has a fine nose; some of the old herbalists used hounds to find truffles and roots. Train it, and it'll find you more than game." },
       },
       choices = {
-        { text = "I'll take what grows and leave the roots to grow again.", next = "BACK", reply = "Then you hunt as the kaldorei do, and Elwynn will feed you for many years.", fx = { align = { honor = 1 } } },
+        { text = "I'll take what grows and leave the roots to grow again.", next = "BACK", reply = "As the kaldorei hunt, so you hunt, and Elwynn will feed you for many years.", fx = { align = { honor = 1 } } },
         { text = "I'll pick it all. Someone else will if I don't.", next = "BACK", reply = "Then there will be nothing left to pick, by you or anyone. I hope you think on that.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -125,8 +125,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who listens to the spirits of the earth. In Teldrassil we call that something else, but I suppose the words matter less than the listening." },
       },
       again = {
-        { id = "h_again", text = "Ask away while I sort these cuttings; the earthroot won't mind waiting." },
-        { id = "h_again2", text = "Ask. The trees are patient, and so am I." },
+        { id = "h_again", text = "I'm sorting these cuttings, but the earthroot won't mind waiting." },
+        { id = "h_again2", text = "The trees are patient, and so am I." },
       },
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },
@@ -145,7 +145,7 @@ P:NPC {
       },
     },
     a = {
-      lines = { { id = "a_default", text = "Because the humans are new to our alliance, and they know little of what grows at their own feet. If I can teach one of them to see Elwynn's forest, that is worth a long sea voyage." } },
+      lines = { { id = "a_default", text = "Elwynn's forest is a stranger to the people who live in it. The humans are new to our alliance and know little of what grows at their own feet, and if I can teach one of them to see it, that is worth a long sea voyage." } },
       choices = {
         { text = "Do they listen?", next = "a2" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -266,7 +266,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than ever, because there are never enough healers, and the refugees from Lordaeron don't come with a priest each. A bandage tied well buys you an hour, and an hour is often all you need to reach someone like you." } },
+      lines = { { id = "xapriest_default", text = "They matter more than ever, because there are never enough healers, and the refugees from Lordaeron don't come with a priest each. A bandage tied well buys you an hour, and an hour is often all you need to reach someone like you." } },
       choices = {
         { text = "Every life saved matters, whether by bandage or by prayer.", next = "BACK", reply = "They do, and I'm glad you see it. The Cathedral and I don't always agree, but on that, we do.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bandages are for those the healers can't spare time for.", next = "BACK", reply = "Then there'll always be plenty of work for bandages. I hope you'll lend a hand.", fx = { align = { light = -1 } } },
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Fewer soldiers than refugees, these days, and the refugees are harder, because their wounds are old and nobody tended them on the road south. I'd give my last roll of linen to see the Silver Hand ride north and stop the bleeding at its source." } },
       choices = {
         { text = "The refugees deserve our protection. I'll help where I can.", next = "BACK", reply = "Good. They need every hand they can get, and they've had too few.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Lordaeron is lost. Stormwind must look after its own first.", next = "BACK", reply = "Then you'll have to step over a lot of people in the street. I won't.", fx = { align = { honor = -1 } } },
+        { text = "Lordaeron is lost. Stormwind must look after its own first.", next = "BACK", reply = "You'll have to step over a lot of people in the street. I won't.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -299,7 +299,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've linen to roll." },
-        { id = "h_again2", text = "Go on, ask. My hands keep working while I talk." },
+        { id = "h_again2", text = "My hands keep working while I talk, so don't mind them." },
       },
       choices = {
         { text = "Teach me first aid.", next = "BUSINESS" },
@@ -424,7 +424,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every warrior should, if you ask me, because charging a gnoll archer across an open field is no way to die. A short bow on your back and a quiver of good arrows, and you can pull them in close where you like them." } },
       choices = {
         { text = "A warrior should be ready for any fight, near or far.", next = "BACK", reply = "Exactly! A good short bow and a quiver of arrows never hurt any warrior I've met.", fx = { align = { order = 1 } } },
-        { text = "Real warriors close the distance. Bows are for hunters.", next = "BACK", reply = "Then you'll be running across a lot of open fields, friend. I wish you luck.", fx = { align = { order = -1 } } },
+        { text = "Real warriors close the distance. Bows are for hunters.", next = "BACK", reply = "A lot of open fields to run across, friend. I wish you luck.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -474,8 +474,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman, buying bows? Your people usually want guns. Does the yew speak to your spirits?" },
       },
       again = {
-        { id = "h_again", text = "Ask what you like; I've a moment between customers, and the stock can wait." },
-        { id = "h_again2", text = "Go on, friend, I love a good chat." },
+        { id = "h_again", text = "I've a moment between customers, and the stock can wait." },
+        { id = "h_again2", text = "Stay a moment, friend; I love a good chat." },
       },
       choices = {
         { text = "Show me your bows.", next = "BUSINESS" },
@@ -601,7 +601,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Plenty, for sweethearts and mothers, and a few for the Cathedral steps. A sergeant buys one red rose from me every time he leaves for Redridge, and he's come back eleven times now." } },
       choices = {
-        { text = "Everyone should leave something kind behind before a march.", next = "BACK", reply = "That's what the sergeant thinks, and he's come home every time so far. I hope it keeps working.", fx = { align = { light = 1 } } },
+        { text = "Everyone should leave something kind behind before a march.", next = "BACK", reply = "The sergeant thinks so, and he's come home every time so far. I hope it keeps working.", fx = { align = { light = 1 } } },
         { text = "I don't buy flowers. It's bad luck to say goodbye.", next = "BACK", reply = "Oh, dear, that's terribly sad. I hope you have someone waiting all the same.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -654,7 +654,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Bernard's minding the roses, so I've a moment for the herbs." },
-        { id = "h_again2", text = "Go on, I've all day and a lot of daisies." },
+        { id = "h_again2", text = "I've all day and a lot of daisies. Ask." },
       },
       choices = {
         { text = "Show me your flowers.", next = "BUSINESS" },

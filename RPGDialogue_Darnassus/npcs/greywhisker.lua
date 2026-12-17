@@ -93,7 +93,7 @@ P:NPC {
     },
     hu_x_fail = {
       lines = {
-        { id = "huxf_default", text = "That's what the pipe fellow said, word for word. Show me you can keep a single page, and then we'll talk." },
+        { id = "huxf_default", text = "The pipe fellow said that too, word for word. Show me you can keep a single page, and then we'll talk." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -169,8 +169,8 @@ P:NPC {
           text = "One of the kaldorei, interested in old stones? That's rare. Your people lived atop more history than mine ever dug up, and half of you won't talk about it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time aplenty, since the elves won't let me dig in their city, and a dwarf without a dig is a sorry sight." },
-        { id = "h_again2", text = "Go on, go on. Questions are what the League runs on." },
+        { id = "h_again", text = "I've time aplenty, since the elves won't let me dig in their city, and a dwarf without a dig is a sorry sight. Ask away." },
+        { id = "h_again2", text = "Questions are what the League runs on, so keep 'em comin'." },
       },
       choices = {
         { text = "I read the tablets at Ameth'Aran. It's a grim story.", next = "dd_ameth", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } },
@@ -218,7 +218,7 @@ P:NPC {
 
     warning = {
       lines = {
-        { id = "wa_default", text = "Because recent finds in Khaz Modan have shown us there are powers older than any throne in Azeroth, and some of them may not be asleep. Lordaeron or Kalimdor, it makes no odds; what we dig up today might be what we fight tomorrow." },
+        { id = "wa_default", text = "Lordaeron or Kalimdor, it makes no odds. Our recent finds in Khaz Modan say there are powers older than any throne in Azeroth, and some of them may not be asleep; what we dig up today might be what we fight tomorrow." },
       },
       choices = {
         { text = "What kind of powers?", next = "warning_what" },

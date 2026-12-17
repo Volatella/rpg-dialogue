@@ -82,7 +82,7 @@ P:NPC {
       },
     },
     lk_start2 = {
-      lines = { { id = "lks2_1", text = "Because ye only get it by fightin' the Emperor's folk, an' that's a thing nobody does by accident. As for grudges, Bronzebeard, the Brotherhood remembers the War o' the Three Hammers as well as ye do; we only want the next three hundred years tae go better." } },
+      lines = { { id = "lks2_1", text = "By accident? Nobody fights the Emperor's folk by accident, an' that's the only way tae earn it. As for grudges, Bronzebeard, the Brotherhood remembers the War o' the Three Hammers as well as ye do; we only want the next three hundred years tae go better." } },
       choices = {
         { text = "Then the grit's a good place to start.", next = "BACK", reply = "It is. Mind ye bring it in a sack, not yer pockets; it stains." },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -94,8 +94,8 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "Aye, I know what ye think of my kin, and ye've the right to think it. But the Brotherhood isn't the Emperor, and our hammers don't answer to him." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, the bouncers are watching." },
-        { id = "h_again2", text = "Go on, I'm listening, though not for free forever." },
+        { id = "h_again", text = "Make it quick, the bouncers are watching." },
+        { id = "h_again2", text = "I'm listening, though not for free forever." },
       },
       choices = {
         { text = "Does your Emperor know you trade with outsiders?", next = "lo_traitor" },
@@ -133,7 +133,7 @@ P:NPC {
     },
     lo_tr_stay = {
       lines = {
-        { id = "lots_default", text = "Because the best forges in the world are here, under the mountain, an' a smith goes where the fire is. Also, because nowhere else would have us. The Bronzebeards would hang a Dark Iron on sight, Brotherhood or no." },
+        { id = "lots_default", text = "Where else would a smith go? The best forges in the world are here, under the mountain, an' a smith goes where the fire is. Also, nowhere else would have us. The Bronzebeards would hang a Dark Iron on sight, Brotherhood or no." },
       },
       choices = {
         { text = "That's a hard place to be.", next = "BACK", fx = { affinity = 1 } },
@@ -166,7 +166,7 @@ P:NPC {
       },
     },
     turn = {
-      lines = { { id = "t_default", text = "Because my own people are slaves to Ragnaros and don't know it. Thaurissan called the Firelord up three hundred years ago and was burned to ash for it, and we've served the fire that ate him ever since." } },
+      lines = { { id = "t_default", text = "Ask a Dark Iron who he serves and he'll name the Emperor, but my own people are slaves to Ragnaros and don't know it. Thaurissan called the Firelord up three hundred years ago and was burned to ash for it, and we've served the fire that ate him ever since." } },
       choices = {
         { text = "Then your people deserve to be freed.", next = "BACK", reply = "Freed, aye, though I'd settle for awake. If outsiders are what it takes to break the Firelord's grip, I'll sell to outsiders and sleep fine.", fx = { align = { light = 1 }, learn = { "thorium_brotherhood" } } },
         { text = "Your people chose the fire. Let them burn.", next = "BACK", reply = "Hard words, and ye're not wrong that we chose it once. But my grandsire didn't choose, and neither did the children born in this city since.", fx = { align = { light = -1 }, affinity = -1, learn = { "thorium_brotherhood" } } },
@@ -303,8 +303,8 @@ P:NPC {
         { id = "h_done", tags = { "news" }, when = { questDone = TODO_QUEST("The Bearer of Bad News") }, text = "So the king knows now. I've dreaded that day longer than I've sat in this cell, and I'm glad it was ye who carried it and not some herald." },
       },
       again = {
-        { id = "h_again", text = "Ask what ye like. I've nothing but time down here." },
-        { id = "h_again2", text = "What else, friend? The rats in here have heard all my stories, so ask away." },
+        { id = "h_again", text = "There's nothing but time down here, so take yer pick." },
+        { id = "h_again2", text = "The rats in here have heard all my stories, friend, so ye're a welcome change." },
       },
       choices = {
         { text = "What happened to Princess Moira?", next = "moira" },
@@ -328,7 +328,7 @@ P:NPC {
       },
     },
     bewitched = {
-      lines = { { id = "bw_default", text = "That's what I keep telling myself, and the king will tell himself the same. Thaurissan has sorcery enough, and the fire lord's priests have more, so it may well be true." } },
+      lines = { { id = "bw_default", text = "I keep telling myself so, and the king will tell himself the same. Thaurissan has sorcery enough, and the fire lord's priests have more, so it may well be true." } },
       choices = {
         { text = "Then she must be rescued, whatever she says.", next = "BACK", reply = "Aye, that's the king's heart talking, and mine too. I only pray the rescue doesn't break what's left of her.", fx = { align = { order = 1 } } },
         { text = "If she's free in her mind, let her choose.", next = "BACK", reply = "Ye'd say that in a tavern, but say it to a father and see where it gets ye. Still, I've wondered it myself in the dark.", fx = { align = { order = -1 } } },
@@ -376,7 +376,7 @@ P:NPC {
       },
     },
     horde = {
-      lines = { { id = "hd_default", text = "Because a cell's a poor place for old grudges, and ye didn't put me in it. The orc down the row, Gor'shak, has been the best company I've had in years, and I'll thank ye not to tell anyone in Ironforge I said so." } },
+      lines = { { id = "hd_default", text = "Grudges? Not in a cell, an' not wi' ye, who didnae put me in it. The orc down the row, Gor'shak, has been the best company I've had in years, an' I'll thank ye not to tell anyone in Ironforge I said so." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
@@ -477,7 +477,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Marshal Windsor, of Stormwind. I came into these mountains to learn what the Dark Irons and the Blackrock orcs were planning together, and I learned more than they could let me carry home." },
       },
       again = {
-        { id = "h_again", text = "What else? We may not have long before the guards come round." },
+        { id = "h_again", text = "We may not have long before the guards come round." },
         { id = "h_again2", text = "Speak quickly, soldier." },
       },
       choices = {
@@ -642,7 +642,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more? Speak plainly." },
-        { id = "h_again2", text = "Ask, then. My patience wears thinner than these bars." },
+        { id = "h_again2", text = "My patience wears thinner than these bars, so be quick." },
       },
       choices = {
         { text = "What did the Dark Iron want from you?", next = "go_want" },
@@ -707,7 +707,7 @@ P:NPC {
       },
     },
     thrall = {
-      lines = { { id = "t_default", text = "Because the Dark Irons stand shoulder to shoulder with Rend, and Rend calls himself warchief of a Horde that turned its back on Thrall. What grows in this mountain will one day march on Orgrimmar." } },
+      lines = { { id = "t_default", text = "Orgrimmar. That is where what grows in this mountain will one day march. The Dark Irons stand shoulder to shoulder with Rend, and Rend calls himself warchief of a Horde that turned its back on Thrall." } },
       choices = {
         { text = "The Horde must strike first.", next = "BACK", reply = "Spoken like an orc of the old Horde, and I would not stop you. But strike wisely, because this mountain has swallowed bigger armies than ours.", fx = { align = { order = -1 } } },
         { text = "Learn their plans before shedding blood.", next = "BACK", reply = "That is the warchief's way, and that is why he sent a scout and not a warband. Still, my axe grows restless while I wait.", fx = { align = { order = 1 } } },
@@ -852,7 +852,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask of the dead?" },
-        { id = "h_again2", text = "Ask, while the forge-roar lets me speak." },
+        { id = "h_again2", text = "While the forge-roar lets me speak, I will answer." },
       },
       choices = {
         { text = "You built this whole city?", next = "built" },
@@ -1013,7 +1013,7 @@ P:NPC {
       },
     },
     w8_reg2 = {
-      lines = { { id = "w8_reg2_a", text = "Because it's the best ale under the mountain, love, and a Dark Iron who can't have good ale is a Dark Iron who starts thinking about his life. Plugger keeps the city drunk and docile, and the Emperor pays him for it, and nobody says so out loud." } },
+      lines = { { id = "w8_reg2_a", text = "Ever seen a Dark Iron without good ale, love? He starts thinking about his life. It's the best ale under the mountain; Plugger keeps the city drunk and docile, the Emperor pays him for it, and nobody says so out loud." } },
       choices = {
         { text = "I'll keep my voice down about it.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1026,7 +1026,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else on yer mind, sweetling?" },
-        { id = "h_again2", text = "Go on, I've time for a charming stranger." },
+        { id = "h_again2", text = "I've time for a charming stranger." },
       },
       choices = {
         { text = "Which guard won't look at you?", next = "rocknot" },
@@ -1375,7 +1375,7 @@ P:NPC {
     company = {
       lines = { { id = "co_default", text = "Some died on the road, some died in here, and the marshal they kept apart from the rest of us. He found out something about Onyxia and the court in Stormwind, and the Dark Irons wanted it out of him badly." } },
       choices = {
-        { text = "Then Stormwind must hear what he knows.", next = "BACK", reply = "That's what I've been telling the walls for months. Glad someone finally answered.", fx = { align = { order = 1 } } },
+        { text = "Then Stormwind must hear what he knows.", next = "BACK", reply = "I've been telling the walls as much for months. Glad someone finally answered.", fx = { align = { order = 1 } } },
         { text = "Stormwind left you to rot. I wouldn't bother.", next = "BACK", reply = "Fair point, but I'd rather prove them wrong than prove them right.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1804,7 +1804,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "I am Shill Dinger, a soldier of the Scarlet Crusade. I came south hunting the taint of the Scourge, and these heathen dwarves threw me in chains for my trouble." } },
       again = {
-        { id = "h_again", text = "Speak, and be quick about it. My prayers are not finished." },
+        { id = "h_again", text = "Be quick about it. My prayers are not finished." },
         { id = "xh_again2", text = "You linger. Are you here to repent, or to mock?" },
       },
       choices = {
@@ -1848,7 +1848,7 @@ P:NPC {
       lines = { { id = "xwr_default", text = "Wrong? The dead walk in the streets of Andorhal, stranger, and you ask if we are wrong to burn them. If there is a sin in the Crusade, it is that we have been too slow." } },
       choices = {
         { text = "Then the Light has left your Crusade behind.", next = "BACK", reply = "Heresy, spoken in a heathen pit. I will pray for you, though you do not deserve it.", fx = { align = { light = 1 } } },
-        { text = "Hard times demand hard men. I understand.", next = "BACK", reply = "Then you are wiser than most who pass these bars. Remember that when you reach Lordaeron.", fx = { align = { light = -1 } } },
+        { text = "Hard times demand hard men. I understand.", next = "BACK", reply = "Few who pass these bars understand it. Remember that when you reach Lordaeron.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

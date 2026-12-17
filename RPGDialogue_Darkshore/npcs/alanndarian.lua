@@ -58,8 +58,8 @@ P:NPC {
           text = "A tauren in Auberdine! Are you here for the Circle too? You must be, because nobody comes this far for the weather." },
       },
       again = {
-        { id = "h_again", text = "What else, {name}? I've a pot to stir, so talk while I do it." },
-        { id = "h_again2", text = "Go on, then. The deer won't cure themselves, but they can wait a moment." },
+        { id = "h_again", text = "I've a pot to stir, {name}, so talk while I do it." },
+        { id = "h_again2", text = "The deer won't cure themselves, but they can wait a moment." },
       },
       choices = {
         { text = "What's wrong with the deer?", next = "deer" },

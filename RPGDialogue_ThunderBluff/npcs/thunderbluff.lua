@@ -134,14 +134,14 @@ P:NPC {
       },
     },
     xcl_rfd2 = {
-      lines = { { id = "xcl_rfd2_default", text = "Because the Lich King wants this land as surely as he wanted Lordaeron, and he begins where no one is watching. A land of scattered tribes and empty plains must look easy from across the sea, and he will find that it is not." } },
+      lines = { { id = "xcl_rfd2_default", text = "He begins where no one is watching, this Lich King, and he wants this land as surely as he wanted Lordaeron. Scattered tribes and empty plains must look easy from across the sea. He will find that they are not." } },
       choices = { { text = "He'll find the Horde waiting, Chieftain.", next = "BACK" } },
     },
     xhpriest = {
       big = true,
       lines = { { id = "xhpriest_default", text = "We have our shaman and our druids, and have never needed priests as your peoples have, so few here will understand you. But a healer is a healer, and when the centaur harried our caravans across the Barrens, I would have welcomed any hand that could close a wound. Walk among us gently, and you will find room enough." } },
       choices = {
-        { text = "Then I'll walk gently and heal where I'm needed.", next = "BACK", reply = "Then you will find more friends here than you expect. A gentle step and a healing hand are understood in every tongue.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll walk gently and heal where I'm needed.", next = "BACK", reply = "You will find more friends here than you expect. A gentle step and a healing hand are understood in every tongue.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't need the tauren to understand me, Chieftain.", next = "BACK", reply = "Perhaps not, but you may find you want it one day, when the wind is cold. My people's hearths stay open whether you ask for them or not.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -187,7 +187,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "I did, with my eyes open, because Thrall told me himself what the demon blood cost his people. I see your servant now, standing on the bluff where my people raise their children, and if Thrall keeps your kind under watch, I trust him, but every tauren here is watching it too." },
       },
       choices = {
-        { text = "Then your people will find nothing in me worth fearing.", next = "BACK", reply = "Then you will find the tauren slow to fear and quick to welcome. Show them who you are, and in time they will stop watching.", fx = { align = { order = 1 } } },
+        { text = "Then your people will find nothing in me worth fearing.", next = "BACK", reply = "The tauren are slow to fear and quick to welcome. Show them who you are, and in time they will stop watching.", fx = { align = { order = 1 } } },
         { text = "Let them watch. They'll see only what I choose to show.", next = "BACK", reply = "Then we will watch, and you will show what you choose, and we will see where it leads. I hope it leads somewhere I can be proud of.", fx = { align = { order = -1 } } },
         { text = "Why do you follow Thrall at all?", next = "thrall" },
       },
@@ -231,7 +231,7 @@ P:NPC {
       },
     },
     walk_calf = {
-      lines = { { id = "wkc_default", text = "Then you remember the dust and the drums, and the nights we slept with our weapons in our hands. I walked at the back of that column with the warriors, so I never saw the calves' faces, but I heard them singing to keep their feet moving, and I have never heard a braver sound in all my years." } },
+      lines = { { id = "wkc_default", text = "Ah, the dust and the drums, and the nights we slept with our weapons in our hands. I walked at the back of that column with the warriors, so I never saw the calves' faces, but I heard them singing to keep their feet moving, and I have never heard a braver sound in all my years." } },
       choices = {
         { text = "We sang because you told us Mulgore was waiting.", next = "BACK", fx = { affinity = 2 } },
         { text = "I still dream of the dust some nights.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -254,7 +254,7 @@ P:NPC {
       },
     },
     o_runner = {
-      lines = { { id = "or_default", text = "Then you know the Barrens better than half my council, so tell me true, because runners see what chieftains are not shown. Does Camp Taurajo hold, and do the orcs at the Crossroads treat my people as kin or as couriers?" } },
+      lines = { { id = "or_default", text = "A runner knows the Barrens better than half my council, so tell me true, because runners see what chieftains are not shown. Does Camp Taurajo hold, and do the orcs at the Crossroads treat my people as kin or as couriers?" } },
       choices = {
         { text = "Taurajo holds, and the orcs treat us as kin.", next = "BACK", fx = { affinity = 1, opinion = { crossroads = "kin" } } },
         { text = "They're good allies, but they forget we aren't orcs.", next = "BACK", fx = { trait = { skeptical = 1 }, opinion = { crossroads = "careless" } } },
@@ -274,7 +274,7 @@ P:NPC {
       lines = { { id = "ld_default", text = "The Horde is many peoples with many voices, and I have sat at the fire with most of its leaders. Ask, and I'll tell you what an old bull thinks of them, though I'd ask you to carry it carefully." } },
       again = {
         { id = "ld_again", text = "Who else would you hear of, young one?" },
-        { id = "ld_again2", text = "Ask on. I've known them all longer than you've been walking." },
+        { id = "ld_again2", text = "I've known them all longer than you've been walking. Who else?" },
       },
       choices = {
         { text = "What do you make of Thrall himself?", next = "ld_thrall" },
@@ -327,7 +327,7 @@ P:NPC {
       },
     },
     ld_hamuul2 = {
-      lines = { { id = "ldh2_default", text = "Because a proud people does not like to admit it has forgotten something, and the tauren had forgotten the druid's path for twenty generations. Hamuul swallowed that pride for all of us, and the ones who mocked him then now send their grandchildren up the lift to learn from him." } },
+      lines = { { id = "ldh2_default", text = "Twenty generations, young one. That is how long the tauren had forgotten the druid's path, and a proud people does not like to admit it has forgotten anything. Hamuul swallowed that pride for all of us. The ones who mocked him then now send their grandchildren up the lift to learn from him." } },
       choices = {
         { text = "Pride's a hard thing to swallow. He did well.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -355,10 +355,10 @@ P:NPC {
     },
     burdens = {
       hub = true,
-      lines = { { id = "bd_default", text = "More than an old bull lets the council see, young one, though I'll name a few if you'll hear them. The tauren have a home now, and a home has more enemies than a wandering herd ever did." } },
+      lines = { { id = "bd_default", text = "Many more than an old bull lets the council see, young one, though I'll name a few if you'll hear them. The tauren have a home now, and a home has more enemies than a wandering herd ever did." } },
       again = {
-        { id = "bd_again", text = "What else would you have me set down, young one?" },
-        { id = "bd_again2", text = "Go on, then. It does me good to say these things aloud." },
+        { id = "bd_again", text = "Is there more you would have me set down, young one?" },
+        { id = "bd_again2", text = "Pick another, then. It does me good to say these things aloud." },
       },
       choices = {
         { text = "Tell me about the Grimtotem.", next = "bd_grimtotem" },
@@ -389,7 +389,7 @@ P:NPC {
       },
     },
     bd_grimtotem_born = {
-      lines = { { id = "bdgb_default", text = "Then you have done a harder thing than most warriors ever do, because it is easy to leave strangers and hard to leave kin. They will call you a traitor, and some of them will mean it with spears, so walk carefully in the high places. Tell me, young one, is there anyone among them still worth calling family?" } },
+      lines = { { id = "bdgb_default", text = "That is a harder thing than most warriors ever do, because it is easy to leave strangers and hard to leave kin. They will call you a traitor, and some of them will mean it with spears, so walk carefully in the high places. Tell me, young one, is there anyone among them still worth calling family?" } },
       choices = {
         { text = "Many of them. They aren't all like Magatha.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 }, opinion = { grimtotem = "redeemable" } } },
         { text = "No one, Chieftain. They chose hatred over kin.", next = "BACK", fx = { trait = { stern = 1 }, opinion = { grimtotem = "lost" } } },
@@ -523,7 +523,7 @@ P:NPC {
         { text = "Someone dear to me has sat at your fire, High Chieftain.", next = "xalt_cairne", when = { alt = true } },
         { text = "The tauren may not have room for priests, Chieftain.", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
         { text = "How did the tauren come to Mulgore?", next = "mulgore" },
-        { text = "Why build your city up here on the mesas?", next = "cb_bluffs" },
+        { text = "What drew your people up onto the mesas?", next = "cb_bluffs" },
         { text = "Why do you follow Thrall?", next = "thrall" },
         { text = "Tell me of the Horde's other leaders, Chieftain.", next = "leaders" },
         { text = "Something seems to weigh on you, Chieftain.", next = "burdens" },
@@ -551,13 +551,13 @@ P:NPC {
         { text = "Earth Mother keep you, Chieftain.", next = "END", fx = { affinity = 1 } },
       },
       again = {
-        { id = "h_again", text = "What else is on your mind, young one? The wind will wait." },
-        { id = "h_again2", text = "Speak on. An old bull has more time than he lets the council know." },
+        { id = "h_again", text = "The wind will wait, young one. Tell me what is on your mind." },
+        { id = "h_again2", text = "An old bull has more time than he lets the council know." },
       },
     },
     cb_bluffs = {
       lines = {
-        { id = "cbb_default", narr = "He turns his great head toward the open air beyond the lodge, where the wind runs over the plains far below.", text = "Because a people who have wandered as long as we did needed a place no centaur could ride into at night. The bluffs gave us that. The Earth Mother raised them high, and we only had to be brave enough to climb." },
+        { id = "cbb_default", narr = "He turns his great head toward the open air beyond the lodge, where the wind runs over the plains far below.", text = "We wandered a long time, young one. A people like that needs a place no centaur can ride into at night. The Earth Mother raised these bluffs high, and we had only to be brave enough to climb." },
       },
       choices = {
         { text = "How did you raise the lifts and bridges?", next = "cb_lifts" },
@@ -621,7 +621,7 @@ P:NPC {
       },
       choices = {
         { text = "They chose their path. I won't mourn them.", next = "BACK", reply = "That is a warrior's answer, and I gave it myself, when I was young and the centaur were at our heels. Age has taught me to mourn even those I would fight again.", fx = { align = { honor = -1 } } },
-        { text = "I take no joy in it. I hope the rest come home.", next = "BACK", reply = "Then you understand what I am trying to do, and why it is so heavy. Keep that hope; there are few enough of us who carry it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I take no joy in it. I hope the rest come home.", next = "BACK", reply = "You understand what I am trying to do, and why it is so heavy. Keep that hope; there are few enough of us who carry it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Does Magatha know who leads those raids, Chieftain?", next = "dd_grimtotem2" },
       },
     },
@@ -636,7 +636,7 @@ P:NPC {
     forsaken = {
       big = true,
       lines = {
-        { id = "fk_default", text = "Because you were made into something you never chose, and you came to us still able to choose. The tauren know what it is to be hunted and homeless, and if there is any way back toward what you lost, I would like the Earth Mother's children to help find it." },
+        { id = "fk_default", text = "You were made into something you never chose, and you came to us still able to choose. The tauren know what it is to be hunted and homeless. If there is any way back toward what you lost, I would have the Earth Mother's children help you find it." },
         { id = "fk_soldier", when = { origin = "forsaken_lordaeron_soldier" },
           text = "You stood in Lordaeron's ranks once, against orcs, perhaps, and yet here you are in the Horde's tallest city. I spoke for you because the Earth Mother has a long memory and a short grudge, and I try to be the same." },
       },
@@ -659,7 +659,7 @@ P:NPC {
     },
     druid = {
       lines = {
-        { id = "dr_default", text = "Then you are what Hamuul worked for, and what twenty generations of our people forgot how to be. When you take the shape of the bear, think of the ones who waited, and walk a little proudly for them." },
+        { id = "dr_default", text = "Hamuul worked for you, and for what twenty generations of our people forgot how to be. When you take the shape of the bear, think of the ones who waited, and walk a little proudly for them." },
         { id = "dr_pupil", when = { origin = "tauren_hamuul_pupil" },
           text = "Hamuul speaks of you by name at the council fire, you know. He counts his students the way I count the herds, and he worries over each one like a calf in a storm." },
       },
@@ -693,7 +693,7 @@ P:NPC {
     },
     magatha_close = {
       lines = {
-        { id = "mc_default", text = "Because she is tauren, and the Grimtotem are tauren, and I will not see my people split. If she leaves the Bluff, her tribe follows her into the hills and answers to no one. She wants my place, and she says so; I would rather hear it across the bridge than not hear it at all." },
+        { id = "mc_default", text = "I will not see my people split. She is tauren, and the Grimtotem are tauren, and if she leaves the Bluff her tribe follows her into the hills and answers to no one. She wants my place, and she says so. Better to hear it across the bridge than not to hear it at all." },
         { id = "mc_heard", when = { heardLine = "magatha.h_default" },
           text = "She told you she lets me think it works, did she? Ha! She is right that it only half works. Still, a rival who speaks her mind at the council fire is better than one who says nothing and leads her people away." },
       },
@@ -955,7 +955,7 @@ P:NPC {
     },
     xcl_wc = {
       big = true,
-      lines = { { id = "xcl_wc_default", text = "Then you did what his own disciples could not, and what I could not either. Naralex was a night elf of the Circle who went into the Emerald Dream to make the Barrens green again, and the Dream turned to nightmare around him, so every young druid should know his story before trying to bend the land." } },
+      lines = { { id = "xcl_wc_default", text = "You did what his own disciples could not, and what I could not either. Naralex was a night elf of the Circle who went into the Emerald Dream to make the Barrens green again, and the Dream turned to nightmare around him, so every young druid should know his story before trying to bend the land." } },
       choices = {
         { text = "Some things in nature shouldn't be forced, however good the cause.", next = "BACK", reply = "That is the lesson I took from Naralex, and it cost him dearly. Even the best of hearts can drown when it reaches too far into the Dream.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Naralex was right to try. Caution never healed anything.", next = "BACK", reply = "He was, and I honor him for it, though it cost him and his followers so much. Courage and caution must walk together, or one of them falls.", fx = { align = { order = -1 } } },
@@ -988,7 +988,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That a warrior who waits until the moment is right wastes no strength and spills no needless blood. The night elves guarded their forests for ten thousand years that way, and I'd wish the same patience on every warrior of the Horde." } },
       choices = {
-        { text = "I'll be patient, and spill no needless blood.", next = "BACK", reply = "Then you'll be a rare warrior and a welcome one. Too many young bulls come back from the Barrens proud of how much they killed.", fx = { align = { honor = 1 } } },
+        { text = "I'll be patient, and spill no needless blood.", next = "BACK", reply = "A rare warrior, and a welcome one. Too many young bulls come back from the Barrens proud of how much they killed.", fx = { align = { honor = 1 } } },
         { text = "Patience is for those with ten thousand years to spare.", next = "BACK", reply = "Ha, perhaps you're right, and the night elves have more time than either of us. Still, a little patience costs a warrior nothing, and it saves a great deal.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1001,7 +1001,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take only what the tribe needs, Arch Druid.", next = "BACK", reply = "Then the land will be greener for your passing. The Barrens need more hunters like you, and fewer goblins.", fx = { align = { light = 1 } } },
-        { text = "The plains are wide. A few more won't matter.", next = "BACK", reply = "That's what every hunter says, and every hunter is one of many. The plains are wide, but they are not endless, and the herds remember.", fx = { align = { light = -1 } } },
+        { text = "The plains are wide. A few more won't matter.", next = "BACK", reply = "Every hunter says so, and every hunter is one of many. The plains are wide, but they are not endless, and the herds remember.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1130,8 +1130,8 @@ P:NPC {
         { text = "Farewell, Arch Druid.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, ask; I'm too old to be in a hurry." },
-        { id = "h_again2", text = "Go on. The old ones on the Rise won't mind a little more talk, and the grass grows whether we hurry or not." },
+        { id = "h_again", text = "I'm too old to be in a hurry, so take your time." },
+        { id = "h_again2", text = "Nobody on the Rise will mind a little more talk, and the grass grows whether we hurry or not." },
       },
     },
     d_road = {
@@ -1142,7 +1142,7 @@ P:NPC {
       },
       again = {
         { id = "dr_hr_again", text = "Another question? Ask, ask; the road is long and I've nowhere else to be." },
-        { id = "dr_hr_again2", text = "Go on, young one. Every question you bring me is one I once had to carry alone." },
+        { id = "dr_hr_again2", text = "Every question you bring me is one I once had to carry alone, young one." },
       },
       choices = {
         { text = "Is Mu'sha the same as the elves' Elune?", next = "d_musha" },
@@ -1183,7 +1183,7 @@ P:NPC {
       choices = { { text = "Back to the road, Arch Druid.", next = "d_road", fx = { learn = { "cenarion_circle" } } } },
     },
     d_why = {
-      lines = { { id = "dr_wy_default", text = "Because I watched the demigods and the druids stand on Hyjal against the Legion, the bear and the storm crow fighting beside our braves, and I thought: our people once heard the wild like that, and we've forgotten. So I went to Malfurion when the smoke cleared and asked him to teach me, and kept asking until he said yes." } },
+      lines = { { id = "dr_wy_default", text = "Malfurion did not say yes at first. I had watched the demigods and the druids stand on Hyjal against the Legion, bear and storm crow fighting beside our braves, and I thought: our people once heard the wild like that. When the smoke cleared I asked him to teach me, and kept asking until he agreed." } },
       choices = {
         { text = "And you brought it home to the Runetotem.", next = "d_why2" },
         { text = "Back to the road, Arch Druid.", next = "d_road" },
@@ -1480,14 +1480,14 @@ P:NPC {
       },
     },
     xcl_mara2 = {
-      lines = { { id = "xcl_mara2_default", text = "Because it's their father's tomb, and every centaur clan in Desolace claims Zaetar as its own, though they agree on little else. To them Maraudon is a holy place, and a tomb is sacred even to a people who make so many of them." } },
+      lines = { { id = "xcl_mara2_default", text = "A tomb, and their father's. Every centaur clan in Desolace claims Zaetar as its own, though they agree on little else. To them Maraudon is holy, and a tomb is sacred even to a people who make so many of them." } },
       choices = { { text = "Then I hope the dead of Maraudon rest now, Turak.", next = "BACK" } },
     },
     xfpala = {
       big = true,
       lines = { { id = "xfpala_default", text = "Perhaps. Death and Light should not walk together, and yet you do. Balance is practised daily, like any honest craft, and I suspect you practise harder than most to find your own." } },
       choices = {
-        { text = "I'll practise it daily, as you say.", next = "BACK", reply = "Then you'll be a steadier paladin than most, and a better student than many of my cubs. Come back and tell me how it goes.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll practise it daily, as you say.", next = "BACK", reply = "You'll be a steadier paladin than most, and a better student than many of my cubs. Come back and tell me how it goes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Balance is your craft. Mine is the Light.", next = "BACK", reply = "Perhaps it is, though I suspect the Light knows more about balance than its paladins do. Keep your craft, and I'll keep mine.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1517,7 +1517,7 @@ P:NPC {
       },
       choices = {
         { text = "Quiet hunters win, and that's the whole lesson.", next = "BACK", reply = "That's most of it, and the rest is knowing when to stop being quiet. You'd make a fine cub, if you ever wanted fur.", fx = { align = { honor = -1 } } },
-        { text = "Quiet is good, but I'll still fight fair.", next = "BACK", reply = "Then you'd make a good bear, and a poor cat. Fair is good, but don't be too proud to step softly when it matters.", fx = { align = { honor = 1 } } },
+        { text = "Quiet is good, but I'll still fight fair.", next = "BACK", reply = "Ha! You'd make a good bear, and a poor cat. Fair is good, but don't be too proud to step softly when it matters.", fx = { align = { honor = 1 } } },
         { text = "What is the Great Balance?", next = "balance" },
       },
     },
@@ -1614,7 +1614,7 @@ P:NPC {
       },
       again = {
         { id = "dr_rd_again", text = "Another step? Good, because I'd rather you asked twice than fell once." },
-        { id = "dr_rd_again2", text = "Go on. The Great Balance has many steps, and I know most of them by the bruises they left me." },
+        { id = "dr_rd_again2", text = "Many steps make up the Great Balance, and I know most of them by the bruises they left me." },
       },
       choices = {
         { text = "The Great Bear Spirit. What will it ask of me?", next = "d_bearspirit", when = { minLevel = 10 } },
@@ -1645,8 +1645,8 @@ P:NPC {
     },
     d_moonglade = {
       lines = {
-        { id = "dr_mg_default", text = "Because a druid who knows only Mulgore knows only one corner of the Earth Mother's house. The spell to Moonglade is the first gift I give every druid at their tenth season, and it carries you to the Circle's glade in a breath, so you've no excuse not to go and listen." },
-        { id = "dr_mg_tauren", when = { race = "Tauren" }, text = "Because a druid who knows only Mulgore knows only one corner of the Earth Mother's house, and because the elves of Nighthaven should grow used to the sight of tauren hooves on their bridges. The spell carries you there in a breath, so go often, and go calmly." },
+        { id = "dr_mg_default", text = "Mulgore is one corner of the Earth Mother's house, no more, and a druid who knows only that corner knows very little. The spell to Moonglade is the first gift I give every druid at their tenth season. It carries you to the Circle's glade in a breath, so you have no excuse not to go and listen." },
+        { id = "dr_mg_tauren", when = { race = "Tauren" }, text = "A druid who knows only Mulgore knows one corner of the Earth Mother's house. Besides, the elves of Nighthaven should grow used to the sight of tauren hooves on their bridges. The spell carries you there in a breath, so go often, and go calmly." },
       },
       choices = {
         { text = "Who will I meet in Nighthaven?", next = "d_dendrite" },
@@ -1674,13 +1674,13 @@ P:NPC {
       },
     },
     d_lunaclaw2 = {
-      lines = { { id = "dr_lc2_default", text = "Because the Circle wants every druid of the Claw, kaldorei or tauren, to meet one of the moon's creatures before the bear is given. A few of my people grumble that it's an elven test on our grass, and I tell them the grass doesn't mind at all, though Lunaclaw minds a great deal." } },
+      lines = { { id = "dr_lc2_default", text = "A few of my people grumble that it's an elven test on our grass. The Circle wants every druid of the Claw, kaldorei or tauren, to meet one of the moon's creatures before the bear is given. I tell the grumblers the grass doesn't mind at all. Lunaclaw minds a great deal." } },
       choices = { { text = "Back to the road, Turak.", next = "d_road" } },
     },
     d_poison = {
       big = true,
       lines = {
-        { id = "dr_po_default", text = "Because Cenarius gave us the gift of purging poison with a word, and such a gift makes a druid careless of what others suffer. So Dendrite will send you to Tonga Runetotem at the Crossroads, where the gazelles are sickening, and you'll cure them the slow way, with salve and earthroot, before I teach you the quick one." },
+        { id = "dr_po_default", text = "Slow first, then quick; that is the order. Cenarius gave us the gift of purging poison with a word, and such a gift makes a druid careless of what others suffer. So Dendrite will send you to Tonga Runetotem at the Crossroads, where the gazelles are sickening, to cure them with salve and earthroot before I teach you the word." },
         { id = "dr_po_done", when = { questDone = TODO_QUEST("Power over Poison") }, text = "You've learned it already, the slow way and then the quick, and I'll confess the trouble at the Crossroads surprised me. Poison in the water is no accident, and I've asked Tonga to keep watching Dreadmist Peak." },
       },
       choices = {
@@ -1708,7 +1708,7 @@ P:NPC {
       },
     },
     d_aquatic2 = {
-      lines = { { id = "dr_aq2_default", text = "Because the land the Earth Mother made doesn't stop at the shore, and neither does the balance. There are wrongs under the water as surely as on the plains, and somebody ought to look at them who doesn't have scales and a grudge." } },
+      lines = { { id = "dr_aq2_default", text = "Tell me, where does the Earth Mother's land end? Not at the shore, and the balance doesn't either. There are wrongs under the water as surely as on the plains, and somebody ought to look at them who doesn't have scales and a grudge." } },
       choices = { { text = "Back to the road, Turak.", next = "d_road", fx = { trait = { curious = 1 } } } },
     },
     d_cat = {
@@ -1733,7 +1733,7 @@ P:NPC {
       lines = { { id = "dr_tb_default", text = "Some elders say so, and point to the old stories of tauren who ran with the Earth Mother's beasts long before any of us saw a night elf. I think they're half right: the Earth Mother gave us the hearing, Malfurion gave Hamuul the words to make sense of it, and a druid who forgets either half walks crooked." } },
       choices = {
         { text = "Both halves, then. I'll honor the Circle and the Earth Mother.", next = "BACK",
-          reply = "Then you'll walk straight, which is rarer than you'd think on these bluffs. Hamuul would be glad to hear you say it.",
+          reply = "Straight walking is rarer than you'd think on these bluffs. Hamuul would be glad to hear you say it.",
           fx = { affinity = 1, align = { order = 1 }, opinion = { druids = "balance" } } },
         { text = "The Earth Mother's half is the one that matters.", next = "BACK",
           reply = "It's the older half, I'll give you that, and the one closer to home. Just don't say it in Moonglade with your chin up, because the elves have long memories and short patience.",
@@ -1781,7 +1781,7 @@ P:NPC {
     },
     ne_turak_hamuul = {
       lines = {
-        { id = "nh_default", text = "Because Malfurion said yes when other elves would have said no, and Hamuul has never forgotten the shape of that yes. Fandral Staghelm was against teaching us at all, I'm told, and some of his students in Moonglade still wear that opinion like a cloak." },
+        { id = "nh_default", text = "Fandral Staghelm was against teaching us at all, I'm told, and some of his students in Moonglade still wear that opinion like a cloak. Malfurion said yes when other elves would have said no, and Hamuul has never forgotten the shape of that yes." },
       },
       choices = {
         { text = "Fandral's students will come round, given time.", next = "BACK",
@@ -1822,7 +1822,7 @@ P:NPC {
       choices = { { text = "I'll come back each night.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } } },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "Then you know the moment when the hunt turns around and the beast looks back at you, because I hunted too, before the call. Don't lose the hunter's eye, young one; a druid who can track is twice as useful to the Arch Druid." } },
+      lines = { { id = "hu_default", text = "I know the moment you mean, when the hunt turns around and the beast looks back at you, because I hunted too, before the call. Don't lose the hunter's eye, young one; a druid who can track is twice as useful to the Arch Druid." } },
       choices = { { text = "I'll keep both eyes open.", next = "BACK", fx = { affinity = 2 } } },
     },
     skyborne = {
@@ -1942,7 +1942,7 @@ P:NPC {
     },
     op_cairne = {
       lines = {
-        { id = "opc_q", text = "Because I like to know where people stand before the wind changes. You've seen him on the High Rise, so tell me, what do you think of Cairne Bloodhoof?" },
+        { id = "opc_q", text = "The wind is changing, child, and I like to know where people stand before it does. You have seen him on the High Rise. So tell me, what do you think of Cairne Bloodhoof?" },
       },
       choices = {
         { text = "Cairne is the greatest chief the tauren have ever had.", next = "op_cairne_r1", fx = { affinity = -2, align = { order = 1 }, opinion = { cairne = "admire" } } },
@@ -1997,7 +1997,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_magatha_default", text = "Plainly, then: the Forsaken are a bargain Cairne made without asking the elders, and bargains made in haste are paid for later. I've nothing against your friend in particular, child, only against a chieftain who no longer listens to those who walked these plains before him." } },
       choices = {
-        { text = "Cairne was right, and the elders should follow him.", next = "BACK", reply = "Then you've learned your lessons well from the Bloodhoof, child. Follow him, then, and see where his handshakes lead.", fx = { align = { order = 1 } } },
+        { text = "Cairne was right, and the elders should follow him.", next = "BACK", reply = "You've learned your lessons well from the Bloodhoof, child. Follow him, then, and see where his handshakes lead.", fx = { align = { order = 1 } } },
         { text = "Perhaps the elders deserve a stronger voice than Cairne allows.", next = "BACK", reply = "Now you're starting to see what I see from up here. The elders have voices, child, and they're being drowned out by orc drums.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Who would you rather see lead the tauren?", next = "xpt_magatha2" },
         { text = "Let's speak of something else, Elder Crone.", next = "BACK" },
@@ -2068,7 +2068,7 @@ P:NPC {
       },
       choices = {
         { text = "My secrets are for sale, if the price is right.", next = "BACK", reply = "There we are, an honest rogue, which is rarer than gold on Elder Rise. Keep the price reasonable, child, and come back when you have something worth selling.", fx = { align = { order = -1 } } },
-        { text = "My loyalty is to Cairne, not to you.", next = "BACK", reply = "Then you are a fool, child, and a loyal one, which is a dangerous combination. Cairne won't thank you, but I'll remember your face.", fx = { align = { order = 1 } } },
+        { text = "My loyalty is to Cairne, not to you.", next = "BACK", reply = "A fool, and a loyal one, which is a dangerous combination, child. Cairne won't thank you, but I'll remember your face.", fx = { align = { order = 1 } } },
         { text = "What do the Grimtotem really want?", next = "want" },
       },
     },
@@ -2091,7 +2091,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. Nothing I keep will ever be my master.", next = "BACK", reply = "Good, see that it never is. The orcs said the same once, and look what it cost them.", fx = { align = { light = 1 } } },
-        { text = "Strength is strength, and I'll pay whatever it asks of me.", next = "BACK", reply = "Then you'll pay, child, and pay dearly, as everyone does. I only hope your strength is worth the price.", fx = { align = { light = -1 } } },
+        { text = "Strength is strength, and I'll pay whatever it asks of me.", next = "BACK", reply = "You'll pay, child, and pay dearly, as everyone does. I only hope your strength is worth the price.", fx = { align = { light = -1 } } },
         { text = "And what do the Grimtotem want?", next = "want" },
       },
     },
@@ -2261,7 +2261,7 @@ P:NPC {
     grimtotem = {
       lines = { { id = "gt_default", text = "I know who you were born to, and I know who you kneel to now. The Grimtotem don't forget, child, but neither do I give up on blood. When Cairne's handshakes run out, you'll know where your people are." } },
       choices = {
-        { text = "My people are the Horde now.", next = "BACK", reply = "Then you've forgotten your blood, child, and the Horde will forget you too, when it suits them. The Grimtotem will still be here.", fx = { affinity = -2, align = { honor = 1 } } },
+        { text = "My people are the Horde now.", next = "BACK", reply = "You've forgotten your blood, child, and the Horde will forget you too, when it suits them. The Grimtotem will still be here.", fx = { affinity = -2, align = { honor = 1 } } },
         { text = "I'll remember where they are.", next = "BACK", reply = "Good, child, and remember it when Cairne's handshakes turn cold. Blood calls, and the Grimtotem always answer.", fx = { affinity = 2, align = { honor = -1 } } },
       },
     },
@@ -2451,7 +2451,7 @@ P:NPC {
     },
     xcl_wc = {
       big = true,
-      lines = { { id = "xcl_wc_default", text = "Then you'll have heard the moaning in the stone, which the young ones say is the cave itself crying. My cousin's boy went in with a hunting party and talked in his sleep about snakes for a month, and he still won't eat eel. I feed them all when they come back up, because it's the only cure I know." } },
+      lines = { { id = "xcl_wc_default", text = "You'll have heard the moaning in the stone, which the young ones say is the cave itself crying. My cousin's boy went in with a hunting party and talked in his sleep about snakes for a month, and he still won't eat eel. I feed them all when they come back up, because it's the only cure I know." } },
       choices = {
         { text = "The young ones should stay out until they're ready.", next = "BACK", reply = "I'd say so too, but they never listen to an old innkeeper. I'll keep the stew hot for when they come back scared.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them go, Pala. Fear is how the young learn.", next = "BACK", reply = "Fear's a fine teacher, I'll grant you, but a cruel one. I'll keep the stew hot, then, and the beds warm, for the lessons that don't end well.", fx = { align = { order = -1 } } },
@@ -2528,7 +2528,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Oh, whether the Earth Mother speaks louder through the spirits or through the wild, and whose turn it is to pay. One of Hamuul's own students came down to settle it once and ended up shouting louder than any of them, so now I keep the stew coming until they're too full to talk." } },
       choices = {
         { text = "Someone should settle it properly, once and for all.", next = "BACK", reply = "Someone has tried, and it ended in shouting. I'd rather keep the stew coming and the peace too, thank you.", fx = { align = { order = 1 } } },
-        { text = "Let them argue. Every voice deserves a seat by the fire.", next = "BACK", reply = "That's what I think, and that's why I named the place for both of them. The arguing usually stops when the second bowl comes round.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Let them argue. Every voice deserves a seat by the fire.", next = "BACK", reply = "Why do you think I named the place for both of them? The arguing usually stops when the second bowl comes round.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -2540,7 +2540,7 @@ P:NPC {
       },
       choices = {
         { text = "My companion will wait outside, Pala.", next = "BACK", reply = "Good, child, and you'll get a full bowl for your manners. Your little friend can sulk outside; I'm sure it's used to it.", fx = { align = { order = 1 } } },
-        { text = "What walks with me stays with me, Pala.", next = "BACK", reply = "Then you'll eat your stew outside with it, child. The night air's good for the digestion, they say.", fx = { align = { order = -1 } } },
+        { text = "What walks with me stays with me, Pala.", next = "BACK", reply = "Outside with it, then, child, and your stew too. The night air's good for the digestion, they say.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -2566,7 +2566,7 @@ P:NPC {
           reply = "Perhaps, but staring never filled a belly or stopped an arrow. He paid in good silver and he left the bowl clean, and that's all I ask of anyone.",
           fx = { align = { order = 1 }, opinion = { humans = "distrust" } } },
         { text = "A guest is a guest. Northwatch isn't his fault.", next = "BACK",
-          reply = "That's what I told them, and they grumbled and went to bed. A traveller who's welcomed tells it in Theramore, and that does more good than a dozen spears.",
+          reply = "I told them as much, and they grumbled and went to bed. A traveller who's welcomed tells it in Theramore, and that does more good than a dozen spears.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { humans = "respect" } } },
         { text = "Let me take this another way, Pala.", next = "BACK" },
       },
@@ -2639,7 +2639,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because the druids come in wearing fur and the shamans come in smelling of rain, and they always sit together and argue. I named the place after them so they'd feel at home, and now they argue over who gets top billing." } },
+      lines = { { id = "xhsham_default", text = "Fur and rain, every night. The druids come in wearing the one and the shamans smelling of the other, and they always sit together and argue. I named the place after them so they'd feel at home. Now they argue over who gets top billing." } },
       choices = {
         { text = "Arguing over stew is better than arguing with spears.", next = "BACK", reply = "It is, and that's why I keep them fed. A full belly makes for a soft argument, or so I've found.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let them quarrel properly. A little blood sharpens both sides.", next = "BACK", reply = "Not in my inn, they won't, whatever the old ways say. Blood stains the floor, and I've only just had it scrubbed.", fx = { align = { light = -1 } } },

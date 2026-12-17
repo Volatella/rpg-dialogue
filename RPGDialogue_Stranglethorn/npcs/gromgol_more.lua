@@ -54,14 +54,14 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Some do, and raptors are the worst, because they panic when the ground goes away and bite whoever's nearest. Keep your beast low and close, talk to it the whole way, and it'll land in Orgrimmar a happier animal. And {pet} looks sturdy enough, but I'll stand well back during the launch, pal, no offense meant." },
       },
       choices = {
-        { text = "I'll keep my beast close and calm the whole way.", next = "BACK", reply = "That's what I like to hear, pal. A calm beast is a happy beast, and a happy beast doesn't bite my crew.", fx = { align = { order = 1 } } },
+        { text = "I'll keep my beast close and calm the whole way.", next = "BACK", reply = "Smart passenger, pal. A calm beast is a happy beast, and a happy beast doesn't bite my crew.", fx = { align = { order = 1 } } },
         { text = "My beast'll ride how it likes. It's a wild animal.", next = "BACK", reply = "Wild animal, sure, and a wild bill if it bites my crew, pal. Keep it on a short leash or keep it on the ground.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "Then you'd better have a spell that floats, pal, because the jungle down there is all teeth. We had one come down hard over the coast once, nothing exploded, much, and the crew who walked out of the trees didn't want to talk about the walk." } },
+      lines = { { id = "xhcast_default", text = "Better have a spell that floats, pal, because the jungle down there is all teeth. We had one come down hard over the coast once, nothing exploded, much, and the crew who walked out of the trees didn't want to talk about the walk." } },
       choices = {
         { text = "Then let's make sure it doesn't. Check those engines.", next = "BACK", reply = "Pal, I check those engines every day, twice, with a very large wrench. Go on, you're welcome to watch, but don't touch the red lever.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If it goes down, I'm jumping first and asking later.", next = "BACK", reply = "That's the spirit, pal, though you'll be jumpin' into the jungle, which is worse. Let's just say I appreciate a passenger with a plan.", fx = { align = { order = -1 } } },
@@ -81,7 +81,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Perfectly, pal, almost entirely, and I've only lost one crate over the side in the last month, and it was insured. The engine makes a funny noise now and then, but that's just it singing, and a happy engine is a safe engine." } },
       choices = {
-        { text = "I'll trust your word. You know your zeppelin.", next = "BACK", reply = "That's what I like, a passenger with faith! It's an investment that pays off right up to the landing.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll trust your word. You know your zeppelin.", next = "BACK", reply = "A passenger with faith! It's an investment that pays off right up to the landing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll check the engine myself, just in case.", next = "BACK", reply = "Sure, pal, go ahead, but if anything falls off, you're payin' for it. It probably wasn't important anyway.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Nez'raz.", next = "BACK" },
       },
@@ -122,7 +122,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, pal? The zeppelin waits for nobody, except when it does." },
-        { id = "h_again2", text = "Ask away while we wait, buddy. I love a chat, and chatting's free, unlike the zeppelin." },
+        { id = "h_again2", text = "Stick around while we wait, buddy. I love a chat, and chatting's free, unlike the zeppelin." },
       },
       choices = {
         { text = "Do the zeppelins ever fly through storms on the way?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -295,8 +295,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because they remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire. A wind rider never forgets a smell, and they've been nervous of anything fel ever since." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because they remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire. Hear them screaming in the roost now that your demon is standing here, because a wind rider never forgets a smell, and neither do I." },
+        { id = "xlock_default", text = "A wind rider never forgets a smell. They remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire, and they've been nervous of anything fel ever since." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They remember the old Horde, when the orcs drank demon blood and the skies were full of fel fire. Hear them screaming in the roost now that your demon is standing here? A wind rider never forgets a smell, and neither do I." },
       },
       choices = {
         { text = "I'll keep what I carry away. The beasts deserve calm.", next = "BACK", reply = "You have my thanks for that, warlock. The beasts remember the old fire, and an old memory bites hardest.", fx = { affinity = 1, align = { light = 1 } } },
@@ -331,7 +331,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin, glowing at my perch. The trolls on the ridges will see you from a mile off, so stand behind the beasts while you wait." },
       },
       again = {
-        { id = "h_again", text = "Ask, then. The wind riders are fed and resting, and an orc who keeps beasts learns patience or loses fingers." },
+        { id = "h_again", text = "The wind riders are fed and resting, so I have time for you. An orc who keeps beasts learns patience or loses fingers." },
         { id = "h_again2", text = "Anything more? The riders are waiting, but patiently." },
       },
       choices = {
@@ -424,7 +424,7 @@ P:NPC {
       },
     },
     w8_cust2 = {
-      lines = { { id = "w8_cust2_a", text = "Because they build the walls, and a camp without walls has no need of a merchant. I write their debts on a board behind the tent, and one day the Commander will see it, and then we will both be shouting." } },
+      lines = { { id = "w8_cust2_a", text = "No walls, no merchant. The peons build them, so they get credit. I write their debts on a board behind the tent. One day the Commander will see it, and then we will both be shouting." } },
       choices = {
         { text = "Good luck with the Commander.", next = "BACK" },
         { text = "I have another question for you.", next = "BACK" },
@@ -454,11 +454,11 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because everything comes in by zeppelin, the goblins charge by the crate, and the hunters at this camp fire at anything that moves in the trees. Buy enough for a week and aim properly, and you won't need to come back to me complaining." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because everything comes in by zeppelin, the goblins charge by the crate, and the hunters here fire at anything that moves in the trees. Buy enough for a week and aim properly, and you won't need to come back complaining. And food for {pet} as well, unless it's learned to hunt for itself, which out here it had better." },
+        { id = "xhuntcl_default", text = "Count the hunters at this camp who fire at every leaf that moves, then count the crates on the zeppelin. Everything comes in by air, and the goblins charge by the crate. Buy enough for a week and aim properly. Then you won't need to come back to me complaining." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Everything comes in by zeppelin, the goblins charge by the crate, and the hunters here fire at anything that moves in the trees. Buy enough for a week and aim properly. Food for {pet} as well, unless it's learned to hunt for itself, which out here it had better." },
       },
       choices = {
-        { text = "Every arrow should count. I don't waste shots.", next = "BACK", reply = "Then you are a rare hunter in this camp, and the goblins will hate you for it. Every wasted shot is coin straight into their pockets.", fx = { align = { order = 1 } } },
+        { text = "Every arrow should count. I don't waste shots.", next = "BACK", reply = "A rare hunter in this camp, and the goblins will hate you for it. Every wasted shot is coin straight into their pockets.", fx = { align = { order = 1 } } },
         { text = "I'll shoot as much as I need. The jungle's full of targets.", next = "BACK", reply = "Then I will sell you more arrows, and the goblins will laugh all the way to Booty Bay. Shoot well, at least, so the grunts eat.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -501,7 +501,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because they rot faster than I can sell them, and because the last time I paid a picker, a panther ate him. Druids pick their own and don't get eaten, and everyone else can buy a bandage and stop complaining." } },
+      lines = { { id = "xdruid_default", text = "The last picker I paid was eaten by a panther, and the herbs rot faster than I can sell them anyway. Druids pick their own and don't get eaten. Everyone else can buy a bandage and stop complaining." } },
       choices = {
         { text = "The jungle is generous to those who respect it. Learn that.", next = "BACK", reply = "You are right, and the jungle has taught me that lesson more than once with teeth. Perhaps I will learn it properly one day.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Bandages don't rot, and nobody gets eaten picking them. Sold.", next = "BACK", reply = "Now that is a sensible druid, and a rare one. The last one tried to pay me in mushrooms.", fx = { align = { light = -1 } } },
@@ -523,7 +523,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. You won't need food, I suppose, so you'll be wanting bags and arrows and nothing that rots, which makes you my favourite kind of customer." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly; I've no patience for haggling." },
+        { id = "h_again", text = "Say it straight out. I've no patience for haggling." },
         { id = "h_again2", text = "Anything more? I've got crates to open." },
       },
       choices = {

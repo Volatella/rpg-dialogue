@@ -67,7 +67,7 @@ P:NPC {
     },
     xcl_zf = {
       big = true,
-      lines = { { id = "xcl_zf_default", text = "Then you see what Zalazane be wantin' to make of the Echo Isles. The Sandfury witch doctors drag their dead up to guard the walls and call it devotion, but a spirit pulled back into rotten flesh never be grateful for it. I teach that the dead deserve rest, and Zul'Farrak be a whole city that forget it." } },
+      lines = { { id = "xcl_zf_default", text = "You see what Zalazane be wantin' to make of the Echo Isles. The Sandfury witch doctors drag their dead up to guard the walls and call it devotion, but a spirit pulled back into rotten flesh never be grateful for it. I teach that the dead deserve rest, and Zul'Farrak be a whole city that forget it." } },
       choices = {
         { text = "The dead deserve their rest, whoever raised them.", next = "BACK", reply = "They do, and Gadrin be glad to hear you say it. Rest be the last gift we give our dead, and Zalazane steal even that.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "If the dead can still fight, it's a waste not to use them.", next = "BACK", reply = "A waste, you say, like the dead be tools on a shelf. That be how Zalazane talk, child, before he fall.", fx = { align = { light = -1 } } },
@@ -205,13 +205,13 @@ P:NPC {
         { text = "Thank you, Master.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else, child? Old Gadrin got nothing but time and a warm fire." },
-        { id = "h_again2", text = "Ask, ask. The questions keep this old head from rusting." },
+        { id = "h_again", text = "Old Gadrin got nothin' but time and a warm fire, child." },
+        { id = "h_again2", text = "Questions keep dis old head from rustin'." },
       },
     },
     kaldorei = {
       lines = {
-        { id = "kd_default", text = "More than they remember of us, child, and that be saying something. Before the world broke, the troll empires ruled from Zul'Aman to the Gurubashi jungles, and the young kaldorei with their magic and their moon pushed against us for land, and the old songs still name them." },
+        { id = "kd_default", text = "Oh, dey remember, child, more dan they remember of us, and that be saying something. Before the world broke, the troll empires ruled from Zul'Aman to the Gurubashi jungles, and the young kaldorei with their magic and their moon pushed against us for land, and the old songs still name them." },
         { id = "kd_tauren", when = { race = "Tauren" },
           text = "Your people walked beside them once, child, so you hear a kinder song than Gadrin does. Ours be older, from when the troll empires ruled and the young kaldorei pushed against us with their magic and their moon." },
         { id = "kd_orc", when = { race = "Orc" },
@@ -333,7 +333,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Master?", next = "BACK" } },
     },
     ho_thrall = {
-      lines = { { id = "hot_default", text = "Then you be your chief's student more than mine, and that make this old man proud twice over." } },
+      lines = { { id = "hot_default", text = "Your chief's student more dan mine, and that make this old man proud twice over." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     zalazane_blame = {

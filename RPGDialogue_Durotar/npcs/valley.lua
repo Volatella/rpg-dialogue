@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Every recruit belongs here until they prove otherwise. When I came out of the camps the humans kept, I had nothing, and someone took me in anyway. You come with the Light that guarded those camps, and I'm taking you in anyway. Remember that." } },
       choices = {
-        { text = "I'll remember, and I'll prove worthy of it.", next = "BACK", reply = "Then you'll do well here, because remembering is half of what the Den teaches. The other half is killing boars, and you'll get plenty of that.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll remember, and I'll prove worthy of it.", next = "BACK", reply = "Remembering is half of what the Den teaches, so you'll do well here. The other half is killing boars, and you'll get plenty of that.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I didn't ask for anyone's charity, Kaltunk.", next = "BACK", reply = "Nobody asks for it, recruit, and nobody refuses it either if they're smart. Take it, and pass it on someday.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -61,7 +61,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a mottled boar will knock you flat if you stand wrong, and that's the first lesson every warrior needs. Gornek will put you to work, and once the boars stop knocking you over, the scorpids and the Burning Blade in the caves will teach you the rest." } },
+      lines = { { id = "xwarcl_default", text = "Stand wrong and a mottled boar will knock you flat; that's the first lesson every warrior needs. Gornek will put you to work, and once the boars stop knocking you over, the scorpids and the Burning Blade in the caves will teach you the rest." } },
       choices = {
         { text = "Then I'll start with boars and learn properly.", next = "BACK", reply = "Good, that's the right way to start. Gornek will be pleased, though he won't show it.", fx = { align = { order = 1 } } },
         { text = "Boars are beneath me. Send me to the caves now.", next = "BACK", reply = "Beneath you, are they? Then the first boar that knocks you flat will teach you otherwise. Start with boars.", fx = { align = { order = -1 } } },
@@ -87,7 +87,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll start with Gornek's work, like everyone else.", next = "BACK", reply = "Everyone starts there, even the ones who end up in the shadows. Do whatever Gornek asks, and watch who you meet along the way.", fx = { align = { order = 1 } } },
-        { text = "I'll do my own work. Gornek's chores can wait.", next = "BACK", reply = "Then you'll be doing them later, with Gornek shouting at you. He made me haul water for a week when I tried the same.", fx = { align = { order = -1 } } },
+        { text = "I'll do my own work. Gornek's chores can wait.", next = "BACK", reply = "Later, then, with Gornek shouting at you. He made me haul water for a week when I tried the same.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -113,7 +113,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Everyone finds a place in the Den, because that's what it's for, and nobody asks where you came from once you've cleared a few boars. Show Gornek what you can do and he'll stop calling you new, and that's as warm a welcome as he gives." } },
+      lines = { { id = "xdruid_default", text = "Clear a few boars and nobody asks where you came from; that's what the Den is for. Show Gornek what you can do and he'll stop calling you new, and that's as warm a welcome as he gives." } },
       choices = {
         { text = "I'll earn my place the same way as every other recruit.", next = "BACK", reply = "That's how it's done, and Gornek will notice. Clear a few boars, and you're one of us.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I didn't come for Gornek's approval. I'll find my own way.", next = "BACK", reply = "You'll find it, I don't doubt, but the Den's a good place to start. Even Gornek's approval has its uses.", fx = { align = { order = -1 } } },
@@ -123,8 +123,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because he's old enough to remember what demon magic did to the Horde, and so am I, near enough. The Warchief says one who serves the Horde is better than one who serves the Burning Blade at Skull Rock, so go and prove him right." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because he's old enough to remember what demon magic did to the Horde, and so am I, near enough, which is why I don't like that thing looking at me. The Warchief says a warlock who serves the Horde is better than one who serves the Burning Blade, so go and prove him right." },
+        { id = "xlock_default", text = "Remember, he lived through what demon magic did to the Horde, and so did I, near enough. The Warchief says one who serves the Horde is better than one who serves the Burning Blade at Skull Rock, so go and prove him right." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "He's old enough to remember what demon magic did to the Horde, and so am I, near enough, which is why I don't like that thing looking at me. The Warchief says a warlock who serves the Horde is better than one who serves the Burning Blade, so go and prove him right." },
       },
       choices = {
         { text = "I'll serve the Horde and prove the Warchief right.", next = "BACK", reply = "Good, then you'll have friends here soon enough. Go to Skull Rock when you're ready and show them what you can do for the Horde.", fx = { align = { order = 1 } } },
@@ -200,7 +200,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quickly; there's more new blood coming up the road behind you." },
-        { id = "h_again2", text = "Go on, then. Gornek can wait a moment, though don't tell him I said so." },
+        { id = "h_again2", text = "Gornek can wait a moment, though don't tell him I said so." },
       },
     },
     troll = {
@@ -220,7 +220,7 @@ P:NPC {
       choices = { { text = "I'll ask him.", next = "BACK" } },
     },
     campborn = {
-      lines = { { id = "cb_default", text = "Then you know the smell of those pens, and you know why I stand at this gate. Somebody greeted me when the humans opened the doors, and I swore that every orc who came after would get the same, a name and a road." } },
+      lines = { { id = "cb_default", text = "You know the smell of those pens, and you know why I stand at this gate. Somebody greeted me when the humans opened the doors, and I swore that every orc who came after would get the same, a name and a road." } },
       choices = { { text = "Thank you, Kaltunk.", next = "BACK", fx = { affinity = 3 } } },
     },
     valley = {
@@ -309,7 +309,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "The same as everyone, which is getting back up after you're knocked down, and helping the next one up after you. A priest who can do both will never want for friends in the Horde, though I'll still shout at you." } },
       choices = {
         { text = "Then I'll help the next one up, every time.", next = "BACK", reply = "That's the Horde's way. Frang will still shout, but he'll mean it kindly.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll get up myself. Others can manage on their own.", next = "BACK", reply = "Then you'll be alone when you can't get up. Help the next one, recruit, and they'll help you.", fx = { align = { honor = -1 } } },
+        { text = "I'll get up myself. Others can manage on their own.", next = "BACK", reply = "And alone when you can't. Help the next one, recruit, and they'll help you.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -328,8 +328,8 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "That you can tell the spirits' voice from your own anger. The ones who drank Mannoroth's blood thought the power was theirs, and the whole Horde paid for their pride, so I'll be watching to see that you ask before you take." } },
       choices = {
-        { text = "I'll ask the spirits humbly, and never simply take.", next = "BACK", reply = "Then you'll be the kind of shaman Thrall wants. Go and ask, and listen hard when they answer.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power answers whoever is strong enough to grab it.", next = "BACK", reply = "That's what Ner'zhul thought, and look where it got us. Ask first, shaman, or you'll learn the hard way.", fx = { align = { light = -1 } } },
+        { text = "I'll ask the spirits humbly, and never simply take.", next = "BACK", reply = "Humbly, aye. That's the kind of shaman Thrall wants. Go and ask, and listen hard when they answer.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Power answers whoever is strong enough to grab it.", next = "BACK", reply = "Ner'zhul thought so too, and look where it got us. Ask first, shaman, or you'll learn the hard way.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -459,7 +459,7 @@ P:NPC {
     },
     warrior = {
       lines = {
-        { id = "wa_default", text = "Then you'll hear it from me before anyone else. A warrior who swings first and thinks second dies in his first real fight, so you'll learn to take a blow on the shield before I let you near anything that bleeds." },
+        { id = "wa_default", text = "Before anyone else, you'll hear it from me: a warrior who swings first and thinks second dies in his first real fight, so you'll learn to take a blow on the shield before I let you near anything that bleeds." },
         { id = "wa_grunt", when = { origin = "orc_razor_hill_grunt" },
           text = "Razor Hill already has its eye on you, I hear. Good, but Gar'Thok won't want a grunt who falls over, so we start with standing up again." },
       },
@@ -470,7 +470,7 @@ P:NPC {
       },
     },
     warrior_why = {
-      lines = { { id = "ww_default", text = "Because the first lesson is getting back up. In the camps the guards beat us until we stopped getting up, and the Warchief was the first one I saw who never stopped. Every warrior I train learns that before they learn anything else." } },
+      lines = { { id = "ww_default", text = "In the camps the guards beat us until we stopped getting up, and the Warchief was the first one I saw who never stopped. Getting back up is the first lesson, and every warrior I train learns it before anything else." } },
       choices = { { text = "Then I'll learn it first.", next = "BACK", fx = { affinity = 2 } } },
     },
     warlock = {
@@ -794,8 +794,8 @@ P:NPC {
         { text = "I'll go north.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, because the imps are thicker after sundown." },
-        { id = "h_again2", text = "Ask, then. I'd rather you knew too much about the Blade than too little." },
+        { id = "h_again", text = "The imps are thicker after sundown, so be quick." },
+        { id = "h_again2", text = "I'd rather you knew too much about the Blade than too little." },
       },
     },
     warlock = {
@@ -809,12 +809,12 @@ P:NPC {
       },
       choices = {
         { text = "A demon is a tool. I bind it, it serves, and that's all.", next = "warlock_bind" },
-        { text = "I'll never kneel. You have my word.", next = "BACK", reply = "Then you'll be one of the few who keeps it. I'll hold you to that word.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll never kneel. You have my word.", next = "BACK", reply = "Few ever keep it. I'll hold you to that word.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Maybe the Blade understands something the rest of us fear.", next = "BACK", reply = "They understand that power is hungry, and they feed it with their own people. I saw what that did to the clans, and I'll not watch it again.", fx = { affinity = -2, align = { light = -1 } } },
       },
     },
     warlock_bind = {
-      lines = { { id = "wb_default", text = "That's what the first warlocks said, back in Draenor, and they said it right up until the day they woke up serving. Bind it, yes, but never forget it's waiting for you to slip." } },
+      lines = { { id = "wb_default", text = "The first warlocks said so, back in Draenor, and they said it right up until the day they woke up serving. Bind it, yes, but never forget it's waiting for you to slip." } },
       choices = { { text = "I won't forget.", next = "BACK", fx = { affinity = 1 } } },
     },
     shaman = {
@@ -1022,7 +1022,7 @@ P:NPC {
       },
     },
     trees2 = {
-      lines = { { id = "t2_default", text = "Because peons need trainin' same as warriors, and better dey learn to swing an axe here where de only thing dey can hurt be a dead tree. Kaltunk gets de recruits and I get de peons, and I think he got de easier job." } },
+      lines = { { id = "t2_default", text = "Kaltunk gets de recruits and I get de peons, and I think he got de easier job. Peons need trainin' same as warriors, and better dey learn to swing an axe here, where de only thing dey can hurt be a dead tree." } },
       choices = { { text = "Can we turn to something else, Foreman?", next = "BACK" } },
     },
     survey = {
@@ -1121,7 +1121,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "I feed everyone who walks into this Den, because hunger doesn't care what you are. Just keep that little horror out of the kitchen, and I'll fill your bowl like anyone's." },
+        { id = "xlock_default", text = "Hunger doesn't care what you are, so neither does my pot, and I feed everyone who walks into this Den. Just keep that little horror out of the kitchen, and I'll fill your bowl like anyone's." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I feed everyone who walks into this Den, because hunger doesn't care what you are, but your demon is already nosing toward my kitchen. Keep it back there by the door, and I'll fill your bowl like anyone's." },
       },
       choices = {
@@ -1196,7 +1196,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else? Talk while I stir; the pot doesn't stop for anybody." },
         { id = "h_again2", text = "Still here? Then hand me that ladle and keep talking." },
-        { id = "h_again3", text = "Ask away. The stew wants another hour, and so do I." },
+        { id = "h_again3", text = "The stew wants another hour, and so do I." },
       },
     },
     pet = {
@@ -1333,7 +1333,7 @@ P:NPC {
         { id = "x4_scrub2_1", text = "Three times, once. An axe I sold in spring came back to me by midsummer and went out again before the harvest. Tell me, recruit, how many weapons have you lost so far?" },
       },
       choices = {
-        { text = "None. I take care of my steel.", next = "BACK", reply = "Then you're the first. Don't make a habit of it, or I'll go hungry.", fx = { trait = { cautious = 1 } } },
+        { text = "None. I take care of my steel.", next = "BACK", reply = "None? That's a first. Don't make a habit of it, or I'll go hungry.", fx = { trait = { cautious = 1 } } },
         { text = "One or two. Maybe three.", next = "BACK", reply = "Honest, at least. Check the scrub behind the Den before you buy another.", fx = { trait = { witty = 1 } } },
         { text = "That's none of your business.", next = "BACK", reply = "Everything you drop is my business, recruit.", fx = { trait = { reserved = 1 } } },
       },
@@ -1354,7 +1354,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I arm anyone with coin. Plenty of recruits have dropped weapons in the scrub, and I suspect you'll drop yours too. The old grunts won't like seeing a paladin's hammer in the Valley, but they don't buy from me, so I don't care." } },
       choices = {
-        { text = "I'll pay a fair price for a good hammer.", next = "BACK", reply = "Then you'll get a good hammer. I don't sell a bad one to anybody, not even the goblins.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll pay a fair price for a good hammer.", next = "BACK", reply = "A fair price buys a good hammer. I don't sell a bad one to anybody, not even the goblins.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Give me the cheapest one. I'll make it holy.", next = "BACK", reply = "Make it holy, sure, but it'll still break on the first scorpid. Pay a little more.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1376,14 +1376,14 @@ P:NPC {
       },
       choices = {
         { text = "I'll gather my arrows back. Waste helps no one.", next = "BACK", reply = "A careful hunter. You'll save more coin than the others, and you won't lose half your quiver in the cactus.", fx = { align = { order = 1 } } },
-        { text = "Arrows are cheap. I'll shoot and move on.", next = "BACK", reply = "Then you'll be back here every week, and I'll be glad of it. Shoot all you like.", fx = { align = { order = -1 } } },
+        { text = "Arrows are cheap. I'll shoot and move on.", next = "BACK", reply = "Every week back here, then, and I'll be glad of it. Shoot all you like.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "More than the recruits do, which is saying something, because mages don't think about weapons until they need them. Buy a staff, keep it close, and don't leave it in the scrub where the quilboar will chew it." },
+        { id = "xmage_default", text = "I'd say mages think about it less than the recruits do, which is saying something, because they don't think about weapons until they need them. Buy a staff, keep it close, and don't leave it in the scrub where the quilboar will chew it." },
       },
       choices = {
         { text = "A staff, kept close. I'll take your advice.", next = "BACK", reply = "Good, and keep it close. Quilboar love to chew on staves, and you'll want it in your hands when they do.", fx = { align = { order = 1 } } },
@@ -1398,7 +1398,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I sell to anyone the Den trusts, and Gornek's let you in, so you'll get the same price as anybody. But your demon's had its face in my shelves since you walked up, and I've enough trouble with recruits dropping things without that thing knocking them over." },
       },
       choices = {
-        { text = "Fair. I'll keep its claws to itself.", next = "BACK", reply = "Then you'll get the same price as anybody. Keep its claws off my anvil.", fx = { align = { order = 1 } } },
+        { text = "Fair. I'll keep its claws to itself.", next = "BACK", reply = "Same price as anybody, then. Keep its claws off my anvil.", fx = { align = { order = 1 } } },
         { text = "What's mine does as it pleases, Kzan.", next = "BACK", reply = "Then it pays for anything it breaks, and so do you. Keep it away from my stock.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1414,10 +1414,10 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because the boars in this valley don't wait for you to finish changing shape, and a staff across the snout buys you the moment you need. Lose it in the scrub like the recruits do and you'll be buying another, at the same price." } },
+      lines = { { id = "xdruid_default", text = "A staff across the snout buys you the moment you need, druid. The boars in this valley don't wait for you to finish changing shape, and if you lose it in the scrub like the recruits do, you'll be buying another, at the same price." } },
       choices = {
         { text = "Fair price for fair work. I'll pay it.", next = "BACK", reply = "That's all I ask. Keep it oiled and dry, and you won't need another for a long while.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll take one off a dead quilboar instead, and pay nothing.", next = "BACK", reply = "Then you'll be fighting a quilboar for it, and they don't give up their staves easily. Good luck.", fx = { align = { honor = -1 } } },
+        { text = "I'll take one off a dead quilboar instead, and pay nothing.", next = "BACK", reply = "Off a quilboar? They don't give up their staves easily. Good luck.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },

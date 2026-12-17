@@ -196,7 +196,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another lap, then? Ask what ye like as we go." },
-        { id = "h_again2", text = "Go on. I'm listenin', even when I'm lookin' at the ceiling." },
+        { id = "h_again2", text = "I'm listenin', even when I'm lookin' at the ceiling. Carry on." },
         { id = "h_again3", when = { class = "PRIEST" }, text = "What else, my friend? There's nae such thing as a daft question in this Hall, only daft answers." },
       },
       choices = {
@@ -401,7 +401,7 @@ P:NPC {
     },
     work_druids = {
       lines = {
-        { id = "wd_default", text = "Because they asked, an' because the Light doesnae check whose banner ye stand under before it answers. Seek out Ogtinc on the cliffs, if ye're bound that way; he'll have more for ye than I can say from here." },
+        { id = "wd_default", text = "The Light doesnae check whose banner ye stand under before it answers, an' they asked. Seek out Ogtinc on the cliffs, if ye're bound that way; he'll have more for ye than I can say from here." },
       },
       choices = {
         { text = "The druids can look after their own.", next = "BACK", reply = "Maybe they can, but they asked, an' the Light doesnae turn away a friend, so I'll keep sendin' help as long as they need it.", fx = { align = { order = 1 } } },
@@ -514,7 +514,7 @@ P:NPC {
     },
     shaman_angry = {
       lines = {
-        { id = "sa_default", text = "Because the humans brought us the Light only a generation ago, an' it took a fair bit o' convincin' tae make dwarves believe in somethin' they couldnae hit wi' a hammer. Now some feel the mountain's callin' its own back, an' they're afraid." },
+        { id = "sa_default", text = "Only a generation ago the humans brought us the Light, an' it took a fair bit o' convincin' tae make dwarves believe in somethin' they couldnae hit wi' a hammer. Now some feel the mountain's callin' its own back, an' they're afraid." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -724,7 +724,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than a fire, some nights, for the cold gets intae the soul as well as the bones. I've known hunters lost in the snows above Kharanos who came home because they remembered tae pray, an' I've known others who didnae." },
+        { id = "xhuntcl_default", text = "Sometimes more than a fire, for the cold gets intae the soul as well as the bones. I've known hunters lost in the snows above Kharanos who came home because they remembered tae pray, an' I've known others who didnae." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "More than a fire, some nights, for the cold gets intae the soul as well as the bones. Keep yer {pet} close on cold nights, an' all, for there's warmth in a beast that the Light put there on purpose." },
       },
       choices = {
@@ -738,7 +738,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "By makin' ye think ye need nothin' but yerself, an' that's the first step down a bad road. I've seen it happen, an' the ones it happened to never noticed till they were too far along tae turn back." } },
       choices = {
         { text = "I'll keep my feet on the right road, Theodrus.", next = "BACK", reply = "I'll be watchin', mind. The road's long an' the turnin's hard tae see, even for a mage wi' sharp eyes.", fx = { align = { light = 1 } } },
-        { text = "Needing nothing but myself sounds like freedom, Theodrus.", next = "BACK", reply = "That's what it feels like at first. I've seen where that freedom ends, though, an' it's a very cold place.", fx = { align = { light = -1 } } },
+        { text = "Needing nothing but myself sounds like freedom, Theodrus.", next = "BACK", reply = "It feels like freedom at first. I've seen where that freedom ends, though, an' it's a very cold place.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -820,7 +820,7 @@ P:NPC {
     },
     warn = {
       lines = {
-        { id = "wa_default", text = "Because I've seen what's left o' folk who did. Some came back up the tram from Lordaeron wi' nothin' inside them but cold, an' they'd all been told the Light was for other people." },
+        { id = "wa_default", text = "Cold, lad, nothin' inside them but cold. That's what was left o' some who came back up the tram from Lordaeron, an' every one had been told the Light was for other people." },
       },
       choices = {
         { text = "Every soul is better for the Light.", next = "BACK", reply = "It is, an' I'll keep tellin' everyone who passes through this ward until my voice gives out.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -922,7 +922,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than they'd admit, for warriors come in sayin' it's only a scratch an' leave wi' twelve stitches. I don't mind, for every one I mend goes back out tae stand in front o' someone else, an' that's worth a bit o' thread." } },
+      lines = { { id = "xwarcl_default", text = "Oftener than they'd admit, for warriors come in sayin' it's only a scratch an' leave wi' twelve stitches. I don't mind, for every one I mend goes back out tae stand in front o' someone else, an' that's worth a bit o' thread." } },
       choices = {
         { text = "I'll go back out and stand in front, as they did.", next = "BACK", reply = "Bless ye. I'll be here when ye come back, an' I'd like ye tae come back walkin' this time.", fx = { align = { light = 1 } } },
         { text = "I'll go back out for my own reasons, Toldren.", next = "BACK", reply = "Fair enough, an' I'll no' ask what they are, but I'll mend ye just the same, whatever's drivin' ye.", fx = { align = { light = -1 } } },
@@ -963,7 +963,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than ye'd think, though they come at night when nobody's watchin', for a paladin's no' supposed tae need anythin'. I listen, an' I tell them the Light doesnae ask them tae carry everythin' alone, an' some o' them believe me." } },
+      lines = { { id = "xapala_default", text = "Aye, though they come at night when nobody's watchin', for a paladin's no' supposed tae need anythin'. I listen, an' I tell them the Light doesnae ask them tae carry everythin' alone, an' some o' them believe me." } },
       choices = {
         { text = "Then I'll remember it. Even a paladin needs help sometimes.", next = "BACK", reply = "That's the wisest thing a paladin's ever said tae me, an' I'll be here whenever ye need tae set somethin' down.", fx = { align = { light = 1 } } },
         { text = "A paladin carries their own burdens. That's part of the oath.", next = "BACK", reply = "It is. But even the oath was never meant tae be carried alone, so mind ye remember my door.", fx = { align = { light = -1 } } },
@@ -1108,7 +1108,7 @@ P:NPC {
       choices = {
         { text = "A priest should carry messages faithfully, word for word.", next = "BACK", reply = "Aye, for the Temple o' the Moon trusts me wi' its summons, an' I'll no' betray that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Soften the message if it's harsh. The recipient will thank you.", next = "BACK", reply = "They'd thank me, aye, until they learned the truth, an' then they'd never trust me again.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Tell them it's no heresy. The Light and earth aren't rivals.", next = "BACK", reply = "That's what I hope tae say. Mind if I quote ye? The Cathedral listens better when it comes from a believer.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Tell them it's no heresy. The Light and earth aren't rivals.", next = "BACK", reply = "I hope tae say exactly that. Mind if I quote ye? The Cathedral listens better when it comes from a believer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tell them it's none of the temples' business.", next = "BACK", reply = "Ha, I'll no' be writin' that tae the Cathedral, but I'll admit I've thought it once or twice myself.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1205,8 +1205,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've letters from three temples askin' what the Hall makes o' dwarves takin' up the old ways, an' I still havenae answered any o' them." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for ye? I've three letters tae sort, but they'll keep." },
-        { id = "h_again2", text = "Go on, ask away." },
+        { id = "h_again", text = "Three letters tae sort, but they'll keep. What can I do for ye?" },
+        { id = "h_again2", text = "Whatever ye like, love; that's what I'm here for." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "PRIEST" } },
@@ -1339,7 +1339,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because we fight in the open an' ye fight in the dark, an' the Light prefers the open. Still, I've seen rogues drag wounded paladins off a field when nobody else would go, so I'll keep my opinions gentle." } },
+      lines = { { id = "xrogue_default", text = "I've seen rogues drag wounded paladins off a field when nobody else would go, so I'll keep my opinions gentle. Still, we fight in the open an' ye fight in the dark, an' the Light prefers the open." } },
       choices = {
         { text = "Then I'll work in the dark so others can live.", next = "BACK", reply = "That's a noble thing tae say, an' I'll remember it, for I've seen it done, an' it's braver than most fightin' in the open.", fx = { align = { honor = 1 } } },
         { text = "Fighting in the open is a good way to die, Tiza.", next = "BACK", reply = "It is, an' I've buried a good many paladins who did it, but I'd still rather die in the open than live in the dark.", fx = { align = { honor = -1 } } },
@@ -1400,8 +1400,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The Silver Hand has fought beside stranger allies than ye, though I'll admit no' many o' them were dwarves." },
       },
       again = {
-        { id = "h_again", text = "Go on, {g:lad|lass}; the Light's never too busy fer an honest question." },
-        { id = "h_again2", text = "Go on. I've time for an honest question." },
+        { id = "h_again", text = "The Light's never too busy fer an honest question, {g:lad|lass}." },
+        { id = "h_again2", text = "Take a breath an' tell me the rest." },
       },
       choices = {
         { text = "What does the path to virtue ask?", next = "path" },
@@ -1678,8 +1678,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! If ye've any healin' waters, I'll take them, for the priests have run out o' patience wi' me, if no' o' prayers." },
       },
       again = {
-        { id = "h_again", text = "Wut else? I'm no' goin' anywhere, as ya see." },
-        { id = "h_again2", text = "Go on, ask. Talkin' takes me mind off the needle." },
+        { id = "h_again", text = "No' goin' anywhere, as ya see. Wut's next?" },
+        { id = "h_again2", text = "Talk away. Talkin' takes me mind off the needle." },
       },
       choices = {
         { text = "Where did you run into these Dark Irons?", next = "lake" },
@@ -1719,7 +1719,7 @@ P:NPC {
     },
     lake_why = {
       lines = {
-        { id = "lw_default", text = "Because we're daft, an' because it was a chance. We dropped a few o' them, but they fought harder than we'd bargained for, an' then their friends came at us from behind." },
+        { id = "lw_default", text = "Daft, that's the word, an' aye, we ought tae have known. It was a chance. We dropped a few o' them, but they fought harder than we'd bargained for, an' then their friends came at us from behind." },
       },
       choices = {
         { text = "It was brave, and worth the risk.", next = "BACK", reply = "Thank ye, for I've been tellin' myself the same thing all week, an' it's nice tae hear it from somebody else.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
@@ -1853,7 +1853,7 @@ P:NPC {
       lines = { { id = "bkg_default", text = "We will, I'm almost certain, and I've done the sums on how many mages it'll take, and the answer is all of us and a few more besides. The radiation is the real problem, not the troggs, and a frost mage can't freeze radiation, though believe me, I've tried." } },
       choices = {
         { text = "I'll be ready when the High Tinker calls for us.", next = "BACK", reply = "So will I, with a bucket of sand and every student I've ever taught. We'll go home properly, together.", fx = { align = { order = 1 } } },
-        { text = "Sums won't take it back. We should go now.", next = "BACK", reply = "That's what the young ones always say, and they're the very ones I'd most like to keep alive for the actual day.", fx = { align = { order = -1 } } },
+        { text = "Sums won't take it back. We should go now.", next = "BACK", reply = "The young ones always say so, and they're the very ones I'd most like to keep alive for the actual day.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Bink.", next = "BACK" },
       },
     },
@@ -1884,7 +1884,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because my students set things on fire, and warriors are very good at standing between fire and everything else. Also, every mage should learn to stand behind a warrior, for there's no spell as reliable as a big shield." } },
+      lines = { { id = "xwarcl_default", text = "My students set things on fire, and warriors are very good at standing between fire and everything else! Also, every mage should learn to stand behind a warrior, for there's no spell as reliable as a big shield." } },
       choices = {
         { text = "I'll hold the line while the mages work.", next = "BACK", reply = "Splendid, and my students will thank you, though they'll probably also set your cloak on fire, so stand slightly to the left.", fx = { align = { order = 1 } } },
         { text = "Mages should learn to take a hit themselves.", next = "BACK", reply = "That's very fair, and I've tried teaching it, but the mages mostly learn to take a hit by watching the warriors do it.", fx = { align = { order = -1 } } },
@@ -1899,7 +1899,7 @@ P:NPC {
       },
       choices = {
         { text = "Distance is wisdom. We agree on that, Bink.", next = "BACK", reply = "Exactly! The warriors keep telling me to stand still, which is very bad advice when something is trying to eat you.", fx = { align = { order = 1 } } },
-        { text = "I'd sooner fight up close than hide behind anything.", next = "BACK", reply = "Then you're much braver than I am, and I'll be standing behind you, though I promise to throw something helpful.", fx = { align = { order = -1 } } },
+        { text = "I'd sooner fight up close than hide behind anything.", next = "BACK", reply = "Much braver than I am, I'd say, and I'll be standing behind you, though I promise to throw something helpful.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1923,10 +1923,10 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because it sometimes goes where I didn't aim it, and once it went into a paladin's hammer, and he wasn't amused, though I thought it was very pretty. Arcane and the Light aren't so different, you know, if you squint." } },
+      lines = { { id = "xapala_default", text = "Once it went into a paladin's hammer! He wasn't amused, though I thought it was very pretty. It sometimes goes where I didn't aim it. Arcane and the Light aren't so different, you know, if you squint." } },
       choices = {
         { text = "They're very different, Bink. The Light isn't a tool to be squinted at.", next = "BACK", reply = "Oh, I know, and I'd never say so to a paladin's face, but it was very pretty when it went into that hammer.", fx = { align = { order = 1 } } },
-        { text = "Maybe they're not so different. Power is power, whoever holds it.", next = "BACK", reply = "That's what I've always thought, but please don't tell the paladin whose hammer I hit, because he's still not speaking to me.", fx = { align = { order = -1 } } },
+        { text = "Maybe they're not so different. Power is power, whoever holds it.", next = "BACK", reply = "I've always thought so, but please don't tell the paladin whose hammer I hit, because he's still not speaking to me.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Bink.", next = "BACK" },
       },
     },
@@ -1955,8 +1955,8 @@ P:NPC {
           text = "A kaldorei, in the Hall of Mysteries! Oh, I've a thousand questions and I've promised myself I'll only ask three, so do stop me at four, because I won't stop myself." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, before the frost melts, because I timed it at four minutes and I've already lost two to chatting." },
-        { id = "h_again2", text = "Ask away! I love questions; they're like spells that haven't gone off yet." },
+        { id = "h_again", text = "Quickly, before the frost melts, because I timed it at four minutes and I've already lost two to chatting." },
+        { id = "h_again2", text = "Questions are like spells that haven't gone off yet, and I love them!" },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE" } },
@@ -2073,13 +2073,13 @@ P:NPC {
           reply = "I know, I know, and I do try to, honestly. But you can't stop a gnome wondering, any more than you can stop a moonwell glowing, and at least my wondering doesn't glow.",
           fx = { align = { light = 1 }, opinion = { night_elves = "respect" } } },
         { text = "If it's power, it can be measured. Keep asking.", next = "BACK",
-          reply = "That's what I keep telling them! I've sent four letters to the Temple of the Moon, each one politer than the last, and the fourth one had a drawing of a very small, very respectful thermometer.",
+          reply = "I keep telling them! I've sent four letters to the Temple of the Moon, each one politer than the last, and the fourth one had a drawing of a very small, very respectful thermometer.",
           fx = { align = { light = -1 }, opinion = { night_elves = "secretive" } } },
       },
     },
     ne_well2 = {
       lines = {
-        { id = "nw2_default", text = "Because it's Elune's, they say, and because a gnome mage asking about it is two sins at once. The kaldorei don't hold with the arcane at all, not since something very old went very badly for them, and every time I ask what it was, a priestess looks at me as if I'd asked to weigh her grandmother." },
+        { id = "nw2_default", text = "It's Elune's, they say, and a gnome mage asking about it is two sins at once. The kaldorei don't hold with the arcane at all, not since something very old went very badly for them, and every time I ask what it was, a priestess looks at me as if I'd asked to weigh her grandmother." },
       },
       choices = {
         { text = "Maybe you should learn what happened before asking for the wells.", next = "BACK", reply = "That's very sensible, and it's precisely the order I'd tell a student to work in, so I'm a little embarrassed. History first, thermometers second." },
@@ -2163,7 +2163,7 @@ P:NPC {
       },
     },
     mi_dwarf = {
-      lines = { { id = "mid_default", text = "Because the dwarves who came to the Hall wanted to study rock, not air, and the gnomes had just lost a city and wanted very badly to be able to leave one quickly. I'd be delighted to teach the first dwarf portals, provided you stop tapping the anchoring stones with your knuckles to see if they're sound." } },
+      lines = { { id = "mid_default", text = "Rock, not air, was what the dwarves who came to the Hall wanted to study, while the gnomes had just lost a city and wanted very badly to be able to leave one quickly. I'd be delighted to teach the first dwarf portals, provided you stop tapping the anchoring stones with your knuckles to see if they're sound." } },
       choices = {
         { text = "They are sound. I checked.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "I'd like to talk about something else, Milstaff.", next = "BACK" },
@@ -2315,9 +2315,9 @@ P:NPC {
     },
     wait = {
       lines = {
-        { id = "wa_default", text = "Because a portal holds two places at once, and at your present stage you can barely hold one. Come back when your teleports stop arriving a foot above the floor, and then we'll talk." },
+        { id = "wa_default", text = "Come back when your teleports stop arriving a foot above the floor, and then we'll talk. A portal holds two places at once, and at your present stage you can barely hold one." },
         { id = "wa_gnome", when = { race = "Gnome" },
-          text = "Because a portal holds two places at once, and you are presently still learning to hold one, however clever you are. A foot above the floor is a long way for a gnome to fall, so practice your teleports first." },
+          text = "A portal holds two places at once, and you are presently still learning to hold one, however clever you are. A foot above the floor is a long way for a gnome to fall, so practice your teleports first." },
       },
       choices = {
         { text = "I'm readier than you think, Milstaff.", next = "BACK", reply = "We'll see, and I'll be delighted to be proven wrong, though I'll admit it doesn't happen very often.", fx = { align = { order = -1 } } },

@@ -102,12 +102,12 @@ P:NPC {
           text = "You came back for more work! That be the most beautiful thing a lazy troll ever saw, mon." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Talking be the only work I enjoy." },
-        { id = "h_again2", text = "Go on, mon, I'm not going anywhere. I'm never going anywhere." },
+        { id = "h_again", text = "Talking be the only work I enjoy, mon." },
+        { id = "h_again2", text = "I'm not going anywhere, mon. I'm never going anywhere." },
       },
       choices = {
         { text = "What do you make of humans, Jinar'Zillen?", next = "hu_view" },
-        { text = "Why don't you check your own traps?", next = "lazy" },
+        { text = "Shouldn't you be checking your own traps?", next = "lazy" },
         { text = "How can I breathe that deep?", next = "secret" },
         { text = "What's a Bloodbelly fish?", next = "fish" },
         { text = "Is the water dangerous?", next = "danger" },
@@ -148,7 +148,7 @@ P:NPC {
     },
 
     lazy = {
-      lines = { { id = "la_default", text = "Because the water be cold, mon, and the hammock be warm, and I already worked hard once when I was young. It didn't agree with me." } },
+      lines = { { id = "la_default", text = "Ahh, de hammock be warm, mon, and de water be cold. I worked hard once already, when I was young, and it didn't agree with me." } },
       choices = {
         { text = "That's no way to live.", next = "lazy_stance" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -172,7 +172,7 @@ P:NPC {
       },
     },
     secret_why = {
-      lines = { { id = "sw_default", text = "Because if everybody knows, mon, everybody puts down shellfish traps, and then where am I? Working, that be where, and we already talked about how I feel about that." } },
+      lines = { { id = "sw_default", text = "Tell one fisher and what happens, mon? Soon everybody puts down shellfish traps, and then where am I? Working, dat be where, and we already talked about how I feel about dat." } },
       choices = {
         { text = "I won't tell a soul.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
         { text = "Drulzegar already told me.", next = "BACK", fx = { trait = { witty = 1 } }, when = { heardLine = "drulzegar.bu_default" } },

@@ -35,9 +35,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Brock, and I'm the oldest here, so I'm in charge upstairs when Paige is cooking. When I'm grown I'm going to be in the Kirin Tor, and then I'll fix the whole city myself." },
         { id = "h_mage", when = { class = "MAGE" }, text = "You're a mage! A real one! Did you have to study for years and years, like Paige says, or did you just know how?" },
       },
-      again = { { id = "h_again", text = "What else? I'm meant to be watching Dallas, but he's only with the rabbits." } },
+      again = { { id = "h_again", text = "I'm meant to be watching Dallas, but he's only with the rabbits." } },
       choices = {
-        { text = "Why do you want to join the Kirin Tor?", next = "why" },
+        { text = "What makes you want the Kirin Tor?", next = "why" },
         { text = "What's it like, being in charge?", next = "charge" },
         { text = "Do I look like I know how?", next = "xmage", when = { class = "MAGE" } },
         { text = "What do you know about the Kirin Tor?", next = "kirin" },
@@ -48,7 +48,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because the magi stayed and fixed the city when everything was broken, and I want to be one of the ones who stays. Also you get a purple robe, and nobody can tell you to go to bed." } },
+      lines = { { id = "wy_default", text = "A purple robe, and nobody can tell you to go to bed! And the magi stayed and fixed the city when everything was broken, and I want to be one of the ones who stays." } },
       choices = {
         { text = "Do you remember when it was broken?", next = "remember" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -62,7 +62,7 @@ P:NPC {
       big = true,
       lines = { { id = "ch_default", text = "Hard, because nobody listens, and Josie says I'm not really in charge, only bossy. Are you supposed to make people listen, or wait till they want to?" } },
       choices = {
-        { text = "Set the rules and make them stick. That's leading.", next = "BACK", reply = "That's what I think too, and I'm going to make a rule about bedtimes first, though Josie will probably say I'm being bossy again.", fx = { align = { order = 1 } } },
+        { text = "Set the rules and make them stick. That's leading.", next = "BACK", reply = "I think so too, and I'm going to make a rule about bedtimes first, though Josie will probably say I'm being bossy again.", fx = { align = { order = 1 } } },
         { text = "Let them choose. People follow who they trust.", next = "BACK", reply = "Oh, I hadn't thought of it like that, so maybe if I'm nicer to Korben he'll stop hiding under the stairs every time I call him.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -332,7 +332,7 @@ P:NPC {
         { id = "h_dd_gilded", when = { questDone = TODO_QUEST("Opportunistic Education") },
           text = "Brock says Rexxie the goblin has a golden book, and that you're the one who gave it to her! I put it in tonight's story, except in my story it's magic, and it flies." },
       },
-      again = { { id = "h_again", text = "What else? The fire's warm and I'm not sleepy at all." } },
+      again = { { id = "h_again", text = "The fire's warm and I'm not sleepy at all. Ask me something." } },
       choices = {
         { text = "Have you ever seen the sky ship?", next = "ship" },
         { text = "Will the island in the sky fall down?", next = "fall" },
@@ -473,7 +473,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else? I've lost count now, so I might as well talk." } },
       choices = {
         { text = "What do you think might sneak in?", next = "sneak" },
-        { text = "Why do you pace so much?", next = "pace" },
+        { text = "You never stop pacing, do you?", next = "pace" },
         { text = "Which boards creak?", next = "boards" },
         { text = "Tell me about the night the lamps flickered.", next = "lamps" },
         { text = "You'd make a good guard one day.", next = "grow" },
@@ -494,7 +494,7 @@ P:NPC {
       },
     },
     pace = {
-      lines = { { id = "pa_default", text = "Because when I sit still I start thinking, and when I walk I just count. Liam says I'll wear a hole in the floor, and then the boards won't creak at all, and that would be worse." } },
+      lines = { { id = "pa_default", text = "Liam says I'll wear a hole in the floor. Maybe, but sitting still is worse, because when I sit I start thinking, and when I walk I just count. And then the boards wouldn't creak at all, which would be worse again." } },
       choices = { { text = "Counting's a fine way to keep watch.", next = "BACK", fx = { affinity = 2 } } },
     },
     boards = {
@@ -543,7 +543,7 @@ P:NPC {
       },
     },
     grow2 = {
-      lines = { { id = "g2_default", text = "Because if I'm here, I'll know everybody's all right, and if I go away, I won't know. I'd rather keep watch over a few people properly than a whole kingdom badly." } },
+      lines = { { id = "g2_default", text = "Here, I'll know everybody's all right. Far away, I'd never know, and I'd lie awake wondering. I'd rather keep watch over a few people properly than a whole kingdom badly." } },
       choices = {
         { text = "That's wiser than most generals, Korben.", next = "BACK", fx = { affinity = 2 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -626,7 +626,7 @@ P:NPC {
         { text = "She won't eat the rabbits?", next = "rabbits" },
         { text = "How do I make a beast my friend?", next = "xhunter", when = { class = "HUNTER" } },
         { text = "What tricks does Luna know?", next = "tricks" },
-        { text = "Why do you want to be a hunter?", next = "hunter" },
+        { text = "A hunter? What's so good about that?", next = "hunter" },
         { text = "She's growing. She won't be a pup much longer.", next = "wild" },
         { text = "I can run as a wolf myself.", next = "xshape", when = { class = { "SHAMAN", "DRUID" } } },
         { text = "Back home, orcs ride wolves into battle.", next = "xorc", when = { race = "Orc" } },
@@ -663,7 +663,7 @@ P:NPC {
       choices = { { text = "Worth it, I'd say.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } } },
     },
     hunter = {
-      lines = { { id = "hu_default", text = "Because hunters get to go everywhere and they always have a friend with them, so they're never on their own. And you don't have to read big books like the magi, which is good, because I'm not very good at the long words." } },
+      lines = { { id = "hu_default", text = "Have you ever seen a hunter on their own? Never! They always have a friend with them, and they get to go everywhere, and you don't have to read big books like the magi, which is good, because I'm not very good at the long words." } },
       choices = {
         { text = "Where would you go first?", next = "hunter2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -890,7 +890,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     children = {
-      lines = { { id = "ch_default", text = "More than there are chairs, and fewer than there were after the fall, thank the Light. Some find families, some find trades, and a few, like Brock, find their way into the Kirin Tor's good graces by sheer nerve." } },
+      lines = { { id = "ch_default", text = "Fewer than there were after the fall, thank the Light, but still more than there are chairs. Some find families, some find trades, and a few, like Brock, find their way into the Kirin Tor's good graces by sheer nerve." } },
       choices = {
         { text = "Brock, in the Kirin Tor's good graces?", next = "children2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1054,7 +1054,7 @@ P:NPC {
     },
     prices = {
       big = true,
-      lines = { { id = "pr_default", text = "Because I'm feeding children, not playing at markets, and a price that wobbles means somebody's being cheated. Cody slips the poor ones a crust out the window and I let him, but my shelf costs what it costs, whoever's asking." } },
+      lines = { { id = "pr_default", text = "I'm feeding children, not playing at markets. A price that wobbles means somebody's being cheated. Cody slips the poor ones a crust out the window and I let him, but my shelf costs what it costs, whoever's asking." } },
       choices = {
         { text = "Quite right. A fixed price is the honest one.", next = "BACK", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A price ought to bend for those who can't pay.", next = "BACK", fx = { align = { order = -1 } } },
@@ -1124,11 +1124,11 @@ P:NPC {
         { id = "ra_h_horde", when = { faction = "Horde" }, text = "I'm Randal, and I'm waiting for a mason, not for you, though you're very welcome, Paige says, because the Archmage says. I keep walking to the window and back, so you'll have to talk while I walk." },
       },
       again = {
-        { id = "ra_h_again", text = "What else? I'll go to the window once more, and then you can ask." },
-        { id = "ra_h_again2", text = "Ask me something, please, because it makes the waiting go quicker." },
+        { id = "ra_h_again", text = "I'll go to the window once more, and then you can ask." },
+        { id = "ra_h_again2", text = "Please keep talking, because it makes the waiting go quicker." },
       },
       choices = {
-        { text = "Why do you want to be a mason?", next = "ra_why" },
+        { text = "What draws you to masonry, Randal?", next = "ra_why" },
         { text = "Korben paces too. Is it catching?", next = "ra_korben" },
         { text = "What if the mason picks someone else?", next = "ra_else" },
         { text = "You've worn a path in that rug.", next = "ra_rug" },
@@ -1138,7 +1138,7 @@ P:NPC {
       },
     },
     ra_why = {
-      lines = { { id = "ra_wy_l", text = "Because the masons are the ones putting the city back together, stone by stone, and you can see what they've done at the end of every day. Brock wants to be an archmage and fix things with magic, but I'd rather fix them with my hands, where I can see it." } },
+      lines = { { id = "ra_wy_l", text = "At the end of every day, a mason can see what he's done. They're putting the city back together, stone by stone. Brock wants to be an archmage and fix things with magic, but I'd rather fix them with my hands, where I can see it." } },
       choices = {
         { text = "Where have you watched them work?", next = "ra_why2" },
         { text = "Honest work, that.", next = "ra_why2" },
@@ -1168,7 +1168,7 @@ P:NPC {
       },
     },
     ra_korben2 = {
-      lines = { { id = "ra_ko2_l", text = "Because of the lamps, the night they went blue, and he wants to hear anything that comes in. I don't think anything's coming, except maybe a mason, but I let him have the edges, because he needs them more than I do." } },
+      lines = { { id = "ra_ko2_l", text = "The night the lamps went blue, that's what it is. He wants to hear anything that comes in. I don't think anything's coming, except maybe a mason, but I let him have the edges, since he needs them more than I do." } },
       choices = {
         { text = "That's kind of you, Randal.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1178,7 +1178,7 @@ P:NPC {
       big = true,
       lines = { { id = "ra_el_l", text = "Then I'll keep carrying the bread, and I'll ask the next one, and the next. Brock says I should tell the mason I'm stronger than I am, so he'll pick me, but that feels like a lie with a hat on. What would you do?" } },
       choices = {
-        { text = "Tell him the truth. A mason needs someone honest.", next = "BACK", reply = "That's what I thought, and if he doesn't want me as I am, then he isn't my mason anyway.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Tell him the truth. A mason needs someone honest.", next = "BACK", reply = "I thought so too, and if he doesn't want me as I am, then he isn't my mason anyway.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Puff yourself up a bit. Everyone does.", next = "BACK", reply = "Maybe just a little, then, and I'll carry two loaves at once so it's half true.", fx = { align = { honor = -1 } } },
         { text = "Would you mind leaving the others?", next = "ra_leave" },
       },

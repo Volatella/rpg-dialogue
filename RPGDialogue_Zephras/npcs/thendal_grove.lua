@@ -62,7 +62,7 @@ P:NPC {
     },
     x8_log3 = {
       lines = {
-        { id = "x8_log3_1", text = "That's what my grandmother used to say about storms, and I'd forgotten it until now. If it's holding its breath, then something is going to come out of it, and I'd rather be here with the journal open than asleep when it does." },
+        { id = "x8_log3_1", text = "My grandmother used to say the same about storms, and I'd forgotten it until now. If it's holding its breath, then something is going to come out of it, and I'd rather be here with the journal open than asleep when it does." },
       },
       choices = {
         { text = "Then I'll leave you to your watch, Yala.", next = "BACK" },
@@ -121,8 +121,8 @@ P:NPC {
           text = "You're from below the clouds, aren't you? Then you may know winds that still talk back. Ours stopped some years ago, and I've never heard what they sounded like." },
       },
       again = {
-        { id = "h_again", text = "What else? I'll keep one eye on the stones while we talk." },
-        { id = "h_again2", text = "Go on. The sprites are calm for the moment." },
+        { id = "h_again", text = "I'll keep one eye on the stones while we talk." },
+        { id = "h_again2", text = "The sprites are calm for the moment." },
       },
       choices = {
         { text = "What are these sprites?", next = "sprites" },
@@ -197,7 +197,7 @@ P:NPC {
         { id = "sb_default", text = "That we owe them, whatever the High Order says. The pylons and the windstones were their gifts, and a debt doesn't vanish because the one you owe has gone quiet." },
       },
       choices = {
-        { text = "The debt is real. We should keep faith with them.", next = "BACK", reply = "Then you understand the Windshapers better than most of the High Order ever will. Winds keep you.", fx = { align = { order = 1 } } },
+        { text = "The debt is real. We should keep faith with them.", next = "BACK", reply = "Few in the High Order understand the Windshapers so well. Winds keep you.", fx = { align = { order = 1 } } },
         { text = "They left us. We owe them nothing now.", next = "BACK", reply = "Gone quiet isn't the same as gone, and I'll keep watching the stones until they tell me otherwise.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -321,7 +321,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The bugs won't wait." },
-        { id = "h_again2", text = "Go on, then, but quickly; the stones won't watch themselves." },
+        { id = "h_again2", text = "Quickly, then; the stones won't watch themselves." },
       },
       choices = {
         { text = "What are cirrusflies?", next = "flies" },
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "The elders should act, not argue.", next = "BACK", reply = "They should, and I've said so more than once, quietly. Until they do, I'll keep my bow strung.", fx = { align = { order = -1 } } },
-        { text = "Do your duty and trust the elders.", next = "BACK", reply = "That's what I do, every day, and it's good to hear it called duty and not stubbornness. Winds guide you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Do your duty and trust the elders.", next = "BACK", reply = "I do, every day, and it's good to hear it called duty and not stubbornness. Winds guide you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -390,7 +390,7 @@ P:NPC {
     },
     xhunter = {
       lines = {
-        { id = "xh_default", text = "Then you'll understand that it's not the small ones you watch, it's the big ones, because the bigger they are, the meaner. Take what Tai'ree taught you out there and you'll do fine." },
+        { id = "xh_default", text = "It's not the small ones you watch, it's the big ones, because the bigger they are, the meaner. Take what Tai'ree taught you out there and you'll do fine." },
       },
       choices = {
         { text = "I'll mind the big ones.", next = "BACK", fx = { affinity = 1 } },
@@ -519,8 +519,8 @@ P:NPC {
           text = "A druid. Xyton, our druid trainer, would say the ursera are only doing what hunger tells them, and he's right, but hunger doesn't care whose child is in the way." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Ask while the grove is quiet; the wind changes quickly here." },
-        { id = "h_again2", text = "Ask. I've a moment before my watch." },
+        { id = "h_again", text = "Quickly, while the grove is quiet; the wind changes fast here." },
+        { id = "h_again2", text = "I've a moment before my watch." },
       },
       choices = {
         { text = "What happened to the boy?", next = "boy" },
@@ -709,8 +709,8 @@ P:NPC {
           text = "You're from the mainland? Then perhaps you have stones like these where you come from. I'd dearly like to know." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm counting, but I can count and talk." },
-        { id = "h_again2", text = "Go on, ask. The stones will keep." },
+        { id = "h_again", text = "I'm counting, but I can count and talk." },
+        { id = "h_again2", text = "The stones will keep. What else would you know?" },
       },
       choices = {
         { text = "What exactly is a windstone?", next = "stones" },
@@ -756,10 +756,10 @@ P:NPC {
     stones_ration = {
       big = true,
       lines = {
-        { id = "sr_default", text = "That's what I keep telling the elders, and they keep telling me the village needs them now. They're both right, which is the worst kind of argument." },
+        { id = "sr_default", text = "The elders hear that from me every week, and they keep telling me the village needs them now. They're both right, which is the worst kind of argument." },
       },
       choices = {
-        { text = "Save them for the future. The village will manage.", next = "BACK", reply = "That's what I keep saying, and the elders keep saying no. Maybe they'll listen to you.", fx = { align = { order = 1 } } },
+        { text = "Save them for the future. The village will manage.", next = "BACK", reply = "Maybe they'll listen to you, because they won't listen to me.", fx = { align = { order = 1 } } },
         { text = "The living need them now. Use them.", next = "BACK", reply = "That's the elders' answer, and I can't fault it with children going cold. I'll keep counting either way.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

@@ -108,7 +108,7 @@ P:NPC {
       lines = { { id = "sy_default", text = "Staying behind? I don't think I meant to stay, I just went back for my notes and then everybody was gone. It's funny how a person can miss an entire evacuation by being thorough." } },
       choices = {
         { text = "Your notes aren't worth your life.", next = "BACK", reply = "No, I suppose not, though they were very good notes, with diagrams.", fx = { align = { order = 1 } } },
-        { text = "Good work is worth a few risks.", next = "BACK", reply = "That's what I always say! Well, I think I do. It sounds like me.", fx = { align = { order = -1 } } },
+        { text = "Good work is worth a few risks.", next = "BACK", reply = "I always say so! Well, I think I do. It sounds like me.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -183,7 +183,7 @@ P:NPC {
       },
     },
     w8_hold2 = {
-      lines = { { id = "w8_hold2_a", text = "Because I opened half these tunnels, and I'm not leaving them open for the troggs to walk up into Dun Morogh. Seal them, then biscuits, then sunlight, in that order, and if you keep them off me, we'll do all three today." } },
+      lines = { { id = "w8_hold2_a", text = "Not before these tunnels are shut, I won't be! I opened half of them, and I'm not leaving them open for the troggs to walk up into Dun Morogh. Seal them, then biscuits, then sunlight, in that order, and if you keep them off me, we'll do all three today." } },
       choices = {
         { text = "Then let's seal them.", next = "BACK" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -242,7 +242,7 @@ P:NPC {
       },
     },
     engineer = {
-      lines = { { id = "en_default", text = "Then you know to keep your fingers away from the blue wire, and the red one, and frankly most of the wires. Watch my back, and if I go down, finish setting the last charge." } },
+      lines = { { id = "en_default", text = "So you know to keep your fingers away from the blue wire, and the red one, and frankly most of the wires. Watch my back, and if I go down, finish setting the last charge." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     troggs = {
@@ -254,7 +254,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because this is home, and somebody has to stop the troggs before they spread. Somebody had to stay; it may as well be the one carrying the explosives." } },
+      lines = { { id = "s_default", text = "Somebody had to stay, and it may as well be the one carrying the explosives! This is home, and the troggs have to be stopped before they spread." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ybefore = {
@@ -359,7 +359,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", key = true, text = "Tink Sprocketwhistle, engineering supplies, at your service and very much open for business, though business has been down roughly ninety-seven percent since the troggs moved in. Still, the Clean Zone is clean, mostly, and my stock is excellent." } },
       again = {
-        { id = "h_again", text = "What else can I do for you? Anything at all, really, I'm not busy." },
+        { id = "h_again", text = "Anything at all I can do for you? Really, I'm not busy." },
         { id = "xh_again2", text = "Back so soon? Wonderful, that makes three visits this month, which is a record!" },
       },
       choices = {
@@ -380,7 +380,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because this is home, and somebody has to be here when we take it back! Besides, the rent in Ironforge is outrageous, and the dwarves keep asking me to stop testing things indoors." } },
+      lines = { { id = "s_default", text = "Have you seen the rent in Ironforge? Outrageous! And the dwarves keep asking me to stop testing things indoors. Besides, this is home, and somebody has to be here when we take it back!" } },
       choices = {
         { text = "Gnomeregan will be yours again someday.", next = "BACK", reply = "That's the spirit! I've already drawn up the plans for the new storefront.", fx = { align = { order = 1 } } },
         { text = "It's a tomb now. You should leave.", next = "BACK", reply = "A tomb with excellent ventilation, I'll have you know. Well, adequate ventilation.", fx = { align = { order = -1 } } },
@@ -420,7 +420,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     xgnome = {
-      lines = { { id = "xgn_default", text = "Then you remember the trams and the singing pipes and the smell of the forge district! Oh, it's nice to talk to someone who misses it the right way." } },
+      lines = { { id = "xgn_default", text = "Oh, you remember the trams and the singing pipes and the smell of the forge district! It's nice to talk to someone who misses it the right way." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
   },
@@ -472,7 +472,7 @@ P:NPC {
     },
     x6_check2 = {
       lines = {
-        { id = "x6_check2_l0", text = "Then you've had a light dose, which is normal if you've been past the second airlock, and nothing a hot bath and a week away won't scrub out. Drink plenty of clean water and avoid anything that clicks." },
+        { id = "x6_check2_l0", text = "You've had a light dose, which is normal if you've been past the second airlock, and nothing a hot bath and a week away won't scrub out. Drink plenty of clean water and avoid anything that clicks." },
       },
       choices = {
         { text = "Clean water, nothing that clicks. Thank you.", next = "BACK" },

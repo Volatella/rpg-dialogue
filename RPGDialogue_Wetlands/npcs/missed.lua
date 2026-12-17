@@ -82,8 +82,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Derina Rumdnul, an' that's my husband Gruham behind the counter, sellin' ye things ye didnae know ye needed. I mind the ledger an' I mind our son, an' the ledger's a good deal less trouble." } },
       again = {
-        { id = "h_again", text = "What else, dearie? I've one eye on the door, mind." },
-        { id = "h_again2", text = "Go on, dearie, I'm listenin', though if Gimlok knocks that shelf over again ye'll hear me shout." },
+        { id = "h_again", text = "I've one eye on the door, dearie, but the other's yours." },
+        { id = "h_again2", text = "I'm listenin', dearie, though if Gimlok knocks that shelf over again ye'll hear me shout." },
       },
       choices = {
         { text = "What does your son get up to?", next = "gimlok" },
@@ -230,7 +230,7 @@ P:NPC {
       },
     },
     w8_murl2 = {
-      lines = { { id = "w8_murl2_a", text = "That's what everybody says! But it didnae eat me, so I think it was a nice one, or it wasnae hungry. I've been practisin' mrglglgl ever since in case I see it again, an' Regina says it's disgustin'." } },
+      lines = { { id = "w8_murl2_a", text = "Everybody says so! But it didnae eat me, so I think it was a nice one, or it wasnae hungry. I've been practisin' mrglglgl ever since in case I see it again, an' Regina says it's disgustin'." } },
       choices = {
         { text = "Stay away from the beach at low tide.", next = "BACK" },
         { text = "I have another question for you.", next = "BACK" },
@@ -240,7 +240,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Gimlok, an' my da has the shop an' my mam has the shoutin'. I'm nae supposed tae be down here, but the crabs are down here, so what can I do?" } },
       again = {
-        { id = "h_again", text = "What else? I've crabs tae catch." },
+        { id = "h_again", text = "Make it quick, I've crabs tae catch." },
         { id = "h_again2", text = "Aye, go on, but quick, before Magni the crab runs off!" },
       },
       choices = {

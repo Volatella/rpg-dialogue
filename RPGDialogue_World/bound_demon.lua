@@ -65,7 +65,7 @@ P:Pool {
         { id = "h_high", when = talk { minLevel = 58 }, text = "Your grip is strong, I'll grant you that, stronger than most I have known. Strong grips tire, though, and I have all the time the Nether has." },
       },
       again = {
-        { id = "a_default", text = "What else? Every word you spend on me is a breath you're not spending on the spell." },
+        { id = "a_default", text = "Every word you spend on me is a breath you're not spending on the spell." },
         { id = "a_default2", text = "More? You do like the sound of your own commands, don't you?" },
         { id = "a_doom", when = { npcNamed = DOOM }, text = "Continue, mortal. I am committing your voice to memory, so that I will know it again on the day it begs." },
         { id = "a_satyr", when = { npcNamed = SATYR }, text = "Oh, do keep talking, master; it's the most fun I've had since you stole me." },
@@ -626,7 +626,7 @@ P:Pool {
       },
       choices = {
         { text = "Someone has to know the enemy's magic to fight it.", next = "BACK", fx = { align = { order = 1 } },
-          reply = "That's what the Shadow Council said, once, before they started enjoying it. You'll start enjoying it too, human; you already have." },
+          reply = "The Shadow Council said so once, before they started enjoying it. You'll start enjoying it too, human; you already have." },
         { text = "Laws are for people who don't have demons.", next = "BACK", fx = { align = { order = -1 }, trait = { witty = 1 } },
           reply = "Ha! Now that, human, is the first thing you've said that a demon could love. Hold on to it; you'll need it when they come for you." },
         { text = "I would rather hear about something else.", next = "BACK" },

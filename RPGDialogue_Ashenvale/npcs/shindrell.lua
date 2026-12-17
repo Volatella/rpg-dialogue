@@ -83,8 +83,8 @@ P:NPC {
           text = "You are a long way from your lines, and this is not a town that welcomes the Horde. State your business quickly, and then go." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Ask while I have a moment." },
-        { id = "h_again2", text = "Go on. The scouts won't be back for an hour." },
+        { id = "h_again", text = "I have a moment, {class}, so make use of it." },
+        { id = "h_again2", text = "The scouts won't be back for an hour, so we can talk." },
       },
       choices = {
         { text = "Is the Cenarion Circle right to stay neutral?", next = "op_ask" },
@@ -143,7 +143,7 @@ P:NPC {
     horde_strike = {
       big = true,
       lines = {
-        { id = "hs_default", text = "Because Darnassus has not given that order, and because open war would cost us more than we can spare. So we deny them what we can, quietly, as they do to us." },
+        { id = "hs_default", text = "Open war would cost us more than we can spare, and Darnassus has not given that order. So we deny them what we can, quietly, as they do to us." },
       },
       choices = {
         { text = "Quiet war is still war. I'll do my part.", next = "BACK", reply = "Then Elune keep you in the shadows, friend. Quiet war is the only kind we can afford.", fx = { align = { honor = -1 } } },
@@ -231,7 +231,7 @@ P:NPC {
       },
     },
     hnt_watch = {
-      lines = { { id = "hwa_d", text = "Then you understand me better than most of the travellers who stop here. I set my owls along the coast road and they tell me what moves at night, and I do not loose an arrow until I am sure, because a scout who shoots first has stopped being a scout." } },
+      lines = { { id = "hwa_d", text = "You understand me better than most of the travellers who stop here. I set my owls along the coast road and they tell me what moves at night, and I do not loose an arrow until I am sure, because a scout who shoots first has stopped being a scout." } },
       choices = {
         { text = "And when you are sure?", next = "hnt_watch2" },
         { text = "I have another question for you.", next = "BACK" },

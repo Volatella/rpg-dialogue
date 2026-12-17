@@ -53,8 +53,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? I have pupils waiting, but I can spare a moment for one more question." },
-        { id = "h_again2", text = "Go on. Curiosity is the first sign of a good warlock, and greed is the second." },
-        { id = "h_again3", text = "Ask, my star pupil. I've told the others to wait, and they're very bad at it." },
+        { id = "h_again2", text = "Curiosity is the first sign of a good warlock, and greed is the second. Indulge the first." },
+        { id = "h_again3", text = "I've told the others to wait, my star pupil, and they're very bad at it." },
       },
       choices = {
         { text = "After what the fel did to the orcs, why teach it?", next = "gr_fel" },
@@ -71,7 +71,7 @@ P:NPC {
     },
     gr_fel = {
       lines = {
-        { id = "grf_default", narr = "He traces a slow circle in the air, and a faint green light follows his finger before fading.", text = "Because it didn't go away when we stopped using it, friend. The Burning Blade still drink it in the canyons. The Legion still whispers. Better an orc who knows its tricks than an orc who's helpless before it. I teach chains, not worship." },
+        { id = "grf_default", narr = "He traces a slow circle in the air, and a faint green light follows his finger before fading.", text = "Has it gone away, friend? The Burning Blade still drink it in the canyons, and the Legion still whispers. Better an orc who knows its tricks than an orc who's helpless before it. I teach chains, not worship." },
       },
       choices = {
         { text = "What's the difference?", next = "gr_fe_diff" },
@@ -168,7 +168,7 @@ P:NPC {
       },
     },
     dread2 = {
-      lines = { { id = "dr2_default", text = "Because I'm a teacher and not a hero, and the ritual wants both. Go to Mor'zul, gather the friends, and when you ride that beast into the Valley of Strength, let the grunts see that a warlock of Orgrimmar did it." } },
+      lines = { { id = "dr2_default", text = "The ritual wants a hero, and I'm a teacher. Go to Mor'zul, gather the friends, and when you ride that beast into the Valley of Strength, let the grunts see that a warlock of Orgrimmar did it." } },
       choices = { { text = "They'll see it. I promise you that.", next = "BACK", reply = "That's my star pupil. Mind the pride, now." } },
     },
     cazul = {
@@ -177,7 +177,7 @@ P:NPC {
     },
     why = {
       big = true,
-      lines = { { id = "wh_default", text = "Because when the Alliance comes over the hills, the Warchief wants every weapon he has, and we're a weapon that never tires. The shaman think we're a stain on the Horde, and perhaps we are, but a stain that keeps you alive is easy to forgive." } },
+      lines = { { id = "wh_default", text = "When the Alliance comes over the hills, the Warchief wants every weapon he has, and we're a weapon that never tires. The shaman think we're a stain on the Horde, and perhaps we are. A stain that keeps you alive is easy to forgive." } },
       choices = {
         { text = "Power is power. The Horde should use all of it.", next = "BACK", reply = "You understand the Horde as the Warchief does, whatever the shaman whisper. Every weapon, and we're the sharpest.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "The shaman are right. Fel nearly destroyed us once.", next = "BACK", reply = "They were right about the old Horde, and I won't deny it. But we've learned since, and the Horde needs us anyway.", fx = { align = { light = 1 } } },
@@ -243,8 +243,8 @@ P:NPC {
     },
     w2bowl2 = {
       lines = {
-        { id = "w2bw2_lock", when = { class = "WARLOCK" }, text = "Because a gift that is noticed becomes a bargain, warlock, and you of all people should understand the difference. I would rather owe him nothing and let him feel he owes me nothing either." },
-        { id = "w2bw2_default", text = "Because a gift that is noticed becomes a bargain, and I have made enough bargains for one lifetime. Let the boy think he does it unseen; that is a kind of power too, and it costs him nothing." },
+        { id = "w2bw2_lock", when = { class = "WARLOCK" }, text = "A gift that is noticed becomes a bargain, warlock, and you of all people should understand the difference. I would rather owe him nothing, and let him feel he owes me nothing either." },
+        { id = "w2bw2_default", text = "I have made enough bargains for one lifetime, and a gift that is noticed becomes one. Let the boy think he does it unseen. That is a kind of power too, and it costs him nothing." },
       },
       choices = { { text = "A strange sort of kindness.", next = "BACK" }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -318,8 +318,8 @@ P:NPC {
       big = true,
       lines = { { id = "pr_default", text = "Every spell you take from the Nether is paid for in something, warlock, whether it's your health, your sleep, or someone else's happiness. The fools pretend there is no bill, and the wise decide in advance who will pay it." } },
       choices = {
-        { text = "Then I'll pay it myself, and no one else.", next = "BACK", reply = "Then you're wiser than most who come to me, and braver. Pay it yourself, and pay it gladly.", fx = { align = { honor = 1 } } },
-        { text = "Let others pay. That's what the wise do.", next = "BACK", reply = "That's what the wise do, and it's what the fools do too. The difference is whether the bill ever comes back to you.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Then I'll pay it myself, and no one else.", next = "BACK", reply = "Wiser than most who come to me, and braver. Pay it yourself, and pay it gladly.", fx = { align = { honor = 1 } } },
+        { text = "Let others pay. That's what the wise do.", next = "BACK", reply = "The wise do, and so do the fools. The difference is whether the bill ever comes back to you.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -335,7 +335,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     succubus = {
-      lines = { { id = "su_default", text = "Because a succubus feeds on wanting, and nothing in this world is wanted so badly as the beloved who isn't there. Bring her a token of love that's real, and she will come to it like a moth to a lamp." } },
+      lines = { { id = "su_default", text = "Think of a moth and a lamp. A succubus feeds on wanting, and nothing in this world is wanted so badly as the beloved who isn't there. Bring her a token of love that's real, and she will come to it." } },
       choices = { { text = "Can we turn to something else, Cazul?", next = "BACK" } },
     },
     dark = {
@@ -431,7 +431,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? I don't mind the company, truth be told." },
-        { id = "h_again2", text = "Go on, ask. It's better than watching the sky alone." },
+        { id = "h_again2", text = "It's better than watching the sky alone. Talk with me a while." },
       },
       choices = {
         { text = "Tell me about Dogran.", next = "dogran" },
@@ -461,7 +461,7 @@ P:NPC {
       lines = { { id = "ba_default", text = "The Barrens are more dangerous than the city, and everyone knows it, with the centaur and the quilboar and the Alliance in Northwatch. I keep telling myself he's a grunt and this is what grunts do, but it doesn't help as much as it should." } },
       choices = {
         { text = "Grunts serve where they're sent. He'd want you proud.", next = "BACK", reply = "He would, wouldn't he, and I'm trying to be. Thank you for saying it.", fx = { align = { order = 1 } } },
-        { text = "No promotion is worth leaving you alone up here.", next = "BACK", reply = "That's what I keep thinking, and I hate myself for it. He'd be ashamed to hear me say so.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "No promotion is worth leaving you alone up here.", next = "BACK", reply = "I keep thinking the same, and I hate myself for it. He'd be ashamed to hear me say so.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

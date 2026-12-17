@@ -37,8 +37,8 @@ P:NPC {
         { id = "h_gnome", when = { race = "Gnome" }, text = "A gnome at my forge! Your folk tinker more than they hammer, but I've seen gnomish rivets that would shame a Dun Morogh smith." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire's hot and I don't like wasting it." },
-        { id = "h_again2", text = "Go on, I can listen and strike both, and the iron won't mind your questions." },
+        { id = "h_again", text = "The fire's hot and I don't like wasting it, so speak up." },
+        { id = "h_again2", text = "I can listen and strike both, and the iron won't mind your questions." },
       },
       choices = {
         { text = "Who was Galvan?", next = "galvan" },
@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     test_why = {
-      lines = { { id = "tw_default", text = "Because a breastplate hides a lazy hand under all that metal, and a bracer doesn't. Six of them, all alike, shows me you can do it right on a bad day as well as a good one." } },
+      lines = { { id = "tw_default", text = "A breastplate hides a lazy hand under all that metal, and a bracer doesn't. Six of them, all alike, shows me you can do it right on a bad day as well as a good one." } },
       choices = { { text = "That makes sense. Something else.", next = "BACK" } },
     },
     anvil = {
@@ -411,7 +411,7 @@ P:NPC {
       choices = { { text = "I'll leave you to it, then. Something else.", next = "BACK" } },
     },
     cellar = {
-      lines = { { id = "c_default", text = "Because the things that happen to Shaw's people can't be explained to a priest in the Cathedral, and shouldn't be written in a healer's ledger. I ask no questions about where they've been, and they ask none about my methods." } },
+      lines = { { id = "c_default", text = "Discretion. The things that happen to Shaw's people can't be explained to a priest in the Cathedral, and shouldn't be written in a healer's ledger. I ask no questions about where they've been, and they ask none about my methods." } },
       choices = {
         { text = "What are your methods?", next = "green" },
         { text = "Let's speak of something else, Doc.", next = "BACK" },
@@ -468,7 +468,7 @@ P:NPC {
       },
       choices = {
         { text = "Aching in every joint, Doc.", next = "q7_exam2", reply = "Joints! Of course, everyone forgets the joints until they're sixty and creaking like a lift cable." },
-        { text = "Never better, thanks.", next = "q7_exam2", fx = { trait = { brave = 1 } }, reply = "That's what my last three patients said, right before they fell over." },
+        { text = "Never better, thanks.", next = "q7_exam2", fx = { trait = { brave = 1 } }, reply = "My last three patients said the same, right before they fell over." },
         { text = "I bind my own wounds with linen as I go.", next = "q7_exam2", when = { profession = "First Aid" }, reply = "A bandager! Splendid, then you'll know that half of healing is clean hands and the other half is not panicking." },
         { text = "I brew my own potions, thank you.", next = "q7_exam2", when = { profession = "Alchemy" }, reply = "A colleague! Then you'll forgive me if I don't drink anything you offer me, and I'll extend you the same courtesy." },
       },
@@ -556,7 +556,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? The ledger's always open." },
-        { id = "h_again2", text = "Go on, then. I've counted everything twice already today." },
+        { id = "h_again2", text = "I've counted everything twice already today, so I'm all yours." },
       },
       choices = {
         { text = "Why is the city short of cloth?", next = "short" },
@@ -592,14 +592,14 @@ P:NPC {
       },
     },
     tailor = {
-      lines = { { id = "ta_default", text = "Then you know better than anyone what a bolt costs, and I'd never ask a tailor for the cloth off the loom. Give what you'd otherwise sell for scraps; the bandage-makers at the Cathedral don't mind an uneven edge." } },
+      lines = { { id = "ta_default", text = "Nobody knows better than a tailor what a bolt costs, and I'd never ask you for the cloth off the loom. Give what you'd otherwise sell for scraps; the bandage-makers at the Cathedral don't mind an uneven edge." } },
       choices = {
         { text = "Scraps I can spare. You'll have them.", next = "BACK", reply = "Bless you, friend. Scraps make bandages, and bandages make soldiers walk again.", fx = { affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     officers = {
-      lines = { { id = "o_default", text = "Because the officers are the ones the crown pays for, and the crown decides. I've written to say the footmen are colder, but my letters go to the same men who wear the silk." } },
+      lines = { { id = "o_default", text = "Ask the crown, not the quartermaster. The officers are the ones the crown pays for, and the crown decides. I've written to say the footmen are colder, but my letters go to the same men who wear the silk." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     where = {
@@ -671,7 +671,7 @@ P:NPC {
       big = true,
       lines = { { id = "ane_default", text = "That you'll come when the city calls, and that you'll tell us when you find something that ought to be locked away. We keep no oaths in this Sanctum, because Dalaran's oaths did not stop Kel'Thuzad, but we keep a list of names, and yours is on it now." } },
       choices = {
-        { text = "I'll answer when Stormwind calls.", next = "BACK", reply = "Then you'll find this stair shorter every time you climb it. That is the only reward I can promise.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll answer when Stormwind calls.", next = "BACK", reply = "You'll find this stair shorter every time you climb it. That is the only reward I can promise.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My power is my own, Sorcerer. I'll choose my causes.", next = "BACK", reply = "So did Morganth, and he chose very badly. Choose well, and you'll hear nothing more from me about it.", fx = { align = { order = -1 } } },
         { text = "What sort of names are on your list?", next = "an_list" },
       },
@@ -697,8 +697,8 @@ P:NPC {
         { id = "h_treatise_done", when = { questDone = TODO_QUEST("Ur's Treatise on Shadow Magic") }, text = "Ur's Treatise is back behind our wards with its seals unbroken, and Morganth's theft is undone. You did well, and I don't say that lightly." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Choose your question carefully, because the wards are listening too." },
-        { id = "h_again2", text = "Speak, then, and keep your voice low; the wards are listening, but so am I." },
+        { id = "h_again", text = "Choose your next question carefully, because the wards are listening too." },
+        { id = "h_again2", text = "Keep your voice low; the wards are listening, but so am I." },
       },
       choices = {
         { text = "Who was Morganth?", next = "morganth" },
@@ -721,7 +721,7 @@ P:NPC {
     },
     burn = {
       big = true,
-      lines = { { id = "b_default", text = "Because a book that dangerous is also a book that teaches us how to stop what's in it. We keep such things sealed, and we read them only when we must; that is the whole purpose of a Sanctum." } },
+      lines = { { id = "b_default", text = "Would you burn the only map of an enemy's fortress? A book that dangerous also teaches us how to stop what's in it, so we keep it sealed and read it only when we must. That is the whole purpose of a Sanctum." } },
       choices = {
         { text = "Then keep it sealed. Knowledge has its uses.", next = "BACK", reply = "It does, and it has its dangers, and we bear both. I'm glad you see it.", fx = { align = { order = 1 } } },
         { text = "Some knowledge is better burned than kept.", next = "BACK", reply = "Perhaps, and Morganth would have agreed with you before he fell. We'll keep it all the same.", fx = { align = { order = -1 } } },
@@ -748,7 +748,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     dalaran_why = {
-      lines = { { id = "dw_default", text = "Because Stormwind needed a Sanctum, and someone had to stand in it. The finest of us are locked away in Dalaran, and I would rather be useful here than admired there." } },
+      lines = { { id = "dw_default", text = "Admiration is a poor substitute for use. The finest of us are locked away in Dalaran, and Stormwind needed a Sanctum and someone to stand in it. I would rather be useful here than admired there." } },
       choices = { { text = "Stormwind's lucky to have you.", next = "BACK", reply = "Stormwind seldom thinks so, but thank you." } },
     },
     dangers = {
@@ -980,7 +980,7 @@ P:NPC {
         { id = "h_x_again1", text = "Yes? I was only cataloguing. It will keep." },
         { id = "h_x_again2", text = "Another question, and welcome. A library is for asking." },
         { id = "h_again", text = "Something else? I'm only cataloguing, and the catalogue never ends." },
-        { id = "h_again2", text = "Go on. I've just finished a chapter, so I'm in a good mood." },
+        { id = "h_again2", text = "I've just finished a chapter, so I'm in a good mood. Try me." },
       },
       choices = {
         { text = "What sort of books do you want?", next = "wanted" },

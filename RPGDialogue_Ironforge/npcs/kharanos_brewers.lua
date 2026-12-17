@@ -60,7 +60,7 @@ P:NPC {
       },
     },
     mb_fo_gnome = {
-      lines = { { id = "mbfognome_default", text = "Because it's dark an' sweet an' burns goin' down, an' the gnomes have been coughin' ever since they came up out o' Gnomeregan. He came back a week later wantin' a whole barrel, an' swore it cured his wheeze. I didnae argue wi' him." } },
+      lines = { { id = "mbfognome_default", text = "Burns goin' down, that's the secret: it's dark an' sweet, an' the gnomes have been coughin' ever since they came up out o' Gnomeregan. He came back a week later wantin' a whole barrel, an' swore it cured his wheeze. I didnae argue wi' him." } },
       choices = {
         { text = "Barleybrew Scalder, sold as medicine. Clever.", next = "BACK", reply = "Dinnae say it so loud, or the priests in the Mystic Ward will want a cut.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -150,12 +150,12 @@ P:NPC {
           text = "Word is the Thunderbrews' regulars have been askin' for 'that new one' all week, an' nobody in the distillery can tell them what it was. I've never been so happy in my life." },
       },
       again = {
-        { id = "h_again", text = "What else, then? Keep yer voice down, the Thunderbrews have ears." },
-        { id = "h_again2", text = "Go on, ask. I've time, an' I've ale, an' neither one's got Thunderbrew on the barrel." },
+        { id = "h_again", text = "Keep yer voice down, now; the Thunderbrews have ears. What's next on yer mind?" },
+        { id = "h_again2", text = "I've time, an' I've ale, an' neither one's got Thunderbrew on the barrel, so carry on." },
       },
       choices = {
         { text = "Why not sell your Scalder in Ironforge itself?", next = "mb_forge" },
-        { text = "Why the feud with the Thunderbrews?", next = "feud" },
+        { text = "What started the feud with the Thunderbrews?", next = "feud" },
         { text = "What's in Barleybrew Scalder?", next = "scalder" },
         { text = "Isn't swapping their barrel a bit low?", next = "prank" },
         { text = "Tell me about Brewnall Village.", next = "brewnall" },
@@ -169,9 +169,9 @@ P:NPC {
     },
     fl_why = {
       lines = {
-        { id = "fl_why_default", text = "Because ye've the kind o' smile that gets a body past a cellar door wi'out a word said, an' that's the honest truth. The other truth is I'd no' mind lookin' at it a while longer meself." },
+        { id = "fl_why_default", text = "Shall I be honest? Ye've the kind o' smile that gets a body past a cellar door wi'out a word said. The other truth is I'd no' mind lookin' at it a while longer meself." },
         { id = "fl_why_dwarf", when = { race = "Dwarf" },
-          text = "Because o' that beard, if I'm honest, braided proper an' combed besides, an' a Barleybrew lass notices a beard. I'd no' mind lookin' at it a good while longer, an' that's nothin' tae do wi' barrels." },
+          text = "That beard, if I'm honest, braided proper an' combed besides, an' a Barleybrew lass notices a beard. I'd no' mind lookin' at it a good while longer, an' that's nothin' tae do wi' barrels." },
       },
       choices = {
         { text = "Then I'll stay a while longer. Pour the Scalder.", next = "fl_why2",
@@ -197,7 +197,7 @@ P:NPC {
     },
 
     feud = {
-      lines = { { id = "fe_default", text = "Because the Thunderbrews think they own beer, that's why. Every caravan out o' Ironforge carries their name on the casks, an' every traveller in Kharanos drinks at their distillery, an' nobody ever stops at Brewnall to see what real brewin' tastes like." } },
+      lines = { { id = "fe_default", text = "The Thunderbrews think they own beer, that's why! Every caravan out o' Ironforge carries their name on the casks, an' every traveller in Kharanos drinks at their distillery, an' nobody ever stops at Brewnall to see what real brewin' tastes like." } },
       choices = {
         { text = "Has it always been this bad?", next = "feud_old" },
         { text = "I have another question for you, Marleth.", next = "BACK" },
@@ -313,8 +313,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye're still here, an' I'm still dry. Ask yer question an' let me get back tae my countin'." },
-        { id = "h_again", text = "What else? An' make it quick, I'm on watch." },
-        { id = "h_again2", text = "Go on, then, I've nothin' else to do but stand here an' suffer." },
+        { id = "h_again", text = "Make it quick, whatever it is, for I'm on watch." },
+        { id = "h_again2", text = "Nothin' else tae do but stand here an' suffer, so ye may as well talk." },
       },
       choices = {
         { text = "Rejold says he'll win the winter vote this year.", next = "jv_vote" },
@@ -501,8 +501,8 @@ P:NPC {
           text = "Take that cask o' Shimmer Stout up the road and mind ye don't drink it on the way, for it's the best thing I've ever made and I've only the one cask." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? The kettle's bubblin', so I've a minute." },
-        { id = "h_again2", text = "Ask away. Brewin's mostly waitin', an' waitin's better with company." },
+        { id = "h_again", text = "The kettle's bubblin', friend, so I've a minute for ye." },
+        { id = "h_again2", text = "Brewin's mostly waitin', an' waitin's better with company. What's on yer mind?" },
       },
       choices = {
         { text = "How do you get on with the Thunderbrews?", next = "rj_thunder" },
@@ -549,7 +549,7 @@ P:NPC {
     },
     rj_th_old = {
       lines = {
-        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "That's what my da said, an' his stout was fine. Just fine. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
+        { id = "rjto_default", narr = "He scratches his beard, unconvinced.", text = "My da said the same, an' his stout was fine. Just fine. I don't want fine, friend. I want the kind that makes a dwarf put down his hammer an' sing." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
@@ -634,7 +634,7 @@ P:NPC {
     },
 
     kettle = {
-      lines = { { id = "ke_default", text = "Go on, then, an' tell me true. Too much malt, I think, or not enough bitter to hold it up, an' my nose has been in that kettle so long it's stopped tellin' me anythin' useful." } },
+      lines = { { id = "ke_default", text = "Be honest wi' me, now. Too much malt, I think, or not enough bitter to hold it up, an' my nose has been in that kettle so long it's stopped tellin' me anythin' useful." } },
       choices = {
         { text = "Not enough bitter. Try a little more shimmerweed.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
         { text = "It smells perfect already. Stop fussing.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -649,11 +649,11 @@ P:NPC {
     },
     dw_rival = {
       lines = {
-        { id = "dwrv_default", text = "Because they've the big hall an' the King's custom an' the name every dwarf knows, an' we've a cellar, a kettle an' better taste. My father swore a Barleybrew would pour the best stout in Khaz Modan before his beard went white, an' his beard went white, so it's my oath now." },
+        { id = "dwrv_default", text = "My father swore a Barleybrew would pour the best stout in Khaz Modan before his beard went white. Well, his beard went white, so it's my oath now. Thunderbrew's got the big hall an' the King's custom an' the name every dwarf knows; we've a cellar, a kettle an' better taste." },
         { id = "dwrv_brewer", when = { origin = "dwarf_brewer" }, text = "Ye're a brewer's child yerself, so ye'll understand: they've the big hall an' the King's custom, an' we've a cellar, a kettle an' better taste. My father swore we'd pour the best stout in Khaz Modan before his beard went white, an' it went white, so the oath's mine now." },
       },
       choices = {
-        { text = "An oath's an oath. Brew until you win.", next = "BACK", reply = "That's what I tell myself every mornin', an' then I taste yesterday's batch an' tell myself again. Thank ye, friend, I needed hearin' it from somebody else.", fx = { align = { honor = 1 } } },
+        { text = "An oath's an oath. Brew until you win.", next = "BACK", reply = "Aye, I tell myself the same every mornin', an' then I taste yesterday's batch an' tell myself again. Thank ye, friend, I needed hearin' it from somebody else.", fx = { align = { honor = 1 } } },
         { text = "Your father's oath shouldn't cost you your life's joy.", next = "BACK", reply = "Joy? Brewin' is the joy, friend, it's the losin' I could do without. Still, there's sense in that, an' my wife would kiss ye for sayin' it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Rejold.", next = "BACK" },
       },
@@ -728,7 +728,7 @@ P:NPC {
     },
     q4_trial2 = {
       lines = {
-        { id = "q4_trial2_l", text = "Because if it fails on a jar, I've wasted a jar, and if it fails on a gnome, I've failed a gnome who might have been my neighbour. Razzle says every day we wait, more of them are lost anyway, and Razzle is usually right, which is very annoying." },
+        { id = "q4_trial2_l", text = "A failure on a jar wastes a jar. A failure on a gnome fails a gnome who might have been my neighbour. Razzle says every day we wait, more of them are lost anyway, and Razzle is usually right, which is very annoying." },
       },
       choices = {
         { text = "Test it. Waiting helps no one down there.", next = "BACK", reply = "I know, I know, and I'll tell Razzle you agreed with him, which will make him insufferable for a week.", fx = { align = { light = -1 } } },
@@ -780,8 +780,8 @@ P:NPC {
           text = "You've been fighting the leper gnomes outside Gnomeregan, I can tell; you've got that greenish sort of grime on your boots. I don't blame you, they'll bite, but please remember they were gnomes like me once, and they still might be again." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I tighten, I can do both." },
-        { id = "h_again2", text = "Ask, ask, the gearbox can wait. No, it can't. Ask anyway." },
+        { id = "h_again", text = "Talk while I tighten this; I can do both at once." },
+        { id = "h_again2", text = "The gearbox can wait. No, it can't. Never mind, it'll have to, so let's hear it." },
       },
       choices = {
         { text = "I've had to kill a lot of leper gnomes, Ozzie.", next = "dd_oz_leper", when = { killed = { name = "Leper Gnome", min = 30 } } },
@@ -817,7 +817,7 @@ P:NPC {
       big = true,
       lines = { { id = "mk_default", text = "Razzle thinks the plan was sound and the radiation simply got away from us, and I won't hear a word against the High Tinker myself. But some nights I wonder what would have happened if we'd just packed up and left the troggs to it." } },
       choices = {
-        { text = "He did what he had to. Gnomeregan was worth fighting for.", next = "BACK", reply = "That's what I say, every single day, and the High Tinker would be glad to hear it, though I think he says it to himself more than anyone.", fx = { align = { order = 1 }, learn = { "gnomeregan" } } },
+        { text = "He did what he had to. Gnomeregan was worth fighting for.", next = "BACK", reply = "I say it every single day, and the High Tinker would be glad to hear it, though I think he says it to himself more than anyone.", fx = { align = { order = 1 }, learn = { "gnomeregan" } } },
         { text = "He gambled with everyone's lives. That was wrong.", next = "BACK", reply = "Please don't say that too loudly in Kharanos, because some nights, alone with this gearbox, I'm afraid you might be right.", fx = { align = { order = -1 }, learn = { "gnomeregan" } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -891,7 +891,7 @@ P:NPC {
   nodes = {
     w2_forget = {
       lines = {
-        { id = "w2_forget_l0", text = "More than ye'd think. There's a boar in the back pen who's been waitin' on his hunter since last spring, an' I've stopped expectin' her back. Some go intae Gnomeregan or the Wetlands an' simply don't come home." },
+        { id = "w2_forget_l0", text = "Too many, if ye want the truth. There's a boar in the back pen who's been waitin' on his hunter since last spring, an' I've stopped expectin' her back. Some go intae Gnomeregan or the Wetlands an' simply don't come home." },
       },
       choices = {
         { text = "What happens to the boar?", next = "w2_forget_boar" },
@@ -917,7 +917,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The ram wants his supper." },
-        { id = "h_again2", text = "Go on, I can talk an' muck out at the same time." },
+        { id = "h_again2", text = "Never mind the smell. I can talk an' muck out at the same time." },
       },
       choices = {
         { text = "I need to stable a beast.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -948,7 +948,7 @@ P:NPC {
       },
     },
     ra_sell = {
-      lines = { { id = "ras_default", text = "Because a ram's a dwarf's beast, an' Veron thinks it takes a dwarf, or a friend o' the dwarves, to understand one. Some call that stubborn an' some call it proper, an' Veron calls it his business." } },
+      lines = { { id = "ras_default", text = "Veron calls it his business, an' that's mostly the end of it. A ram's a dwarf's beast, an' he thinks it takes a dwarf, or a friend o' the dwarves, to understand one. Some call that stubborn an' some call it proper." } },
       choices = {
         { text = "Good beasts should go to whoever can pay.", next = "BACK", fx = { align = { order = -1 } },
           reply = "Ye'd get on wi' the goblins, then. Veron wouldnae." },
@@ -990,7 +990,7 @@ P:NPC {
       lines = { { id = "cu_default", text = "Nobody's, now. A hunter tamed his mother up by the Grizzled Den an' left the wee one behind, so I took him in. Some say I should let him go back to the wild before he gets too big, an' some say a bear raised by a dwarf would make a fine guard for the stables." } },
       choices = {
         { text = "Let him go back to the wild where he belongs.", next = "BACK", reply = "Aye, ye're probably right, an' I'll take him up tae the Grizzled Den when he's bigger, though I'll miss him snorin' on my boots somethin' terrible.", fx = { align = { order = -1 } } },
-        { text = "Train him. He'll make a fine stable guard.", next = "BACK", reply = "That's what I've been thinkin', an' he's already growlin' at the rams, so with a wee bit o' trainin' he'll be the finest guard in Dun Morogh.", fx = { align = { order = 1 } } },
+        { text = "Train him. He'll make a fine stable guard.", next = "BACK", reply = "Och, I've been thinkin' the same, an' he's already growlin' at the rams, so with a wee bit o' trainin' he'll be the finest guard in Dun Morogh.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

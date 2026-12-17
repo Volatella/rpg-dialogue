@@ -37,7 +37,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The riders grow restless, like a herd before a storm." },
-        { id = "h_again2", text = "Ask. The sky can wait a moment." },
+        { id = "h_again2", text = "The sky can wait a moment." },
       },
       choices = {
         { text = "How do the wind riders bear the sand?", next = "sand" },
@@ -181,7 +181,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The birds are getting impatient, and so is the sun." },
-        { id = "h_again2", text = "Go on. I can preen and listen at the same time." },
+        { id = "h_again2", text = "I can preen and listen at the same time." },
       },
       choices = {
         { text = "Your birds don't look happy in this desert.", next = "desert" },
@@ -222,7 +222,7 @@ P:NPC {
       },
     },
     desert_home = {
-      lines = { { id = "dh_default", text = "Because the Circle needs couriers and the soldiers need a way home when they're hurt. The birds go where they're needed, and so do I." } },
+      lines = { { id = "dh_default", text = "The birds go where they're needed, and so do I. The Circle needs couriers, and the soldiers need a way home when they're hurt." } },
       choices = { { text = "That's devotion.", next = "BACK", fx = { affinity = 1 } } },
     },
     runk = {

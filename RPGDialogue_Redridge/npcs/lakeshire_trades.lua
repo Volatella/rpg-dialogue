@@ -42,18 +42,18 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than the Marshal wants to hear, and more every week, camped around Stonewatch Keep and the old tower on the ridge. A warrior who knew where to strike could do more than a whole company knocking on the front gate." } },
+      lines = { { id = "xwarcl_default", text = "A camp's worth, more than the Marshal wants to hear, and more every week, around Stonewatch Keep and the old tower on the ridge. A warrior who knew where to strike could do more than a whole company knocking on the front gate." } },
       choices = {
         { text = "I'll tell the Marshal everything you've seen.", next = "BACK", reply = "Do, and tell him I said so, because he'll take it better from a stranger. He doesn't like hearing how many there are.", fx = { align = { order = 1 } } },
-        { text = "I'll strike where I please. Marshals talk too much.", next = "BACK", reply = "Then you'll strike alone, and nobody will know where to send the birds when it goes wrong. Your choice, of course.", fx = { align = { order = -1 } } },
+        { text = "I'll strike where I please. Marshals talk too much.", next = "BACK", reply = "Strike alone, then, and nobody will know where to send the birds when it goes wrong. Your choice, of course.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Ariena.", next = "BACK" },
       },
     },
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because the Blackrock shoot at anything that flies, and they've got black dragon whelps nesting in the hills above the falls. A gryphon knows a dragon when it smells one, even a small one, and it'll turn back every time." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because the Blackrock shoot at anything that flies, and there are black dragon whelps nesting above the falls. Your {pet} has my gryphons nervous too, {class}, but they're nervous of everything lately, so don't take it personally." },
+        { id = "xhuntcl_default", text = "A gryphon knows a dragon when it smells one, even a small one. The Blackrock have black dragon whelps nesting in the hills above the falls, and they shoot at anything that flies, so my birds turn back every time." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The Blackrock shoot at anything that flies, and there are black dragon whelps nesting above the falls. Your {pet} has my gryphons nervous too, {class}, but they're nervous of everything lately, so don't take it personally." },
       },
       choices = {
         { text = "I'll clear the whelps so your birds can fly.", next = "BACK", reply = "That'd be the best news my birds have had all year. Go careful up by the falls; the whelps bite.", fx = { align = { honor = 1 } } },
@@ -70,7 +70,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "Then you'll miss the best view in Redridge, which is the whole lake at sunset with the orc smoke going up on the far side. Some of us like to see what we're leaving behind, mage." } },
+      lines = { { id = "xma_default", text = "You'll miss the best view in Redridge, which is the whole lake at sunset with the orc smoke going up on the far side. Some of us like to see what we're leaving behind, mage." } },
       choices = {
         { text = "A spell is quicker, and I keep a schedule.", next = "BACK", reply = "Suit yourself, though you'll never know what you missed. The birds won't mind the lighter load.", fx = { align = { order = 1 } } },
         { text = "I'll take the gryphon. The view's worth it.", next = "BACK", reply = "It is, every time, and I'll pick you a steady bird. Look east when you clear the ridge.", fx = { affinity = 1, align = { order = -1 } } },
@@ -79,7 +79,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than I've written down, because some days there wasn't time to write. The worst ones I fly myself, low and slow, and I've learned to talk to them the whole way so they stay awake." } },
+      lines = { { id = "xapriest_default", text = "Too many to have written them all down, because some days there wasn't time to write. The worst ones I fly myself, low and slow, and I've learned to talk to them the whole way so they stay awake." } },
       choices = {
         { text = "Then I'll tend them before they fly, so fewer are lost.", next = "BACK", reply = "That would be a blessing, priest, and fewer names in my book. They'll be glad of you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Save the flights for those who'll live. Leave the worst.", next = "BACK", reply = "I can't choose who'll live from up there, and I won't try. I fly them all, and some of them make it.", fx = { align = { light = -1 } } },
@@ -123,7 +123,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The birds are getting restless." },
-        { id = "h_again2", text = "Go on, ask. I've a minute before the next mail run." },
+        { id = "h_again2", text = "I've a minute before the next mail run." },
       },
       choices = {
         { text = "I need a flight.", next = "BUSINESS" },
@@ -221,7 +221,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Only a careful one, because a feather burns quicker than you'd believe. The watch shoots arrows faster than I can make them, though, and a mage on the wall would mean fewer arrows needed, which I'd count as help." } },
       choices = {
-        { text = "I'll stand on the wall and save your arrows.", next = "BACK", reply = "Then you'll be the most popular mage in Redridge, and my fingers will finally get a rest.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll stand on the wall and save your arrows.", next = "BACK", reply = "Oh, my fingers would finally get a rest! You'd be the most popular mage in Redridge.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll fight where I choose, not on the wall.", next = "BACK", reply = "Fair, though the wall's where the gnolls come. Fight where you like, as long as you fight.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Kimberly.", next = "BACK" },
       },
@@ -251,7 +251,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} is chewing my fletching, {class}, and those are goose feathers, so get it away before it costs you." },
       },
       choices = {
-        { text = "I'll recover every arrow I can. Waste helps no one.", next = "BACK", reply = "Then you'll be my favourite hunter in Redridge, and I'll tell everyone so. Thank you.", fx = { align = { order = 1 } } },
+        { text = "I'll recover every arrow I can. Waste helps no one.", next = "BACK", reply = "Bless you! I'll tell everyone in Redridge you're my favourite hunter. Thank you.", fx = { align = { order = 1 } } },
         { text = "I'll buy more. Fetching arrows is for beggars.", next = "BACK", reply = "Beggars keep my watch in arrows, friend, and you'll pay twice what they do. Your coin, I suppose.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Kimberly.", next = "BACK" },
       },
@@ -301,8 +301,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I make arrows as fast as I can, and it's still not enough for the gnolls. Your lightning would help." },
       },
       again = {
-        { id = "h_again", text = "What else? I've feathers to trim." },
-        { id = "h_again2", text = "Ask away, friend; Lakeshire folk learn to talk while they work, and I'm no different." },
+        { id = "h_again", text = "I've feathers to trim, but I can listen while I do." },
+        { id = "h_again2", text = "Lakeshire folk learn to talk while they work, and I'm no different." },
       },
       choices = {
         { text = "Show me your arrows.", next = "BUSINESS" },
@@ -321,7 +321,7 @@ P:NPC {
       },
     },
     a = {
-      lines = { { id = "a_default", text = "Because the goose feathers come from the farms by the lake, and the murlocs have been at the farms. No geese, no fletching, and no fletching means a lot of very angry guards." } },
+      lines = { { id = "a_default", text = "The murlocs have been at the farms by the lake, and that's where my feathers come from. Geese, of all things! No geese, no fletching, and no fletching means a lot of very angry guards." } },
       choices = {
         { text = "So what do you do?", next = "a2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -331,7 +331,7 @@ P:NPC {
       lines = { { id = "a2_default", text = "I've started buying feathers off anyone who'll shoot me a bird, and I don't ask too closely where the bird came from. The watch doesn't complain about the colour." } },
       choices = {
         { text = "Ask where they come from. Stolen feathers are still stolen.", next = "BACK", reply = "You're right, and I'll ask, though I'll not like the answers. The watch might complain after all.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "The watch needs arrows. Take what you can get.", next = "BACK", reply = "That's what I've been telling myself every time I take a feather. Thank you for saying it.", fx = { align = { honor = -1 } } },
+        { text = "The watch needs arrows. Take what you can get.", next = "BACK", reply = "I've been telling myself so every time I take a feather. Thank you for saying it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -407,7 +407,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Blowing open a lock, usually, so I always ask. If it's for the gnolls' camps, I'll sell you a pouch and wish you luck, but if it's for anybody's strongbox in Lakeshire, I'll know whose shop it came from, and so will the Magistrate." } },
       choices = {
-        { text = "It's for the gnolls, Henry. Nothing else.", next = "BACK", reply = "Then you'll have a pouch and my blessing, such as it is. Mind the measure.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "It's for the gnolls, Henry. Nothing else.", next = "BACK", reply = "A pouch and my blessing, such as it is, are yours. Mind the measure.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "What I do with it is my own affair.", next = "BACK", reply = "Then it's not my affair to sell it to you. Come back when it is.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Henry?", next = "BACK" },
       },
@@ -437,7 +437,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Once, and once was enough, when a barrel I'd sold burst in a hunter's hands up near Alther's Mill. He lived, and I bought back every gun in that batch, and I've measured to the grain ever since." } },
       choices = {
-        { text = "You made it right, Henry. That's what counts.", next = "BACK", reply = "That's what I tell myself, and it helps on the long nights. Thank you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You made it right, Henry. That's what counts.", next = "BACK", reply = "Kind of you. It helps on the long nights to hear it said.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Guns are dangerous. That's the buyer's lookout, not yours.", next = "BACK", reply = "Maybe it is, but I'll not have my name on a burst barrel again. It's mine to look after.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Henry.", next = "BACK" },
       },
@@ -447,7 +447,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Anyone with an honest face and the coin, but I've turned away three men this season who had neither, and one of them asked too many questions about the watch's patrol hours. A gun's a responsibility, and I'll not hand one to the wrong man." } },
       choices = {
         { text = "Good. A merchant's honour matters as much as his goods.", next = "BACK", reply = "It does, and I'll not sell to men I'd not trust with a spoon. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Coin is coin, Henry. Let them answer for its use.", next = "BACK", reply = "Then you'd sell guns to the Defias, friend, and I won't. That's my line.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin, Henry. Let them answer for its use.", next = "BACK", reply = "No, friend. That's how a man ends up selling guns to the Defias, and I won't. That's my line.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Henry.", next = "BACK" },
       },
     },
@@ -476,7 +476,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Mind the powder kegs." },
-        { id = "h_again2", text = "Go on, then, but quietly, if you would." },
+        { id = "h_again2", text = "Quietly, if you would." },
       },
       choices = {
         { text = "Show me your guns.", next = "BUSINESS" },
@@ -504,7 +504,7 @@ P:NPC {
     a2 = {
       lines = { { id = "a2_default", text = "I could, and I'd likely take half of Lakeshire with me trying. Some things are better left to people who've done them for a thousand years." } },
       choices = {
-        { text = "Wise. A craft should be learned properly first.", next = "BACK", reply = "That's what I think, and the dwarves agree. Some crafts aren't for hurrying.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Wise. A craft should be learned properly first.", next = "BACK", reply = "I agree, and the dwarves would too. Some crafts aren't for hurrying.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Nobody learns anything without risking a little.", next = "BACK", reply = "A little, aye, but not a whole keg's worth. I'll leave that to the dwarves.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

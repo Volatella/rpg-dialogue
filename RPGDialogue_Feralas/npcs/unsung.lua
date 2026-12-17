@@ -45,8 +45,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Not skittish, only wise, for many of them flew wild over Feralas before they came to us, and they remember the ogres' clubs. They learn to trust a warrior who moves slowly, and to carry {g:him|her}, but they never forget the sound of a blade." } },
       choices = {
-        { text = "I'll respect the roost's rules. The birds come first here.", next = "BACK", reply = "Then you will be welcome at the roost, and the birds will carry you as gently as they carry our wounded.", fx = { align = { order = 1 } } },
-        { text = "A warrior goes armed. The birds will have to adjust.", next = "BACK", reply = "Then you will walk to the mainland, warrior. I will not force a frightened bird into the air for anyone's pride.", fx = { align = { order = -1 } } },
+        { text = "I'll respect the roost's rules. The birds come first here.", next = "BACK", reply = "Welcome to the roost, then, and the birds will carry you as gently as they carry our wounded.", fx = { align = { order = 1 } } },
+        { text = "A warrior goes armed. The birds will have to adjust.", next = "BACK", reply = "Walk to the mainland, warrior. I will not force a frightened bird into the air for anyone's pride.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -148,7 +148,7 @@ P:NPC {
         { text = "Feathermoon should stand alone. It needs no one.", next = "BACK", reply = "Then try reaching it without my birds.", fx = { align = { order = -1 } } },
         { text = "Do your birds miss the forests of Ashenvale?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Show me where I can fly.", next = "BUSINESS", when = { faction = "Alliance" } },
-        { text = "Why build a stronghold on an island?", next = "island" },
+        { text = "An island seems an odd place for a stronghold.", next = "island" },
         { text = "Keeping birds in this damp can't be easy.", next = "birds" },
         { text = "The wild hippogryphs here must trouble you.", next = "wild" },
         { text = "I've never ridden a hippogryph before.", next = "first", when = { race = { "Human", "Dwarf", "Gnome" } } },
@@ -165,7 +165,7 @@ P:NPC {
     },
     island = {
       lines = {
-        { id = "i_default", text = "Because the water is a wall the ogres cannot climb. The General chose Sardor Isle for the same reason a hunter chooses high ground, and only the naga can reach us easily, so the archers watch the shore." },
+        { id = "i_default", text = "Can an ogre climb water? The General chose Sardor Isle as a hunter chooses high ground. Only the naga can reach us easily, so the archers watch the shore." },
       },
       choices = {
         { text = "The naga come right up to the isle?", next = "island_naga" },
@@ -258,7 +258,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because everything comes across the water from the mainland, and every boat risks the naga to bring it. A warrior who wastes a strap wastes a boatman's courage, and I'll not have that on my shelves." } },
+      lines = { { id = "xwarcl_default", text = "Each strap on that shelf crossed the water from the mainland, and every boat that brings them risks the naga. A warrior who wastes a strap wastes a boatman's courage, and I'll not have that on my shelves." } },
       choices = {
         { text = "Careful records keep a stronghold alive. You're right.", next = "BACK", reply = "They do. My sisters tease me for counting, but they come to me first when the arrows run low.", fx = { align = { order = 1 } } },
         { text = "In battle nobody counts straps. Supplies are for using.", next = "BACK", reply = "Then use them, but use them well, because I cannot promise there will be another boat before the next fight.", fx = { align = { order = -1 } } },
@@ -316,8 +316,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because across the water, in the eastern hills, stand the ruins of Eldre'Thalas, and the satyrs that walk there were once my people. They traded what they were for power, and I can smell that same trade on you." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because across the water, in the eastern hills, stand the ruins of Eldre'Thalas, and the satyrs that walk there were once my people. They traded what they were for power, and when I look at the thing beside you, I see the bargain that made them, so forgive me if I don't believe yours will end better." },
+        { id = "xlock_default", text = "I can smell a trade on you, the same one the satyrs made. Across the water, in the eastern hills, stand the ruins of Eldre'Thalas, and the satyrs who walk there were once my people. They traded what they were for power." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Across the water, in the eastern hills, stand the ruins of Eldre'Thalas, and the satyrs who walk there were once my people. They traded what they were for power. When I look at the thing beside you, I see the bargain that made them, so forgive me if I doubt yours will end better." },
       },
       choices = {
         { text = "I understand. I'll prove my bargain is different.", next = "BACK", reply = "Then prove it, and I will be glad to be wrong, because I would like to believe a bargain can end well.", fx = { align = { order = 1 } } },
@@ -354,7 +354,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else you need from the stores?" },
-        { id = "h_again2", text = "Ask, and I'll answer as best I can; a few centuries of keeping stores teaches patience." },
+        { id = "h_again2", text = "A few centuries of keeping stores teaches patience, so I'll answer as best I can." },
       },
       choices = {
         { text = "Mending keeps the Sentinels ready.", next = "BACK", reply = "It does. Thank you for noticing.", fx = { align = { order = 1 } } },
@@ -536,8 +536,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken with the Light in your hands. The Earth Mother's plants grow back after the frost, and perhaps you have grown back in your own way." },
       },
       again = {
-        { id = "h_again", text = "What else would you know, little one? The Earth Mother's gardens are wide." },
-        { id = "h_again2", text = "Speak; I am listening, as the grass listens to the wind." },
+        { id = "h_again", text = "The Earth Mother's gardens are wide, little one. Wander a little further." },
+        { id = "h_again2", text = "I am listening, as the grass listens to the wind." },
       },
       choices = {
         { text = "The Earth Mother's gifts should be gathered with care.", next = "BACK", reply = "Yes. Take only what you need, and give thanks.", fx = { align = { light = 1 } } },
@@ -672,14 +672,14 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I think nothing is given without a purpose, beast or person. The hunt honors the beast by using all of it, and if the Light took you back, then it means to use all of you, so be ready for that." } },
       choices = {
-        { text = "Then let it use me. I'm ready.", next = "BACK", reply = "Then you will be ready when the purpose comes, and that is all any hunter can ask of himself.", fx = { align = { order = 1 } } },
+        { text = "Then let it use me. I'm ready.", next = "BACK", reply = "Readiness is all any hunter can ask of himself. When the purpose comes, you will be there to meet it.", fx = { align = { order = 1 } } },
         { text = "I'm no beast to be used. I choose my own purpose.", next = "BACK", reply = "Then choose well, and use all of yourself in the choosing, as a good hunter uses all of the beast.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a death that feeds nothing is a wasted death, and waste dishonors the beast and the one who killed it. The Gordunni kill and leave the bodies to rot, and that, more than their clubs, is why I hate them." } },
+      lines = { { id = "xwarcl_default", text = "Waste is the worst of it, warrior. A death that feeds nothing dishonors the beast and the one who killed it. The Gordunni kill and leave the bodies to rot, and that, more than their clubs, is why I hate them." } },
       choices = {
         { text = "Every kill should feed someone. I'll take what I can.", next = "BACK", reply = "Good, then you understand the hunt, and the beasts of Feralas will not grudge you your kills.", fx = { align = { honor = 1 } } },
         { text = "A warrior kills. What comes after is someone else's work.", next = "BACK", reply = "Then someone else will waste it, and the waste will still be yours, because the kill was yours.", fx = { align = { honor = -1 } } },
@@ -702,7 +702,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "A quick cut in a fight, yes, but not at the skinning. When you rush it, you tear the hide and waste the beast, and that dishonors both the hunter and the hunted." } },
       choices = {
-        { text = "Patience honours the hunt. I'll learn it.", next = "BACK", reply = "Then you will make a fine skinner, and the beasts will thank you by giving you their best hides.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Patience honours the hunt. I'll learn it.", next = "BACK", reply = "A fine skinner learns patience first, and the beasts will thank you by giving you their best hides.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I've no time to waste on hides.", next = "BACK", reply = "Then leave the hides to those who have the time, and the beasts will thank them instead of you.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, then.", next = "BACK" },
       },
@@ -711,7 +711,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Respect, and an end that's quick and clean. The Earth Mother gave us the beasts to feed and clothe us, but she didn't give them to us to waste, and I've seen too many hides left to rot in Feralas by hunters who only wanted the trophy." } },
       choices = {
-        { text = "Then I'll waste nothing, and take only what I need.", next = "BACK", reply = "Then you hunt as the Earth Mother wishes. Bring me your first ironfur pelt and I will show you how to get a cloak and a pair of boots from the same beast.", fx = { align = { light = 1 } } },
+        { text = "Then I'll waste nothing, and take only what I need.", next = "BACK", reply = "The Earth Mother wishes us to hunt so. Bring me your first ironfur pelt and I will show you how to get a cloak and a pair of boots from the same beast.", fx = { align = { light = 1 } } },
         { text = "A hunt is a hunt. The beasts don't care what's taken.", next = "BACK", reply = "They may not, but the Earth Mother does, and she will remember you when the hunting grows lean.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -733,12 +733,12 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The plague wasted you once, I think, and something gave you back, so perhaps you understand why I waste nothing." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly, the way the hunt speaks." },
-        { id = "h_again2", text = "Ask. I'm listening, and the ancestors who taught me this knife are listening too." },
+        { id = "h_again", text = "Plainly, now, the way the hunt speaks." },
+        { id = "h_again2", text = "My ancestors who taught me this knife are listening too, and so am I." },
       },
       choices = {
         { text = "Waste nothing of the beast.", next = "BACK", reply = "That's the old way. You learn well.", fx = { align = { honor = 1 } } },
-        { text = "Take the best hide and leave the carcass.", next = "BACK", reply = "Then you are no skinner. Go.", fx = { align = { honor = -1 } } },
+        { text = "Take the best hide and leave the carcass.", next = "BACK", reply = "No skinner, then. Go.", fx = { align = { honor = -1 } } },
         { text = "Teach me what you can.", next = "BUSINESS" },
         { text = "What beasts are worth skinning here?", next = "beasts" },
         { text = "Why does waste dishonor the hunt?", next = "waste" },
@@ -771,11 +771,11 @@ P:NPC {
     },
     waste = {
       lines = {
-        { id = "w_default", text = "Because the beast gave its life, whether it wanted to or not. If you take its hide and leave its meat to rot, you've taken without thanks, and the Earth Mother remembers that, even if the beast doesn't." },
+        { id = "w_default", text = "Think of it from the beast's side. It gave its life, whether it wanted to or not. Take its hide and leave its meat to rot, and you've taken without thanks. The Earth Mother remembers that, even if the beast doesn't." },
       },
       choices = {
-        { text = "I'll use everything I can.", next = "BACK", reply = "Then you will be a good hunter, and the land will feed you well for it.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I take what's worth the gold.", next = "BACK", reply = "Then you will be rich for a season and hungry for the rest, because the land remembers greed.", fx = { align = { honor = -1 }, affinity = -1 } },
+        { text = "I'll use everything I can.", next = "BACK", reply = "Everything, aye. The land will feed you well for it.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I take what's worth the gold.", next = "BACK", reply = "Rich for a season and hungry for the rest, because the land remembers greed.", fx = { align = { honor = -1 }, affinity = -1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -879,7 +879,7 @@ P:NPC {
       },
       choices = {
         { text = "Work the beasts fairly. A broken kodo serves no one.", next = "BACK", reply = "That is how I see it too. Old Thunderhide has pulled my wagons from Thunder Bluff for eleven years, and she has never once been driven to lameness.", fx = { align = { honor = 1 } } },
-        { text = "Kodos are cargo. Drive them hard and replace the lame.", next = "BACK", reply = "Then you will pay for new kodos every season, and I would rather pay for good feed and careful drivers.", fx = { align = { honor = -1 } } },
+        { text = "Kodos are cargo. Drive them hard and replace the lame.", next = "BACK", reply = "New kodos every season would cost more than good feed and careful drivers, so I'll pay for those.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -894,7 +894,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "That's what I like to hear, though the price is the price, and I'll not pretend otherwise. The road from Thunder Bluff is long, and the Grimtotem and the Galak make it longer, so every bolt here has earned its cost." } },
+      lines = { { id = "xmage_default", text = "I like to hear it, though the price is the price, and I'll not pretend otherwise. The road from Thunder Bluff is long, and the Grimtotem and the Galak make it longer, so every bolt here has earned its cost." } },
       choices = {
         { text = "A fair price for a hard road. I'll pay it.", next = "BACK", reply = "Thank you, and the kodo that carried it will thank you too, in its own slow way.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "You'd charge a starving man for water.", next = "BACK", reply = "I would charge him what the water cost me to bring here, and then I would give him the second cup free.", fx = { align = { honor = -1 } } },
@@ -929,8 +929,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin, all the way out here. Everything comes the long way to Mojache, and it seems the Light does too." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? The Earth Mother's roads are long, so I'm in no hurry." },
-        { id = "h_again2", text = "Ask what you like; I'm only counting, and a tauren can count and listen at once." },
+        { id = "h_again", text = "Long are the Earth Mother's roads, friend, so I'm in no hurry." },
+        { id = "h_again2", text = "I'm only counting, and a tauren can count and listen at once." },
       },
       choices = {
         { text = "The caravan through the Needles is brave work.", next = "BACK", reply = "It is. Every bolt of thread is hard-won.", fx = { align = { honor = 1 } } },

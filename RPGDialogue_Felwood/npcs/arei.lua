@@ -63,7 +63,7 @@ P:NPC {
     },
     x8_look2 = {
       lines = {
-        { id = "x8_look2_1", text = "Then you are like the saplings that sprout from a burnt stump, and they are the strongest of all, little one. Remember that when we reach the clean places, for they need people who know how to grow from ash." },
+        { id = "x8_look2_1", text = "You are like the saplings that sprout from a burnt stump, and they are the strongest of all, little one. Remember that when we reach the clean places, for they need people who know how to grow from ash." },
       },
       choices = {
         { text = "I'll remember, Arei.", next = "BACK" },
@@ -81,8 +81,8 @@ P:NPC {
           text = "A child of the kaldorei. Your people planted the seeds my kin grew from, long ago, and now the seeds are poisoned, and I do not blame you for it." },
       },
       again = {
-        { id = "h_again", text = "What else, little one? I am patient, though this place is not." },
-        { id = "h_again2", text = "Ask. A spirit has more time than it wants." },
+        { id = "h_again", text = "I am patient, little one, though this place is not." },
+        { id = "h_again2", text = "A spirit has more time than it wants." },
       },
       choices = {
         { text = "What was Felwood like before?", next = "before" },
@@ -167,14 +167,14 @@ P:NPC {
         { id = "xd_default", text = "One day, perhaps, if enough of you keep trying, and every kind deed here is a seed. But I have watched druids weep over this forest for years, and weeping is not the same as tending." },
       },
       choices = {
-        { text = "Then I'll tend it patiently, root by root.", next = "BACK", reply = "Then you will be a seed yourself, little one, and the forest will remember you. I will show you where the first roots should go.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll tend it patiently, root by root.", next = "BACK", reply = "Patience makes a seed of you, little one, and the forest will remember you. I will show you where the first roots should go.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Then burn the worst of it and let it regrow.", next = "BACK", reply = "Fire has been tried before, and Felwood remembers it as a wound. I would not see it burned again.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
       lines = {
-        { id = "xl_default", text = "Then you will lead me, and I will follow, and neither of us will speak of it. The forest has been harmed by worse than you, and helped by fewer." },
+        { id = "xl_default", text = "Lead me, and I will follow, and neither of us will speak of it. The forest has been harmed by worse than you, and helped by fewer." },
       },
       choices = {
         { text = "Thank you, Arei.", next = "BACK", fx = { affinity = 1 } },

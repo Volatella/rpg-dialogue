@@ -56,7 +56,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more? I have the evening's table to set, though it will keep a moment." },
-        { id = "h_again2", text = "Ask, then. An innkeeper hears everything sooner or later." },
+        { id = "h_again2", text = "An innkeeper hears everything sooner or later, so I may as well hear it now." },
       },
       choices = {
         { text = "Who is the exception?", next = "daryl" },
@@ -236,8 +236,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Claude Erksine. I teach beasts their manners an' their hunters a bit o' sense, an' I'll tell ye plainly the beasts learn quicker." } },
       again = {
-        { id = "h_again", text = "What else, then? Speak up, for my hearin's no' what it was since the owl." },
-        { id = "h_again2", text = "Go on, I'm listenin', an' so's whatever's under the bench." },
+        { id = "h_again", text = "Louder, then, for my hearin's no' what it was since the owl." },
+        { id = "h_again2", text = "I'm listenin', an' so's whatever's under the bench." },
       },
       choices = {
         { text = "A beast that trusts you deserves to be treated fairly.", next = "BACK", reply = "Aye, it does, an' it'll give ye its life for that trust, so mind ye earn it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -260,7 +260,7 @@ P:NPC {
         { id = "hp_default", text = "Ye feed it, ye keep it alive, an' ye dinnae let it go hungry, an' then ye wait a long while. A beast's loyalty grows slower than a beard an' falls out quicker, an' a beast that's been neglected too long will walk off one night an' no' come back." },
         { id = "hp_pet", when = { pet = { type = "Beast" } }, text = "Give {pet} here a moment, an' let me look at its eyes. Aye, it's fed, an' it trusts ye some, so keep doin' what ye're doin' an' it'll trust ye more, for loyalty grows slow an' falls out quick." },
       },
-      again = { { id = "hp_again", text = "What else? Mind the bench." } },
+      again = { { id = "hp_again", text = "Mind the bench. Was there more?" } },
       choices = {
         { text = "What should I feed it here at the Loch?", next = "hp_feed" },
         { text = "Can my beast learn tricks from wild beasts?", next = "hp_wild" },
@@ -292,12 +292,12 @@ P:NPC {
     beasts = {
       lines = { { id = "b_default", text = "The mountain boars are loyal an' daft, the bears are loyal an' hungry, an' the loch crocs are neither, though Marek'll swear otherwise. If I were startin' fresh I'd take a bear from the western hills an' never look back." } },
       choices = {
-        { text = "Why a bear?", next = "bear" },
+        { text = "What drew you to bears in particular?", next = "bear" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     bear = {
-      lines = { { id = "br_default", text = "Because a bear decides for itself whether ye're worth followin', an' once it's decided, nothin' short o' a dragon will change its mind. I trained naught but bears for years, an' I've never had truer friends, on four legs or two." } },
+      lines = { { id = "br_default", text = "Loyalty, lad. A bear decides for itself whether ye're worth followin', an' once it's decided, nothin' short o' a dragon will change its mind. I trained naught but bears for years, an' I've never had truer friends, on four legs or two." } },
       choices = { { text = "That's a fine thing to say. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     scars = {
@@ -367,7 +367,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Kelt Thomasin. I've hunted most things that walk on this continent, and I've come to Loch Modan for the one that swims." } },
       again = {
         { id = "h_again", text = "Was there more? The light's good on the water just now." },
-        { id = "h_again2", text = "Ask away, and I'll answer between ripples." },
+        { id = "h_again2", text = "I'll answer between ripples." },
       },
       choices = {
         { text = "Where did you hunt before Loch Modan?", next = "ykelt_past" },
@@ -514,8 +514,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Thorvald Deepforge, smith. I sell swords, axes, maces an' staves, an' I make them here in the valley, where a dwarf cannae do shoddy work wi' those two lookin' down at him." } },
       again = {
-        { id = "h_again", text = "What else? Ask under the statues, they've heard worse." },
-        { id = "h_again2", text = "Go on, I can talk an' hammer both." },
+        { id = "h_again", text = "The statues have heard worse, so say what ye like." },
+        { id = "h_again2", text = "I can talk an' hammer both, so dinnae wait on me." },
       },
       choices = {
         { text = "Good steel should be sold for exactly what it's worth.", next = "BACK", reply = "Spoken like a dwarf! An honest blade at an honest price, wi' the kings lookin' on tae see it done.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -581,7 +581,7 @@ P:NPC {
       },
       choices = {
         { text = "You should have counselled him. Vengeance blinds.", next = "BACK", reply = "Aye, maybe I should. A smith's no' a priest, but I could've tried.", fx = { align = { light = 1 } } },
-        { text = "You gave him what he needed. Justice is no sin.", next = "BACK", reply = "That's what I told myself, an' maybe it's true. He came back, at least.", fx = { align = { light = -1 } } },
+        { text = "You gave him what he needed. Justice is no sin.", next = "BACK", reply = "I told myself so, an' maybe it's true. He came back, at least.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -694,8 +694,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Dakk Blunderblast, an' aye, I'm Vrok's kin, before ye ask. He got the shop an' the steady hands, an' I got a bedroom on the side o' the house that faces the woods." } },
       again = {
-        { id = "h_again", text = "What else? Talk a while, it keeps me awake." },
-        { id = "h_again2", text = "Go on. I'm awake, near enough, an' that's more than I can say for most nights." },
+        { id = "h_again", text = "Talk a while, it keeps me awake." },
+        { id = "h_again2", text = "I'm awake, near enough, an' that's more than I can say for most nights." },
       },
       choices = {
         { text = "What's wrong with facing the woods?", next = "woods" },

@@ -58,8 +58,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Bernard Brubaker, leather armour for the bold and the unlucky. I set up out here because nobody fights the Redridge gnolls in their Sunday best, and they all come past this hill sooner or later." } },
       again = {
-        { id = "h_again", text = "What else? Make it quick, I've a rock-thrower to watch." },
-        { id = "h_again2", text = "Go on, ask, but keep an eye on the ridge for me." },
+        { id = "h_again", text = "Make it quick, I've a rock-thrower to watch." },
+        { id = "h_again2", text = "Keep an eye on the ridge for me while you talk." },
       },
       choices = {
         { text = "A merchant should say plainly what his armor can't stop.", next = "BACK", reply = "Aye, and mine can't stop a Blackrock axe, so I say so. Gnoll rocks, though, it handles fine.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -135,7 +135,7 @@ P:NPC {
     },
     e3_rocks2 = {
       lines = {
-        { id = "e3_rocks2_l0", text = "Because the customers who need me are the ones running up this hill with their jerkins in tatters. A safe stall would be a stall nobody needs, and I'd sooner take my chances with the rocks." },
+        { id = "e3_rocks2_l0", text = "A safe stall would be a stall nobody needs. The customers who need me are the ones running up this hill with their jerkins in tatters, so I'll take my chances with the rocks." },
       },
       choices = {
         { text = "That's brave of you. Something else.", next = "BACK" },
@@ -352,13 +352,13 @@ P:NPC {
       lines = { { id = "q7_join2_l", text = "You can be the bridge, because the gnolls always want the bridge and somebody has to stand there. You just have to stand very still and say none shall pass when Hannah comes." } },
       choices = {
         { text = "None shall pass!", next = "BACK", reply = "Yes! Exactly like that! Hannah, come and try to get past the bridge!" },
-        { text = "A knight should be more than a bridge, Captain.", next = "BACK", when = { class = { "PALADIN", "WARRIOR" } }, reply = "Then you can be the bridge's knight. That's even better, and you get to have a sword." },
+        { text = "A knight should be more than a bridge, Captain.", next = "BACK", when = { class = { "PALADIN", "WARRIOR" } }, reply = "Ooh, you can be the bridge's knight! That's even better, and you get to have a sword." },
         { text = "Perhaps someone else should be the bridge.", next = "BACK" },
       },
     },
     hello = {
       lines = { { id = "h_default", text = "I'm Erin, and that's Hannah, and she's my best friend even though she always wants to be the gnoll. Are you a real hero? You look a bit like a real hero." } },
-      again = { { id = "h_again", text = "What else? Hurry, Hannah's sneaking up on the bridge." } },
+      again = { { id = "h_again", text = "Hurry, Hannah's sneaking up on the bridge!" } },
       choices = {
         { text = "I'm a real hero, yes.", next = "hero" },
         { text = "Why play at gnolls, of all things?", next = "why" },
@@ -374,14 +374,14 @@ P:NPC {
       },
     },
     hero = {
-      lines = { { id = "he_default", text = "Then you have to fight the real gnolls up in the hills, because Papa says the guards aren't enough and Mister Solomon writes letters that nobody answers." } },
+      lines = { { id = "he_default", text = "A real hero would fight the real gnolls up in the hills, because Papa says the guards aren't enough and Mister Solomon writes letters that nobody answers." } },
       choices = {
         { text = "I'll fight them, I promise.", next = "BACK", reply = "Hooray! I'll tell Hannah you're on our side.", fx = { align = { honor = 1 } } },
         { text = "Heroes get paid first, little one.", next = "BACK", reply = "That's not how heroes work in stories, you know.", fx = { align = { honor = -1 } } },
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because everyone's scared of them, and if you play at it, you're not scared as much. Mama says that's very wise for a girl my age, but she still won't let me past the bridge." } },
+      lines = { { id = "w_default", text = "Play at it and you're not scared as much, and everyone's scared of gnolls. Mama says that's very wise for a girl my age. She still won't let me past the bridge, though." } },
       choices = {
         { text = "Your mama is right about the bridge.", next = "bridge" },
         { text = "I would rather hear about something else.", next = "BACK" },

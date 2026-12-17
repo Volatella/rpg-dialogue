@@ -53,7 +53,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Good, an elder likes to be asked, as the old grass likes the rain." },
-        { id = "h_again2", text = "Go on. The fire is warm and I have nowhere to be." },
+        { id = "h_again2", text = "The fire is warm and I have nowhere to be." },
       },
       choices = {
         { text = "What happened with the harpies?", next = "ambush" },

@@ -37,7 +37,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Only as much as everything else in Desolace. If your spirits find something living down there, let me know, because I've stopped believing in it." } },
       choices = {
         { text = "There's life down there yet. Don't give up on it.", next = "BACK", reply = "I'd like to believe you, I really would, and if you find any, bring me a sprig, so I can put it in the window.", fx = { align = { light = 1 } } },
-        { text = "Desolace is dead. Sell what you can, and leave.", next = "BACK", reply = "That's what half the Point says, and the other half buys rope for the trip, so I'll keep selling to both.", fx = { align = { light = -1 } } },
+        { text = "Desolace is dead. Sell what you can, and leave.", next = "BACK", reply = "Half the Point says the same, and the other half buys rope for the trip, so I'll keep selling to both.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -46,7 +46,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Water, every time, because they think a strong arm makes up for a dry throat, and Desolace teaches them otherwise by noon. The ones who come back buy twice as much the second trip, which is good for business and better for them." } },
       choices = {
         { text = "Preparation wins more fights than strength. I'll stock up.", next = "BACK", reply = "Now there's a customer after my own heart, and I'll throw in a word of advice for free: twice the water you think.", fx = { align = { order = 1 } } },
-        { text = "I'll travel light and take what the land gives.", next = "BACK", reply = "Then you'll be back tomorrow buying twice as much, like all the rest, and I'll be glad to see you.", fx = { align = { order = -1 } } },
+        { text = "I'll travel light and take what the land gives.", next = "BACK", reply = "You'll be back tomorrow buying twice as much, like all the rest, and I'll be glad to see you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Most of them come back thinner and quieter, and a few don't come back at all, so I've stopped asking where people are headed. It's easier to sell someone a water skin when you don't know they're walking toward the centaur." } },
       choices = {
         { text = "Ask them anyway. Someone should remember who goes down there.", next = "BACK", reply = "You may be right, and maybe I'll start writing their names down, just in case nobody else does.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Wise. Out here you can't carry everyone's worries.", next = "BACK", reply = "That's what I tell myself, and it helps most days, though not on the days they don't come back.", fx = { align = { light = -1 } } },
+        { text = "Wise. Out here you can't carry everyone's worries.", next = "BACK", reply = "I tell myself so, and it helps most days, though not on the days they don't come back.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -133,12 +133,12 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! You can ask the dust where it all comes from, because I've been sweeping it for three years and it just keeps coming." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not going anywhere, and neither is the dust." },
-        { id = "h_again2", text = "Go on and ask; I've nothing but time up here on the ridge." },
+        { id = "h_again", text = "I'm not going anywhere, and neither is the dust." },
+        { id = "h_again2", text = "I've nothing but time up here on the ridge." },
       },
       choices = {
         { text = "Good preparation keeps a traveler alive.", next = "BACK", reply = "Exactly. Most think they'll manage. Most don't.", fx = { align = { order = 1 } } },
-        { text = "I'll travel light and figure it out.", next = "BACK", reply = "Then you'll figure out how thirsty you can get. Buy something or don't.", fx = { align = { order = -1 } } },
+        { text = "I'll travel light and figure it out.", next = "BACK", reply = "Figure out how thirsty you can get, more like. Buy something or don't.", fx = { align = { order = -1 } } },
         { text = "Let me see your goods.", next = "BUSINESS" },
         { text = "What do I need for Desolace?", next = "need" },
         { text = "Keeping shelves stocked out here can't be easy.", next = "stock" },
@@ -181,7 +181,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Because somebody has to keep an eye on the centaur, and on the demon-worshippers out at Thunder Axe, and the Alliance needs a foothold in this part of Kalimdor. And because I was offered good wages, which I'll admit had something to do with it." },
+        { id = "w_default", text = "Good wages, mostly, I'll admit it. Somebody has to keep an eye on the centaur and the demon-worshippers out at Thunder Axe, and the Alliance needs a foothold in this part of Kalimdor, but the coin did help me decide." },
       },
       choices = {
         { text = "Duty and wages. Both good reasons.", next = "BACK", reply = "It is, and I'll admit the wages were most of it, but the duty part has grown on me since.", fx = { align = { order = 1 } } },
@@ -342,11 +342,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Mind the flour on that bench, I've had three soldiers sit in it this week already." },
-        { id = "h_again2", text = "What else can I get you, dear, while the dough rises?" },
+        { id = "h_again2", text = "Can I get you anything more, dear, while the dough rises?" },
       },
       choices = {
         { text = "A warm meal is worth more than gold.", next = "BACK", reply = "Oh, it is, dear. Sit, and I'll show you.", fx = { align = { light = 1 } } },
-        { text = "Food's just fuel for the next fight.", next = "BACK", reply = "Then you've never had my bread. Pay and go.", fx = { align = { light = -1 } } },
+        { text = "Food's just fuel for the next fight.", next = "BACK", reply = "You've never had my bread. Pay and go.", fx = { align = { light = -1 } } },
         { text = "Does anything still grow in Desolace?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Let me see the food.", next = "BUSINESS" },
         { text = "Baking bread out here must take some doing.", next = "bread" },

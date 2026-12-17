@@ -136,7 +136,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Not often, sugar, because the bruisers are bigger than anybody, and the cold puts everyone in a mood to share a fire. Now and then somebody starts a quarrel over an old war, and I remind 'em the inn's neutral, the snow outside isn't, and broken chairs go on the tab." } },
       choices = {
-        { text = "Good. Old grudges should stay outside your door.", next = "BACK", reply = "That's what I always say, sugar, leave the axes and the grudges at the gate and bring in your appetite. The soup tastes better without anybody glaring over it.", fx = { align = { order = 1 } } },
+        { text = "Good. Old grudges should stay outside your door.", next = "BACK", reply = "Sugar, I always say it: leave the axes and the grudges at the gate and bring in your appetite. The soup tastes better without anybody glaring over it.", fx = { align = { order = 1 } } },
         { text = "Some grudges are earned. This truce won't last.", next = "BACK", reply = "Oh, don't say that, sugar, you'll jinx it! If the truce breaks, it'll break right through my common room, and I've only just fixed the tables.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -282,7 +282,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More? Sit by the fire, then, sugar, only not too close, because the beetle lives there and it doesn't pay rent." },
-        { id = "h_again2", text = "What else, sugar? I've got gossip and soup, both of 'em hot, and only one of 'em costs you." },
+        { id = "h_again2", text = "Gossip or soup, sugar? Both of 'em hot, and only one of 'em costs you." },
       },
       choices = {
         { text = "Jessica really hasn't hummed before?", next = "dd_pamela", when = { questDone = TODO_QUEST("Sister Pamela") } },
@@ -402,7 +402,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a scare's no good if it only frightens goblins, and I want to know it would make a proper fighter jump too! Legacki screams at anything, but if a warrior in plate takes one step back, then I'll know the yeti's ready." } },
+      lines = { { id = "xwarcl_default", text = "A scare's no good if it only frightens goblins! Legacki screams at anything. But if a warrior in plate takes one step back, then I'll know the yeti's ready to frighten a proper fighter too." } },
       choices = {
         { text = "A trained warrior holds the line, Umi. Your yeti won't move me.", next = "BACK", reply = "Oh, really? That's a challenge, and I love a challenge, so I'll add another forty decibels to the roar. You just wait, plate or no plate, everybody jumps eventually.", fx = { align = { order = 1 } } },
         { text = "I'd charge it on sight and smash it to bits. That's half the fun.", next = "BACK", reply = "No no no, not my yeti! It took three months and two of my fingertips' worth of burns, so please, at most a gentle tap. Then scream if you like, that's useful data.", fx = { align = { order = -1 } } },
@@ -441,7 +441,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because I can, and because Legacki laughed at me, and you don't laugh at an engineer unless you want a furry metal monster waiting by your door. Magic's very well, but nothing beats a good gear train when you want to scare someone properly." } },
+      lines = { { id = "xmage_default", text = "I can, and Legacki laughed at me, and you don't laugh at an engineer unless you want a furry metal monster waiting by your door. Magic's all very well, but nothing beats a good gear train when you want to scare someone properly." } },
       choices = {
         { text = "Engineering beats magic for a good prank, I'll grant you.", next = "BACK", reply = "Ha! I'll write that down, because no mage has ever said it to me before. A fireball's over in a second, but a mechanical yeti haunts you for a week.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Scaring people isn't much of a goal for a craftsman.", next = "BACK", reply = "Not much of a goal? It's the best goal! The whole world's gone grey since the Scourge came, and if I can't make somebody laugh, what was all that engineering for?", fx = { align = { order = 1 } } },
@@ -512,7 +512,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More? Ooh, I love questions, because questions are how experiments start, and experiments are how pranks start, which is the proper scientific order." },
-        { id = "h_again2", text = "Ask away, but quickly, because something on that bench is ticking." },
+        { id = "h_again2", text = "Quickly, because something on that bench is ticking." },
       },
       choices = {
         { text = "Does the cold up here trouble your machines, Umi?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -520,7 +520,7 @@ P:NPC {
         { text = "Teach me.", next = "BUSINESS", when = { profession = "Engineering" } },
         { text = "Why a yeti?", next = "yeti" },
         { text = "A gnome scaring goblins? Count me in.", next = "gnome_um", when = { race = "Gnome" } },
-        { text = "Why build a mechanical yeti at all?", next = "xmage", when = { class = "MAGE" } },
+        { text = "A mechanical yeti? What possessed you to build one?", next = "xmage", when = { class = "MAGE" } },
         { text = "Slip a part into someone's shop? Whose?", next = "xrogue", when = { class = "ROGUE" } },
         { text = "All this mischief hardly seems worth the trouble, Umi.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Is your mechanical yeti really just a harmless prank, Umi?", next = "xhcast", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -548,7 +548,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     yeti = {
-      lines = { { id = "y_default", text = "Because nobody expects a yeti indoors! Bears, maybe, and ogres sometimes, but a yeti in your bedroom at midnight? That's unforgettable." } },
+      lines = { { id = "y_default", text = "A yeti in your bedroom at midnight? Unforgettable! Bears, maybe, and ogres sometimes, but nobody expects a yeti indoors." } },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
   },
@@ -636,7 +636,7 @@ P:NPC {
       lines = { { id = "xpt_gregor_default", text = "I'd never tell anyone who to trust, because trust is earned at the campfire and not at the cradle. But the Dawn takes dwarf and human, elf and orc alike, and we've found the fight against the dead goes better when nobody is fighting the living too." } },
       choices = {
         { text = "Kin first. A company works best when it shares a home.", next = "BACK", reply = "There's sense in that, and I won't pretend shared bread doesn't make a company easier. Still, I've seen kin break and strangers hold, and the Scourge teaches you to take a hand where it's offered.", fx = { align = { order = 1 } } },
-        { text = "The Dawn is right. Fight beside anyone who stands against the dead.", next = "BACK", reply = "Then you've already learned what took me years to see. The dead don't care about our banners, so we'd be fools to let them divide us.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Dawn is right. Fight beside anyone who stands against the dead.", next = "BACK", reply = "It took me years to see what you've already learned. The dead don't care about our banners, so we'd be fools to let them divide us.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -657,7 +657,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than the banners would suggest. The Cult of the Damned keeps agents in the towns, and a cultist rarely confesses to a knight in shining plate, so the Dawn needs people who can listen at doors and follow a man home. I only ask that whatever you learn comes back to the Dawn, and not to the highest bidder." } },
+      lines = { { id = "xrogue_default", text = "Oh, it has plenty, more than the banners would suggest. The Cult of the Damned keeps agents in the towns, and a cultist rarely confesses to a knight in shining plate, so the Dawn needs people who can listen at doors and follow a man home. I only ask that whatever you learn comes back to the Dawn, and not to the highest bidder." } },
       choices = {
         { text = "What I learn for the Dawn stays with the Dawn.", next = "BACK", reply = "Good, because loose talk has cost us more than any ghoul. I'll remember your face, and so will Lord Maxwell when I tell him.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Everything has a price, Gregor, even secrets about cultists.", next = "BACK", reply = "Then the Dawn will pay what it can, though I'd hoped you'd do it for more than coin. The cultists will certainly pay better, and that's what worries me.", fx = { align = { honor = -1 } } },
@@ -680,7 +680,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It could, because the plague has twisted the beasts of the east, and a hunter knows how a sick animal moves. Keep {pet} close if you go, though, and away from the corpses, because the plague takes beasts as easily as men." },
       },
       choices = {
-        { text = "A sick beast deserves a clean end. I'll give them that much.", next = "BACK", reply = "Then you'll do them more good than most, because those beasts didn't choose the plague. Burn what's left after, if you can bear the smell.", fx = { align = { light = 1 } } },
+        { text = "A sick beast deserves a clean end. I'll give them that much.", next = "BACK", reply = "Those beasts didn't choose the plague, so a clean end is more good than most will do them. Burn what's left after, if you can bear the smell.", fx = { align = { light = 1 } } },
         { text = "I'll skin whatever's worth skinning and leave the rest to rot.", next = "BACK", reply = "That's your trade, I suppose, but I'd beg you to burn what you leave rather than let it rot. I've seen plague carried from one carcass to a whole valley of deer.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -772,7 +772,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, welcome! The Dawn fights the Scourge and the Circle fights the rot in Felwood, and I've often thought we fight the same kind of sickness from two ends." },
         { id = "h_hpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } }, text = "A priest, and of the Horde! The Dawn has need of healers who know the Scourge for what it is, and I suspect you know it better than most." },
       },
-      again = { { id = "h_again", text = "What else? The Light keeps late hours, and so do I." } },
+      again = { { id = "h_again", text = "The Light keeps late hours, and so do I. Ask." } },
       choices = {
         { text = "Does the plague reach even this far north, Gregor?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Is the plague a sickness of the land too?", next = "druid_q", when = { class = "DRUID" } },
@@ -843,7 +843,7 @@ P:NPC {
       },
       choices = {
         { text = "She deserves to hear the truth, plainly.", next = "BACK", reply = "Perhaps she does, and perhaps I'm a coward for waiting. When the word comes, whatever it is, I'll give it to her honestly, and I'll sit with her after.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Some truths are kinder left unsaid.", next = "BACK", reply = "That's what I keep telling myself, and I'm afraid it's mostly for my own sake. Light grant I never have to choose between hope and truth for her.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Some truths are kinder left unsaid.", next = "BACK", reply = "I keep telling myself so, and I'm afraid it's mostly for my own sake. Light grant I never have to choose between hope and truth for her.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

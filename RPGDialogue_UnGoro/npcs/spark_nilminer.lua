@@ -83,7 +83,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, pal? Anything that involves leavin', ideally." },
-        { id = "h_again2", text = "Go on, pal, I'm not going anywhere, which is the whole problem." },
+        { id = "h_again2", text = "I'm not going anywhere, pal, which is the whole problem." },
         { id = "h_again3", text = "You're still here, pal? Then you're either brave or broke, and in Un'Goro those cost about the same." },
       },
       choices = {

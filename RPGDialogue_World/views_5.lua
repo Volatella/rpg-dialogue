@@ -104,7 +104,7 @@ P:Views { topic = "magni", views = {
 
 P:Views { topic = "tyrande", views = {
   { id = "revere", when = { faction = "Alliance" }, text = "Tyrande carries Elune's own grace. I'd stand beside her Sentinels.", fx = { opinion = { tyrande = "admire" }, trait = { pious = 1 }, align = { light = 1, order = 1 } }, replies = {
-    { id = "a", text = "Then you'd stand with the best. She has led them since the War of the Ancients, and the Sentinels would die for her without a moment's thought.", fx = { affinity = 1 } },
+    { id = "a", text = "You'd stand with the best. She has led them since the War of the Ancients, and the Sentinels would die for her without a moment's thought.", fx = { affinity = 1 } },
     { id = "b", when = { race = "NightElf" }, text = "Elune-adore, {class}. Your people see in her what few outsiders do, and you say it plainly.", fx = { affinity = 1 } },
   } },
   { id = "cold", when = { faction = "Alliance" }, text = "She's kept her people apart for ten thousand years. Hard to warm to.", fx = { opinion = { tyrande = "doubt" }, trait = { honest = 1 }, align = { order = -1 } }, replies = {
@@ -559,7 +559,7 @@ P:Views { topic = "holy_light", views = {
   } },
   { id = "practical", text = "Whatever it is, I've seen it close a wound, and that's enough for me.", fx = { opinion = { holy_light = "respect" }, trait = { practical = 1 } }, replies = {
     { id = "a", text = "A soldier's faith, and not a bad one. The priests would want more from you, but the wounded won't complain.", fx = { affinity = 1 } },
-    { id = "b", text = "That's what most of us know of it, truth be told. Leave the arguments to the people in robes." },
+    { id = "b", text = "Most of us know no more of it than that, truth be told. Leave the arguments to the people in robes." },
   } },
 } }
 
@@ -601,7 +601,7 @@ P:Views { topic = "earth_mother", views = {
     { id = "b", text = "Don't let the Archbishop hear you say so. Still, I've met a tauren or two, and they're calmer folk than most priests I know." },
   } },
   { id = "doubt", text = "Earth and sky are just earth and sky. I don't see a goddess.", fx = { opinion = { earth_mother = "doubt" }, trait = { skeptical = 1 }, align = { light = -1 } }, replies = {
-    { id = "a", text = "Then you're not looking the way the tauren look. They see her in every herd that comes back in spring, and they've been right more often than not." },
+    { id = "a", text = "You're not looking the way the tauren look. They see her in every herd that comes back in spring, and they've been right more often than not." },
     { id = "b", when = { race = "Tauren" }, text = "The grass doesn't need you to see her, {class}. It grows all the same.", fx = { affinity = -1 } },
   } },
   { id = "land", text = "Whatever you call her, the land deserves better care than it gets.", fx = { opinion = { earth_mother = "respect" }, trait = { kind = 1 } }, replies = {
@@ -612,7 +612,7 @@ P:Views { topic = "earth_mother", views = {
 
 P:Views { topic = "the_elements", views = {
   { id = "ask", when = { class = "SHAMAN" }, text = "The spirits answer because I ask, never because I command.", fx = { opinion = { the_elements = "respect" }, trait = { pious = 1 }, align = { honor = 1, order = 1 } }, replies = {
-    { id = "a", text = "Then you've learned the first lesson, and many never do. The warlocks commanded, and look what it cost the Horde.", fx = { affinity = 1 } },
+    { id = "a", text = "The first lesson, and many never learn it. The warlocks commanded, and look what it cost the Horde.", fx = { affinity = 1 } },
     { id = "b", text = "Good. The elements remember a polite voice, {class}, and they remember a rude one longer." },
   } },
   { id = "return", when = { race = "Orc" }, text = "The spirits turned from us once. Thrall brought them back.", fx = { opinion = { the_elements = "respect" }, trait = { proud = 1 }, align = { honor = 1 } }, replies = {
@@ -751,7 +751,7 @@ P:Views { topic = "druids", views = {
     { id = "b", text = "Perhaps they're only waiting to see whether you'll plant something. You never know with druids." },
   } },
   { id = "sleepers", text = "Slept for centuries while the world burned? Some guardians.", fx = { opinion = { druids = "wary" }, trait = { skeptical = 1 } }, replies = {
-    { id = "a", text = "That's what I've always said. The elves call it the Dream, and I call it a very long lie-in.", fx = { affinity = 1 } },
+    { id = "a", text = "Ha! The elves call it the Dream, and I call it a very long lie-in.", fx = { affinity = 1 } },
     { id = "b", text = "They woke when it mattered, and they stood at Hyjal. I'd not sneer at anyone who did that." },
   } },
 } }
@@ -831,7 +831,7 @@ P:Views { topic = "alliance", views = {
     { id = "c", when = { race = "Human" }, text = "It's a hard thing to hear from one of Stormwind's own, but I can't tell you you're wrong." },
   } },
   { id = "w2_newcomers", when = { race = "NightElf" }, text = "We joined an alliance of strangers. I still wonder why.", fx = { opinion = { alliance = "doubt" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "Because the Horde was cutting down your trees, I'd imagine, and the humans were the only ones who knew how to fight orcs. It's not a love match, but it holds." },
+    { id = "a", text = "Not a love match, but it holds. The Horde was cutting down your trees, I'd imagine, and the humans were the only ones who knew how to fight orcs." },
     { id = "b", text = "Raene Wolfrunner wonders the same thing, from what I hear, and she says it out loud in Astranaar. You're in decent company." },
   } },
 } }
@@ -874,11 +874,11 @@ P:Views { topic = "thrall", views = {
     { id = "c", when = { race = "Scourge" }, text = "Anywhere? The Forsaken follow the Dark Lady first, I'd thought. Mind you don't have to choose one day." },
   } },
   { id = "w2_soft", when = { faction = "Horde" }, text = "Making peace with humans while the Alliance arms itself is weakness.", fx = { opinion = { thrall = "soft" }, trait = { stern = 1 }, align = { order = -1 } }, replies = {
-    { id = "a", text = "That's what the young bloods mutter in the Valley of Honor. The Warchief has buried more friends than you've met, so think before you call him weak.", fx = { affinity = -1 } },
+    { id = "a", text = "The young bloods mutter the same in the Valley of Honor. The Warchief has buried more friends than you've met, so think before you call him weak.", fx = { affinity = -1 } },
     { id = "b", when = { race = "Orc" }, text = "There are grunts in Orgrimmar who'd buy you a drink for saying that, and the Warchief's guards who'd break your jaw for it. Choose your tavern carefully." },
   } },
   { id = "w2_enemy", when = { faction = "Alliance" }, text = "An orc who talks of peace is still an orc with an army.", fx = { opinion = { thrall = "distrust" }, trait = { cautious = 1 } }, replies = {
-    { id = "a", text = "That's what Admiral Proudmoore thought too, and he died at Theramore for it. Still, I keep my sword sharp, and so should you." },
+    { id = "a", text = "Admiral Proudmoore thought so too, and he died at Theramore for it. Still, I keep my sword sharp, and so should you." },
     { id = "b", text = "Fair enough. But he hasn't marched on Stormwind, and the old Horde would have by now." },
   } },
 } }
@@ -915,7 +915,7 @@ P:Views { topic = "internment", views = {
     { id = "b", text = "Good, though the Warchief would rather you lived free than died proud. Remember that before you charge alone." },
   } },
   { id = "w2_mercy", when = { faction = "Alliance" }, text = "The camps were a mercy. The alternative was killing every orc we caught.", fx = { opinion = { internment = "necessary" }, trait = { practical = 1 } }, replies = {
-    { id = "a", text = "That's what the old guards at Durnholde said too, and some of them believed it. The orcs who sat in the mud for ten years might call it something else." },
+    { id = "a", text = "The old guards at Durnholde said as much, and some of them believed it. The orcs who sat in the mud for ten years might call it something else." },
     { id = "b", when = { race = "Human" }, text = "Maybe so, but a mercy that costs half the Alliance its treasury and ends in a jailbreak isn't one I'd boast of." },
   } },
 } }

@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Great broad prints in the snow, wider than my hand, an' a smell like wet fur an' old meat. My da would've said yeti, but whatever it is, it's hungry, an' it's lost its fear o' the ranch." } },
       choices = {
         { text = "Drive it back to the hills. It's only hungry.", next = "BACK", reply = "Aye, maybe, if it'll go, an' I'd rather that than a dead beast on my land, but it's had a taste o' ram now, an' that's a hard thing tae unlearn.", fx = { align = { honor = 1 } } },
-        { text = "Kill it before it takes another ram.", next = "BACK", reply = "That's what my heart says, I'll admit, though my granddad would've said a starvin' beast's no' a wicked one, only an unlucky one.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Kill it before it takes another ram.", next = "BACK", reply = "My heart says the same, I'll admit, though my granddad would've said a starvin' beast's no' a wicked one, only an unlucky one.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -125,7 +125,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The feed won't spread itself." },
-        { id = "h_again2", text = "Go on, ask. I can talk and fork hay at the same time." },
+        { id = "h_again2", text = "I can talk and fork hay at the same time." },
       },
       choices = {
         { text = "What's taking your rams?", next = "yeti", when = { ["not"] = { questDone = TODO_QUEST("Protecting the Herd") } } },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Nothin' I thought he'd want, only cheese an' dried meat an' a jar o' honey I was savin'. Aye, the honey, I ken, I ken, an' I've been callin' myself a fool about it since." } },
       choices = {
         { text = "Leave the bear be. It was your mistake, not his.", next = "BACK", reply = "Aye, maybe it was, an' I'll take the lesson, but a dwarf's still got tae eat, an' I'm no' sure I'll learn it before I starve.", fx = { align = { honor = 1 } } },
-        { text = "Get your stash back. A bear can learn to fear a camp.", next = "BACK", reply = "That's what I've been tellin' myself, an' maybe a fright'll do him good, so long as ye leave him somethin' tae remember me by.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Get your stash back. A bear can learn to fear a camp.", next = "BACK", reply = "I've been tellin' myself so, an' maybe a fright'll do him good, so long as ye leave him somethin' tae remember me by.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -277,7 +277,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because conjured bread is no' my bread, an' it's no' my brandy either. I've lived on these snows forty years, an' I'll eat what I stored, thank ye, once somebody gets it back from that black brute." } },
+      lines = { { id = "xmage_default", text = "Forty years I've lived on these snows, an' I'll eat what I stored, thank ye. Conjured bread is no' my bread, an' it's no' my brandy either, so I'll wait till somebody gets it back from that black brute." } },
       choices = {
         { text = "I'll get your own stash back, Tundra. That's only right.", next = "BACK", reply = "Thank ye kindly, because a dwarf's stash is a dwarf's pride, an' I'll share a nip o' that brandy wi' ye once it's back where it belongs.", fx = { align = { honor = 1 } } },
         { text = "Food's food, Tundra. Conjured bread would save you the bother.", next = "BACK", reply = "Maybe so, but I'll no' have it, an' there's an end to it, because I've never eaten anythin' that sparkled an' I'll no' start now.", fx = { align = { honor = -1 } } },
@@ -320,7 +320,7 @@ P:NPC {
         { id = "xrogue_default", text = "Nothin', for there's nothin' left, the bear saw tae that! If ye're as quiet as ye look, though, ye could creep up on that bear's den an' see what it's done wi' my stash." },
       },
       choices = {
-        { text = "I'll bring back every crumb, Tundra.", next = "BACK", reply = "That's what I like tae hear, an' I'll save ye a crust o' the bread an' a spoon o' the honey, if the bear's left any.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring back every crumb, Tundra.", next = "BACK", reply = "Bless ye! I'll save ye a crust o' the bread an' a spoon o' the honey, if the bear's left any.", fx = { align = { honor = 1 } } },
         { text = "I'll find it, and maybe keep a little.", next = "BACK", reply = "Ha, a wee bit for yer trouble, I suppose, so long as it's no' the brandy, for that I'll be countin' down tae the last drop.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -347,7 +347,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else on yer mind? I've nowhere to be." },
-        { id = "h_again2", text = "Ask what ye like, {g:lad|lass}; I've a fire goin' and nowhere better to be." },
+        { id = "h_again2", text = "I've a fire goin' and nowhere better to be, {g:lad|lass}." },
       },
       choices = {
         { text = "So a bear stole your food.", next = "bear" },
@@ -536,8 +536,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because they're full of very flammable things, and your little companion is a very flammable sort of thing, and I've done the sums on what happens when the two meet! Steelgrill's Depot has had one explosion this season already, and the next one is not going to be mine." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because they're full of very flammable things, and your servant is a very flammable sort of thing, and right now it's standing far too close to the nearest fuel cask! Steelgrill's Depot has had one explosion this season already, so would you kindly walk it backwards until I can't smell the sulphur anymore?" },
+        { id = "xlock_default", text = "I've done the sums! Those crates are full of very flammable things, and your little companion is a very flammable sort of thing, and the answer is not pretty. Steelgrill's Depot has had one explosion this season already, and the next one is not going to be mine." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Your servant is a very flammable sort of thing, and right now it's standing far too close to the nearest fuel cask! Steelgrill's Depot has had one explosion this season already, so would you kindly walk it backwards until I can't smell the sulphur anymore?" },
       },
       choices = {
         { text = "Understood. It stays far from the fuel.", next = "BACK", reply = "Thank you, really, because I've done the sums, and the sums don't end well for anybody, least of all the flier.", fx = { align = { order = 1 } } },
@@ -569,7 +569,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Quickly, quickly, the engine's warm, and every minute idle costs me two percent of my steam!" },
-        { id = "h_again2", text = "Ask away, I've got a moment while the pressure builds." },
+        { id = "h_again2", text = "Got a moment while the pressure builds, so fire away." },
       },
       choices = {
         { text = "What's Jetsteam?", next = "jet" },
@@ -678,13 +678,13 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Aye, an' I'll tell ye why: a Frostmane troll wi' a spear can hit ye from twenty paces, an' yer axe cannae. A wee blunderbuss on yer back, an' ye can answer him before ye close the distance." } },
       choices = {
         { text = "I'll close the distance and settle it with steel.", next = "BACK", reply = "Aye, if ye can close it, an' ye might, but I've seen braver warriors than you fall on the way in, so take a pistol anyway.", fx = { align = { honor = 1 } } },
-        { text = "Shoot first, close later. That's just good sense.", next = "BACK", reply = "That's what I like tae hear, an' ye'll live longer for it, so take yer pick o' the barrels, for I've a wee blunderbuss that'd suit ye.", fx = { align = { honor = -1 } } },
+        { text = "Shoot first, close later. That's just good sense.", next = "BACK", reply = "Ha! Ye'll live longer for it, so take yer pick o' the barrels, for I've a wee blunderbuss that'd suit ye.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than ye'd think, for a pistol's a fine thing tae have when the dagger misses. I'll sell ye one, but if I hear it was used on an honest dwarf, I'll come lookin', an' I'm a very good shot." } },
+      lines = { { id = "xrogue_default", text = "Often enough, for a pistol's a fine thing tae have when the dagger misses. I'll sell ye one, but if I hear it was used on an honest dwarf, I'll come lookin', an' I'm a very good shot." } },
       choices = {
         { text = "I'd only ever aim it at an enemy, Hegnar.", next = "BACK", reply = "I'll take ye at yer word. I'll still be listenin', mind, because Dun Morogh's a small place for rumours.", fx = { align = { honor = 1 } } },
         { text = "Who I shoot is my business once I've paid.", next = "BACK", reply = "Is it now? Then ye can buy yer pistol somewhere else, an' I'll be keepin' my ears open in Kharanos for yer name.", fx = { align = { honor = -1 } } },
@@ -694,8 +694,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because most o' yer sort reckon a curse beats a bullet, an' I'd argue the bullet's quicker. If ye keep a gun as well as whatever else ye keep, at least the troggs will die clean." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because most o' yer lot reckon a curse beats a bullet, an' that creature o' yours is lookin' at my rifles like they're toys, which tells me what it thinks o' honest powder. If ye keep a gun as well as yer demons, at least the troggs will die clean." },
+        { id = "xlock_default", text = "A bullet's quicker than a curse, an' I'll argue it wi' any o' yer sort who reckons otherwise. If ye keep a gun as well as whatever else ye keep, at least the troggs will die clean." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Look at that creature o' yours, eyein' my rifles like they're toys. Yer lot reckon a curse beats a bullet, an' it's learned the same nonsense. If ye keep a gun as well as yer demons, at least the troggs will die clean." },
       },
       choices = {
         { text = "A clean shot is honest work. I'll keep one handy.", next = "BACK", reply = "That's sense, an' it's more than most o' yer sort will admit, so I'll find ye a wee barrel that sits nicely under a cloak.", fx = { align = { light = 1 } } },
@@ -724,7 +724,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because a gun never runs out o' mana, an' when yer spells are spent an' the wolves are still comin', ye'll wish ye'd listened tae me. Mages cannae fire one, more's the pity, but ye can stand next tae a dwarf who can." },
+        { id = "xmage_default", text = "Picture it: yer spells are spent an' the wolves are still comin'. That's when ye'll wish ye'd listened tae me, lad, for a gun never runs out o' mana. Mages cannae fire one, more's the pity, but ye can stand next tae a dwarf who can." },
       },
       choices = {
         { text = "Fair point. I'll keep a dwarf with a gun nearby.", next = "BACK", reply = "Good thinkin', an' I'll be glad tae stand behind ye wi' my rifle, for a mage an' a dwarf wi' a gun can handle most things.", fx = { align = { order = 1 } } },
@@ -737,7 +737,7 @@ P:NPC {
         { id = "dd_hr_vagash1", text = "They always are. I sold Rudra's lads two o' my best blunderbusses for that beast, an' they came back wi' empty barrels an' a story about a yeti that shrugged off shot. So tell me true, did ye use a gun, or did ye go at it wi' somethin' sharp?" },
       },
       choices = {
-        { text = "A gun, Hegnar. A good one never fails.", next = "BACK", reply = "That's what I like tae hear! I'll tell the next customer that, an' charge a wee bit more.", fx = { align = { order = 1 } } },
+        { text = "A gun, Hegnar. A good one never fails.", next = "BACK", reply = "Never, an' I'll tell the next customer ye said so, an' charge a wee bit more.", fx = { align = { order = 1 } } },
         { text = "Something sharp. Guns are for those who fear getting close.", next = "BACK", reply = "Fear, is it? It's called sense, an' I've kept all ten fingers wi' it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -762,7 +762,7 @@ P:NPC {
           text = "Rudra Amberstill says ye put down that great yeti, Vagash, that'd been eatin' her rams. I heard it roarin' from my camp at night, an' I'll admit I slept wi' a loaded gun." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a rifle to oil." },
+        { id = "h_again", text = "I've a rifle to oil, but ask." },
       },
       choices = {
         { text = "Vagash was bigger than I expected, Hegnar.", next = "dd_hr_vagash", when = { questDone = TODO_QUEST("Protecting the Herd") } },
@@ -783,7 +783,7 @@ P:NPC {
       },
     },
     camp = {
-      lines = { { id = "c_default", text = "Because the folk who need a gun are out here, no' in the city. Ironforge has its guards; a farmer on the road has only what he carries." } },
+      lines = { { id = "c_default", text = "Who guards a farmer on the road, eh? Nobody; he has only what he carries. Ironforge has its guards, so the folk who need a gun are out here, no' in the city." } },
       choices = {
         { text = "Every dwarf should be able to defend himself.", next = "BACK", reply = "That's why I'm out here. A dwarf who cannae defend himself is a dwarf waitin' tae be robbed.", fx = { align = { order = -1 } } },
         { text = "The guards should keep the roads safe instead.", next = "BACK", reply = "They should, an' I'd love tae see it, but the guards cannae be everywhere, an' the trolls know it better than anyone.", fx = { align = { order = 1 } } },

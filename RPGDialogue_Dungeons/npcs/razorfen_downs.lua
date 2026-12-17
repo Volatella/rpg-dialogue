@@ -86,7 +86,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", key = true, text = "My name is Belnistrasz. The Scourge have come here to the Downs and made a bargain with the quilboar, and they are using a great idol to spread their plague through the thorns." } },
-      again = { { id = "h_again", text = "Ask what you must, but quickly." }, { id = "h_again2", text = "Is there something more you need to know?" } },
+      again = { { id = "h_again", text = "Be quick with whatever you must know." }, { id = "h_again2", text = "Is there something more you need to know?" } },
       choices = {
         { text = "The Scourge, this far south?", next = "scourge" },
         { text = "What does the idol do?", next = "idol" },
@@ -217,7 +217,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", key = true, text = "Henry Stern, cook and collector of recipes, though right now I'm more of a collector of bruises. The quilboar caught me looking for goldthorn, and I've been here long enough to stop counting the days." } },
-      again = { { id = "h_again", text = "What else can I tell you, friend? Talking keeps my mind off the ropes, and off the dead pigs." } },
+      again = { { id = "h_again", text = "Talking keeps my mind off the ropes, friend, and off the dead pigs." } },
       choices = {
         { text = "What recipes do you know?", next = "recipes" },
         { text = "Why come into the Downs at all?", next = "why" },
@@ -253,7 +253,7 @@ P:NPC {
       },
     },
     promise = {
-      lines = { { id = "pr_default", text = "That's what my mother always said, and look where it got me, tied to a post among dead pigs. Still, if I get out, that sailor gets his tea, and he'll never know what it cost me." } },
+      lines = { { id = "pr_default", text = "My mother always said so, and look where it got me, tied to a post among dead pigs. Still, if I get out, that sailor gets his tea, and he'll never know what it cost me." } },
       choices = {
         { text = "That's stubbornness, and I admire it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },

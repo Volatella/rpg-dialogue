@@ -32,8 +32,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because it comes out of Felwood's satyrs and the Shadow Council's lot at Jaedenar, and nobody likes fetching it. Tailors want it, warlocks want it, and the fellows who bring it want danger money, so the bidding gets hot even when the weather doesn't." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because it comes out of Felwood and Jaedenar, and nobody likes fetching it, though I notice your {pet} is taking a keen interest in the lot number. Tailors want it, warlocks want it, and the bidding gets hot, so you might tell it to stop staring at the other bidders, because that's not how auctions work." },
+        { id = "xlock_default", text = "Felwood's satyrs and the Shadow Council's lot at Jaedenar, that's where it comes from, pal. Tailors want it, warlocks want it, and the fellows who fetch it want danger money, so the bidding gets hot even when the weather doesn't." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "It comes out of Felwood and Jaedenar, and nobody likes fetching it, though I notice your {pet} is taking a keen interest in the lot number. Tailors want it, warlocks want it, and the bidding gets hot, so you might tell it to stop staring at the other bidders. That's not how auctions work." },
       },
       choices = {
         { text = "I'll fetch my own felcloth before I pay those prices.", next = "BACK", reply = "Go right ahead, pal, and while you're in Jaedenar, bring me back a spare bolt or two on consignment. Half the felcloth in this house came from folks who said exactly that.", fx = { align = { order = 1 } } },
@@ -62,8 +62,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because the Wintersaber Trainers up the valley take it very personally, that's why, and night elves with long memories are bad for business. I sell what comes through the door, but I don't mention it when the Sentinels are in town." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because the Wintersaber Trainers up the valley take it very personally, and night elves with long memories are bad for business. And keep {pet} off the counter, please, because the last beast that sat there knocked over a stack of thorium." },
+        { id = "xhuntcl_default", text = "Ever had a night elf with a long memory glaring across your counter? The Wintersaber Trainers up the valley take it very personally. I sell what comes through the door, but I don't mention it when the Sentinels are in town." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The Wintersaber Trainers up the valley take it very personally, and night elves with long memories are bad for business. And keep {pet} off the counter, please. The last beast that sat there knocked over a stack of thorium." },
       },
       choices = {
         { text = "I don't hunt frostsabers. Some things shouldn't be for sale.", next = "BACK", reply = "Fine by me, friend, it saves me a talk with the Wintersaber Trainers. One less pelt is one less angry night elf at my counter.", fx = { align = { honor = 1 } } },
@@ -150,7 +150,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Do you know how many Winterspring frostsaber pelts go across this counter every week? You'd better not, because you'd want to lecture me about it." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, pal, because the brazier's going out and coal ain't free." },
+        { id = "h_again", text = "Make it quick, pal, because the brazier's going out and coal ain't free." },
         { id = "h_again2", text = "Still here? Then you might as well bid on somethin', friend, because loitering's the one thing in Everlook that doesn't turn a profit." },
       },
       choices = {
@@ -182,7 +182,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because everyone who comes through Winterspring comes through Everlook, pal, and everyone who comes through Everlook has something to sell. The cold keeps the fruit fresh and the bandits lazy, and both of those are lovely for the margins." } },
+      lines = { { id = "w_default", text = "Simple: the cold keeps the fruit fresh and the bandits lazy, and both of those are lovely for the margins. Everyone in Winterspring comes through Everlook sooner or later, pal, and every one of them has something to sell." } },
       choices = {
         { text = "A town that welcomes both sides is a good thing.", next = "BACK", reply = "It is, pal, a very good thing, for the town and for my commission. The Horde bids in the morning, the Alliance bids after lunch, and I win both times.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Goblins would sell to anyone, that's all.", next = "BACK", reply = "Anyone with coin, pal, and we're proud of it, so you'll get no argument here. You'd be surprised how much peace you can buy with fair trade.", fx = { affinity = -1, align = { order = -1 } } },
@@ -254,8 +254,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because demons are fickle, friend, and steel isn't. I sold a lovely dagger to a warlock last winter who swore he'd never need it, and he came back a month later, without his voidwalker, to thank me personally, and he bought a second one in case." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because demons are fickle, friend, and steel isn't, and I'm saying that with yours standing right there, which ought to tell you how sure I am. A warlock last winter swore he'd never need a dagger, then came back without his voidwalker and bought two, so think of this as insurance against the one at your heel." },
+        { id = "xlock_default", text = "Steel isn't fickle, friend, and demons are. I sold a lovely dagger to a warlock last winter who swore he'd never need it, and a month later he came back without his voidwalker to thank me personally, and bought a second one in case." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Demons are fickle, friend, and steel isn't, and I'm saying that with yours standing right there, which ought to tell you how sure I am. A warlock last winter swore he'd never need a dagger, then came back without his voidwalker and bought two, so think of this as insurance against the one at your heel." },
       },
       choices = {
         { text = "Sound advice. Demons turn, and steel doesn't care who holds it.", next = "BACK", reply = "There's a warlock who'll live to come back, friend, and I'll see you here when you do. Steel doesn't sulk, and it's never once demanded a soul shard.", fx = { align = { order = 1 } } },
@@ -280,7 +280,7 @@ P:NPC {
       },
       choices = {
         { text = "A hunter keeps the weapon in order. I'll learn the oil myself.", next = "BACK", reply = "Ha, a hunter with standards, and I respect that, pal, truly. But the recipe stays secret, so you'll just have to keep buying it from me.", fx = { align = { order = 1 } } },
-        { text = "I don't care what's in it, so long as the rifle fires.", next = "BACK", reply = "That's what I like to hear, pal, somebody who cares about results. It fires every time, cold or not, and that's the only promise that matters on a gun.", fx = { align = { order = -1 } } },
+        { text = "I don't care what's in it, so long as the rifle fires.", next = "BACK", reply = "Now that's what I like to hear, pal, somebody who cares about results. It fires every time, cold or not, and that's the only promise that matters on a gun.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -315,7 +315,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Anyone who pays and doesn't start trouble inside Everlook, and the Bruisers see to the second part. A blade's just steel, friend, and it's the hand holding it that does good or evil, which I'd think a paladin would agree with." } },
       choices = {
-        { text = "A merchant shares the guilt of every blade he sells.", next = "BACK", reply = "Then you'd better not buy a sword from anybody, pal, because we're all guilty together. I'll sleep fine tonight, and so will my ledger.", fx = { align = { light = 1 } } },
+        { text = "A merchant shares the guilt of every blade he sells.", next = "BACK", reply = "Better not buy a sword from anybody, pal, because we're all guilty together. I'll sleep fine tonight, and so will my ledger.", fx = { align = { light = 1 } } },
         { text = "Agreed. Steel is steel, and the wielder answers for it.", next = "BACK", reply = "Now that's sound thinking, friend, and good for business besides. I make it sharp, you make it righteous, and everybody goes home happy.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -363,8 +363,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! You've got claws, so you don't need a sword, but do your friends need a rifle? Because I've got rifles, and Winterspring's full of things that bite back." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you about, pal, before I go back to telling you what to buy?" },
-        { id = "h_again2", text = "Go on, friend, ask, and I'll keep polishing, because shiny sells." },
+        { id = "h_again", text = "Need to know more, pal, before I go back to telling you what to buy?" },
+        { id = "h_again2", text = "I'll keep polishing while you talk, friend, because shiny sells." },
       },
       choices = {
         { text = "Who in Winterspring arms against the Winterfall furbolgs?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -520,7 +520,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Every one that passes through, Horde or Alliance, since the cold eats a robe faster than any battle does. A troll priest bought rune thread from me last month and told me her loa liked a neat hem, and I've thought better of the loa ever since." } },
       choices = {
-        { text = "A neat robe shows a disciplined mind.", next = "BACK", reply = "That's what I tell every customer, pal, and none of them believe me. I've seen archmages with mud on their hems, and they still get the spells right.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "A neat robe shows a disciplined mind.", next = "BACK", reply = "I tell every customer so, pal, and none of them believe me. I've seen archmages with mud on their hems, and they still get the spells right.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My robes go ragged, and the loa don't mind.", next = "BACK", reply = "Ha! That's what the troll said too, and she bought more thread than anyone. The loa might not mind, but the wind up here goes straight through the holes.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -644,14 +644,14 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "He talked to his horse like it was a soldier and to me like I was a stable boy, and I'll tell you which one of us he paid more attention to. The horse was a fine beast, though, and if you treat yours like a friend rather than a servant, we'll get along well." } },
       choices = {
-        { text = "A charger is a companion. I treat mine as one.", next = "BACK", reply = "Then you're a better rider than most, pal, and I'll tell you a secret: the horse can tell. A charger knows when it's loved, and it carries you farther for it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A charger is a companion. I treat mine as one.", next = "BACK", reply = "A better rider than most, pal, and I'll tell you a secret: the horse can tell. A charger knows when it's loved, and it carries you farther for it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A warhorse is a tool of war. It doesn't need coddling.", next = "BACK", reply = "Sure, and that's how you end up with a horse that bites, pal. I've got three teeth marks on this arm from a warhorse nobody coddled.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because warriors shout, pal, it's in the training, and every time one of you bellows a war cry by the gate, my bears wake up and my cats go under the hay. A beast that's frightened in the stable is a beast that bites its own hunter later, and I don't refund for bites." } },
+      lines = { { id = "xwarcl_default", text = "Warriors shout, pal; it's in the training. Every time one of you bellows a war cry by the gate, my bears wake up and my cats go under the hay. A beast that's frightened in the stable is a beast that bites its own hunter later, and I don't refund for bites." } },
       choices = {
         { text = "I'll save my war cry for the furbolgs, then.", next = "BACK", reply = "I'd appreciate that, pal, more than you know. My bears would too, if they could talk, and some days I think they nearly can.", fx = { align = { order = 1 } } },
         { text = "A beast that can't stand a shout won't last in Winterspring.", next = "BACK", reply = "Maybe so, pal, but they don't have to last out there, they have to sleep in here. Shout outside the gate, and we'll all get along fine.", fx = { align = { order = -1 } } },
@@ -726,7 +726,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, pal? There's a bear back there that wants its dinner, and he don't take credit." },
-        { id = "h_again2", text = "Go on, I've time; the animals are all asleep." },
+        { id = "h_again2", text = "I've time; the animals are all asleep." },
       },
       choices = {
         { text = "Do the wild beasts of Winterspring fare well, Azzleby?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -822,8 +822,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the last time somebody knocked one over, the whole shop smelled of Felwood for a week, and my icecap went brown, and that was forty gold of icecap, love. I don't mind selling the stuff, because a sale's a sale, but I won't have it near the good herbs, so you'll have to ask for it nicely." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the last spill made my whole shop smell of Felwood, love, and now your demon's brought the same smell in on its own and is standing far too close to my icecap. A sale's a sale, and I'll fetch you what you want from the high shelf, but I'll do it a lot faster if it waits by the door." },
+        { id = "xlock_default", text = "Forty gold of icecap, love, gone brown, and the whole shop smelling of Felwood for a week, all from one knocked-over jar. A sale's a sale and I don't mind selling the stuff, but I won't have it near the good herbs, so you'll have to ask for it nicely." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The last spill made my whole shop smell of Felwood, love, and now your demon's brought the same smell in on its own and is standing far too close to my icecap. A sale's a sale, and I'll fetch you what you want from the high shelf, but I'll do it a lot faster if it waits by the door." },
       },
       choices = {
         { text = "Fel has no place near clean herbs. I'll mind the shelf.", next = "BACK", reply = "Oh, would you, love? Thank you, and I'll keep the good icecap on the top shelf, well away from your elbows. Forty gold is a lot to lose to a sneeze.", fx = { align = { light = 1 } } },
@@ -939,7 +939,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, love? I've a pot on the boil, and if I leave it too long it'll take the roof off again." },
-        { id = "h_again2", text = "Go on, ask me something, love, because I could talk alchemy all day and I very nearly do." },
+        { id = "h_again2", text = "I could talk alchemy all day, love, and I very nearly do." },
       },
       choices = {
         { text = "Do the hot springs here hold any power, Evie?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -959,7 +959,7 @@ P:NPC {
       },
     },
     straw = {
-      lines = { { id = "s_default", text = "Because cold glass cracks if you so much as breathe on it, love, and I lost a whole crate my first week, which was a whole month's profit gone in one crunch. Now I keep it all in straw by the stove, and I've only lost two vials since." } },
+      lines = { { id = "s_default", text = "Ever breathed on cold glass? It cracks, love. I lost a whole crate my first week, a whole month's profit gone in one crunch. Now I keep it all in straw by the stove, and I've only lost two vials since." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     herbs = {
@@ -973,7 +973,7 @@ P:NPC {
       lines = { { id = "hs_default", text = "The water won't hurt you, but the Winterfall furbolgs who roam that valley might. A clever herbalist picks fast and leaves before the furbolgs notice, and a brave one picks slowly and fights them." } },
       choices = {
         { text = "I'd pick slowly. Let them come.", next = "BACK", reply = "Brave, love, and I'll sell you a few healing potions for the trip. Let me know how the furbolgs feel about slow herbalists, if you come back.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Fast and quiet is smarter.", next = "BACK", reply = "That's what I always say, love, and I've still got all my fingers. Fast and quiet, and come straight back to me with the haul.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Fast and quiet is smarter.", next = "BACK", reply = "I always say so, love, and I've still got all my fingers. Fast and quiet, and come straight back to me with the haul.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

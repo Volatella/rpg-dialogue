@@ -49,9 +49,9 @@ P:NPC {
           text = "You wear the Argent Dawn's favour. Ysida joined them against my wishes, and now she's in the Baron's hands, so forgive me if I'm not glad to see their colours." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly; I can feel myself thinning." },
-        { id = "h_again2", text = "Ask. I'll answer if I can." },
-        { id = "h_again3", text = "Go on. The gate is at my back and I'd rather look at you than at it." },
+        { id = "h_again", text = "Quickly; I can feel myself thinning." },
+        { id = "h_again2", text = "I'll answer if I can." },
+        { id = "h_again3", text = "The gate is at my back and I'd rather look at you than at it." },
       },
       choices = {
         { text = "Tell me about your wife.", next = "ysida" },
@@ -150,7 +150,7 @@ P:NPC {
 
     rest = {
       lines = {
-        { id = "re_default", text = "Because I don't know if she's alive. I won't go on until I do, and I won't go anywhere the Baron can follow." },
+        { id = "re_default", text = "Would you go on, not knowing whether she lives? I won't, and I won't go anywhere the Baron can follow either." },
         { id = "re_done", when = { questDone = TODO_QUEST("Proof of Life") },
           text = "I can, now. She's safe, and that was all that held me. I'll stay only long enough to answer what you need." },
       },
@@ -205,7 +205,7 @@ P:NPC {
       },
     },
     walked = {
-      lines = { { id = "wk_default", text = "Then you know the ziggurats, and the things that guard them, and how the Baron keeps his hall. Did you hear a woman's voice anywhere past the slaughterhouse? No, don't answer unless you're certain. I've had enough of hoping on a maybe." } },
+      lines = { { id = "wk_default", text = "You know the ziggurats, then, and the things that guard them, and how the Baron keeps his hall. Did you hear a woman's voice anywhere past the slaughterhouse? No, don't answer unless you're certain. I've had enough of hoping on a maybe." } },
       choices = {
         { text = "I heard nothing I could swear to.", next = "BACK", reply = "Then say no more. Go in again with your ears open, and come back when you can swear.", fx = { trait = { honest = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -260,8 +260,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Fragments of the Past") }, text = "We must not forget the past, {class}. The elves, as a race, have been shattered like that crystal, and I do not know whether the pieces will ever be made one again. But my sorrow has been eased by helping you with this one small task." },
       },
       again = {
-        { id = "h_again", text = "Ask. I shall try to answer more gently than I began." },
-        { id = "h_again2", text = "Go on. The trees are past listening, so I may as well speak to you." },
+        { id = "h_again", text = "I shall try to answer more gently than I began." },
+        { id = "h_again2", text = "The trees are past listening, so I may as well speak to you." },
         { id = "h_again3", text = "Yes? I have the time. It is nearly all I have." },
       },
       choices = {
@@ -289,7 +289,7 @@ P:NPC {
     },
 
     w9_books2 = {
-      lines = { { id = "w9_books2_d", text = "Because the lodge has no use for scripture now, only arrows, and I would not see these pages used to start a fire on a cold night. Someone must remember what our ancestors wrote, {class}, even if no one asks to hear it." } },
+      lines = { { id = "w9_books2_d", text = "A cold night, a fire wanting kindling, and these pages within reach: I would not see it happen. The lodge has no use for scripture now, only arrows, but someone must remember what our ancestors wrote, {class}, even if no one asks to hear it." } },
       choices = {
         { text = "Then I'm glad you keep them.", next = "BACK", reply = "Thank you. It is a small thing, but it is mine to keep." },
         { text = "I had something else on my mind.", next = "BACK" },

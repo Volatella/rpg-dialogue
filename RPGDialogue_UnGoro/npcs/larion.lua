@@ -50,7 +50,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep yer voice down; he's listening, I know he is." },
-        { id = "h_again2", text = "Go on, then. I've got time, and a zapper." },
+        { id = "h_again2", text = "I've got time, and a zapper." },
       },
       choices = {
         { text = "How did you two get lost?", next = "lost" },

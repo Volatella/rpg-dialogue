@@ -62,7 +62,7 @@ P:NPC {
     },
     x8_me2 = {
       lines = {
-        { id = "x8_me2_1", text = "Because hate keeps a fighter on the beach after the pay runs out, and duty keeps him there after the hate burns down. I want to know which will keep you, because one day the tide will turn and I will need to know who stays." },
+        { id = "x8_me2_1", text = "Hate keeps a fighter on the beach after the pay runs out. Duty keeps him there after the hate burns down. One day the tide will turn, and I will need to know which of those holds you." },
       },
       choices = {
         { text = "I'll stay, Katar.", next = "BACK" },
@@ -101,8 +101,8 @@ P:NPC {
           text = "A tauren, from the dry plains. You've never had the sea try to swallow you, so you may not understand me, but you can still kill what comes out of it." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak low, the way an orc speaks on the hunt." },
-        { id = "h_again2", text = "Go on. I'm listening to you and the sea both." },
+        { id = "h_again", text = "Keep it low, the way an orc speaks on the hunt." },
+        { id = "h_again2", text = "I'm listening to you and the sea both." },
       },
       choices = {
         { text = "Why do you hate the sea so, Katar?", next = "sea" },

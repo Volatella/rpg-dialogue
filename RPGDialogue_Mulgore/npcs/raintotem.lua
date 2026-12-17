@@ -79,8 +79,8 @@ P:NPC {
         { id = "h_dd_rites", tags = { "news" }, when = { questDone = TODO_QUEST("Rites of the Earthmother") }, text = "Seer Graytongue tells me you have finished the Rites of the Earthmother, which few young ones carry so far. The dead here were the ones who walked those Rites before you, and they would have been glad of the company." },
       },
       again = {
-        { id = "h_again", text = "What else would you know of this place, and of the honored dead who rest here?" },
-        { id = "h_again2", text = "Ask, and I will answer, as the lorekeepers always have, since the tribes first wandered." },
+        { id = "h_again", text = "You would know more of this place, and of the honored dead who rest here?" },
+        { id = "h_again2", text = "I will answer as the lorekeepers always have, since the tribes first wandered." },
       },
       choices = {
         { text = "Who is buried at Red Rocks?", next = "buried" },

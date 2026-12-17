@@ -24,14 +24,55 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    sg_songs = {
+      lines = {
+        { id = "sg_songs_d", narr = "She hums a few low notes under her breath, keeping time with one hoof.", text = "They did, and they still do, for the few of us who run. A runner sang the message itself, set to the beat of her hooves, so that no word would be lost when she was too tired to think. My mother taught me the long songs before she taught me to read the stars." },
+      },
+      choices = {
+        { text = "Will you sing me a little of one?", next = "sg_sing" },
+        { text = "What happened if a runner forgot a line?", next = "sg_forget" },
+        { text = "A runner should carry every word, even ones she disagrees with.", next = "sg_true", fx = { align = { honor = 1 } } },
+        { text = "A wise runner shapes the message to help her people.", next = "sg_shape", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else, Saern.", next = "BACK" },
+      },
+    },
+    sg_sing = {
+      lines = { { id = "sg_sing_d", text = "Only a little, for the true songs belong to the messages they carried. 'Run, run, the grass is long; the Bloodhoof call, the centaur strong.' That one is very old, and it meant the centaur were massing and the Bloodhoof needed spears. Calves sing it now as a game, without knowing what it meant." } },
+      choices = {
+        { text = "It's good the calves still sing it.", next = "BACK", reply = "It is. A song that is still sung is never quite dead.", fx = { affinity = 1 } },
+        { text = "I'd like to ask something else.", next = "BACK" },
+      },
+    },
+    sg_forget = {
+      lines = { { id = "sg_forget_d", text = "Then she made the next line up, and prayed it was close, and the elders who heard it knew at once because the beat went wrong. A runner who forgot twice carried water for a season. I forgot once, as a calf, and I still remember the shame better than the message." } },
+      choices = {
+        { text = "And what was the message you forgot?", next = "BACK", reply = "Something about a lost kodo. The kodo was found, so no harm came of it." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    sg_true = {
+      lines = { { id = "sg_true_d", text = "So my mother taught me. The runner's legs belong to the tribe, but her tongue belongs to the one who sent her, and if she changes a word, no one can trust any runner again. I once carried a message I knew would start a quarrel, and I sang it word for word, and the quarrel came, and it was not mine." } },
+      choices = {
+        { text = "That takes a hard kind of honesty.", next = "BACK", reply = "It does. It is the only kind a runner is allowed.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    sg_shape = {
+      lines = { { id = "sg_shape_d", text = "Some runners did, in the hard years, and some of them did good by it. But once a runner softens a warning, the next chieftain wonders what else was softened, and then the songs mean nothing. I would sooner be cursed for an honest word than thanked for a clever one." } },
+      choices = {
+        { text = "Clever words have saved lives too.", next = "BACK", reply = "They have. I only say they are not a runner's to choose." },
+        { text = "I'd like to talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I am Saern Priderunner. My family carried word between the tribes on foot in the days before we had a city, and though the Bluff has made that work lighter, I have not forgotten how to run." } },
-      again = { { id = "h_again_x", text = "Ask, friend. I still have breath." },
-        { id = "h_again", text = "Ask, then. I have run farther for less." },
-        { id = "h_again2", text = "Speak, and I will hear you." },
+      again = { { id = "h_again_x", text = "I still have breath, friend, if you still have questions." },
+        { id = "h_again", text = "I have run farther for less than a question. Try me." },
+        { id = "h_again2", text = "There is more? Then I will hear it." },
       },
       choices = {
         { text = "Your people ran between the tribes?", next = "ran" },
+        { text = "Did the runners have songs to keep the pace?", next = "sg_songs" },
         { text = "What do you watch for from up here?", next = "watch" },
         { text = "Who should a young hunter seek on the Rise?", next = "seek" },
         { text = "What was the longest run you made?", next = "x_run" },
@@ -114,7 +155,7 @@ P:NPC {
     },
     x_dr = {
       lines = {
-        { id = "xd1", text = "Then you are faster than I ever was, and I envy you. But a cheetah cannot carry a message in its mouth, so perhaps the old ways had something after all." },
+        { id = "xd1", text = "You are faster than I ever was, and I envy you. But a cheetah cannot carry a message in its mouth, so perhaps the old ways had something after all." },
       },
       choices = {
         { text = "Perhaps they did. Something else.", next = "BACK" },

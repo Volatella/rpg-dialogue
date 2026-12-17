@@ -39,8 +39,8 @@ P:NPC {
         { id = "h_welcomed", when = { questDone = TODO_QUEST("Welcome!") }, text = "I am Vorn Skyseer, as you will recall, and I hope the gift I gave you travels well at your side. The sky has been clear over you since, as far as I can read it." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask of the sky, or of me?" },
-        { id = "h_again2", text = "Speak, friend, for the clouds will wait." },
+        { id = "h_again", text = "Is there more you would ask of the sky, or of me?" },
+        { id = "h_again2", text = "The clouds will wait, friend." },
       },
       choices = {
         { text = "What is this voucher I was given?", next = "voucher", when = { questActive = TODO_QUEST("Welcome!") } },
@@ -91,7 +91,7 @@ P:NPC {
       },
     },
     shaman_wind = {
-      lines = { { id = "shaman_wind_d", text = "Then you know that the sky and the wind are cousins, but not friends. The wind tells you what is coming, and the sky tells you what has been, and a skyseer must listen to both and believe neither too quickly." } },
+      lines = { { id = "shaman_wind_d", text = "You know that the sky and the wind are cousins, but not friends. The wind tells you what is coming, and the sky tells you what has been, and a skyseer must listen to both and believe neither too quickly." } },
       choices = {
         { text = "I'll listen to both, then.", next = "BACK", reply = "Good. The elements will be pleased to be heard by someone so willing." },
         { text = "I have another question for you.", next = "BACK" },

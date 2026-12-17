@@ -305,8 +305,8 @@ P:NPC {
           text = "Ye've killed that many Stonesplinters that the hills have gone quiet on my side o' the road. I'm no' sure I like the quiet, mind, for troggs are never quiet unless they're plannin'." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? The road's quiet, for now." },
-        { id = "h_again2", text = "Ask away. I've a post tae watch an' all day tae watch it." },
+        { id = "h_again", text = "The road's quiet for now, friend." },
+        { id = "h_again2", text = "I've a post tae watch an' all day tae watch it." },
       },
       choices = {
         { text = "Rugelfuss sent word about me?", next = "dd_kd_rug", when = { questDone = TODO_QUEST("The Trogg Threat") } },
@@ -550,7 +550,7 @@ P:NPC {
     },
     opn_dig_r_admire = {
       lines = {
-        { id = "opn_dig_r_admire", text = "That's what I tell myself at dawn, an' it's good tae hear it from someone else for a change. I'll keep diggin', then, an' keep a sword by the trowels." },
+        { id = "opn_dig_r_admire", text = "I tell myself the same at dawn, an' it's good tae hear it from someone else for a change. I'll keep diggin', then, an' keep a sword by the trowels." },
       },
       choices = {
         { text = "I'd like to talk about something else, Prospector.", next = "BACK" },
@@ -703,8 +703,8 @@ P:NPC {
           text = "Word came up the road that ye stopped the Dark Irons blowin' the dam. If that dam went, my dig would be the bottom o' a lake, so I owe ye more than a pint." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the ropes while ye ask." },
-        { id = "h_again2", text = "Ask away; diggin's slow, an' the lads are all nursin' blisters, so talkin's the only quick thing round here." },
+        { id = "h_again", text = "Mind the ropes while ye ask." },
+        { id = "h_again2", text = "Diggin's slow, an' the lads are all nursin' blisters, so talkin's the only quick thing round here." },
       },
       choices = {
         { text = "You've had trouble with my people, Prospector?", next = "prej", when = { prejudiced = true } },
@@ -1010,7 +1010,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another? Sit, sit, there's room." },
-        { id = "h_again2", text = "What else? Tell me a tale an' I'll pour." },
+        { id = "h_again2", text = "Tell me a tale an' I'll pour." },
       },
       choices = {
         { text = "Hinderweir really bought a round?", next = "dd_hs_dam", when = { questDone = TODO_QUEST("A Dark Threat Looms") } },
@@ -1261,7 +1261,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What is it now? I have a pot on the fire, so be quick." },
-        { id = "h_again2", text = "Ask quick, for sausages burn." },
+        { id = "h_again2", text = "Quick, for sausages burn." },
       },
       choices = {
         { text = "Those sausages smell like nothing I've eaten before.", next = "what" },
@@ -1456,7 +1456,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "With a shield wall at the cave mouths and Bronzebeard stubbornness, for the troggs have no discipline but there's no end to them. Hold a line for me and you'll learn more about war here than in any yard in Ironforge." } },
       choices = {
-        { text = "I'll take my place in the shield wall.", next = "BACK", reply = "Then you'll fit in here, and the lads will be glad to have another shoulder beside them. Hold firm, and we'll hold the valley.", fx = { align = { order = 1 } } },
+        { text = "I'll take my place in the shield wall.", next = "BACK", reply = "You'll fit in here, and the lads will be glad to have another shoulder beside them. Hold firm, and we'll hold the valley.", fx = { align = { order = 1 } } },
         { text = "I'll go into the caves and end them at the source.", next = "BACK", reply = "Into the caves? That's where good soldiers go to die, and I've lost enough of them. Go if you must, but go knowing it.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1558,7 +1558,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything further? Speak it, an' I'll hear it." },
-        { id = "h_again2", text = "Speak plainly, if ye would; I prefer it, as any dwarf o' the regiment does." },
+        { id = "h_again2", text = "Plainly, if ye would; I prefer it, as any dwarf o' the regiment does." },
       },
       choices = {
         { text = "I've died more times than I'd like, Captain.", next = "dd_rg_deaths", when = { deaths = { min = 10 } } },
@@ -1677,7 +1677,7 @@ P:NPC {
           text = "Ward-trained! Then ye'll know a proper line from a mob, an' ye'll forgive me for havin' only a mob. Stand by the statues an' let them see what a soldier looks like." },
       },
       choices = {
-        { text = "I'll hold where you put me, Captain.", next = "BACK", reply = "That's what I need, and I'll put you where it counts. Hold there, and the line holds with you.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "I'll hold where you put me, Captain.", next = "BACK", reply = "Good, I need exactly that, and I'll put you where it counts. Hold there, and the line holds with you.", fx = { align = { order = 1 }, affinity = 2 } },
         { text = "I'll go where the troggs are thickest.", next = "BACK", reply = "Thickest, eh? Then you'll be in the thick of it soon enough. Just don't break my line on your way there.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Who leads them?", next = "leader" },
       },
@@ -1875,7 +1875,7 @@ P:NPC {
     },
     dd_hw_di = {
       lines = {
-        { id = "dd_hw_di1", text = "More than I'd like an' fewer than they'd like, thanks tae you. They come up out o' the Searing Gorge an' the Badlands, Thaurissan's rotten get, an' they hate this dam because it's Bronzebeard work that'll outlast anything they build." },
+        { id = "dd_hw_di1", text = "Too many for my likin' an' too few for theirs, thanks tae you. They come up out o' the Searing Gorge an' the Badlands, Thaurissan's rotten get, an' they hate this dam because it's Bronzebeard work that'll outlast anything they build." },
       },
       choices = {
         { text = "Ironforge should march on Blackrock and end it.", next = "BACK", reply = "Aye, an' many a dwarf has said so over a pint. The King says the mountain's too strong yet, an' I'll no' argue wi' Magni.", fx = { align = { honor = 1 } } },
@@ -1912,7 +1912,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Quickly, please, for I've readings due an' the stone won't wait." },
-        { id = "h_again2", text = "Go on, and hold the rail while you do." },
+        { id = "h_again2", text = "Hold the rail while you talk, would you?" },
       },
       choices = {
         { text = "How many Dark Irons are still out there?", next = "dd_hw_di", when = { killed = { name = "Dark Iron", min = 25 } } },

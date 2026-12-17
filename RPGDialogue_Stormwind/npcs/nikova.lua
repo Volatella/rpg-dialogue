@@ -93,8 +93,8 @@ P:NPC {
           text = "You're one of the tall folk from over the sea. Mac would've stared at you something rude, and I'd have clipped his ear for it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time; it's all I have now." },
-        { id = "h_again2", text = "Go on, ask. Nobody else does any more." },
+        { id = "h_again", text = "There's always more tea in the pot. I've time; it's all I have now." },
+        { id = "h_again2", text = "You've more to ask? Good. Nobody else does any more." },
         { id = "h_again3", text = "Well? I'm listening, though my ears aren't what they were." },
       },
       choices = {
@@ -125,7 +125,7 @@ P:NPC {
     },
     mac_guard = {
       lines = {
-        { id = "mg_default", text = "Because there weren't men enough. The good ones went off to Westfall and Redridge and Lakeshire, and the Watch took whoever could hold a spear upright, and Mac could, just about." },
+        { id = "mg_default", text = "There weren't men enough. The good ones went off to Westfall and Redridge and Lakeshire, and the Watch took whoever could hold a spear upright, and Mac could, just about." },
       },
       choices = {
         { text = "The city had no right to send a child down there.", next = "mac_blame", fx = { affinity = 1, align = { order = -1 } } },
@@ -214,7 +214,7 @@ P:NPC {
 
     bandanas = {
       lines = {
-        { id = "b_default", text = "Because they wear them to say they're Defias, and they wore them the night he died. I can't touch the men, but I can take their colours off them, and I'll burn every one I get." },
+        { id = "b_default", text = "Red cloth, that's all a bandana is, and they wore them the night he died to say they were Defias. I can't touch the men, but I can take their colours off them, and I'll burn every one I get." },
         { id = "b_done", when = { questDone = Q }, text = "You brought me ten, and I burned all ten, and I've not regretted a thread. If you see another on a prisoner's neck, you know where my grate is." },
       },
       choices = {

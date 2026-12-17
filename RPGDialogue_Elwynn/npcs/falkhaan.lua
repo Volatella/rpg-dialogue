@@ -52,7 +52,7 @@ P:NPC {
       },
     },
     op_refugees_1 = {
-      lines = { { id = "op_refugees_r1", text = "That's what Farley says, and he's got the empty pantry to prove it. I'll keep pointing them his way, then, and tell them a stranger spoke up for them." } },
+      lines = { { id = "op_refugees_r1", text = "Farley says the same, and he's got the empty pantry to prove it. I'll keep pointing them his way, then, and tell them a stranger spoke up for them." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     op_refugees_2 = {
@@ -69,7 +69,7 @@ P:NPC {
     },
     xpt_falkhaan = {
       big = true,
-      lines = { { id = "xpt_falkhaan_default", text = "More than anyone gives you credit for, because every gnoll you put down on your way to Goldshire is one that won't trouble a farmer's cart next week. But a company that rides through too fast doesn't see the trouble at all, so slow down now and then." } },
+      lines = { { id = "xpt_falkhaan_default", text = "Some good, more than anyone gives you credit for, because every gnoll you put down on your way to Goldshire is one that won't trouble a farmer's cart next week. But a company that rides through too fast doesn't see the trouble at all, so slow down now and then." } },
       choices = {
         { text = "We'll take the time to deal with what we find.", next = "BACK", reply = "That's the spirit, and Goldshire will be the safer for it. The Lion's Pride will have a hot meal waiting.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We've places to be. The guards can clear the roads.", next = "BACK", reply = "They can, if they had enough of them. Ride on, then, and mind the gnolls.", fx = { align = { honor = -1 } } },
@@ -108,10 +108,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because they fight everything between Northshire and Goldshire, the wolves, the kobolds and each other, and nobody told them a wolf can be walked around. Rest well, and pick your fights tomorrow." } },
+      lines = { { id = "xwarcl_default", text = "Nobody's told them a wolf can be walked around, that's why. They fight everything between Northshire and Goldshire, the wolves, the kobolds and each other. Rest well, and pick your fights tomorrow." } },
       choices = {
         { text = "I'll rest tonight and choose my fights more carefully.", next = "BACK", reply = "That's the wisest thing a warrior's said to me this week. Farley will have a bed ready.", fx = { align = { order = 1 } } },
-        { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "Then you'll be fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
+        { text = "If it's in my way, I'll fight it.", next = "BACK", reply = "You'll be fighting all the way to Goldshire and sleeping in a ditch. Suit yourself.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -123,13 +123,13 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave the road wolves be unless they come near.", next = "BACK", reply = "Good, and most of them will learn to leave you be. Mind the ones that don't.", fx = { align = { honor = 1 } } },
-        { text = "I'll take every wolf in those trees, near or not.", next = "BACK", reply = "Then you'll be back on this road tired and bitten, I expect. Mind yourself.", fx = { align = { honor = -1 } } },
+        { text = "I'll take every wolf in those trees, near or not.", next = "BACK", reply = "Back on this road tired and bitten, I expect. Mind yourself.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a body that sleeps in hedges wakes up stiff and slow, and slow is the last thing your trade can afford. Rest properly at the Lion's Pride and you'll be sharper for it, and Farley won't ask what you do for a living." } },
+      lines = { { id = "xrogue_default", text = "Slow is the last thing your trade can afford, and a body that sleeps in hedges wakes up stiff and slow. Rest properly at the Lion's Pride and you'll be sharper for it, and Farley won't ask what you do for a living." } },
       choices = {
         { text = "Then I'll rest at the inn like an honest traveller.", next = "BACK", reply = "Good, and Farley will be glad of you. He keeps a quiet room for folk like you.", fx = { align = { order = 1 } } },
         { text = "A hedge costs nothing and keeps no ledger. I'll keep my hedge.", next = "BACK", reply = "Suit yourself, but don't come complaining to me about your back. Farley's beds are better.", fx = { align = { order = -1 } } },
@@ -185,8 +185,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and tired, I'd say! Rest at the Lion's Pride, friend. Farley never waters his drinks, and the beds are clean." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? The road's quiet just now, and I've time." },
-        { id = "h_again2", text = "Go on. Nobody's coming down from the Abbey for a while yet." },
+        { id = "h_again", text = "The road's quiet just now, and I've time for more." },
+        { id = "h_again2", text = "Nobody's coming down from the Abbey for a while yet." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask, then, but the inn's warmer than this road at night." },
       },
       choices = {
@@ -331,7 +331,7 @@ P:NPC {
     },
     novice = {
       lines = {
-        { id = "nv_default", text = "Then you know the walk. The first night out of the Abbey is the loneliest. The second's at the Lion's Pride, and it's much better." },
+        { id = "nv_default", text = "You know the walk, then. The first night out of the Abbey is the loneliest. The second's at the Lion's Pride, and it's much better." },
       },
       choices = {
         { text = "I must have passed you then.", next = "novice_pass" },

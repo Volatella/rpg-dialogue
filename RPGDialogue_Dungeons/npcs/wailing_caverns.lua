@@ -41,7 +41,7 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" }, text = "You walk the same path I did, so let my mistake be a lesson. I reached too deep and too fast, and the Dream reached back." },
       },
       again = {
-        { id = "h_again", text = "Ask me what you will. Speaking helps me remember which world is which." },
+        { id = "h_again", text = "Talking helps me remember which world is which." },
       },
       choices = {
         { text = "Why did you go into the caverns at all?", next = "nx_why" },
@@ -58,7 +58,7 @@ P:NPC {
     },
     nx_why = {
       lines = {
-        { id = "nxw_default", narr = "He shifts on the stone, and for a moment he looks less like a dreamer and more like a tired young druid.", text = "Because the Barrens were dying, and the springs beneath them were the last green in the land. I thought that if I dreamed deep enough beside those waters, I could dream the whole plain back to life." },
+        { id = "nxw_default", narr = "He shifts on the stone, and for a moment he looks less like a dreamer and more like a tired young druid.", text = "Those springs were the last green in the land. The Barrens were dying, and I thought that if I dreamed deep enough beside those waters, I could dream the whole plain back to life." },
       },
       choices = {
         { text = "Did anyone try to stop you?", next = "nx_why_stop" },
@@ -144,7 +144,7 @@ P:NPC {
     heal_together = {
       lines = { { id = "ht_default", text = "Why not? The tauren have walked with Cenarius' teachings longer than many of my own people would admit, and the land doesn't care whose banner the planter carries. It's only our wars that care." } },
       choices = {
-        { text = "The land should come before any war.", next = "BACK", reply = "Then you'd make a better druid than I did, friend. Hold to that when someone hands you a reason to forget it.", fx = { align = { order = -1 } } },
+        { text = "The land should come before any war.", next = "BACK", reply = "A better druid than I was, friend. Hold to that when someone hands you a reason to forget it.", fx = { align = { order = -1 } } },
         { text = "The Alliance and Horde have their reasons for war.", next = "BACK", reply = "They do, and I won't pretend those reasons are empty. I only wish the springs didn't have to pay for them.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

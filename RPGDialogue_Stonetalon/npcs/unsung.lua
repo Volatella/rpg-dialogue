@@ -78,7 +78,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Only the harpies, and only because they come in numbers, which no hippogryph will face alone. Your {pet} is watching my birds, {class}, and they're watching it right back. I think they'll get along, if neither of them blinks." },
       },
       choices = {
-        { text = "I'll keep the cliffs clear while your birds rest.", next = "BACK", reply = "Then you have my thanks, and so will the birds. Two of them came back last week with talon marks along their flanks.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the cliffs clear while your birds rest.", next = "BACK", reply = "You have my thanks, and so will the birds. Two of them came back last week with talon marks along their flanks.", fx = { align = { honor = 1 } } },
         { text = "Harpies are a soldier's problem. I'll hunt elsewhere.", next = "BACK", reply = "As you like, though the harpies make no such distinction. I'll keep my birds close to the roost until someone else comes.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Teloren.", next = "BACK" },
       },
@@ -148,8 +148,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who speaks to the winds. My hippogryphs fly through the smoke from the vale every day and tell me nothing, so perhaps the wind will tell you." },
       },
       again = {
-        { id = "h_again", text = "What else? The wind's steady, so there's no hurry; my people learned long ago that haste is a young race's habit." },
-        { id = "h_again2", text = "Ask whatever you like while the hippogryphs settle their feathers." },
+        { id = "h_again", text = "The wind's steady, so there's no hurry; my people learned long ago that haste is a young race's habit." },
+        { id = "h_again2", text = "The hippogryphs are settling their feathers, so take your time." },
       },
       choices = {
         { text = "You look at my hands like they're holding a wrench, Teloren.", next = "prej_teloren", when = { prejudiced = true } },
@@ -200,7 +200,7 @@ P:NPC {
     },
     post = {
       lines = {
-        { id = "po_default", text = "Because the Keeper is here, and the druids who serve him, and they need a way to reach the rest of our people quickly. Besides, nothing on foot can surprise us up here, and that matters in these mountains." },
+        { id = "po_default", text = "Up here, nothing on foot can surprise us, and that matters in these mountains. The Keeper is here too, and the druids who serve him, and they need a way to reach the rest of our people quickly." },
       },
       choices = {
         { text = "Has anyone ever tried to surprise you?", next = "post2" },
@@ -241,7 +241,7 @@ P:NPC {
     darkshore2 = {
       big = true,
       lines = {
-        { id = "dk2_default", text = "Because the gentle places can look after themselves, and Stonetalon can't. The Keeper is old and his druids are few, and someone has to carry word from here to Darnassus before the goblins have cut the whole mountain bare." },
+        { id = "dk2_default", text = "Stonetalon needs us, and the gentle places do not. The Keeper is old and his druids are few, and someone has to carry word from here to Darnassus before the goblins have cut the whole mountain bare." },
       },
       choices = {
         { text = "Duty belongs where it's needed most, not where it's easy.", next = "BACK", reply = "Spoken like a Sentinel, and Darnassus could use more like you. The Keeper will be glad of you, even if he only shows it by talking longer.", fx = { align = { order = 1 } } },

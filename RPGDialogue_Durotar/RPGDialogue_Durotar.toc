@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Durotar |cff8a8a8a1.43.0|r
+## Title: RPG Dialogue: Durotar |cff8a8a8a1.44.0|r
 ## Notes: The Valley of Trials, Razor Hill and Sen'jin Village: recruits and lazy peons, a commander on the crossroads, a lawman hunting cultists, and the old witch doctor who taught Vol'jin.
 ## Author: RPG Dialogue
-## Version: 1.43.0
+## Version: 1.44.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.durotar

@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Darkshore |cff8a8a8a1.41.0|r
+## Title: RPG Dialogue: Darkshore |cff8a8a8a1.42.0|r
 ## Notes: Auberdine: an elder who trusts paladins, a druid chasing a creeping moss, beached sea creatures, and a man still in love after ten thousand years.
 ## Author: RPG Dialogue
-## Version: 1.41.0
+## Version: 1.42.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.darkshore

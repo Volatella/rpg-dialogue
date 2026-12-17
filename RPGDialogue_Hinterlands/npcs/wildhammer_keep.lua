@@ -149,7 +149,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Another? Or another question, which is cheaper, though no' by as much as ye'd think." },
         { id = "h_again2", text = "Aye? The barrel's no' goin' anywhere, an' neither am I." },
-        { id = "h_again3", text = "Ask away, an' lean on the bar while ye do, it likes the company." },
+        { id = "h_again3", text = "Lean on the bar while ye talk; it likes the company." },
       },
       choices = {
         { text = "What's the worst brawl this bar has ever seen?", next = "tb_brawl" },
@@ -293,7 +293,7 @@ P:NPC {
     },
     harness = {
       lines = {
-        { id = "hn_default", text = "More than ye'd believe. A gryphon in a dive pulls on every buckle at once, an' troll spears dinnae help. Guthrum brings me a heap o' broken tack every week, an' I mend it between the work I'd rather be doin'." },
+        { id = "hn_default", text = "Och, constantly. A gryphon in a dive pulls on every buckle at once, an' troll spears dinnae help. Guthrum brings me a heap o' broken tack every week, an' I mend it between the work I'd rather be doin'." },
       },
       choices = {
         { text = "Mending keeps riders alive. That's no small work.", next = "BACK", fx = { affinity = 1 } },
@@ -355,9 +355,9 @@ P:NPC {
           text = "Drakk Stonehand, master o' leather for Aerie Peak. Give me a good hide from these hills an' I'll make ye a jerkin the riders will fight over, if folk would only bring the hides tae me instead o' sellin' them in Ironforge." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I stitch, an' dinnae ask about my hair." },
+        { id = "h_again", text = "Talk while I stitch, an' dinnae ask about my hair." },
         { id = "h_again2", text = "Aye? Ask, an' mind the needle, it's sharper than it looks." },
-        { id = "h_again3", text = "Go on. I've a seam tae finish, but my ears are free." },
+        { id = "h_again3", text = "I've a seam tae finish, but my ears are free." },
       },
       choices = {
         { text = "Do the trolls in these hills work leather too?", next = "dw_troll" },
@@ -393,7 +393,7 @@ P:NPC {
 
     tales = {
       big = true,
-      lines = { { id = "ta_default", text = "Because a hide's only leather until ye know the story behind it, an' then it's a trophy. Folk pay twice as much for a jerkin from a beast that nearly ate somebody." } },
+      lines = { { id = "ta_default", text = "Folk pay twice as much for a jerkin from a beast that nearly ate somebody! A hide's only leather until ye know the story behind it, an' then it's a trophy." } },
       choices = {
         { text = "Then I'll tell the truth, small beast and all.", next = "BACK", reply = "Then ye'll get half the price an' all my respect. The truth's a rare hide in this trade.", fx = { align = { honor = 1 } } },
         { text = "Then I'll make every beast twice its size.", next = "BACK", reply = "Ha! Now ye're talkin' like a leatherworker. Twice its size an' twice the coin, an' nobody complains.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -464,7 +464,7 @@ P:NPC {
     },
     w2_honest2 = {
       lines = {
-        { id = "w2_honest2_l", text = "Because he'd be insufferable for a month, an' I've tae sell him salt every day o' that month. Better he thinks I'm hard tae please. It keeps his stitches tight an' my temper steady." },
+        { id = "w2_honest2_l", text = "A whole month o' him insufferable, an' me sellin' him salt every day of it? Better he thinks I'm hard tae please. It keeps his stitches tight an' my temper steady." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -502,7 +502,7 @@ P:NPC {
     },
     flying_road = {
       lines = {
-        { id = "fr_default", text = "Because the western road comes up out o' the Plaguelands, an' I'll no' sell thread that's sat a night in that air. The gryphons come in clean from the south, an' clean is worth the coin." },
+        { id = "fr_default", text = "Clean is worth the coin, an' the gryphons come in clean from the south. The western road comes up out o' the Plaguelands, an' I'll no' sell thread that's sat a night in that air." },
       },
       choices = {
         { text = "Fair. I'd pay for clean, too.", next = "BUSINESS" },
@@ -566,7 +566,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anythin' else? Mind yer elbows, I've stock tae sort an' none o' it's labelled." },
         { id = "h_again2", text = "Aye? Ask while I count, I can do both." },
-        { id = "h_again3", text = "Go on, then, but dinnae lean on the salt barrels." },
+        { id = "h_again3", text = "Dinnae lean on the salt barrels while ye think." },
       },
       choices = {
         { text = "Do you ever sell on credit to the riders?", next = "nd_credit" },
@@ -773,7 +773,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anythin' else? Be quick, the beasts are gettin' hungry, an' a hungry cat'll start on my boots." },
         { id = "h_again2", text = "Aye? Ask, but keep yer voice down, there's a cat asleep." },
-        { id = "h_again3", text = "Go on. The feed can wait a moment, if no' two." },
+        { id = "h_again3", text = "The feed can wait a moment, if no' two." },
       },
       choices = {
         { text = "What happens to beasts whose owners never come back?", next = "kl_left" },
@@ -825,7 +825,7 @@ P:NPC {
       big = true,
       lines = { { id = "rs_default", text = "No, an' at the Peak that makes ye a bit odd. Some o' the riders think every Wildhammer should fly, an' some think the keep needs folk wi' their feet on the ground." } },
       choices = {
-        { text = "Every Wildhammer should fly. It's who you are.", next = "BACK", reply = "That's what they all say, an' I'm the odd one out. I'll stay on the ground, thank ye.", fx = { align = { order = 1 } } },
+        { text = "Every Wildhammer should fly. It's who you are.", next = "BACK", reply = "They all say so, an' I'm the odd one out. I'll stay on the ground, thank ye.", fx = { align = { order = 1 } } },
         { text = "Folk should find their own way. Yours is the stables.", next = "BACK", reply = "Aye, it is, an' I'm happy here. The beasts dinnae care whether I fly.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

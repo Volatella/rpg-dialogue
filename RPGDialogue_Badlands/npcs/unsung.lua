@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Out of the hills to the west, friend, where the Dark Irons left half their old workings behind without so much as a claim notice. I'm just finishing what they started, and if you ask me, the hills are glad of the company after all those dwarves." } },
       choices = {
         { text = "Dig what's already dug. Leave the rest alone.", next = "BACK", reply = "Leave it alone? Pal, the Dark Irons left it lyin' around for anybody. That's practically an invitation.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Dig wherever the coal is. The Badlands won't notice.", next = "BACK", reply = "That's what I keep sayin', friend! The Badlands are mostly rock anyway, and rock don't complain.", fx = { align = { order = -1 } } },
+        { text = "Dig wherever the coal is. The Badlands won't notice.", next = "BACK", reply = "I keep sayin' so, friend! The Badlands are mostly rock anyway, and rock don't complain.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -136,7 +136,7 @@ P:NPC {
           text = "Hey, the grunts say you've been droppin' Dark Irons like bad stock, pal! Their armour's the best scrap iron in the Badlands, so if you ever haul any back, I'm buyin' and I'm not askin' where the owner went." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Talk fast, because I'm paid by the sale, not by the chat." },
+        { id = "h_again", text = "Talk fast, friend, because I'm paid by the sale, not by the chat." },
         { id = "h_again2", text = "Anything else? Ask away, buddy, and keep one eye on the door for me, would you?" },
         { id = "h_again3", text = "Sparks and sprockets, you're still here? Good, good, a customer who lingers is a customer who buys." },
       },
@@ -160,7 +160,7 @@ P:NPC {
     },
     price = {
       lines = {
-        { id = "p_default", text = "Because everything comes in from Orgrimmar by zeppelin and wind rider, friend, and then on the backs of tired kodos through ogre country. I add a bit for the danger, a bit for the trouble and a bit for me, and the bit for me is the smallest, mostly." },
+        { id = "p_default", text = "Everything comes from Orgrimmar by zeppelin and wind rider, friend, then on the backs of tired kodos through ogre country. I add a bit for the danger, a bit for the trouble and a bit for me. The bit for me's the smallest, mostly. Honest." },
       },
       choices = {
         { text = "That's a lot of bits.", next = "price_bits" },

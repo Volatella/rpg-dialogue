@@ -39,7 +39,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Anyone can, if they get back up. Your spirits might lift you, but your legs still have to stand." } },
       choices = {
         { text = "I'll get back up every time, Llane. That's a promise.", next = "BACK", reply = "Good, and I'll test that promise in the yard tomorrow. Bring your shield.", fx = { align = { honor = 1 } } },
-        { text = "My spirits will carry me. I'll skip the knocks.", next = "BACK", reply = "Then your spirits had better be quick, because the kobolds won't wait for them. Come back when your legs are ready.", fx = { align = { honor = -1 } } },
+        { text = "My spirits will carry me. I'll skip the knocks.", next = "BACK", reply = "Your spirits had better be quick, because the kobolds won't wait for them. Come back when your legs are ready.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -48,7 +48,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "He could learn everything, if he's paying attention, because a bear never fights with half its weight and never stops until the fight's done. I tell the recruits to fight like that, and then they go out and fight like scarecrows." } },
       choices = {
         { text = "A bear lets a beaten foe go, too. Teach them that.", next = "BACK", reply = "That's fair, and I'll add it to the lesson, though the recruits won't believe a druid said it. I'll tell them it was my idea.", fx = { align = { honor = 1 } } },
-        { text = "A bear finishes what it starts. Teach them that instead.", next = "BACK", reply = "That's what I've been telling them, and they still fight like scarecrows. Maybe they'll listen to you.", fx = { align = { honor = -1 } } },
+        { text = "A bear finishes what it starts. Teach them that instead.", next = "BACK", reply = "I've been telling them so, and they still fight like scarecrows. Maybe they'll listen to you.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -136,7 +136,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, recruit? Ask while you stretch; you'll want the breath later." },
-        { id = "h_again2", text = "Go on, and quickly; the yard doesn't run itself." },
+        { id = "h_again2", text = "Quickly, now; the yard doesn't run itself." },
         { id = "h_again3", when = { class = "WARRIOR" }, text = "What else? Ask it from a proper stance, and I'll answer it properly." },
       },
       choices = {
@@ -164,7 +164,7 @@ P:NPC {
     },
     charge = {
       lines = {
-        { id = "ch_default", text = "Because walking up careful gives the kobold time to think, and the one thing a kobold does well is think about running. Charge closes the distance before it's decided, and it fills you with the first bit of rage you'll need to do anything else." },
+        { id = "ch_default", text = "Give a kobold time to think, and it'll think about running; that's the one thing it does well. Charge closes the distance before it's decided, and it fills you with the first bit of rage you'll need to do anything else." },
       },
       choices = {
         { text = "Then I'll charge every time and never wait.", next = "BACK", reply = "Bold, and the kobolds will learn to fear you, or you'll learn to count them first.", fx = { align = { order = -1 } } },
@@ -174,7 +174,7 @@ P:NPC {
       },
     },
     charge_wait = {
-      lines = { { id = "cw_default", text = "Then you mind you never charge into three when you meant to charge into one, because the Hall of Arms has buried recruits who learned that the hard way at Echo Ridge." } },
+      lines = { { id = "cw_default", text = "Good, but mind you never charge into three when you meant to charge into one, because the Hall of Arms has buried recruits who learned that the hard way at Echo Ridge." } },
       choices = { { text = "One at a time. Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     charge_rage = {
@@ -208,7 +208,7 @@ P:NPC {
       choices = { { text = "Sober it is. Something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     father = {
-      lines = { { id = "fa_default", text = "Then you'll have heard what I heard, about orcs that hit like falling trees and a mountain that burned for days. Mine came home from Blackrock Spire and never talked about it but once, and that once is why I teach shields." } },
+      lines = { { id = "fa_default", text = "You'll have heard what I heard, about orcs that hit like falling trees and a mountain that burned for days. Mine came home from Blackrock Spire and never talked about it but once, and that once is why I teach shields." } },
       choices = {
         { text = "Mine never came home.", next = "father_lost" },
         { text = "Mine talks about nothing else.", next = "BACK", reply = "Then listen anyway, even the tenth time, because one day you'll want to and he'll be gone.", fx = { trait = { kind = 1 } } },
@@ -236,7 +236,7 @@ P:NPC {
     },
     advice_more = {
       lines = {
-        { id = "am_default", text = "Then you were fighting the wrong thing, or fighting it wrong. Walk away, find out which, and come back, because pride makes a poor shield." },
+        { id = "am_default", text = "Wrong thing, or fought wrong, one of the two. Walk away, find out which, and come back, because pride makes a poor shield." },
       },
       choices = { { text = "Walk away and come back smarter. I'll remember that.", next = "BACK", fx = { trait = { cautious = 1 }, affinity = 1 } } },
     },
@@ -289,7 +289,7 @@ P:NPC {
       },
     },
     priest_fight = {
-      lines = { { id = "pf_default", text = "Then you'll fight and heal yourself, and nobody will heal me, which is a poor bargain for both of us. Pick a job and do it well." } },
+      lines = { { id = "pf_default", text = "Fight and heal yourself both, and nobody heals me? That's a poor bargain for both of us. Pick a job and do it well." } },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { stern = 1 } } } },
     },
     dwarf = {

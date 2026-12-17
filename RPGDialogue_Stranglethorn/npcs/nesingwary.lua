@@ -87,7 +87,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I think about them every time I write a trophy into the book. A hunter honors his quarry by taking it clean, and if the spirits mind, they've never said so to me." } },
       choices = {
-        { text = "A hunt with rules honors the beast. I'll hunt as you do.", next = "BACK", reply = "Then you're welcome at my fire, shaman, and I'll show you how to read the trails. Clean and fair, and the spirits can come and check my work.", fx = { align = { order = 1 } } },
+        { text = "A hunt with rules honors the beast. I'll hunt as you do.", next = "BACK", reply = "Welcome at my fire, shaman, and I'll show you how to read the trails. Clean and fair, and the spirits can come and check my work.", fx = { align = { order = 1 } } },
         { text = "Beasts aren't trophies, Hemet. The spirits want them free.", next = "BACK", reply = "Free to eat the next traveller, aye, and the spirits can explain that to his widow. I'll not quarrel with you, but I'll not stop either.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -141,7 +141,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "A fine one, if they learned to love the hunt as much as the kill. Most rogues I've met are in too much of a hurry, and the great cats of Stranglethorn will make a meal of anyone who rushes them." } },
       choices = {
         { text = "Then I'll learn patience from the master.", next = "BACK", reply = "Ha! That's the spirit, friend, and you'll learn faster than most. Patience first, and the kill will follow when it's ready.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A kill is a kill. The love of it doesn't matter.", next = "BACK", reply = "Then you'll be a fine rogue and a poor hunter, and I'll leave you to it. Just don't rush a panther, for it's the last mistake most folk make.", fx = { align = { honor = -1 } } },
+        { text = "A kill is a kill. The love of it doesn't matter.", next = "BACK", reply = "A fine rogue and a poor hunter, and I'll leave you to it. Just don't rush a panther, for it's the last mistake most folk make.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Nesingwary.", next = "BACK" },
       },
     },
@@ -217,7 +217,7 @@ P:NPC {
         { text = "Do you ever think about the spirits of what you hunt?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
         { text = "Is magic any use on a hunt, Nesingwary?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "You hunt these creatures for sport. That troubles me.", next = "druid_talk", when = { class = "DRUID" } },
-        { text = "Why hunt at all?", next = "why" },
+        { text = "What's the appeal of the hunt, anyway?", next = "why" },
         { text = "What's the most dangerous thing out there?", next = "danger" },
         { text = "Barnil says you were a war hero.", next = "hero", when = { heardLine = "barnil.h_default" } },
         { text = "Who else hunts with you here?", next = "students" },
@@ -264,14 +264,14 @@ P:NPC {
       lines = { { id = "hnd_default", text = "Far, and getting farther every year. I left the mountain after the war because the beasts under Ironforge had all been named and shot by somebody's grandfather, and here every cat is a new one. Do you miss the snow?" } },
       choices = {
         { text = "Every day, in this heat.", next = "BACK", reply = "So do I, every afternoon, and then a tiger walks past at dusk and I forget the snow entirely.", fx = { affinity = 1 } },
-        { text = "Not once. The jungle suits me.", next = "BACK", reply = "Then you're a better dwarf than I am, or a worse one, and I can't decide which.", fx = { trait = { witty = 1 } } },
+        { text = "Not once. The jungle suits me.", next = "BACK", reply = "Not once? A better dwarf than I am, or a worse one, and I can't decide which.", fx = { trait = { witty = 1 } } },
       },
     },
 
     why = {
       big = true,
       lines = {
-        { id = "w_default", text = "Because a man finds out what he is when something bigger than him is looking back. Most never find out, but in the jungle everybody does, and usually quick." },
+        { id = "w_default", text = "Something bigger than you, looking back: that's the appeal. A man finds out what he is then. Most never find out. In the jungle, everybody does, and usually quick." },
       },
       choices = {
         { text = "And what are you?", next = "what" },
@@ -291,7 +291,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair chance. I can respect that.", next = "BACK", reply = "Aye, and I respect you for saying so. Fair chance is the whole of my creed, and few enough live by it.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Fair or not, a kill's a kill.", next = "BACK", reply = "Then you'll never write a book worth reading, friend. The kill's the end, but the fair chance is the story.", fx = { align = { honor = -1 } } },
+        { text = "Fair or not, a kill's a kill.", next = "BACK", reply = "You'll never write a book worth reading, friend. The kill's the end, but the fair chance is the story.", fx = { align = { honor = -1 } } },
         { text = "A fair chance, against a rifle? I doubt that.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
       },
     },
@@ -646,7 +646,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the jungle took them, mostly, the wind and the damp and a few curious monkeys. The book is the work of a lifetime, and every page that goes missing is a story the world might never read." } },
+      lines = { { id = "xrogue_default", text = "Monkeys, lad! The wind an' the damp took a few, but those curious wee devils took the rest. That book's the work of a lifetime, an' every page gone missin' is a story the world might never read." } },
       choices = {
         { text = "I'll find every page I can.", next = "BACK", reply = "Bless ye, friend, an' the master will thank ye too. Every page is a day o' his life, so bring 'em back careful.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the monkeys have a few. It's only paper.", next = "BACK", reply = "Only paper? Friend, that's forty years o' the master's life in those pages. Ye'd no' say that if ye'd seen him write them.", fx = { align = { order = -1 } } },
@@ -889,7 +889,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "It could, but I won't let it, because my father took his tigers with patience and a bow. If I find Sin'Dall with a spell, I'll have found him, but I won't have earned him, and that matters to me more than it ought to." } },
       choices = {
         { text = "Then earn him the way your father did.", next = "BACK", reply = "I will, or I'll die trying, which is probably what he'd have said too. He never once used a trick on a cat he respected.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A kill is a kill. I'd use every trick I had.", next = "BACK", reply = "Then you'll never know what my father knew, and I pity you a little for it. Use your tricks on the young ones, not on him.", fx = { align = { honor = -1 } } },
+        { text = "A kill is a kill. I'd use every trick I had.", next = "BACK", reply = "You'll never know what my father knew, and I pity you a little for it. Use your tricks on the young ones, not on him.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -904,7 +904,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because Sin'Dall is mine, and I've tracked him for longer than I care to admit. A rogue might get close, but close isn't enough with a cat like that, and I'll not have anyone else taking my kill." } },
+      lines = { { id = "xrogue_default", text = "Mine, friend, and nobody else's. I've tracked that cat longer than I care to admit. A rogue might get close, but close isn't enough with a cat like Sin'Dall, and I'll not have anyone else taking my kill." } },
       choices = {
         { text = "Then I'll stay out of your way. The hunt is yours.", next = "BACK", reply = "Thank you, it isn't often anyone gives way out here. I'll find him myself, and I'll find him clean.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The jungle doesn't care who claims what.", next = "BACK", reply = "The jungle doesn't, but I do, and so did my father. Stay off his trail, if you'd do me a kindness.", fx = { align = { honor = -1 } } },
@@ -925,7 +925,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because my father taught me tigers, and Sin'Dall is the greatest tiger in this jungle, so taking him is the only way I'll ever know I learned the lesson properly. I don't hate the beast, though, and I think I'll miss him when he's gone." } },
+      lines = { { id = "xapriest_default", text = "My father taught me tigers, and Sin'Dall is the greatest tiger in this jungle. Taking him is the only way I'll ever know I learned the lesson properly. I don't hate the beast, mind. I think I'll miss him when he's gone." } },
       choices = {
         { text = "Then let him live. Some lessons are better left unfinished.", next = "BACK", reply = "Maybe you're right, and maybe I'm a fool for chasing him. But I can't leave it unfinished, not while he still walks.", fx = { align = { light = 1 } } },
         { text = "Take him, then. Your father would want the lesson finished.", next = "BACK", reply = "He would, I think, though he'd never say it aloud. I'll finish it, one way or the other.", fx = { align = { light = -1 } } },
@@ -961,7 +961,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else you'd like to know? I've a minute before the master needs me." },
-        { id = "h_again2", text = "Ask away; I'm still restringing." },
+        { id = "h_again2", text = "I'm still restringing this bow, so talk all you like." },
       },
       choices = {
         { text = "Does a hunter ever ask the beast's spirit for leave?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -987,7 +987,7 @@ P:NPC {
     aj_tame = {
       big = true,
       lines = {
-        { id = "ajt_default", text = "Because he'd never come to the rod, and I'd never ask him to. Some beasts are meant to be companions and some are meant to be the hunt itself, and my father taught me to tell the difference by the eyes; Sin'Dall's eyes have never belonged to anyone." },
+        { id = "ajt_default", text = "My father taught me to tell the difference by the eyes, and Sin'Dall's eyes have never belonged to anyone. Some beasts are meant to be companions and some are meant to be the hunt itself. He'd never come to the rod, and I'd never ask him to." },
         { id = "ajt_pet", when = { pet = { family = "Cat" } }, text = "You've a cat of your own, I see, so you know what it is to have one choose you. Sin'Dall will never choose anyone, and I'd never shame him by asking; some beasts are the hunt itself, and my father taught me to know them by the eyes." },
       },
       choices = {
@@ -1029,7 +1029,7 @@ P:NPC {
       lines = { { id = "sc_default", text = "No. Help me with the young ones, if you want to help, but Sin'Dall's mine. He was my father's, and now he's mine." } },
       choices = {
         { text = "Understood.", next = "BACK", reply = "Good. The young ones are thick along the ridges, if you're looking for work.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I'll take Sin'Dall myself if I find him first.", next = "BACK", reply = "Then you'll have to beat me to him, and I've been tracking him for years. Don't make me your rival over this.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "I'll take Sin'Dall myself if I find him first.", next = "BACK", reply = "Beat me to him, if you can; I've been tracking him for years. Don't make me your rival over this.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "Pride gets hunters killed.", next = "BACK", fx = { affinity = -1, trait = { stern = 1 } } },
       },
     },
@@ -1058,7 +1058,7 @@ P:NPC {
       },
     },
     track_then = {
-      lines = { { id = "tt_default", text = "Then you find out whether you were quiet enough. Most people learn the answer once." } },
+      lines = { { id = "tt_default", text = "You find out whether you were quiet enough. Most people learn the answer once." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
 
@@ -1137,7 +1137,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They fear anything they can't price or marry, so yes, I should think so. I left all that behind for the jungle, and I'd sooner trust someone who listens to the land than someone who owns it." } },
       choices = {
-        { text = "I serve the Alliance, nobles and all.", next = "BACK", reply = "Then you serve better than they deserve, and I mean that kindly. Mind your back in their halls, all the same.", fx = { align = { order = 1 } } },
+        { text = "I serve the Alliance, nobles and all.", next = "BACK", reply = "Better than they deserve, and I mean that kindly. Mind your back in their halls, all the same.", fx = { align = { order = 1 } } },
         { text = "Let the nobles fear. The land doesn't answer to them.", next = "BACK", reply = "It doesn't, and that's why I prefer it out here. The land answers only to rain and sun, and it never once asked me my rank.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -1183,7 +1183,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a rogue tells you plainly what he wants, and a noble smiles at you while he takes it. I left Stormwind's court for the jungle because the panthers are more honest than the people I left behind." } },
+      lines = { { id = "xrogue_default", text = "I left Stormwind's court for the jungle and found the panthers more honest than the people I left behind. A rogue tells you plainly what he wants; a noble smiles at you while he takes it." } },
       choices = {
         { text = "Honesty is rare. You were right to leave.", next = "BACK", reply = "I was, and I'm glad someone outside the court sees it. Half my old colleagues still think I came to Stranglethorn on a dare.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A smile is a tool. Nobles use theirs well.", next = "BACK", reply = "They do, and I used mine as well as any of them, to my shame. I'd like to think I've forgotten how.", fx = { align = { honor = -1 } } },
@@ -1192,7 +1192,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because they served whoever paid them best, and in Stormwind, that changed by the week. I don't say all mages are like that, but the ones who prospered at court learned to bend, and I never could." } },
+      lines = { { id = "xmage_default", text = "Loyalty, or the want of it. They served whoever paid them best, and in Stormwind that changed by the week. I don't say all mages are like that, but the ones who prospered at court learned to bend, and I never could." } },
       choices = {
         { text = "You kept your conscience and lost the court. Good trade.", next = "BACK", reply = "It was the best bargain I ever made, though it didn't feel so at the time. Mosquitoes and all, I'd make it again tomorrow.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The court needs mages who bend. That's how order holds.", next = "BACK", reply = "Bend, yes, until they break, and Stormwind's order nearly broke more than once. I'd rather have one mage who won't bend.", fx = { align = { order = 1 } } },
@@ -1201,7 +1201,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "More than we need, if I'm honest, which I try to be now that I'm no longer a count. Hemet would hunt every beast in Stranglethorn to see who's best at it, and I go along because the hunt is cleaner than the House of Nobles ever was." } },
+      lines = { { id = "xdruid_default", text = "Rather more than we need, if I'm honest, which I try to be now that I'm no longer a count. Hemet would hunt every beast in Stranglethorn to see who's best at it, and I go along because the hunt is cleaner than the House of Nobles ever was." } },
       choices = {
         { text = "Then hunt only what you need, and let the jungle keep the rest.", next = "BACK", reply = "That's my counsel too, and Hemet nods and goes on hunting. Perhaps you'll have better luck with him than I have.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A hunter's skill is proven in the field. Let Hemet hunt.", next = "BACK", reply = "He'll hunt whatever I say, so your blessing will please him. I only ask he leave a few for the next generation.", fx = { align = { order = -1 } } },
@@ -1333,7 +1333,7 @@ P:NPC {
     noble = {
       big = true,
       lines = {
-        { id = "nb_default", text = "Then you'll have heard my name said unkindly over dinner. Do they still say I've gone native? I've gone honest, and they'd not know the difference." },
+        { id = "nb_default", text = "Ah, so you'll have heard my name said unkindly over dinner. Do they still say I've gone native? I've gone honest, and they'd not know the difference." },
       },
       choices = {
         { text = "They say worse.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },

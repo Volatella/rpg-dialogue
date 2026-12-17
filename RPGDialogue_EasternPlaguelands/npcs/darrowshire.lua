@@ -42,14 +42,14 @@ P:NPC {
           text = "My libram, is it? Somebody carried it off after the battle, and I hope they read it. Take it when you find it; a book of prayers does more good in living hands than in a ghost's." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak quick; the dead don't keep still for long here." },
-        { id = "h_again2", text = "Ask, friend. I've little enough time, and I'd rather spend it talking than waiting." },
-        { id = "h_again3", text = "Go on, then. I can hear them gathering on the north road, but they're not here yet." },
+        { id = "h_again", text = "Quick, then; the dead don't keep still for long here." },
+        { id = "h_again2", text = "I'd rather spend my little time talking than waiting, friend." },
+        { id = "h_again3", text = "I can hear them gathering on the north road, but they're not here yet." },
       },
       choices = {
         { text = "A paladin's oath holds, even when the battle is lost.", next = "BACK", reply = "It does, friend, and mine still holds, though I fell here with it on my lips.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "When the battle's lost, an oath is just words. Save yourself.", next = "BACK", reply = "Then you'd have run from Darrowshire, and I'd have no right to blame you, but I'd still be ashamed.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why did you come back to Darrowshire?", next = "home" },
+        { text = "When the battle's lost, an oath is just words. Save yourself.", next = "BACK", reply = "Darrowshire would have seen you run, and I'd have no right to blame you, but I'd still be ashamed.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "What brought you back to Darrowshire?", next = "home" },
         { text = "Tell me about Horgus.", next = "horgus" },
         { text = "What do you think of the Silver Hand now?", next = "hand" },
         { text = "How do you keep faith after all this?", next = "xfaith", when = { class = { "PALADIN", "PRIEST" } } },
@@ -74,13 +74,13 @@ P:NPC {
     w9_libram2 = {
       lines = { { id = "w9_libram2_d", text = "So I'd pray for them by name, friend, every night, and not let them blur into \"the dead.\" Whoever finds that book will find a lot of names, and I hope they say a few of them aloud, because I can't anymore." } },
       choices = {
-        { text = "I'll read them aloud for you.", next = "BACK", reply = "Then you're a better friend than I've earned. Light keep you." },
+        { text = "I'll read them aloud for you.", next = "BACK", reply = "You're a better friend than I've earned. Light keep you." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
 
     home = {
-      lines = { { id = "ho_default", text = "Because my mother's grave is in the churchyard and my brother's children were in the square, and the Hand could spare me and a handful of disciples, so I took them. I didn't stop to ask whether it was wise." } },
+      lines = { { id = "ho_default", text = "I didn't stop to ask whether it was wise. My mother's grave is in the churchyard and my brother's children were in the square, and the Hand could spare me and a handful of disciples, so I took them." } },
       choices = {
         { text = "Should you have waited for more knights?", next = "home_stance" },
         { text = "I would rather hear about something else.", next = "BACK" },

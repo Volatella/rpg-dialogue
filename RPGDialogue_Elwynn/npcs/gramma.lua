@@ -39,7 +39,7 @@ P:NPC {
   nodes = {
     op_alliance = {
       lines = {
-        { id = "op_alliance_a", text = "That's what I ask the fire every night, dear, and it never answers. The Alliance came asking for our men, and Gilneas and Stromgarde went home as soon as the fighting was done. You tell me, then: was the Alliance worth our boys?" },
+        { id = "op_alliance_a", text = "I ask the fire the same every night, dear, and it never answers. The Alliance came asking for our men, and Gilneas and Stromgarde went home as soon as the fighting was done. You tell me, then: was the Alliance worth our boys?" },
       },
       choices = {
         { text = "It was. Without the Alliance, the Horde would have taken everything.", next = "op_alliance_1", fx = { opinion = { alliance = "worth_it" }, align = { order = 1 } } },
@@ -54,7 +54,7 @@ P:NPC {
       choices = { { text = "Let me take this another way, Gramma.", next = "BACK" } },
     },
     op_alliance_2 = {
-      lines = { { id = "op_alliance_r2", text = "That's what I say to the kettle when nobody's listening, dear. Say it in Goldshire, though, and the Marshal will give you that look of his." } },
+      lines = { { id = "op_alliance_r2", text = "Hush, I say the same to the kettle when nobody's listening, dear. Say it in Goldshire, though, and the Marshal will give you that look of his." } },
       choices = { { text = "Can we turn to something else, Gramma?", next = "BACK" } },
     },
     op_alliance_3 = {
@@ -78,7 +78,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not unless you can make two stubborn families forget why they hate each other, and they've half forgotten already. The young ones will fix it on their own if the old fools let them, and I'm the oldest fool, so I mean to let them." } },
       choices = {
-        { text = "Then let the young ones find their own way.", next = "BACK", reply = "That's what I mean to do, dear, and you're the first to agree with me. Have a slice of pie.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then let the young ones find their own way.", next = "BACK", reply = "That's my plan, dear, and you're the first to agree with me. Have a slice of pie.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Feuds need settling properly, by the elders.", next = "BACK", reply = "The elders started it, dear, and the elders have had forty years to settle it. I'd sooner trust the children.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else, Gramma?", next = "BACK" },
       },
@@ -128,7 +128,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "I believe in a good garden and a warm hearth, dear, and if that's magic, then I've been working it for sixty years." } },
       choices = {
-        { text = "A garden is the truest magic there is.", next = "BACK", reply = "That's what I've always said, and nobody believes me. You're welcome back any time.", fx = { align = { light = 1 } } },
+        { text = "A garden is the truest magic there is.", next = "BACK", reply = "I've always said so, and nobody believes me. You're welcome back any time.", fx = { align = { light = 1 } } },
         { text = "Magic's power, not gardening, Gramma.", next = "BACK", reply = "Power, is it? Try getting a turnip to grow in this clay, dear, and tell me it isn't.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -172,13 +172,13 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, at my door! Well, aren't you a sight. Sit down; I'm scheming something, and your spirits might help." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm old, child, not deaf. Well, mostly not deaf." },
-        { id = "h_again2", text = "Go on, then; the kettle's not boiled yet." },
+        { id = "h_again", text = "Don't mumble, child. I'm old, not deaf. Well, mostly not deaf." },
+        { id = "h_again2", text = "The kettle's not boiled yet, so carry on." },
         { id = "h_again3", when = { questDone = TODO_QUEST("The Escape") }, text = "Ask away, accomplice." },
       },
       choices = {
         { text = "Do you believe in magic, Gramma?", next = "druid_q", when = { class = "DRUID" } },
-        { text = "Why do you call the feud a waste, Gramma?", next = "why" },
+        { text = "What makes the feud a waste, Gramma?", next = "why" },
         { text = "Nobody seems to agree on how the feud started.", next = "feud" },
         { text = "How do you know William Pestle?", next = "william", when = { any = { { questActive = TODO_QUEST("Note to William") }, { questDone = TODO_QUEST("Note to William") } } } },
         { text = "Tell me about the Stonefields.", next = "family" },
@@ -200,7 +200,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "w_default", text = "Because I'm old, and I've buried people I was too proud to forgive. I'll not watch the boy do the same." },
+        { id = "w_default", text = "I've buried people I was too proud to forgive, child, and at my age you count them. I'll not watch the boy do the same." },
       },
       choices = {
         { text = "Who didn't you forgive?", next = "why_who" },

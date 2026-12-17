@@ -35,7 +35,7 @@ P:Pool {
         { id = "h_rep", when = { reputation = { faction = "Gadgetzan", min = "honored" } }, text = "Well, if it isn't one of Gadgetzan's favourite customers! The boss likes you, and that makes you easy to like, and cheap to like, too. What can I do for you, pal?" },
       },
       again = {
-        { id = "a_heat", text = "What else? Talk fast, pal, before we both melt and somebody has to mop us up." },
+        { id = "a_heat", text = "Talk fast, pal, before we both melt and somebody has to mop us up." },
         { id = "a_clock", text = "Anything else? I'm paid by the day, not by the chat, and not much by the day either." },
       },
       choices = {
@@ -44,7 +44,7 @@ P:Pool {
         { text = "Any trouble out in the desert?", next = "trouble" },
         { text = "What's that humming tower?", next = "water" },
         { text = "Staying neutral must bother you sometimes.", next = "neutral" },
-        { text = "Why work for the Cartel?", next = "pay" },
+        { text = "What does the Cartel offer that others don't?", next = "pay" },
         { text = "Do the Alliance give you trouble here?", next = "sides", when = { faction = "Horde" } },
         { text = "Do the Horde give you trouble here?", next = "sides", when = { faction = "Alliance" } },
         { text = "I tinker a bit myself.", next = "tinker", when = { profession = "Engineering" } },
@@ -146,7 +146,7 @@ P:Pool {
     },
     pay = {
       lines = {
-        { id = "pa_default", text = "Because the Cartel pays in gold and the Venture Company pays in promises, and you can't spend promises at the Road Warrior. Besides, out here a guard gets water rations, and in Tanaris I've seen a dwarf trade his good boots for one canteen." },
+        { id = "pa_default", text = "Ever tried spending a promise at the Road Warrior, pal? The Cartel pays in gold and the Venture Company pays in promises, so you tell me. Besides, out here a guard gets water rations, and in Tanaris I've seen a dwarf trade his good boots for one canteen." },
       },
       choices = {
         { text = "Sounds like a fair trade.", next = "BACK", fx = { trait = { greedy = 1 } } },

@@ -78,7 +78,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     op_hillsbrad_r3 = {
-      lines = { { id = "ophb_r3", text = "Then you've more right to them than any farmer from Stormwind. Go south and see who's living on them now." } },
+      lines = { { id = "ophb_r3", text = "More right to them than any farmer from Stormwind, I'd say. Go south and see who's living on them now." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     xcl_sfk = {
@@ -183,8 +183,8 @@ P:NPC {
         { text = "For the Dark Lady.", next = "END", fx = { affinity = 1, standing = { sepulcher = 1 } } },
       },
       again = {
-        { id = "h_again", text = "What else? The worgen are moving tonight, so keep it to a report." },
-        { id = "h_again2", text = "Speak. The forest won't wait, and neither will I." },
+        { id = "h_again", text = "The worgen are moving tonight, so keep it to a report." },
+        { id = "h_again2", text = "The forest won't wait, and neither will I." },
       },
     },
     rogue = {
@@ -196,7 +196,7 @@ P:NPC {
       },
       choices = {
         { text = "Reports first. The mission matters more than the dead.", next = "BACK", reply = "Exactly so. Their bodies will keep; their reports won't.", fx = { affinity = 2, align = { order = 1 } } },
-        { text = "I'll bring the bodies too. They were ours.", next = "BACK", reply = "Then you'll carry them both, and I'll not stop you. They were ours, and they'll be buried here.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "I'll bring the bodies too. They were ours.", next = "BACK", reply = "Carry them both, and I'll not stop you. They were ours, and they'll be buried here.", fx = { affinity = -1, align = { order = -1 } } },
       },
     },
     warrior = {
@@ -531,7 +531,7 @@ P:NPC {
       },
     },
     rothide = {
-      lines = { { id = "rh_default", text = "That's what I mean to find out. It isn't natural to gnolls, it smells of the Scourge's cauldrons, and it's been made to spread. Somebody brewed it, and I want their notes." } },
+      lines = { { id = "rh_default", text = "I mean to find out. It isn't natural to gnolls, it smells of the Scourge's cauldrons, and it's been made to spread. Somebody brewed it, and I want their notes." } },
       choices = {
         { text = "What do you make of the worgen, Apothecary?", next = "op_worgen" },
         { text = "Then I'll find who brewed it.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
@@ -766,7 +766,7 @@ P:NPC {
         { text = "You knew the Weaver, Dalar? Tell me about him.", next = "dd_weaver", when = { questDone = TODO_QUEST("The Weaver") } },
       },
       again = {
-        { id = "h_again", text = "What else? I'm glad of a mind to talk to, so don't waste it." },
+        { id = "h_again", text = "I'm glad of a mind to talk to, so don't waste it." },
       },
     },
     mage = {
@@ -792,7 +792,7 @@ P:NPC {
       },
     },
     m_troll = {
-      lines = { { id = "mtr_default", text = "Then you've proved the Kirin Tor wrong twice over, once by learning and once by learning without them. The council used to say trolls cast only by blood and bone, and I'd love to watch one of them meet you in a narrow corridor." } },
+      lines = { { id = "mtr_default", text = "You've proved the Kirin Tor wrong twice over, once by learning and once by learning without them. The council used to say trolls cast only by blood and bone, and I'd love to watch one of them meet you in a narrow corridor." } },
       choices = {
         { text = "Blood and bone work well too, Archmage.", next = "BACK", reply = "I don't doubt it, and I'd like a demonstration one day, somewhere far from my notes.", fx = { trait = { witty = 1 } } },
         { text = "I'd rather prove it in a library than a corridor.", next = "BACK", reply = "A scholar! Then come back when you've read something, and we'll argue about it.", fx = { affinity = 1 } },
@@ -825,7 +825,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "Steel holds a line, and I've seen it hold at the Sepulcher gate, but it can't see through Arugal's illusions or burn a worgen pack at fifty paces. We need both of us, warrior, and that's the uncomfortable truth." } },
       choices = {
         { text = "Then we'll fight together, spell and steel.", next = "BACK", reply = "Spell and steel, yes, the way it should have been done the first time. Lead on.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I've never needed a mage to win a fight.", next = "BACK", reply = "Then you've never fought Arugal. You'll need one soon, I promise.", fx = { align = { order = -1 } } },
+        { text = "I've never needed a mage to win a fight.", next = "BACK", reply = "Never? Arugal will change that. You'll need one soon, I promise.", fx = { align = { order = -1 } } },
       },
     },
     warned = {
@@ -995,7 +995,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "To see clearly, mostly, and to stop expecting the Light to love us again. The Shadow doesn't care whether you were a farmer or a bishop before you died; it gives strength to whoever has the will to hold it. A troll's loa might ask for gratitude, but the Shadow asks only that you never look away." } },
       choices = {
         { text = "Some of us still remember the Light. It isn't gone.", next = "BACK", reply = "It may not be gone, but it's certainly not looking at us. Still, I'll not argue with you.", fx = { align = { light = 1 } } },
-        { text = "I won't look away. The Shadow suits me.", next = "BACK", reply = "Then you'll see more than most. Welcome to the Shadow.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "I won't look away. The Shadow suits me.", next = "BACK", reply = "Welcome to the Shadow, then. You'll see more than most.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1062,7 +1062,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else? Lower your voice, though; even crypts have ears." },
         { id = "h_again2", text = "Was there more? I have a report to finish, but I would sooner have a fresh one from you." },
-        { id = "h_again3", text = "Go on. I am listening, which you will find I do rather well." },
+        { id = "h_again3", text = "I am listening, which you will find I do rather well." },
       },
     },
     rogue = {

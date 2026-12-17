@@ -166,7 +166,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "There's more you want to know, I can see it, so ask while the woods are quiet." },
-        { id = "h_again2", text = "Ask, then. The watch changes soon." },
+        { id = "h_again2", text = "The watch changes soon, so let us be brief." },
       },
       choices = {
         { text = "What do you make of the Forsaken to the east?", next = "op_ask" },
@@ -266,7 +266,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Every hunter of the forest needs one, shaman or not. Your spirits might guide you, but a good bow answers truer." } },
       choices = {
-        { text = "Then I'll learn the bow properly, Bhaldaran.", next = "BACK", reply = "Then you'll be the first shaman I've taught, and I'll make you a good one. Come back in a week.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll learn the bow properly, Bhaldaran.", next = "BACK", reply = "The first shaman I've taught! I'll make you a good one. Come back in a week.", fx = { align = { honor = 1 } } },
         { text = "My spirits are enough. Keep your bows.", next = "BACK", reply = "Fair enough, though spirits make poor arrows. Good luck to you.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -293,14 +293,14 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Nothing, if you mean to shoot a man across a tavern, which I suppose is what your sort do. A bow wants a long draw and patient wood, and a rogue wants to be gone before the arrow lands, so we've never got on." } },
       choices = {
-        { text = "I'd rather face a man than shoot him from hiding.", next = "BACK", reply = "Then you're not much of a rogue, and I like you better for it. I'll make you a proper bow.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather face a man than shoot him from hiding.", next = "BACK", reply = "Not much of a rogue, and I like you better for it. I'll make you a proper bow.", fx = { align = { honor = 1 } } },
         { text = "Gone before it lands is the whole point.", next = "BACK", reply = "Then buy a crossbow from a dwarf, friend. My bows want patience.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because Astranaar's Sentinels stare at anyone who smells of the arcane, and I don't stare, since I've no opinion on it worth the breath. Sit by the fire if you like, but don't warm it with a spell, because my staves season badly near magic." } },
+      lines = { { id = "xmage_default", text = "Astranaar's Sentinels stare at anyone who smells of the arcane. I don't; I've no opinion on it worth the breath. Sit by the fire if you like, but don't warm it with a spell. My staves season badly near magic." } },
       choices = {
         { text = "I'll mind your staves and sit by the plain fire.", next = "BACK", reply = "Thank you. The staves are drying, and they're fussy about magic.", fx = { align = { order = 1 } } },
         { text = "One small spell won't hurt your precious staves.", next = "BACK", reply = "It will, friend, and I'll know. Sit by the plain fire, please.", fx = { align = { order = -1 } } },
@@ -318,7 +318,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because the walls are only as good as the people behind them, and the woods have kept me alive longer. I'll not hide behind someone else's hammer, though I'll thank you for swinging it." } },
+      lines = { { id = "xapala_default", text = "I'll not hide behind someone else's hammer, though I'll thank you for swinging it. Walls are only as good as the people behind them, and the woods have kept me alive longer." } },
       choices = {
         { text = "Then I'll swing it for anyone who needs it.", next = "BACK", reply = "Then the woods are lucky to have you, and so am I. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Everyone fights their own battles out here.", next = "BACK", reply = "They do, and I prefer it that way. I'll watch my own back.", fx = { align = { honor = -1 } } },
@@ -328,8 +328,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the wood takes on whatever's near it while it dries, and I won't have a bow that smells of the Burning Legion. Laugh if you like, but a good bow knows things, and I've broken the ones that learned the wrong things over my knee." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the wood takes on whatever's near it while it dries, and your servant is standing right beside my drying rack. If one stave of mine comes away smelling of the Burning Legion, I'll break it over my knee and send you the bill, so walk it downwind." },
+        { id = "xlock_default", text = "Laugh if you like, but a good bow knows things. Wood takes on whatever's near it while it dries, and I won't have one that smells of the Burning Legion. I've broken the ones that learned the wrong things over my knee." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Wood takes on whatever's near it while it dries, and your servant is standing right beside my drying rack. One stave comes away smelling of the Burning Legion, and I break it over my knee and send you the bill. Walk it downwind." },
       },
       choices = {
         { text = "I'll keep it well away. Your craft deserves that.", next = "BACK", reply = "Thank you. You'll get a better bow for it, I promise you.", fx = { align = { honor = 1 } } },
@@ -354,7 +354,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "If there's something else, out with it, because those staves won't shape themselves." },
-        { id = "h_again2", text = "Go on, then. My fingers are split from the string, so I'll take any excuse to rest them." },
+        { id = "h_again2", text = "My fingers are split from the string, so I'll take any excuse to rest them." },
       },
       choices = {
         { text = "A good bow is made from old wood and patience.", next = "BACK", reply = "It is. You know your craft.", fx = { align = { order = 1 } } },
@@ -393,7 +393,7 @@ P:NPC {
     },
     hunter = {
       lines = {
-        { id = "hunter_default", text = "Then you'll pay for it, and you'll treat it better than you treat your boots. A bow remembers how it's handled, whatever the humans say." },
+        { id = "hunter_default", text = "You'll pay for it, and you'll treat it better than you treat your boots. A bow remembers how it's handled, whatever the humans say." },
       },
       choices = {
         { text = "Understood.", next = "BACK" },
@@ -410,7 +410,7 @@ P:NPC {
     },
     w_old2 = {
       lines = {
-        { id = "w_old2_default", text = "Because it's not mine. The oak gave it up, and the bow belongs to whoever the oak would have wanted, and I haven't met that person yet. When I do, I'll know, and I'll hand it over and not charge a copper." },
+        { id = "w_old2_default", text = "The oak gave it up, so it isn't mine to sell. The bow belongs to whoever the oak would have wanted, and I haven't met that person yet. When I do, I'll know, and I'll hand it over and not charge a copper." },
         { id = "w_old2_w1", when = { class = "HUNTER" }, text = "You might be the one, for all I know. Let me watch you shoot some time, and we'll see what the wood thinks." },
       },
       choices = {
@@ -540,7 +540,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "Say what else is on your mind, and say it before the tide turns." },
-        { id = "h_again2", text = "Speak, I'm listening. Mind the naga bones by the fire pit; the grunt who swore he'd bury them has done nothing of the sort." },
+        { id = "h_again2", text = "I'm listening. Mind the naga bones by the fire pit; the grunt who swore he'd bury them has done nothing of the sort." },
       },
       choices = {
         { text = "What has the sea brought ashore since the naga came?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -559,7 +559,7 @@ P:NPC {
     },
     strand = {
       lines = {
-        { id = "strand_default", text = "Because the Warchief needs wood and the Horde needs a road to the sea, and the elves would give us neither if they could help it. Every day we stay here, the forest learns we are not leaving." },
+        { id = "strand_default", text = "Every day we stay, the forest learns we are not leaving. The Warchief needs wood, the Horde needs a road to the sea, and the elves would give us neither if they could help it." },
       },
       choices = {
         { text = "The elves see it as theft.", next = "strand2" },
@@ -648,7 +648,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "They will, because they think you are stealing their bear. They are not wicked, only sick and frightened. If they come at us, you must fight them, and I will not hold that against you." } },
       choices = {
-        { text = "I'll spare any I can, for your sake.", next = "BACK", reply = "Then you fight the way my father taught me to. The herd remembers that kind of warrior.", fx = { align = { honor = 1 } } },
+        { text = "I'll spare any I can, for your sake.", next = "BACK", reply = "My father taught me to fight that way. The herd remembers that kind of warrior.", fx = { align = { honor = 1 } } },
         { text = "They'll come, and they'll die. That's the way of it.", next = "BACK", reply = "That is the way of it, as you say. I will still ask the Earth Mother to receive them.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
@@ -710,7 +710,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "A child of Cenarius, like me. Then you have felt it too, the sickness under the roots, and perhaps you can see what has made the Thistlefur this way." },
       },
       again = {
-        { id = "h_again1", text = "Ask what you like, friend. I have had no one to talk to but the bars." },
+        { id = "h_again1", text = "No one has talked to me but the bars, friend, so talk all you like." },
         { id = "h_again2", text = "I am listening. I am not going anywhere, not yet." },
       },
       choices = {
@@ -751,7 +751,7 @@ P:NPC {
       },
     },
     d_sky = {
-      lines = { { id = "dr_sky", text = "Then you and I listen to different voices on the same plain, and I think the Earth Mother is wise enough not to mind. Tell me, do the winds say anything about this forest? I have not felt a clean breeze since they caged me." } },
+      lines = { { id = "dr_sky", text = "You and I listen to different voices on the same plain, and I think the Earth Mother is wise enough not to mind. Tell me, do the winds say anything about this forest? I have not felt a clean breeze since they caged me." } },
       choices = {
         { text = "The winds here taste of ash and old fire.", next = "BACK", reply = "Felwood's breath, then, carried south. I feared as much, and I thank you for telling me plainly." },
         { text = "They're quiet, Ruul. Too quiet.", next = "BACK", reply = "Then the forest is holding its breath, as I am. Perhaps we will both breathe easier when I am out of here." },
@@ -784,7 +784,7 @@ P:NPC {
     },
     horde = {
       lines = {
-        { id = "horde_default", text = "Because I wore the bear's shape when they found me, and I was too tired to change back. I did not fight them, and I think that confused them. Do not blame them too much for it; sick minds see what they fear." },
+        { id = "horde_default", text = "Too tired, friend, that was all. They found me in the bear's shape, and I had no strength left to change back. I did not fight them, and I think that confused them. Do not blame them too much; sick minds see what they fear." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },

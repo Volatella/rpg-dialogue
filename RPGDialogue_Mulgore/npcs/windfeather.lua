@@ -46,7 +46,7 @@ P:NPC {
     },
     op_quilboar_r1 = {
       lines = {
-        { id = "op_quilboar_r1", text = "That's what I tell the elders, and they tell me I'm young and angry. I'm both, and I'm still right about Sharptusk." },
+        { id = "op_quilboar_r1", text = "I tell the elders the same, and they tell me I'm young and angry. I'm both, and I'm still right about Sharptusk." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -81,12 +81,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Keep walking while you ask; the plains reward the ones who keep moving." },
-        { id = "h_again2", text = "Go on, I'm listening, but I'm watching the brush too." },
+        { id = "h_again2", text = "I'm listening, but I'm watching the brush too." },
       },
       choices = {
         { text = "Who is Sharptusk Thornmantle?", next = "sharptusk" },
         { text = "How did the tauren win this land?", next = "cost" },
-        { text = "Why walk the road alone?", next = "road" },
+        { text = "You walk this road alone?", next = "road" },
         { text = "I'm a warrior. How do I fight a quilboar chief?", next = "fight", when = { ["not"] = { questDone = TODO_QUEST("Break Sharptusk!") }, class = "WARRIOR" } },
         { text = "What can I do?", next = "BUSINESS" },
         { text = "What will you do when Sharptusk is gone?", next = "w7_after", when = { ["not"] = { questDone = TODO_QUEST("Break Sharptusk!") } } },
@@ -154,7 +154,7 @@ P:NPC {
       },
     },
     road = {
-      lines = { { id = "r_default", text = "Because when I walk it, nobody else has to walk it alone. The young ones going to Grull for their first hunt know there's a brave somewhere on the road, and that makes them braver." } },
+      lines = { { id = "r_default", text = "Alone, so that nobody else has to be. The young ones going to Grull for their first hunt know there's a brave somewhere on the road, and it makes them braver." } },
       choices = { { text = "That's a good reason.", next = "BACK", fx = { affinity = 1 } } },
     },
     fight = {

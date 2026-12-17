@@ -52,8 +52,8 @@ P:NPC {
           text = "Ah, one of da Darkspear! Den you know da old ways got teeth, and I be sharpenin' dem." },
       },
       again = {
-        { id = "h_again", text = "What else you want to know, mon? Da jars can wait." },
-        { id = "h_again2", text = "Ask, ask. Uzer'i likes da curious ones." },
+        { id = "h_again", text = "Da jars can wait, mon." },
+        { id = "h_again2", text = "Uzer'i likes da curious ones, mon." },
       },
       choices = {
         { text = "What power do you draw from the creatures?", next = "muisek" },
@@ -131,7 +131,7 @@ P:NPC {
     },
     why = {
       big = true,
-      lines = { { id = "w_default", text = "Because da elves got their moon and their dragons and their ancient trees, and dey been drawin' on dis land since before da Horde had a name. We not gonna win Kalimdor by bein' polite about it." } },
+      lines = { { id = "w_default", text = "Politeness don't win Kalimdor, mon. Da elves got their moon and their dragons and their ancient trees, and dey been drawin' on dis land since before da Horde had a name." } },
       choices = {
         { text = "The Horde should take whatever strength it can.", next = "BACK", reply = "Now you talkin' like a true child of da Horde, mon, and da loa will smile on you for it.", fx = { align = { order = -1 } } },
         { text = "Some powers are better left alone.", next = "BACK", reply = "Maybe, mon, but da elves don't leave dem alone, so why should Uzer'i be da only one with clean hands?", fx = { align = { order = 1 } } },

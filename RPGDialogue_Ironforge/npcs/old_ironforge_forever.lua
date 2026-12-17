@@ -56,8 +56,8 @@ P:NPC {
           text = "A gnome. I've already one of your folk loiterin' by my stair, and I'll thank you not tae encourage him." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, I've ink drying." },
-        { id = "h_again2", text = "Go on, then. I can listen and write at once." },
+        { id = "h_again", text = "Be quick, whatever it is; I've ink drying." },
+        { id = "h_again2", text = "I can listen and write at once, so say your piece." },
         { id = "h_again3", text = "Something more? Ask it plainly." },
       },
       choices = {
@@ -158,7 +158,7 @@ P:NPC {
 
     keepers = {
       lines = {
-        { id = "ke_default", text = "Because they're grown dwarves who can face a trogg with a shovel but go white as milk over a cold draught and a moan in the dark. I can't have keepers refusin' tae enter the hall on account of ghosts, and yet here we are." },
+        { id = "ke_default", text = "A cold draught an' a moan in the dark, an' my keepers go white as milk! Grown dwarves, mind, who can face a trogg with a shovel. I can't have them refusin' tae enter the hall on account of ghosts, and yet here we are." },
       },
       choices = {
         { text = "Maybe they're right to be afraid.", next = "keepers_afraid" },
@@ -287,8 +287,8 @@ P:NPC {
           text = "Everything you brought is safe with me, and every piece will go back to its proper place of honour just as soon as I decide where that is." },
       },
       again = {
-        { id = "h_again", text = "What else can Thom do for you? Within reason, and within the law, mostly." },
-        { id = "h_again2", text = "Ask away! I've nothing to hide, and nothing in my pockets." },
+        { id = "h_again", text = "Anything else Thom can do for you? Within reason, and within the law, mostly." },
+        { id = "h_again2", text = "Nothing to hide here, friend, and nothing in my pockets either, honest." },
         { id = "h_again3", text = "Anything more? Talking's free, which is a shame." },
       },
       choices = {
@@ -560,7 +560,7 @@ P:NPC {
     },
     self = {
       lines = {
-        { id = "se_default", text = "Because he is still here, and I served him. An attendant does not leave until her Thane is abed, and mine has not slept in a very long time." },
+        { id = "se_default", text = "An attendant does not leave until her Thane is abed. He is still here, and I served him, and mine has not slept in a very long time." },
       },
       choices = {
         { text = "Your loyalty outlived you both.", next = "BACK", reply = "*A faint smile, there and gone.* It is the only thing of mine that did.", fx = { affinity = 1 } },

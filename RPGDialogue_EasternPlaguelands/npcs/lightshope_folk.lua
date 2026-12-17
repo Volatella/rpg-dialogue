@@ -103,7 +103,7 @@ P:NPC {
     dd_bats = {
       lines = {
         { id = "dd_bats_1",
-          text = "Because a plaguebat doesn't fight fair, and neither does what it carries. They come up under a gryphon's wing in a swarm, and every bite that gets through means a sick bird and a week of poultices, if the bird lives." },
+          text = "A plaguebat doesn't fight fair, and neither does what it carries. They come up under a gryphon's wing in a swarm, and every bite that gets through means a sick bird and a week of poultices, if the bird lives." },
         { id = "dd_bats_2",
           text = "Georgia's bats are another matter; the Forsaken bred theirs and keep them clean, and I'll give her that much. It's the wild ones from Stratholme that I'd see dead, every last one of them." },
       },
@@ -140,7 +140,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more? The gryphons fidget every time the wind blows in from the Plaguewood, and I cannae say I blame them." },
-        { id = "h_again2", text = "Ask, then, but don't keep a gryphon waiting in this air." },
+        { id = "h_again2", text = "Don't keep a gryphon waiting in this air." },
       },
       choices = {
         { text = "Why do your gryphons hate the plaguebats so much?", next = "dd_bats", when = { killed = { name = "Plaguebat", min = 30 } } },
@@ -240,7 +240,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Fairly enough, which is more than I expected, though they keep a little farther from my roost than they need to. You'll be a puzzle to them, because you're dead like me and holy like them, and puzzles make knights nervous." } },
       choices = {
-        { text = "Then I'll help them solve it, fighting at their side.", next = "BACK", reply = "Then you'll solve it faster than they will, {class}. Most of them won't stand within ten feet of my roost.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll help them solve it, fighting at their side.", next = "BACK", reply = "You'll solve it faster than they will, {class}. Most of them won't stand within ten feet of my roost.", fx = { align = { honor = 1 } } },
         { text = "Let them stay nervous. It keeps them honest.", next = "BACK", reply = "It does, I'll grant you, and I rather enjoy watching them flinch. Fly safe.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -250,7 +250,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They can and they do, but they fly lower and grumble louder. I'm told the apothecaries bred them for strength rather than comfort, so you'll arrive with your teeth rattling and your armour full of fur." } },
       choices = {
         { text = "I'll fly light, handler. Your bats, your rules.", next = "BACK", reply = "Thank you. The bats will thank you too, in their way, which is mostly by not dropping you.", fx = { align = { order = 1 } } },
-        { text = "My armour stays on. The bat can grumble all it likes.", next = "BACK", reply = "Then you'll arrive with your teeth rattling and fur in your greaves. Your choice.", fx = { align = { order = -1 } } },
+        { text = "My armour stays on. The bat can grumble all it likes.", next = "BACK", reply = "Your teeth will rattle the whole way, and you'll arrive with fur in your greaves. Your choice.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Georgia.", next = "BACK" },
       },
     },
@@ -280,7 +280,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Something sets them off, and it isn't the smell, because you lot smell better than most of my passengers. The handlers in the Undercity say bats can hear what's under the ground, and if that's true, I'd hate to know what they hear out here." } },
       choices = {
         { text = "They hear the land in pain. It needs healing.", next = "BACK", reply = "Perhaps it does, and perhaps they do. I'll leave the healing to you, shaman; I've never been any good at it, even when I was alive.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Whatever they hear, it's not worth worrying about.", next = "BACK", reply = "That's what I tell myself, but they don't sleep well some nights, and neither do I.", fx = { align = { light = -1 } } },
+        { text = "Whatever they hear, it's not worth worrying about.", next = "BACK", reply = "I tell myself that, but they don't sleep well some nights, and neither do I.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Georgia.", next = "BACK" },
       },
     },
@@ -317,8 +317,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, one of ours, at Light's Hope. The Dawn's knights will stare at you the way they stare at my bats, as though they're not quite sure whether to bless you or burn you." },
       },
       again = {
-        { id = "h_again", text = "What else? The bats don't like the daylight, and neither do I." },
-        { id = "h_again2", text = "Go on. I've nowhere to be, which is one of death's few comforts." },
+        { id = "h_again", text = "The bats don't like the daylight, and neither do I." },
+        { id = "h_again2", text = "I've nowhere to be, which is one of death's few comforts." },
       },
       choices = {
         { text = "Where can I fly from here?", next = "BUSINESS", when = { faction = "Horde" } },
@@ -368,7 +368,7 @@ P:NPC {
       },
     },
     bats = {
-      lines = { { id = "b_default", text = "Because the plague doesn't take them, and they don't mind the dark or the stench. A wyvern would sicken over these lands, but my bats fly through it as if it were fresh spring air." } },
+      lines = { { id = "b_default", text = "A wyvern would sicken over these lands, but my bats fly through it as if it were fresh spring air. The plague doesn't take them, and they don't mind the dark or the stench." } },
       choices = {
         { text = "They must be hard to handle.", next = "bats_handle" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -697,7 +697,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than anywhere in the kingdom, because every strap and rivet comes up from the south in a wagon the Scourge would dearly love to stop. A soldier who keeps his kit mended saves the Dawn a funeral, so I sell as cheaply as I can, which isn't very cheaply." } },
+      lines = { { id = "xwarcl_default", text = "Dearer than anywhere in the kingdom, because every strap and rivet comes up from the south in a wagon the Scourge would dearly love to stop. A soldier who keeps his kit mended saves the Dawn a funeral, so I sell as cheaply as I can, which isn't very cheaply." } },
       choices = {
         { text = "Then the price is fair. The drivers earn every copper.", next = "BACK", reply = "They do, and I'll tell them you said so. One of them lost two fingers to a ghoul at Corin's Crossing last month, and he'd like to hear it.", fx = { align = { honor = 1 } } },
         { text = "Profiteering's still profiteering, Farlane, however hard the road.", next = "BACK", reply = "Call it what you like, but my drivers risk their necks for every rivet. I'll not lower the price.", fx = { align = { honor = -1 } } },
@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring what clean hides I find, and trade them fairly.", next = "BACK", reply = "Fairly is all I ask, and I'll pay fairly. Mind the wind up there.", fx = { align = { honor = 1 } } },
-        { text = "Scarce hides mean high prices. I'll sell to whoever pays most.", next = "BACK", reply = "Then you'll find me paying most, and fairly. Bring them in.", fx = { align = { honor = -1 } } },
+        { text = "Scarce hides mean high prices. I'll sell to whoever pays most.", next = "BACK", reply = "I'll pay most, and fairly. Bring them in.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Jase.", next = "BACK" },
       },
     },
@@ -780,7 +780,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Be quick, there's a wagon to unload and the drivers won't do it themselves." },
-        { id = "h_again2", text = "Go on and ask, though I'll be tallying spools of thread the whole time." },
+        { id = "h_again2", text = "I'll be tallying spools of thread the whole time, but I'm listening." },
       },
       choices = {
         { text = "You see Augustus as a rival?", next = "dd_augustus", when = { questDone = TODO_QUEST("Augustus' Receipt Book") } },
@@ -800,7 +800,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than I'd like, for the Scourge don't steal, but the Scarlet patrols out of Tyr's Hand do, and they call it requisition. I'd give a good deal to know which of their officers is wearing my thread on his tabard." } },
+      lines = { { id = "xrogue_default", text = "Too much, for the Scourge don't steal, but the Scarlet patrols out of Tyr's Hand do, and they call it requisition. I'd give a good deal to know which of their officers is wearing my thread on his tabard." } },
       choices = {
         { text = "Taking it back from them is only justice.", next = "BACK", reply = "Justice, aye, and I'd like to see it done. Bring me back my thread, if you can.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The Dawn can't afford a feud with the Crusade.", next = "BACK", reply = "It can't, and I know it. I'll keep counting losses and keep my mouth shut.", fx = { align = { order = 1 } } },

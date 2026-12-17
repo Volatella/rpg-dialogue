@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll give it something worth reading.", next = "BACK", reply = "Good. Bring me dents on the front.", fx = { trait = { brave = 1 } } },
-        { text = "I'd rather it came back clean.", next = "BACK", reply = "Then you are not fighting. Either way, bring it.", fx = { trait = { cautious = 1 } } },
+        { text = "I'd rather it came back clean.", next = "BACK", reply = "Clean means you are not fighting. Either way, bring it.", fx = { trait = { cautious = 1 } } },
       },
     },
     x4_kiro = {
@@ -88,8 +88,8 @@ P:NPC {
         { id = "h_default", text = "A weapon wins one fight, and armor brings the warrior home to fight the next ten. That is my craft, and I teach it only to smiths who have already proven they can be taught." },
       },
       again = {
-        { id = "h_again", text = "What else? The iron is cooling." },
-        { id = "h_again2", text = "Speak, {class}, and make it worth the lost heat." },
+        { id = "h_again", text = "The iron is cooling while you think. Speak." },
+        { id = "h_again2", text = "Make it worth the lost heat, {class}." },
       },
       choices = {
         { text = "What makes armor good?", next = "good" },
@@ -228,16 +228,57 @@ P:NPC {
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
+    oxs_song = {
+      lines = {
+        { id = "oxs_song_l", narr = "He rests his hammer on the anvil's horn and hums a low note before he answers.", text = "This one does, though the orcs here think I am talking to myself. The orcs taught me the hammer, but the songs I brought with me from Mulgore, the slow ones our hunters sing as they walk behind the herds. Iron listens better to a song than to a curse, and the beat of it keeps my arm honest." },
+      },
+      choices = {
+        { text = "Which song do you sing most?", next = "oxs_which" },
+        { text = "What do the orc smiths make of it?", next = "oxs_orcs" },
+        { text = "A craft should honor the songs of those who came before.", next = "oxs_keep", fx = { align = { honor = 1 } } },
+        { text = "A smith owes nothing to old songs, only to the metal.", next = "oxs_metal", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else, Ox.", next = "BACK" },
+      },
+    },
+    oxs_which = {
+      lines = { { id = "oxs_which_l", text = "The song of the long walk, which tells of the herds crossing the plains in the days before our people had a home. It has more verses than any anvil needs, so I sing ten for a breastplate and all of them for a helm. If you hear me stop in the middle, it means the metal has cracked." } },
+      choices = {
+        { text = "I'll listen for the ending, then.", next = "BACK", reply = "Often, I think. Okothos does not let a cracked piece leave this fire.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    oxs_orcs = {
+      lines = { { id = "oxs_orcs_l", text = "At first they laughed, and one of them asked whether my hammer was too shy to work in silence. Then he saw my rivets hold where his did not. Now two of the young ones hum along when they think I cannot hear, though they still get the words wrong." } },
+      choices = {
+        { text = "Sounds like you've started a new tradition.", next = "BACK", reply = "Perhaps. The Earth Mother is glad when old things find new homes.", fx = { affinity = 1 } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    oxs_keep = {
+      lines = { { id = "oxs_keep_l", text = "I believe so. Every verse was carried by someone who walked before me, and when I sing it over the fire, they stand at the anvil with me. A smith who forgets where his songs came from soon forgets where his ore came from, and then he begins to waste it." } },
+      choices = {
+        { text = "Then sing on, Ox.", next = "BACK", reply = "I will. The fire is patient, and so are the old ones.", fx = { affinity = 1 } },
+        { text = "I'd rather speak of something else.", next = "BACK" },
+      },
+    },
+    oxs_metal = {
+      lines = { { id = "oxs_metal_l", text = "There is truth in that, and Okothos would say the same with fewer words. The metal does not care whether I sing. But I care, and a smith who cares works more carefully, so in the end the song serves the metal after all." } },
+      choices = {
+        { text = "That's a fair answer.", next = "BACK", reply = "It is the only kind I try to give, {class}.", fx = { affinity = 1 } },
+        { text = "Let me ask you something different.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_quest", when = { questActive = TODO_QUEST("Booty Bay or Bust!") }, text = "You carry my insignia, and it will speak for you in Booty Bay. Seek McGavan there, and be patient with him, because he tests every smith who comes." },
         { id = "h_default", text = "The Mithril Order is an old fellowship of armorers, and we care for the craft more than for the banners above it. I wait here for smiths whom Okothos has finished with, and I send the worthy ones onward." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, {class}. The fire will burn the same whether we hurry or not." },
-        { id = "h_again2", text = "Ask. A forge teaches patience, and I have learned mine." },
+        { id = "h_again", text = "The fire will burn the same whether we hurry or not, {class}." },
+        { id = "h_again2", text = "Patience is what a forge teaches, and I have learned mine." },
       },
       choices = {
+        { text = "Do tauren smiths sing while they work?", next = "oxs_song" },
         { text = "What is the Mithril Order?", next = "order" },
         { text = "How did a tauren come to smithing?", next = "tauren" },
         { text = "It's a strange place for one of your people.", next = "place" },
@@ -374,8 +415,8 @@ P:NPC {
         { id = "h_default", text = "I am Shayis Steelfury, and I make armor, and I show others how when they have the arm for it. The name is known at this forge, so I have to work twice as hard to deserve it." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep it short, the metal is hot." },
-        { id = "h_again2", text = "Ask, {class}, between the hammer strokes." },
+        { id = "h_again", text = "Keep it short, the metal is hot." },
+        { id = "h_again2", text = "Between the hammer strokes, {class}, I can hear you." },
       },
       choices = {
         { text = "Steelfury, like Saru?", next = "saru" },
@@ -490,8 +531,8 @@ P:NPC {
         { id = "h_default", text = "I am Snarl, apprentice to Saru Steelfury. I pump the bellows, I haul the coal and I hold the iron while he strikes it, and one day I will be the one who strikes." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire is hungry." },
-        { id = "h_again2", text = "Ask, then, while my arms rest." },
+        { id = "h_again", text = "The fire is hungry, so say it and let me feed it." },
+        { id = "h_again2", text = "My arms need a rest anyway." },
       },
       choices = {
         { text = "How did you earn a name like Snarl?", next = "name" },
@@ -529,7 +570,7 @@ P:NPC {
       },
     },
     bellows = {
-      lines = { { id = "bl_default", text = "Then you know your shoulders never forget it. Does it end, {class}? Tell me truly that there comes a day when someone younger takes the handle." } },
+      lines = { { id = "bl_default", text = "You know your shoulders never forget it. Does it end, {class}? Tell me truly that there comes a day when someone younger takes the handle." } },
       choices = {
         { text = "It ends. Then you miss it, a little.", next = "BACK", reply = "Hm. I do not believe the second part, but I am glad of the first." },
         { text = "A smith is never really done with bellows.", next = "BACK", reply = "Bah. I should not have asked." },
@@ -647,11 +688,11 @@ P:NPC {
         { id = "h_default", text = "I am Ug'thok, and I work for Saru Steelfury, and one day every grunt in Orgrimmar will carry an axe with my mark on it. For now I strike where the master points and I try not to hit his thumb." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask me about axes." },
-        { id = "h_again2", text = "Go on, {class}, my arm needs a rest anyway." },
+        { id = "h_again", text = "If it's about axes, I know axes." },
+        { id = "h_again2", text = "My arm needs a rest anyway, {class}, so ask your next one." },
       },
       choices = {
-        { text = "Why axes, of all things?", next = "axes" },
+        { text = "Axes, of all things?", next = "axes" },
         { text = "What is Saru like as a master?", next = "saru" },
         { text = "Snarl says he has the better eye.", next = "snarl" },
         { text = "A sword is the finer weapon.", next = "sword" },
@@ -663,7 +704,7 @@ P:NPC {
       },
     },
     axes = {
-      lines = { { id = "ax_default", text = "Because an axe is honest. A sword has a point and two edges and a dozen clever tricks, and an axe has one thing to say and says it once, which is how an orc should speak." } },
+      lines = { { id = "ax_default", text = "Axes, for honesty. A sword has a point and two edges and a dozen clever tricks. An axe has one thing to say and says it once, which is how an orc should speak." } },
       choices = {
         { text = "What kind do you mean to make?", next = "kind" },
         { text = "I have another question for you.", next = "BACK" },
@@ -754,7 +795,7 @@ P:NPC {
     },
     x4_dead = {
       lines = {
-        { id = "x4_dead_1", text = "More than you would think, and they want it padded, because there is less of them inside it than there was when they were alive. A Forsaken warrior in orc plate rattles like a sack of tools unless I stuff the gaps with felt." },
+        { id = "x4_dead_1", text = "Lots come, and they want it padded, because there is less of them inside it than there was when they were alive. A Forsaken warrior in orc plate rattles like a sack of tools unless I stuff the gaps with felt." },
       },
       choices = {
         { text = "Do they mind being reminded of it?", next = "x4_dead2" },
@@ -788,8 +829,8 @@ P:NPC {
         { id = "h_default", text = "I am Tumi. My father, Saru, makes a good part of what hangs here and my sister Sumi sells the smiths their supplies, so if it is iron and it is in this valley, a Steelfury has had a hand on it." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? And stand up straight while you ask, so I can see how that chest piece sits." },
-        { id = "h_again2", text = "Ask it. I can talk and polish at once." },
+        { id = "h_again", text = "Stand up straight while you talk, {class}, so I can see how that chest piece sits." },
+        { id = "h_again2", text = "Talk away; I can polish at the same time." },
       },
       choices = {
         { text = "You didn't take up the hammer yourself?", next = "hammer" },
@@ -940,8 +981,8 @@ P:NPC {
         { id = "h_default", text = "I am Shoma. I sell blades and hafted arms here, and Zendo'jian sells beside me, and between an orc and a troll there is no weapon the Horde carries that we cannot speak for." },
       },
       again = {
-        { id = "h_again", text = "Ask your question, {class}. A weapon is chosen slowly, and so are my answers." },
-        { id = "h_again2", text = "Speak, {class}. I am listening." },
+        { id = "h_again", text = "A weapon is chosen slowly, {class}, and so are my answers." },
+        { id = "h_again2", text = "Yes, {class}? I am listening." },
       },
       choices = {
         { text = "Why call it Arms of Legend?", next = "legend" },
@@ -958,7 +999,7 @@ P:NPC {
       },
     },
     legend = {
-      lines = { { id = "lg_default", text = "Because every orc child knows the names: Gorehowl, the Doomhammer. Those weapons were plain iron once, and it was the hands that carried them which made them more." } },
+      lines = { { id = "lg_default", text = "Ask any orc child for the names: Gorehowl, the Doomhammer. Those weapons were plain iron once. It was the hands that carried them which made them more." } },
       choices = {
         { text = "Have you seen either of them?", next = "seen" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1101,8 +1142,8 @@ P:NPC {
         { id = "h_default", text = "I be Zendo'jian, of the Darkspear. The orcs make a fine axe, I give them dat, but they think a weapon has to stay in your hand, and a troll knows better." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I got all day and so does the rack." },
-        { id = "h_again2", text = "Ask me another, {class}. I got answers all day, ya." },
+        { id = "h_again", text = "Got all day, mon, and so does de rack." },
+        { id = "h_again2", text = "Another one, {class}? I got answers all day, ya." },
       },
       choices = {
         { text = "Why throw a perfectly good weapon away?", next = "throw" },
@@ -1119,7 +1160,7 @@ P:NPC {
       },
     },
     throw = {
-      lines = { { id = "th_default", text = "Because the one ya throw it at stops walking toward you, mon, and that's worth an axe any day. On the islands we hunted raptors with spears, and nobody wanted to be close enough to use a sword on a raptor." } },
+      lines = { { id = "th_default", text = "Good weapon? Ha! On de islands we hunted raptors with spears, mon, and nobody wanted to be close enough to use a sword on a raptor. De one ya throw it at stops walking toward you, and that's worth an axe any day." } },
       choices = {
         { text = "And if you miss?", next = "miss" },
         { text = "Let me ask you about something else.", next = "BACK" },

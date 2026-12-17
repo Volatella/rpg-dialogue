@@ -91,7 +91,7 @@ P:NPC {
     },
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because the Silver Hand was Lordaeron's, and Lordaeron hunted us when we woke. Some of its knights still ride the Plaguelands against us. You call on their Light, and the Dark Lady likes to know whose loyalties outlived the grave." } },
+      lines = { { id = "xfpala_default", text = "Forgive my curiosity; the Dark Lady likes to know whose loyalties outlived the grave. The Silver Hand was Lordaeron's, and Lordaeron hunted us when we woke. Some of its knights still ride the Plaguelands against us, and you call on their Light." } },
       choices = {
         { text = "Mine belong to the Dark Lady. Write that down.", next = "BACK", reply = "Oh, I shall, in my best hand, and the Dark Lady will be pleased to read it. It's always nice to find a paladin who knows which side the grave is on.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My loyalty is to the Light, apothecary. Note that.", next = "BACK", reply = "Noted, and underlined twice. Don't be surprised if someone in Undercity asks you about it one day, paladin, and do try to answer as bravely.", fx = { align = { order = -1 } } },
@@ -208,7 +208,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? I do like a curious mind, while it lasts." },
-        { id = "h_again2", text = "Ask what you will. The pools are patient, and so, I've found, is the grave." },
+        { id = "h_again2", text = "The pools are patient, and so, I've found, is the grave." },
       },
     },
     ne_zamah = {
@@ -237,7 +237,7 @@ P:NPC {
     },
     ne_zamah_why = {
       lines = {
-        { id = "nw_default", text = "Because the first of those wells was filled from the Well of Eternity, if the druids' stories are right, and the elves lived ten thousand years beside them without aging a day. The druids insist their great tree kept them young and not the water, but I've never trusted a druid's account of anything I couldn't put in a flask." },
+        { id = "nw_default", text = "If the druids' stories are right, the first of those wells was filled from the Well of Eternity, and the elves lived ten thousand years beside them without aging a day. The druids insist the great tree kept them young and not the water. I have never trusted a druid's account of anything I couldn't put in a flask." },
       },
       choices = {
         { text = "Hamuul would never let you near a moonwell.", next = "BACK",
@@ -256,7 +256,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because Cairne Bloodhoof, bless his enormous heart, spoke for us when the rest of the Horde would sooner have burned us. The tauren believe we can be healed of our curse, and we are happy to let them believe it." } },
+      lines = { { id = "w_default", text = "Blame Cairne Bloodhoof, bless his enormous heart. He spoke for us when the rest of the Horde would sooner have burned us, and the tauren believe we can be healed of our curse. We are happy to let them believe it." } },
       choices = { { text = "You don't sound like you believe you can be healed.", next = "why_heal" } },
     },
     why_heal = {
@@ -361,7 +361,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I'd hunt beside anyone who respects the beast. The tauren never needed the Light, but I'm curious what it does to a hunter's patience. If it makes you steady, it may do you more good than you think." } },
       choices = {
         { text = "It makes me steady. I'll respect the hunt.", next = "BACK", reply = "Then come hunt with me some cold morning, and we'll see what the Light does when a kodo bull turns. I suspect you'll do well.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'm no hunter, Holt. I'll take what I need.", next = "BACK", reply = "Then you'll find the plains less generous than you think, paladin. The beasts don't care whether you call yourself a hunter, only how you take them.", fx = { align = { honor = -1 } } },
+        { text = "I'm no hunter, Holt. I'll take what I need.", next = "BACK", reply = "The plains are less generous than you think, paladin. The beasts don't care whether you call yourself a hunter, only how you take them.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -369,7 +369,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "More often than their pride would let them say. A plainstrider's kick or a quilboar's spear in the thigh, and they limp up the lift hoping I won't notice. The shaman mend them well enough, but I've seen a troll priest close a wound in a single breath, and it impressed even this old hunter." } },
       choices = {
-        { text = "I'll mend any hunter who limps up that lift.", next = "BACK", reply = "Then you'll be the most popular healer on the bluff, and the hunters will pretend they never needed you. Thank you, from an old hunter who limps too.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll mend any hunter who limps up that lift.", next = "BACK", reply = "Every hunter on the bluff will pretend they never needed you, and then limp straight to your door. Thank you, from an old hunter who limps too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Pain teaches them caution. Let them limp a while.", next = "BACK", reply = "There's truth in it, I'll grant, and I've limped for my own lessons. But a hunter with a festering thigh doesn't learn caution, he learns to die quietly.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -378,7 +378,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "To hunt your enemy as a hunter hunts a kodo, patiently and with respect, and to strike only when the moment is right. The centaur of the Barrens charge without thinking, and the warriors who wait for the charge to break are the ones who win the day." } },
       choices = {
-        { text = "I'll wait for the right moment, Holt.", next = "BACK", reply = "Then you'll outlive the ones who don't, and that's the first lesson of every hunt. Lie in the grass until your legs ache, and then a little longer.", fx = { align = { order = 1 } } },
+        { text = "I'll wait for the right moment, Holt.", next = "BACK", reply = "Wise. The ones who don't wait are the ones I bury, and that's the first lesson of every hunt. Lie in the grass until your legs ache, and then a little longer.", fx = { align = { order = 1 } } },
         { text = "Waiting loses battles. I strike first.", next = "BACK", reply = "Some do, and some battles are won that way, I'll not deny it. But the centaur are counting on you to think like that, and they've been right before.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -390,7 +390,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Patience, respect and a steady hand, in that order. {pet} walks proudly beside you, {class}, and that pride comes from you, so I hope you've earned it." },
       },
       choices = {
-        { text = "I'll honour every beast I take, Holt.", next = "BACK", reply = "Then you'll hunt as a Thunderhorn hunts, whatever blood you carry. The beasts will know it, and the Earth Mother will too.", fx = { align = { honor = 1 } } },
+        { text = "I'll honour every beast I take, Holt.", next = "BACK", reply = "A Thunderhorn could say no better, whatever blood you carry. The beasts will know it, and the Earth Mother will too.", fx = { align = { honor = 1 } } },
         { text = "A good kill is its own honour, Holt.", next = "BACK", reply = "It's half of it, maybe, and the half that young hunters understand best. The other half you'll learn on the day you take one that you shouldn't have.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -401,7 +401,7 @@ P:NPC {
         { id = "xrogue_default", text = "That's true, and I've watched a troll rogue sit so still in the grass that a plainstrider stepped on him. But a hunter is patient so the beast can be honoured, and I'm not sure a rogue is patient for anything but the purse at the end of it." },
       },
       choices = {
-        { text = "Patience for its own sake, then. I'll learn that.", next = "BACK", reply = "Then you'll be a better rogue than most, and maybe a better hunter than some. Come out to the plains with me one dawn, and I'll show you how long a proper stalk can take.", fx = { align = { light = 1 } } },
+        { text = "Patience for its own sake, then. I'll learn that.", next = "BACK", reply = "Learn it and you'll be a better rogue than most, and maybe a better hunter than some. Come out to the plains with me one dawn, and I'll show you how long a proper stalk can take.", fx = { align = { light = 1 } } },
         { text = "The purse at the end is reason enough.", next = "BACK", reply = "For a rogue, perhaps it is, and I'll not tell you how to live. Just don't bring that purse out hunting with me, or the beasts will hear it jingle.", fx = { align = { light = -1 } } },
         { text = "What does the Earth Mother ask of hunters?", next = "mother" },
       },
@@ -421,7 +421,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Hamuul tells no one how to hunt, but his students like to ask, quietly, how many kodo we took this season and whether we spared the calves. I grumble about it and then I count, because they're usually right about what the herds can bear." } },
       choices = {
-        { text = "Someone should keep count, or the herds won't last.", next = "BACK", reply = "That's what the druids say too, and I've stopped arguing with them. A herd counted carefully is a herd that's still there for my grandchildren.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Someone should keep count, or the herds won't last.", next = "BACK", reply = "Aye, the druids say so too, and I've stopped arguing with them. A herd counted carefully is a herd that's still there for my grandchildren.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A hunter's own judgment should be enough, without anyone counting.", next = "BACK", reply = "It should be, and in a good season it is. But hunters are hungry and proud, and pride is a poor counter of calves.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -429,8 +429,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because they smell what doesn't belong in the world, and something on you doesn't belong in it. The Thunderhorns have hunted Mulgore for generations without needing anything from the Twisting Nether, but the Horde takes all kinds, and so will I." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because they smell what doesn't belong in the world, and they can smell your demon from here, so look how the hounds have their hackles up. The Thunderhorns never needed anything from the Twisting Nether to hunt Mulgore, but the Horde takes all kinds, and so will I, if you keep it still." },
+        { id = "xwarlock_default", text = "Beasts know. They smell what doesn't belong in the world, and something on you doesn't. The Thunderhorns have hunted Mulgore for generations without borrowing a thing from the Twisting Nether, but the Horde takes all kinds, and so will I." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They can smell your demon from here. Look at the hounds, hackles up. The Thunderhorns never needed anything from the Twisting Nether to hunt Mulgore, but the Horde takes all kinds, and so will I, if you keep it still." },
       },
       choices = {
         { text = "Then I'll walk slowly, out of respect.", next = "BACK", reply = "The beasts will thank you for it, and so will I. A slow step tells them you mean no harm, even with that thing at your heel.", fx = { align = { light = 1 } } },
@@ -483,8 +483,8 @@ P:NPC {
         { id = "tr_far", when = { minLevel = 40 }, text = "You've come far since Mulgore, and the dust on you is from lands I've only heard of. Ask anyway, for even a Thunderhorn learns something from the questions." },
       },
       again = {
-        { id = "tr_again", text = "What else? The wind's still steady, so we've time." },
-        { id = "tr_again2", text = "Ask on. A question costs nothing, and a wasted arrow costs a supper." },
+        { id = "tr_again", text = "The wind's still steady, so we've time." },
+        { id = "tr_again2", text = "A question costs nothing, and a wasted arrow costs a supper." },
       },
       choices = {
         { text = "Yaw sent me to learn to train my companion.", next = "t_train", when = { minLevel = 10 } },
@@ -514,7 +514,7 @@ P:NPC {
       },
     },
     t_ammo = {
-      lines = { { id = "ta_default", text = "Because an arrow that's loosed is an arrow you must make or buy again, and the hunter who runs out on the plains is a hunter with a stick. Carry a full quiver, or a pouch of shot if you favor the dwarves' rifles, and a little more than you think, because the Barrens never end when you expect." } },
+      lines = { { id = "ta_default", text = "Ever met a hunter on the plains with an empty quiver? He's a hunter with a stick. Every arrow loosed is one you must make or buy again, so carry a full quiver, or a pouch of shot if you favor the dwarves' rifles, and a little more than you think. The Barrens never end when you expect." } },
       choices = {
         { text = "A rifle is loud. Does the Earth Mother mind?", next = "t_rifle" },
         { text = "Back to the road.", next = "t_road" },
@@ -533,7 +533,7 @@ P:NPC {
     },
     t_hunts2 = {
       big = true,
-      lines = { { id = "th2_default", text = "Because a hunter who knows only his own plains thinks the whole world is grass. Melor wants you to learn that the Earth Mother's children are many and strange, and that some of them have gone wrong and must be given back to her." } },
+      lines = { { id = "th2_default", text = "Melor wants your eyes opened. A hunter who knows only his own plains thinks the whole world is grass, and the Earth Mother's children are many and strange. Some have gone wrong and must be given back to her." } },
       choices = {
         { text = "Then I'll hunt only the beasts that have gone wrong.", next = "t_road", reply = "That's Melor's teaching exactly, and he'll be glad to hear it. Tell him I said so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A great hunt is for glory. Let the songs follow.", next = "t_road", reply = "Songs follow the dead more often than the living, hunter. Go for the land, and let glory find you if it wants.", fx = { align = { light = -1 } } },
@@ -592,7 +592,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "My grandfather swore a shaman did it for him once, on a hunt near the Red Rocks, and he never missed again the rest of that day. I think the spirits helped and I think his own patience helped more, and I've never decided which to thank first." } },
       choices = {
-        { text = "Thank the spirits first. They gave him the day.", next = "BACK", reply = "Then you're my grandfather's kind of hunter, and he'd have liked you. The spirits gave him the day, and he gave them thanks before he ate.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Thank the spirits first. They gave him the day.", next = "BACK", reply = "My grandfather would have liked you. The spirits gave him the day, and he gave them thanks before he ate.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Thank his own eye. The spirits get too much credit.", next = "BACK", reply = "You sound like me on a cold morning after a bad hunt. Still, I'd say thank them both, because it costs nothing and the spirits keep score.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -630,7 +630,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Anything that can protect the herd can hurt it. The orcs remember the Light from the camps, where it guarded their cages. Use it to guard the herd, not to cage anyone, and you'll be welcome among my warriors." } },
       choices = {
-        { text = "I'll guard the herd with it, Ker.", next = "BACK", reply = "Then you'll have a place at my fire, and the warriors will learn to trust it. Stand behind the second rank when we drill, and let them see the Light on you when they're tired.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll guard the herd with it, Ker.", next = "BACK", reply = "There's a place at my fire for that, and the warriors will learn to trust it. Stand behind the second rank when we drill, and let them see the Light on you when they're tired.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll use it however the fight requires.", next = "BACK", reply = "The fight always requires more than you think, and that is how the camps were built. Watch yourself, paladin, because the orcs are watching too.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -703,7 +703,7 @@ P:NPC {
         { id = "xmage_default", text = "By standing behind the warriors and burning whatever tries to get past them, which is all a warrior ever asks. The centaur raid the edges of Mulgore and they've learned to fear fire, so use it on them and not on the grass." },
       },
       choices = {
-        { text = "I'll protect the herd, Ker.", next = "BACK", reply = "Then you'll find a place behind my line, and the braves will be glad of it. Only mind their manes; the last mage I drilled singed three of them.", fx = { align = { honor = 1 } } },
+        { text = "I'll protect the herd, Ker.", next = "BACK", reply = "Behind my line, then, and the braves will be glad of it. Only mind their manes; the last mage I drilled singed three of them.", fx = { align = { honor = 1 } } },
         { text = "I'll protect myself first. The herd can follow.", next = "BACK", reply = "The herd doesn't follow a mage who runs, it scatters. Protect yourself, then, but don't be surprised when no one's left to protect you.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -744,7 +744,7 @@ P:NPC {
         { text = "Farewell.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. A warrior should understand before he swings, as the bull knows the ground before he charges." },
+        { id = "h_again", text = "Understand before you swing, as the bull knows the ground before he charges." },
         { id = "h_again2", text = "Something else, young one? The ring will wait for us." },
       },
     },
@@ -754,7 +754,7 @@ P:NPC {
         { id = "wr_default", text = "Every warrior who leaves this ring walks the same road, though each walks it differently. Tell me where you stand on it, and I'll tell you what waits ahead." },
         { id = "wr_low", when = { maxLevel = 9 }, text = "You're young yet, and your road runs no farther than Mulgore's grass. Learn to charge and to make a wound bleed, and at ten I'll send you east to the Barrens." },
       },
-      again = { { id = "wr_again", text = "What else about the road? I've walked most of it myself." } },
+      again = { { id = "wr_again", text = "More about the road? I've walked most of it myself." } },
       choices = {
         { text = "The shield. Who teaches it?", next = "w_shield", when = { minLevel = 10 } },
         { text = "What waits for a warrior at thirty?", next = "w_thirty", when = { minLevel = 28 } },
@@ -809,7 +809,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     careful = {
-      lines = { { id = "c_default", text = "Because a tauren who loses his temper can kill a friend as easily as a foe. Cairne taught us that strength without restraint is only another kind of beast." } },
+      lines = { { id = "c_default", text = "Cairne taught us that strength without restraint is only another kind of beast. A tauren who loses his temper can kill a friend as easily as a foe." } },
       choices = {
         { text = "Restraint is a warrior's real strength.", next = "BACK", reply = "It is, and I wish more of the young bulls understood it before their first real fight. You'll make a fine warrior, if you keep hold of that.", fx = { align = { honor = 1 } } },
         { text = "Some foes deserve no restraint at all.", next = "BACK", reply = "Some, perhaps, and you'll know them when you meet them. But the ones who say so first are usually the ones who lose control of the fight.", fx = { align = { honor = -1 } } },
@@ -819,7 +819,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Every shaman who guards the herd stands close enough to be struck, so yes, learn to take a blow. The Grimtotem out in Stonetalon have shamans of their own, and they won't hesitate to turn the earth on our braves." } },
       choices = {
-        { text = "I'll learn to stand and take a blow for the herd.", next = "BACK", reply = "Then you'll stand with my warriors, and they'll be glad of you. An earth shaman who doesn't flinch is a rare and welcome thing.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll learn to stand and take a blow for the herd.", next = "BACK", reply = "My warriors will be glad of you. An earth shaman who doesn't flinch is a rare and welcome thing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A wise shaman shouldn't be close enough to be hit.", next = "BACK", reply = "Wise, perhaps, until the Grimtotem come over the hill and there's nowhere else to stand. Learn to take a blow anyway, shaman, and pray you never need it.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

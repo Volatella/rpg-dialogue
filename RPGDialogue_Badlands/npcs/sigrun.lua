@@ -35,7 +35,7 @@ P:NPC {
   nodes = {
     dw_titans = {
       lines = {
-        { id = "dw_titans_default", text = "That's what the League scholars were whispering before we ran. They found carvings in Uldaman of stone people they call the earthen, and the more they read, the more those earthen looked like our great-great-grandsires. Feranor says it's nonsense, but he says that about everything he can't hammer." },
+        { id = "dw_titans_default", text = "The League scholars were whisperin' the same before we ran. They found carvings in Uldaman of stone people they call the earthen, and the more they read, the more those earthen looked like our great-great-grandsires. Feranor says it's nonsense, but he says that about everything he can't hammer." },
       },
       choices = {
         { text = "Then dwarves are the titans' heirs. That's worth any risk.", next = "BACK", reply = "Aye, that's how the League sees it, and why they keep sending diggers down there. I'd want the heirs to come back up alive, myself.", fx = { align = { order = 1 } } },
@@ -72,7 +72,7 @@ P:NPC {
           text = "A gnome, and with Gnomeregan gone I'd guess you know what it's like to leave a place in a hurry. We're cousins in that, at least." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for ye, short of feeding ye?" },
+        { id = "h_again", text = "Short of feeding ye, what can I do for ye?" },
         { id = "h_again2", text = "Anything else? I've time, aye, for there's not much to hammer without metal." },
       },
       choices = {
@@ -190,13 +190,13 @@ P:NPC {
         { id = "la_default", text = "Hot by day, cold by night, and dry all the way through, with ogres to the west and drakes to the east and troggs underneath. I came here to dig up history, and so far I've mostly dug up sand." },
       },
       choices = {
-        { text = "Why stay, then?", next = "land_stay" },
+        { text = "What keeps you here, then?", next = "land_stay" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     land_stay = {
       lines = {
-        { id = "ls_default", text = "Because the Prospector won't leave while Hammertoe's in that dig, and I won't leave the Prospector, and somebody has to keep the anvil warm. That's what a camp is, I think: folk who won't leave each other." },
+        { id = "ls_default", text = "That's all a camp is, I think: folk who won't leave each other. The Prospector won't leave while Hammertoe's down in that dig, and I won't leave the Prospector, and someone has to keep the anvil warm." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },

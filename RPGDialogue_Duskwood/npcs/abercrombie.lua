@@ -142,7 +142,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? How lovely, since nobody asks me anything anymore." },
-        { id = "h_again2", text = "Go on, dear. I've time, a great deal of time." },
+        { id = "h_again2", text = "Stay a while, dear. I've time, a great deal of time." },
       },
       choices = {
         { text = "The trees around your shack are dead, and not from age.", next = "druid_talk", when = { class = "DRUID" } },
@@ -277,7 +277,7 @@ P:NPC {
     },
     priest_grave = {
       lines = {
-        { id = "pg_default", text = "Because I asked you nicely, dear, and because you'd only be disappointed. It's a very plain grave, since all the effort went elsewhere." },
+        { id = "pg_default", text = "You'd only be disappointed, dear, and I did ask you nicely. It's a very plain grave. All the effort went elsewhere." },
       },
       choices = {
         { text = "The dead should be left to rest.", next = "BACK", reply = "Rest is exactly what she's getting, dear, a very long and peaceful rest. I'd never disturb her, never, I promise you.", fx = { affinity = -1, align = { light = 1 }, trait = { pious = 1 } } },

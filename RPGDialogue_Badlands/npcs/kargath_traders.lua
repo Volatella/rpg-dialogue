@@ -92,8 +92,8 @@ P:NPC {
           text = "A tauren, and you're sweating like the rest of us, I see. Even the plains of Mulgore have more water than this place, so I'm told." },
       },
       again = {
-        { id = "h_again", text = "What else? The trough needs filling." },
-        { id = "h_again2", text = "Ask, then, but stay in the shade." },
+        { id = "h_again", text = "The trough needs filling. Speak while I fill it." },
+        { id = "h_again2", text = "Stay in the shade while we talk." },
       },
       choices = {
         { text = "Do the war wolves come back hurt from fighting the Dark Irons?", next = "gw_wolves" },
@@ -177,7 +177,7 @@ P:NPC {
       lines = { { id = "wad_default", text = "Then the beasts go first, back to Orgrimmar, because I won't watch them die of thirst for the sake of a flag. The Warlord might keep the grunts here, but he'll be keeping them without wolves." } },
       choices = {
         { text = "The beasts come first. You're right, Greth.", next = "BACK", reply = "At least someone sees sense. The Warlord will curse me for it, but he can curse me from the back of a living wolf.", fx = { align = { light = 1 } } },
-        { text = "The outpost comes first. The beasts can suffer with us.", next = "BACK", reply = "Then you can carry the grunts' packs yourself when the wolves drop, and we'll see how far you get.", fx = { align = { light = -1 } } },
+        { text = "The outpost comes first. The beasts can suffer with us.", next = "BACK", reply = "Carry the grunts' packs yourself when the wolves drop, and we'll see how far you get.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -245,6 +245,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    sq_stock = {
+      lines = {
+        { id = "sq_stock_d", narr = "She drums her fingers on the counter, as if counting crates.", text = "Half of it comes in by wind rider from Orgrimmar, packed in straw and overpriced before it lands. The rest I make or mend myself, from basilisk hide and coyote leather and whatever the scouts carry back from the ridge. A good part of that comes off the dead, and I don't pretend otherwise." },
+      },
+      choices = {
+        { text = "You work basilisk hide yourself?", next = "sq_hide" },
+        { text = "What do the scouts carry back from the ridge?", next = "sq_ridge" },
+        { text = "Gear from the fallen belongs to the Force's quartermaster.", next = "sq_quarter", fx = { align = { order = 1 } } },
+        { text = "Whoever finds it in the dust has earned it.", next = "sq_finder", fx = { align = { order = -1 } } },
+        { text = "Let me take this in another direction.", next = "BACK" },
+      },
+    },
+    sq_hide = {
+      lines = { { id = "sq_hide_d", text = "I do, at night, when the heat's off and the flies have gone to sleep. Basilisk scale is too stiff for a jerkin, but it makes a fine bracer, and it turns a knife better than anything Orgrimmar sends me. I scrape it with a river stone, because a steel blade just slides off." } },
+      choices = {
+        { text = "I'd like a pair of those bracers someday.", next = "BACK", reply = "Then live long enough to come back for them.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    sq_ridge = {
+      lines = { { id = "sq_ridge_d", text = "Dark Iron gear, mostly, and it's good work, I'll give the dwarves that much. I strip the runes off anything that looks cursed and sell the rest at a fair price, because a Dark Iron axe cuts a Dark Iron throat just as well as it ever cut ours." } },
+      choices = {
+        { text = "There's a kind of justice in that.", next = "BACK", reply = "There's profit in it, which is the kind of justice I prefer." },
+        { text = "I'd rather talk of something else.", next = "BACK" },
+      },
+    },
+    sq_quarter = {
+      lines = { { id = "sq_quarter_d", text = "The Warlord says the same, and that's where it goes first, every piece. He takes what the grunts need and sells me the rest, and I sell it back to them, and everyone pretends that's an efficient way to run a war. It is, more or less, because nobody fights over a dead orc's boots." } },
+      choices = {
+        { text = "Order keeps the peace, even over boots.", next = "BACK", reply = "It does. Kargath has enough fights without starting them over the dead.", fx = { affinity = 1 } },
+        { text = "Let me ask about something different.", next = "BACK" },
+      },
+    },
+    sq_finder = {
+      lines = { { id = "sq_finder_d", text = "You've never seen two grunts beat each other bloody over a dead orc's belt buckle, which I have, twice, in this very yard. The Warlord takes the gear first so it doesn't happen again, and I'll not argue with him, whatever I think of his prices." } },
+      choices = {
+        { text = "Maybe the grunts had the right of it.", next = "BACK", reply = "Maybe. Neither of them could walk for a week, so they both lost." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
     kargath = {
       lines = {
         { id = "ka_default", text = "It's an outpost, not a market, and that suits me, because every soul here needs what I sell. Grawl has the general goods, Greth has the stables, and Shul'kar has the inn, so between us nobody leaves Kargath short." },
@@ -295,7 +335,7 @@ P:NPC {
     },
     xhunter = {
       lines = {
-        { id = "xh_default", text = "Then you want horn and sinew, not plain wood, and a string you wax every night. I keep the good ones wrapped in the cellar, because a bow left on the rack here cracks within the month." },
+        { id = "xh_default", text = "You want horn and sinew, not plain wood, and a string you wax every night. I keep the good ones wrapped in the cellar, because a bow left on the rack here cracks within the month." },
       },
       choices = {
         { text = "Bring one up from the cellar.", next = "BUSINESS" },
@@ -313,11 +353,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Make it quick; it's hot." },
-        { id = "h_again2", text = "Go on, then, but make it worth the shade you're standing in." },
-        { id = "h_again3", text = "Ask, then, but stand in the shade while you do it." },
+        { id = "h_again2", text = "Make it worth the shade you're standing in." },
+        { id = "h_again3", text = "Get into the shade while you talk." },
       },
       choices = {
         { text = "Show me what you've got.", next = "BUSINESS" },
+        { text = "Where does your stock come from, this far from anywhere?", next = "sq_stock" },
         { text = "What's the heat do to armor?", next = "heat" },
         { text = "Who buys from you?", next = "buyers" },
         { text = "Why don't you haggle?", next = "haggle" },
@@ -366,7 +407,7 @@ P:NPC {
 
     haggle = {
       big = true,
-      lines = { { id = "ha_default", text = "Because haggling's a game, and I've no time for games in a place where people die if they're slow. I set a fair price, and if you don't like it, there's no other merchant for a day in any direction." } },
+      lines = { { id = "ha_default", text = "Haggling is a game, and I have no time for games where slow people die. My price is fair. If you don't like it, the next merchant is a day's walk in any direction. Enjoy the walk." } },
       choices = {
         { text = "A fair price for everyone. That's honest trade.", next = "BACK", reply = "It is, and you'd be surprised how few people see it that way. Buy what you need and keep your coin for the road.", fx = { align = { honor = 1 } } },
         { text = "No other merchant? Then you could charge double.", next = "BACK", reply = "I could, and then nobody would trust my prices again. A fair price is how I stay in business when the road gets dangerous.", fx = { align = { honor = -1 } } },

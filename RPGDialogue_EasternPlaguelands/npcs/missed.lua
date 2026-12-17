@@ -95,7 +95,7 @@ P:NPC {
         { id = "yh_mage", when = { class = "MAGE" }, text = "I am Adon, of Quel'Thalas, beyond that gate. A mage, I see. You will have felt it, then, the thread of the Sunwell's power that no longer reaches this far south. I was abroad when the Scourge came, and I have been waiting to go home since." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask of a man with nothing but time?" },
+        { id = "h_again", text = "A man with nothing but time can always spare some of it." },
         { id = "h_again2", text = "Do go on. Conversation is rare at this end of the road." },
       },
       choices = {
@@ -132,7 +132,7 @@ P:NPC {
       },
     },
     gate = {
-      lines = { { id = "gate_default", text = "Because those who survived within have no reason left to trust what walks up from the south. I cannot blame them, having walked up from the south myself and seen what else is on the road." } },
+      lines = { { id = "gate_default", text = "I cannot blame them. Those who survived within have no reason left to trust what walks up from the south, and I walked up from the south myself, and I saw what else is on the road." } },
       choices = {
         { text = "Have you called to them?", next = "called" },
         { text = "There's another matter I'd like to raise.", next = "BACK" },

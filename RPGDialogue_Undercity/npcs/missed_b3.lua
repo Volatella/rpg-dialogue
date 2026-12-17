@@ -91,7 +91,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "State the rest of it, {class}. My recruits slack the moment I stop watching them." },
-        { id = "h_again2", text = "Go on, {class}. I'm listening, and I'm counting the watch while I do." },
+        { id = "h_again2", text = "I'm listening, {class}, and I'm counting the watch while I do." },
       },
       choices = {
         { text = "Every name on the casualty roll deserves to be recorded properly.", next = "BACK", reply = "It does. I write them carefully, every one. It's all I can do for them.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -136,7 +136,7 @@ P:NPC {
       lines = { { id = "sr_b_default", text = "A sergeant in the Lordaeron foot, keeping the muster roll at the garrison by Andorhal. I counted men going out and men coming back for eleven years, and the difference was always somebody's son. Nothing about the job has changed except the uniform." } },
       choices = {
         { text = "Andorhal? The Scourge holds it now.", next = "sr_andorhal" },
-        { text = "I've served at the Bulwark myself.", next = "BACK", when = { minLevel = 50 }, reply = "Then you're on my roll somewhere, and I'm glad to see you still standing." },
+        { text = "I've served at the Bulwark myself.", next = "BACK", when = { minLevel = 50 }, reply = "You're on my roll somewhere, then, and I'm glad to see you still standing." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -218,7 +218,7 @@ P:NPC {
     },
     x3_charm2 = {
       lines = {
-        { id = "x3_charm2_1", text = "Because every charm in this drawer is a small portrait of someone's fear, and when I know what a people feared, I understand them a little. The Lordaeron ones are all against plague and murrain and failed harvests, which tells you what we were afraid of, and that we were right to be." },
+        { id = "x3_charm2_1", text = "Look in this drawer: every charm is a small portrait of someone's fear, and when I know what a people feared, I understand them a little. The Lordaeron ones are all against plague and murrain and failed harvests, which tells you what we were afraid of, and that we were right to be." },
       },
       choices = {
         { text = "A collector of fears. Something else, Silas.", next = "BACK" },
@@ -250,7 +250,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more? Don't lean on the table, the medals don't like it." },
-        { id = "h_again2", text = "Ask, then. I'm in no haste." },
+        { id = "h_again2", text = "I'm in no haste, so take what time you like." },
       },
       choices = {
         { text = "What sort of relics?", next = "relics" },
@@ -361,7 +361,7 @@ P:NPC {
       },
       choices = {
         { text = "Snares and people. A fair comparison. Something else.", next = "BACK" },
-        { text = "I set traps myself.", next = "BACK", when = { class = "HUNTER" }, reply = "Then you'll know a trap set in anger never catches anything. Set them bored, and you'll eat." },
+        { text = "I set traps myself.", next = "BACK", when = { class = "HUNTER" }, reply = "A trap set in anger never catches anything, as you'll know. Set them bored, and you'll eat." },
       },
     },
     x3_safe = {
@@ -376,7 +376,7 @@ P:NPC {
     },
     x3_safe2 = {
       lines = {
-        { id = "x3_safe2_1", text = "Because the ones who tell me they feel safe everywhere are the ones I wouldn't share a ditch with. You learn quickly, out there, that the person who stays a little afraid is the one who's still there in the morning." },
+        { id = "x3_safe2_1", text = "Out there, the person who stays a little afraid is the one who's still there in the morning. The ones who tell me they feel safe everywhere are the ones I wouldn't share a ditch with." },
       },
       choices = {
         { text = "A little fear, then. Something else.", next = "BACK" },
@@ -407,8 +407,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Susan Tillinghast. I walk the quarter because I can't abide standing in one place, which is a habit from the months I spent in the Tirisfal woods with the Scourge on one side and the Scarlets on the other." },
       },
       again = {
-        { id = "h_again", text = "What else? Walk with me, I don't stop for long." },
-        { id = "h_again2", text = "Go on, and keep your voice down; the canal carries it further than you think." },
+        { id = "h_again", text = "Walk with me if there's more. I don't stop for long." },
+        { id = "h_again2", text = "Keep your voice down; the canal carries it further than you think." },
       },
       choices = {
         { text = "How did you survive out there?", next = "survive" },
@@ -433,7 +433,7 @@ P:NPC {
       choices = { { text = "A hard way to learn it. Something else.", next = "BACK" } },
     },
     quarter = {
-      lines = { { id = "q_default", text = "Because the people here watch their own backs, and I understand that better than I understand the Trade Quarter's chatter. The Deathstalkers leave me alone, and now and then one of them asks me how to cross open ground at night." } },
+      lines = { { id = "q_default", text = "Backs to the wall, every one of them, and I understand that better than I understand the Trade Quarter's chatter. The Deathstalkers leave me alone, and now and then one of them asks me how to cross open ground at night." } },
       choices = {
         { text = "And what do you tell them?", next = "night" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -466,7 +466,7 @@ P:NPC {
       lines = { { id = "st_s_default", text = "The Deathguard say they ought to be put down, every one, before the Scourge finds a use for them. I was mindless once and somebody spared me long enough to wake. I don't know which side of that I'd choose." } },
       choices = {
         { text = "Put them down. Mercy now stops the Scourge later.", next = "BACK", reply = "A clean answer, and probably the right one. I still can't do it myself.", fx = { align = { honor = -1 } } },
-        { text = "Give them the chance you were given.", next = "BACK", reply = "That's what I'd want for them. The woods taught me it seldom comes.", fx = { align = { honor = 1 } } },
+        { text = "Give them the chance you were given.", next = "BACK", reply = "I'd want the same for them. The woods taught me it seldom comes.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -531,7 +531,7 @@ P:NPC {
     },
     x3_behind2 = {
       lines = {
-        { id = "x3_behind2_1", text = "Because I promised myself, on my first day here, that I'd learn this shelf by heart before I learned anything else, and I'm on the last row. When I can name every spine without looking, I'll turn round, and I find I'm in no hurry to finish." },
+        { id = "x3_behind2_1", text = "I promised myself, on my first day here, that I'd learn this shelf by heart before I learned anything else, and I'm on the last row. When I can name every spine without looking, I'll turn round. I find I'm in no hurry to finish." },
       },
       choices = {
         { text = "Take your time, then. Something else.", next = "BACK" },
@@ -609,7 +609,7 @@ P:NPC {
       lines = { { id = "tg_t_default", text = "Whether a Gilnean alchemist wrote anything on bone-softening agents before the Greymane Wall went up. The apothecaries want to know, and they want to know by tomorrow, and the index was compiled by a man who could not spell Gilneas." } },
       choices = {
         { text = "Do the apothecaries tell you why they need it?", next = "tg_why" },
-        { text = "I'm an alchemist myself.", next = "BACK", when = { profession = "Alchemy" }, reply = "Then you'll know how often the old recipes were simply wrong. I find that comforting." },
+        { text = "I'm an alchemist myself.", next = "BACK", when = { profession = "Alchemy" }, reply = "You'll know how often the old recipes were simply wrong. I find that comforting." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -689,7 +689,7 @@ P:NPC {
     },
     x3_good2 = {
       lines = {
-        { id = "x3_good2_1", text = "Because the Sergeant says so every morning, and Alyssa says so when he isn't there, and even the dummy seems to think so, the way it leans. Eldin says I'm improving by about three parts in a hundred each week, which he meant kindly, though I've no idea if that's good." },
+        { id = "x3_good2_1", text = "Ask anyone. The Sergeant says so every morning, Alyssa says so when he isn't there, and even the dummy seems to think so, the way it leans. Eldin says I'm improving by about three parts in a hundred each week, which he meant kindly, though I've no idea if that's good." },
       },
       choices = {
         { text = "Three in a hundred adds up. Keep at it. Something else.", next = "BACK" },
@@ -720,8 +720,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Travist Bosk, recruit, though the Sergeant mostly calls me 'Bosk, you're late.' I'm training for the Deathguard with Alyssa Blaye and Eldin Partridge, and I'm the worst of us three, but I'm less the worst than I was." },
       },
       again = {
-        { id = "h_again", text = "What else? I have to keep my feet moving while you ask, or he'll notice." },
-        { id = "h_again2", text = "Go on, quickly, he's looking the other way." },
+        { id = "h_again", text = "I have to keep my feet moving while you ask, or he'll notice." },
+        { id = "h_again2", text = "Quickly, he's looking the other way." },
       },
       choices = {
         { text = "I'd rather learn the drill properly than look good doing it.", next = "BACK", reply = "Me too. Only the Sergeant wants both, and I've only got the first.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -821,7 +821,7 @@ P:NPC {
   nodes = {
     x3_grin = {
       lines = {
-        { id = "x3_grin_1", text = "Because it's the only way I can tell I'm still in here, I think, when something hits me and I feel it in my teeth. In the Lich King's ranks nothing hurt and nothing mattered, and now a ghoul's claw rattles my jaw and I could laugh with the joy of it." },
+        { id = "x3_grin_1", text = "When I feel it in my teeth, I know I'm still in here, I think. In the Lich King's ranks nothing hurt and nothing mattered, and now a ghoul's claw rattles my jaw and I could laugh with the joy of it." },
       },
       choices = {
         { text = "Does Edward understand that?", next = "x3_grin2" },
@@ -842,8 +842,8 @@ P:NPC {
         { id = "x3_joy_1", text = "Every bout, if I'm honest, and that frightens Edward more than the abomination does. What about you, {class}: do you go looking for the next fight because you need to, or because you like it?" },
       },
       choices = {
-        { text = "Because it needs doing. Nothing more.", next = "BACK", reply = "That's Edward's answer, near enough. You'd get on, the pair of you, standing very still together.", fx = { trait = { stern = 1 } } },
-        { text = "Because I love it, same as you.", next = "BACK", reply = "Ha! Then come down on the sand one day and grin with me, and we'll give Gossom something to shout about.", fx = { trait = { brave = 1 } } },
+        { text = "It needs doing. Nothing more.", next = "BACK", reply = "That's Edward's answer, near enough. You'd get on, the pair of you, standing very still together.", fx = { trait = { stern = 1 } } },
+        { text = "I love it, same as you.", next = "BACK", reply = "Ha! Then come down on the sand one day and grin with me, and we'll give Gossom something to shout about.", fx = { trait = { brave = 1 } } },
         { text = "Is it wrong to love it?", next = "x3_joy2" },
       },
     },
@@ -868,7 +868,7 @@ P:NPC {
     },
     w3_why = {
       lines = {
-        { id = "w3_why_1", text = "Because he was only what I'd been, a man trying to get home to someone. I'm not sorry I won, mind, but I made Malach tell me his name afterwards so I could remember it, and I do." },
+        { id = "w3_why_1", text = "Enemy? He was only what I'd been, a man trying to get home to someone. I'm not sorry I won, mind, but I made Malach tell me his name afterwards so I could remember it, and I do." },
       },
       choices = {
         { text = "That's to your credit, Tyler. Something else.", next = "BACK" },
@@ -878,7 +878,7 @@ P:NPC {
       lines = { { id = "ydesert_x", text = "Did he now? He's right. I ran from the Andorhal garrison to warn my mum about the grain. I got there three days too late. Edward covered for me, and I owe him every fight I'll ever win." } },
       choices = {
         { text = "You owe Edward the truth, and the captains deserved it too.", next = "BACK", reply = "Maybe. The captains are all dead, though, and Edward still gets it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Running home was right. Your mother mattered more than any garrison.", next = "BACK", reply = "That's what I tell myself every night, and I nearly believe it.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Running home was right. Your mother mattered more than any garrison.", next = "BACK", reply = "Thank you. I nearly believe it, most nights.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Did you find your mother?", next = "ymum" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -902,8 +902,8 @@ P:NPC {
         { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue, watching me. I like that. You see the feint before the crowd does, don't you?" },
       },
       again = {
-        { id = "h_again", text = "What else? One eye on the gate while you ask, mind, the other on Edward." },
-        { id = "h_again2", text = "Go on, I've got until the next one stands up." },
+        { id = "h_again", text = "One eye on the gate while you ask, mind, the other on Edward." },
+        { id = "h_again2", text = "I've got until the next one stands up. Make it count." },
       },
       choices = {
         { text = "What does Malach send against you?", next = "sends" },
@@ -1020,7 +1020,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ybehind = {
-      lines = { { id = "ybehind_x", text = "Because if anything goes wrong in the circle, the demon looks at the front row first. I've studied that very carefully. It's my most reliable finding to date." } },
+      lines = { { id = "ybehind_x", text = "Watch the front row next time something goes wrong in the circle; the demon looks at them first. I've studied that very carefully. It's my most reliable finding to date." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     hello = {
@@ -1031,7 +1031,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Quietly, if you would, she's started the next circle." },
-        { id = "h_again2", text = "Ask, but I may have to stop and write." },
+        { id = "h_again2", text = "I may have to stop and write, but carry on." },
       },
       choices = {
         { text = "No power of your own?", next = "power" },
@@ -1053,7 +1053,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because I was a notary, and I have never been frightened of a contract. Mistress Pruitt says every binding is an agreement with terms, and that most warlocks who come to grief did so because they failed to read what they'd signed." } },
+      lines = { { id = "w_default", text = "Contracts never frightened me; I was a notary. Mistress Pruitt says every binding is an agreement with terms, and that most warlocks who come to grief did so because they failed to read what they'd signed." } },
       choices = { { text = "Then you may outlast them all. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     demon = {
@@ -1155,7 +1155,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Good, I like them, as long as they're not Adrian's." },
-        { id = "h_again2", text = "Go on, and be precise, please." },
+        { id = "h_again2", text = "Precision, please, if there's more." },
       },
       choices = {
         { text = "What does Mistress Pruitt teach?", next = "teach" },

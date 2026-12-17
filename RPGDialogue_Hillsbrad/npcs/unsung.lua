@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "The old ones touch the post at the end of the pier and say a word to the Light, and the young ones laugh at them until their first storm. I sell them all the same line, but I notice it's the praying ones who keep coming back for more." } },
       choices = {
         { text = "Faith keeps them steady when the sea doesn't.", next = "BACK", reply = "It does, and I've seen it work on the worst nights. I touch that post myself, though I'd never admit it to the young ones.", fx = { align = { light = 1 } } },
-        { text = "Good line keeps them alive. The praying's just comfort.", next = "BACK", reply = "That's what I tell them too, but I notice they all touch the post after their first storm. Comfort's not nothing on a dark sea.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Good line keeps them alive. The praying's just comfort.", next = "BACK", reply = "True enough, but I notice they all touch the post after their first storm. Comfort's not nothing on a dark sea.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "He'd be heartbroken, though he'd never show it, since he believes fishing is about patience, not power. I tell him the fish don't care how they're caught, and he tells me that's why I'll never understand fishing." } },
       choices = {
         { text = "Donald's right. The waiting is half the pleasure.", next = "BACK", reply = "You'll make his day if you tell him that yourself. Mind you, he'll keep you talking about patience till the tide comes in.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The fish don't care how they're caught. Neither do I.", next = "BACK", reply = "That's what I keep telling him! Don't let him hear you, though, or I'll never hear the end of it.", fx = { align = { light = -1 } } },
+        { text = "The fish don't care how they're caught. Neither do I.", next = "BACK", reply = "Ha! Don't let him hear you, though, or I'll never hear the end of it.", fx = { align = { light = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -140,8 +140,8 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "You've the look of someone who doesn't fish for pleasure. You'll want the sturdy line, I'd guess, because something tells me you won't be patient with the snags." },
       },
       again = {
-        { id = "h_again", text = "What else, love? The tide waits for no one, but I can." },
-        { id = "h_again2", text = "Go on, ask, and I'll keep sorting hooks while you do." },
+        { id = "h_again", text = "The tide waits for no one, love, but I can." },
+        { id = "h_again2", text = "I'll keep sorting hooks while you ask." },
       },
       choices = {
         { text = "Show me what you've got.", next = "BUSINESS" },
@@ -172,7 +172,7 @@ P:NPC {
     },
     donald_guess = {
       lines = {
-        { id = "dg_default", text = "That's what Brewmeister Bilger thinks, and Barkeep Kelly thinks we're brother and sister, and Magistrate Maleb once asked me in court, which I didn't answer either. Keep guessing; it does you credit." },
+        { id = "dg_default", text = "Brewmeister Bilger thinks so, and Barkeep Kelly thinks we're brother and sister, and Magistrate Maleb once asked me in court, which I didn't answer either. Keep guessing; it does you credit." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Tarren Mill should be taken back.", next = "BACK", reply = "A lot of folk here say the same, and the Marshal hears it every night. I only hope it's somebody else's son who goes to take it.", fx = { align = { order = 1 }, trait = { brave = 1 } } },
-        { text = "Fighting over a hill won't heal those farms.", next = "BACK", reply = "That's what I keep thinking, and nobody wants to hear it. Swords don't plant crops, and the farmers need help more than glory.", fx = { align = { order = -1 } } },
+        { text = "Fighting over a hill won't heal those farms.", next = "BACK", reply = "I keep thinking so, and nobody wants to hear it. Swords don't plant crops, and the farmers need help more than glory.", fx = { align = { order = -1 } } },
         { text = "It must have hurt your trade.", next = "tense_trade" },
       },
     },
@@ -301,7 +301,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the Syndicate holds most of the hills, the ogres hold the rest, and the Forsaken have been poisoning the springs. I pay a premium for anything a gatherer manages to bring down alive, and they don't always come back." } },
+      lines = { { id = "xmage_default", text = "Who's left to gather them? The Syndicate holds most of the hills, the ogres hold the rest, and the Forsaken have been poisoning the springs. I pay a premium for anything a gatherer manages to bring down alive, and they don't always come back." } },
       choices = {
         { text = "Then I'll gather what I need myself. Easier on everyone.", next = "BACK", reply = "You'd save me a fortune, and I'd buy what you can spare. Stay clear of the springs near the Mill, though.", fx = { align = { order = -1 } } },
         { text = "The Syndicate must be driven out of the hills. I'll help.", next = "BACK", reply = "Would you? Every gatherer in Southshore would bless your name, and so would I. Mind the ogres while you're up there.", fx = { affinity = 1, align = { order = 1 } } },
@@ -343,7 +343,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Is there something else, friend?" },
-        { id = "h_again2", text = "Ask what you like. I'm only sorting stock, and it calms the nerves." },
+        { id = "h_again2", text = "I'm only sorting stock, and it calms the nerves." },
       },
       choices = {
         { text = "Let me see your stock.", next = "BUSINESS" },
@@ -388,7 +388,7 @@ P:NPC {
     },
     herbs_farms = {
       lines = {
-        { id = "hf_default", text = "Because whatever's making the cattle sick is in the ground or the water, and herbs drink both. I've thrown out two batches already that came from there, and one of them was black at the root." },
+        { id = "hf_default", text = "Black at the root, one of them was. I've thrown out two batches from there already. Whatever's making the cattle sick is in the ground or the water, and herbs drink both." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -463,7 +463,7 @@ P:NPC {
         { text = "A trader should never water the dye to stretch the barrel.", next = "BACK", reply = "No, and I never have, because the whole town would see it on their washing within a week.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Water the dye a little. Nobody can tell until it fades.", next = "BACK", reply = "They can tell when it fades, love, and Southshore folk have long memories for faded shirts.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Old fears aren't foolish, Micha. Listen to the town.", next = "BACK", reply = "They're not foolish, no, and I lost an uncle to that war myself. Still, a totem never burned a farm, and I'll think on it.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Coin is coin. Don't let the town tell you otherwise.", next = "BACK", reply = "That's what I said! And a dwarf's money spends the same as a man's, as the Wildhammer remind me every time they come through.", fx = { align = { order = -1 } } },
+        { text = "Coin is coin. Don't let the town tell you otherwise.", next = "BACK", reply = "Exactly! And a dwarf's money spends the same as a man's, as the Wildhammer remind me every time they come through.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -472,7 +472,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "From the hills, mostly, and from the hunters who bring in the deer and the bears. There are fewer of both these days, and the price is going up, which is good for me and bad for everyone else." } },
       choices = {
         { text = "Then hunt fewer. The hills need their beasts.", next = "BACK", reply = "Fewer hunters means fewer hides, and fewer hides means a hungry trader, but I see what you mean. Maybe I'll pay more and buy less.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "People need leather. The hunters should take what they need.", next = "BACK", reply = "That's what I say, and so do the soldiers who need the jerkins. The hills have been giving for a long time; they'll keep giving.", fx = { align = { order = -1 } } },
+        { text = "People need leather. The hunters should take what they need.", next = "BACK", reply = "Agreed, and so do the soldiers who need the jerkins. The hills have been giving for a long time; they'll keep giving.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -481,7 +481,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The careful ones do, and the rest wait until something falls off in the middle of a fight. Kundric Zanden, our town historian, swears a lost buckle once decided a battle in these hills, and I don't believe him, but I've sold more buckles since he started telling it." } },
       choices = {
         { text = "Mend your gear every night. Discipline keeps you alive.", next = "BACK", reply = "Kundric would agree with you, and he'd tell you about the buckle for an hour. I sell needle and thread right here, if you want them.", fx = { align = { order = 1 } } },
-        { text = "Gear breaks. A good fighter adapts and keeps swinging.", next = "BACK", reply = "That's what they all say until it's their strap that snaps. Still, you've the look of someone who'd keep swinging regardless.", fx = { align = { order = -1 } } },
+        { text = "Gear breaks. A good fighter adapts and keeps swinging.", next = "BACK", reply = "They all say so until it's their strap that snaps. Still, you've the look of someone who'd keep swinging regardless.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Micha.", next = "BACK" },
       },
     },
@@ -540,7 +540,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Runecloth and silk, mostly, for robes, and dyes so dark I've had to send to Menethil for them twice. Your demon seems to approve of the black, judging by how it's watching the bolt, and I'll not ask why, since a sale's a sale and the Menethil cart doesn't run on curiosity." },
       },
       choices = {
-        { text = "Honest robes for honest coin. I've nothing to hide.", next = "BACK", reply = "Then you'll be my favourite sort of customer. Pay in silver and nobody here will ask a thing.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Honest robes for honest coin. I've nothing to hide.", next = "BACK", reply = "My favourite sort of customer! Pay in silver and nobody here will ask a thing.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Best not to ask, Micha. Keep it that way.", next = "BACK", reply = "I'd planned to, friend. What folk wear in the privacy of their own homes is none of a trader's business.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Micha.", next = "BACK" },
       },
@@ -562,7 +562,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "I sell to every trade that walks in, but I'll say now that I've no use for anything that whispers, so if you're selling, I'm not buying." },
       },
       again = {
-        { id = "h_again", text = "Ask on; I've a cart to unload, but my tongue works fine while I do." },
+        { id = "h_again", text = "I've a cart to unload, but my tongue works fine while I do." },
         { id = "h_again2", text = "Anything else you need? Mind the left wheel, for it's squealed since Hillsbrad and the mule hates it more than I do." },
       },
       choices = {
@@ -614,7 +614,7 @@ P:NPC {
         { id = "cs_default", text = "Alterac's old nobility and the thieves who work for them, holed up in Durnholde Keep. They call it reclaiming their lands, and everyone else calls it banditry, and I call it a tax I never voted for." },
       },
       choices = {
-        { text = "They're no better than bandits.", next = "BACK", reply = "That's what Southshore says too, and they're none of them wrong. I just wish the bandits would stop robbing my carts.", fx = { align = { order = 1 } } },
+        { text = "They're no better than bandits.", next = "BACK", reply = "Southshore says so too, and they're none of them wrong. I just wish the bandits would stop robbing my carts.", fx = { align = { order = 1 } } },
         { text = "Maybe they have a claim, after what Alterac lost.", next = "BACK", reply = "A claim, maybe, but they sold their kingdom to the orcs, and that's a hard thing to forgive. Not that they'd ask me.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -682,7 +682,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Only what's lyin' about and nobody's usin', buddy, like fallen branches, dropped arrows and the odd lost boot, and every one of 'em's pure profit. I'm a merchant, not a logger, and I'd never cut down a tree when there's one already lyin' on the ground." } },
       choices = {
-        { text = "The dead don't need their boots. Scavenge away.", next = "BACK", reply = "That's what I tell the guards every time, pal. Boots don't care who wore 'em, and the profit margin on a free boot is fantastic.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The dead don't need their boots. Scavenge away.", next = "BACK", reply = "I tell the guards so every time, pal. Boots don't care who wore 'em, and the profit margin on a free boot is fantastic.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Even fallen wood feeds the forest. Leave it be.", next = "BACK", reply = "Feeds the forest, huh? The forest ain't payin' me, buddy, but I'll leave a few sticks for it, outta professional courtesy.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -722,7 +722,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "A priest in Southshore, technically, 'cause I left a sack of it outside the chapel durin' a service and nobody can prove the blessin' didn't reach it, which is good enough to print on the label. Tarren Mill won't buy it, of course, since the Forsaken don't care for holy anything, so you're my only market, customer." } },
       choices = {
         { text = "Selling false blessings is a sin, Zixil.", next = "BACK", reply = "A sin? Bah, the customers are happy, the priest's none the wiser, and the Light ain't sent me a bill yet. I'll call that a blessing.", fx = { align = { light = 1 } } },
-        { text = "Folk find comfort either way, and I see no harm in it.", next = "BACK", reply = "That's what I keep sayin', pal! Comfort's a product like any other, and I've got a whole sack of it out back.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Folk find comfort either way, and I see no harm in it.", next = "BACK", reply = "Now you're talkin', pal! Comfort's a product like any other, and I've got a whole sack of it out back.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -788,7 +788,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! You walk the road between the hills too, I bet, so you know how lonely it gets out there, buddy, and lonely roads mean nobody undercuttin' my prices." },
       },
       again = {
-        { id = "h_again", text = "What else, customer? Talk while you walk, 'cause I got a schedule and the schedule's got a schedule." },
+        { id = "h_again", text = "Talk while you walk, customer, 'cause I got a schedule and the schedule's got a schedule." },
         { id = "h_again2", text = "Anything else, buddy? The robots are gettin' bored, and a bored robot is how my last cart caught fire." },
       },
       choices = {

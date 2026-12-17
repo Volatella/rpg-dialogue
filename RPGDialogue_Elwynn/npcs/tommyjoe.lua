@@ -55,13 +55,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Better than my family does, because the water doesn't run home and tell Ma everything it sees. I've told it a good few things this spring, and it hasn't once called me a fool." } },
       choices = {
         { text = "Tell your family, Tommy Joe. Hiding only feeds the feud.", next = "BACK", reply = "You sound like the river, only it's never said that to me. I'll think on it, I promise, but not today.", fx = { align = { order = 1 } } },
-        { text = "Love needs nobody's blessing. Keep meeting her by the river.", next = "BACK", reply = "That's what I keep telling myself, and it's lovely to hear somebody else say it. I'll see her at dusk, same as always.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Love needs nobody's blessing. Keep meeting her by the river.", next = "BACK", reply = "Oh, it's lovely to hear somebody else say it. I'll see her at dusk, same as always.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because of Maybell Maclure, of course, and because half the valley thinks a Stonefield and a Maclure is a crime. I'd fight for her if I had to, but I'm better at mending fences than breaking heads." } },
+      lines = { { id = "xwarcl_default", text = "Half the valley thinks a Stonefield and a Maclure together is a crime, and that means Maybell Maclure, of course. I'd fight for her if I had to, but I'm better at mending fences than breaking heads." } },
       choices = {
         { text = "Then fight for her, Tommy Joe. She's worth it.", next = "BACK", reply = "She is, every bit, and I'd fight the whole valley if it came to it. I'd just rather it didn't.", fx = { align = { honor = 1 } } },
         { text = "Mend your fences and leave her be.", next = "BACK", reply = "Leave her be? I couldn't, not if you paid me. You've clearly never met Maybell.", fx = { align = { honor = -1 } } },
@@ -96,7 +96,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "One day, I swear it, when I've saved enough to buy a plot of my own and nobody can tell me where to stand. Until then I'm careful, because a Stonefield who loves a Maclure is a Stonefield who sleeps in the barn." } },
       choices = {
-        { text = "Waiting is wise. Do it properly, not rashly.", next = "BACK", reply = "That's what I keep telling myself, and it's good to hear a paladin say it too. I'll keep saving.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Waiting is wise. Do it properly, not rashly.", next = "BACK", reply = "Waiting's the hard part, and it's good to hear a paladin say it's the right one. I'll keep saving.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Love shouldn't wait on coin. Tell them now.", next = "BACK", reply = "Now? Oh, I'd love to, but Ma would skin me and Pa Maclure would finish the job. Give me a little longer.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -126,8 +126,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I'm only looking at the water, nothing else. Your spirits needn't tell anyone otherwise." },
       },
       again = {
-        { id = "h_again", text = "What else? The river's not going anywhere, and neither am I, it seems." },
-        { id = "h_again2", text = "Go on. I'm only pretending to mend a fence." },
+        { id = "h_again", text = "The river's not going anywhere, and neither am I, it seems. What is it?" },
+        { id = "h_again2", text = "I'm only pretending to mend a fence, so talk all you like." },
       },
       choices = {
         { text = "Maybell must be quite a girl.", next = "maybell", when = { any = { { questActive = TODO_QUEST("Young Lovers") }, { questDone = TODO_QUEST("Young Lovers") }, { topicKnown = "maybell_tommy" } } } },
@@ -248,7 +248,7 @@ P:NPC {
     },
     farmhand = {
       lines = {
-        { id = "fh_default", text = "That's what Gramma says. Westfall folk come down the road with nothing, and here we are fighting over a fence; it makes you think." },
+        { id = "fh_default", text = "Gramma says the same. Westfall folk come down the road with nothing, and here we are fighting over a fence; it makes you think." },
       },
       choices = {
         { text = "It should.", next = "BACK", fx = { affinity = 1, opinion = { maybell_tommy = "romantic" } } },

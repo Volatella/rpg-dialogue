@@ -75,8 +75,8 @@ P:NPC {
           text = "A paladin of the Light. My father fought beside your order in the last war, and I've never forgotten what that meant to him." },
       },
       again = {
-        { id = "h_again", text = "What else? The orcs won't wait for us." },
-        { id = "h_again2", text = "Speak. I'm watching the ridge while you do, and trying to forget my boots, which haven't been dry since the last rain." },
+        { id = "h_again", text = "The orcs won't wait for us, so speak quickly." },
+        { id = "h_again2", text = "I'm watching the ridge while you talk, and trying to forget my boots, which haven't been dry since the last rain." },
       },
       choices = {
         { text = "I've killed a lot of Blackrock, Howe. It's not enough.", next = "dd_howe_br", when = { killed = { name = "Blackrock", min = 50 } } },
@@ -118,7 +118,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because they burned the farms up the valley, and because they're on land that isn't theirs. Some men here want coin for it, or glory, and I just want them gone." },
+      lines = { { id = "w_default", text = "Some men here want coin for it, or glory. I just want them gone. They burned the farms up the valley, and they're on land that isn't theirs." },
       },
       choices = {
         { text = "That sounds more like revenge than duty.", next = "why_revenge" },

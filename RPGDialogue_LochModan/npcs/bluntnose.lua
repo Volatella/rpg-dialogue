@@ -58,7 +58,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "huv2_default",
-          text = "Because Ironforge's soldiers are slow tae come an' the troggs are quick, an' a human wi' a sword's better than no sword. I'll grant Westfall's a misery, an' I'll grant a short life makes a man hurry, but a contract's a contract whatever's burnin' back home." },
+          text = "Ironforge's soldiers are slow tae come an' the troggs are quick, an' a human wi' a sword beats no sword at all. I'll grant Westfall's a misery, an' I'll grant a short life makes a man hurry, but a contract's a contract whatever's burnin' back home." },
       },
       choices = {
         { text = "A contract is a contract. Those humans broke their word.", next = "BACK",
@@ -233,8 +233,8 @@ P:NPC {
           text = "I'll keep this short, for I've no quarrel I'd like tae start. State yer business an' be on yer way." },
       },
       again = {
-        { id = "h_again", text = "What else? The ledger o' complaints isnae gettin' any shorter." },
-        { id = "h_again2", text = "Go on, I'm listenin'. Mostly." },
+        { id = "h_again", text = "Aye, an' the next? The ledger o' complaints isnae gettin' any shorter while we talk." },
+        { id = "h_again2", text = "I'm listenin', mostly. Say yer piece." },
       },
       choices = {
         { text = "What's wrong with Ironforge's soldiers?", next = "ironforge" },

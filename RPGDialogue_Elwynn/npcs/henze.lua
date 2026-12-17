@@ -124,8 +124,8 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Can ye work a spell for a man who can't move his legs? No? Well, it never hurts tae ask, an' I ask everybody." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm no' goin' anywhere, mind, since my legs are still on strike." },
-        { id = "h_again2", text = "Go on, then, since talkin' keeps me warm." },
+        { id = "h_again", text = "I'm no' goin' anywhere, mind, since my legs are still on strike." },
+        { id = "h_again2", text = "Keep talkin', then, since talkin' keeps me warm." },
       },
       choices = {
         { text = "What was it like?", next = "dead" },

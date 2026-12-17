@@ -56,7 +56,7 @@ P:NPC {
           text = "Dez'hepah's dead, and the Kolkar camps are howling about it. That's the sound of a good week's work." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, because I've centaur to count, and they don't count themselves." },
+        { id = "h_again", text = "Be quick about it, because I've centaur to count, and they don't count themselves." },
         { id = "h_again2", text = "Something more, {race}? Then spit it out before the next raid." },
       },
       choices = {
@@ -72,7 +72,7 @@ P:NPC {
 
     hate = {
       lines = {
-        { id = "ha_default", text = "Because they've warred with the tauren longer than anyone remembers, and when we helped drive them out of Mulgore, they added orcs to the list. They've been raiding the Barrens since before Orgrimmar had walls." },
+        { id = "ha_default", text = "Ask any tauren and you'll get the long version. They've warred with the tauren longer than anyone remembers, and when we helped drive them out of Mulgore, they added orcs to the list. They've been raiding the Barrens since before Orgrimmar had walls." },
       },
       choices = {
         { text = "Is there any talking to them?", next = "hate_talk" },
@@ -103,7 +103,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     co_blood = {
-      lines = { { id = "cobl_default", text = "Then you've more right to that bag of ears than I have. Fill it, and say his name over every one if it helps." } },
+      lines = { { id = "cobl_default", text = "You've more right to that bag of ears than I have. Fill it, and say his name over every one if it helps." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hate_talk = {
@@ -122,7 +122,7 @@ P:NPC {
       },
       choices = {
         { text = "Turn them on each other. Fewer of ours die.", next = "BACK", reply = "That's my thinking too, and Gurda's, and if it saves one grunt, I'll call it worth the snake.", fx = { align = { honor = -1 }, opinion = { centaur = "divide" } } },
-        { text = "I'd rather fight them face to face.", next = "BACK", reply = "Then you'll get your chance, because the centaur don't fight fair, and they'll come at you face to face sometimes.", fx = { align = { honor = 1 }, opinion = { centaur = "war" } } },
+        { text = "I'd rather fight them face to face.", next = "BACK", reply = "You'll get your chance, because the centaur don't fight fair, and they'll come at you face to face sometimes.", fx = { align = { honor = 1 }, opinion = { centaur = "war" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

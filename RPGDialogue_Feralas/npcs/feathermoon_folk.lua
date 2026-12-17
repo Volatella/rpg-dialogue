@@ -50,14 +50,14 @@ P:NPC {
         { id = "h_dd_woodpaw", tags = { "news" }, when = { questDone = TODO_QUEST("The Woodpaw Gnolls") }, text = "Ginro says you went into the Woodpaw camps and came back with Raschal's packs, just as the knife showed me. I don't often get to see a reading proven so plainly, and I can't say I enjoyed it." },
       },
       again = {
-        { id = "h_again", text = "What else? The tea's cooling, and I can't decide if that's a problem." },
-        { id = "h_again2", text = "Ask on. I'm better at answers than at cards." },
+        { id = "h_again", text = "The tea's cooling, and I can't decide if that's a problem. Anything more?" },
+        { id = "h_again2", text = "I'm better at answers than at cards, so you've come to the right table." },
       },
       choices = {
         { text = "How do you read a knife's history?", next = "psych" },
         { text = "What is this morrowgrain?", next = "grain" },
         { text = "Ginro says you owe him money.", next = "debt" },
-        { text = "Why study curses?", next = "curses" },
+        { text = "Curses seem a grim thing to study.", next = "curses" },
         { text = "How do the druids see Darnassus's research?", next = "xdruid", when = { class = "DRUID" } },
         { text = "What can I do for you?", next = "BUSINESS" },
         { text = "What's the worst curse you've ever lifted?", next = "w7_curse" },
@@ -125,7 +125,7 @@ P:NPC {
       },
     },
     grain_why = {
-      lines = { { id = "gw_default", text = "Because when an Arch Druid spends the Circle's name and the Circle's coin on something, I'd like the Circle to know what it is. General Feathermoon and I have spent a good many evenings on this, and on whether the High Priestess will ever ask Staghelm about it." } },
+      lines = { { id = "gw_default", text = "The Circle's name and the Circle's coin are being spent, and the Circle does not know on what. General Feathermoon and I have spent a good many evenings on this, and on whether the High Priestess will ever ask Staghelm about it." } },
       choices = {
         { text = "And will she?", next = "grain_tyrande" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -155,7 +155,7 @@ P:NPC {
     },
 
     curses = {
-      lines = { { id = "cu_default", text = "Because nobody else would, and because a curse is only a question somebody asked of the world in an angry voice. If you can hear the question, you can usually find a gentler answer." } },
+      lines = { { id = "cu_default", text = "Grim? Perhaps, but nobody else would do it. A curse is only a question somebody asked of the world in an angry voice. If you can hear the question, you can usually find a gentler answer." } },
       choices = {
         { text = "That's a kind way to see it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -231,8 +231,8 @@ P:NPC {
         { id = "h_dd_shalzaru", tags = { "news" }, when = { questDone = TODO_QUEST("Against Lord Shalzaru") }, text = "The dispatch about Lord Shalzaru crossed my table this morning, and your name was in it. It's a pleasant change to send good news to Darnassus for once." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a dispatch to finish, but it can wait." },
-        { id = "h_again2", text = "Go on, I'm listening, and I'll deal you in if the story's good enough." },
+        { id = "h_again", text = "I've a dispatch to finish, but it can wait." },
+        { id = "h_again2", text = "I'm listening, and I'll deal you in if the story's good enough." },
         { id = "h_again_b1", text = "Anything more? The courier bag is still empty, so I've time." },
       },
       choices = {

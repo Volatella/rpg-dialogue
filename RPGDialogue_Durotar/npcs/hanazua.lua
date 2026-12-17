@@ -64,7 +64,7 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face! Good, mon, because if I die here I'd rather a cousin be the one to tell the tribe how it went." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I not be going anywhere." },
+        { id = "h_again", text = "I not be goin' anywhere, mon, as you can see." },
         { id = "h_again2", text = "Talk, talk. It keep my mind off the hole in my chest." },
       },
       choices = {
@@ -93,7 +93,7 @@ P:NPC {
     },
     honor = {
       big = true,
-      lines = { { id = "ho_default", text = "Because if I die here, mon, what be the list of my life? A few boars, a few scorpids, a lot of talk around the fire. That claw with my mark on it be the only thing I done that anybody will remember." } },
+      lines = { { id = "ho_default", text = "A few boars, a few scorpids, a lot of talk around the fire: that be the list of my life if I die here, mon. That claw with my mark on it be the only thing I done that anybody will remember." } },
       choices = {
         { text = "A life isn't measured in kills.", next = "list" },
         { text = "Then let's make sure the claw comes back.", next = "BACK", fx = { affinity = 1 } },

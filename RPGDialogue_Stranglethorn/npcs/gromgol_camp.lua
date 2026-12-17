@@ -171,7 +171,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Speak, but quietly, because the young raptor startles." },
-        { id = "h_again2", text = "Ask what you want. The beasts are fed and I have a little time." },
+        { id = "h_again2", text = "The beasts are fed and I have a little time, so say what you came to say." },
       },
       choices = {
         { text = "What happens to beasts whose hunters never come back?", next = "du_left" },
@@ -333,9 +333,9 @@ P:NPC {
           text = "A tauren for the northern run! Stand in the middle, big fella, because the last time a tauren leaned on the starboard rail we came down in Hillsbrad with a lot of explaining to do." },
       },
       again = {
-        { id = "h_x_again1", text = "What else, pal? She's not in yet, so I'm all yours." },
-        { id = "h_again", text = "What else, pal? The ship's late, so I've got nothing but time and opinions." },
-        { id = "h_again2", text = "Go on, go on, ask away, every question's free until it's a ticket." },
+        { id = "h_x_again1", text = "She's not in yet, pal, so I'm all yours till she docks." },
+        { id = "h_again", text = "Ship's late again, pal, so I've got nothing but time and opinions." },
+        { id = "h_again2", text = "Questions are free, pal, right up until they turn into a ticket." },
       },
       choices = {
         { text = "Is the zeppelin really safe?", next = "safe" },
@@ -384,7 +384,7 @@ P:NPC {
     },
 
     cartel = {
-      lines = { { id = "ca_default", text = "Because the Horde needed ships that fly and the Cartel needed customers who pay, and neither of us cared much what the other one looked like. The orcs built the towers and we built the zeppelins, and every ticket goes in a ledger in Booty Bay, where the Baron reads 'em like poetry." } },
+      lines = { { id = "ca_default", text = "Simple business, pal: the Horde needed ships that fly, the Cartel needed customers who pay, and neither of us much cared what the other looked like. The orcs built the towers, we built the zeppelins, and every ticket goes in a ledger in Booty Bay, where the Baron reads 'em like poetry." } },
       choices = {
         { text = "So you'd fly the Alliance too, for the right price.", next = "BACK", fx = { learn = { "steamwheedle" } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -491,7 +491,7 @@ P:NPC {
       },
       choices = {
         { text = "A warrior should win with the strength of their own arm.", next = "BACK", reply = "That is the orc way, and the steel only helps the arm. Trolls who poison their blades fight like cowards, and they die like them too.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Poison your blade; honor won't help you against a troll.", next = "BACK", reply = "Then you fight like a Skullsplitter, and you would be welcome among them. Here, we leave poison to the shadows.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Poison your blade; honor won't help you against a troll.", next = "BACK", reply = "The Skullsplitters fight that way, and they would welcome you. Here, we leave poison to the shadows.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Kin or not, they chose blood. They get blood back.", next = "dd_vharr_b2", fx = { align = { light = -1 } } },
         { text = "If they were kin, maybe some could still be turned.", next = "dd_vharr_b2", fx = { align = { light = 1 } } },
       },
@@ -516,8 +516,8 @@ P:NPC {
           text = "Darkspear, you will want something light that throws well, I think. Your people kill from the trees, and I have learned to stock for it." },
       },
       again = {
-        { id = "h_again", text = "What else? I have steel to sharpen." },
-        { id = "h_again2", text = "Speak. The grindstone can wait a little." },
+        { id = "h_again", text = "I have steel to sharpen, so speak while the stone turns." },
+        { id = "h_again2", text = "Let the grindstone cool a little while we talk." },
       },
       choices = {
         { text = "I've cut down many Bloodscalp, Vharr.", next = "dd_vharr_b", when = { killed = { name = "Bloodscalp", min = 50 } } },
@@ -700,8 +700,8 @@ P:NPC {
           text = "Another cook! Come, come, I will teach you what I know, and you will tell me what they are eating in Orgrimmar these days, because the zeppelin brings me nothing but salt pork." },
       },
       again = {
-        { id = "h_again", text = "What else? Stir while you ask, it keeps the bottom from burning." },
-        { id = "h_again2", text = "Ask, ask. The stew is not going anywhere, and neither am I." },
+        { id = "h_again", text = "Stir while you ask; it keeps the bottom from burning." },
+        { id = "h_again2", text = "This stew is not going anywhere, and neither am I, so talk on." },
       },
       choices = {
         { text = "A cook should share the pot fairly, grunt and chieftain alike.", next = "BACK", reply = "That is my rule, and the Warchief himself would get the same bowl. A grunt who fights on an empty belly is a grunt I have failed.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -881,8 +881,8 @@ P:NPC {
           text = "A goblin, come to see what an orc charges. Less than Booty Bay, and you may tell them so." },
       },
       again = {
-        { id = "h_again", text = "What else? I have a crate to count." },
-        { id = "h_again2", text = "Ask quickly. The damp does not wait." },
+        { id = "h_again", text = "I have a crate to count, but I can count around you." },
+        { id = "h_again2", text = "Be quick about it, because the damp does not wait for anyone." },
       },
       choices = {
         { text = "Count the stores honestly, even when the quartermaster wants more.", next = "BACK", reply = "I count them to the last spool and I say what I count. A lie in the ledger is a grunt with no salt for his wounds.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -945,7 +945,7 @@ P:NPC {
     },
 
     undead = {
-      lines = { { id = "un_default", text = "Then you know the zeppelin smells of goblin oil and the rain does not stop when you land. Keep your bandages in oilcloth, Forsaken; you heal slower than we do, and the jungle knows it." } },
+      lines = { { id = "un_default", text = "Then the zeppelin's oil stink and the endless rain won't surprise you. Keep your bandages in oilcloth, Forsaken; you heal slower than we do, and the jungle knows it." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
 

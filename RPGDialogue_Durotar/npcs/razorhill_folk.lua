@@ -55,8 +55,8 @@ P:NPC {
           text = "A troll! Your people at Sen'jin keep telling me my food needs more pepper. I keep telling them it needs more grunts to eat it before it goes cold." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, the pot's starting to stick." },
-        { id = "h_again2", text = "Go on, ask, but don't touch the ladle." },
+        { id = "h_again", text = "Quickly, the pot's starting to stick." },
+        { id = "h_again2", text = "Don't touch the ladle, and I'll answer what you like." },
       },
       choices = {
         { text = "Why taillasher eggs?", next = "eggs" },
@@ -69,7 +69,7 @@ P:NPC {
     },
 
     eggs = {
-      lines = { { id = "eg_default", text = "Because the raptor eggs are big enough to feed a squad, and the chickens in this town are too scrawny to feed a peon. The Bloodtalon taillashers on the Echo Isles guard their nests to the death, so I send you and not me." } },
+      lines = { { id = "eg_default", text = "Have you seen the chickens in this town? Too scrawny to feed a peon, while one raptor egg feeds a squad. The Bloodtalon taillashers on the Echo Isles guard their nests to the death, so I send you and not me." } },
       choices = {
         { text = "To the death? You're too kind, Torka.", next = "eg_death" },
         { text = "Where on the isles?", next = "eg_where", fx = { learn = { "echo_isles" } } },
@@ -141,7 +141,7 @@ P:NPC {
     },
 
     xcook = {
-      lines = { { id = "xc_default", text = "Then you know the first rule: the fire doesn't care how tired you are. Tell me, what do you put in a boar stew that nobody else does?" } },
+      lines = { { id = "xc_default", text = "You know the first rule: the fire doesn't care how tired you are. Tell me, what do you put in a boar stew that nobody else does?" } },
       choices = {
         { text = "A little scorpid meat, for the bite.", next = "xcook2", fx = { trait = { curious = 1 } } },
         { text = "Nothing fancy. Just boar, salt and patience.", next = "xcook2", fx = { trait = { practical = 1 } } },
@@ -230,8 +230,8 @@ P:NPC {
           text = "A Forsaken, a long way from your own roads. The Barrens are hot and dry, so you'll either love them or fall apart in them, and I'd like to know which." },
       },
       again = {
-        { id = "h_again", text = "What else? Scouts are good listeners when they're not running." },
-        { id = "h_again2", text = "Ask away. The road will still be there in a moment." },
+        { id = "h_again", text = "Scouts are good listeners when they're not running. I'm not running." },
+        { id = "h_again2", text = "The road will still be there in a moment." },
       },
       choices = {
         { text = "Thunder Ridge should be quieter now, Takrin.", next = "dd_darkstorm", when = { questDone = TODO_QUEST("Dark Storms") } },
@@ -427,8 +427,8 @@ P:NPC {
           text = "An orc who come to the stables and not the barracks. Either you be a hunter, or you be hidin' from Cook Torka's chores, and both be fine with me." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Talk while I shovel; de wolves like a voice dat isn't barkin' orders." },
-        { id = "h_again2", text = "Ask, ask, I be shovelin' anyway." },
+        { id = "h_again", text = "Talk while I shovel, mon; de wolves like a voice dat isn't barkin' orders." },
+        { id = "h_again2", text = "I be shovelin' anyway, so keep talkin'." },
       },
       choices = {
         { text = "A beast should be cared for like kin.", next = "BACK", reply = "It should, mon. You understand.", fx = { align = { light = 1 } } },

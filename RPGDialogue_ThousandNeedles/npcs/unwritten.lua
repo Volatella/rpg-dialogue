@@ -27,7 +27,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Bor'zehn, of Moktar Krin's war party. We hunt the beasts of the Needles for Orgrimmar, and we have found more of them than we came for." } },
-      again = { { id = "h_again", text = "What else? Speak, but hand me that log first. The fire needs feeding, and so does Grumbak." } },
+      again = { { id = "h_again", text = "Hand me that log first. The fire needs feeding, and so does Grumbak." } },
       choices = {
         { text = "What does Moktar Krin hunt?", next = "hunt" },
         { text = "Who is Nag'zehn to you?", next = "nag" },
@@ -252,7 +252,7 @@ P:NPC {
     },
     w7_tell3 = {
       lines = {
-        { id = "w7_tell3_l1", text = "Then you would waste arrows on vultures and miss the serpent behind them. The sky rewards patience, and punishes everyone else." },
+        { id = "w7_tell3_l1", text = "You would waste arrows on vultures and miss the serpent behind them. The sky rewards patience, and punishes everyone else." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -358,7 +358,7 @@ P:NPC {
         { id = "h_default", text = "I am Tarkreu. I scout for Moktar, so I go first and come back last. The Needles hide many things, and I am paid to find them before they find us." },
         { id = "h_rogue", when = { class = { "ROGUE", "HUNTER" } }, text = "You walk like one who knows the shadows. Good, then you can stand still and listen with me." },
       },
-      again = { { id = "h_again", text = "Speak softly." } },
+      again = { { id = "h_again", text = "Keep it soft." } },
       choices = {
         { text = "What have you found out here?", next = "found" },
         { text = "How do you move so quietly?", next = "quiet" },
@@ -427,7 +427,7 @@ P:NPC {
     },
     xgrim = {
       lines = {
-        { id = "x_xgrim", text = "More than I wish to. They gather at Darkcloud Pinnacle and watch the roads, and some of them have spoken of the Horde with a hatred I did not expect from tauren." },
+        { id = "x_xgrim", text = "Too many. They gather at Darkcloud Pinnacle and watch the roads, and some of them have spoken of the Horde with a hatred I did not expect from tauren." },
       },
       choices = {
         { text = "Should Moktar warn Thunder Bluff?", next = "xwarn" },
@@ -446,7 +446,7 @@ P:NPC {
     xrogue = {
       narr = "He shifts, and for a moment you lose sight of him against the rocks.",
       lines = {
-        { id = "x_xrogue", text = "Then you know the first lesson is patience, and the second is to leave nothing behind. A hunter tracks, but a shadow is not tracked, and that is the whole of the art." },
+        { id = "x_xrogue", text = "First lesson, patience; second, leave nothing behind. A hunter tracks, but a shadow is not tracked, and that is the whole of the art." },
       },
       choices = {
         { text = "I'll remember.", next = "BACK", reply = "Do. And step lightly near the camp, or Bor'zehn will throw his axe." },
@@ -534,8 +534,8 @@ P:NPC {
         { id = "h_q", when = { questActive = TODO_QUEST("Calling in the Reserves") }, text = "You carry the call for reserves? Then Freewind's need is greater than I feared. Go quickly." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, friend, my legs are cooling and the next message will not carry itself." },
-        { id = "h_again2", text = "Speak, while I catch my breath." },
+        { id = "h_again", text = "Quickly, friend, my legs are cooling and the next message will not carry itself." },
+        { id = "h_again2", text = "Let me catch my breath while you talk." },
       },
       choices = {
         { text = "What troubles the road?", next = "road" },
@@ -562,7 +562,7 @@ P:NPC {
     },
     w7_dread2 = {
       lines = {
-        { id = "w7_dread2_l1", text = "Because as long as I am running, the family still has their son, and when I arrive, they do not. It is a foolish thing, and the elders would scold me for it, but I give them one more hour if I can." },
+        { id = "w7_dread2_l1", text = "It is a foolish thing, and the elders would scold me for it. While I am running, the family still has their son, and when I arrive, they do not, so I give them one more hour if I can." },
         { id = "w7_dread2_l2", when = { race = "Tauren" }, text = "You understand, I think. Our people say the spirit walks on until the family knows, and I would let it walk a little longer, under the open sky, before I hand them the cord." },
       },
       choices = {
@@ -660,7 +660,7 @@ P:NPC {
         { id = "h_q", when = { questActive = TODO_QUEST("Call of Air") }, text = "You have heard the call, then. Listen closer, for the wind will tell you what it wants." },
       },
       again = {
-        { id = "h_again", text = "Ask. The wind is not in a hurry, though it always seems so." },
+        { id = "h_again", text = "The wind is not in a hurry, though it always seems so." },
         { id = "h_again2", text = "What more would you know, child? The clouds over the needles are slow today, so I have time to read them and you both." },
       },
       choices = {
@@ -832,7 +832,7 @@ P:NPC {
         { id = "h_default", text = "Rizzle Brassbolts, engineer extraordinaire, and brother to Fizzle and Wizzle. We build the fastest car on the flats, and we'll prove it as soon as the goblins stop cheating." },
         { id = "h_gnome", when = { race = "Gnome" }, text = "A fellow gnome! Now you can see the finest engineering south of Ironforge, and a little north of it too." },
       },
-      again = { { id = "h_again", text = "What else? Talk fast, I can tighten a bolt every three words and I'm at bolt nineteen!" } },
+      again = { { id = "h_again", text = "Talk fast, I can tighten a bolt every three words and I'm at bolt nineteen!" } },
       choices = {
         { text = "How do the goblins cheat?", next = "cheat" },
         { text = "What makes your car fast?", next = "car" },
@@ -858,8 +858,8 @@ P:NPC {
     },
     w7_zamek2 = {
       lines = {
-        { id = "w7_zamek2_l1", text = "Because someone paid him to, and I'd bet my best wrench it was Pozzik! While I was outside, somebody went through my blueprints, and now the goblin car has a new fuel injector that looks suspiciously like one I drew last month." },
-        { id = "w7_zamek2_l2", when = { profession = "Engineering" }, text = "Because Pozzik paid him, obviously, and you'll understand how it hurts: my fuel injector diagram, the one with the double-swirl intake, turned up on the goblin car a week later, painted red, with the swirl backwards. Backwards!" },
+        { id = "w7_zamek2_l1", text = "Pozzik, I'd bet my best wrench! While I was outside, somebody went through my blueprints, and now the goblin car has a new fuel injector that looks suspiciously like one I drew last month. Someone paid Zamek to do it." },
+        { id = "w7_zamek2_l2", when = { profession = "Engineering" }, text = "Pozzik paid him, obviously, and you'll understand how it hurts: my fuel injector diagram, the one with the double-swirl intake, turned up on the goblin car a week later, painted red, with the swirl backwards. Backwards!" },
       },
       choices = {
         { text = "That's terrible.", next = "BACK", reply = "It is! And it still runs, which is worse!" },
@@ -1066,7 +1066,7 @@ P:NPC {
     },
     xsell = {
       lines = {
-        { id = "x_xsell", text = "Because they would immediately take it apart and make it run fast, which is the opposite of what a chronometer is for. A timepiece must be honest, or it is only a very expensive noise." },
+        { id = "x_xsell", text = "A timepiece must be honest, or it is only a very expensive noise. Sell it to them and they would take it apart at once and make it run fast, which is the opposite of what a chronometer is for." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1140,7 +1140,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Race Master Kronkrider, keeper of the rules and waver of the flag. The gnomes and goblins race, and I make sure neither blows up the other on purpose." } },
-      again = { { id = "h_again", text = "What else, friend? Talk fast, the flag's getting heavy and the crowd's getting restless." } },
+      again = { { id = "h_again", text = "Talk fast, friend; the flag's getting heavy and the crowd's getting restless." } },
       choices = {
         { text = "Who usually wins?", next = "wins" },
         { text = "Are there any rules at all?", next = "rules" },
@@ -1164,8 +1164,8 @@ P:NPC {
     },
     w7_dispute2 = {
       lines = {
-        { id = "w7_dispute2_l1", text = "Because the losing side throws things, pal, usually wrenches, sometimes sandwiches, and once a whole rocket nozzle. I've got a helmet under the barrel for close calls, and I've needed it four times this season." },
-        { id = "w7_dispute2_l2", when = { class = "WARRIOR" }, text = "Because the losing side throws things, and you'd be amazed how hard a gnome can throw a wrench. You look like someone who could stand beside me on finish day and make 'em think twice." },
+        { id = "w7_dispute2_l1", text = "Wrenches, usually, sometimes sandwiches, and once a whole rocket nozzle, pal: the losing side throws things. I've got a helmet under the barrel for close calls, and I've needed it four times this season." },
+        { id = "w7_dispute2_l2", when = { class = "WARRIOR" }, text = "The losing side throws things, and you'd be amazed how hard a gnome can throw a wrench. You look like someone who could stand beside me on finish day and make 'em think twice." },
       },
       choices = {
         { text = "Sounds like a dangerous job.", next = "BACK", reply = "Every job on the flats is, friend. Mine just comes with a flag." },
@@ -1250,7 +1250,7 @@ P:NPC {
       lines = { { id = "yba_default", text = "The bookies say a race without danger draws no crowd, and no crowd means no raceway. Tixxie's crew say ban it, and I'm the one who has to decide. Well, what would you do?" } },
       choices = {
         { text = "Ban it. No crowd is worth a life.", next = "BACK", reply = "I'd like to. The bookies will scream, but I'd like to.", fx = { align = { light = 1 } } },
-        { text = "Keep it. The drivers know the risk.", next = "BACK", reply = "That's what Tixxie would've said, sure enough.", fx = { align = { light = -1 } } },
+        { text = "Keep it. The drivers know the risk.", next = "BACK", reply = "Tixxie would've said the same, sure enough.", fx = { align = { light = -1 } } },
       },
     },
   },
@@ -1672,7 +1672,7 @@ P:NPC {
       },
       choices = {
         { text = "Gnomeregan is your home. Go back to it.", next = "BACK", reply = "Yes, yes, you're right, of course you're right. Probably right.", fx = { align = { order = 1 } } },
-        { text = "Build something new. The future's out here.", next = "BACK", reply = "That's what Rizzle says, and he's usually wrong, but not always.", fx = { align = { order = -1 } } },
+        { text = "Build something new. The future's out here.", next = "BACK", reply = "Rizzle says so, and he's usually wrong, but not always.", fx = { align = { order = -1 } } },
       },
     },
     xeng = {
@@ -1737,7 +1737,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Pit crew for Pozzik. We make the car go, and when it stops going, we make it go again, usually with a hammer." } },
-      again = { { id = "h_again", text = "What else, pal? Talk fast, my sandwich is gettin' warm and so's the fuel tank, and only one of 'em's gonna explode." } },
+      again = { { id = "h_again", text = "Make it fast, pal; my sandwich is gettin' warm and so's the fuel tank, and only one of 'em's gonna explode." } },
       choices = {
         { text = "What's in the fuel?", next = "fuel" },
         { text = "What about the gnome crew?", next = "gnomes" },
@@ -1789,13 +1789,13 @@ P:NPC {
         { id = "x_xpay", text = "Pozzik pays in coin, in sandwiches and in promises, and two out of three ain't bad, pal. The promise is a share of the winnings, which I'll see right after the salt flats grow grass." },
       },
       choices = {
-        { text = "Why stay, then?", next = "xstay" },
+        { text = "Doesn't the work wear on you?", next = "xstay" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xstay = {
       lines = {
-        { id = "x_xstay", text = "Because where else can a fella blow up a car every afternoon and get paid for it? Back in Ratchet they'd fine me, and here they cheer." },
+        { id = "x_xstay", text = "Back in Ratchet they'd fine me for blowin' up a car every afternoon, and here they cheer and pay me for it. Where else is a fella gonna go?" },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1879,7 +1879,7 @@ P:NPC {
   nodes = {
     x8_sell = {
       lines = {
-        { id = "x8_sell_1", text = "Because they would put it in a glass case and charge people to look at it, and it would die there, being looked at. A thing that grows out of salt deserves to grow where it chose, even if I am the only one who ever notices it." },
+        { id = "x8_sell_1", text = "A glass case, and a fee to look at it, and it would die there, being looked at. A thing that grows out of salt deserves to grow where it chose, even if I am the only one who ever notices it." },
       },
       choices = {
         { text = "How much did they offer?", next = "x8_sell2" },
@@ -1919,7 +1919,7 @@ P:NPC {
         { id = "h_default", text = "I am Quentin. I came to see whether these flats could ever bear life again. Once, I believe, there was water here, and where there was water, there can be soil." },
         { id = "h_ne", when = { race = "NightElf" }, text = "A kinsman, so far from home! You will understand, then, why I cannot look at a dead land and simply walk past it." },
       },
-      again = { { id = "h_again", text = "What else? Speak, but softly. I am listening to the salt crack in the heat, and it tells me things." } },
+      again = { { id = "h_again", text = "Softly, please. I am listening to the salt crack in the heat, and it tells me things." } },
       choices = {
         { text = "Can anything grow here?", next = "grow" },
         { text = "What do you make of the races?", next = "races" },
@@ -2010,7 +2010,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "x_xdruid", text = "Then you understand that the land speaks slowly and you must listen longer. If you have a season to spare, the salt has things to teach us both." },
+        { id = "x_xdruid", text = "The land speaks slowly, and we must listen longer. If you have a season to spare, the salt has things to teach us both." },
       },
       choices = {
         { text = "Perhaps I will.", next = "BACK", reply = "Elune light your way, then.", fx = { affinity = 1 } },
@@ -2069,7 +2069,7 @@ P:NPC {
     },
     x8_quen2 = {
       lines = {
-        { id = "x8_quen2_1", text = "Because the young of my people so rarely look backward, and he looks backward in order to plant something forward. That is what the elders are for, and it is a gift to see someone use us properly." },
+        { id = "x8_quen2_1", text = "It is a gift to see someone use the elders properly. The young of my people so rarely look backward, and he looks backward in order to plant something forward, which is what we are for." },
       },
       choices = {
         { text = "Then he honours you, without knowing it.", next = "BACK" },
@@ -2097,7 +2097,7 @@ P:NPC {
     hello = {
       narr = "She wrinkles her nose as a goblin engine roars somewhere out on the flats.",
       lines = { { id = "h_default", text = "I am Elder Morningdew, and I was a priestess of Elune when this desert was green and the sea had not yet left it. My spirit is honoured at the Lunar Festival, and this year it has brought me here, to the edge of the Shimmering Flats." } },
-      again = { { id = "h_again", text = "Ask what you wish, traveller. The goblins make enough noise for both of us." } },
+      again = { { id = "h_again", text = "Goblins make enough noise for both of us, traveller." } },
       choices = {
         { text = "Who were you, in life?", next = "life" },
         { text = "What is the Lunar Festival, Elder?", next = "festival" },
@@ -2149,7 +2149,7 @@ P:NPC {
     holds = {
       lines = { { id = "ho_default", text = "Memory holds me, and the moonlight. My people live a very long time, and so we remember a very long time, and the festival lets the remembered speak back once a year." } },
       choices = {
-        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Then you have a patient heart, and Elune favours patience. The young races often lack it.", fx = { align = { order = 1 } } },
+        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "A patient heart, and Elune favours patience. The young races often lack it.", fx = { align = { order = 1 } } },
         { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "Perhaps, though the living build their way on what the dead left them. Even these goblins race on an old seabed.", fx = { align = { order = -1 } } },
       },
     },
@@ -2245,7 +2245,7 @@ P:NPC {
       },
       choices = {
         { text = "From the Great Lift, down from the Barrens.", next = "BACK", reply = "The runners' road. Then you've seen Grish Longrunner, or he has seen you.", fx = { trait = { practical = 1 } } },
-        { text = "Up from the Shimmering Flats, past the races.", next = "BACK", reply = "Then you have heard the goblins' engines, and I am sorry for your ears.", fx = { trait = { witty = 1 } } },
+        { text = "Up from the Shimmering Flats, past the races.", next = "BACK", reply = "Ah, the goblins' engines. I am sorry for your ears.", fx = { trait = { witty = 1 } } },
         { text = "From Feralas, through the western canyons.", next = "x8_came2" },
       },
     },
@@ -2296,7 +2296,7 @@ P:NPC {
     },
     w7_lift3 = {
       lines = {
-        { id = "w7_lift3_l1", text = "Then you would see nothing until it was beside you. The canyon at night is black as a kodo's eye, and eyes are no use in it." },
+        { id = "w7_lift3_l1", text = "You would see nothing until it was beside you. The canyon at night is black as a kodo's eye, and eyes are no use in it." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },

@@ -145,7 +145,7 @@ P:NPC {
     forsaken_mg = {
       big = true,
       lines = {
-        { id = "fmg_default", text = "Then you and I have both lost something we can't get back, though I'd say you lost more of it. Cairne sent me here to heal; I don't know who sends your kind anywhere to heal, or whether you would go." },
+        { id = "fmg_default", text = "You and I have both lost something we can't get back, though I'd say you lost more of it. Cairne sent me here to heal; I don't know who sends your kind anywhere to heal, or whether you would go." },
       },
       choices = {
         { text = "Some of us would. If there were anywhere.", next = "BACK", reply = "There may be, one day, and I'd be glad to see it. The Earth Mother is patient even with the dead, I think.", fx = { align = { light = 1 }, affinity = 2 } },
@@ -158,7 +158,7 @@ P:NPC {
         { id = "xhpriest_default", text = "It needs more than one, because the Grimtotem took Camp Aparaje and the Bloodfury harpies take whatever else they can reach. I was gentle once, before the years took it from me, so heal my braves the way I would have tried to, and don't ask me to watch." },
       },
       choices = {
-        { text = "I'll heal every brave you send me.", next = "BACK", reply = "Then you'll be the most welcome face on this rock. The braves will come to you bloody, and they'll leave grateful.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll heal every brave you send me.", next = "BACK", reply = "The most welcome face on this rock, that's what you'll be. The braves will come to you bloody, and they'll leave grateful.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll heal the ones who can still fight.", next = "BACK", reply = "A brave who can't fight still has a family waiting in Thunder Bluff. Heal them all, if you can, and let the Earth Mother sort the rest.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -196,8 +196,8 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Bloodfury", min = 30 } }, text = "The Bloodfury harpies have been quieter on the cliffs since you went up among them, and my braves have noticed. Good work, and keep at it, because there are always more of them." },
       },
       again = {
-        { id = "h_again", text = "What else? Say it plainly; I've no patience left for riddles." },
-        { id = "h_again2", text = "Go on. The rock's quiet for once, and I can spare the time." },
+        { id = "h_again", text = "Say it plainly; I've no patience left for riddles." },
+        { id = "h_again2", text = "The rock's quiet for once, and I can spare the time." },
       },
       choices = {
         { text = "The Venture Company won't stop at Windshear, will they?", next = "dd_goblins", when = { questDone = TODO_QUEST("Goblin Invaders") } },
@@ -356,7 +356,7 @@ P:NPC {
     },
     cairne = {
       lines = {
-        { id = "c_default", text = "Because he's wiser than I am, and he saw I'd stopped being humble before I did. He gave me a hard post and a gentle wind, and I think he meant me to mend here, so I'm still trying." },
+        { id = "c_default", text = "I had stopped being humble, and Cairne saw it before I did. He is wiser than I am. He gave me a hard post and a gentle wind, and I think he meant me to mend here, so I'm still trying." },
       },
       choices = {
         { text = "The Earth Mother keeps her own time.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
@@ -633,7 +633,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, while my hands are in the dirt? I can listen and plant at once." },
-        { id = "h_again2", text = "Ask on. The seeds don't mind company, and the Earth Mother likes a little talk over her soil." },
+        { id = "h_again2", text = "Seeds don't mind company, and the Earth Mother likes a little talk over her soil." },
       },
       choices = {
         { text = "Why bring the ground back?", next = "why" },
@@ -684,7 +684,7 @@ P:NPC {
     },
     ne_tammra_why = {
       lines = {
-        { id = "nw_default", text = "Because we walk with the Horde, and the Horde's axes are in Ashenvale, and from up on the Peak a tauren with a totem looks very like an orc with a saw. I can't blame them for fearing the saw, when I've seen what the goblins' shredders did to the vale below us." },
+        { id = "nw_default", text = "From up on the Peak, a tauren with a totem looks very like an orc with a saw. We walk with the Horde, and the Horde's axes are in Ashenvale. I can't blame them for fearing the saw, when I've seen what the goblins' shredders did to the vale below us." },
       },
       choices = {
         { text = "They're frightened, not cruel. I'd forgive them.", next = "BACK",
@@ -712,7 +712,7 @@ P:NPC {
       },
       choices = {
         { text = "Who burned it?", next = "venture" },
-        { text = "I'll help it remember.", next = "BACK", reply = "Then you're a friend of the mountain, and I'll show you the first green patch in the vale. It's small, but it's ours.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help it remember.", next = "BACK", reply = "A friend of the mountain! I'll show you the first green patch in the vale. It's small, but it's ours.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Burned ground is just ground. Let the goblins have it.", next = "BACK", reply = "The goblins would cut it bare again in a season. I'll not give them that, not while I can still dig.", fx = { align = { light = -1 } } },
       },
     },
@@ -749,12 +749,12 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     gb_wait = {
-      lines = { { id = "gbw_default", text = "That's what I tell myself every morning, and it helps to hear a druid say it back to me. Thank you, friend." } },
+      lines = { { id = "gbw_default", text = "I tell myself so every morning, and it helps to hear a druid say it back to me. Thank you, friend." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     why = {
       lines = {
-        { id = "w_right", text = "Because the mountain's been cut and burned, and someone ought to make it right. It doesn't much matter who, and it happens to be me." },
+        { id = "w_right", text = "It doesn't much matter who heals a mountain that's been cut and burned, so long as someone does. It happens to be me." },
       },
       choices = {
         { text = "You must have some way to make it right.", next = "blessing" },
@@ -899,7 +899,7 @@ P:NPC {
           text = "An apprentice of the Violet Citadel, walking about with a jaw that doesn't quite close. The Kirin Tor would have you burned, and I would have you help me, which is the better offer." },
       },
       choices = {
-        { text = "Magic should flow freely. I'll help you.", next = "BACK", reply = "Then you understand me better than anyone on this mountain. Help me, and you'll feel the flow come back like warmth into cold fingers.", fx = { align = { order = -1 }, affinity = 2 } },
+        { text = "Magic should flow freely. I'll help you.", next = "BACK", reply = "Finally, somebody on this mountain who understands me. Help me, and you'll feel the flow come back like warmth into cold fingers.", fx = { align = { order = -1 }, affinity = 2 } },
         { text = "The druids have their reasons. I won't kill them for it.", next = "BACK", reply = "They have their reasons, and I have mine, and only one of us will be proved right. I'll not ask again.", fx = { align = { order = 1 }, affinity = -1 } },
       },
     },
@@ -922,7 +922,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? I've a fire to keep and little patience to spare." },
-        { id = "h_again2", text = "Ask, then. Questions cost me nothing, though answers might cost you." },
+        { id = "h_again2", text = "Questions cost me nothing, though answers might cost you." },
       },
       choices = {
         { text = "Why do you hate the druids?", next = "hate" },
@@ -945,7 +945,7 @@ P:NPC {
     hate = {
       big = true,
       lines = {
-        { id = "h2_default", text = "Because they decide what magic may live and what must die, and call it balance. I've seen what their balance costs, and I'll not pay it twice." },
+        { id = "h2_default", text = "Balance, they call it, when they decide what magic may live and what must die. I've seen what their balance costs, and I'll not pay it twice." },
       },
       choices = {
         { text = "That sounds like a grudge.", next = "grudge", fx = { trait = { skeptical = 1 } } },
@@ -997,11 +997,11 @@ P:NPC {
     },
     rush = {
       lines = {
-        { id = "r_default", text = "Because life without magic coursing through your veins is a pale, grey mockery of living. The kaldorei spurn that gift and call themselves wise for it, and I'll never understand them." },
+        { id = "r_default", text = "Have you ever felt magic coursing through your veins? Life without it is a pale, grey mockery of living. The kaldorei spurn that gift and call themselves wise for it, and I'll never understand them." },
       },
       choices = {
         { text = "Some would call that hunger.", next = "BACK", reply = "Hunger, thirst, call it whatever you like, but at least I know I'm alive when I feel it. The druids starve themselves and call it balance, which sounds a great deal worse to me.", fx = { trait = { skeptical = 1 }, align = { light = 1 }, opinion = { arcane_magic = "dangerous" } } },
-        { text = "I know the feeling.", next = "BACK", reply = "Then you're one of the few. The druids would sooner gnaw their own antlers than admit it.", fx = { affinity = 1, align = { light = -1 }, opinion = { arcane_magic = "gift" } } },
+        { text = "I know the feeling.", next = "BACK", reply = "One of the few, then. The druids would sooner gnaw their own antlers than admit it.", fx = { affinity = 1, align = { light = -1 }, opinion = { arcane_magic = "gift" } } },
       },
     },
     temple = {
@@ -1033,11 +1033,11 @@ P:NPC {
     },
     mage = {
       lines = {
-        { id = "mg_default", text = "Then you know what I mean by the bucket full of holes. Help me break the druids' grip on the peak, and you'll feel the flood come back, sweet as anything." },
+        { id = "mg_default", text = "You know what I mean by the bucket full of holes. Help me break the druids' grip on the peak, and you'll feel the flood come back, sweet as anything." },
       },
       choices = {
         { text = "I'll consider it.", next = "BACK", reply = "Consider it, but don't consider it too long. The druids won't wait for you to decide.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Not at that price.", next = "BACK", reply = "Then you'll never know what you're missing. Pity.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "Not at that price.", next = "BACK", reply = "Pity. You'll never know what you're missing.", fx = { affinity = -1, align = { light = 1 } } },
       },
     },
     ordanus = {
@@ -1065,7 +1065,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "I want them to stop pretending that magic is a sickness in the land, because my magic kept this outpost warm all last winter. If they ever cared to ask me, I'd tell them so, but they never ask, and I've stopped waiting." } },
       choices = {
-        { text = "Then take your power back. Don't wait for permission.", next = "BACK", reply = "That's what I've been doing all along, and you're the first on this mountain to say so without flinching.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Then take your power back. Don't wait for permission.", next = "BACK", reply = "I've been doing it all along, and you're the first on this mountain to say so without flinching.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Their ways are old. You could try to understand them.", next = "BACK", reply = "I've tried, and they've given me nothing but scorn. Understand them yourself, if you have the patience.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1259,8 +1259,8 @@ P:NPC {
         { id = "h_apprentice", when = { origin = "troll_witch_doctor_apprentice" }, text = "Ha! A Sen'jin root-grinder, all grown up! Jin'Zil know dat look, mon, because Jin'Zil boil things dat still moved for an old witch doctor too, and look how well he turned out." },
       },
       again = {
-        { id = "h_again", text = "What else you want, mon? Jin'Zil got all day and a pot on da boil." },
-        { id = "h_again2", text = "Ask, ask, and mind da cauldron while you do." },
+        { id = "h_again", text = "Jin'Zil got all day and a pot on da boil, mon." },
+        { id = "h_again2", text = "Mind da cauldron while you talk, mon." },
       },
       choices = {
         { text = "What do you make of humans, Jin'Zil?", next = "hu_view" },
@@ -1419,7 +1419,7 @@ P:NPC {
         { id = "dd_ky_default", text = "Shaken, but she's young and she'll mend. The Grimtotem were waiting for her on the road, which means someone knew she'd be walking it, and that worries Maggran more than any ambush. Do you think the Grimtotem have eyes on Sun Rock?" },
       },
       choices = {
-        { text = "They do. Maggran should root out whoever's talking.", next = "BACK", reply = "That's what he's doing, and he's not gentle about it. I'll keep my ears open at the bar, because people talk when they drink.", fx = { align = { order = 1 } } },
+        { text = "They do. Maggran should root out whoever's talking.", next = "BACK", reply = "He's doing it, and he's not gentle about it. I'll keep my ears open at the bar, because people talk when they drink.", fx = { align = { order = 1 } } },
         { text = "Maybe it was only bad luck. Don't turn on your own.", next = "BACK", reply = "I hope you're right, because suspicion on a small rock like this spreads faster than fire. I'll tell Maggran you said so.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Jayka.", next = "BACK" },
       },
@@ -1438,15 +1438,15 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Only what travellers carry up the mountain, and none of it is good, because the Venture Company burns faster than the tauren can plant. I sometimes wonder whether Orgrimmar even knows, or whether anyone there cares." } },
       choices = {
         { text = "The Warchief will act once Sun Rock asks him plainly.", next = "BACK", reply = "I hope you're right, and I hope someone asks him soon. The vale doesn't have many seasons left to wait.", fx = { align = { order = 1 } } },
-        { text = "Orgrimmar is far away. We'll defend the vale ourselves.", next = "BACK", reply = "That's what Maggran says, and the braves agree with him. Orgrimmar is very far from the smoke.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Orgrimmar is far away. We'll defend the vale ourselves.", next = "BACK", reply = "Maggran says so, and the braves agree with him. Orgrimmar is very far from the smoke.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than I'd like, because it means there's more fighting than I'd like. The Grimtotem and the harpies keep them busy, and they come in here bleeding and leave a little better, which is all I can do for them." } },
+      lines = { { id = "xwarcl_default", text = "Too many, because it means there's more fighting than I'd like. The Grimtotem and the harpies keep them busy, and they come in here bleeding and leave a little better, which is all I can do for them." } },
       choices = {
-        { text = "I'll fight so fewer have to come in bleeding.", next = "BACK", reply = "Then you're the kind of guest I'm gladdest to see. Come back whole, because I'm tired of scrubbing blood off my blankets.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight so fewer have to come in bleeding.", next = "BACK", reply = "The kind of guest I'm gladdest to see. Come back whole, because I'm tired of scrubbing blood off my blankets.", fx = { align = { honor = 1 } } },
         { text = "Fighting's the job. I'll rest when it's done.", next = "BACK", reply = "Then rest here when it is, and I'll have the fire warm. Fighting is a long job on this mountain.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Jayka?", next = "BACK" },
       },
@@ -1574,7 +1574,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Friendly enough to me, but it blew three tents off the ledge last spring, so maybe it only likes the inn. The Grimtotem down at their camps say the mountain wind belongs to them, and I say it belongs to whoever pays for drinks." } },
       choices = {
-        { text = "The wind should be shared by every tribe under Cairne.", next = "BACK", reply = "That's what Cairne would say, and I'd like to believe it. The Grimtotem have never listened to him, though.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The wind should be shared by every tribe under Cairne.", next = "BACK", reply = "Cairne would say so, and I'd like to believe it. The Grimtotem have never listened to him, though.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The wind belongs to no one, not Cairne and not the Grimtotem.", next = "BACK", reply = "Then it belongs to the inn tonight, and I'll be glad of it. Just keep your tent pegged down.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1644,7 +1644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It welcomes anyone who comes in peace, little one, and a warrior can come in peace as well as any druid. The fires in the vale were set by greedy hands, not by soldiers, and I know the difference." } },
       choices = {
-        { text = "Then I'll keep my blade sheathed among your trees.", next = "BACK", reply = "Then you are welcome under every bough, little one. The dryads will come out to look at you, once they trust you.", fx = { align = { honor = 1 } } },
+        { text = "Then I'll keep my blade sheathed among your trees.", next = "BACK", reply = "Welcome under every bough, little one. The dryads will come out to look at you, once they trust you.", fx = { align = { honor = 1 } } },
         { text = "My blade goes where I go, Keeper.", next = "BACK", reply = "Then the trees will watch you closely, little one, as I will. Walk carefully among them.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Keeper.", next = "BACK" },
       },
@@ -1715,7 +1715,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "To remember that crimes are done with hands, not banners, and to judge each one alone. The fires in the vale were set by some, and not by all, and justice must know the difference." } },
       choices = {
-        { text = "I'll judge each deed by itself, not by its banner.", next = "BACK", reply = "Then you understand justice, little one, better than many who wear the Sentinels' green. Walk with that in your heart.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll judge each deed by itself, not by its banner.", next = "BACK", reply = "Justice lives in that, little one, more than in many who wear the Sentinels' green. Walk with that in your heart.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Those who stand with arsonists share their guilt.", next = "BACK", reply = "Some do, little one, but not all who stand near a fire lit it. Judge carefully, or you'll burn the innocent with the guilty.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1726,7 +1726,7 @@ P:NPC {
         { id = "xcl_mara_default", text = "Then the earth to the south may begin, very slowly, to forgive us all. I sent Marandis and his sisters down from this peak to watch over Maraudon, and I have spent every season since listening for the day they would stop sending bad news, and that day may have come." },
       },
       choices = {
-        { text = "Let the earth heal in its own time. I only cleared the way.", next = "BACK", reply = "Then you've done a great thing, little one, and the earth will heal in its own time. Marandis would have thanked you.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Let the earth heal in its own time. I only cleared the way.", next = "BACK", reply = "A great thing, little one, and the earth will heal in its own time. Marandis would have thanked you.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "She was a threat, and I removed it. Healing is your concern.", next = "BACK", reply = "Removed, yes, and the earth will thank you for that much. The healing is ours, and we will see to it.", fx = { align = { light = -1 } } },
         { text = "How long will Desolace take to heal, Keeper?", next = "xcl_mara2" },
       },
@@ -1762,8 +1762,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman of the mountain folk, little one. The earth of Stonetalon remembers the fires in the vale, and I think you will hear it weeping." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, little one. The grove has time, as it has had since before the Sundering, and so do I." },
-        { id = "h_again2", text = "Speak on. The wind is gentle up here, and so are the trees, most days." },
+        { id = "h_again", text = "Time is the grove's gift, little one; it has had it since before the Sundering, and so have I." },
+        { id = "h_again2", text = "Up here the wind is gentle, and so are the trees, most days. Say on." },
       },
       choices = {
         { text = "How old is the grove?", next = "age" },
@@ -1990,7 +1990,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Hardly ever, because there's little to steal on a mountaintop but the view and the Keeper's patience. The last one came up to watch the goblins at Windshear Crag from above, and he paid for his bed, which was more than I expected." } },
       choices = {
-        { text = "I'd pay for my bed, the same as anyone.", next = "BACK", reply = "Then you're welcome here as long as you like. Ask for the room by the east window; the sunrise is worth waking for.", fx = { align = { honor = 1 } } },
+        { text = "I'd pay for my bed, the same as anyone.", next = "BACK", reply = "Welcome, then, for as long as you like. Ask for the room by the east window; the sunrise is worth waking for.", fx = { align = { honor = 1 } } },
         { text = "A rogue who pays his way isn't trying hard enough.", next = "BACK", reply = "Then he was a poor rogue and an excellent guest, and I'll take the guest. Pay for yours, please.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2045,7 +2045,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm in no hurry, and neither is the peak; it has watched the moon rise for longer than my people can remember." },
-        { id = "h_again2", text = "Ask whatever you like while the kettle's on." },
+        { id = "h_again2", text = "While the kettle's on, I'm all yours." },
       },
       choices = {
         { text = "Who comes up here?", next = "visitors" },

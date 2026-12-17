@@ -137,7 +137,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Aye, at Dun Algaz when the Horde came at Khaz Modan, an' a paladin o' Lordaeron held the line beside me three days wi'out sleep. I never learned his name, an' I've regretted it every year since." } },
       choices = {
-        { text = "Then I'll honour him by holding the line the same way.", next = "BACK", reply = "That's what I'd hope for, an' he'd be glad o' it, wherever he is. Stand where ye're put, an' dinnae budge.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll honour him by holding the line the same way.", next = "BACK", reply = "He'd be glad o' that, wherever he is. Stand where ye're put, an' dinnae budge.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Names don't matter in war. Only who's left standing.", next = "BACK", reply = "They matter tae me, friend, for he's the one I'd have bought a drink. Maybe ye'll learn that someday.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Stormpike.", next = "BACK" },
       },
@@ -168,8 +168,8 @@ P:NPC {
           text = "Kadrell says ye've been clearin' tunnel rats in the foothills for him. They're the same filthy lot as my Silver Stream vermin, so ye'll know which end o' them bites." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up, for a kobold caught me by the ear wi' a pick last week an' it's still ringin'." },
-        { id = "h_again2", text = "Ask yer question, but keep it short; the Loch road needs watchin'." },
+        { id = "h_again", text = "Ye'll need tae shout, for a kobold caught me by the ear wi' a pick last week an' it's still ringin'." },
+        { id = "h_again2", text = "Keep it short, mind; the Loch road needs watchin'." },
       },
       choices = {
         { text = "Are the troggs a part of nature, Mountaineer?", next = "druid_q", when = { class = "DRUID" } },
@@ -237,7 +237,7 @@ P:NPC {
       },
     },
     mine_why = {
-      lines = { { id = "mw_default", text = "Because the troggs keep us busy at every gate, and Dun Algaz eats men like bread. So I hire strangers, and I don't apologise for it." } },
+      lines = { { id = "mw_default", text = "Dun Algaz eats men like bread, and the troggs keep us busy at every gate. So I hire strangers, and I don't apologise for it." } },
       choices = {
         { text = "Hiring strangers is how the Loch stays free. Good.", next = "mine_end", fx = { align = { order = -1 } } },
         { text = "The King should send more soldiers, not rely on strays.", next = "mine_end", fx = { align = { order = 1 } } },
@@ -437,7 +437,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else, friend?" },
-        { id = "h_again2", text = "Ask away. The gate's no' goin' anywhere, an' neither am I till my relief sobers up." },
+        { id = "h_again2", text = "The gate's no' goin' anywhere, an' neither am I till my relief sobers up." },
       },
       choices = {
         { text = "Where do the troggs come from?", next = "troggs" },
@@ -652,7 +652,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else before ye head north?" },
-        { id = "h_again2", text = "Speak up. The wind takes half of what ye say up here." },
+        { id = "h_again2", text = "The wind takes half of what ye say up here, so shout." },
       },
       choices = {
         { text = "Do you dislike the Wetlands, Mountaineer?", next = "druid_q", when = { class = "DRUID" } },

@@ -101,8 +101,8 @@ P:NPC {
           text = "A gnome, up here! If ye've any clever way o' keepin' raptors off a dig, I'll hear it gladly." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep yer voice down, for they've good ears." },
-        { id = "h_again2", text = "Ask on. There's little else tae do up here but talk an' wait." },
+        { id = "h_again", text = "Keep yer voice down, for they've good ears." },
+        { id = "h_again2", text = "There's little else tae do up here but talk an' wait." },
       },
       choices = {
         { text = "Something terrible must have happened at the dig.", next = "attack" },
@@ -129,7 +129,7 @@ P:NPC {
     attack_why = {
       big = true,
       lines = {
-        { id = "aw_default", text = "That's what I'd like tae know. They'd left us alone for weeks, an' then the day the big bones came up, they came wi' them, as if we'd dug intae somethin' that was theirs." },
+        { id = "aw_default", text = "I'd like tae know that masel'. They'd left us alone for weeks, an' then the day the big bones came up, they came wi' them, as if we'd dug intae somethin' that was theirs." },
       },
       choices = {
         { text = "Then leave the bones in the ground.", next = "BACK", reply = "An' throw away a season's diggin' an' three good dwarves' blood? I'll no' do it, though I'll admit the thought's crossed ma mind on the long nights up here.", fx = { align = { order = -1 } } },
@@ -182,7 +182,7 @@ P:NPC {
     tarrel_why = {
       big = true,
       lines = {
-        { id = "tw_default", text = "Because the League needed diggers, an' he's no digger, an' I couldnae have stood him watchin' me fret about him the whole time. We agreed I'd write, an' he'd wait, an' it seemed a fine plan till the raptors came." },
+        { id = "tw_default", text = "The League needed diggers, an' he's no digger, an' I couldnae have stood him watchin' me fret about him the whole time. We agreed I'd write an' he'd wait. A fine plan, it seemed, till the raptors came." },
         { id = "tw_warm", when = { disposition = { min = 65 } },
           text = "Truth be told, I wanted somethin' that was mine, a find wi' my name on it in the League's books. I'll no' tell Tarrel that, an' I'll thank ye no' tae either." },
       },

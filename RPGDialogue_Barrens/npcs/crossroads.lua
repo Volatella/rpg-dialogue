@@ -43,7 +43,7 @@ P:NPC {
         { id = "dd_ca_default", text = "So I hear, and I'll drink to it tonight. But a beaten enemy is an angry enemy, and the Kolkar will look for something softer to hit, and the caravans on the south road are soft. Do I pull riders from my walls to guard them, or keep the Crossroads tight?" },
       },
       choices = {
-        { text = "Keep the walls tight. The Crossroads matters most.", next = "BACK", reply = "That's what my gut says, and you've just agreed with my gut. The caravans will have to travel in bigger groups.", fx = { align = { order = 1 } } },
+        { text = "Keep the walls tight. The Crossroads matters most.", next = "BACK", reply = "My gut agrees, and now so do you. The caravans will have to travel in bigger groups.", fx = { align = { order = 1 } } },
         { text = "Send riders. Strike the Kolkar before they regroup.", next = "BACK", reply = "Bold, and maybe right. I'll think on it, though I don't like leaving my gate thin with the Razormane still watching.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Thork.", next = "BACK" },
       },
@@ -63,14 +63,14 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_thork_default", text = "South toward the Stagnant Oasis, where the centaur and the raptors both hunt the caravan road, and west where the Kolkar have grown bold. A company your size could keep the road open for a week, and a week is all I need to get the grain through." } },
       choices = {
-        { text = "We'll go where we're needed. The Crossroads comes first.", next = "BACK", reply = "Then you're the kind of company I can use. Take the southern road first, and I'll have the caravans moving by the week's end.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "We'll go where we're needed. The Crossroads comes first.", next = "BACK", reply = "The Crossroads first. That's the kind of company I can use. Take the southern road first, and I'll have the caravans moving by the week's end.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We'll go wherever the pay is best, Thork.", next = "BACK", reply = "The pay is a bowl of stew and my thanks, and both are better than nothing. If you want gold, go to Ratchet, but the road still needs clearing.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Thork.", next = "BACK" },
       },
     },
     xcl_wc = {
       big = true,
-      lines = { { id = "xcl_wc_default", text = "Then you've seen what's been crawling out of those hills, from twisted raptors and serpents the size of a kodo to the druids in snakeskin robes who were meant to heal the place. Every caravan I lose on the northern road I lose to something from those caves, so whatever you did down there, the road will feel it." } },
+      lines = { { id = "xcl_wc_default", text = "Wailing Caverns, eh? You've seen what's been crawling out of those hills, then, from twisted raptors and serpents the size of a kodo to the druids in snakeskin robes who were meant to heal the place. Every caravan I lose on the northern road I lose to something from those caves, so whatever you did down there, the road will feel it." } },
       choices = {
         { text = "The Horde should guard those caves until the land heals.", next = "BACK", reply = "Aye, and I'd put a garrison on them if I had the grunts to spare. Until then, every beast you put down at the mouth of those caves is one less at my gate.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "That's tauren business, Thork. I've done my part.", next = "BACK", reply = "You've done more than most, I'll grant you. But what crawls out of those caves doesn't stop at tauren land, so don't be surprised if it follows you home.", fx = { align = { honor = -1 } } },
@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The kind I haven't seen before. Every orc my age remembers the Silver Hand riding past the camp fences with that glow, and now it walks into my fort wearing Horde colours. If you hold these roads with me, I'll call you an ally and mean it." } },
       choices = {
-        { text = "I'll hold the roads with you, Thork.", next = "BACK", reply = "Then you're an ally, and I'll say so to any grunt who mutters. Hold it well, and nobody here will ask about the glow.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll hold the roads with you, Thork.", next = "BACK", reply = "Ally, then, and I'll say so to any grunt who mutters. Hold it well, and nobody here will ask about the glow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I hold to the Light, Thork, not to your roads.", next = "BACK", reply = "The Light can do as it likes, but the roads are where the Kolkar are. Hold to whatever you want, so long as you're standing with us when they come.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -115,7 +115,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I need everything I can get. The Kolkar have their stormseers and the quilboar have geomancers who make the thorns move, so if the enemy brings spirits to the fight, I'd be a fool not to bring my own." } },
       choices = {
-        { text = "Then I'll answer your call, Thork, like the rest of the garrison.", next = "BACK", reply = "Then you're welcome among them, and they'll be glad of you when the stormers come. Report to the wall before dusk, and bring your totems.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll answer your call, Thork, like the rest of the garrison.", next = "BACK", reply = "Welcome among them. They'll be glad of you when the stormers come. Report to the wall before dusk, and bring your totems.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll fight beside you, but the spirits aren't the Horde's to command.", next = "BACK", reply = "Maybe they aren't, and I'll leave that to you and the spirits. As long as they're on the field with us, I'll not ask who's holding whose hand.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "Then answer them in kind. Burn Northwatch to the ground.", next = "BACK", reply = "If the Warchief ever gives that order, I'll carry the torch myself. Until then, the Crossroads holds, and holding is harder than burning.", fx = { align = { order = -1 }, opinion = { humans = "hate" } } },
-        { text = "Hold the road and report it. The Warchief decides.", next = "BACK", reply = "That's what I do, and it's why the Crossroads still stands. Spoken like someone who'd keep a post, {class}.", fx = { align = { order = 1 }, opinion = { humans = "distrust" }, affinity = 1 } },
+        { text = "Hold the road and report it. The Warchief decides.", next = "BACK", reply = "I do exactly that, and it's why the Crossroads still stands. Spoken like someone who'd keep a post, {class}.", fx = { align = { order = 1 }, opinion = { humans = "distrust" }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -241,7 +241,7 @@ P:NPC {
         { text = "Farewell, Thork.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else? The road doesn't stop for talk, so neither do I, for long." },
+        { id = "h_again", text = "The road doesn't stop for talk, so neither do I, for long. Ask." },
       },
     },
     warrior = {
@@ -256,7 +256,7 @@ P:NPC {
       },
     },
     warrior_camps = {
-      lines = { { id = "wc_default", text = "Because I've got sixty soldiers and they've got the whole Barrens to run in. Hit them hard enough when they come, and they'll pick an easier target; that's all holding a road is." } },
+      lines = { { id = "wc_default", text = "Sixty soldiers, that's what I've got, and they've got the whole Barrens to run in. Hit them hard enough when they come and they go find an easier target. That's all holding a road is." } },
       choices = { { text = "Understood.", next = "BACK" } },
     },
     forsaken = {
@@ -375,7 +375,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_sergra_default", text = "Keep to people you trust, and let their skin be whatever it is. The Horde was nearly destroyed once by orcs who trusted only orcs, and Thrall built it again by doing the opposite, so I'd rather follow his example." } },
       choices = {
-        { text = "The Horde is strongest when its peoples fight side by side.", next = "BACK", reply = "That's what Thrall believes, and it's what I've built this post on. Go out with whoever will stand beside you, and come back together.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Horde is strongest when its peoples fight side by side.", next = "BACK", reply = "Thrall believes it, and I've built this post on it. Go out with whoever will stand beside you, and come back together.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Trust is earned by blood. Kin come first, always.", next = "BACK", reply = "Kin first, and kin last, and that's how the old Horde thought before it nearly died. I'll not stop you, but don't expect me to follow.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Sergra?", next = "BACK" },
       },
@@ -419,7 +419,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Then you'll see more of it than most, because the Barrens hides plenty from anyone who stomps. Go and watch the Kolkar camps by the Stagnant Oasis and count the fires they light at night, and you'll have earned your keep before anyone else is awake." },
+        { id = "xrogue_default", text = "Quiet feet will see more of it than most, because the Barrens hides plenty from anyone who stomps. Go and watch the Kolkar camps by the Stagnant Oasis and count the fires they light at night, and you'll have earned your keep before anyone else is awake." },
       },
       choices = {
         { text = "Unseen work is still work, and it wins fights.", next = "BACK", reply = "It does, and I've lost more fights to bad scouting than to bad steel. Count those fires, and bring me the number.", fx = { align = { honor = -1 } } },
@@ -514,7 +514,7 @@ P:NPC {
         { text = "I'll get to it.", next = "END", fx = { affinity = 1 } },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, the plainstriders don't wait." },
+        { id = "h_again", text = "Talk fast, the plainstriders don't wait." },
       },
     },
     hunter = {
@@ -529,8 +529,8 @@ P:NPC {
           text = "You blew the horn and you brought me the white hide, so you're past needing my small hunts. Ask what you like, though; I've bigger ones." },
       },
       again = {
-        { id = "hu_again", text = "What else about the hunt? Ask fast, the plainstriders are breeding while we talk." },
-        { id = "hu_again2", text = "Go on. I'd rather you asked me than learned it from a zhevra's hoof." },
+        { id = "hu_again", text = "More about the hunt? Be quick, the plainstriders are breeding while we talk." },
+        { id = "hu_again2", text = "I'd rather you asked me than learned it from a zhevra's hoof." },
       },
       choices = {
         { text = "Why thin the plainstriders? They're harmless enough.", next = "hu_strider" },
@@ -545,13 +545,13 @@ P:NPC {
       lines = { { id = "hus_default", text = "Harmless until there are three hundred of them stripping the grass the kodo need and kicking over the caravans' water. The Barrens feeds everything on it or nothing, so somebody has to keep the count down, and plainstrider is good eating besides." } },
       choices = {
         { text = "Keeping the balance is a hunter's duty.", next = "hunter", reply = "It is, and the tauren say it prettier than I do. Bring me the beaks.", fx = { align = { order = 1 } } },
-        { text = "I hunt for meat and coin, not balance.", next = "hunter", reply = "Then you'll get both, and the balance gets kept anyway. I'm not fussy about reasons.", fx = { align = { order = -1 } } },
+        { text = "I hunt for meat and coin, not balance.", next = "hunter", reply = "Meat and coin will do. The balance gets kept anyway, and I'm not fussy about reasons.", fx = { align = { order = -1 } } },
         { text = "Back to the hunting.", next = "hunter" },
       },
     },
     hunter_cat = {
       lines = {
-        { id = "hc_default", text = "Because he's old enough to have taught every cat out there how to stalk a caravan. Kill him and the rest get clumsy, and the Crossroads breathes easier for a season." },
+        { id = "hc_default", text = "Every cat out there learned to stalk a caravan from that one; he's old enough. Kill him and the rest get clumsy, and the Crossroads breathes easier for a season." },
         { id = "hc_tauren", when = { race = "Tauren" }, text = "Your people call him whitemist, and they say he's mercy and death both, and I've heard tauren hunters argue he should be left alone. I say he's old enough to have taught every cat out there to stalk a caravan, and the Crossroads breathes easier when he's gone." },
       },
       choices = {
@@ -660,7 +660,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_mankrik_default", text = "You don't let them out of your sight, and you don't let pride tell you the road is safe because it was safe yesterday. Olgra was the better fighter of the two of us, and the quilboar still took her, because she was alone when they came." } },
       choices = {
-        { text = "We'll watch each other's backs. Nobody rides alone.", next = "BACK", reply = "That's what Olgra and I used to say. Keep to it, and you'll come home where she didn't.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "We'll watch each other's backs. Nobody rides alone.", next = "BACK", reply = "Olgra and I used to say those very words. Keep to them, and you'll come home where she didn't.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Every fighter should be able to stand alone.", next = "BACK", reply = "She could, better than anyone, and it didn't save her. Stand alone if you must, but you'll fall alone too.", fx = { align = { order = -1 } } },
         { text = "I'm sorry, Mankrik.", next = "BACK" },
       },
@@ -678,7 +678,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "If you find her, say what you like over her, and say it loud enough for the quilboar to hear. She'd have laughed at a priest fussing over her, but I wouldn't laugh, and I'd owe you for it." } },
       choices = {
-        { text = "When she's found, she'll have her rites. You have my word.", next = "BACK", reply = "Then you have my thanks, and I don't give that often. Speak loud over her, so the quilboar know who she was.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "When she's found, she'll have her rites. You have my word.", next = "BACK", reply = "You have my thanks, and I don't give that often. Speak loud over her, so the quilboar know who she was.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Prayers won't bring her back. Vengeance at least feels like something.", next = "BACK", reply = "It does, and I've been feeling it for weeks. Find her first, though, because vengeance can wait a little longer than she can.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Mankrik.", next = "BACK" },
       },
@@ -690,7 +690,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The trail's cold, but your {pet} has a fine nose. Follow the heavy tracks toward the southern kraals, and a beast like that might find her where my eyes never could." },
       },
       choices = {
-        { text = "I'll search for her, Mankrik, whatever I find.", next = "BACK", reply = "Then you'll have more than my thanks, hunter. Follow those heavy tracks south, and don't let anything stop you.", fx = { align = { honor = 1 } } },
+        { text = "I'll search for her, Mankrik, whatever I find.", next = "BACK", reply = "Whatever you find, hunter, you'll have more than my thanks for it. Follow those heavy tracks south, and don't let anything stop you.", fx = { align = { honor = 1 } } },
         { text = "Your grief is your own, Mankrik. I hunt for myself.", next = "BACK", reply = "Then hunt for yourself, and if you happen to find her, I'll owe you anyway. I'd rather have a hunter who doesn't care than none at all.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -766,7 +766,7 @@ P:NPC {
       },
       choices = {
         { text = "She was wise. One at a time is fair.", next = "BACK", reply = "She was wiser than me, and she knew it, and she never let me forget it. I'd give anything to hear her say so again.", fx = { align = { light = 1 }, opinion = { humans = "mixed" } } },
-        { text = "One blanket doesn't pay for the beatings. Judge them all.", next = "BACK", reply = "That's what I used to say to her, and she'd just laugh at me. Say it to the horizon, {class}, I'm done arguing with the dead.", fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
+        { text = "One blanket doesn't pay for the beatings. Judge them all.", next = "BACK", reply = "I used to tell her so, and she'd just laugh at me. Say it to the horizon, {class}, I'm done arguing with the dead.", fx = { align = { light = -1 }, opinion = { humans = "hate" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -808,7 +808,7 @@ P:NPC {
         { text = "I'll keep an eye out.", next = "END", fx = { affinity = 1 } },
       },
       again = {
-        { id = "h_again", text = "What else? Say it, and then let me get back to the horizon." },
+        { id = "h_again", text = "Say it, and then let me get back to the horizon." },
       },
     },
     warrior = {
@@ -847,7 +847,7 @@ P:NPC {
     wall_truth = {
       big = true,
       lines = {
-        { id = "wt_default", text = "Because as long as I stand here, she might still be out there alive. If I go and look, and I find her, then she isn't, and I'm a coward about that one thing, the only thing Olgra ever saw me run from." },
+        { id = "wt_default", text = "Call it the one cowardice in me, the only thing Olgra ever saw me run from. As long as I stand here, she might still be out there alive. If I go looking and I find her, then she isn't." },
       },
       choices = {
         { text = "Then let me look for you.", next = "END", fx = { affinity = 3, trait = { kind = 1 } } },
@@ -856,7 +856,7 @@ P:NPC {
     },
     wall_away = {
       lines = {
-        { id = "wa_default", text = "Because someone has to watch for the pigs, and I'm the one with the reason to. Go on, leave me to it." },
+        { id = "wa_default", text = "Leave me to it, if you're done. Someone has to watch for the pigs, and I'm the one with a reason to." },
       },
       choices = { { text = "...", next = "END" } },
     },
@@ -981,7 +981,7 @@ P:NPC {
         { id = "xmage_scourge", when = { race = "Scourge" }, text = "Perhaps, though a dead mage studying a dying oasis is a strange sight, even for me. The trouble in the Wailing Caverns began with a druid who reached too far for something he wanted, so look carefully down there and do not reach." },
       },
       choices = {
-        { text = "I'll study it to mend it, not to take it.", next = "BACK", reply = "Then you're welcome to study beside me. Mend it, and the land will forgive the arcane its strangeness.", fx = { align = { light = 1 } } },
+        { text = "I'll study it to mend it, not to take it.", next = "BACK", reply = "Study beside me, then, and welcome. Mend it, and the land will forgive the arcane its strangeness.", fx = { align = { light = 1 } } },
         { text = "Power is power, and I'll take what I can learn.", next = "BACK", reply = "Naralex said much the same before he went down into the caverns. Take care that you don't learn too much, too fast.", fx = { align = { light = -1 } } },
         { text = "What exactly did you find out there?", next = "found" },
       },
@@ -994,7 +994,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll use what I know to help cleanse them.", next = "BACK", reply = "That would be a strange and welcome kindness. Use it carefully, and I'll learn to sit easier near you.", fx = { align = { light = 1 } } },
-        { text = "Corruption is only a tool, and I'll use it as I like.", next = "BACK", reply = "That's what the Burning Blade said, I'm sure, and look what came of it. Keep your tools away from the water.", fx = { align = { light = -1 } } },
+        { text = "Corruption is only a tool, and I'll use it as I like.", next = "BACK", reply = "The Burning Blade said the same, I'm sure, and look what came of it. Keep your tools away from the water.", fx = { align = { light = -1 } } },
         { text = "What did you find at the oases?", next = "found" },
       },
     },
@@ -1088,7 +1088,7 @@ P:NPC {
       },
     },
     d_gazelle2 = {
-      lines = { { id = "dr_tg2_default", text = "Because every poison wants its own antidote, and finding it is slow, dirty work with earthroot and kodo horn and boiled water. Moonglade wants you to know that before you ever purge a poison with a word, so you'll never take the word for granted. I think about that every time I grind a kodo horn." } },
+      lines = { { id = "dr_tg2_default", text = "Earthroot, kodo horn and boiled water: that is how slow and dirty the work is, for every poison wants its own antidote. Moonglade wants you to know that before you ever purge with a word, so you never take the word for granted. I think of it each time I grind a horn." } },
       choices = { { text = "Can we turn to something else, Tonga?", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     d_stone = {
@@ -1140,7 +1140,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     cc_druid = {
-      lines = { { id = "ccr_default", text = "Then you walk the same path I do, between two peoples who don't trust either of us. Mind the Dream, friend, and mind the forest's anger too." } },
+      lines = { { id = "ccr_default", text = "We walk the same path, you and I, between two peoples who don't trust either of us. Mind the Dream, friend, and mind the forest's anger too." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     druids = {
@@ -1286,7 +1286,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because the elements make poor research partners, and shamans make worse ones, so I have to ask. The tauren at Thunder Bluff look at us as though the ground itself objects to our walking on it, and I would very much like to know whether it does, for my notes." } },
+      lines = { { id = "xhsham_default", text = "Asking is all I have left, I'm afraid. The elements make poor research partners and shamans make worse ones. The tauren look at us as though the ground itself objects to our walking on it, and I would very much like to know whether it does. For my notes." } },
       choices = {
         { text = "Undeath breaks the natural order, and the earth feels it.", next = "BACK", reply = "Perhaps it does, though it has yet to complain to me directly. I'll take your word for it, since the earth won't speak to me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements don't care what walks on them, Helbrim.", next = "BACK", reply = "Then perhaps it's only the tauren who mind, which is a relief. The elements, at least, make no such distinctions.", fx = { align = { order = -1 } } },
@@ -1526,7 +1526,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Only the clumsy ones, and I don't keep the clumsy ones long. Still, a troll priest pulled me back from a Kolkar spear once, and I've been politer to your sort ever since." } },
       choices = {
-        { text = "A priest heals anyone who needs it, paying or not.", next = "BACK", reply = "Then you've got a better heart than I have, and I'll remember it next time I'm bleeding. The troll would have liked you.", fx = { align = { light = 1 } } },
+        { text = "A priest heals anyone who needs it, paying or not.", next = "BACK", reply = "Kinder than me, priest, and I'll remember it next time I'm bleeding. The troll would have liked you.", fx = { align = { light = 1 } } },
         { text = "I'll heal who I like, and let the rest bleed.", next = "BACK", reply = "Fair enough, as long as I'm on the right list. Remind me to stay in your good graces, priest.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Can we turn to something else, Darsok?", next = "BACK" },
       },
@@ -1630,7 +1630,7 @@ P:NPC {
         { text = "I'll handle the harpies.", next = "END", fx = { affinity = 1 } },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, the harpies won't kill themselves, more's the pity." },
+        { id = "h_again", text = "Make it quick, the harpies won't kill themselves, more's the pity." },
       },
     },
     rogue = {
@@ -1641,7 +1641,7 @@ P:NPC {
       },
       choices = {
         { text = "A clean kill from hiding. That's the job.", next = "BACK", reply = "That's the way, and you'll go far in this trade. Clean, quick and quiet, and nobody ever sees the bill.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "I'd rather they saw me coming.", next = "BACK", reply = "Then you're a warrior in rogue's clothing, and that's a hard way to make a living. Still, the harpies will see you coming, and maybe that's what you want.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "I'd rather they saw me coming.", next = "BACK", reply = "A warrior in rogue's clothing, eh? That's a hard way to make a living. Still, the harpies will see you coming, and maybe that's what you want.", fx = { affinity = -1, align = { honor = 1 } } },
       },
     },
     troll = {
@@ -1720,7 +1720,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I didn't say that, and I'll thank you not to say it so loudly. Though if the spirits did happen to say whether Gryshka sending back clean bones means yes, I wouldn't stop you telling me." } },
       choices = {
-        { text = "Speak to her yourself, Zargh. That's what any spirit would say.", next = "BACK", reply = "That's what the spirits would say? Then they're wiser than me, and I'll think about it, I swear.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Speak to her yourself, Zargh. That's what any spirit would say.", next = "BACK", reply = "The spirits would say that? They're wiser than me, then, and I'll think about it, I swear.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let her wonder a while longer. It works better.", next = "BACK", reply = "Wonder? She's been wondering for three seasons, I think, and I'm starting to wonder too. Maybe you've got the right of it.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1731,7 +1731,7 @@ P:NPC {
         { id = "xrogue_default", text = "Quietly, you say? Well, I wouldn't say no, though if she finds out somebody's been asking she'll know it was me, and then I'll never show my face in the Broken Tusk again, so tell her the meat's still good out here and leave the rest alone." },
       },
       choices = {
-        { text = "A little sneaking never hurt a romance.", next = "BACK", reply = "That's what I've been hoping, though I'd rather not have to sneak at all. Tell her the meat's good, and leave the rest to me.", fx = { align = { order = -1 } } },
+        { text = "A little sneaking never hurt a romance.", next = "BACK", reply = "I've been hoping so, though I'd rather not have to sneak at all. Tell her the meat's good, and leave the rest to me.", fx = { align = { order = -1 } } },
         { text = "Then ask her yourself, Zargh, and wash your hands first.", next = "BACK", reply = "Ask her myself? I'd rather face the Kolkar, but maybe you're right. And I'll wash, I promise.", fx = { align = { order = 1 } } },
         { text = "What happened to your finger, Zargh?", next = "finger" },
       },
@@ -1940,7 +1940,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not the way they speak to you, but I hear them in the wind riders' grumbling and in the dust before the rains. My grandmother said the oases ran sweeter when she was young, and lately the water tastes wrong, so the spirits must feel it worse than we do." } },
       choices = {
-        { text = "Then the oases must be healed, and the spirits with them.", next = "BACK", reply = "Then you speak as my grandmother did, and I'll pour you a drink to it. May the Earth Mother guide your hands to that healing.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then the oases must be healed, and the spirits with them.", next = "BACK", reply = "You speak as my grandmother did, and I'll pour you a drink to it. May the Earth Mother guide your hands to that healing.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Barrens have always been harsh. Let them be.", next = "BACK", reply = "They have, but not like this, I think. Still, I'll keep the stew hot, and we'll see who's right when the rains come.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1972,7 +1972,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "It worries everyone, though most try not to say so over supper. The herders talk about the druids lost in the Wailing Caverns and the grunts talk about the Kolkar at the oases, and I keep the stew hot because I can't do anything about either." } },
       choices = {
-        { text = "The Horde should guard every oasis until the rains return.", next = "BACK", reply = "That's what Thork wants too, and I can't say he's wrong. Just let them drink when the grunts aren't looking, if you can.", fx = { align = { order = 1 } } },
+        { text = "The Horde should guard every oasis until the rains return.", next = "BACK", reply = "Thork wants it too, and I can't say he's wrong. Just let them drink when the grunts aren't looking, if you can.", fx = { align = { order = 1 } } },
         { text = "No one should own the water. Let everyone drink freely.", next = "BACK", reply = "You speak like my grandmother, and she'd have liked you. The water belongs to the Earth Mother, and she shares it with everyone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

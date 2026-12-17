@@ -48,7 +48,7 @@ P:NPC {
         { id = "h_dd_justice", tags = { "news" }, when = { questDone = TODO_QUEST("Justice Dispensed") }, text = "Krog says the ones who burned the human inn are dealt with, and that the black shield helped find them. Do'gol is proud of the acid now, even if it took off half the name." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire is hot and Do'gol should be hitting things." },
+        { id = "h_again", text = "The fire is hot and Do'gol should be hitting things, so talk fast." },
         { id = "h_again2", text = "Talk, then, but Do'gol keeps working while you talk, so stand back from the sparks, because Do'gol's last customer lost an eyebrow." },
       },
       choices = {

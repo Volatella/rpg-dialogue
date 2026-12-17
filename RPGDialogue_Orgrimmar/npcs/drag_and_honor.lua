@@ -73,7 +73,7 @@ P:NPC {
     zz_isles2 = {
       lines = { { id = "zz_isles2_l", text = "Some days, when the reports are bad and nobody listens. But a hunter tracks what he can see, and a scholar tracks what's comin', and I'd rather see the silithid comin' than hear about them when they're at the gates." } },
       choices = {
-        { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "That's what I keep sayin', friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
+        { text = "The Horde should heed you before it's too late.", next = "BACK", reply = "I keep sayin' it, friend. Tell the Warchief's officers you heard it from a troll with ink on his fingers.", fx = { align = { order = -1 } } },
         { text = "The Horde has enemies enough close to home.", next = "BACK", reply = "It does, mon, and dat be the trouble. The enemy you can see always gets the axes first.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "silithid" } } },
       },
@@ -87,8 +87,8 @@ P:NPC {
           text = "Pestlezugg's report is the clearest yet, and I thank you for carryin' it. I only wish I knew what good it will do, because the Horde ignores every threat that doesn't fly an Alliance banner." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask quick, before Nerog file you." },
-        { id = "h_again2", text = "Go on, I be listenin', though half my mind be on the next report." },
+        { id = "h_again", text = "Quick, mon, before Nerog file you." },
+        { id = "h_again2", text = "I be listenin', though half my mind be on the next report." },
       },
       choices = {
         { text = "What are the silithid?", next = "silithid" },
@@ -143,7 +143,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     circle = {
-      lines = { { id = "ci_default", text = "Then you've seen more of Silithus than anyone in Orgrimmar, and I beg you, mon, write it down for me. If the Circle and the Horde's scholars kept the same notes, we might find out what's under that desert before it finds us." } },
+      lines = { { id = "ci_default", text = "You've seen more of Silithus than anyone in Orgrimmar, and I beg you, mon, write it down for me. If the Circle and the Horde's scholars kept the same notes, we might find out what's under that desert before it finds us." } },
       choices = { { text = "Let me take this another way, Zil.", next = "BACK" } },
     },
   },
@@ -206,7 +206,7 @@ P:NPC {
     },
     x4_name = {
       lines = {
-        { id = "x4_name_1", text = "Because the Omosh are one now, and if Orokk does not say the name, no one will. When Orokk is gone, the name goes with him, unless someone else carries it." },
+        { id = "x4_name_1", text = "Orokk is the last. The Omosh are one now, and if Orokk does not say the name, no one will. When Orokk is gone, the name goes with him, unless someone else carries it." },
       },
       choices = {
         { text = "Could someone carry it who is not Omosh?", next = "x4_name2" },
@@ -248,8 +248,8 @@ P:NPC {
           text = "The bloodline will fade, but the legend of Omosh will go on in your forge. Orokk sleeps better now, and that is true." },
       },
       again = {
-        { id = "h_again", text = "What else? Orokk can talk and hammer at the same time." },
-        { id = "h_again2", text = "Ask. The forge is hot and Orokk is in a good mood." },
+        { id = "h_again", text = "Orokk can talk and hammer at the same time." },
+        { id = "h_again2", text = "The forge is hot and Orokk is in a good mood. Good time to ask." },
       },
       choices = {
         { text = "Tell me about the Omosh family.", next = "family" },
@@ -292,7 +292,7 @@ P:NPC {
       },
     },
     claws = {
-      lines = { { id = "cl_default", text = "Because a smith who can hunt the beast for his own trimmings is a smith who does not wait on anyone. Also, the Omosh have always put claws on the bracers, and Orokk will not be the one who stops." } },
+      lines = { { id = "cl_default", text = "Orokk's father put claws on the bracers, and his father before him, and Orokk will not be the one who stops. Also, a smith who can hunt the beast for his own trimmings waits on no one." } },
       choices = { { text = "Let's speak of something else, Orokk.", next = "BACK" } },
     },
     dance = {
@@ -357,7 +357,7 @@ P:NPC {
     },
     x4_names2 = {
       lines = {
-        { id = "x4_names2_1", text = "Because he likes to roll in it, and there isn't any grass here at all, so he has to roll in dust instead and he looks so sad about it. I promised him I'd take him home to Mulgore one day so he can roll in real grass." },
+        { id = "x4_names2_1", text = "He loves to roll in it! There isn't any grass here at all, so he has to roll in dust instead, and he looks so sad about it. I promised him I'd take him home to Mulgore one day so he can roll in real grass." },
       },
       choices = {
         { text = "He'll love that.", next = "BACK", reply = "I know! I tell him every night so he doesn't forget.", fx = { affinity = 1 } },
@@ -380,7 +380,7 @@ P:NPC {
       },
       choices = {
         { text = "I have. It's the most peaceful place I've seen.", next = "BACK", reply = "It is! I'm going to tell my mother you said so.", fx = { trait = { kind = 1 } } },
-        { text = "I grew up there, little one.", when = { race = "Tauren" }, next = "BACK", reply = "Then you know about the rain smell! Nobody here believes me about it.", fx = { affinity = 1 } },
+        { text = "I grew up there, little one.", when = { race = "Tauren" }, next = "BACK", reply = "Oh! Then you know about the rain smell! Nobody here believes me about it.", fx = { affinity = 1 } },
         { text = "Not yet, but I'd like to go.", next = "BACK", reply = "You should! Go to Bloodhoof and say Mayhoa sent you, and they'll give you cornbread, probably." },
       },
     },
@@ -405,7 +405,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Hold still, he's chewing your boot." },
-        { id = "h_again2", text = "What else? Oh, don't mind that one, he only licks." },
+        { id = "h_again2", text = "Oh, don't mind that one, he only licks. What did you want to know?" },
       },
       choices = {
         { text = "Where did you find wolf pups?", next = "where" },
@@ -432,7 +432,7 @@ P:NPC {
     mother = {
       lines = { { id = "mo_default", text = "A Venture Company trap got her leg. The braves let her go after they took it off, and she ran away limping, and I cried for a whole day. I still think she's out there looking for them." } },
       choices = {
-        { text = "Then the goblins should pay for it.", next = "BACK", reply = "That's what my uncle said! He said it a lot louder, though.", fx = { align = { honor = -1 } } },
+        { text = "Then the goblins should pay for it.", next = "BACK", reply = "My uncle said that! He said it a lot louder, though.", fx = { align = { honor = -1 } } },
         { text = "She's free, and her pups are safe. That's enough.", next = "BACK", reply = "You think so? I like that. I'll tell the puppies tonight.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

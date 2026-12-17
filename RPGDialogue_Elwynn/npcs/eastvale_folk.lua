@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Not openly, but there's red linen drying on the line behind the mill some mornings, and nobody claims it. I'd tell Marshal Dughan, only I'm fond of the loggers, and I'd hate to find out which of them it belongs to." } },
       choices = {
         { text = "The truth must come out, whoever it touches.", next = "BACK", reply = "It must, I suppose, but I'd hate to be the one who tells it. Maybe you'll find out before I have to.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Leave it be, Sara. A man's past is his own.", next = "BACK", reply = "That's what I keep telling myself, and it's good to hear someone say it. I'll keep my eyes on my needle.", fx = { align = { order = -1 } } },
+        { text = "Leave it be, Sara. A man's past is his own.", next = "BACK", reply = "I keep telling myself the same, and it's good to hear someone say it. I'll keep my eyes on my needle.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Sara.", next = "BACK" },
       },
     },
@@ -146,8 +146,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I make clothes out of bandit bandanas, so I'm in no position to judge anyone's strange habits. What do you need?" },
       },
       again = {
-        { id = "h_again", text = "Go on, I'm listening, and so is the needle." },
-        { id = "h_again2", text = "What else? Only mind the thread while you think." },
+        { id = "h_again", text = "I'm listening, and so is the needle." },
+        { id = "h_again2", text = "Mind the thread while you think, and ask when you're ready." },
       },
       choices = {
         { text = "Thomas told you about Rolf's men, then.", next = "dd_rolf_sara", when = { questDone = TODO_QUEST("Discover Rolf's Fate") } },
@@ -322,7 +322,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The crows take the first, and the boars take the rest when they root along the bottom rows, so I'd sooner a hunter thinned them. Keep your {pet} out of the rows, though, or it'll chase a crow straight through a trellis." },
       },
       choices = {
-        { text = "I'll take the boars cleanly and leave the vines standing.", next = "BACK", reply = "That's what I'd hoped for, and you'd have my thanks. Pa would never say it, but he'd notice.", fx = { align = { honor = 1 } } },
+        { text = "I'll take the boars cleanly and leave the vines standing.", next = "BACK", reply = "Bless you, that's all I wanted. Pa would never say it, but he'd notice.", fx = { align = { honor = 1 } } },
         { text = "I'll take whatever's eating your grapes, trellis or no.", next = "BACK", reply = "Mind the trellis, friend, because Pa will blame me if it comes down. Just take the boars.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -373,8 +373,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. If you can talk the well into being closer to the rows, I'd be grateful. It's a long walk." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk slow, it saves water." },
-        { id = "h_again2", text = "Go on; the vines aren't going anywhere." },
+        { id = "h_again", text = "Talk slow if you've more to say. It saves water." },
+        { id = "h_again2", text = "The vines aren't going anywhere, and neither am I." },
       },
       choices = {
         { text = "Tell me about the vineyard.", next = "vines" },
@@ -472,7 +472,7 @@ P:NPC {
     },
     farmhand = {
       lines = {
-        { id = "fh_default", text = "Then you know what thirsty is, because Westfall dirt's drier than ours. Folk come past on the road looking like they haven't had water in a week." },
+        { id = "fh_default", text = "Westfall, is it? Their dirt's drier than ours, so you'll know thirsty. Folk come past on the road looking like they haven't had water in a week." },
       },
       choices = {
         { text = "Most haven't.", next = "BACK", fx = { affinity = 1, learn = { "westfall" } } },

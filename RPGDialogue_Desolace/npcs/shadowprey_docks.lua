@@ -47,8 +47,8 @@ P:NPC {
           text = "Nineteen of dem gone, mon, and me hands still shake. I thought it would feel like somethin', and it does, but not de thing I wanted." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De sea's not goin' anywhere." },
-        { id = "h_again2", text = "Ask, den. Talkin' keeps me eyes off de water." },
+        { id = "h_again", text = "De sea's not goin' anywhere, mon." },
+        { id = "h_again2", text = "Talkin' keeps me eyes off de water, so talk." },
       },
       choices = {
         { text = "What happened that morning?", next = "morning" },
@@ -74,7 +74,7 @@ P:NPC {
     },
     w7_boat2 = {
       lines = {
-        { id = "w7_boat2_l1", text = "Because de last time she went out she came back with one man in her, mon, and she remembers it same as me. One day, when de Slitherblade be fewer, I row her out to where Zul'tek used to sing and I leave somethin' on de water for him." },
+        { id = "w7_boat2_l1", text = "She came back with one man in her, mon, de last time. She remembers it same as me. One day, when de Slitherblade be fewer, I row her out to where Zul'tek used to sing and I leave somethin' on de water for him." },
       },
       choices = {
         { text = "That sounds like a proper farewell.", next = "BACK", reply = "It be de only one I can give him, mon, so it had better be proper." },
@@ -261,7 +261,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? The stew will keep, and so will the crab I just chased off your pillow." },
-        { id = "h_again2", text = "Go on, ask. Innkeepers hear everything, so I've plenty to tell." },
+        { id = "h_again2", text = "Innkeepers hear everything, so I've plenty to tell." },
       },
       choices = {
         { text = "An inn is a shelter for all, friend or stranger.", next = "BACK", reply = "That is how I run it. Most nights, at least.", fx = { align = { light = 1 } } },
@@ -280,7 +280,7 @@ P:NPC {
     },
     w7_left = {
       lines = {
-        { id = "w7_left_l1", text = "More than you would think, friend. I have a shelf behind the bar full of things travellers forgot on their way to Maraudon: a hat, three left gloves, a lute with two strings, and a letter nobody ever came back for." },
+        { id = "w7_left_l1", text = "Oh, plenty, friend. I have a shelf behind the bar full of things travellers forgot on their way to Maraudon: a hat, three left gloves, a lute with two strings, and a letter nobody ever came back for." },
       },
       choices = {
         { text = "Whose letter was it?", next = "w7_left2" },
@@ -443,8 +443,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Speak up, the wind takes soft voices." },
-        { id = "h_again", text = "What else? The riders are in no hurry, and neither am I." },
-        { id = "h_again2", text = "Ask, then. The tide's turning; I've time." },
+        { id = "h_again", text = "The riders are in no hurry, and neither am I." },
+        { id = "h_again2", text = "With the tide turning, I've time." },
       },
       choices = {
         { text = "The Burning Blade must be driven out of Desolace.", next = "BACK", reply = "Yes. My riders say the fires burn lower. Good.", fx = { align = { order = 1 } } },
@@ -491,7 +491,7 @@ P:NPC {
 
     dock = {
       lines = {
-        { id = "do_default", text = "Because the wind comes straight off the sea here, and the riders lift into it without having to fight. Inland the air is dry and full of dust, and it gets into their wings." },
+        { id = "do_default", text = "Feel that wind? It comes straight off the sea here, and the riders lift into it without having to fight. Inland the air is dry and full of dust, and it gets into their wings." },
       },
       choices = {
         { text = "Do the naga trouble them?", next = "dock_naga" },

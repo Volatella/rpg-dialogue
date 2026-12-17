@@ -60,8 +60,8 @@ P:NPC {
           text = "You've Westfall dust in the seams of your boots, and I'd know it anywhere, because my best onions used to come from there before the bandits took the farms." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, the sauce is turning." },
-        { id = "h_again2", text = "Go on. I can listen and whisk." },
+        { id = "h_again", text = "Quickly, the sauce is turning!" },
+        { id = "h_again2", text = "I can listen and whisk, so don't stop on my account." },
         { id = "h_again3", text = "Yes, yes, I'm still here, and so is the stock, which wants stirring every minute of its wretched life." },
       },
       choices = {
@@ -187,7 +187,7 @@ P:NPC {
       },
     },
     henry_tea = {
-      lines = { { id = "ht_default", text = "Then you've heard more than I have, because he won't write down how it's made. He says it would steady a man's nerves through anything, and if he ever comes home with a pot of it, I mean to drink the lot before the next banquet." },
+      lines = { { id = "ht_default", text = "You've heard more than I have, because he won't write down how it's made. He says it would steady a man's nerves through anything, and if he ever comes home with a pot of it, I mean to drink the lot before the next banquet." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -196,7 +196,7 @@ P:NPC {
 
     -- His lengths and the haunch
     lengths = {
-      lines = { { id = "l_default", text = "Because the dish is the thing! A noble remembers a meal longer than a speech, and the kitchen that served it longer still." },
+      lines = { { id = "l_default", text = "Lengths? The dish is the thing, my dear! A noble remembers a meal longer than a speech, and the kitchen that served it longer still." },
       },
       choices = {
         { text = "All that for the nobles, though?", next = "lengths_nobles" },
@@ -226,7 +226,7 @@ P:NPC {
       },
     },
     lengths_keeps = {
-      lines = { { id = "lk_default", text = "Because anyone can serve something that keeps! Salt pork keeps, my dear, and so does hardtack, and you won't find either on my menu. The whole art is in serving what can't wait, at the moment it's perfect, and not a minute after." },
+      lines = { { id = "lk_default", text = "Anyone can serve something that keeps! Salt pork keeps, my dear, and so does hardtack, and you won't find either on my menu. The whole art is in serving what can't wait, at the moment it's perfect, and not a minute after." },
       },
       choices = {
         { text = "That's a hard way to live, Chef.", next = "BACK" },
@@ -281,7 +281,7 @@ P:NPC {
       },
     },
     kitchen_praise = {
-      lines = { { id = "kp_default", text = "Because praise in a kitchen is like salt; a pinch brings everything up, and a handful ruins the dish. I say well done once a year, at Winter Veil, and they talk about it until spring." },
+      lines = { { id = "kp_default", text = "Praise in a kitchen is like salt: a pinch brings everything up, and a handful ruins the dish. I say well done once a year, at Winter Veil, and they talk about it until spring." },
       },
       choices = {
         { text = "That's a bit stingy, Chef.", next = "BACK" },
@@ -356,7 +356,7 @@ P:NPC {
     },
     xfarm = {
       big = true,
-      lines = { { id = "xf_default", text = "Then you know what good soil tastes like, and half my guests think it comes out of a sack. Tell me plainly, are the farms finished out there, or will there be a harvest worth buying again?" },
+      lines = { { id = "xf_default", text = "A Westfall farm! You'll know what good soil tastes like, and half my guests think it comes out of a sack. Tell me plainly, are the farms finished out there, or will there be a harvest worth buying again?" },
       },
       choices = {
         { text = "Westfall will come back. Farmers don't give up their land.", next = "BACK", reply = "From your mouth to the Light's ear, because I've a menu built on Westfall corn and I'm not rewriting it for anyone's barley.", fx = { affinity = 1, align = { light = 1 } } },

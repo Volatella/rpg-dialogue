@@ -82,13 +82,13 @@ P:NPC {
           text = "My scouts say you told the riders at Farholde that the Horde and Farholde fight the same enemy. It is true, and it is not wise to say it in their keep, but it is true." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, and then go and sharpen something." },
-        { id = "h_again2", text = "Go on. Deeds matter more to me than words, so keep them few." },
+        { id = "h_again", text = "Ask, and then go and sharpen something." },
+        { id = "h_again2", text = "Deeds matter more to me than words, so keep them few." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask. The cultists chant at night, so I don't sleep much anyway." },
       },
       choices = {
         { text = "What waits in Krol'dok?", next = "kroldok" },
-        { text = "Why is the Horde in the Riverglades?", next = "why" },
+        { text = "What brings the Horde to the Riverglades?", next = "why" },
         { text = "Are there humans in these glades too?", next = "farholde" },
         { text = "There must be others worth seeing in Rog'mar.", next = "rogmar" },
         { text = "Mugg is dead. What now?", next = "after_mugg", when = { questDone = TODO_QUEST("Eye of Mugg") } },
@@ -146,7 +146,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because the Twilight's Hammer is here, and wherever it grows, it grows toward us sooner or later. Better we meet it in these glades than at the gates of Orgrimmar." },
+        { id = "wh_default", text = "Better we meet the Twilight's Hammer in these glades than at the gates of Orgrimmar. Wherever it grows, it grows toward us sooner or later, and it is growing here." },
       },
       choices = {
         { text = "How long has the Hammer been here?", next = "why_old" },
@@ -302,7 +302,7 @@ P:NPC {
         { id = "xw_default", text = "They think a lot of things, being ogres, and most of them are wrong. Go in with a shield and a good healer, and don't let the big ones pin you against the rock." },
       },
       choices = {
-        { text = "I'll go in first and come out last.", next = "BACK", reply = "Then you will be the last one out, and the first one we sing about. Go well.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I'll go in first and come out last.", next = "BACK", reply = "Last one out and first one we sing about. Go well.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll let the ogres tire themselves out first.", next = "BACK", reply = "Clever, and patient, and very much unlike an orc. It may even work.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -518,7 +518,7 @@ P:NPC {
     },
     x8_camp = {
       lines = {
-        { id = "x8_camp_1", text = "Because the river is here and the game is here, and the humans came for the same reasons. Krom'rosh says a camp that runs from every wall it sees will end up camping in the sea, and I agree with him, though I'd rather the walls were farther off." },
+        { id = "x8_camp_1", text = "Krom'rosh says a camp that runs from every wall it sees will end up camping in the sea. The river is here and the game is here, and the humans came for the same reasons. I agree with him, though I'd rather the walls were farther off." },
       },
       choices = {
         { text = "Doesn't that risk a war with Farholde?", next = "x8_camp2" },
@@ -556,8 +556,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. If you go about on four legs out there, wear something bright, or I'll mistake you for supper." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while the light's good." },
-        { id = "h_again2", text = "Go on, I'm listening, but keep your voice down; game hears further than you'd think." },
+        { id = "h_again", text = "The light's good, so make use of it." },
+        { id = "h_again2", text = "I'm listening, but keep your voice down; game hears further than you'd think." },
       },
       choices = {
         { text = "What do you hunt out here?", next = "hunt" },
@@ -767,8 +767,8 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage! Ya could set my spears on fire, mon, and den I really be stickin' 'em good." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask quick, de spears be gettin' lonely without Tan'jani." },
-        { id = "h_again2", text = "Ask away, mon, ask away." },
+        { id = "h_again", text = "Quick, mon, de spears be gettin' lonely without Tan'jani." },
+        { id = "h_again2", text = "Tan'jani be listenin', mon." },
       },
       choices = {
         { text = "What's a headhunter?", next = "headhunter" },
@@ -976,8 +976,8 @@ P:NPC {
         { id = "h_shamcl", when = { class = "SHAMAN" }, text = "A shaman. Fire is the forge's spirit, they say, so ask it to burn even today, and I'll thank you." },
       },
       again = {
-        { id = "h_again", text = "What else? The iron's cooling while we talk." },
-        { id = "h_again2", text = "Go on. Talk while I work; my hands don't need my ears." },
+        { id = "h_again", text = "The iron's cooling while we talk." },
+        { id = "h_again2", text = "Talk while I work; my hands don't need my ears." },
       },
       choices = {
         { text = "Mugg's dead. Who's arming his ogres now?", next = "dd_mugg", when = { questDone = TODO_QUEST("Eye of Mugg") } },
@@ -1060,10 +1060,10 @@ P:NPC {
     xsmith = {
       big = true,
       lines = {
-        { id = "xs_default", text = "Then you know iron doesn't lie. Make it in a hurry and it breaks in a hurry, and that's true of a lot more than iron." },
+        { id = "xs_default", text = "You know iron doesn't lie. Make it in a hurry and it breaks in a hurry, and that's true of a lot more than iron." },
       },
       choices = {
-        { text = "Good work takes time. No shortcuts.", next = "BACK", reply = "Then you'll get a blade that outlives you. Come back in three days, and not one sooner.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Good work takes time. No shortcuts.", next = "BACK", reply = "A blade that outlives you, that's what. Come back in three days, and not one sooner.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "In war, fast and good enough wins.", next = "BACK", reply = "Fast and good enough breaks at the wrong moment, every time. I'll not make it for you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

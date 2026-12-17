@@ -183,7 +183,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "If you're still there, speak up, will you, because my ears are the last good part of me." },
-        { id = "h_again2", text = "Go on, then, for my ears still work, even if nothing else does." },
+        { id = "h_again2", text = "Talk away, for my ears still work, even if nothing else does." },
       },
       choices = {
         { text = "Every warlock in Elwynn should answer to the Guard.", next = "BACK", reply = "Aye, and to a rope, in my day. We hanged a few after the war, and it never brought back the dead.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -356,7 +356,7 @@ P:NPC {
       big = true,
       lines = { { id = "blw_default", text = "Guardsmen who didn't come home, mostly, and their families didn't want the reminder. I tell myself it's better a young warrior carries them than they rust down there, but some nights I wonder if I'm giving away what isn't mine." } },
       choices = {
-        { text = "The dead would want their blades used.", next = "BACK", reply = "That's what Burlguard says too. I'll try to believe it.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "The dead would want their blades used.", next = "BACK", reply = "Burlguard says the same. I'll try to believe it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "A blade's a blade. Don't trouble yourself.", next = "BACK", reply = "Spoken like a young soldier. You'll trouble yourself too, one day.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Marshal.", next = "BACK" },
       },

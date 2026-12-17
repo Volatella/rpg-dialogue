@@ -43,7 +43,7 @@ P:NPC {
       },
       choices = {
         { text = "A good drink is worth the risk. Life's short.", next = "BACK", reply = "Now you're talkin' like a goblin! Live fast, spend faster, and let somebody else count the empties.", fx = { align = { order = -1 } } },
-        { text = "He should have sold it for what it was worth.", next = "BACK", reply = "That's what I told him, and he threw a wrench at me. You and me, pal, we understand margins.", fx = { align = { order = 1 } } },
+        { text = "He should have sold it for what it was worth.", next = "BACK", reply = "I told him so, and he threw a wrench at me. You and me, pal, we understand margins.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else, Gazlowe.", next = "BACK" },
       },
     },
@@ -141,7 +141,7 @@ P:NPC {
         { id = "xrogue_default", text = "Now you're talking my language, pal! Somebody on my own docks is selling the Southsea a list of which boats carry what, and I'd pay real money to know who, but the bruisers won't lay a hand on anybody without proof, so bring me something better than a hunch." },
       },
       choices = {
-        { text = "Leave it to me. Nobody will even know I was looking.", next = "BACK", reply = "That's what I like, a professional who knows the value of quiet. Bring me a name and proof, pal, and I'll handle the sharks myself.", fx = { align = { honor = -1 } } },
+        { text = "Leave it to me. Nobody will even know I was looking.", next = "BACK", reply = "A professional who knows the value of quiet. I like it. Bring me a name and proof, pal, and I'll handle the sharks myself.", fx = { align = { honor = -1 } } },
         { text = "I'll catch them openly, in front of your bruisers.", next = "BACK", reply = "Openly? Well, it's your neck, pal, and I won't complain about the show. Just make sure the bruisers see the proof before they see the brawl.", fx = { align = { honor = 1 } } },
         { text = "What's the trouble with the pirates, anyway?", next = "pirates" },
       },
@@ -306,7 +306,7 @@ P:NPC {
         { text = "I'll see you around, Gazlowe.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money, but I'll spot you a little on account." },
+        { id = "h_again", text = "Time's money, pal, but I'll spot you a little on account." },
         { id = "h_again2", text = "Still here? Good, ask away, because talking's the one thing in Ratchet I don't charge for." },
       },
     },
@@ -366,7 +366,7 @@ P:NPC {
     neutral = {
       lines = { { id = "n_default", text = "Easy, pal: the bruisers on the docks hit anybody who starts trouble, Horde or Alliance, and nobody wants to lose the only decent harbor on this coast. Business keeps the peace better than any treaty, because a treaty doesn't send you a bill when you break it." } },
       choices = {
-        { text = "Peace bought with gold is still peace.", next = "BACK", reply = "That's what I keep sayin', pal, and nobody listens. Peace is the best investment on this whole coast, and it pays dividends every month.", fx = { affinity = 1, align = { order = 1 }, opinion = { steamwheedle = "trust" } } },
+        { text = "Peace bought with gold is still peace.", next = "BACK", reply = "Finally, somebody gets it! Peace is the best investment on this whole coast, pal, and it pays dividends every month.", fx = { affinity = 1, align = { order = 1 }, opinion = { steamwheedle = "trust" } } },
         { text = "Peace that's for sale can be bought out from under you.", next = "BACK", reply = "Only if somebody pays more than I'm makin', and nobody has yet. I watch the books close, pal, real close.", fx = { align = { order = -1 }, opinion = { steamwheedle = "distrust" } } },
       },
     },
@@ -375,7 +375,7 @@ P:NPC {
       hub = true,
       lines = { { id = "ca_default", text = "The Steamwheedle Cartel's the biggest outfit on the water, pal: Booty Bay, Gadgetzan, Everlook and my own Ratchet, and every one of us stays neutral because war's terrible for repeat customers. Ask away, the brochure's on the house." } },
       again = {
-        { id = "ca_again", text = "What else about the Cartel? I've got a speech for every question and a price list for every speech." },
+        { id = "ca_again", text = "More on the Cartel? I've got a speech for every question and a price list for every speech." },
         { id = "ca_again2", text = "Keep 'em coming, pal, because talking shop beats counting losses any day." },
       },
       choices = {
@@ -924,7 +924,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They do, though they never tell me what for, and that demon of yours is reading my labels like it knows better. Bring me a few raptor horns and I'll mix you something to keep your hands steady, and tell it the bottles on the top shelf cost extra to sniff." },
       },
       choices = {
-        { text = "A deal's a deal, Mebok. I'll bring the horns.", next = "BACK", reply = "That's what I like, a customer with honor and a hunting knife. Bring me those horns, and your hands will be steady as stone.", fx = { align = { honor = 1 } } },
+        { text = "A deal's a deal, Mebok. I'll bring the horns.", next = "BACK", reply = "A customer with honor and a hunting knife, my favorite kind. Bring me those horns, and your hands will be steady as stone.", fx = { align = { honor = 1 } } },
         { text = "I'll take the tonic now and see about the horns later.", next = "BACK", reply = "Later, {g:he|she} says, like I don't hear that every day. Horns first, pal, then tonic, because credit's for customers I've known longer.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1229,7 +1229,7 @@ P:NPC {
         { text = "Am I still in the good column, Wharfmaster?", next = "hu_dizzywig_ns", when = { race = "Human", npcFlagBefore = "dizzywig_human_soft" } },
         { text = "I'll let you work.", next = "END" },
       },
-      again = { { id = "h_again", text = "What else? Make it quick, pal, because the tide doesn't wait and every hour the crews stand around costs me wages." } },
+      again = { { id = "h_again", text = "Make it quick, pal, because the tide doesn't wait and every hour the crews stand around costs me wages." } },
     },
     missing = {
       lines = { { id = "m_default", text = "Somewhere along the coast between here and the southern isles, and I'd bet my ledger the Southsea pirates have somethin' to do with it. They know our schedules better than some of my own dockhands, and that's an expensive kind of knowing." } },

@@ -34,8 +34,8 @@ P:NPC {
         { id = "h_default", text = "Steven Lohan, and I keep the Blue Recluse. Joachim pours, Angus cooks and thinks he's the reason anyone comes, and I count the mugs at closing to see how many have been turned into something else." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Ask quick, before somebody's chair starts floating again." },
-        { id = "h_again2", text = "Go on, the counter's quiet for a moment." },
+        { id = "h_again", text = "Quick, friend, before somebody's chair starts floating again." },
+        { id = "h_again2", text = "The counter's quiet for a moment. What can I do for you?" },
       },
       choices = {
         { text = "What's it like, keeping a tavern for mages?", next = "mages" },
@@ -71,7 +71,7 @@ P:NPC {
     },
     x_erich = {
       lines = {
-        { id = "x_erich_l0", text = "More than I'd admit to his face, friend, which is why I keep him on the lawns. He promises the moon and I serve them a stew, and somehow they come back for both." },
+        { id = "x_erich_l0", text = "He does, more than I'd admit to his face, friend, which is why I keep him on the lawns. He promises the moon and I serve them a stew, and somehow they come back for both." },
       },
       choices = {
         { text = "Why did you give him that job?", next = "x_erich2" },
@@ -80,7 +80,7 @@ P:NPC {
     },
     x_erich2 = {
       lines = {
-        { id = "x_erich2_l0", text = "Because he's my brother, and he lost his work at the docks when the shipwright went under. A man needs somewhere to go every morning, even if it's only round in circles." },
+        { id = "x_erich2_l0", text = "Erich lost his work at the docks when the shipwright went under, and he's my brother; what else would I do? A man needs somewhere to go every morning, even if it's only round in circles." },
       },
       choices = {
         { text = "That's kind of you.", next = "x_erich3" },
@@ -124,7 +124,7 @@ P:NPC {
     },
     e3_tips2 = {
       lines = {
-        { id = "e3_tips2_l0", text = "Because it's stamped with the Kirin Tor's seal, and folk say Dalaran money carries the city's bad luck with it. An old mage offered me a gold for it once, which made me certain I should keep it." },
+        { id = "e3_tips2_l0", text = "Superstition, mostly. It's stamped with the Kirin Tor's seal, and folk say Dalaran money carries the city's bad luck with it. An old mage offered me a gold for it once, which made me certain I should keep it." },
       },
       choices = {
         { text = "Wise of you. Something else.", next = "BACK" },
@@ -151,7 +151,7 @@ P:NPC {
     },
     q7_eat = {
       lines = {
-        { id = "q7_eat_l0", text = "Then you're in the right place, though you'll have to tell me how hungry, because Angus asks and he takes the answer personally. A bowl, a plate or the whole table?" },
+        { id = "q7_eat_l0", text = "You're in the right place, though you'll have to tell me how hungry, because Angus asks and he takes the answer personally. A bowl, a plate or the whole table?" },
       },
       choices = {
         { text = "A bowl's plenty, thanks.", next = "q7_eat2", reply = "A bowl, then, and I'll not tell him you said only." },
@@ -245,8 +245,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Package for Thurman") }, text = "You're the one who brought my kit, so now I've got to use it, and I haven't quite forgiven you. Mistress Larson says my stitching was straight today, though, so I suppose it isn't all your fault." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk quietly, or she'll notice I've stopped." },
-        { id = "h_again2", text = "Ask me something, go on, it's better than hemming." },
+        { id = "h_again", text = "Talk quietly, or she'll notice I've stopped." },
+        { id = "h_again2", text = "Anything's better than hemming, so keep talking." },
       },
       choices = {
         { text = "You don't care for tailoring, then?", next = "tailoring" },
@@ -278,7 +278,7 @@ P:NPC {
       },
     },
     truth = {
-      lines = { { id = "tr_default", text = "That's what Lisbeth said, and then she made me rethread her needle, so I don't know. I suppose I'd rather be good at it than bad at it, if I've got to do it anyway." } },
+      lines = { { id = "tr_default", text = "Lisbeth said so, and then she made me rethread her needle, so I don't know. I suppose I'd rather be good at it than bad at it, if I've got to do it anyway." } },
       choices = { { text = "That's a sensible way to see it. Something else.", next = "BACK" } },
     },
     rather = {
@@ -303,7 +303,7 @@ P:NPC {
     },
     e3_gryphons2 = {
       lines = {
-        { id = "e3_gryphons2_l0", text = "That's what Mistress Larson said, nearly word for word, when I told her about it. She said a rider needs a good cloak, and the best way to meet riders is to make the cloaks, which is either very clever or a trick." },
+        { id = "e3_gryphons2_l0", text = "Mistress Larson said the same, nearly word for word, when I told her about it. She said a rider needs a good cloak, and the best way to meet riders is to make the cloaks, which is either very clever or a trick." },
       },
       choices = {
         { text = "It's probably both. Something else.", next = "BACK" },
@@ -413,7 +413,7 @@ P:NPC {
         { id = "x_stance_l0", text = "You may call it whatever you like, but a soldier who will not greet his betters will not obey them in the field either. Courtesy is the first drill." },
       },
       choices = {
-        { text = "Respect must be earned, not demanded at a door.", next = "BACK", reply = "Then you will earn very little of mine, I suspect.", fx = { align = { order = -1 } } },
+        { text = "Respect must be earned, not demanded at a door.", next = "BACK", reply = "You will earn very little of mine, I suspect.", fx = { align = { order = -1 } } },
         { text = "Discipline starts with small things. You're right.", next = "BACK", reply = "Good. Now stand straighter while you agree with me.", fx = { align = { order = 1 } } },
       },
     },
@@ -449,7 +449,7 @@ P:NPC {
       },
       choices = {
         { text = "A doorman, I'm afraid.", next = "q7_greet2", reply = "An honest answer, and a common one." },
-        { text = "A veteran, by the way you stand.", next = "q7_greet2", fx = { trait = { curious = 1 } }, reply = "Then you look at a man's feet before his face, which is a soldier's habit." },
+        { text = "A veteran, by the way you stand.", next = "q7_greet2", fx = { trait = { curious = 1 } }, reply = "Good eye. You look at a man's feet before his face, which is a soldier's habit." },
         { text = "A beggar who'd found a good step.", next = "q7_greet2", fx = { trait = { witty = 1 } }, reply = "I have been called worse, by better recruits." },
       },
     },
@@ -516,8 +516,8 @@ P:NPC {
         { id = "h_default", text = "Wilhelm Strang. Mail is my side of the family trade, and I'll tell you plainly it's the better half, because it bends where a body bends and you can mend it by a campfire with a pair of pliers." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while I count these links, and if I stop talking, I've found a bad one." },
-        { id = "h_again2", text = "Go on. The links will wait." },
+        { id = "h_again", text = "One link, two links... ask while I count, and if I stop talking, I've found a bad one." },
+        { id = "h_again2", text = "The links will wait." },
       },
       choices = {
         { text = "A smith should never sell mail with a single weak link.", next = "BACK", reply = "Not a one, friend, and every coat here I've checked link by link.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -576,7 +576,7 @@ P:NPC {
     },
     x_family3 = {
       lines = {
-        { id = "x_family3_l0", text = "Because he made it for the Lion of Azeroth himself, and Lothar sent it back with a note saying it had turned three orc axes. The note hangs in the back room, and Osric reads it when he thinks I'm not looking." },
+        { id = "x_family3_l0", text = "Not that one, friend. He made it for the Lion of Azeroth himself, and Lothar sent it back with a note saying it had turned three orc axes. The note hangs in the back room, and Osric reads it when he thinks I'm not looking." },
       },
       choices = {
         { text = "A fine legacy. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -643,7 +643,7 @@ P:NPC {
         { text = "Cloth, and a spell or two.", next = "q7_wear2", when = { class = { "MAGE", "PRIEST", "WARLOCK" } }, reply = "Then I can't sell you anything, but I can tell you to stay behind someone who wears mail." },
         { text = "Leather, so I can move.", next = "q7_wear2", when = { class = { "ROGUE", "DRUID", "HUNTER" } }, reply = "Leather's honest, and it's quiet, which mail will never be." },
         { text = "Mail, mostly, and plate where I can.", next = "q7_wear2", when = { class = { "WARRIOR", "PALADIN" } }, reply = "Good, then you know the joints are where you die, and that's where my mail goes." },
-        { text = "Whatever I could afford.", next = "q7_wear2", fx = { trait = { practical = 1 } }, reply = "That's what everybody's wearing, friend, whatever they tell you." },
+        { text = "Whatever I could afford.", next = "q7_wear2", fx = { trait = { practical = 1 } }, reply = "Everybody's wearing the same, friend, whatever they tell you." },
       },
     },
     q7_wear2 = {

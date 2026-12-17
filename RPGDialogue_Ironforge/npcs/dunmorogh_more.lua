@@ -103,8 +103,8 @@ P:NPC {
           text = "Six skullthumpers fewer, an' the quarry's a little quieter for it. I've not felt this calm in weeks, an' I nearly don't know what to do wi' myself." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, I'm countin' troggs." },
-        { id = "h_again2", text = "Ask away, but if one o' those troggs touches that blue powder barrel I'm goin' to scream." },
+        { id = "h_again", text = "Talk fast, I'm countin' troggs." },
+        { id = "h_again2", text = "Fine, but if one o' those troggs touches that blue powder barrel I'm goin' to scream." },
       },
       choices = {
         { text = "Where did the troggs come from?", next = "troggs" },
@@ -146,7 +146,7 @@ P:NPC {
     },
 
     aim = {
-      lines = { { id = "ai_default", text = "Because I'd miss, an' the trogg wouldn't. My eyes have gone cloudy from forty years o' stone dust, an' the healer says another bout o' rage like this one might stop my heart, so here I stand, shoutin' at them from a safe distance." } },
+      lines = { { id = "ai_default", text = "Look at these eyes, gone cloudy from forty years o' stone dust! I'd miss, an' the trogg wouldn't. The healer says another bout o' rage like this one might stop my heart, so here I stand, shoutin' at them from a safe distance." } },
       choices = {
         { text = "Then let me do the fighting for you.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Try shouting less, then.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -252,7 +252,7 @@ P:NPC {
           text = "My bucket of bolts! I've counted them twice and they're all here, every one, even the bent one I was saving. You're a hero, and I'm going to tell everyone." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm sorry, I talk too much when I'm nervous, and I'm always nervous." },
+        { id = "h_again", text = "Anything you need, really. I'm sorry, I talk too much when I'm nervous, and I'm always nervous." },
         { id = "h_again2", text = "Oh, ask anything, it takes my mind off the trolls." },
       },
       choices = {

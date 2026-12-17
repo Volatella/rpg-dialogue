@@ -74,8 +74,8 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "Ur'kyo, and you be Darkspear, so you already know the loa be listening. Let's see what else you can learn." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? The spirits have time, and so do I." },
-        { id = "h_again2", text = "Go on, mon, ask. The loa be terrible gossips, and they love a good question." },
+        { id = "h_again", text = "Spirits have time, mon, and so do I." },
+        { id = "h_again2", text = "De loa be terrible gossips, mon, and dey love a good question." },
       },
       choices = {
         { text = "Who sees to the dead in a city of so many peoples?", next = "uk_rites" },
@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     want_priest = {
-      lines = { { id = "wp_default", text = "More than the others, mon, because you be asking every day. And pray quietly, because the ones who shout their prayers be mostly trying to be heard by the people around them." } },
+      lines = { { id = "wp_default", text = "You more than the others, mon, because you be asking every day. And pray quietly, because the ones who shout their prayers be mostly trying to be heard by the people around them." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     bowl = {
@@ -148,7 +148,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     watch_dead = {
-      lines = { { id = "wd_default", text = "Then you be calling now, mon, and that be the start of something. The dead make the most interesting people to pray with, because they already know what be waiting." } },
+      lines = { { id = "wd_default", text = "You be calling now, mon, and that be the start of something. The dead make the most interesting people to pray with, because they already know what be waiting." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     watch_self = {
@@ -210,7 +210,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, mon? Quickly, quickly." },
-        { id = "h_again2", text = "Ask, mon, and don't dawdle, because a slow question be a waste of a fast mind." },
+        { id = "h_again2", text = "Don't dawdle, mon. A slow question be a waste of a fast mind." },
       },
       choices = {
         { text = "What do you think of Dalaran?", next = "dalaran" },
@@ -231,7 +231,7 @@ P:NPC {
       },
     },
     dalaran_forsaken = {
-      lines = { { id = "df_default", text = "Then you know how they look down their noses at everyone, mon, and you know they didn't save you when it counted. You be one of mine now, so stop sounding homesick." } },
+      lines = { { id = "df_default", text = "You know how they look down their noses at everyone, mon, and you know they didn't save you when it counted. You be one of mine now, so stop sounding homesick." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     danger = {
@@ -248,7 +248,7 @@ P:NPC {
       lines = { { id = "ds_default", text = "Once, to a student who wouldn't stop, even when his hands shook and his eyes went pale. He left for the north looking for more power, and I never heard from him again, which be the best thing I can say." } },
       choices = {
         { text = "Magic needs limits. Discipline keeps you alive.", next = "BACK", reply = "Ya, mon, and you'll live long enough to learn the rest. Discipline be the first lesson, and the last one too.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Power should be pursued, whatever the cost.", next = "BACK", reply = "Then you'll go north like he did, mon, and I'll never hear from you either. I hope you prove me wrong.", fx = { align = { order = -1 } } },
+        { text = "Power should be pursued, whatever the cost.", next = "BACK", reply = "North he went, mon, chasing the same, and I never heard from him again. I hope you prove me wrong.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -257,7 +257,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     teach_why = {
-      lines = { { id = "tw_default", text = "Because somebody has to, mon, and better me than some warlock in the Cleft. Now you tell me, and quickly, why does someone like you want power at all?" } },
+      lines = { { id = "tw_default", text = "Better me than some warlock in de Cleft, mon. Somebody has to. Now you tell me, and quickly: why does someone like you want power at all?" } },
       choices = {
         { text = "To protect the people I care about.", next = "pw_protect", fx = { trait = { kind = 1 } } },
         { text = "To be the best. Nothing less will do.", next = "pw_best", fx = { affinity = 1, trait = { ambitious = 1 } } },
@@ -284,7 +284,7 @@ P:NPC {
       },
     },
     curtains_why = {
-      lines = { { id = "cw_default", text = "Because a mage who can't cast in a room with curtains can't cast in a room with people, mon. When a student stops burning them, I know that one be ready." } },
+      lines = { { id = "cw_default", text = "Curtains be de test, mon. A mage who can't cast in a room with curtains can't cast in a room with people. When a student stops burnin' dem, I know dat one be ready." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     shamans = {
@@ -297,7 +297,7 @@ P:NPC {
       },
     },
     shaman_reply = {
-      lines = { { id = "sr_default", text = "Then you be a better shaman than Searn, or a worse one, and I can't tell which from here. Go and argue it out with him, mon, because I've got students to shout at." } },
+      lines = { { id = "sr_default", text = "A better shaman than Searn, or a worse one, and I can't tell which from here. Go and argue it out with him, mon, because I've got students to shout at." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -384,12 +384,12 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc", class = "SHAMAN" }, text = "Searn Firewarder, and you're an orc shaman, so you'll know our people forgot the spirits once and paid for it. We won't forget them again, not while I'm teaching." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire is waiting." },
-        { id = "h_again2", text = "Speak, then, and keep it short, because the coals are settling." },
+        { id = "h_again", text = "The fire is waiting, so speak." },
+        { id = "h_again2", text = "Keep it short, because the coals are settling." },
       },
       choices = {
         { text = "When did the fire first speak to you?", next = "sf_first" },
-        { text = "Why fire, of all the elements?", next = "fire" },
+        { text = "Of all the elements, you chose fire?", next = "fire" },
         { text = "What happened when the orcs forgot the spirits?", next = "forgot" },
         { text = "Why does that brazier matter so much?", next = "brazier" },
         { text = "What do you make of the mages?", next = "mages" },
@@ -399,7 +399,7 @@ P:NPC {
       },
     },
     fire = {
-      lines = { { id = "fi_default", text = "Because fire cleanses, and the orcs needed cleansing after the demon blood. It burned the old poison out of us, and it reminded us that some things can't be tamed, only respected." } },
+      lines = { { id = "fi_default", text = "It chose me, I sometimes think. The orcs needed cleansing after the demon blood, and fire burned the old poison out of us. It reminded us, too, that some things can't be tamed, only respected." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     forgot = {
@@ -418,7 +418,7 @@ P:NPC {
       big = true,
       lines = { { id = "wa_default", text = "Every day, and every day the Warchief tells me they're useful, and every day I swallow my words. I don't trust them, but I trust Thrall, so I watch and I wait." } },
       choices = {
-        { text = "The Warchief knows best. Trust his judgement.", next = "BACK", reply = "That's what I tell myself every morning when I pass the Cleft. Thrall's judgment has carried us this far, so I'll trust it.", fx = { align = { order = 1 } } },
+        { text = "The Warchief knows best. Trust his judgement.", next = "BACK", reply = "I tell myself the same every morning when I pass the Cleft. Thrall's judgment has carried us this far, so I'll trust it.", fx = { align = { order = 1 } } },
         { text = "Some dangers shouldn't be tolerated, whatever the Warchief says.", next = "BACK", reply = "Maybe so, and I've thought it more than once. But I'll not go against the Warchief, so I watch.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -431,7 +431,7 @@ P:NPC {
       },
     },
     brazier_close = {
-      lines = { { id = "bc_default", text = "Go on, stand there and be still a moment, and tell me what you feel. Don't give me the answer you think I want to hear." } },
+      lines = { { id = "bc_default", text = "Stand there and be still a moment, and tell me what you feel. Don't give me the answer you think I want to hear." } },
       choices = {
         { text = "Warmth, and a little welcome.", next = "bc_warm", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Heat, and nothing else.", next = "bc_nothing", fx = { trait = { skeptical = 1 } } },
@@ -444,7 +444,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     bc_nothing = {
-      lines = { { id = "bn_default", text = "Then you're not listening yet, or it isn't talking to you yet, and either one can change. Fire is patient with those who keep coming back." } },
+      lines = { { id = "bn_default", text = "You're not listening yet, or it isn't talking to you yet, and either one can change. Fire is patient with those who keep coming back." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     bc_watch = {
@@ -513,7 +513,7 @@ P:NPC {
       },
     },
     ak_ba_arrow = {
-      lines = { { id = "ak_ba_arrow_l", text = "Because the centaur file their arrowheads backward like a fishhook, so pulling one out tears twice the flesh that went in. Snap the shaft, push it through clean, and bandage both holes." } },
+      lines = { { id = "ak_ba_arrow_l", text = "Centaur arrowheads are filed backward, like a fishhook. Pull one out and it tears twice the flesh that went in. Snap the shaft, push it through clean, and bandage both holes." } },
       choices = {
         { text = "I'll remember that the next time I'm shot.", next = "BACK", reply = "Better to remember it before you're shot, because afterward you'll mostly be busy screaming.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -545,7 +545,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've got a grunt bleeding in the corner." },
-        { id = "h_again2", text = "Go on, but if you start bleeding while we talk, say so before you sit on anything." },
+        { id = "h_again2", text = "If you start bleeding while we talk, say so before you sit on anything." },
       },
       choices = {
         { text = "What sort of wounds come back to you from the Barrens?", next = "ak_barrens" },
@@ -562,7 +562,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because shamans and priests can't be everywhere, and a bandage costs less than a funeral. Every orc who learns to tie a proper knot saves a life someday, even if it's only his own." } },
+      lines = { { id = "wh_default", text = "A bandage costs less than a funeral. Shamans and priests can't be everywhere, and every orc who learns to tie a proper knot saves a life someday, even if it's only his own." } },
       choices = {
         { text = "Every grunt should be made to learn.", next = "everyone" },
         { text = "I can heal with a prayer. Why bandage?", next = "why_healer", when = { class = { "PRIEST", "SHAMAN" } } },
@@ -571,7 +571,7 @@ P:NPC {
       },
     },
     why_healer = {
-      lines = { { id = "wy_default", text = "Then you know how tired you get, and how many grunts there are, and how few of you. Learn to tie a bandage anyway, because one day your prayers will run out before the bleeding does." } },
+      lines = { { id = "wy_default", text = "You know how tired you get, and how many grunts there are, and how few of you. Learn to tie a bandage anyway, because one day your prayers will run out before the bleeding does." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     fa_good = {
@@ -700,7 +700,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, mon? The seedlings need water." },
-        { id = "h_again2", text = "Ask, mon, but softly, because the silverleaf be sleeping." },
+        { id = "h_again2", text = "Softly, mon, de silverleaf be sleeping." },
       },
       choices = {
         { text = "Have you heard about the Wailing Caverns in the Barrens?", next = "jd_caverns" },

@@ -47,8 +47,8 @@ P:NPC {
           text = "A paladin, eh? Don't go smiting the ghosts in Stratholme, they've suffered enough. They need setting free, not setting on fire." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I tighten this, {g:lad|lass}; it helps me think, same as a hammer on an anvil." },
-        { id = "h_again2", text = "Go on, I'm listening, mostly. The coil's listening too, and it's a wee bit nosier than I am." },
+        { id = "h_again", text = "Talk while I tighten this, {g:lad|lass}; it helps me think, same as a hammer on an anvil." },
+        { id = "h_again2", text = "I'm listening, mostly. The coil's listening too, and it's a wee bit nosier than I am." },
       },
       choices = {
         { text = "That blaster looks like a strange contraption.", next = "blaster" },

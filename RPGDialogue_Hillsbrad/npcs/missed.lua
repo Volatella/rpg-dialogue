@@ -153,10 +153,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more? Ask it before the guard turns." },
-        { id = "h_again2", text = "Speak, {class}." },
+        { id = "h_again2", text = "Yes, {class}?" },
       },
       choices = {
-        { text = "A warrior keeps his word even to his jailors.", next = "BACK", reply = "Then you are a truer orc than most I have known, {class}. Even here, a word given is a blade we still carry.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A warrior keeps his word even to his jailors.", next = "BACK", reply = "A truer orc than most I have known, {class}. Even here, a word given is a blade we still carry.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Lie to the jailors, and smile while you do it.", next = "BACK", reply = "Perhaps that frees a body, but it does not free the spirit. I will escape these walls with my honour, or not at all.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Is anyone waiting for you at home, Drull?", next = "dr_kin" },
         { text = "Who holds you here?", next = "jailor", when = { ["not"] = { questDone = TODO_QUEST("The Rescue") } } },
@@ -313,7 +313,7 @@ P:NPC {
     },
     d2_caster = {
       lines = {
-        { id = "d2_caster_1", text = "Then you are worth more to me than ten axes. Their casters stand on the wall above the yard, out of reach of steel, and if they fall first the rest are only swordsmen." },
+        { id = "d2_caster_1", text = "A caster! You're worth more to me than ten axes. Their casters stand on the wall above the yard, out of reach of steel, and if they fall first the rest are only swordsmen." },
       },
       choices = {
         { text = "I'll see to the wall, then.", next = "BACK" },
@@ -326,8 +326,8 @@ P:NPC {
         { id = "h_free", when = { questDone = TODO_QUEST("The Rescue") }, text = "I am Tog'thar, and I owe you a life, which an orc does not say lightly. Drull and I will stand beside you when you call for it." },
       },
       again = {
-        { id = "h_again", text = "Ask the rest, and quietly." },
-        { id = "h_again2", text = "Go on, {class}, but keep one eye on the stair." },
+        { id = "h_again", text = "If there's more, keep it quiet." },
+        { id = "h_again2", text = "Keep one eye on the stair, {class}." },
       },
       choices = {
         { text = "Even caged, an orc fights fair or not at all.", next = "BACK", reply = "So I was taught, and so I still believe, though the shadow casters did not return the courtesy.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -451,7 +451,7 @@ P:NPC {
         { id = "h_gift", when = { questDone = TODO_QUEST("Taretha's Gift") }, text = "You took the pendant and left me alive, and both were kindnesses. I mean to be gone from this house before his men remember that I'm in it." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? Please be quick." },
+        { id = "h_again", text = "Please be quick." },
         { id = "h_again2", text = "Yes? I'm listening." },
       },
       choices = {
@@ -550,7 +550,7 @@ P:NPC {
       },
     },
     vk_locket = {
-      lines = { { id = "vklocket_default", text = "Because it was the only thing I took for myself. The barn was orders and the threats were orders, but that locket was just me being greedy. It's in my pack still, with a little painting of a lad inside, and I never even sold it." } },
+      lines = { { id = "vklocket_default", text = "Greed, plain and simple. The barn was orders and the threats were orders, but the locket was the only thing I took for myself. It's in my pack still, with a little painting of a lad inside, and I never even sold it." } },
       choices = {
         { text = "Then perhaps it can still go back to her.", next = "BACK", reply = "Perhaps. Take it, if you're ever out that way, and don't tell her who had it.", fx = { affinity = 1 } },
         { text = "Back to my other questions, then.", next = "BACK" },
@@ -631,8 +631,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Valik") }, text = "You kept your side of it, and I kept mine. That missive won't do me any good where I'm going, so I hope it does somebody harm." },
       },
       again = {
-        { id = "h_again", text = "Ask your questions. I've nowhere to run, and I'd not get far on these legs if I tried." },
-        { id = "h_again2", text = "Ask away. Talking takes my mind off the hole in me." },
+        { id = "h_again", text = "I've nowhere to run, and I'd not get far on these legs if I tried." },
+        { id = "h_again2", text = "Talking takes my mind off the hole in me." },
       },
       choices = {
         { text = "Is there anything you regret, Valik?", next = "vk_regret" },
@@ -648,7 +648,7 @@ P:NPC {
       },
     },
     stout = {
-      lines = { { id = "s_default", text = "Because I grew up within smell of that brewery, before I took the mask. A man facing the end wants the taste of something from when he was honest, and for me that's a dark stout on a cold evening." } },
+      lines = { { id = "s_default", text = "Ah, the smell of that brewery. I grew up within reach of it, before I took the mask. A man facing the end wants the taste of something from when he was honest, and for me that's a dark stout on a cold evening." } },
       choices = {
         { text = "You could have gone home any time.", next = "home" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -922,7 +922,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Bro'kin's the name, alchemy supplies, finest selection north of Booty Bay. And before you ask, yeah, there's ogres downstairs, and no, they don't bother me, on account of ogres can't figure out ramps." } },
       again = {
-        { id = "h_again", text = "What else can I do ya for, pal? Everythin's for sale except the rope." },
+        { id = "h_again", text = "What can I do ya for, pal? Everythin's for sale except the rope." },
         { id = "h_again2", text = "Keep talking, pal, I got all day and no neighbours." },
       },
       choices = {
@@ -1092,7 +1092,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Rizz Loosebolt, engineering supplies, currently trading from inside a cage for reasons that are not my fault. The ogres took me and my whole stock, and they haven't decided yet whether I'm a pet or a snack." } },
       again = {
         { id = "h_again", text = "Yes, yes, what else? Keep one eye on the cave mouth!" },
-        { id = "h_again2", text = "Go on, I'm not going anywhere, obviously." },
+        { id = "h_again2", text = "I'm not going anywhere, obviously." },
       },
       choices = {
         { text = "A tinker should tell you when a blasting cap might misfire.", next = "BACK", reply = "Absolutely, and these misfire about four percent of the time, which I tell everyone, even the ogres.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1118,7 +1118,7 @@ P:NPC {
       },
     },
     eaten = {
-      lines = { { id = "e_default", text = "Because I fixed their chieftain's cook-pot, which had a crack in it, and now they think I'm lucky. I've been inventing small repairs ever since, at a rate of about one a day, and I am running out of things to fix." } },
+      lines = { { id = "e_default", text = "I fixed their chieftain's cook-pot! It had a crack in it, and now they think I'm lucky. I've been inventing small repairs ever since, about one a day, and I'm running out of things to fix. Have you got anything broken? Anything at all?" } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     out = {
@@ -1222,7 +1222,7 @@ P:NPC {
     },
     x7_ghost2 = {
       lines = {
-        { id = "x7_ghost2_l", text = "Because she'd ask me why I wasnae there when it fell, an' I've nae good answer. A dwarf that keeps tae no side has tae live wi' the days the sides needed him." },
+        { id = "x7_ghost2_l", text = "An' say what, when she asks where I was the day it fell? I've nae good answer. A dwarf that keeps tae no side has tae live wi' the days the sides needed him." },
         { id = "x7_ghost2_d", when = { race = "Dwarf" }, text = "Ye'll ken why, kinsman. She'd ask me why I wasnae there when it fell, an' I've nae good answer, an' a dwarf that keeps tae no side has tae live wi' the days the sides needed him." },
       },
       choices = {
@@ -1252,8 +1252,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Rousch. I keep tae this stretch below Dun Garok, where a dwarf can watch the hills an' the road both, an' be bothered by neither army. That suits me, an' I'll thank ye nae tae ask whose side I'm on." } },
       again = {
-        { id = "h_again", text = "What else, then? Spit it out, the trout are bitin'." },
-        { id = "h_again2", text = "Go on, if ye must." },
+        { id = "h_again", text = "Spit it out, the trout are bitin'." },
+        { id = "h_again2", text = "Out wi' it, if ye must." },
       },
       choices = {
         { text = "What goes on at Dun Garok?", next = "fort" },
@@ -1290,7 +1290,7 @@ P:NPC {
     },
     ywhy = {
       lines = {
-        { id = "yywhy_d", text = "Because I wore a uniform in the Second War, an' I watched what orders did tae good dwarves. Now I watch, an' I don't take orders, an' I sleep a deal better for it." },
+        { id = "yywhy_d", text = "The Second War cured me o' that, lad. I wore a uniform through it, an' I watched what orders did tae good dwarves. Now I watch, an' I take nae orders, an' I sleep a deal better for it." },
       },
       choices = {
         { text = "Then you've given up on duty?", next = "yduty" },
@@ -1419,7 +1419,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Tamra Stormpike, an' I held this hall wi' rifle an' axe while I had breath tae do it. I've nae breath now, as ye can plainly see, but nobody has relieved me, so here I stand." } },
       again = {
-        { id = "h_again", text = "Ask on, living one. I've time enough." },
+        { id = "h_again", text = "Time is all I have left, living one." },
         { id = "h_again2", text = "Aye? What else?" },
       },
       choices = {
@@ -1447,7 +1447,7 @@ P:NPC {
       },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because Dun Garok still stands an' still needs holdin'. A Stormpike doesnae leave a post for a small thing like dyin', an' I'll go tae my rest when the hills are quiet." } },
+      lines = { { id = "s_default", text = "Dyin'? A wee thing like that doesnae move a Stormpike off her post. Dun Garok still stands, an' it still needs holdin'. I'll go tae my rest when the hills are quiet, an' no' a day before." } },
       choices = {
         { text = "Do the garrison know you're here?", next = "garrison" },
         { text = "Let me take this in another direction.", next = "BACK" },

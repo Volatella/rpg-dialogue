@@ -120,8 +120,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I remember when this forest was green. Do your spirits remember too?" },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it. It makes no difference to me, though I'll answer." },
-        { id = "h_again2", text = "Ask, then. The fire's not going anywhere, and neither am I." },
+        { id = "h_again", text = "It makes no difference to me, though I'll answer." },
+        { id = "h_again2", text = "The fire's not going anywhere, and neither am I." },
       },
       choices = {
         { text = "Darkshire needs the Watch and its laws, or the dark wins.", next = "BACK", reply = "Laws didn't save my family, friend, but I'll not say the Watch is useless. They keep the lamps lit, and that's something.", fx = { align = { order = 1 } } }, -- dp_stance

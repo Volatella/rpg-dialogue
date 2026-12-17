@@ -73,7 +73,7 @@ P:NPC {
         { id = "xma_default", text = "I wondered the same, for there is old Highborne magic in every ruin along this coast. But this smells of fel, not arcane, and fel is worse." },
       },
       choices = {
-        { text = "Then I'll help you trace it to its source.", next = "BACK", reply = "Then you may find the Blackwood furbolgs at the end of the trail. Tread carefully, for fel spreads to whoever handles it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll help you trace it to its source.", next = "BACK", reply = "Follow it far enough and you may find the Blackwood furbolgs at the end of the trail. Tread carefully, for fel spreads to whoever handles it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fel or arcane, I'd still want to study it.", next = "BACK", reply = "Study it from a distance, mage, and with a great deal of care. Fel has a way of studying you back.", fx = { align = { light = -1 } } },
         { text = "Why do you need them alive?", next = "alive" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "It might soothe the wounds, but the sickness is in the blood and the land beneath them, and I fear it runs deeper than any one prayer. Still, I would rather you tried than that you did not." } },
       choices = {
-        { text = "Every creature deserves healing if I can give it.", next = "BACK", reply = "Then you have a druid's heart under a priest's robe. Lay hands on any bear you find, and I will watch for a change.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every creature deserves healing if I can give it.", next = "BACK", reply = "A druid's heart under a priest's robe. Lay hands on any bear you find, and I will watch for a change.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to end their suffering cleanly than heal them.", next = "BACK", reply = "Sometimes it is, and I have done it myself with a heavy heart. But let me try a cure before we decide that for all of them.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -146,9 +146,9 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The thistle bears are sick, and I want one brought to me alive, so perhaps your spirits could calm it where my potions cannot." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have time while the potion steeps." },
-        { id = "h_again2", text = "Go on, friend; the bears will still be mad when we finish talking." },
-        { id = "h_again3", text = "Ask away. A healer's work is half waiting in any case." },
+        { id = "h_again", text = "I have time while the potion steeps." },
+        { id = "h_again2", text = "The bears will still be mad when we finish talking, friend." },
+        { id = "h_again3", text = "A healer's work is half waiting in any case." },
       },
       choices = {
         { text = "If the furbolgs were poisoned, could the bears have been too?", next = "dd_blackwood", when = { questDone = TODO_QUEST("The Blackwood Corrupted") } },
@@ -181,14 +181,14 @@ P:NPC {
       },
     },
     d_luna2 = {
-      lines = { { id = "dr_luna2", text = "Then you will wake in the cave with a sore head and a moonkin looking down at you, and you will try again, as I did. Mathrengyl does not tell the students that part, and I think he enjoys their faces when they come back." } },
+      lines = { { id = "dr_luna2", text = "You will wake in the cave with a sore head and a moonkin looking down at you, and you will try again, as I did. Mathrengyl does not tell the students that part, and I think he enjoys their faces when they come back." } },
       choices = { { text = "I'll stand up the first time. Something else.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
     d_abolish = {
       big = true,
       lines = { { id = "dr_abolish", text = "It would ease the poison in one bear for a while, and I have tried it, but this sickness is more than poison. It is in the water and the moss and in something deeper that I cannot name yet, and a spell cannot mend a whole shore one bear at a time." } },
       choices = {
-        { text = "Then I'll cure every bear I meet, one by one.", next = "BACK", reply = "Then you are as stubborn as I am, and the bears are lucky in both of us. Come and tell me which ones you reach.", fx = { affinity = 1, align = { light = 1 }, opinion = { druids = "admire" } } },
+        { text = "Then I'll cure every bear I meet, one by one.", next = "BACK", reply = "As stubborn as I am, and the bears are lucky in both of us. Come and tell me which ones you reach.", fx = { affinity = 1, align = { light = 1 }, opinion = { druids = "admire" } } },
         { text = "Then the sickest should be put down quickly.", next = "BACK", reply = "I have said the same, on the bad nights, and it shames me every time. Do it cleanly, if you must.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -223,7 +223,7 @@ P:NPC {
     },
     alive = {
       lines = {
-        { id = "a_default", text = "Because I cannot cure what I have only seen through the brush. I need to watch the sickness work, day by day, and see what eases it and what makes it worse." },
+        { id = "a_default", text = "Day by day, I must watch the sickness work, and see what eases it and what makes it worse. Nothing can be cured that I have only seen through the brush." },
       },
       choices = {
         { text = "Isn't that cruel to the bear?", next = "alive2" },
@@ -363,7 +363,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "We never get enough, but we manage, and a shaman's help is counted gladly. If your spirits could keep the damp off the crates, I'd count that too." } },
       choices = {
-        { text = "Count me among the help, Elissa.", next = "BACK", reply = "Then you are counted, shaman, and gladly. You're the first line in my tally I've smiled at all week.", fx = { align = { order = 1 } } },
+        { text = "Count me among the help, Elissa.", next = "BACK", reply = "Counted, shaman, and gladly. You're the first line in my tally I've smiled at all week.", fx = { align = { order = 1 } } },
         { text = "Supplies are someone else's worry.", next = "BACK", reply = "They are mine, and I would not wish them on anyone else. Still, every crate helps the Sentinels.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -477,8 +477,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I count crates and the help that comes with them, as the Sentinels have always counted, so tell me whether you'll be one I count." },
       },
       again = {
-        { id = "h_again", text = "What else? I've three crates to count before the Moonspray comes in." },
-        { id = "h_again2", text = "Go on, I'm listening, though I'm counting too." },
+        { id = "h_again", text = "I've three crates to count before the Moonspray comes in." },
+        { id = "h_again2", text = "Count with me if you like; I'm listening all the same." },
       },
       choices = {
         { text = "The Dark Strand are fewer now, Sentinel.", next = "dd_strand", when = { killed = { name = "Dark Strand", min = 30 } } },
@@ -512,7 +512,7 @@ P:NPC {
     },
     delgren_e2 = {
       lines = {
-        { id = "de2_default", text = "Because outsiders who come to help usually want something, and I have been a Sentinel a long time. Delgren wants nothing but to see the cult broken, so far as I can tell, and I've stopped looking for the catch." },
+        { id = "de2_default", text = "I have been a Sentinel a long time, and outsiders who come to help usually want something. Delgren wants nothing but to see the cult broken, so far as I can tell, and I've stopped looking for the catch." },
       },
       choices = {
         { text = "Some people simply want to help.", next = "BACK", reply = "Some do, and I am trying to believe it of Delgren. It is not easy after so long.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -662,7 +662,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Every day, and back again with fewer of them, because the Warsong have been cruel in Ashenvale this season. I give the warriors my calmest birds on the way south, because they'll need to be calm when they land." } },
       choices = {
         { text = "Then send me south. Astranaar needs blades.", next = "BACK", reply = "Then I will send you south with the next flight. Astranaar loses Sentinels to the orcs every week.", fx = { align = { honor = 1 } } },
-        { text = "I'll go south when the pay is worth it.", next = "BACK", reply = "Then you may wait a long time, warrior. Astranaar pays in gratitude, mostly.", fx = { align = { honor = -1 } } },
+        { text = "I'll go south when the pay is worth it.", next = "BACK", reply = "You may wait a long time, warrior. Astranaar pays in gratitude, mostly.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -755,7 +755,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, or shall I saddle a bird?" },
-        { id = "h_again2", text = "Ask away; they won't mind waiting a little longer." },
+        { id = "h_again2", text = "They won't mind waiting a little longer." },
       },
       choices = {
         { text = "I've fallen before. Are your hippogryphs ever careless?", next = "dd_fall", when = { deathCause = "falling" } },

@@ -65,7 +65,7 @@ P:NPC {
     },
     w3_travist = {
       lines = {
-        { id = "w3_travist_1", text = "Because Travist swings as though the dummy had insulted his mother, and he has split three of them since the month began. Houser says strength without aim is just a way of tiring yourself out before the ghouls arrive, and he says it at Travist, at length, every morning." },
+        { id = "w3_travist_1", text = "Have you watched Travist swing? As though the dummy had insulted his mother. He has split three of them since the month began. Houser says strength without aim is just a way of tiring yourself out before the ghouls arrive, and he says it at Travist, at length, every morning." },
       },
       choices = {
         { text = "He sounds like he'd do well at the Bulwark.", next = "w3_posting" },
@@ -114,7 +114,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more? He's still busy with Travist, and by the sound of it, so is the dummy." },
-        { id = "h_again2", text = "Ask on. I think better when I'm talking, which is half my trouble." },
+        { id = "h_again2", text = "I think better when I'm talking, which is half my trouble." },
       },
       choices = {
         { text = "What is there to think about in a sword stroke?", next = "think" },
@@ -257,7 +257,7 @@ P:NPC {
       lines = { { id = "yafraid_x", text = "No! Well, a little. A tiny bit. They're kind to me, and they feed me, and they ask about the radiation. Then sometimes they ask who else came out of Gnomeregan like me, and how many, and where. Should I tell them?" } },
       choices = {
         { text = "Tell them nothing. Protect the others.", next = "BACK", reply = "Nothing? Oh. Yes. I can do nothing. I'm quite good at it.", fx = { align = { light = 1 } } },
-        { text = "Tell them. Knowledge is worth the price.", next = "BACK", reply = "That's what they say! Exactly that! You must be very clever.", fx = { align = { light = -1 } } },
+        { text = "Tell them. Knowledge is worth the price.", next = "BACK", reply = "They say so too! Exactly that! You must be very clever.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -272,7 +272,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes, yes, what else? I'm between calculations, more or less." },
-        { id = "h_again2", text = "Ask me another one! I get about seven in ten right, eight if I haven't looked at the vats today." },
+        { id = "h_again2", text = "Try me with another one! I get about seven in ten right, eight if I haven't looked at the vats today." },
       },
       choices = {
         { text = "What happened to you in Gnomeregan?", next = "gnomeregan" },
@@ -431,7 +431,7 @@ P:NPC {
       },
     },
     ga_wi_ask = {
-      lines = { { id = "ga_wi_ask_l", text = "Because she would answer, and truthfully, and then I would know, and the experiment would be over. I prefer to watch the crack widen on its own. One learns more from a fault than from a confession." } },
+      lines = { { id = "ga_wi_ask_l", text = "And end the experiment? She would answer, truthfully, and then I would know. I prefer to watch the crack widen on its own. One learns more from a fault than from a confession." } },
       choices = {
         { text = "You're a cold one, Abernathy.", next = "BACK", reply = "I'm a dead one. The cold comes with the condition." },
         { text = "I have another question for you.", next = "BACK" },
@@ -457,7 +457,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "You have more questions? Naturally you do, as everyone has." },
-        { id = "h_again2", text = "Go on. Leona and Joanna have heard it all, and I enjoy a fresh ear." },
+        { id = "h_again2", text = "Leona and Joanna have heard it all, and I enjoy a fresh ear." },
       },
       choices = {
         { text = "What did you do to her?", next = "method" },
@@ -576,7 +576,7 @@ P:NPC {
       lines = { { id = "ychild_x", text = "Small prints, bare, and fresh. They went toward the Apothecarium and they didn't come back. I've told nobody. Would you have me report it, or follow the track myself and see?" } },
       choices = {
         { text = "Report it. The city guards its own business.", next = "BACK", reply = "Aye. The city will deal with it, one way or another. I'll go now.", fx = { align = { order = 1 } } },
-        { text = "Follow it yourself. Don't trust the Society.", next = "BACK", reply = "That's what my gut said. I'll go quietly, and you never heard it.", fx = { align = { order = -1 } } },
+        { text = "Follow it yourself. Don't trust the Society.", next = "BACK", reply = "My gut said the same. I'll go quietly, and you never heard it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -590,8 +590,8 @@ P:NPC {
         { id = "yh_hunter", when = { class = "HUNTER" }, text = "A hunter. You walk heel first, like a city man. Roll it toward the toe, or every beast in the wood will hear you coming." },
       },
       again = {
-        { id = "h_again", text = "What else? Go on, I'm in no hurry." },
-        { id = "h_again2", text = "Ask away. A tracker learns to wait, and the dead have the time for it." },
+        { id = "h_again", text = "Something more? The floor's not going anywhere, and neither am I." },
+        { id = "h_again2", text = "A tracker learns to wait, and the dead have the time for it." },
       },
       choices = {
         { text = "What can you read from this floor?", next = "floor" },
@@ -617,7 +617,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     game = {
-      lines = { { id = "g2_default", text = "Because the hounds won't work for a dead man, and a deer winds me from half a mile off. I can find a trail as well as ever I could, but everything on the other end of it is gone before I arrive." } },
+      lines = { { id = "g2_default", text = "Ever seen a hound put its tail between its legs at its own master? Mine won't work for a dead man, and a deer winds me from half a mile off. I can find a trail as well as ever I could, but everything on the other end of it is gone before I arrive." } },
       choices = { { text = "That's a hard loss for a woodsman.", next = "BACK", reply = "It is, and I thank you for seeing it. I miss the dogs more than I miss breathing.", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     quarter = {
@@ -696,7 +696,7 @@ P:NPC {
       },
     },
     ypay = {
-      lines = { { id = "ypay_x", text = "Because he sold the rifle I carried in life too, and he thinks it failed me. It didn't. I failed it. I've spent every day since making sure that doesn't happen again. Nine. Ten." } },
+      lines = { { id = "ypay_x", text = "He thinks it failed me, the rifle he sold me when I was alive. It didn't. I failed it, and I've spent every day since making sure that doesn't happen again. Nine. Ten." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     ybest = {
@@ -717,8 +717,8 @@ P:NPC {
         { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A dwarf, watching me shoot? I'll take any advice you've got, as long as it's quiet. Six. Seven." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm reloading, so you have about as long as that takes." },
-        { id = "h_again2", text = "Go on, between shots, and don't flinch at the next one." },
+        { id = "h_again", text = "I'm reloading, so you have about as long as that takes. Use it well." },
+        { id = "h_again2", text = "Talk between shots, and don't flinch at the next one." },
       },
       choices = {
         { text = "Why the rifle, and not a bow?", next = "rifle" },
@@ -733,7 +733,7 @@ P:NPC {
       },
     },
     rifle = {
-      lines = { { id = "r_default", text = "Because my hands are steadier than they ever were alive, and a rifle rewards steadiness more than strength. I have no breath to hold and no pulse to time the shot between, and so the ball simply goes where the barrel points." } },
+      lines = { { id = "r_default", text = "No breath to hold, and no pulse to time the shot between. My hands are steadier than they ever were alive, and a rifle rewards steadiness more than strength. The ball simply goes where the barrel points." } },
       choices = {
         { text = "Is there a drawback to shooting dead?", next = "drawback" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -810,14 +810,14 @@ P:NPC {
         { id = "x3_debts_1", text = "Habit, and I'll not apologise for it. Tell me something, though, since you've a face I can't quite read: when you owe someone, do you pay on the day, or do you make them come and find you?" },
       },
       choices = {
-        { text = "On the day, every time.", next = "BACK", reply = "Then you and I will never meet on business, which is the best kind of friendship I have.", fx = { trait = { honest = 1 } } },
+        { text = "On the day, every time.", next = "BACK", reply = "Ha. We'll never meet on business, you and I, which is the best kind of friendship I have.", fx = { trait = { honest = 1 } } },
         { text = "They can come and find me.", next = "BACK", reply = "Then I'll hope they don't send me, because I'm very good at finding, and you're very easy to describe.", fx = { trait = { proud = 1 } } },
         { text = "Why should my habits interest you?", next = "x3_debts2" },
       },
     },
     x3_debts2 = {
       lines = {
-        { id = "x3_debts2_1", text = "Because a person's debts are the truest thing about them, truer than their oaths or their prayers. I've collected from priests and Deathguard and one apothecary of the Society, and the ones who paid without being asked were never the ones who boasted of their honour." },
+        { id = "x3_debts2_1", text = "Oaths and prayers cost nothing; a person's debts are the truest thing about them. I've collected from priests and Deathguard and one apothecary of the Society, and the ones who paid without being asked were never the ones who boasted of their honour." },
       },
       choices = {
         { text = "A collector's philosophy. Something else.", next = "BACK" },
@@ -871,8 +871,8 @@ P:NPC {
         { id = "yh_rogue", when = { class = "ROGUE" }, text = "A rogue. You'll know the difference between a reminder and a warning, then. I deliver both." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep walking while you ask, and keep on my left." },
-        { id = "h_again2", text = "Go on, then. I've a way to go before I've anyone to call on." },
+        { id = "h_again", text = "Keep walking while you ask, and keep on my left." },
+        { id = "h_again2", text = "I've a way to go before I've anyone to call on, so you may as well fill it." },
       },
       choices = {
         { text = "Why fist weapons, and not a blade?", next = "fists" },

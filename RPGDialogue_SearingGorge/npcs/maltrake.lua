@@ -47,8 +47,8 @@ P:NPC {
           text = "My master holds the Torch of Retribution now, and you put it in his hands. I have not seen him so near to peace since the day he first came to this gorge." },
       },
       again = {
-        { id = "h_again", text = "What else? My master is watching, so make it worth his while." },
-        { id = "h_again2", text = "Speak on. Until my master calls, my time is yours, though not a moment after." },
+        { id = "h_again", text = "My master is watching, so make it worth his while." },
+        { id = "h_again2", text = "Until my master calls, my time is yours, though not a moment after." },
       },
       choices = {
         { text = "How long have you served Kalaran?", next = "service" },
@@ -175,7 +175,7 @@ P:NPC {
         { id = "xp_default", text = "None of us are what we seem, holy one, and you'd do well to remember it before you cast stones. Do his work and take his gift, and leave the rest to wiser heads than yours." },
       },
       choices = {
-        { text = "I'll find out what he is, with or without you.", next = "BACK", reply = "Then you'll find nothing but my master's goodwill, and you'll waste your time doing it. Go carefully, holy one.", fx = { align = { light = 1 } } },
+        { text = "I'll find out what he is, with or without you.", next = "BACK", reply = "You'll find nothing but my master's goodwill, and you'll waste your time doing it. Go carefully, holy one.", fx = { align = { light = 1 } } },
         { text = "If his work hurts the Dark Iron, I'll ask no more.", next = "BACK", reply = "Now that's wisdom, and rarer than you'd think in a paladin. The Dark Iron are hurt, and that's what matters.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

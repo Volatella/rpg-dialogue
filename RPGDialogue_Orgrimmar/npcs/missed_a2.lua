@@ -217,7 +217,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? I can talk through one more heat." },
-        { id = "h_again2", text = "Go on, then." },
+        { id = "h_again2", text = "I'll stop the hammer if you shout. What is it?" },
       },
       choices = {
         { text = "Show me what you can teach.", next = "BUSINESS", when = { profession = "Blacksmithing" } },
@@ -376,7 +376,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The picks will not sell themselves." },
-        { id = "h_again2", text = "Ask, {class}." },
+        { id = "h_again2", text = "Something more, {class}?" },
       },
       choices = {
         { text = "Let me see your supplies.", next = "BUSINESS" },
@@ -543,8 +543,8 @@ P:NPC {
         { id = "h_default", text = "I am Koru. I sell maces for those who break bones and staves for those who break other things, and I stand behind both." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Lift that mace while you think and tell me if it sits right." },
-        { id = "h_again2", text = "Speak, or try the weight of something while you think." },
+        { id = "h_again", text = "Lift that mace while you think, {class}, and tell me if it sits right." },
+        { id = "h_again2", text = "Try the weight of something while you think." },
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
@@ -595,7 +595,7 @@ P:NPC {
         { id = "xcustom_default", text = "My father carried a mace when every orc around him carried an axe, and the clan mocked him for it. What do you say, {class}?" },
       },
       choices = {
-        { text = "Custom keeps the clan strong. Follow it.", next = "BACK", reply = "Then you would have mocked him too, and he would have broken your shield.", fx = { align = { order = 1 } } },
+        { text = "Custom keeps the clan strong. Follow it.", next = "BACK", reply = "Custom? He'd have broken your shield too, if you'd mocked him with the rest.", fx = { align = { order = 1 } } },
         { text = "Choose what works. Custom is for the elders.", next = "BACK", reply = "Ha! My father would have liked you.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -716,8 +716,8 @@ P:NPC {
         { id = "h_default", text = "I am Kiro, and this is Kiro's Harnesses. I make the war harness as our people wore it on the march, leather and buckle and nothing between your enemy and your scars but your own skill." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Hold still while you ask; I am checking that buckle." },
-        { id = "h_again2", text = "Ask. My hands can stitch while I listen." },
+        { id = "h_again", text = "Hold still while you talk, {class}; I am checking that buckle." },
+        { id = "h_again2", text = "My hands can stitch while I listen." },
       },
       choices = {
         { text = "Show me your harnesses.", next = "BUSINESS" },
@@ -734,7 +734,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_warrior", when = { class = "WARRIOR" }, text = "Because a warrior in a harness moves as fast as his rage, and you know what that is worth. It also tells the enemy you do not expect to be hit, and half of them believe it." },
+        { id = "w_warrior", when = { class = "WARRIOR" }, text = "A warrior in a harness moves as fast as his rage, and you know what that is worth. It also tells the enemy you do not expect to be hit, and half of them believe it." },
         { id = "w_default", text = "A harness carries your weapons and leaves your arms free, and it lets the enemy see what is coming for him. Our grandfathers took whole kingdoms dressed in little more." },
       },
       choices = {

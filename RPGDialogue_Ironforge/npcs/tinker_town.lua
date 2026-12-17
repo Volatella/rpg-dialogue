@@ -197,8 +197,8 @@ P:NPC {
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "Because the dwarves of Ironforge already think we brought our troubles on ourselves, and a gnome warlock in every alley doesn't help. Keep your head down and do good work, and the whispers will fade in time." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the dwarves of Ironforge already think we brought our troubles on ourselves, and a gnome warlock in every alley doesn't help, especially one walking a demon through Tinker Town at noon. Keep your head down and your {pet} behind you, and do good work, and the whispers will fade in time." },
+      lines = { { id = "xlock_default", text = "Keep your head down and do good work, and the whispers will fade in time. The dwarves of Ironforge already think we brought our troubles on ourselves, and a gnome warlock in every alley doesn't help." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The dwarves of Ironforge already think we brought our troubles on ourselves, and a gnome warlock walking a demon through Tinker Town at noon doesn't help. Keep your head down and your {pet} behind you, and do good work, and the whispers will fade in time." },
       },
       choices = {
         { text = "I'll do good work and let the whispers fade.", next = "BACK", reply = "That's the spirit, and the whispers will fade, they always do, though it helps enormously if nothing catches fire in the meantime.", fx = { align = { light = 1 } } },
@@ -245,7 +245,7 @@ P:NPC {
     },
     xcl_gnome = {
       big = true,
-      lines = { { id = "xcl_gnome_default", text = "Then you walked past everything we built and left behind, the drill rigs, the clean rooms and the great machines in the engineering halls. Thermaplugg turned all of it against us, which is the cruellest thing you can do to an engineer, because a machine only ever does what it's told." } },
+      lines = { { id = "xcl_gnome_default", text = "You walked past everything we built and left behind, then, the drill rigs, the clean rooms and the great machines in the engineering halls. Thermaplugg turned all of it against us, which is the cruellest thing you can do to an engineer, because a machine only ever does what it's told." } },
       choices = {
         { text = "Then the machines can be forgiven, and the gnomes who built them too.", next = "BACK", reply = "That's a very generous thought, and I hope the High Tinker hears it, because some of the engineers who built those machines can barely look at them now.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Then scrap them, Tinkmaster, every last one of them.", next = "BACK", reply = "Every one? Oh, I don't think I could, because some of those machines were the finest work of my career, but I'll confess I've thought it.", fx = { align = { light = -1 } } },
@@ -297,7 +297,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Splendid, it's that or stare at my blueprints of Gnomeregan again." },
-        { id = "h_again2", text = "Ask on, ask on! It takes my mind off things." },
+        { id = "h_again2", text = "Questions, yes, more questions! They take my mind off poor Techbot." },
       },
       choices = {
         { text = "Could a machine ever do what a druid does?", next = "druid_q", when = { class = "DRUID" } },
@@ -379,7 +379,7 @@ P:NPC {
     },
     pledge = {
       lines = {
-        { id = "pl_default", text = "Because our secrets are all we carried out of Gnomeregan, besides each other. Every gnomish engineer signs a pledge of secrecy, I signed it, and so will you, and we keep it for life." },
+        { id = "pl_default", text = "Besides each other, our secrets are all we carried out of Gnomeregan. Every gnomish engineer signs a pledge of secrecy. I signed it, and so will you, and we keep it for life." },
       },
       choices = {
         { text = "Knowledge should be shared freely.", next = "BACK", reply = "Freely? Oh dear, that's a lovely idea in peacetime, but we're refugees, and our secrets are the only thing we've got left to bargain with.", fx = { align = { order = -1 } } },
@@ -569,13 +569,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Leper gnomes, sadly, who were our neighbours once and don't know us now, and some very unhappy machines. Nothing green grows down there anymore, and I doubt it will for a long time." } },
       choices = {
         { text = "Recover your data, then help the lepers too.", next = "BACK", reply = "That's a kind thought, and Ozzie would be grateful, though I'm afraid the lepers rarely let you get near enough to help.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Take the data and seal the place. Some losses can't be mended.", next = "BACK", reply = "That's what part of me thinks too, but sealing it means admitting we'll never go home, and I'm not quite ready to sign that form.", fx = { align = { honor = -1 } } },
+        { text = "Take the data and seal the place. Some losses can't be mended.", next = "BACK", reply = "Part of me thinks the same, but sealing it means admitting we'll never go home, and I'm not quite ready to sign that form.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because Gnomeregan is full of troggs, leper gnomes and malfunctioning machines, and all three object to us taking our data back. A warrior at the front of a team means the engineers can read their punch cards instead of running from things." } },
+      lines = { { id = "xwarcl_default", text = "Have you ever tried to read a punch card while running? A warrior at the front of a team means the engineers needn't. Gnomeregan is full of troggs, leper gnomes and malfunctioning machines, and all three object to us taking our data back." } },
       choices = {
         { text = "I'll lead the way and keep your engineers safe.", next = "BACK", reply = "Thank you, oh, thank you, and my engineers will thank you too, assuming they survive long enough to fill out the gratitude form.", fx = { align = { honor = 1 } } },
         { text = "I'll lead, if I get first pick of the salvage.", next = "BACK", reply = "First pick? Well, I suppose there's a form for that, somewhere, and I'll find it, provided the punch cards come to me first.", fx = { align = { honor = -1 } } },
@@ -660,7 +660,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Questions? Ask them now, before you're in the city; there's no asking down there." },
-        { id = "h_again2", text = "What else? Quickly, quickly." },
+        { id = "h_again2", text = "Anything more? Quickly, quickly." },
       },
       choices = {
         { text = "What data was left behind?", next = "data" },
@@ -712,7 +712,7 @@ P:NPC {
     },
     data_why = {
       lines = {
-        { id = "dw_default", text = "Because a people is what it knows, and we've lost so much of ourselves already. If we go home one day, I'd like us to go home knowing how the doors work." },
+        { id = "dw_default", text = "If we go home one day, I'd like us to go home knowing how the doors work. A people is what it knows, and we've lost so much of ourselves already." },
       },
       choices = {
         { text = "Then it's worth the risk.", next = "BACK", reply = "Thank you, I knew you'd understand, and I'll put your name on the next team list, right at the top, in the best handwriting I have.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -881,7 +881,7 @@ P:NPC {
     },
     hu_x_fail = {
       lines = {
-        { id = "huxf_default", text = "That's what they all say, right before they leave with a notebook and a wave. Come back in a month, and if you're still interested, I'll take you seriously." },
+        { id = "huxf_default", text = "They all say that, right before they leave with a notebook and a wave. Come back in a month, and if you're still interested, I'll take you seriously." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -908,7 +908,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a broken blade tells you exactly where the metal was weakest, and that tells me what not to put in my next alloy. Bring me the pieces after you've fought the troggs, and I'll make you something that won't break where the last one did." } },
+      lines = { { id = "xwarcl_default", text = "Bring me the pieces after you've fought the troggs! A broken blade tells you exactly where the metal was weakest, and that tells me what not to put in my next alloy, so I'll make you something that won't break where the last one did." } },
       choices = {
         { text = "I'll bring you every piece. Your work is worth it.", next = "BACK", reply = "Thank you, oh, thank you, and every piece will go on the wall with a little label, so I can see exactly where the troggs won.", fx = { align = { honor = 1 } } },
         { text = "I'll sell my scrap to whoever pays best.", next = "BACK", reply = "Well, I suppose that's fair, though I'll pay you in data and gratitude, which is rather less than the goblins offer.", fx = { align = { honor = -1 } } },
@@ -918,8 +918,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because every time I make one lighter it bends, and every time I make one stronger it gains a pound. Somewhere between the two is the perfect barrel, and I mean to find it before the dwarves stop buying rifles, which I suspect is never." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because every time I make one lighter it bends, and every time I make one stronger it gains a pound. Your {pet} could carry a heavy one for you, I suppose, which is an engineering solution I hadn't considered." },
+        { id = "xhuntcl_default", text = "Lighter, and it bends; stronger, and it gains a pound. Somewhere between the two is the perfect barrel, and I mean to find it before the dwarves stop buying rifles, which I suspect is never." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It's a balancing problem! Lighter ones bend, and stronger ones gain a pound each time. Your {pet} could carry a heavy one for you, I suppose, which is an engineering solution I hadn't considered." },
       },
       choices = {
         { text = "I'd carry a heavy barrel that never bends.", next = "BACK", reply = "A sensible choice, and a heavy barrel that never bends will be my next prototype, though I can't promise you'll still have shoulders afterwards.", fx = { align = { order = 1 } } },
@@ -977,7 +977,7 @@ P:NPC {
     },
     xcl_gnome = {
       big = true,
-      lines = { { id = "xcl_gnome_default", text = "Then you've seen what the radiation does to good gnomish steel, all pitted and green and humming when it oughtn't. I'd love to study it, I really would, but the High Tinker's forbidden anyone to bring the tainted metal up to Tinker Town, and I suppose he's right, though it pains me terribly." } },
+      lines = { { id = "xcl_gnome_default", text = "Ah, so you've seen what the radiation does to good gnomish steel, all pitted and green and humming when it oughtn't. I'd love to study it, I really would, but the High Tinker's forbidden anyone to bring the tainted metal up to Tinker Town, and I suppose he's right, though it pains me terribly." } },
       choices = {
         { text = "The High Tinker is right. Some things should stay down there.", next = "BACK", reply = "He is, I suppose, and I'll be good and leave it alone, but I'll keep a very small notebook of what I'd study if I were allowed.", fx = { align = { order = 1 } } },
         { text = "Study it anyway, Klockmort. Knowledge is worth a little risk.", next = "BACK", reply = "Oh, you're a terrible influence, and I love it, but the High Tinker would have my anvil if he found out, so let's keep this between us.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1025,8 +1025,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Could you ask the stone where the best ore is hiding? I'll pay you in finished alloys, which, admittedly, I haven't finished yet." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a crucible warming." },
-        { id = "h_again2", text = "Go on, go on, I'm listening, mostly." },
+        { id = "h_again", text = "I've a crucible warming, so ask while it heats." },
+        { id = "h_again2", text = "Yes, yes, I'm listening, mostly." },
       },
       choices = {
         { text = "What's the greatest invention of all?", next = "invention" },
@@ -1280,8 +1280,8 @@ P:NPC {
           text = "Razzle Sprysprocket sent word that you brought him the parts for his Recombobulator! Every step toward a cure is a step toward going home, and I've added your name to the plans, in the margin, where the important notes go." },
       },
       again = {
-        { id = "h_again", text = "What else, recruit? The troggs aren't resting, and neither am I." },
-        { id = "h_again2", text = "Ask your questions, recruit, and then go!" },
+        { id = "h_again", text = "The troggs aren't resting, recruit, and neither am I. Make it count." },
+        { id = "h_again2", text = "Get your questions in, recruit, and then go!" },
       },
       choices = {
         { text = "Your hair looks to have had a hard time of it.", next = "hair" },
@@ -1363,14 +1363,14 @@ P:NPC {
         { id = "sa_default", text = "A tall order? It's the only order, recruit, and I believe in it right down to my boots! I don't know when, or how, or which of us will be left to do it, but we'll walk back through those gates, and I'll stand in my old workshop and shake my fist at the ceiling." },
       },
       choices = {
-        { text = "I'll walk in beside you.", next = "BACK", reply = "Then you'll walk right beside me, recruit, and we'll shout so loudly that the troggs will hear us before we even reach the gate.", fx = { align = { order = 1 }, affinity = 2, trait = { brave = 1 } } },
+        { text = "I'll walk in beside you.", next = "BACK", reply = "Splendid! Right beside me, recruit, and we'll shout so loudly that the troggs will hear us before we even reach the gate.", fx = { align = { order = 1 }, affinity = 2, trait = { brave = 1 } } },
         { text = "Maybe it's time to build somewhere new.", next = "BACK", reply = "New? Never, not while I've got breath in my body and a single strand of hair left, and I've barely got the one.", fx = { align = { order = -1 }, affinity = -2 } },
       },
     },
 
     raised = {
       lines = {
-        { id = "ra_default", text = "Then you've never seen the city! You've grown up among dwarves and never seen the great lift, or the Clean Room, or the light on the gears at shift change. We'll fix that, recruit, I promise you." },
+        { id = "ra_default", text = "Never seen the city? You've grown up among dwarves and never seen the great lift, or the Clean Room, or the light on the gears at shift change! We'll fix that, recruit, I promise you." },
       },
       choices = { { text = "I'd like to see it.", next = "BACK", fx = { affinity = 2 } } },
     },

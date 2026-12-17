@@ -42,8 +42,8 @@ P:NPC {
           text = "Izzy Coppergrab, banker, and a dwarf at my counter is a fine sight, pal, 'cause your people respect a good vault. Mind you, I've seen the Ironforge vaults, and mine's smaller, colder and much better run, so don't go gettin' homesick on me." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Questions are free, interest isn't." },
-        { id = "h_again2", text = "Go on, chum, I'm billin' by the hour, but only metaphorically." },
+        { id = "h_again", text = "Questions are free, pal. Interest isn't." },
+        { id = "h_again2", text = "Talk away, chum, I'm billin' by the hour, but only metaphorically." },
       },
       choices = {
         { text = "Open my vault.", next = "BUSINESS" },
@@ -212,7 +212,7 @@ P:NPC {
           text = "A dwarf! You lot can smell ore through a mountain, I swear by my mother's ledger. Tell me where the thorium is and I'll owe you one, and you know how rare it is to hear a goblin say that." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I've got a crate of picks to price." },
+        { id = "h_again", text = "I've got a crate of picks to price, pal, but I can talk and count." },
         { id = "h_again2", text = "Talk to me, sweetheart, the coal ain't goin' anywhere and neither am I." },
       },
       choices = {
@@ -343,8 +343,8 @@ P:NPC {
           text = "An engineer! Now we're talkin', pal. The question is: are you the careful kind, or the real kind, because the careful kind never gets rich and the real kind sometimes gets rich and always gets interesting." },
       },
       again = {
-        { id = "h_again", text = "What else, buddy? Talk fast, the imploder's humming." },
-        { id = "h_again2", text = "Go on, ask, I love questions. Questions are just orders that haven't paid yet." },
+        { id = "h_again", text = "Talk fast, buddy, the imploder's humming." },
+        { id = "h_again2", text = "I love questions. Questions are just orders that haven't paid yet." },
       },
       choices = {
         { text = "How does the dimensional imploder work?", next = "imploder" },
@@ -409,7 +409,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     unbalanced = {
-      lines = { { id = "un_default", text = "Because balanced engineers build bridges, and bridges are boring, and I'd sooner build somethin' that makes the bridge unnecessary. My cousin's a balanced engineer, and he's got all his fingers and no money, so you tell me which of us got it right." } },
+      lines = { { id = "un_default", text = "Balanced engineers build bridges, and bridges are boring. I'd sooner build somethin' that makes the bridge unnecessary. My cousin's a balanced engineer, and he's got all his fingers and no money, so you tell me which of us got it right." } },
       choices = {
         { text = "Your cousin, I'd say.", next = "unbalanced_cousin" },
         { text = "I had something else on my mind.", next = "BACK" },

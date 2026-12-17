@@ -65,7 +65,7 @@ P:NPC {
       choices = {
         { text = "I have, and I fought for every mile of it.", next = "BACK", reply = "Then the land knows your step, and so do the centaur. Walk it carefully next time.", fx = { trait = { brave = 1 } } },
         { text = "Not yet, though I mean to go.", next = "BACK", reply = "Go with water and with friends, and you will see the Earth Mother's wide country.", fx = { trait = { cautious = 1 } } },
-        { text = "I came up it from Mulgore myself, Chieftain.", when = { race = "Tauren" }, next = "BACK", reply = "Then you have seen the grass give way to dust, as I did. We are a long way from home, you and I.", fx = { affinity = 1 } },
+        { text = "I came up it from Mulgore myself, Chieftain.", when = { race = "Tauren" }, next = "BACK", reply = "You have seen the grass give way to dust, as I did. We are a long way from home, you and I.", fx = { affinity = 1 } },
       },
     },
     w2mourn = {
@@ -89,8 +89,8 @@ P:NPC {
         { id = "h_default", text = "I am Chieftain Earthbind, and I speak in this hall for the tauren of Thunder Bluff. My people are slow to come to war, friend, but we have never yet left one before our allies did." },
       },
       again = {
-        { id = "h_again", text = "Ask what lies on your heart, young one. I have stood in this hall long enough to hear most things twice." },
-        { id = "h_again2", text = "Speak, and take your time over it. This hall has stood through longer silences than yours." },
+        { id = "h_again", text = "Whatever lies on your heart, young one, lay it down here. I have stood in this hall long enough to hear most things twice." },
+        { id = "h_again2", text = "Take your time over it. This hall has stood through longer silences than yours." },
       },
       choices = {
         { text = "What brings a chieftain to Orgrimmar?", next = "why" },
@@ -264,8 +264,8 @@ P:NPC {
         { id = "h_default", text = "I am Rokhstrom, ambassador of the Frostwolf clan. We have held Alterac Valley since before this city had a name, and now the Stormpike dwarves have marched in to take it from us." },
       },
       again = {
-        { id = "h_again", text = "Ask what else you must, and then decide whether you will fight." },
-        { id = "h_again2", text = "Speak, {class}. I did not cross half the world to stand in silence." },
+        { id = "h_again", text = "There will be more questions, I expect, and then you must decide whether you will fight." },
+        { id = "h_again2", text = "I did not cross half the world to stand in silence, {class}. Tell me what more you need." },
       },
       choices = {
         { text = "Who are the Frostwolves?", next = "clan" },

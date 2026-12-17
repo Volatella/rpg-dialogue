@@ -34,7 +34,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_hexx = {
-      lines = { { id = "dd_hexx_default", text = "Because I be old an' Revantusk, an' de Vilebranch think an elder's blood be strong for deir old gods. Dey wanted to show de forest trolls what happen to tribes who stand with de Horde, an' you showed dem instead." } },
+      lines = { { id = "dd_hexx_default", text = "Blood, mon. Dey think an elder's blood be strong for deir old gods, an' I be old an' Revantusk. Dey wanted to show de forest trolls what happen to tribes who stand with de Horde, an' you showed dem instead." } },
       choices = {
         { text = "The Vilebranch will learn the same lesson again if they come.", next = "BACK", reply = "Dat de talk! De Revantusk remember you, an' we sing you rude songs about de Vilebranch to keep you warm.", fx = { align = { light = -1 } } },
         { text = "I hope some of the Vilebranch turn from those old gods.", next = "BACK", reply = "Hope be cheap, an' I spend it anyway. Maybe one day, but not while dey still keep altars.", fx = { align = { light = 1 } } },
@@ -60,8 +60,8 @@ P:NPC {
           text = "Hexx be dead! De one who wanted my blood on her altar, gone, an' you de one who did it. I tell de whole village, an' den I tell dem again, because old men be allowed." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I got nowhere to be, as you see." },
-        { id = "h_again2", text = "Ask, ask. Talkin' be better dan listenin' to de drums." },
+        { id = "h_again", text = "I got nowhere to be, mon, as you see." },
+        { id = "h_again2", text = "Talkin' be better dan listenin' to de drums." },
       },
       choices = {
         { text = "What lies between the Revantusk and the Vilebranch?", next = "tt_vile" },
@@ -100,7 +100,7 @@ P:NPC {
     },
     tt_vi_refuse = {
       lines = {
-        { id = "ttvr_default", text = "Because my people remember de sea, mon. De Revantusk live by de water, fish by de water, die by de water. De loa of de sea be old and patient. De Vilebranch loa only want blood, and nothin' that only wants blood ever stops wanting." },
+        { id = "ttvr_default", text = "Look at de waves, mon. My people live by de water, fish by de water, die by de water, an' de loa of de sea be old and patient. De Vilebranch loa only want blood, and nothin' that only wants blood ever stops wanting." },
       },
       choices = {
         { text = "That's wise.", next = "BACK", fx = { affinity = 1 } },
@@ -145,14 +145,14 @@ P:NPC {
     tribe = {
       lines = { { id = "tr_default", text = "We be few, an' we be stubborn, an' we live on the coast because the other tribes want us dead for keepin' faith with de Horde. The Witherbark call us weak an' the Vilebranch call us traitors, an' we call dem both worse." } },
       choices = {
-        { text = "Why do they hate you so much?", next = "tribe_hate" },
+        { text = "What did the Revantusk do to earn such hatred?", next = "tribe_hate" },
         { text = "Why do the Revantusk stand with the Horde?", next = "horde" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     tribe_hate = {
       big = true,
-      lines = { { id = "th_default", text = "Because when de Horde lost de war an' de orcs went into de camps, every other forest troll said de Horde be finished. We said de Horde be family, an' family don't finish." } },
+      lines = { { id = "th_default", text = "Family don't finish; dat be what we said. When de Horde lost de war an' de orcs went into de camps, every other forest troll said de Horde be finished. We said de Horde be family. Dat be de whole quarrel." } },
       choices = {
         { text = "Loyalty through defeat is worth more than victory.", next = "BACK", reply = "Ya, it be, mon, an' de Revantusk remember who stood an' who ran. Dat be why we still here.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The others weren't wrong to look after themselves.", next = "BACK", reply = "Maybe not, mon, an' maybe dey still livin' where we be dyin'. But I sleep better, an' dat count for somethin'.", fx = { align = { order = -1 } } },
@@ -258,6 +258,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    rn_old = {
+      lines = {
+        { id = "rn_old_d", narr = "He sets down a half-fletched arrow and looks toward the hills where Jintha'Alor stands.", text = "Some of dem, mon. We still paint de tusks, an' we still sing at de new moon, an' my grandmother still tell how de empire once rule all dese hills before de elves an' de humans broke it. But de Vilebranch keep de old ways too, an' look what dey be doin' wit' dem up on dat hill." },
+      },
+      choices = {
+        { text = "What did your grandmother tell you about the empire?", next = "rn_gran" },
+        { text = "What do you sing at the new moon?", next = "rn_song" },
+        { text = "Old ways hold a people together. Keep them.", next = "rn_keep", fx = { align = { order = 1 } } },
+        { text = "The empire is dust. Make new ways with the Horde.", next = "rn_new", fx = { align = { order = -1 } } },
+        { text = "I have another question, Renn'az.", next = "BACK" },
+      },
+    },
+    rn_gran = {
+      lines = { { id = "rn_gran_d", text = "She say de trolls once had cities of stone wit' steps up to de sky, an' armies so big de forest shook when dey walk. She tell it every night like it happen yesterday, an' maybe for her it did, 'cause trolls remember long. Me, I mostly remember she burn de fish every time she tell it." } },
+      choices = {
+        { text = "Her stories must have been worth the burnt fish.", next = "BACK", reply = "Ya, mon, dey was. I still eat my fish a little black, for her.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    rn_song = {
+      lines = { { id = "rn_song_d", text = "A slow one, mon, for de ones who die since de last moon, so de loa know dey be comin'. De whole village sing it on de platforms, even de Primal, who sing like a wolf wit' a sore throat. Lately we sing it longer, 'cause de Vilebranch give us more names." } },
+      choices = {
+        { text = "I'd be honoured to hear it one day.", next = "BACK", reply = "Hope you hear it as a guest, mon, an' not as a name." },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    rn_keep = {
+      lines = { { id = "rn_keep_d", text = "Dat be what de elders say, an' I nod when dey say it. De paint an' de songs tell a young one who he be when de Vilebranch come screamin' de same old words at him. A troll dat forget his tribe be just a troll wit' a spear, an' de hills got plenty of dose." } },
+      choices = {
+        { text = "Then keep the paint fresh.", next = "BACK", reply = "Every mornin', mon, right after I sharpen de arrowheads.", fx = { affinity = 1 } },
+        { text = "I'd rather speak of something else.", next = "BACK" },
+      },
+    },
+    rn_new = {
+      lines = { { id = "rn_new_d", text = "Ha! Don't say dat too loud near de elders, mon, or dey make you sit through de whole song twice. But ya, de empire never sent us wind riders when de Vilebranch came, an' de Horde did. Maybe new ways be what keep dis village standin'." } },
+      choices = {
+        { text = "The Horde remembers who stands with it.", next = "BACK", reply = "Den Renn'az remember too, mon." },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
     w2_fletch = {
       lines = {
         { id = "w2_fletch_l", text = "Gryphon feathers, mon, when the Wildhammer drop dem, 'cause the Vilebranch hate the birds more than they hate us. Dey see the feather comin' an' they duck, an' a duckin' troll can't throw a spear." },
@@ -337,12 +377,13 @@ P:NPC {
           text = "Renn'az, an' I sell de arrows dat keep de Vilebranch off our platforms. Every one I sell be one less dey get to climb past." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De arrows don't sell demselves, an' de Vilebranch don't wait for me to finish talkin'." },
-        { id = "h_again2", text = "Go on, mon. I can fletch an' listen." },
-        { id = "h_again3", text = "Ask, den. De tide be slow today an' so be de trade." },
+        { id = "h_again", text = "De arrows don't sell demselves, mon, an' de Vilebranch don't wait for me to finish talkin'." },
+        { id = "h_again2", text = "I can fletch an' listen, mon." },
+        { id = "h_again3", text = "De tide be slow today, an' so be de trade." },
       },
       choices = {
         { text = "Show me your arrows.", next = "BUSINESS" },
+        { text = "Do the Revantusk still keep the old ways of the troll empire?", next = "rn_old" },
         { text = "How often do the Vilebranch come?", next = "raids" },
         { text = "Where do you get your shafts?", next = "wood" },
         { text = "What do you think of the Wildhammer?", next = "wild" },

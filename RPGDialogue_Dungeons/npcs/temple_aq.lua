@@ -39,7 +39,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask of me?" },
-        { id = "h_again2", text = "Ask. We have time, and in here that is a rare thing to say." },
+        { id = "h_again2", text = "We have time, and in here that is a rare thing to say." },
       },
       choices = {
         { text = "What will you do when this war is over?", next = "ag_after" },
@@ -160,14 +160,14 @@ P:NPC {
       },
     },
     twins_cthun = {
-      lines = { { id = "tc_default", text = "Then you will fight an eye that sees through stone, and a stomach that swallows heroes whole. I can tell you what the flights remember, but no one has faced C'Thun awake and returned to describe it." } },
+      lines = { { id = "tc_default", text = "You will fight an eye that sees through stone, and a stomach that swallows heroes whole. I can tell you what the flights remember, but no one has faced C'Thun awake and returned to describe it." } },
       choices = {
         { text = "Then we'll be the first.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     siblings = {
-      lines = { { id = "si_default", text = "Because the Old God threatens every flight, not the bronze alone, and Nozdormu asked. Vethsera of the green, Kandrostrasz of the red and I of the blue answer to his brood while this prison stands." } },
+      lines = { { id = "si_default", text = "Whose world would the Old God devour? Every flight's, not the bronze alone. Nozdormu asked, and Vethsera of the green, Kandrostrasz of the red and I of the blue answer to his brood while this prison stands." } },
       choices = {
         { text = "Did you ever doubt anyone would come?", next = "siblings_doubt" },
         { text = "Vethsera seems far less patient than you.", next = "siblings_vethsera" },
@@ -389,7 +389,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     green = {
-      lines = { { id = "gr_default", text = "Because the bronze flight asked, and my Aspect does not refuse Nozdormu lightly. A thousand years ago all the flights sent their children to hold the qiraji back, and the green bled in this sand as freely as the rest." } },
+      lines = { { id = "gr_default", text = "A thousand years ago all the flights sent their children to hold the qiraji back, and the green bled in this sand as freely as the rest. Now the bronze flight asks again, and my Aspect does not refuse Nozdormu lightly." } },
       choices = {
         { text = "So the flights still work together?", next = "flights" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -488,7 +488,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Kandrostrasz. My task is a simple one beside my companions': to see that those who fight for the Brood of Nozdormu do not go unrewarded. Bring me the relics the qiraji guard, and the Brood will remember." },
       },
-      again = { { id = "h_again", text = "What else can I do for you, little one? The Brood's patience is long, but this hive's is not." } },
+      again = { { id = "h_again", text = "The Brood's patience is long, little one, but this hive's is not." } },
       choices = {
         { text = "What does the Brood want from the qiraji?", next = "relics" },
         { text = "How do you three get along?", next = "siblings" },

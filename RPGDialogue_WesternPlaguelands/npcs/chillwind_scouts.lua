@@ -64,7 +64,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Talk while I watch the road." },
-        { id = "h_again2", text = "Go on, but quietly. SI:7 didn't keep me alive this long by talking loud in camps." },
+        { id = "h_again2", text = "Quietly, though. SI:7 didn't keep me alive this long by talking loud in camps." },
       },
       choices = {
         { text = "You had a file on Araj?", next = "dd_araj", when = { killed = { name = "Araj" } } },
@@ -86,7 +86,7 @@ P:NPC {
       },
     },
     blight_why = {
-      lines = { { id = "bw_default", text = "That's what I want to know. Somebody who hates that personally usually has a reason, and the reason is usually a name, and once I have a name I have a man." } },
+      lines = { { id = "bw_default", text = "I want to know the same. Somebody who hates that personally usually has a reason, and the reason is usually a name, and once I have a name I have a man." } },
       choices = {
         { text = "Then I'll help you find that name.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },

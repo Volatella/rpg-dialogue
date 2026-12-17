@@ -36,8 +36,8 @@ P:NPC {
         { id = "h_default", text = "David Langston, and yes, I'm one of those Langstons. Reese keeps the bar, Elly carries the trays, Jenn runs the errands about town, and I make sure nobody drinks alone who doesn't want to." },
       },
       again = {
-        { id = "h_again", text = "Go on, then, while Elly's busy and the mugs are full." },
-        { id = "h_again2", text = "Go on, I've nowhere to be but here." },
+        { id = "h_again", text = "Elly's busy and the mugs are full, so now's the time to ask." },
+        { id = "h_again2", text = "I've nowhere to be but here, friend. What is it?" },
       },
       choices = {
         { text = "That sounds like the easiest job in the family.", next = "easy" },
@@ -223,7 +223,7 @@ P:NPC {
       },
       choices = {
         { text = "Give him a chance. Kindness makes friends.", next = "BACK", reply = "Fine. But only if he gives Betsy back first, and carries her properly.", fx = { align = { light = 1 } } },
-        { text = "Don't trust him. He took what's yours.", next = "BACK", reply = "That's what I think! I'm not being friends with a thief.", fx = { align = { light = -1 } } },
+        { text = "Don't trust him. He took what's yours.", next = "BACK", reply = "I knew it! I'm not being friends with a thief.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -233,7 +233,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What? Hurry up, he's getting away!" },
-        { id = "h_again2", text = "Ask quick, I've got to run." },
+        { id = "h_again2", text = "Quick, quick, I've got to run after William!" },
       },
       choices = {
         { text = "Why did he take your doll?", next = "why" },
@@ -251,7 +251,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because he's horrible, and because I said boys can't play with her. He said he didn't want to anyway, and then he took her, so that shows what a fibber he is." } },
+      lines = { { id = "w_default", text = "He's horrible, that's why! I said boys can't play with her, and he said he didn't want to anyway, and then he took her, so that shows what a fibber he is." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     catch = {
@@ -379,7 +379,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "If there's more, {class}, put it plainly; the next rider is due within the hour." },
-        { id = "h_again2", text = "Go on." },
+        { id = "h_again2", text = "The north keeps me busy, so make your question count." },
       },
       choices = {
         { text = "An officer who breaks her word to her men deserves no command.", next = "BACK", reply = "Agreed. My soldiers march into Redridge on my word, and nothing else.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -404,11 +404,11 @@ P:NPC {
       },
     },
     troops = {
-      lines = { { id = "t_default", text = "Because the House of Nobles counts every soldier twice before it releases one, and Westfall and Duskwood are asking for the same men. I command what I'm given, and for the rest I rely on volunteers such as yourself." } },
+      lines = { { id = "t_default", text = "Would that I could. The House of Nobles counts every soldier twice before it releases one, and Westfall and Duskwood are asking for the same men. I command what I'm given, and for the rest I rely on volunteers such as yourself." } },
       choices = { { text = "Then you'll have my sword. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     gate = {
-      lines = { { id = "g_default2", text = "Because the riders come in through this gate, and I'll hear them before any courtier softens the words. A report that has passed through three antechambers is no longer a report, only an opinion." } },
+      lines = { { id = "g_default2", text = "A report that has passed through three antechambers is no longer a report, only an opinion. The riders come in through this gate, and here I'll hear them before any courtier softens the words." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     fought = {
@@ -505,7 +505,7 @@ P:NPC {
         { text = "For the King, wherever he is.", next = "q7_rec2", fx = { trait = { stern = 1 } }, reply = "Many say it, and fewer mean it. You sound as though you do." },
         { text = "For the farmers, not the lords.", next = "q7_rec2", fx = { trait = { kind = 1 } }, reply = "The farmers would thank you, if the lords let them keep enough to buy you a drink." },
         { text = "For the coin, if I'm honest.", next = "q7_rec2", fx = { trait = { greedy = 1 } }, reply = "Coin buys a sword for a season. I've hired worse reasons." },
-        { text = "I'm not of Stormwind, but the Alliance needs it standing.", next = "q7_rec2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "Then you understand it better than half the House of Nobles does." },
+        { text = "I'm not of Stormwind, but the Alliance needs it standing.", next = "q7_rec2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "You understand it better than half the House of Nobles does." },
       },
     },
     q7_rec2 = {
@@ -583,7 +583,7 @@ P:NPC {
         { id = "h_default", text = "I'm Gil, and that's my mum and my sister Paige, and we're going to a shop in the Mage Quarter that's miles and miles away. Mum says it's just round the corner, but she said that three corners ago." },
       },
       again = {
-        { id = "h_again", text = "What else? Is it far, what you're going to ask?" },
+        { id = "h_again", text = "Is it far, what you're going to ask?" },
         { id = "h_again2", text = "You can ask me something while we walk." },
       },
       choices = {
@@ -679,7 +679,7 @@ P:NPC {
       choices = {
         { text = "A kobold or two, out by the Elwynn mines.", next = "q7_adv2", reply = "Kobolds! Paige says they smell like old candles, and now I know she was only guessing." },
         { text = "A dragon, once, and I'd rather not again.", next = "q7_adv2", when = { minLevel = 30 }, fx = { trait = { brave = 1 } }, reply = "A dragon! Mum, did you hear? This one fought a dragon and didn't even die!" },
-        { text = "Mostly I fight sore feet, Gil, same as you.", next = "q7_adv2", fx = { trait = { witty = 1 } }, reply = "Then you're a very brave adventurer, because my feet are the worst." },
+        { text = "Mostly I fight sore feet, Gil, same as you.", next = "q7_adv2", fx = { trait = { witty = 1 } }, reply = "You're a very brave adventurer, because my feet are the worst." },
       },
     },
     q7_adv2 = {
@@ -737,7 +737,7 @@ P:NPC {
       },
     },
     jn_ho_court = {
-      lines = { { id = "jnhc_default", text = "Because it sounds grand at the market, and because the woman in the next street has a son in the city guard, and Mother can't bear to be outdone. I've told her that court mages mostly copy out letters for nobles, but she only ever hears the word court." } },
+      lines = { { id = "jnhc_default", text = "Oh, Mother. It sounds grand at the market, and the woman in the next street has a son in the city guard, and Mother can't bear to be outdone. I've told her that court mages mostly copy out letters for nobles, but she only ever hears the word court." } },
       choices = {
         { text = "Copying letters for nobles sounds dull.", next = "BACK", reply = "It's dreadfully dull, and I'd still say yes if they asked, which is the worst part.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -751,7 +751,7 @@ P:NPC {
       },
     },
     jn_ho_duty = {
-      lines = { { id = "jnhd_default", text = "That's what Father says, almost word for word, and I do listen to him, truly. I send home a little of my stipend every month and I still help with the Winter Veil candles, and I hope that counts for something." } },
+      lines = { { id = "jnhd_default", text = "Father says that, almost word for word, and I do listen to him, truly. I send home a little of my stipend every month and I still help with the Winter Veil candles, and I hope that counts for something." } },
       choices = {
         { text = "It counts for a great deal.", next = "BACK", reply = "Thank you. I'll tell him a stranger said so, and he'll pretend not to be pleased." },
         { text = "I have another question for you.", next = "BACK" },
@@ -760,7 +760,7 @@ P:NPC {
     jn_ho_free = {
       lines = { { id = "jnhf_default", text = "Oh, I like you. Suzanne says the same, only more quietly, in case her own mother hears. I'm going to be the first in our family to make something nobody's made before, and then they'll have to put it in the shop window." } },
       choices = {
-        { text = "I'd buy a candle from that window.", next = "BACK", reply = "Then you'll have the first one free, and I'll light it myself, very carefully.", fx = { affinity = 1 } },
+        { text = "I'd buy a candle from that window.", next = "BACK", reply = "You'll have the first one free, and I'll light it myself, very carefully.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -769,8 +769,8 @@ P:NPC {
         { id = "h_default", text = "I'm Janey, and these are Lisan Pierce and Suzanne, and we're going to make something no one at the Sanctum has made before. We haven't settled whether it's a spell or a potion, which is rather holding things up." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm glad of the rest from arguing." },
-        { id = "h_again2", text = "Go on, ask." },
+        { id = "h_again", text = "Mercy, a quiet minute. I'm glad of the rest from arguing." },
+        { id = "h_again2", text = "Something else? Ask." },
       },
       choices = {
         { text = "What do you want it to do?", next = "what" },
@@ -805,7 +805,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     advice = {
-      lines = { { id = "a_default", text = "That's what Suzanne says, and she'll be unbearable now that someone who's actually cast in the field agrees with her. You're probably both right, though I did so want it to be grand." } },
+      lines = { { id = "a_default", text = "Suzanne says the same, and she'll be unbearable now that someone who's actually cast in the field agrees with her. You're probably both right, though I did so want it to be grand." } },
       choices = { { text = "Grand can come second. Something else.", next = "BACK" } },
     },
     x_name = {
@@ -839,7 +839,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Our teachers say that about all sorts of things, and then they go and invent them anyway. Dalaran taught a whole generation that caution is how you keep your eyebrows." },
       },
       choices = {
-        { text = "Curiosity is how magic moves forward. Keep at it.", next = "BACK", reply = "That's what I keep telling Lisan!", fx = { align = { order = -1 } } },
+        { text = "Curiosity is how magic moves forward. Keep at it.", next = "BACK", reply = "Tell Lisan that! I keep saying it and she won't listen.", fx = { align = { order = -1 } } },
         { text = "Listen to your teachers. Rules exist for good reasons.", next = "BACK", reply = "Lisan would like you, and I'll grant she's usually right.", fx = { align = { order = 1 } } },
       },
     },

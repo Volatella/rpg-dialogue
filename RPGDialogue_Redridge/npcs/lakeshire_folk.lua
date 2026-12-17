@@ -184,7 +184,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     oath = {
-      lines = { { id = "oa_default", text = "Then you'll appreciate that the law is an oath too, only with more paperwork. Keep yours; I'll keep mine." } },
+      lines = { { id = "oa_default", text = "You'll appreciate that the law is an oath too, only with more paperwork. Keep yours; I'll keep mine." } },
       choices = {
         { text = "Agreed.", next = "BACK", reply = "Then we understand each other, citizen. It's a rare pleasure.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "I keep my oaths, but I've no patience for your paperwork.", next = "BACK", reply = "Then keep your oaths, citizen, and I'll do the paperwork for both of us. It's what I'm for.", fx = { align = { order = -1 } } },
@@ -261,7 +261,7 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "That's what I can't decide, because the gnolls go in one and the soldiers in the other, and you're not quite either. Help me bring the gnoll count down and I'll put you with the soldiers, and the Magistrate needn't hear about the rest." },
+        { id = "xlock_default", text = "I can't decide that, because the gnolls go in one and the soldiers in the other, and you're not quite either. Help me bring the gnoll count down and I'll put you with the soldiers, and the Magistrate needn't hear about the rest." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That's what I can't decide, and your {pet} watching me write isn't helping, because I've never had to put a demon in a ledger before. Help me bring the gnoll count down and I'll put the pair of you with the soldiers, and the Magistrate needn't hear about the rest." },
       },
       choices = {
@@ -283,7 +283,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "You could, and I'd love a proper number for once instead of my guess with fifty added for luck. Come back with the count and your ears still on your head, and I might finally sleep a night through." } },
       choices = {
         { text = "I'll count them, and cut a few throats while I'm there.", next = "BACK", reply = "Come back with your ears and the count, and I'll ask no questions about the rest. That's the deal.", fx = { align = { honor = -1 } } },
-        { text = "I'll count them and come back clean.", next = "BACK", reply = "Then you're more careful than I'd be, and I'll sleep easier for it. Bring me a real number.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll count them and come back clean.", next = "BACK", reply = "More careful than I'd be, and I'll sleep easier for it. Bring me a real number.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "How bad is it out there?", next = "bad" },
       },
     },
@@ -340,8 +340,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Good, I'm counting gnolls and the count keeps going up. Your lightning might bring it down again." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, please; I've lost count once today already." },
-        { id = "h_again2", text = "Go on, and I'll keep one eye on the road. The other's still swollen from a gnoll's elbow, so it's no use anyway." },
+        { id = "h_again", text = "Quickly, please; I've lost count once today already." },
+        { id = "h_again2", text = "I'll keep one eye on the road while you talk. The other's still swollen from a gnoll's elbow, so it's no use anyway." },
       },
       choices = {
         { text = "How bad is it?", next = "bad" },
@@ -384,7 +384,7 @@ P:NPC {
       },
     },
     counting = {
-      lines = { { id = "c_default", text = "Because a report without numbers is only a complaint. Stormwind ignores complaints, and it ignores numbers more slowly." } },
+      lines = { { id = "c_default", text = "Stormwind ignores complaints, and a report without numbers is only a complaint. It ignores numbers more slowly." } },
       choices = {
         { text = "I'd guess nobody in Stormwind reads your reports.", next = "reports" },
         { text = "I have another question for you.", next = "BACK" },
@@ -534,7 +534,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The quiet stretches, because a gnoll pack never makes a sound until it's on you. I've walked this road eleven years and I still can't tell a bird going silent from a bird that was never there." } },
       choices = {
-        { text = "Keep to the road and keep your patrol to schedule.", next = "BACK", reply = "That's what I do, and it's kept me alive eleven years. The schedule's my friend.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Keep to the road and keep your patrol to schedule.", next = "BACK", reply = "I do exactly that, and it's kept me alive eleven years. The schedule's my friend.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Leave the road sometimes. The trees hide you as well as them.", next = "BACK", reply = "Maybe, but I'd get lost and the Marshal would have my hide. I'll stick to the road.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -563,7 +563,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Talk while I watch; I can do both, mostly." },
-        { id = "h_again2", text = "Go on. My eyes are on the road, but my ears are yours." },
+        { id = "h_again2", text = "My eyes are on the road, but my ears are yours." },
       },
       choices = {
         { text = "What's out on the road?", next = "road" },
@@ -689,7 +689,7 @@ P:NPC {
   nodes = {
     dd_darcy_b = {
       lines = {
-        { id = "dd_darcy_b_a", text = "Then you'll never buy your own story at this inn again, love, because I'll be telling it for you. Was he as big as they said? Half the soldiers swear he was the size of a cart, and the other half swear he was bigger." },
+        { id = "dd_darcy_b_a", text = "Oh, you'll never buy your own story at this inn again, love, because I'll be telling it for you. Was he as big as they said? Half the soldiers swear he was the size of a cart, and the other half swear he was bigger." },
       },
       choices = {
         { text = "The size of a cart, with twice the temper.", next = "dd_darcy_b2" },
@@ -776,7 +776,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Mostly that you're tall and quiet and never seem to sleep, love, which is what they say about the Watch too. Some of the older folk mutter that elves are trouble, but they say that about anyone from past the mountains, so don't take it to heart." } },
       choices = {
         { text = "Then I'll earn their trust fairly, one meal at a time.", next = "BACK", reply = "That's the way, love, and you'll win them round quicker than you think. They like a polite face.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Let them mutter. I don't need their good opinion.", next = "BACK", reply = "Then you'll not have it, love, and that's a shame. I'll put in a good word anyway.", fx = { align = { honor = -1 } } },
+        { text = "Let them mutter. I don't need their good opinion.", next = "BACK", reply = "Suit yourself, love, though it's a shame. I'll put in a good word anyway.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -807,8 +807,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Hello, love, and a shaman, too! Sit away from the wobbly table, and I'll tell you only the nice gossip, I promise." },
       },
       again = {
-        { id = "h_again", text = "What else, love? The tables can wait a minute." },
-        { id = "h_again2", text = "Go on, I'm all ears, love. Well, ears and plates." },
+        { id = "h_again", text = "The tables can wait a minute, love." },
+        { id = "h_again2", text = "I'm all ears, love. Well, ears and plates." },
       },
       choices = {
         { text = "I'm the one who brought Bellygrub down, Darcy.", next = "dd_darcy_b", when = { killed = { name = "Bellygrub" } } },
@@ -962,7 +962,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because something gentle ought to grow in Redridge. The orcs trample the hills, but my garden stays soft." } },
+      lines = { { id = "xdsham_default", text = "My garden stays soft, even with the orcs trampling the hills. Something gentle ought to grow in Redridge." } },
       choices = {
         { text = "Keep it growing, Martie. Lakeshire needs something pretty to look at.", next = "BACK", reply = "I will, and thank you for saying so. It's the one soft thing I can give this town.", fx = { align = { light = 1 } } },
         { text = "Grow food instead. Flowers don't feed soldiers.", next = "BACK", reply = "Flowers feed the spirit, love, and the herbs feed the healer. I grow both.", fx = { align = { light = -1 } } },
@@ -1059,7 +1059,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Just step around the seedling trays." },
-        { id = "h_again2", text = "Go on, then. The weeds will wait, and so will that great lump of a boar, right until I turn my back." },
+        { id = "h_again2", text = "The weeds will wait, and so will that great lump of a boar, right until I turn my back." },
       },
       choices = {
         { text = "Your garden seems to grow well, for Redridge.", next = "grow" },
@@ -1101,7 +1101,7 @@ P:NPC {
       },
     },
     boar_be = {
-      lines = { { id = "bb_default", text = "Because I can't replant until next season now. Let him be, and there'll be no next season either." } },
+      lines = { { id = "bb_default", text = "Let him be? Then there'll be no next season either, and I can't replant until next season as it is." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     sad = {
@@ -1119,7 +1119,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
     herbs = {
-      lines = { { id = "hb_default", text = "Then you'll know peacebloom bruises if you look at it wrong. Come and look at the silverleaf and tell me why it's sulking." } },
+      lines = { { id = "hb_default", text = "An herbalist knows peacebloom bruises if you look at it wrong. Come and look at the silverleaf and tell me why it's sulking." } },
       choices = {
         { text = "Too much shade, I'd say.", next = "BACK", fx = { affinity = 2 } },
         { text = "It's sulking because of the boar.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -1275,8 +1275,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Sit down and eat, because there aren't nearly enough soldiers in Lakeshire, and I'll feed anyone who fights beside them." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? You can talk while I get on with the chopping." },
-        { id = "h_again2", text = "Go on. The onions won't cut themselves, and my eyes are streaming already, so don't take it personal." },
+        { id = "h_again", text = "You can talk while I get on with the chopping, dear." },
+        { id = "h_again2", text = "These onions won't cut themselves, and my eyes are streaming already, so don't take it personal." },
       },
       choices = {
         { text = "How are the soldiers?", next = "soldiers" },
@@ -1333,7 +1333,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     cook = {
-      lines = { { id = "ck_default", text = "Then you know a bare cupboard when you see one. Bring the meat and I'll show you the recipe, because that's how kitchens trade." } },
+      lines = { { id = "ck_default", text = "A cook knows a bare cupboard when she sees one. Bring the meat and I'll show you the recipe, because that's how kitchens trade." } },
       choices = {
         { text = "Deal.", next = "BUSINESS", fx = { affinity = 2 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -1348,7 +1348,7 @@ P:NPC {
       },
     },
     warrior = {
-      lines = { { id = "wa_default", text = "Then you know why I fight so hard over a pot of goulash. A soldier on hard biscuit loses heart a day before he loses the wall, and I won't have it in my kitchen." } },
+      lines = { { id = "wa_default", text = "You'll know why I fight so hard over a pot of goulash, then. A soldier on hard biscuit loses heart a day before he loses the wall, and I won't have it in my kitchen." } },
       choices = {
         { text = "A full belly wins more fights than a sharp sword.", next = "BACK", fx = { affinity = 2 } },
         { text = "I would rather hear about something else.", next = "BACK" },

@@ -165,7 +165,7 @@ P:NPC {
     },
     caged = {
       lines = {
-        { id = "ca_default", text = "Because I be a troll in their woods, mon, and that be crime enough to an elf. Trolls and elves been killin' each other since before the dwarves came out of their mountains, so nobody be askin' my side of it." },
+        { id = "ca_default", text = "Ask an elf what my crime be, mon, and they say troll. I be in their woods, and to an elf that be crime enough. Trolls and elves been killin' each other since before the dwarves came out of their mountains, so nobody be askin' my side of it." },
       },
       choices = { { text = "There must be another side to it.", next = "caged_side" } },
     },

@@ -43,12 +43,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else, while my patience lasts?" },
-        { id = "h_again2", text = "Ask. I have all the time this forest has left, and it has outlived kings." },
+        { id = "h_again2", text = "I have all the time this forest has left, and it has outlived kings." },
       },
       choices = {
         { text = "What is Xorothian stardust?", next = "stardust" },
         { text = "Who are the Shadow Council?", next = "council" },
-        { text = "Why make your home in Felwood?", next = "jaedenar" },
+        { text = "Of all the places on Kalimdor, you chose Felwood?", next = "jaedenar" },
         { text = "You saw through the disguise. Why not kill me?", next = "disguise" },
         { text = "You held a Sentinel prisoner here.", next = "arko", when = { questDone = TODO_QUEST("Rescue From Jaedenar") } },
         { text = "I want a dreadsteed. Tell me what it costs, all of it.", next = "xlock", when = { class = "WARLOCK" } },
@@ -121,7 +121,7 @@ P:NPC {
     },
     jaedenar = {
       lines = {
-        { id = "j_default", text = "Because Felwood is the wound the Legion left when Archimonde fell at Hyjal, and a wound stays open if you tend it carefully. The elves and the druids are trying to close it, and the Council is paid very well to keep it open." },
+        { id = "j_default", text = "Felwood is the wound the Legion left when Archimonde fell at Hyjal, and a wound stays open if it is tended with care. The elves and the druids work so hard to close it. The Council is paid very well to keep it open. Each of us to our trade." },
       },
       choices = {
         { text = "Paid by whom?", next = "jaedenar_who" },
@@ -139,8 +139,8 @@ P:NPC {
     },
     disguise = {
       lines = {
-        { id = "d_default", text = "Because killing is cheap and customers are rare. Every soul who drinks that potion and walks into my hold is either a fool, a thief or a buyer, and I find it amusing to wait and learn which." },
-        { id = "d_lock", when = { class = "WARLOCK" }, text = "Because you are a warlock, and every warlock is a customer, sooner or later. The ones who come here hating us still bargain for our stardust, and I enjoy watching them do it." },
+        { id = "d_default", text = "Do you know how few visitors survive the walk to my door? Killing is cheap, and customers are rare. Everyone who drinks that potion and walks into my hold is a fool, a thief or a buyer, and I find it amusing to wait and learn which you are." },
+        { id = "d_lock", when = { class = "WARLOCK" }, text = "You are a warlock, and every warlock becomes a customer, sooner or later. Even the ones who arrive hating us end up bargaining for our stardust. I do so enjoy watching them do it." },
       },
       choices = {
         { text = "And if I'm a thief?", next = "disguise_thief" },
@@ -150,11 +150,11 @@ P:NPC {
     disguise_thief = {
       big = true,
       lines = {
-        { id = "dt_default", text = "Then you will meet Shadow Lord Fel'dan and the others on your way out, and I will sell your boots to the next fool. Now I will ask you something: why would anyone of your sort trade with me, rather than simply try to kill me?" },
+        { id = "dt_default", text = "You will meet Shadow Lord Fel'dan and the others on your way out, and I will sell your boots to the next fool. Now I will ask you something: why would anyone of your sort trade with me, rather than simply try to kill me?" },
       },
       choices = {
-        { text = "Because I need what you sell. I'll deal with you later.", next = "BACK", reply = "Later, little one, is a word the Council has heard many times. We are still here, and they are not.", fx = { align = { order = 1 } } },
-        { text = "Because a bargain is a bargain, even with you.", next = "BACK", reply = "Even with me, yes, and that is the first wise thing you have said. Keep thinking that way and we shall do business for years.", fx = { align = { order = -1 } } },
+        { text = "I need what you sell. I'll deal with you later.", next = "BACK", reply = "Later, little one, is a word the Council has heard many times. We are still here, and they are not.", fx = { align = { order = 1 } } },
+        { text = "A bargain is a bargain, even with you.", next = "BACK", reply = "Even with me, yes, and that is the first wise thing you have said. Keep thinking that way and we shall do business for years.", fx = { align = { order = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },

@@ -56,8 +56,8 @@ P:NPC {
           text = "Night fishin', is it? The big ones come up when the light goes, but so does the cold, so I hope ye've brought a cloak." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep yer voice down, mind." },
-        { id = "h_again2", text = "Go on, then, quiet-like. The fish have ears, whatever the scholars in Ironforge say, an' I've caught more fish than they have." },
+        { id = "h_again", text = "Keep yer voice down, mind. What is it?" },
+        { id = "h_again2", text = "Quiet-like, if ye please. The fish have ears, whatever the scholars in Ironforge say, an' I've caught more fish than they have." },
       },
       choices = {
         { text = "A fisher should throw the small ones back, by rights.", next = "BACK", reply = "Aye, an' that's why there's still fish in this loch for yer grandbairns tae catch.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -102,7 +102,7 @@ P:NPC {
     },
     wd_shop = {
       lines = {
-        { id = "wd_shop_1", text = "Because I'd give the stock away, she says, an' she's no' wrong. I'd rather sit on the dock wi' a line than count coin, an' Khara would rather count coin than sit anywhere, so it works out." },
+        { id = "wd_shop_1", text = "She says I'd give the stock away, an' she's no' wrong. I'd rather sit on the dock wi' a line than count coin, an' Khara would rather count coin than sit anywhere, so it works out." },
       },
       choices = {
         { text = "She seems to like counting.", next = "wd_khara" },
@@ -236,8 +236,8 @@ P:NPC {
           text = "See? It's shinin' again, just like I said it would. Every time I put it in, I think o' ye divin' about at the bottom o' the loch." },
       },
       again = {
-        { id = "h_again", text = "What else? I've nets tae mend an' a delivery comin'." },
-        { id = "h_again2", text = "Go on, quick-like, for there's a crate o' worms that won't sort itself." },
+        { id = "h_again", text = "I've nets tae mend an' a delivery comin', so be quick." },
+        { id = "h_again2", text = "Quick-like, for there's a crate o' worms that won't sort itself." },
       },
       choices = {
         { text = "I'd sooner pay full price than cheat a busy shopkeeper.", next = "BACK", reply = "Bless ye for that, for I've a long list o' chores an' nae time tae count twice.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -442,9 +442,9 @@ P:NPC {
           text = "A gnome, an' ye'll be lookin' at the hinges thinkin' ye could have it off in a minute. Ye could, an' I'd have ye off the cliff in less." },
       },
       again = {
-        { id = "h_again", text = "What else? An' if it's the gate, I'll hear the question an' say no just the same." },
-        { id = "h_again2", text = "Ask away, friend, but the gate's no' a subject I'll be discussin'." },
-        { id = "h_again3", text = "Go on. I've all day, for I'm no' goin' anywhere, an' neither's that gate." },
+        { id = "h_again", text = "If it's the gate, I'll hear the question an' say no just the same. Anythin' else, I'll hear out." },
+        { id = "h_again2", text = "Anythin' but the gate, friend; that's no' a subject I'll be discussin'." },
+        { id = "h_again3", text = "I've all day, for I'm no' goin' anywhere, an' neither's that gate." },
       },
       choices = {
         { text = "Please open the gate.", next = "gate" },
@@ -464,14 +464,14 @@ P:NPC {
           text = "Did ye think the answer would change if ye asked again? I've stood here longer than ye've been askin', an' I'll stand here longer still." },
       },
       choices = {
-        { text = "Why so stubborn about one gate?", next = "gate_why" },
+        { text = "It's only one gate. Surely you can bend a little?", next = "gate_why" },
         { text = "What if I said the king sent me?", next = "gate_king" },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
     gate_why = {
       lines = {
-        { id = "gw_default", text = "Because one person through means the gate's open, an' an open gate goes both ways. The Dark Irons have been tryin' tae come up the pass since before ye were born, an' this door's the only reason they've no' managed it." },
+        { id = "gw_default", text = "One gate's all it takes, lad. Let one person through an' the gate's open, an' an open gate goes both ways. The Dark Irons have been tryin' tae come up the pass since before ye were born, an' this door's the only reason they've no' managed it." },
       },
       choices = {
         { text = "Orders are orders. You're right to hold.", next = "BACK", reply = "Aye, they are, an' I'm glad someone understands. Most folk think I'm just bein' stubborn.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -526,7 +526,7 @@ P:NPC {
       },
       choices = {
         { text = "Even Dark Irons can change their ways.", next = "BACK", reply = "Maybe some can, an' I'd like tae believe it. But I'll no' bet the valley on it, no' wi' this gate.", fx = { align = { light = 1 }, learn = { "dark_iron" } } },
-        { text = "A Dark Iron is a Dark Iron. Keep it shut.", next = "BACK", reply = "That's what the sergeant says, an' it's what the gate's for. Shut an' barred, an' my axe on it.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
+        { text = "A Dark Iron is a Dark Iron. Keep it shut.", next = "BACK", reply = "The sergeant says the same, an' it's what the gate's for. Shut an' barred, an' my axe on it.", fx = { align = { light = -1 }, learn = { "dark_iron" } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

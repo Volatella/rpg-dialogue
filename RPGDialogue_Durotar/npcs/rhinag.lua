@@ -49,7 +49,7 @@ P:NPC {
       choices = { { text = "A good teacher, then.", next = "BACK" }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     rh_rituals = {
-      lines = { { id = "rh_rituals_l", text = "Because he say a troll who wants the old knowledge must prove he can hunt, and not just fight. Boars, then scorpids, then things that think back at you, mon, and every one with a ritual before and after." } },
+      lines = { { id = "rh_rituals_l", text = "Boars, then scorpids, then things that think back at you, mon, and every one with a ritual before and after. He say a troll who wants the old knowledge must prove he can hunt, and not just fight." } },
       choices = {
         { text = "What does the ritual ask of you?", next = "rh_rituals2" },
         { text = "It sounds like a long road.", next = "rh_rituals2" },
@@ -119,7 +119,7 @@ P:NPC {
       },
     },
     pride = {
-      lines = { { id = "p_default", text = "Because Kor'ghan say study the creature first, and I thought I already knew it. A scorpid be a scorpid, I said, and the scorpid disagreed." } },
+      lines = { { id = "p_default", text = "A scorpid be a scorpid, I said, and the scorpid disagreed. Kor'ghan say study the creature first, and I thought I already knew it." } },
       choices = {
         { text = "Kor'ghan sounds like a wise teacher.", next = "korghan" },
         { text = "So what did you learn?", next = "lesson" },

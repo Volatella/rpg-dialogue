@@ -216,7 +216,7 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Corruption of Earth and Seed") }, text = "You did what the Circle itself could not, and Zaetar is free of her at last. My sisters and I will sing of you in Stonetalon, when we have taken him home." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Ask, and I will try not to wander in the telling." },
+        { id = "h_again", text = "I will try not to wander in the telling this time." },
         { id = "h_again2", text = "Yes? Say it, and I will hold my thoughts still as a pool until you finish." },
       },
       choices = {

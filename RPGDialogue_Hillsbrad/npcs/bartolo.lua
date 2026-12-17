@@ -60,7 +60,7 @@ P:NPC {
     },
     x7_buyers2 = {
       lines = {
-        { id = "x7_buyers2_l", text = "Because a Bartolo cloak should fit one man perfectly, not ten men badly! But they stand out there for Southshore, so Bartolo mends it for them for nothing, every spring, and tells no one, because it would be bad for business." },
+        { id = "x7_buyers2_l", text = "A Bartolo cloak should fit one man perfectly, not ten men badly! But they stand out there for Southshore, so every spring Bartolo mends it for nothing and tells no one. It would be very bad for business." },
         { id = "x7_buyers2_t", when = { profession = "Tailoring" }, text = "You are a tailor, so you feel it too: a cloak should fit one man, not ten! But they stand out there for Southshore, so Bartolo mends it for nothing every spring, and you will tell no one, as one tailor to another." },
       },
       choices = {
@@ -104,8 +104,8 @@ P:NPC {
           text = "A dwarf! Your people know cold, so you will know true warmth when you feel it in a Ginsetti cloak." },
       },
       again = {
-        { id = "h_again", text = "What else would you know about Bartolo? There is so much." },
-        { id = "h_again2", text = "Ask, ask! Bartolo is generous with his wisdom." },
+        { id = "h_again", text = "There is so much more to know about Bartolo!" },
+        { id = "h_again2", text = "Bartolo is generous with his wisdom. Ask, ask!" },
       },
       choices = {
         { text = "Your cloaks look warmer than most.", next = "cloak" },
@@ -131,7 +131,7 @@ P:NPC {
     },
     cloak_hillman = {
       lines = {
-        { id = "ch_default", text = "Because a cloak needs bones, my friend, and leather gives it bones. A skilled leatherworker makes it, and if you learn the trade yourself, you can make it, but you cannot make what Bartolo makes from it." },
+        { id = "ch_default", text = "A cloak needs bones, my friend, and leather gives it bones. A skilled leatherworker makes the cloak, and if you learn the trade you can make it too, but you cannot make what Bartolo makes from it. Nobody can." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
@@ -192,7 +192,7 @@ P:NPC {
 
     tailor = {
       lines = {
-        { id = "ta_default", text = "Then you have Bartolo's sympathy, for you will always be the second-best tailor in any room he is in. Watch my hands, and learn, and do not try to copy the stitch, for it is patented in my heart." },
+        { id = "ta_default", text = "Bartolo sympathizes, for you will always be the second-best tailor in any room he is in. Watch my hands, and learn, and do not try to copy the stitch, for it is patented in my heart." },
       },
       choices = {
         { text = "I'll learn what I can, master.", next = "BACK", fx = { affinity = 2 } },

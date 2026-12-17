@@ -60,7 +60,7 @@ P:NPC {
       },
     },
     x7_zamah2 = {
-      lines = { { id = "x7_zamah2_l", text = "Because she's dead, and she doesn't pretend not to be, and she smells of the Undercity's alchemy. But the serpentbloom grows only in the caverns where the nightmare is strongest, and she's the one who sees what it does to living things." } },
+      lines = { { id = "x7_zamah2_l", text = "I know what she is. She's dead, she doesn't pretend otherwise, and she smells of the Undercity's alchemy. But serpentbloom grows only in the caverns where the nightmare is strongest, and she's the one who sees what it does to living things." } },
       choices = {
         { text = "The tribes are right to welcome her learning.", next = "BACK", reply = "I think so too. The Earth Mother didn't ask whether the hands that study her are warm.", fx = { align = { light = -1 } } },
         { text = "She should study her poisons in her own city.", next = "BACK", reply = "Some of the elders would say the same. I only know she has never once lied to me, which is more than the Druids of the Fang can claim.", fx = { align = { light = 1 } } },
@@ -83,8 +83,8 @@ P:NPC {
         { id = "h_dd_serpent", tags = { "news" }, when = { questDone = TODO_QUEST("Serpentbloom") }, text = "Apothecary Zamah told me you brought her serpentbloom out of the caverns, which means you've walked through the place in my dreams. I hope you came out with your sleep unspoiled, because not everyone does." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm awake, at least, and the sun's still up." },
-        { id = "h_again2", text = "Ask. Talking keeps the dreams away, and the Earth Mother knows I need that." },
+        { id = "h_again", text = "I'm awake, at least, and the sun's still up. Ask while it is." },
+        { id = "h_again2", text = "Stay a while. Talking keeps the dreams away, and the Earth Mother knows I need that." },
       },
       choices = {
         { text = "Who are the Druids of the Fang?", next = "fang" },
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "A druid should face the nightmare, not hide from it.", next = "d_sleep2",
-          reply = "That's what the Druids of the Fang said, every one of them, before they went down into the caverns.",
+          reply = "The Druids of the Fang said the same, every one of them, before they went down into the caverns.",
           fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Then I'll sing the herding song, foolish or not.", next = "BACK",
           reply = "Good! Hamuul will be delighted, and so will I, because it means I'm not the only grown druid humming to herself at night.",

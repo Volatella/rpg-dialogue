@@ -33,7 +33,7 @@ P:NPC {
   nodes = {
     w3_hear = {
       lines = {
-        { id = "w3_hear_1", text = "More than you'd think, friend. The gulls tell me the weather an hour before it comes, the tide tells me when a boat's put in, and the murlocs tell me when someone's walking the shore, by going very quiet all at once." },
+        { id = "w3_hear_1", text = "Oh, plenty, friend. The gulls tell me the weather an hour before it comes, the tide tells me when a boat's put in, and the murlocs tell me when someone's walking the shore, by going very quiet all at once." },
       },
       choices = {
         { text = "What did they tell you about me?", next = "w3_me" },
@@ -122,7 +122,7 @@ P:NPC {
     coast = {
       hub = true,
       lines = { { id = "co_default", text = "North Tide's Run, they call it, and it's a lonely stretch of shingle with the sea on one side and the pines on the other. I know it by the wind and the gulls, and by the smell of fish when the murlocs have been busy." } },
-      again = { { id = "co_again", text = "What else about the coast? I've walked every yard of it with a stick." } },
+      again = { { id = "co_again", text = "More about the coast? I've walked every yard of it with a stick." } },
       choices = {
         { text = "The murlocs don't trouble you?", next = "coast_murlocs" },
         { text = "Where do your blades come from, out here?", next = "coast_supply" },

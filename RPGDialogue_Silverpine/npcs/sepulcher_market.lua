@@ -42,7 +42,7 @@ P:NPC {
     },
     lfg_gl_proud = {
       lines = {
-        { id = "lfgp_default", text = "Because I can guess what they carry in those gloves, and I lived through the last plague that came to Lordaeron in a grain cart. I made saddles for living men then. Now I make gloves for the people brewing something worse, and I tell myself the Scourge will be the ones to drink it." },
+        { id = "lfgp_default", text = "I can guess what they carry in those gloves. I lived through the last plague that came to Lordaeron in a grain cart, back when I made saddles for living men. Now I make gloves for the people brewing something worse, and I tell myself it's the Scourge who'll drink it." },
       },
       choices = {
         { text = "You can't choose your customers here.", next = "BACK", reply = "No, but I can choose how I spend my nights, since none of us sleep. I spend them stitching." },
@@ -78,7 +78,7 @@ P:NPC {
     },
     d2_cold = {
       lines = {
-        { id = "d2_cold_1", text = "More than the living do, because they don't notice when it's wearing through. A deathguard will walk his boots to rags and his feet to bone and only find out when he's leaving pieces of himself on the Pyrewood road." },
+        { id = "d2_cold_1", text = "Oh, it matters more than for the living, because they don't notice when it's wearing through. A deathguard will walk his boots to rags and his feet to bone and only find out when he's leaving pieces of himself on the Pyrewood road." },
       },
       choices = {
         { text = "So you inspect them yourself?", next = "d2_cold2" },
@@ -130,7 +130,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm only waxing thread, and thread will wait." },
-        { id = "h_again2", text = "Ask, ask. I talk better than I sell." },
+        { id = "h_again2", text = "Talking I do better than selling, so carry on." },
       },
       choices = {
         { text = "A good leatherworker tells you when the stitching won't last.", next = "BACK", reply = "I did for thirty years in Lordaeron, and I lost a sale or two for it, but I never lost a rider.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -186,7 +186,7 @@ P:NPC {
       lines = { { id = "ws_default", text = "Perhaps you'd make a different choice, and there are tanners in the Undercity who'd agree with you. I was a man once too, though, and I'd like to think somebody would draw a line at me." } },
       choices = {
         { text = "Some lines are worth keeping, even dead.", next = "BACK", reply = "Even dead, yes, and I'm glad someone else thinks so. A line is what's left when the rest is gone.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Lines are for the living. Use what you have.", next = "BACK", reply = "That's what the Undercity tanners say, and they say it with very full pockets. I'll keep my principles.", fx = { align = { light = -1 } } },
+        { text = "Lines are for the living. Use what you have.", next = "BACK", reply = "The Undercity tanners say so, and they say it with very full pockets. I'll keep my principles.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK", fx = { learn = { "worgen" } } },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
         { id = "h_back", when = { metBefore = true }, text = "Nadia Vernon, still making good bows out of bad wood. You've not brought me any yew, I notice, so we'll both have to go on being disappointed." },
       },
       again = {
-        { id = "h_again", text = "What else? I've strings to wax." },
+        { id = "h_again", text = "I've strings to wax, so ask while I work." },
         { id = "h_again2", text = "Talk, then. I'll hear the half of it that matters." },
         { id = "h_again3", text = "Was there something else? Talk to my hands, they're the part that's busy." },
       },
@@ -324,13 +324,13 @@ P:NPC {
       big = true,
       lines = { { id = "ws_default", text = "I make bows, I don't make treaties, so take that up with someone who wears a crown. All I know is that a stave from Ashenvale shoots true, and the Deathguard live longer with true bows." } },
       choices = {
-        { text = "Then the Warchief is right to cut it.", next = "BACK", reply = "Then you can tell the Deathguard why their arrows fly crooked, because I won't be the one doing it. The Warchief can cut what he likes, but I still have to make bows from what's left.", fx = { learn = { "ashenvale" }, align = { honor = -1 } } },
+        { text = "Then the Warchief is right to cut it.", next = "BACK", reply = "Tell the Deathguard why their arrows fly crooked, then, because I won't be the one doing it. The Warchief can cut what he likes, but I still have to make bows from what's left.", fx = { learn = { "ashenvale" }, align = { honor = -1 } } },
         { text = "I'd rather not build our bows on a grudge.", next = "BACK", reply = "Sensible, and rarer than good yew around here. Grudges make poor staves, in my experience, because they crack the first time you put any real weight on them.", fx = { learn = { "ashenvale" }, align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because a bow doesn't care if your hands are cold, and a dead archer never shakes. There are Deathguard on these walls who can put an arrow through a worgen's eye at sixty paces, and not one of them could do it alive." } },
+      lines = { { id = "wy_default", text = "There are Deathguard on these walls who can put an arrow through a worgen's eye at sixty paces, and not one of them could have done it alive. A bow doesn't care if your hands are cold, and a dead archer never shakes." } },
       choices = {
         { text = "That's a grim kind of advantage.", next = "why_grim" },
         { text = "I have another question for you.", next = "BACK" },
@@ -448,7 +448,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something else? This rivet won't set itself." },
         { id = "h_again2", text = "Talk while I work, then. I can do both." },
-        { id = "h_again3", text = "What else? Say it over the hammering, I'm not stopping." },
+        { id = "h_again3", text = "Say it over the hammering, I'm not stopping." },
       },
       choices = {
         { text = "Let me see what you have.", next = "BUSINESS" },
@@ -489,7 +489,7 @@ P:NPC {
       lines = { { id = "fe_default", text = "Dalaran plate is good steel and I'll take it when I can get it. Scarlet armor I melt down first, since I'll not have our people walking about in the Crusade's colours, and the Deathguard tend to shoot anything red." } },
       choices = {
         { text = "Waste nothing. The dead don't need it.", next = "BACK", reply = "Exactly my thinking, and the Scarlets won't miss it. Good steel deserves a second life.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Robbing the dead sits ill with me.", next = "BACK", reply = "Then you've more living conscience left than I do. It sits fine with me, but I respect the scruple.", fx = { align = { light = 1 } } },
+        { text = "Robbing the dead sits ill with me.", next = "BACK", reply = "More living conscience than I've got left. It sits fine with me, but I respect the scruple.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -548,8 +548,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Andrew Hilbert, trade goods. I keep the Sepulcher's crafters stitched and soldered, and the apothecaries in vials, though they go through vials faster than anyone ever goes through thread." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? I've had nobody to talk to since the last bat." },
-        { id = "h_again2", text = "Go on, ask me anything. I usually know, and if I don't, I'll guess cheerfully." },
+        { id = "h_again", text = "I've had nobody to talk to since the last bat." },
+        { id = "h_again2", text = "Anything, really. I usually know, and if I don't, I'll guess cheerfully." },
       },
       choices = {
         { text = "Selling a crafter short-weight flux is no better than stealing.", next = "BACK", reply = "Worse, I'd say, because their whole piece fails for it. My scales are honest, and you're welcome to check them.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -712,7 +712,7 @@ P:NPC {
       big = true,
       lines = { { id = "ba2_default", text = "The cats hate them and the wolves ignore them, and the bats don't care for anybody. Karos says a beast is only a tool that eats, and that I waste my time talking to mine, and I've never quite known what to say to that." } },
       choices = {
-        { text = "A beast that trusts you serves better. Keep talking.", next = "BACK", reply = "That's what I've always found, and it's good to hear someone else say it. I'll keep on, and Karos can keep his opinion.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A beast that trusts you serves better. Keep talking.", next = "BACK", reply = "I've always found it so, and it's good to hear someone else say it. I'll keep on, and Karos can keep his opinion.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "He's right. They serve; that's the sum of it.", next = "BACK", reply = "Perhaps, for a bat. I'll go on talking to mine all the same, because it does me good, if not them.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -735,8 +735,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a wolf that needs a bit of talking to, and she's waiting." },
-        { id = "h_again2", text = "Go on, I'm listening. So are they." },
-        { id = "h_again3", text = "What else? Ask it softly, and nobody in the stalls will mind." },
+        { id = "h_again2", text = "I'm listening. So are they." },
+        { id = "h_again3", text = "Softly, and nobody in the stalls will mind." },
       },
       choices = {
         { text = "I'd like to stable a companion.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -777,7 +777,7 @@ P:NPC {
       lines = { { id = "ww_default", text = "A wolf howls to find its pack, and those things howl like they're hunting for something they lost and won't ever find. I've a soft heart for most beasts, but not for those, and I won't apologise for it." } },
       choices = {
         { text = "They were men once. Pity them a little.", next = "BACK", reply = "A little, maybe, and I'll grant you that. The horses don't, though, and I trust the horses.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then they should be hunted down, every one.", next = "BACK", reply = "That's what the Deathguard say, and the horses agree. I'll keep the stables locked till it's done.", fx = { align = { light = -1 } } },
+        { text = "Then they should be hunted down, every one.", next = "BACK", reply = "The Deathguard say so, and the horses agree. I'll keep the stables locked till it's done.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "worgen" } } },
       },
     },

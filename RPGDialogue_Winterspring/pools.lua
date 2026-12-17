@@ -30,7 +30,7 @@ P:Pool {
         { id = "h_rep", when = { reputation = { faction = "Everlook", min = "honored" } }, text = "Hey, it's Everlook's favourite visitor! Folks inside say good things about you, which is more than they say about me, so what can I do for you?" },
       },
       again = {
-        { id = "a_cold", text = "What else? Talk fast, buddy, my teeth are chattering and I'm not paid by the word." },
+        { id = "a_cold", text = "Talk fast, buddy, my teeth are chattering and I'm not paid by the word." },
         { id = "a_feet", text = "Anything else? I'd stamp my feet while I listen, if I could still feel them; I think the left one's frozen to the sock." },
       },
       choices = {
@@ -69,13 +69,13 @@ P:Pool {
         { id = "co_default", text = "Fur hat, three pairs of socks and the knowledge that every customer up here is too cold to haggle. I'm told the Cartel pays extra for this post, and some day I'd like to see some of that extra." },
       },
       choices = {
-        { text = "Why take the post at all?", next = "cold_why" },
+        { text = "Nobody forced you into this cold, surely?", next = "cold_why" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     cold_why = {
       lines = {
-        { id = "cw_default", text = "Because every trapper, miner and lost adventurer in Winterspring ends up here sooner or later, needing everything, and the Cartel sells them all of it. Where there's that much business, pal, somebody has to stand at the gate, even if his nose falls off doing it." },
+        { id = "cw_default", text = "Business, pal, and plenty of it. Every trapper, miner and lost adventurer in Winterspring ends up here sooner or later, needing everything, and the Cartel sells them all of it. Somebody has to stand at the gate, even if his nose falls off doing it." },
       },
       choices = {
         { text = "Money keeps you warm, I suppose.", next = "BACK", fx = { trait = { greedy = 1 } } },
@@ -125,7 +125,7 @@ P:Pool {
       },
       choices = {
         { text = "Smart. Everyone's coin is good coin.", next = "BACK", reply = "Now you're talkin' like a Cartel man, pal, because gold doesn't wear a tabard and neither does the fire in the inn. Stick around long enough and we'll make a {g:businessman|businesswoman} of you yet.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
-        { text = "I'd pick a side, and I'd freeze for it.", next = "BACK", reply = "Then you'll freeze proud and alone, chum, and I'll be the one billing your next of kin for the digging. Ground's hard up here, so it's a premium job.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
+        { text = "I'd pick a side, and I'd freeze for it.", next = "BACK", reply = "Proud and alone, chum, and I'll be the one billing your next of kin for the digging. Ground's hard up here, so it's a premium job.", fx = { align = { honor = 1 }, trait = { stern = 1 } } },
         { text = "Do the two sides ever cooperate up here?", next = "neutral_coop" },
       },
     },

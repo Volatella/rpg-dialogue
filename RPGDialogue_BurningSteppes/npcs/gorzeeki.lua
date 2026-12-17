@@ -87,7 +87,7 @@ P:NPC {
           text = "Master Mor'zul says you've got yourself a dreadsteed, and you didn't even get eaten by it, pal! That's the best return on a candle I ever sold, and I'm tellin' every warlock who walks by." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I've got potions, inks, opinions, and a beetle I was saving, and only one of those is free." },
+        { id = "h_again", text = "I've got potions, inks, opinions, and a beetle I was saving, pal, and only one of those is free." },
         { id = "h_again2", text = "Anything else? Ask quick, chum, because the candle wax is coolin' and cold wax is wasted stock." },
         { id = "h_again3", text = "Still here, pal? Lovely, because the imp's been watching you, and he only watches paying customers." },
       },
@@ -123,7 +123,7 @@ P:NPC {
 
     master = {
       lines = {
-        { id = "ma_default", text = "Because he pays well and he doesn't mind my diet, pal, and do you know how rare that is in an employer? I worked for a trading company once, and they said I scared the customers, which was only true on alternate days and I never once charged extra for it." },
+        { id = "ma_default", text = "He pays well and he doesn't mind my diet, pal. Do you know how rare that is in an employer? I worked for a trading company once, and they said I scared the customers, which was only true on alternate days and I never once charged extra for it." },
       },
       choices = {
         { text = "Mor'zul looks like he'd frighten anyone.", next = "master_fear" },

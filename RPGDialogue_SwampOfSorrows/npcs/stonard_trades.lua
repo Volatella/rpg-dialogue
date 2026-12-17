@@ -68,7 +68,7 @@ P:NPC {
         { id = "x8_hurt2_1", text = "Then sit with it and say nothing until it does. A hurt beast is frightened, and a frightened beast needs to know you're not going anywhere, which takes longer than most people have patience for. I've sat a whole night beside a wolf before." },
       },
       choices = {
-        { text = "I'd sit the night too.", next = "BACK", reply = "Then you've the makings of a stable master, whatever else you are.", fx = { trait = { kind = 1 } } },
+        { text = "I'd sit the night too.", next = "BACK", reply = "You've the makings of a stable master, whatever else you are.", fx = { trait = { kind = 1 } } },
         { text = "A whole night is too long for me.", next = "BACK", reply = "Then hope your beast never needs it, because one day it will." },
       },
     },
@@ -107,8 +107,8 @@ P:NPC {
           text = "A tauren, and the beasts are calm already, because they always are around your people. I've never learned the trick of it, though I've watched for years." },
       },
       again = {
-        { id = "h_again", text = "What else? The beasts want their supper soon." },
-        { id = "h_again2", text = "Ask, then, but keep your voice low near the pens." },
+        { id = "h_again", text = "The beasts want their supper soon, so ask." },
+        { id = "h_again2", text = "Keep your voice low near the pens." },
       },
       choices = {
         { text = "I need to stable a beast.", next = "BUSINESS" },
@@ -176,7 +176,7 @@ P:NPC {
       choices = { { text = "Maybe so. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xhunter = {
-      lines = { { id = "xh_default", text = "Then you've been lucky or careful, and in this swamp the difference doesn't matter until the day it does. Bring it to me when you're passing and I'll look at its feet, and we'll see how long your luck holds." } },
+      lines = { { id = "xh_default", text = "Lucky or careful, and in this swamp the difference doesn't matter until the day it does. Bring it to me when you're passing and I'll look at its feet, and we'll see how long your luck holds." } },
       choices = { { text = "Fair enough. I have another question.", next = "BACK" } },
     },
   },
@@ -234,7 +234,7 @@ P:NPC {
       },
     },
     rt_po_thin = {
-      lines = { { id = "rt_po_thin_d", text = "Because a narrow neck lets them coat a blade quickly without wasting a drop, or so I'm told. I don't ask for details. I only order more from the caravans and charge a little extra for the trouble." } },
+      lines = { { id = "rt_po_thin_d", text = "Quick, or so I'm told. A narrow neck lets them coat a blade without wasting a drop. I don't ask for details. I only order more from the caravans and charge a little extra for the trouble." } },
       choices = {
         { text = "A sensible way to stay out of it.", next = "BACK", reply = "It is, and it's kept me out of a good deal more than poison.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -283,7 +283,7 @@ P:NPC {
     },
     herbs = {
       lines = {
-        { id = "hb_default", text = "More than you'd think. Blindweed comes up along the water's edge, liferoot grows on the banks, and there's a good deal of swamp moss if you can stand the smell. The trouble is everything that lives beside them." },
+        { id = "hb_default", text = "Plenty, if you know where to look. Blindweed comes up along the water's edge, liferoot grows on the banks, and there's a good deal of swamp moss if you can stand the smell. The trouble is everything that lives beside them." },
       },
       choices = {
         { text = "What lives beside them?", next = "herbs_danger" },
@@ -328,7 +328,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Carefully, now." },
-        { id = "h_again2", text = "Ask away, but keep your elbows in." },
+        { id = "h_again2", text = "Tuck your elbows in, and I'll answer." },
         { id = "h_again3", text = "Yes? Mind the lower shelf while you ask." },
       },
       choices = {
@@ -347,7 +347,7 @@ P:NPC {
     },
 
     order = {
-      lines = { { id = "or_default", text = "Because a grunt once knocked a jar of firebloom into a crate of swamp moss, and the smoke closed the hall for a day. Since then, everything that burns sits far from everything that's damp, and everything that's both sits under my bed." } },
+      lines = { { id = "or_default", text = "Ask anyone about the day of the smoke. A grunt knocked a jar of firebloom into a crate of swamp moss, and the smoke closed the hall for a day. Since then, everything that burns sits far from everything that's damp, and everything that's both sits under my bed." } },
       choices = {
         { text = "Under your bed?", next = "order_bed" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -537,7 +537,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Every question's free, but the thread isn't." },
-        { id = "h_again2", text = "Go on, I'm listening, and I'm counting." },
+        { id = "h_again2", text = "I'm listening, and I'm counting." },
       },
       choices = {
         { text = "Goods carried this far deserve a fair price, not a gouging one.", next = "BACK", reply = "That's the balance I try to strike, and it's harder than it sounds out here.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -581,7 +581,7 @@ P:NPC {
 
     prices = {
       big = true,
-      lines = { { id = "pr_default", text = "Because the thread came across the sea, down the coast, through the jungle and up the swamp road, and every one of those legs had a toll on it. I could sell cheaper, I suppose, if I didn't want to eat." } },
+      lines = { { id = "pr_default", text = "Follow that thread back with me: across the sea, down the coast, through the jungle and up the swamp road, with a toll on every leg. I could sell cheaper, I suppose, if I didn't want to eat." } },
       choices = {
         { text = "A merchant has a right to his margin. Charge what you must.", next = "BACK", reply = "Thank you. You'd be amazed how many grunts think thread grows on trees in the swamp.", fx = { align = { honor = -1 } } },
         { text = "The Horde's soldiers shouldn't pay a merchant's margin.", next = "BACK", reply = "They shouldn't, and I'd lower it if the tolls came down. Take it up with the trolls on the coast, not me.", fx = { align = { honor = 1 } } },
@@ -698,7 +698,7 @@ P:NPC {
     },
     stonard_why = {
       lines = {
-        { id = "sy_default", text = "Because this was the Horde's first stronghold on this world, and it has never once been safe. There are Lost Ones in the marsh, murlocs on the coast, and the humans' keep watching us from the Blasted Lands, so we stay armed." },
+        { id = "sy_default", text = "Safe? Stonard has never once been safe, and it was the Horde's first stronghold on this world. There are Lost Ones in the marsh, murlocs on the coast, and the humans' keep watching us from the Blasted Lands. So we stay armed, and three forges stay busy." },
       },
       choices = {
         { text = "Then your coal matters more than most.", next = "BACK", fx = { affinity = 1 } },
@@ -752,8 +752,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The coal's waiting." },
-        { id = "h_again2", text = "Ask, then. I'll keep the fire going." },
-        { id = "h_again3", text = "Go on. Talk over the bellows if you must." },
+        { id = "h_again2", text = "I'll keep the fire going while you talk." },
+        { id = "h_again3", text = "Talk over the bellows if you must." },
       },
       choices = {
         { text = "Let me see the supplies.", next = "BUSINESS" },
@@ -771,14 +771,14 @@ P:NPC {
     },
 
     swamp = {
-      lines = { { id = "sw_default", text = "Because the coal's always damp, so it smokes instead of burning, and the iron rusts between the forge and the quench. I spend my mornings keeping things dry and my evenings fixing what got wet anyway." } },
+      lines = { { id = "sw_default", text = "Damp coal smokes instead of burning, and the iron rusts between the forge and the quench. I spend my mornings keeping things dry and my evenings fixing what got wet anyway." } },
       choices = {
         { text = "Why not move the forge somewhere drier?", next = "swamp_move" },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     swamp_move = {
-      lines = { { id = "swm_default", text = "Because Stonard's here, and Stonard needs a forge, and there's no drier ground for a day in any direction except the Blasted Lands. I'd sooner have the damp than the demons." } },
+      lines = { { id = "swm_default", text = "And leave Stonard without one? There's no drier ground for a day in any direction, except the Blasted Lands, and I'd sooner have the damp than the demons." } },
       choices = { { text = "Fair point. Something else.", next = "BACK" } },
     },
 

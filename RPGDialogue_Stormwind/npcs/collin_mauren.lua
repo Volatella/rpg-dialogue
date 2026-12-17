@@ -87,8 +87,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm happy to talk while the mortar's grinding." },
-        { id = "h_again2", text = "Go on. Questions are the best reagent of all." },
-        { id = "h_again3", text = "What else can I tell you? I've nowhere to be, which is the great luxury of a man who never travels." },
+        { id = "h_again2", text = "Questions are the best reagent of all." },
+        { id = "h_again3", text = "I've nowhere to be, which is the great luxury of a man who never travels." },
       },
       choices = {
         { text = "I don't see how you make a spell from scales.", next = "craft" },
@@ -201,7 +201,7 @@ P:NPC {
 
     -- Westfall's dust devils
     devils = {
-      lines = { { id = "dv_default", text = "Because a dust devil is the wind remembering how to spin, and when it falls apart the debris keeps a little of that memory. Ground with the right binding, it makes a spell that travels, which is exactly what a message ought to do." },
+      lines = { { id = "dv_default", text = "Think of it this way: a dust devil is the wind remembering how to spin, and when it falls apart the debris keeps a little of that memory. Ground with the right binding, it makes a spell that travels, which is exactly what a message ought to do." },
       },
       choices = {
         { text = "So the message rides the wind?", next = "devil_spell" },
@@ -313,16 +313,16 @@ P:NPC {
     },
     xwarlock = {
       big = true,
-      lines = { { id = "xw_default", text = "Then you're more honest than most, and I'll give you that freely. I only wonder whether the price stays the same, or whether it creeps up a little each time, the way prices do." },
+      lines = { { id = "xw_default", text = "More honest than most, and I'll give you that freely. I only wonder whether the price stays the same, or whether it creeps up a little each time, the way prices do." },
       },
       choices = {
-        { text = "I watch the price closely. That's the whole discipline.", next = "BACK", reply = "Then you're better at it than most who walk down those cellar stairs. I only hope you're still watching it in ten years.", fx = { align = { light = 1 } } },
+        { text = "I watch the price closely. That's the whole discipline.", next = "BACK", reply = "Better than most who walk down those cellar stairs. I only hope you're still watching it in ten years.", fx = { align = { light = 1 } } },
         { text = "Whatever it costs, the power is worth it.", next = "BACK", reply = "I was afraid you'd say that. I'll not argue with you, but I'll hope, quietly, that you're wrong about the cost.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xdalaran = {
-      lines = { { id = "xd_default", text = "Then you'll know the smell of the violet halls, that mix of old paper and ozone. Did you ever see the reagent vaults below the Citadel? I only ever saw the door, and I've dreamed about that door for twenty years." },
+      lines = { { id = "xd_default", text = "You'll know the smell of the violet halls, that mix of old paper and ozone. Did you ever see the reagent vaults below the Citadel? I only ever saw the door, and I've dreamed about that door for twenty years." },
       },
       choices = {
         { text = "I saw them once. They were very orderly.", next = "BACK", fx = { affinity = 1 } },

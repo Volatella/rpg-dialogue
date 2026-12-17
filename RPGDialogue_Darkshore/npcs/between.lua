@@ -39,7 +39,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "You can, by breaking every satyr you find among the stones and taking back whatever they have dug up. They are cowards in the open and vicious in the dark, so fight them where the moon can see them." } },
       choices = {
         { text = "I'll drive them out and leave the stones in peace.", next = "BACK", reply = "That is all I ask, warrior, and more care than most blades show. I watched these halls raised, and I would rather not watch them broken twice.", fx = { align = { honor = 1 } } },
-        { text = "Whatever they dug up is mine. Spoils of war.", next = "BACK", reply = "Then you are no better than the satyrs, warrior. Some spoils curse their keepers, and I would know; one of them keeps me.", fx = { align = { honor = -1 } } },
+        { text = "Whatever they dug up is mine. Spoils of war.", next = "BACK", reply = "No better than the satyrs, warrior. Some spoils curse their keepers, and I would know; one of them keeps me.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -100,7 +100,7 @@ P:NPC {
         { id = "xrogue_default", text = "The Deth'ryll satyrs carry off whatever old magic they find in these stones, and I would see it taken back before they learn to use it. You needn't fight them all, only reach the ones who carry the pieces, and leave the rest wondering where their brothers went." },
       },
       choices = {
-        { text = "If I fight them, I'll fight them face to face.", next = "BACK", reply = "Then you are braver than most rogues. They will not return the courtesy, so watch for the knife in the dark.", fx = { align = { honor = 1 } } },
+        { text = "If I fight them, I'll fight them face to face.", next = "BACK", reply = "Braver than most rogues. They will not return the courtesy, so watch for the knife in the dark.", fx = { align = { honor = 1 } } },
         { text = "I'll come at them from behind. They won't see me coming.", next = "BACK", reply = "Then they will never see you coming, and they deserve it. Bring back whatever they took.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -117,8 +117,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, who speaks with spirits. I am one of them now, I suppose, so tell me, can your spirits still hear the old city?" },
       },
       again = {
-        { id = "h_again1", text = "What else would you know? I have nothing but time, and I would rather spend it talking than staring at these pillars." },
-        { id = "h_again2", text = "Ask, then, while the satyrs are quiet. I am not going anywhere." },
+        { id = "h_again1", text = "I have nothing but time, and I would rather spend it talking than staring at these pillars." },
+        { id = "h_again2", text = "The satyrs are quiet, and I am not going anywhere." },
       },
       choices = {
         { text = "What do the satyrs want here?", next = "satyrs" },
@@ -147,7 +147,7 @@ P:NPC {
     },
     satyrs2 = {
       lines = {
-        { id = "satyrs2_default", text = "Because the old magic calls to them, and I think it always will, the way a drunkard hears a tavern door. Some say we should forgive them their shape, and some say we should finish what the war began." },
+        { id = "satyrs2_default", text = "Like a drunkard hearing a tavern door, they hear the old magic call, and I think they always will. Some say we should forgive them their shape, and some say we should finish what the war began." },
       },
       choices = {
         { text = "Whatever they were, they chose this. Drive them out.", next = "BACK", reply = "They did, and I cannot forgive them for it. Drive them out, and I will help however a shade can.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
@@ -296,7 +296,7 @@ P:NPC {
     },
     hu_x_fail = {
       lines = {
-        { id = "huxf_default", text = "That's what the Westfall lads said, too, right before the carving went. Let's start you on plain dirt, I think." },
+        { id = "huxf_default", text = "The Westfall lads said the same, right before the carving went. Let's start you on plain dirt, I think." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -341,13 +341,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Well, I'd not like to think so, though one of your lot did give me a long, cold look when I took a pick to the old ruins. I fill my holes back in, mostly, and I'd say the furbolgs have done this coast more harm than one dwarf with a shovel." } },
       choices = {
         { text = "These ruins belong to the kaldorei. Ask leave before you dig.", next = "BACK", reply = "Aye, and I did, mostly, though the elves have a funny way o' sayin' yes. I'll ask again, just to be safe.", fx = { align = { order = 1 } } },
-        { text = "Dig on. The past belongs to whoever finds it.", next = "BACK", reply = "That's what I keep tellin' the elves, and they keep givin' me that look. Still, it's nice tae hear it from someone.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Dig on. The past belongs to whoever finds it.", next = "BACK", reply = "Aye, I keep tellin' the elves as much, an' they keep givin' me that look. Still, it's nice tae hear it from someone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than a pint o' Thunderbrew, {g:lad|lass}, for they come up from the shore every time I find somethin' worth keepin'. Stand at the trench while I dig, an' I'll put your name in my report tae the League, spelled right an' all." } },
+      lines = { { id = "xwarcl_default", text = "Plenty, {g:lad|lass}, for they come up from the shore every time I find somethin' worth keepin'. Stand at the trench while I dig, an' I'll put your name in my report tae the League, spelled right an' all." } },
       choices = {
         { text = "I'll stand guard. The League's work matters.", next = "BACK", reply = "Good on ye, {g:lad|lass}! The murlocs won't know what hit 'em, an' I can finally dig without lookin' over my shoulder.", fx = { align = { honor = 1 } } },
         { text = "I'll guard you for a share of the finds.", next = "BACK", reply = "A share, eh? Ye drive a hard bargain, but the League's always been fair. We'll talk about it after the murlocs.", fx = { align = { honor = -1 } } },
@@ -479,7 +479,7 @@ P:NPC {
         { id = "dig2_default", text = "I found a fossil the size of my head and then the murlocs chased me off and I can't think where I put it down. The elves say these ruins are holy and I ought to leave them be, but bones belong in a museum, don't they?" },
       },
       choices = {
-        { text = "Knowledge belongs to everyone. Dig away.", next = "BACK", reply = "That's what I keep sayin', and nobody listens! Dig away, and we'll find that fossil yet.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "Knowledge belongs to everyone. Dig away.", next = "BACK", reply = "Nobody listens when I say it! Dig away, and we'll find that fossil yet.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
         { text = "If the elves call it holy, ask their leave first.", next = "BACK", reply = "Aye, and I did, mostly. I'll ask again, just tae be safe.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
@@ -523,7 +523,7 @@ P:NPC {
           reply = "Aye, aye, I'll grant ye the dead, an' I fill my holes back in, mostly. Though I'll say there was a bit o' business wi' an old door lintel an' a cookpot, an' Sentinel Glynda's no' forgiven me for that.",
           fx = { align = { order = 1 }, opinion = { night_elves = "respect" } } },
         { text = "History belongs to everyone, not just whoever's lived longest.", next = "BACK",
-          reply = "That's what I keep tellin' them, an' they keep givin' me that long, slow look. Still, it's grand tae hear it said by somebody who isnae me.",
+          reply = "Exactly! I keep tellin' them so, an' they keep givin' me that long, slow look. Still, it's grand tae hear it said by somebody who isnae me.",
           fx = { align = { order = -1 }, opinion = { night_elves = "secretive" } } },
         { text = "Can we turn to something else, Prospector?", next = "BACK" },
       },
@@ -548,7 +548,7 @@ P:NPC {
         { id = "neh_default", text = "If I knew that, I'd be in Ironforge wi' a medal on! There's carvings in the old towers that show elves doin' things wi' magic that no elf in Auberdine will talk about, an' when I asked Thundris Windweaver, he went quiet an' poured me more tea." },
       },
       choices = {
-        { text = "Maybe some history should stay buried.", next = "BACK", reply = "That's what High Explorer Magellas says when he's tired, an' he's never meant it once." },
+        { text = "Maybe some history should stay buried.", next = "BACK", reply = "High Explorer Magellas says that when he's tired, an' he's never meant it once." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -648,7 +648,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "We have known them since the world was young, little one. Your people listen through stone and mine through root, and we both hear the same song." } },
       choices = {
-        { text = "Then I will listen with respect, Onu.", next = "BACK", reply = "Then you will hear what the roots have heard, in time, for the world is patient with those who listen. Sit in my shade whenever you wish.", fx = { align = { light = 1 } } },
+        { text = "Then I will listen with respect, Onu.", next = "BACK", reply = "You will hear what the roots have heard, in time, for the world is patient with those who listen. Sit in my shade whenever you wish.", fx = { align = { light = 1 } } },
         { text = "Old songs are old. I will make my own.", next = "BACK", reply = "Make them, young one, and the earth will learn them too. Only remember that every new song is sung over an older one.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -708,7 +708,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Patience, which is hard for the young, and strength, which comes easier. Strike at what threatens the grove, but do not strike in haste, for a hasty blow in this forest often falls on the wrong thing." } },
       choices = {
-        { text = "I'll be patient, and strike only when I'm sure.", next = "BACK", reply = "Then you have learned in a day what takes most saplings a century. The grove will be glad of you when the time comes.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll be patient, and strike only when I'm sure.", next = "BACK", reply = "Most saplings take a century to learn what you have learned in a day. The grove will be glad of you when the time comes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Waiting lets evil grow. I'll strike first.", next = "BACK", reply = "Waiting can let evil grow, yes, but haste can wake what was only dozing. I would have you sure before you strike.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -736,7 +736,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who speaks with the spirits of the world. You walk a path older than you know, little one. Speak, and I will listen." },
       },
       again = {
-        { id = "h_again1", text = "Speak, young one, I am listening." },
+        { id = "h_again1", text = "I am listening, young one." },
         { id = "h_again2", text = "The grove waits. What else do you wish to know?" },
       },
       choices = {
@@ -980,8 +980,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The furbolgs of the Blackwood have gone mad, and I am hurt, though not afraid, so if your spirits can help me slip away, I would welcome them." },
       },
       again = {
-        { id = "h_again1", text = "Speak quickly, for they patrol often, and furbolg ears are sharper than a Sentinel's." },
-        { id = "h_again2", text = "What else? Keep your voice low; whatever wounded me may still be near." },
+        { id = "h_again1", text = "Quickly, for they patrol often, and furbolg ears are sharper than a Sentinel's." },
+        { id = "h_again2", text = "Keep your voice low; whatever wounded me may still be near." },
       },
       choices = {
         { text = "How do we get you out?", next = "escape" },
@@ -1009,7 +1009,7 @@ P:NPC {
     },
     escape2 = {
       lines = {
-        { id = "escape2_default", text = "Because they killed two of my friends in front of me, and some part of me wants them to pay. The other part knows they're sick, not wicked, and that something has been poisoning their minds." },
+        { id = "escape2_default", text = "I watched them kill two of my friends, and some part of me wants them to pay. The other part knows they're sick, not wicked, and that something has been poisoning their minds." },
       },
       choices = {
         { text = "We go quietly. Revenge can wait.", next = "BACK", reply = "You are right, and I am ashamed of the other part of me. Quietly, then, and let the Sentinels judge the Blackwood.", fx = { align = { order = 1 }, trait = { patient = 1 } } },
@@ -1034,7 +1034,7 @@ P:NPC {
     },
     rogue = {
       lines = {
-        { id = "rogue_default", text = "Then you'll lead and I'll follow, and Elune keep us both out of their noses. I've never been gladder to meet someone who sneaks for a living." },
+        { id = "rogue_default", text = "You lead, then, and I'll follow, and Elune keep us both out of their noses. I've never been gladder to meet someone who sneaks for a living." },
       },
       choices = {
         { text = "Before we go, one more question.", next = "BACK" },
@@ -1166,7 +1166,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I may drift off in the middle of a sentence, because I fall into the Emerald Dream sometimes without meaning to, and I wonder, do your spirits dream?" },
       },
       again = {
-        { id = "h_again1", text = "Ask, quickly, before I nod off." },
+        { id = "h_again1", text = "Hurry, before I nod off." },
         { id = "h_again2", text = "Yes? I'm listening, I swear it." },
       },
       choices = {
@@ -1230,7 +1230,7 @@ P:NPC {
     },
     druidk = {
       lines = {
-        { id = "druidk_default", text = "Then you know it's no sin to love it, only to forget the people waiting for you. Promise me you'll remember that, when it's your turn." },
+        { id = "druidk_default", text = "You know it's no sin to love it, only to forget the people waiting for you. Promise me you'll remember that, when it's your turn." },
       },
       choices = {
         { text = "I promise.", next = "BACK" },

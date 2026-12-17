@@ -137,7 +137,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The gryphons hate this salt air, so let's not keep them waiting." },
-        { id = "h_again2", text = "Ask away. The birds are digesting." },
+        { id = "h_again2", text = "The birds are digesting, so you've got me for a minute." },
       },
       choices = {
         { text = "Show me the routes.", next = "BUSINESS", when = { faction = "Alliance" } },
@@ -241,7 +241,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because you're all used to charging, and you sit on a beast like you mean to ride it through a wall. A wind rider will throw anybody who fights it, and a thrown rider's no refund, so hold on, keep your heels quiet, and let the beast do the flying." } },
+      lines = { { id = "xwarcl_default", text = "Ever watched a warrior mount up? You sit on a beast like you mean to ride it through a wall. A wind rider throws anybody who fights it, and a thrown rider gets no refund. Hold on, keep your heels quiet, and let the beast do the flying." } },
       choices = {
         { text = "Heels quiet and hands tight. I can manage that.", next = "BACK", reply = "Good. Quiet heels, tight hands, and you'll land where you meant to.", fx = { align = { order = 1 } } },
         { text = "A beast should learn who's in charge. I'll ride how I like.", next = "BACK", reply = "Then the beast will teach you who's in charge, halfway over the swamp. I'll send a grunt to find what's left.", fx = { align = { order = -1 } } },
@@ -251,8 +251,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because a fed wind rider is a lazy wind rider, and a lazy one lands in the swamp halfway to Stonard, and then I'm paying somebody to fetch it. They eat what I give them when I give it, and they fly the faster for being a little hungry." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because a fed wind rider is a lazy one, and a lazy one lands in the swamp halfway to Stonard. They eat what I give them when I give it, and fly faster for being a little hungry. That goes for {pet} too, so don't let it beg off my birds, because they'll take a bite of it for asking." },
+        { id = "xhuntcl_default", text = "Lazy, that's what a fed wind rider gets, and a lazy one lands in the swamp halfway to Stonard, and then I'm paying somebody to fetch it. They eat what I give 'em when I give it, and they fly the faster for being a little hungry." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A fed wind rider's a lazy one, and a lazy one lands in the swamp halfway to Stonard. They eat what I give 'em when I give it, and fly faster for being a little hungry. Same goes for {pet}. Don't let it beg off my birds; they'll take a bite of it for asking." },
       },
       choices = {
         { text = "Keeping beasts hungry is cruel. I'd feed them well.", next = "BACK", reply = "Fed beasts land in the swamp, and then nobody eats. Lean is kinder than drowned.", fx = { align = { light = 1 } } },
@@ -326,7 +326,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Make it quick, pal; they get restless, and restless beasts eat profits." },
-        { id = "h_again2", text = "Go on, then, ask, but the clock's running." },
+        { id = "h_again2", text = "Mind the clock's running, pal, so keep it short." },
       },
       choices = {
         { text = "Do the winds over the jungle ever turn against your riders?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -462,7 +462,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Totems, mostly, and the occasional carved stone that I'm instructed never to touch. I don't ask what they do, because the Cartel's first rule is discretion, and its second is fees." } },
       choices = {
         { text = "Discretion is a fair rule. I'll respect your vault's laws.", next = "BACK", reply = "Glad to hear it, friend. A vault runs on discretion, and so do I, and so does the Baron.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Rules are for goblins. My totems stay where I choose.", next = "BACK", reply = "Then you'll keep them somewhere else, friend, at your own risk and no insurance. The vault has rules for a reason.", fx = { align = { order = -1 } } },
+        { text = "Rules are for goblins. My totems stay where I choose.", next = "BACK", reply = "Keep them somewhere else, then, friend, at your own risk and no insurance. The vault has rules for a reason.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -478,8 +478,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the Cartel takes no chances, and some of our depositors keep things in their boxes that whisper at night. The wards keep the whispering in and the demons out, and I've never once had to explain a missing coin to anyone." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the Cartel takes no chances, and some of our depositors keep things in their boxes that whisper at night. Your demon's pressing its face to the vault wards right now and getting nowhere, which is exactly what we pay the wizards for, so do call it back before it scuffs the paint." },
+        { id = "xlock_default", text = "Whispering, mostly. Some of our depositors keep things in their boxes that whisper at night, and the Cartel takes no chances. The wards keep the whispering in and the demons out, and I've never once had to explain a missing coin to anyone." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Cartel takes no chances, and some of our depositors keep things in their boxes that whisper at night. Your demon is pressing its face to the vault wards right now and getting nowhere, which is exactly what we pay the wizards for. Do call it back before it scuffs the paint." },
       },
       choices = {
         { text = "Smart of the Cartel. I'll keep my demon away.", next = "BACK", reply = "You're a sensible warlock, friend, and rarer than gold. Keep it outside and we'll get along fine.", fx = { affinity = 1, align = { order = 1 } } },
@@ -653,7 +653,7 @@ P:NPC {
       },
       choices = {
         { text = "Lying about a kill is the worst thing a hunter can do.", next = "BACK", reply = "It is, and I'll grant you, I wouldn't swear to it. But the hunters love the tale, and they buy the claws.", fx = { align = { honor = 1 } } },
-        { text = "A story's half the value. I'd have told the same lie.", next = "BACK", reply = "Then you'd make a fine trader, friend, and a poor hunter. Half my stock sells on stories like that one.", fx = { align = { honor = -1 } } },
+        { text = "A story's half the value. I'd have told the same lie.", next = "BACK", reply = "Ha! A fine trader and a poor hunter, friend. Half my stock sells on stories like that one.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -668,7 +668,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "That's what the seller swore, and he had very honest eyes, for a pirate. I believe about a third of my stories, and I'll let you decide which third this one falls in, though the price is the same either way." } },
+      lines = { { id = "xmage_default", text = "So the seller swore, and he had very honest eyes, for a pirate. I believe about a third of my stories, and I'll let you decide which third this one falls in, though the price is the same either way." } },
       choices = {
         { text = "I'll pay for the dagger, not the story.", next = "BACK", reply = "Fair enough, and the dagger's worth its price without the tale. Though the tale's a good one, you'll admit.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A good story's worth paying for. I'll buy it.", next = "BACK", reply = "You've a merchant's heart, friend, and I like you for it. Stories cost me nothing and sell like hot bread.", fx = { align = { order = -1 } } },
@@ -689,7 +689,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The sailor swore it did, and he swore it on his mother, though I later learned he swore everything on his mother, so make of that what you will. Every blade has a story, friend, and the price depends on how much of the story you choose to believe." } },
       choices = {
         { text = "Sell it straight, Jutak, story and doubts together.", next = "BACK", reply = "That's the paladin's way, and I'll not pretend I always do it. But you'll get both from me, since you asked.", fx = { align = { honor = 1 } } },
-        { text = "A good story sells a blade. I'd do the same.", next = "BACK", reply = "Then you'd be a better trader than most paladins I've met. The last one made me swear on the Light before he'd buy a spoon.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A good story sells a blade. I'd do the same.", next = "BACK", reply = "You'd be a better trader than most paladins I've met. The last one made me swear on the Light before he'd buy a spoon.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -710,7 +710,7 @@ P:NPC {
       },
       choices = {
         { text = "Something that hums like that is best destroyed, Jutak.", next = "BACK", reply = "Maybe it is, and I'd not argue too hard. I'll keep it in the back until somebody braver decides.", fx = { align = { light = 1 } } },
-        { text = "Sell it to me. I'll learn what's inside it.", next = "BACK", reply = "Then you're braver than me, friend, and probably richer soon. Take it, and don't tell me what you learn.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Sell it to me. I'll learn what's inside it.", next = "BACK", reply = "Your nerve, friend, and probably your profit soon. Take it, and don't tell me what you learn.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -730,7 +730,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter, and you'll want a skinning knife, I'd guess, and I've one here that's said to have skinned a white tiger, though I can't swear to the tiger." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid at a blade trader's counter? You'll be wanting a sickle, I'd guess, or else you're lost, and I can sell to either." },
       },
-      again = { { id = "h_again", text = "What else? Mind your fingers on the counter." } },
+      again = { { id = "h_again", text = "Mind your fingers on the counter, and tell me what else you need." } },
       choices = {
         { text = "Let me see the blades.", next = "BUSINESS" },
         { text = "Where do the blades come from?", next = "source" },
@@ -844,8 +844,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because sooner or later every hunter in Stranglethorn learns that a panther moves faster than you can draw, and then you want good steel in hand. Jaquilina at the camp will say the same, though she'll sell you a bigger axe than you need." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because sooner or later every hunter in Stranglethorn learns that a panther moves faster than you can draw, and then you want good steel in hand. Jaquilina at the camp will say the same, though she'll sell you a bigger axe than you need. Even your {pet} can't watch both sides of a trail at once." },
+        { id = "xhuntcl_default", text = "Ask Jaquilina at the camp: a panther moves faster than you can draw, and then you want good steel in hand. She'll tell you the same, though she'll sell you a bigger axe than you need." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Sooner or later every hunter in Stranglethorn learns that a panther moves faster than you can draw, and then you want good steel in hand. Jaquilina at the camp will tell you the same, though she'll sell you a bigger axe than you need. Even your {pet} can't watch both sides of a trail at once." },
       },
       choices = {
         { text = "If it reaches me, I'll meet it fairly with steel.", next = "BACK", reply = "Fair is fine, so long as your blade holds. Mine will.", fx = { align = { honor = 1 } } },
@@ -858,7 +858,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Everything I forge holds one, because good steel takes a spell the way bad steel takes rust. Jutak's blades will crack the first time you put a glow on them, and I'll be glad to tell you so when they do." } },
       choices = {
         { text = "Quality costs. I'll pay your price.", next = "BACK", reply = "Good, and you'll get every copper's worth. Quality steel holds a spell, and holds its edge too.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll buy from Jutak and take my chances.", next = "BACK", reply = "Then you'll learn what Jutak's stories are worth, eventually. I'll be here when you come back.", fx = { align = { order = -1 } } },
+        { text = "I'll buy from Jutak and take my chances.", next = "BACK", reply = "Jutak's stories will teach you what they're worth, eventually. I'll be here when you come back.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -866,14 +866,14 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "A tauren once had me forge a mace with a socket for a stone, which she said held a spirit of the earth. I charged her double for the socket and didn't argue about the spirit, and we both went away happy." } },
       choices = {
-        { text = "A weapon should honor the spirit it carries.", next = "BACK", reply = "That's what she said, and I made it carefully. Spirits are particular about their homes.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A weapon kills, and that's all it ever needs to do.", next = "BACK", reply = "That's what I'd say too, if I were less polite. But I'll forge whatever socket you want, and charge for it.", fx = { align = { honor = -1 } } },
+        { text = "A weapon should honor the spirit it carries.", next = "BACK", reply = "She said the same, and I made it carefully. Spirits are particular about their homes.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A weapon kills, and that's all it ever needs to do.", next = "BACK", reply = "I'd say so too, if I were less polite. But I'll forge whatever socket you want, and charge for it.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because secondhand steel has secondhand flaws, and you won't know what they are until the blade snaps in a raptor's throat. My work is forged fresh and tested twice, and I'll stand behind every edge I sell." } },
+      lines = { { id = "xrogue_default", text = "Ever seen a secondhand blade snap in a raptor's throat? That's when you learn its flaws, and not a moment before. My work is forged fresh and tested twice. I stand behind every edge I sell." } },
       choices = {
         { text = "New steel, then. Quality is worth the price.", next = "BACK", reply = "Good choice, and you'll thank me the first time a panther hits your shield. New steel, no surprises.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A dead pirate's cutlass is free. I'll take my chances.", next = "BACK", reply = "Free, until it breaks in your hand at the worst moment. Take your chances, but don't come crying to me.", fx = { align = { order = -1 } } },
@@ -912,7 +912,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because every druid I've met has a friend who wants something sharp, and that friend never has any money. You can turn into a bear, but you can't turn into a better sword, so I sell to the warrior standing behind you." } },
+      lines = { { id = "xdruid_default", text = "You can turn into a bear, but you can't turn into a better sword. Every druid I've met has a friend who wants something sharp, and that friend never has any money, so I sell to the warrior standing behind you." } },
       choices = {
         { text = "Point taken. Good steel keeps my friends breathing.", next = "BACK", reply = "Then take a dagger for the road, and give it to that friend. Good steel keeps everyone breathing.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My friends will fight with what nature gives them, Zarena.", next = "BACK", reply = "Then they'll fight with teeth and branches, and I'll admire them from a safe distance. Good luck to them.", fx = { align = { order = -1 } } },
@@ -940,7 +940,7 @@ P:NPC {
         { text = "Have you ever forged a weapon for a shaman before?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do you sell anything that holds an enchantment well?", next = "xhcast", when = { class = { "PRIEST", "MAGE" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "Show me your weapons.", next = "BUSINESS" },
-        { text = "Why set up shop in Booty Bay?", next = "why" },
+        { text = "What brought a smith to Booty Bay?", next = "why" },
         { text = "What's wrong with Jutak's blades?", next = "jutak" },
         { text = "Steel from the Horde forges is better.", next = "x_orc", when = { race = { "Orc", "Troll" } } },
         { text = "I'm a smith myself, and I'd buy from you.", next = "x_smith", when = { profession = "Blacksmithing" } },
@@ -957,7 +957,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Because everyone in this cove fights, and nobody here can forge. The pirates break a blade a week, the Blackwater break two, and every adventurer through the shark's mouth wants something better than what they came with." },
+        { id = "w_default", text = "A blade a week, that's what the pirates break, and the Blackwater break two. Everyone in this cove fights and nobody here can forge, and every adventurer through the shark's mouth wants something better than what they came with. I'd have been a fool to set up anywhere else." },
       },
       choices = {
         { text = "Do you miss the north?", next = "why_north" },
@@ -1049,8 +1049,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because every pirate wants a parrot and nobody wants to feed one, and you hunters already know how much work a real beast is. I sell more stuffed parrots than anything else in the shop, at a markup you wouldn't believe, and they come back for a second one when the first gets sat on." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because every pirate wants a parrot and nobody wants to feed one, and you hunters know how much work a real beast is. I sell more stuffed parrots than anything else, mostly because pirates keep sitting on 'em. Not that {pet} needs a rival, and from the way it's eyeing my parrots, it doesn't approve." },
+        { id = "xhuntcl_default", text = "Ever tried feeding a real parrot? Every pirate wants one and nobody wants to feed one, and you hunters already know how much work a real beast is. I sell more stuffed parrots than anything else in the shop, at a markup you wouldn't believe. They come back for a second when the first gets sat on." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every pirate wants a parrot and nobody wants to feed one, and you hunters know how much work a real beast is. I sell more stuffed parrots than anything else, mostly 'cause pirates keep sittin' on 'em. Not that {pet} needs a rival. From the way it's eyeing my parrots, it doesn't approve." },
       },
       choices = {
         { text = "A beast is a partner, not a costume piece.", next = "BACK", reply = "A partner, sure, and a partner who eats twice its weight in seed a week. I'll stick to the stuffed ones, thanks.", fx = { align = { honor = 1 } } },
@@ -1078,7 +1078,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the real pirates don't buy them, and the tourists do, and the tourists have more money, buddy. A merchant from Stormwind will pay twice what a Bloodsail would for a hat with a feather, and I'm happy to oblige him, and then some." } },
+      lines = { { id = "xrogue_default", text = "Tourists, buddy! The real pirates don't buy 'em; the tourists do, and the tourists have more money. A merchant from Stormwind will pay twice what a Bloodsail would for a hat with a feather, and I'm happy to oblige him, and then some." } },
       choices = {
         { text = "Selling to the tourists is honest work. Good on you.", next = "BACK", reply = "It is, pal, and it pays better than piracy, which surprises everybody. Tourists are the real treasure.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Selling fakes to fools is fine business too.", next = "BACK", reply = "Fakes? Pal, these are genuine costumes, I never once claimed they were real pirate gear. It's all in the sales pitch.", fx = { align = { honor = -1 } } },
@@ -1099,13 +1099,13 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Probably not, but you'd be the first to find out, and I'd want to hear about it either way. Either way, I'll take your coin before you try it, and the hat's yours whatever shape you end up in." } },
       choices = {
         { text = "I'd never pretend to be a pirate. It's an insult to the honest.", next = "BACK", reply = "An insult? Pal, the honest ones are a tiny fraction of the market. I'll respect your choice, but the hat's still on the shelf.", fx = { align = { honor = 1 } } },
-        { text = "Fine, sell me the hat. A druid can have a little fun.", next = "BACK", reply = "That's what I like to hear, pal! Druid fun is the best fun, and this hat's never been worn by a bear.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Fine, sell me the hat. A druid can have a little fun.", next = "BACK", reply = "Now we're talkin', pal! Druid fun is the best fun, and this hat's never been worn by a bear.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because nobody's watching you in Booty Bay, friend, or rather everybody is and nobody cares, which comes to the same thing. I get serious folk from Stormwind and Orgrimmar who want one evening of pretending to be a buccaneer, and buccaneers who lost their hats, and both kinds pay full price." } },
+      lines = { { id = "xapala_default", text = "Here's a secret, friend: in Booty Bay everybody's watching you and nobody cares, which comes to the same as nobody watching. I get serious folk from Stormwind and Orgrimmar who want one evening of pretending to be a buccaneer, and buccaneers who lost their hats, and both kinds pay full price." } },
       choices = {
         { text = "A knight should look like a knight, Narkk.", next = "BACK", reply = "And a knight should also have fun once in a while, friend. Booty Bay won't tell the Cathedral, I promise.", fx = { align = { order = 1 } } },
         { text = "One evening as a pirate couldn't hurt. Show me the hats.", next = "BACK", reply = "That's the spirit, pal! One evening, one hat, and a story you'll never tell your order.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1128,7 +1128,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter! I've got a stuffed parrot for your shoulder, pal, guaranteed never to bite, never to squawk and never to fly off with your rations." },
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Ever wanted to look like a pirate? I've a hat that'll stay on even when you turn into a bear, buddy, or so I'm told by the goblin who sold it to me, and he gave no refunds either." },
       },
-      again = { { id = "h_again", text = "What else? Try on anything but the parrot, pal; the parrot's mine and he's not for sale, today." } },
+      again = { { id = "h_again", text = "Try on anything you like but the parrot, pal; the parrot's mine and he's not for sale, today." } },
       choices = {
         { text = "Do any shamans actually buy pirate hats from you?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "Do real pirates ever use magic out here?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
@@ -1257,7 +1257,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Hunters, mostly, and fishermen, and a few sailors who bring strange things back from Jaguero Isle that I don't ask about. A good hunter keeps my kitchen going and a bad one keeps the infirmary going, so I know whom to be nice to. And your {pet} has been eyeing my sausages, and I don't blame it." },
       },
       choices = {
-        { text = "I hunt for the table, never for waste.", next = "BACK", reply = "That's what I like to hear, pal! Bring me what you hunt and I'll make it worth the walk.", fx = { align = { light = 1 } } },
+        { text = "I hunt for the table, never for waste.", next = "BACK", reply = "Now that's a customer, pal! Bring me what you hunt and I'll make it worth the walk.", fx = { align = { light = 1 } } },
         { text = "I hunt for coin. If cooks pay, they get meat.", next = "BACK", reply = "Then bring me meat, pal, and I'll pay fair, which is better than most cooks in this town. Coin's coin.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1275,7 +1275,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I leave a plate out back every night, and every morning it's empty, so either the spirits are hungry or the cats are fat. I'm happy to feed both, pal, though only one of them ever pays." } },
       choices = {
-        { text = "Feeding hungry things is good work, whatever they are.", next = "BACK", reply = "That's what I tell myself every night, pal. Hungry spirits or hungry cats, it all evens out.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Feeding hungry things is good work, whatever they are.", next = "BACK", reply = "Every night I remind myself of it, pal. Hungry spirits or hungry cats, it all evens out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Offerings are wasted food. Sell it to the sailors instead.", next = "BACK", reply = "Waste? Pal, I'm buying luck with those plates, and luck's the best investment in this town. The sailors can buy their own.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1321,7 +1321,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Plenty of water, salt fish and something sweet, because plate sweats the life right out of you and the salt is what you lose first. I've watched knights faint on the pier from marching about in this sun, and each poor sap told me afterward he'd skipped lunch." } },
       choices = {
         { text = "Then I'll eat on schedule, like a good soldier.", next = "BACK", reply = "That's the spirit, pal! Discipline in the stomach is discipline in the fight.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I eat when I'm hungry, schedule or no schedule.", next = "BACK", reply = "Then you'll faint on the pier, pal, and the Bruisers will charge you for the lift. Eat on schedule, trust me.", fx = { align = { order = -1 } } },
+        { text = "I eat when I'm hungry, schedule or no schedule.", next = "BACK", reply = "You'll faint on the pier, pal, and the Bruisers will charge you for the lift. Eat on schedule, trust me.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1458,7 +1458,7 @@ P:NPC {
 
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a tabard says who you fight for, and a frayed one says nobody's looking after you, and nobody hires a soldier who looks cheap. Stitch it right and stitch it tight, I always say, and you'll look like a soldier and not a scarecrow out of Westfall." } },
+      lines = { { id = "xwarcl_default", text = "Stitch it right and stitch it tight, I always say! A tabard says who you fight for, and a frayed one says nobody's looking after you, and nobody hires a soldier who looks cheap. Do it properly and you'll look like a soldier and not a scarecrow out of Westfall." } },
       choices = {
         { text = "Sell good canvas to the sailors; their lives hang on it.", next = "BACK", reply = "Course I do, pal, a ripped sail is a ship on the reef and a customer I never see again. Good canvas is good repeat business.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Rotten canvas tears faster, and torn sails mean more sales.", next = "BACK", reply = "Now that's a cold-blooded business model, and I gotta admire the math. But dead sailors don't buy patches, pal.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -1571,7 +1571,7 @@ P:NPC {
     },
     x_caster = {
       lines = {
-        { id = "xc_default", text = "Then you want silk and mageweave, and you want it stitched tight, because loose thread burns first when the magic goes wrong. I've seen the scorch marks on more robes than I'd like to admit." },
+        { id = "xc_default", text = "Silk and mageweave for you, stitched tight, because loose thread burns first when the magic goes wrong. I've seen the scorch marks on more robes than I'd like to admit." },
       },
       choices = {
         { text = "Tight stitches it is.", next = "BUSINESS", fx = { affinity = 1 } },

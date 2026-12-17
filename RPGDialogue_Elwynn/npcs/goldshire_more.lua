@@ -63,7 +63,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Something warm and heavy that stays put, like boar stew with a heel of Kira Songshine's bread. Don't eat the spiced chili before you fight, mind, or you'll regret it at the worst moment." } },
       choices = {
         { text = "A warm stew, then, and I'll mind the chili.", next = "BACK", reply = "Wise choice, and the chili will still be here after. Come back hungry.", fx = { align = { order = 1 } } },
-        { text = "I'll eat whatever's quick and get moving.", next = "BACK", reply = "Then you'll be hungry again by Fargodeep, and you'll wish you'd sat. Take a roll at least.", fx = { align = { order = -1 } } },
+        { text = "I'll eat whatever's quick and get moving.", next = "BACK", reply = "You'll be hungry again by Fargodeep, and you'll wish you'd sat. Take a roll at least.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Tomas.", next = "BACK" },
       },
     },
@@ -81,7 +81,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because you came in quiet, and the loud ones knock over pots, while the quiet ones at least taste the stew before they steal it. Truth be told, I'd rather feed you than lose a ladle, so sit and I'll fill a bowl." } },
+      lines = { { id = "xrogue_default", text = "Quiet feet, that's what I noticed. The loud ones knock over pots, while the quiet ones at least taste the stew before they steal it. Truth be told, I'd rather feed you than lose a ladle, so sit and I'll fill a bowl." } },
       choices = {
         { text = "I'll pay for the stew, Tomas, and leave your ladles be.", next = "BACK", reply = "Thank you, and the ladles thank you too. There's an extra dumpling in it for you.", fx = { align = { honor = 1 } } },
         { text = "Free stew's the best kind. I'll take the bowl and go.", next = "BACK", reply = "Take it, and leave the bowl on the step when you're done. I'll count it a fair trade.", fx = { align = { honor = -1 } } },
@@ -114,7 +114,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Plain bread and whatever's in the pot, and he says grace so long the steam's gone off it. I made him a proper roast once, with gravy, and he gave it to a farmer's boy at the next table and ate the bread himself." } },
       choices = {
         { text = "Wilhelm's right. A paladin should take the least.", next = "BACK", reply = "He'd agree with you, and he'd still be hungry. I've stopped making him roasts.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "He should eat the roast. A paladin needs his strength.", next = "BACK", reply = "That's what I told him, and he just smiled at me. I'll keep trying with the gravy.", fx = { align = { honor = -1 } } },
+        { text = "He should eat the roast. A paladin needs his strength.", next = "BACK", reply = "I told him the same, and he just smiled at me. I'll keep trying with the gravy.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -143,8 +143,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Have you eaten? Sit down, I've a stew on, and your spirits can smell it from the back room." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I chop; the onions won't wait." },
-        { id = "h_again2", text = "Go on. Hand me that spoon while you think." },
+        { id = "h_again", text = "Talk while I chop; the onions won't wait." },
+        { id = "h_again2", text = "Hand me that spoon while you think." },
       },
       choices = {
         { text = "Teach me to cook.", next = "BUSINESS" },
@@ -202,7 +202,7 @@ P:NPC {
       },
     },
     abbey = {
-      lines = { { id = "a_default", text = "Then you've stirred porridge for forty and been thanked by none of them. Welcome to the trade, friend; it doesn't get more grateful, but it gets tastier." } },
+      lines = { { id = "a_default", text = "Porridge for forty, I'll wager, and thanked by none of them. Welcome to the trade, friend; it doesn't get more grateful, but it gets tastier." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 2 } } },
     },
   },
@@ -335,7 +335,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Once, near the Brackwell patch, and the one in the bandana took a loaf and paid for it, which was the strangest robbery I've ever had. He said he'd been a mason in Stormwind before they stopped paying him, and I've thought about him ever since." } },
       choices = {
         { text = "He's still a thief, Kira. The law is the law.", next = "BACK", reply = "He is, I know, and I'd not argue with you. I still think about him though.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The crown wronged him first. I can't blame him entirely.", next = "BACK", reply = "That's what I thought too, and I've never quite stopped. Stormwind owes a lot of people.", fx = { align = { order = -1 } } },
+        { text = "The crown wronged him first. I can't blame him entirely.", next = "BACK", reply = "I thought the same, and I've never quite stopped. Stormwind owes a lot of people.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -365,7 +365,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, love? I've got a long way to walk before dark." },
-        { id = "h_again2", text = "Ask away; my feet could use the rest." },
+        { id = "h_again2", text = "My feet could use the rest, so talk away." },
       },
       choices = {
         { text = "Let me see your basket.", next = "BUSINESS" },
@@ -522,7 +522,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because they help people, and they don't get scared, and they've got the shiniest armour of anybody. Joshua says I'd have to pray every single day, and I said I would, mostly." } },
+      lines = { { id = "xapala_default", text = "The shiniest armour of anybody, that's why! And they help people and they don't get scared. Joshua says I'd have to pray every single day, and I said I would, mostly." } },
       choices = {
         { text = "Start with helping people, Bo. The armour comes later.", next = "BACK", reply = "I'll help people first, I promise, and then I'll get the shiniest armour in all of Goldshire.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Do it for the shiny armour. That's reason enough.", next = "BACK", reply = "I knew it! Shiny armour is the best reason of all.", fx = { align = { honor = -1 } } },
@@ -544,8 +544,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Is that a real totem? Can it do lightning? Can I hold it? Is your sword real too?" },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, before Mark finds me." },
-        { id = "h_again2", text = "Ask me something else! I know loads of things." },
+        { id = "h_again", text = "Quick, before Mark finds me! What is it?" },
+        { id = "h_again2", text = "I know loads of things! Try me with something else!" },
       },
       choices = {
         { text = "I've seen you three playing by the smithy.", next = "games" },
@@ -697,7 +697,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "It's the fish, because they're stupid, but Lee Brown says I splash too much when I cast. I don't believe him, but I've started casting quieter, just in case." } },
       choices = {
         { text = "Lee's right, Matt. Listen to the man who catches fish.", next = "BACK", reply = "Fine, fine, I'll listen to Lee Brown. But if I catch nothing, it's his fault.", fx = { align = { honor = 1 } } },
-        { text = "Never mind Lee. Splash all you like and blame the fish.", next = "BACK", reply = "That's what I've been doing all along! I knew I was right.", fx = { align = { honor = -1 } } },
+        { text = "Never mind Lee. Splash all you like and blame the fish.", next = "BACK", reply = "I've been doing that all along! I knew I was right.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -748,7 +748,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What? Keep your voice down, there might be one coming." },
-        { id = "h_again2", text = "Ask me something, I'm just waiting anyway. Fishing's mostly waiting." },
+        { id = "h_again2", text = "I'm just waiting anyway. Fishing's mostly waiting." },
       },
       choices = {
         { text = "Where's the best fishing?", next = "spot" },
@@ -769,12 +769,12 @@ P:NPC {
     spot = {
       lines = { { id = "s_default", text = "My old fishing hole, by the pier on Crystal Lake. When it's not biting there I come here, and when it's not biting here I go back. It's never biting anywhere." } },
       choices = {
-        { text = "Why not Stone Cairn Lake?", next = "spot_lake" },
+        { text = "What's wrong with Stone Cairn Lake?", next = "spot_lake" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     spot_lake = {
-      lines = { { id = "sl_default", text = "Because of the fish-men! Guards went there and didn't come back, everybody says so. I'm brave, but I'm not daft." } },
+      lines = { { id = "sl_default", text = "Fish-men! There's fish-men there, and guards went and didn't come back, everybody says so. I'm brave, but I'm not daft." } },
       choices = { { text = "Smart lad. Something else.", next = "BACK", fx = { learn = { "murlocs_east" } } } },
     },
     line = {

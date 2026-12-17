@@ -29,13 +29,54 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    mfp_ridge = {
+      lines = {
+        { id = "mfp_ridge_l", narr = "He looks north toward the smoke rising over the jungle and rubs one of his scars.", text = "Once, mon, and once be plenty. Fire Plume Ridge be breathin' like a sleepin' beast, and the ground up there be too hot to stand on for long. I went up to harden a spear in the fire, the way my grandfather say the old hunters did, and I came down with no eyebrows and a very good spear." },
+      },
+      choices = {
+        { text = "What lives up on the ridge?", next = "mfp_lives" },
+        { text = "Do the ravasaurs ever go near it?", next = "mfp_raptors" },
+        { text = "A hunter should ask the mountain's spirits before taking from it.", next = "mfp_ask", fx = { align = { honor = 1 } } },
+        { text = "The mountain is just rock. Take what you need from it.", next = "mfp_take", fx = { align = { honor = -1 } } },
+        { text = "Let's talk about something else, mon.", next = "BACK" },
+      },
+    },
+    mfp_lives = {
+      lines = { { id = "mfp_lives_l", text = "Fire spirits, mon, walkin' around like they own the place, and maybe they do. There be rock that crawls and steam that bites, and up at the top there be a pool of fire so bright ya can't look at it long. Nothin' up there be wantin' company." } },
+      choices = {
+        { text = "Sounds like a place to leave alone.", next = "BACK", reply = "Now ya be talkin' like my wife, and she be right more often than I like.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    mfp_raptors = {
+      lines = { { id = "mfp_raptors_l", text = "Never, mon, and that be how I know they smarter than me. They hunt the low jungle and the hot springs, where the ground be warm but not burnin'. A ravasaur know where the edge be, and it don't step past it for nobody." } },
+      choices = {
+        { text = "Wise beasts.", next = "BACK", reply = "Wise and hungry, mon. That be the best kind and the worst kind.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    mfp_ask = {
+      lines = { { id = "mfp_ask_l", text = "Ya speak like a witch doctor's child, and I mean that kindly. I left a raptor tooth at the foot of the ridge before I climbed, and I asked the fire to lend me a little heat. Maybe that be why I came down missin' only my eyebrows, and not my whole skin." } },
+      choices = {
+        { text = "Then the mountain was generous.", next = "BACK", reply = "It was, mon. I don't be askin' it twice.", fx = { affinity = 1 } },
+        { text = "Let's move on to something else.", next = "BACK" },
+      },
+    },
+    mfp_take = {
+      lines = { { id = "mfp_take_l", text = "Rock, maybe, mon, but rock that be walkin' around and throwin' fire at ya. I won't be arguin' with ya about what be spirit and what be stone. I just be sayin' that whatever lives up there, it don't like bein' robbed." } },
+      choices = {
+        { text = "Fair enough. I'll tread carefully.", next = "BACK", reply = "Tread fast, mon. Careful be for the jungle, but the ridge want fast.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = { { id = "h_default", text = "I be Mor'vek, of the Darkspear. My people been ridin' raptors since before we had a name for it, and when I heard this crater be breedin' a kind with poison in the bite, I came to see if a troll could make friends with one." } },
       again = {
-        { id = "h_again", text = "What else you be wantin' to know, mon?" },
-        { id = "h_again2", text = "Ask it soft, and I be answerin'." },
+        { id = "h_again", text = "Dere be more you wantin' to know, mon?" },
+        { id = "h_again2", text = "Say it soft, and I be answerin'." },
       },
       choices = {
+        { text = "Have you ever climbed the fire mountain in the crater's middle?", next = "mfp_ridge" },
         { text = "Befriending a beast is kinder than taming it with whips.", next = "BACK", reply = "Ya understand, mon. Patience and kindness, that be the way.", fx = { align = { light = 1 } } },
         { text = "A ravasaur only respects the whip.", next = "BACK", reply = "Maybe so, mon. But I be tryin' the other way first.", fx = { align = { light = -1 } } },
         { text = "What makes the ravasaurs different?", next = "different" },
@@ -99,7 +140,7 @@ P:NPC {
       choices = { { text = "Tell me something else.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because de Darkspear ride raptors, mon, and a ravasaur be a raptor's bigger, meaner cousin. If a troll could ride one into battle, de Horde would have somethin' de Alliance never seen. I want to be de troll who figured it out, and I be patient enough to try." } },
+      lines = { { id = "wy_default", text = "De Darkspear ride raptors, mon, and a ravasaur be a raptor's bigger, meaner cousin. Imagine a troll ridin' one into battle; de Alliance never seen nothin' like it. I want to be de troll who figured it out, and I be patient enough to try." } },
       choices = {
         { text = "And if it never works?", next = "why2" },
         { text = "A ravasaur cavalry would be a terrible sight.", next = "why2" },
@@ -158,7 +199,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Thunderhorn, an elder of the tauren. I return each year at the festival, and I choose this crater because it reminds me of the world when it was young." } },
-      again = { { id = "h_again", text = "Ask, ask. I am in no hurry." } },
+      again = { { id = "h_again", text = "I am in no hurry, little one." } },
       choices = {
         { text = "Why does this crater remind you of the past?", next = "crater" },
         { text = "What is the Lunar Festival?", next = "festival" },

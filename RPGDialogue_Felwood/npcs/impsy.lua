@@ -53,7 +53,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Still here? Fine, then, what do you want now?" },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "More questions, warlock? You lot never stop asking things, which is more than I can say for Niby." },
-        { id = "h_again2", text = "Go on, then, ask. Niby's not listening; he never is." },
+        { id = "h_again2", text = "Niby's not listening; he never is." },
       },
       choices = {
         { text = "What's wrong with Niby?", next = "niby" },
@@ -99,7 +99,7 @@ P:NPC {
     },
     pet = {
       lines = {
-        { id = "p_default", text = "Because Niby has one, and it's me! Everybody gets something that follows them around and does what it's told, everybody except Impsy. Just once I'd like to say 'heel' to something." },
+        { id = "p_default", text = "Look at me, I AM one! Niby has a pet, and it's ME. Everybody gets something that follows them around and does what it's told, everybody except Impsy. Just once I'd like to say 'heel' to something." },
       },
       choices = {
         { text = "Why not catch a real animal?", next = "pet_real" },
@@ -138,7 +138,7 @@ P:NPC {
     },
     felwood = {
       lines = {
-        { id = "f_default", text = "Because Niby likes it here; he says the fel in the ground makes him feel powerful. It makes me feel itchy, and the oozes in the river keep sliding up to sniff at me." },
+        { id = "f_default", text = "Itchy, that's how it makes ME feel! Niby likes it here; he says the fel in the ground makes him feel powerful. And the oozes in the river keep sliding up to sniff at me." },
       },
       choices = {
         { text = "Do the satyrs or the Shadow Council bother you?", next = "felwood_council" },

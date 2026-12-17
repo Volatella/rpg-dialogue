@@ -42,7 +42,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Strength without patience only breaks things, and I suspect you've had patience forced on you by death. The braves will learn something from watching you, if you stand firm and keep your temper." } },
       choices = {
-        { text = "I'll stand firm and keep my temper.", next = "BACK", reply = "Then you'll teach the braves more by standing still than I teach them by shouting. Come to the training ground whenever you like.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll stand firm and keep my temper.", next = "BACK", reply = "You'll teach the braves more by standing still than I teach them by shouting. Come to the training ground whenever you like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let them learn from my anger too.", next = "BACK", reply = "Anger teaches them to swing wild, and the battleboars love a wild swing. Keep it on a short rope, paladin, or it will drag you along behind it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -59,8 +59,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because one day a beast will charge you after your companion falls, and on that day you'll need to plant your feet and hold. The battleboars of Narache charge straight at anything that moves, and learning to stand against them is the first lesson every young one learns, warrior or hunter." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because one day a beast will charge you after your companion falls, and on that day you'll need to plant your feet and hold. Your {pet} stands well, I'll give it that. Perhaps it could teach my young braves a thing or two about patience." },
+        { id = "xhuntcl_default", text = "Watch a battleboar of Narache some morning; it charges straight at anything that moves. One day a beast will charge you after your companion has fallen, and on that day you must plant your feet and hold. Standing against them is the first lesson every young one learns, warrior or hunter." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "One day a beast will charge you after your companion has fallen, and on that day you must plant your feet and hold. Your {pet} stands well, I'll grant it that. Perhaps it could teach my young braves a thing or two about patience." },
       },
       choices = {
         { text = "I'll learn to stand firm, as the braves do.", next = "BACK", reply = "Good. The battleboars will knock you flat a few times first, and you'll thank them for it later.", fx = { align = { order = 1 } } },
@@ -102,8 +102,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because the orcs told them how demons once turned the Horde into something it never wanted to be, and they can smell brimstone on you. Show them you're patient and in command of what you carry, and the fear will pass, as most fears do." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because the orcs told them how demons turned the Horde into something it never wanted to be, and now one is standing in front of them with eyes like coals. Show them it obeys you and stays still when you tell it to, and the fear will pass, as most fears do." },
+        { id = "xwarlock_default", text = "The orcs have told them how demons once turned the Horde into something it never wanted to be, and they smell brimstone on you. Show them you are patient, and master of what you carry. The fear will pass, as most fears do." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The orcs have told them how demons turned the Horde into something it never wanted to be, and now one stands before them with eyes like coals. Show them it obeys you and keeps still when you tell it. The fear will pass, as most fears do." },
       },
       choices = {
         { text = "I'll earn their trust, Harutt. They'll see.", next = "BACK", reply = "They will, given time. Show them one spell that helps instead of burns, and half of them will follow you about the camp.", fx = { align = { light = 1 } } },
@@ -146,7 +146,7 @@ P:NPC {
         { text = "Farewell, Harutt.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, young one. The sun is high, and there is time." },
+        { id = "h_again", text = "The sun is high, young one, and there is time." },
         { id = "h_again2", text = "Something more? Speak, and I will listen, as the mesa listens to the wind." },
       },
     },
@@ -171,7 +171,7 @@ P:NPC {
       },
     },
     w_road2 = {
-      lines = { { id = "wr2_default", text = "Because the orcs carried us across the Barrens when the centaur would have ended us, and Cairne swore we would stand with them. An orc warrior who survived the Second War knows things about holding a line that no tauren has had to learn, and I would rather you learned them from him than from the centaur." } },
+      lines = { { id = "wr2_default", text = "When the centaur would have ended us, the orcs carried us across the Barrens, and Cairne swore we would stand with them. An orc who survived the Second War knows things about holding a line that no tauren has had to learn. Better you learn them from him than from the centaur." } },
       choices = {
         { text = "Then I'll learn from the orcs and honor the debt.", next = "BACK", reply = "Good. The Earth Mother watches how we keep our promises.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll learn from him, but I owe the orcs nothing.", next = "BACK", reply = "Your chieftain owes them, and so his people do. Remember that when an orc stands beside you.", fx = { align = { honor = -1 } } },
@@ -278,7 +278,7 @@ P:NPC {
     },
     op_elements_r4 = {
       lines = {
-        { id = "op_elements_r4", text = "Then you've learned the hardest lesson already, and everything after is only practice." },
+        { id = "op_elements_r4", text = "The hardest lesson is learned, then, and everything after is only practice." },
       },
       choices = {
         { text = "I'd like to talk about something else, Meela.", next = "BACK" },
@@ -297,7 +297,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "Not that I have felt, though fire grows restless near a priest of shadow, and water seems to lean towards a healer. You ask a power that answers, as I do, and I only ask that you never treat it like a servant." } },
       choices = {
-        { text = "I'll ask with respect, as you teach your shaman.", next = "BACK", reply = "Then you'll be welcome at my fire, priest, and the elements will feel it. You may find they answer you sooner than you expect.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll ask with respect, as you teach your shaman.", next = "BACK", reply = "Respect is what they want. You'll be welcome at my fire, priest, and the elements will feel it. You may find they answer you sooner than you expect.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Power is power. I'll use whatever answers me.", next = "BACK", reply = "The elements are not a tool to be picked up, priest, and they will teach you so. Use it if you must, but they will remember how you asked.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Meela.", next = "BACK" },
       },
@@ -318,7 +318,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Thunder before it rolls and the earth before it shakes, and every shift of the wind that carries a scent. Your {pet} lifts its head when the wind turns. That is the air speaking, {class}, and your companion is listening." },
       },
       choices = {
-        { text = "I'll learn to listen as my beast does.", next = "BACK", reply = "Then your beast will teach you more than any trainer could. Watch the wind with it, and you'll know the storm before it breaks.", fx = { align = { light = 1 } } },
+        { text = "I'll learn to listen as my beast does.", next = "BACK", reply = "Your beast will teach you more than any trainer could. Watch the wind with it, and you'll know the storm before it breaks.", fx = { align = { light = 1 } } },
         { text = "Beasts hear scent and noise, nothing more.", next = "BACK", reply = "That is all they need, and more than most of us notice. Listen to the scent and the noise, hunter, and you'll find the spirits in them.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -393,7 +393,7 @@ P:NPC {
         { text = "Farewell, Meela.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else would you know? The wind can wait for us." },
+        { id = "h_again", text = "Wind can wait for us. What more would you know?" },
       },
     },
     listen = {
@@ -401,7 +401,7 @@ P:NPC {
       choices = { { text = "They might never answer.", next = "listen_none" } },
     },
     listen_none = {
-      lines = { { id = "ln_default", text = "Then you are still talking inside your own head, and you should try again tomorrow. The spirits answer everyone in time, but they do not answer anyone who is in a hurry." } },
+      lines = { { id = "ln_default", text = "You are still talking inside your own head, and you should try again tomorrow. The spirits answer everyone in time, but they do not answer anyone who is in a hurry." } },
       choices = {
         { text = "The spirits deserve that respect.", next = "BACK", reply = "They do, and they'll give it back to you when you're ready. Come and sit with me again tomorrow, and the day after.", fx = { affinity = 2, align = { order = 1 } } },
         { text = "If they won't answer, I'll find power elsewhere.", next = "BACK", reply = "Then go, and find what answers the impatient. But it won't be the spirits, and it won't be gentle.", fx = { affinity = -2, align = { order = -1 } } },
@@ -465,7 +465,7 @@ P:NPC {
     },
     op_druidism_r1 = {
       lines = {
-        { id = "op_druidism_r1", text = "That's what they teach in Moonglade, and it's what I try to live by here. It's harder than it sounds, when your people are bleeding." },
+        { id = "op_druidism_r1", text = "They teach the same in Moonglade, and it's what I try to live by here. It's harder than it sounds, when your people are bleeding." },
       },
       choices = {
         { text = "Let's speak of something else, Gart.", next = "BACK" },
@@ -500,7 +500,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "They would sense the healing in you, I think, the same way they sense it in a druid, though yours smells of incense and ours of grass. A hurt beast will come to a gentle hand, so if you find one, kneel and wait." } },
       choices = {
-        { text = "Then I'll kneel and wait, and mend what comes.", next = "BACK", reply = "Then you'll find the wild kinder than you expect, priest. I once had a wolf follow me home for a week after I set its leg.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll kneel and wait, and mend what comes.", next = "BACK", reply = "The wild will be kinder than you expect, priest. I once had a wolf follow me home for a week after I set its leg.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hurt beast that comes to me is easy prey.", next = "BACK", reply = "Easy prey, yes, and the wild would never trust you again. I hope you never put that to the test.", fx = { align = { light = -1 } } },
         { text = "I have another question for you, Gart.", next = "BACK" },
       },
@@ -521,7 +521,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Both begin with listening to the beasts, though the druid walks further down that road than most hunters wish to. Your {pet} looks content. I've always believed a content beast is the mark of a good hunter." },
       },
       choices = {
-        { text = "I'll walk with care, as the Earth Mother wishes.", next = "BACK", reply = "Then you'll walk well, whatever path you choose, and the Earth Mother will see it.", fx = { align = { light = 1 } } },
+        { text = "I'll walk with care, as the Earth Mother wishes.", next = "BACK", reply = "Whatever path you choose, you'll walk it well, and the Earth Mother will see it.", fx = { align = { light = 1 } } },
         { text = "The Earth Mother made the beasts for us to use.", next = "BACK", reply = "For us to live with, yes, and sometimes to eat. But use is not the same as ownership, and the beasts know the difference.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -599,18 +599,18 @@ P:NPC {
         { text = "Farewell, Gart.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, and I will answer as well as I can, Earth Mother willing." },
+        { id = "h_again", text = "I will answer as well as I can, Earth Mother willing." },
       },
     },
     d_wrath = {
       big = true,
-      lines = { { id = "dr_gw_default", text = "Because the wild must be able to defend itself before it can afford to be gentle. Wrath is the land's own anger, the sting of the nettle and the crack of the falling branch, and a druid who can't call it will never last long enough to heal anyone." } },
+      lines = { { id = "dr_gw_default", text = "Think of the nettle's sting and the crack of the falling branch; that is Wrath, the land's own anger. The wild must be able to defend itself before it can afford to be gentle. A druid who cannot call it will not last long enough to heal anyone." } },
       choices = {
         { text = "Then I'll call it only when the land is threatened.", next = "BACK",
           reply = "That's the nettle's way, and it's a good one. The nettle never stings anything that leaves it alone.",
           fx = { affinity = 1, align = { light = 1 } } },
         { text = "Anger is anger. I'll use it on whatever's in my way.", next = "BACK",
-          reply = "Then you'll wear it out, young one, the way a brave wears out a spear by throwing it at every shadow. The land lends Wrath; it doesn't give it.",
+          reply = "You'll wear it out, young one, the way a brave wears out a spear by throwing it at every shadow. The land lends Wrath; it doesn't give it.",
           fx = { align = { light = -1 } } },
         { text = "Does the land feel it when I cast it?", next = "d_wrath2" },
       },
@@ -631,7 +631,7 @@ P:NPC {
     },
     d_rejuv = {
       big = true,
-      lines = { { id = "dr_gr_default", text = "Because a body heals the way grass grows back after the herd has passed, a little at a time and from the roots up. Rejuvenation asks the wound to remember being whole, and that takes a few breaths; the quick healing comes later, and it costs you far more." } },
+      lines = { { id = "dr_gr_default", text = "Watch the grass after the herd has passed. It comes back a little at a time, from the roots up, and a body heals the same way. Rejuvenation asks the wound to remember being whole, and that takes a few breaths. The quick healing comes later, and costs you far more." } },
       choices = {
         { text = "Patience, then. I'll let it work.", next = "BACK",
           reply = "Good, and cast it before the blow lands, not after, and you'll find it's never too slow at all.",
@@ -650,7 +650,7 @@ P:NPC {
       },
     },
     d_mother2 = {
-      lines = { { id = "dr_gmo2_default", text = "Because we'd forgotten how to ask, young one, and they hadn't. A tauren can hear the Earth Mother all day and still not know how to become a bear; the elves kept the words for ten thousand years, and Hamuul brought them home." } },
+      lines = { { id = "dr_gmo2_default", text = "They had not forgotten how to ask, young one, and we had. A tauren can hear the Earth Mother all day and still not know how to become a bear. The elves kept the words for ten thousand years, and Hamuul brought them home." } },
       choices = { { text = "Can we turn to something else, Gart?", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     history = {
@@ -671,7 +671,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     elf = {
-      lines = { { id = "e_default", text = "Then you are far from your home, but we follow the same path, and you are welcome by my fire. Your people taught mine long ago, so I owe you thanks at the least." } },
+      lines = { { id = "e_default", text = "A kaldorei, far from home! We follow the same path, and you are welcome by my fire. Your people taught mine long ago, so I owe you thanks at the least." } },
       choices = { { text = "Then we're kin in this.", next = "BACK", fx = { affinity = 2 } } },
     },
     xhsham = {
@@ -787,8 +787,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because a hunter who knows where the warriors will stand knows where to shoot, and where not to. Since Cairne joined the Horde, our braves fight beside orc hunters and troll hunters both, and the ones who learn each other's ways come home together." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because a hunter who knows where the warriors will stand knows where to shoot, and where not to. Your {pet} will need to know the shield-wall too. Bring it to the training ground, and we'll see if it can hold its place." },
+        { id = "xhuntcl_default", text = "Since Cairne joined the Horde, our braves fight beside orc and troll hunters both. A hunter who knows where the warriors will stand knows where to shoot, and where not to, and the ones who learn each other's ways come home together." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A hunter who knows where the warriors will stand knows where to shoot, and where not to. Your {pet} will need to know the shield-wall too. Bring it to the training ground, and we'll see if it can hold its place." },
       },
       choices = {
         { text = "I'll learn to fight beside the warriors.", next = "BACK", reply = "Good, then you'll come home with my braves, and that's all I ask. Learn where they stand, and shoot around them.", fx = { align = { order = 1 } } },
@@ -803,7 +803,7 @@ P:NPC {
       },
       choices = {
         { text = "The flank wins battles. The front only bleeds.", next = "BACK", reply = "Maybe it does, and the Shattered Hand would agree with you. Just don't arrive late, rogue, or the front will have bled for nothing.", fx = { align = { honor = -1 } } },
-        { text = "I'll stand at the front with your braves.", next = "BACK", reply = "Then you're welcome at the front, and the braves will be glad of you. Stand firm, and keep your knives close.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand at the front with your braves.", next = "BACK", reply = "Welcome at the front, and the braves will be glad of you. Stand firm, and keep your knives close.", fx = { align = { honor = 1 } } },
         { text = "What do you make of the Horde?", next = "horde" },
       },
     },
@@ -835,7 +835,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll stand behind your warriors and guard the border.", next = "BACK", reply = "Good, then I'll find you a stretch of border and a few warriors to stand in front of you. Thank you, mage.", fx = { align = { order = 1 } } },
-        { text = "I don't stand behind anyone, Krang.", next = "BACK", reply = "Then you'll stand alone, and the border will be guarded by one less. I'll find a warrior instead, if I can.", fx = { align = { order = -1 } } },
+        { text = "I don't stand behind anyone, Krang.", next = "BACK", reply = "Alone, then, and the border will be guarded by one less. I'll find a warrior instead, if I can.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -871,7 +871,7 @@ P:NPC {
         { text = "I'll go.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else would you ask of an old warrior? Speak, and be quick about it, before my old bones stiffen." },
+        { id = "h_again", text = "Be quick, before my old bones stiffen. What would you ask of an old warrior?" },
         { id = "h_again2", text = "Something more? The braves can drill a while without me shouting." },
       },
     },
@@ -892,7 +892,7 @@ P:NPC {
     },
     w_shield = {
       lines = {
-        { id = "wsh_default", text = "Because Uzzek has stood behind a shield on worse ground than any tauren has, in the wars across the sea. He teaches the defensive stance near Far Watch, and the braves I send to him come back standing differently, as if the earth itself had grown roots into them." },
+        { id = "wsh_default", text = "Go and see Uzzek near Far Watch. He has stood behind a shield on worse ground than any tauren ever has, in the wars across the sea, and he teaches the defensive stance. The braves I send to him come back standing differently, as if the earth had grown roots into them." },
         { id = "wsh_done", when = { questDone = TODO_QUEST("Path of Defense") }, text = "You've been to him already, I can see it in how you set your shield. Now learn to taunt and sunder from me, so the thing you are guarding against looks only at you." },
       },
       choices = {
@@ -909,7 +909,7 @@ P:NPC {
       lines = { { id = "td_default", text = "Nobody knows for sure, but the earth groans where they dig, and the shaman don't like it. Baine Bloodhoof watches them, and if they go any deeper, the village will have to answer." } },
       choices = {
         { text = "Drive them out before they do harm.", next = "BACK", reply = "Baine would agree with you, I think, if they go any deeper. Until then, we watch, and we keep our spears ready.", fx = { affinity = 2, align = { honor = -1 } } },
-        { text = "Talk to them first. War should be the last choice.", next = "BACK", reply = "That's what the elders say, and they're usually right. But the earth is still groaning, and talk doesn't seem to quiet it.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "Talk to them first. War should be the last choice.", next = "BACK", reply = "The elders say the same, and they're usually right. But the earth is still groaning, and talk doesn't seem to quiet it.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -974,7 +974,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Because the gnolls never stop to ask whether you're a healer, and a priest with a heavy staff lives long enough to finish the prayer. My braves laugh when I say so, but they don't laugh when the gnolls come." } },
+      lines = { { id = "xhpriest_default", text = "Does a gnoll stop to ask whether you're a healer? Never. A priest with a heavy staff lives long enough to finish the prayer. My braves laugh when I say so, but they don't laugh when the gnolls come." } },
       choices = {
         { text = "My faith is my weapon, Mahnott, not your staff.", next = "BACK", reply = "Faith is a fine weapon, priest, but it doesn't keep a gnoll off you. Carry the staff anyway, and let your faith do the rest.", fx = { align = { light = 1 } } },
         { text = "A heavy staff, then. I'll aim for gnoll knees.", next = "BACK", reply = "Ha! Now there's a priest after my own heart. The gnolls have very bony knees, so swing hard.", fx = { affinity = 1, align = { light = -1 } } },
@@ -1020,13 +1020,13 @@ P:NPC {
       },
       choices = {
         { text = "Mulgore ash it is. Good, honest wood.", next = "BACK", reply = "It is, and it'll outlast anything from the city. Here, feel the weight of this one.", fx = { align = { order = 1 } } },
-        { text = "Wood is wood. I only care about the enchantment.", next = "BACK", reply = "Then you'll never know what you're holding, mage, and the wood will know it. Still, I'll sell you one, enchantment or no.", fx = { align = { order = -1 } } },
+        { text = "Wood is wood. I only care about the enchantment.", next = "BACK", reply = "You'll never know what you're holding, mage, and the wood will know it. Still, I'll sell you one, enchantment or no.", fx = { align = { order = -1 } } },
         { text = "Where does your wood and iron come from?", next = "materials" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because you'll spend half your life out of bear shape, and a Palemane gnoll won't wait politely while you change. Hamuul himself carries a staff nearly as tall as a kodo, so don't let any young druid tell you claws are enough." } },
+      lines = { { id = "xdruid_default", text = "Hamuul himself carries a staff nearly as tall as a kodo. You'll spend half your life out of bear shape, and a Palemane gnoll won't wait politely while you change. Don't let any young druid tell you claws are enough." } },
       choices = {
         { text = "Claws or staff, I'll meet the gnolls head-on.", next = "BACK", reply = "Ha, good! The gnolls don't expect a druid to swing a staff, and the surprise is half the fight.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'd rather the gnolls never saw me coming at all.", next = "BACK", reply = "Then take the cat, and leave the staff on your back for emergencies. Hamuul would approve, I think.", fx = { align = { honor = -1 } } },
@@ -1183,7 +1183,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "All of them, and some take a loaf in their packs for the road as well. A brave who fights on an empty belly fights badly, and the centaur aren't kind to those who falter, so I bake enough for the whole watch and a few besides." } },
       choices = {
         { text = "Thank you for feeding the braves, Jhawna.", next = "BACK", reply = "It's no trouble, and they'd do the same for me. Take a loaf for the road yourself, while you're here.", fx = { align = { honor = 1 } } },
-        { text = "Bread is soft. Warriors should eat what they kill.", next = "BACK", reply = "Then you'll eat what you kill and be hungry by noon, dear. Take a loaf anyway, and don't tell anyone.", fx = { align = { honor = -1 } } },
+        { text = "Bread is soft. Warriors should eat what they kill.", next = "BACK", reply = "And be hungry by noon, dear. Take a loaf anyway, and don't tell anyone.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1225,7 +1225,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Oh, I hope so, because the farmers have tried everything else. The goblins at the Venture mine grind up the hills and the wind carries the dust onto the wheat, and now the eastern fields look tired in a way no amount of rain seems to fix." } },
       choices = {
-        { text = "The goblins must be driven from that mine for good.", next = "BACK", reply = "That's what the farmers say, and they're tired of saying it. I hope someone listens.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The goblins must be driven from that mine for good.", next = "BACK", reply = "The farmers say so too, and they're tired of saying it. I hope someone listens.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The land heals in its own time, so let it be.", next = "BACK", reply = "Maybe it does, and the druids say the same. But the wheat is tired, and I'm tired of watching it.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1278,13 +1278,13 @@ P:NPC {
     news = {
       lines = { { id = "n_default", text = "The Venture Company is cutting down our trees north of the village, and nobody is happy about it. The braves are busy with the gnolls and the goblins, and I'm busy feeding the braves." } },
       choices = {
-        { text = "The goblins should be driven out.", next = "BACK", reply = "That's what everyone says, and the braves are trying. I just hope they're quick about it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "The goblins should be driven out.", next = "BACK", reply = "Everyone says so, and the braves are trying. I just hope they're quick about it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Maybe Thunder Bluff can bargain with them.", next = "BACK", reply = "Maybe they can, and I'd be glad if they did. The goblins like a deal, after all, and the trees can't bargain for themselves.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     cook = {
-      lines = { { id = "c_default", text = "Then you know that good bread needs patience and good flour, and that people only remember the burned loaves. Come by the ovens when you have time, and we can talk recipes." } },
+      lines = { { id = "c_default", text = "You know that good bread needs patience and good flour, and that people only remember the burned loaves. Come by the ovens when you have time, and we can talk recipes." } },
       choices = { { text = "I'd like that.", next = "BACK", fx = { affinity = 2 } } },
     },
     xhsham = {

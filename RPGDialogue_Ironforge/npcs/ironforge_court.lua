@@ -158,7 +158,7 @@ P:NPC {
     },
     xpt_mekkatorque = {
       big = true,
-      lines = { { id = "xpt_mekkatorque_default", text = "Because we've nowhere else to be, I'm sorry to say, since Gnomeregan fell, and a gnome without a workshop will make one out of whatever company will have them. Your friend is carrying a city on their back, you know, so do help them carry it." } },
+      lines = { { id = "xpt_mekkatorque_default", text = "Oh, a gnome without a workshop will make one out of whatever company will have them, and we've nowhere else to be, I'm sorry to say, not since Gnomeregan fell. Your friend is carrying a city on their back, you know, so do help them carry it." } },
       choices = {
         { text = "We'll help them take Gnomeregan back, High Tinker.", next = "BACK", reply = "Thank you, truly, and I'll hold your company to that, because a gnome with friends at his back walks into the dark a great deal more bravely.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Gnomeregan is gone. Better to build something new elsewhere.", next = "BACK", reply = "Perhaps, and some of my engineers say the same, but I can't leave our people down there in the dark, not while there's any chance at all.", fx = { align = { order = -1 } } },
@@ -271,7 +271,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Where were we? I've lost the thread again; I lose a lot of threads, so I keep them in a drawer." },
-        { id = "h_again2", text = "Ask away, while the brain's still warm." },
+        { id = "h_again2", text = "While the brain's still warm, let's have another." },
       },
       choices = {
         { text = "What happened to Gnomeregan?", next = "fall" },
@@ -303,7 +303,7 @@ P:NPC {
     },
     gnomeregan_word = {
       big = true,
-      lines = { { id = "gw_default", text = "Then you know how it sounds from the outside, which is more than I can manage from in here. When I stand up in front of them, do I tell them the order was mine as well as his, or do I let them have Thermaplugg, who's earned every bit of it?" } },
+      lines = { { id = "gw_default", text = "You know how it sounds from the outside, which is more than I can manage from in here. When I stand up in front of them, do I tell them the order was mine as well as his, or do I let them have Thermaplugg, who's earned every bit of it?" } },
       again = { { id = "gw_again", text = "So, what do I tell them at the assembly? I've drafted both speeches, and I hate them equally." } },
       choices = {
         { text = "Tell them it was your hand too. They'll follow you further for it.", next = "gnomeregan_own",
@@ -322,7 +322,7 @@ P:NPC {
       choices = { { text = "Then I'll give you an answer.", next = "gnomeregan_word" } },
     },
     gnomeregan_own = {
-      lines = { { id = "go_default", text = "That's what I was afraid you'd say, and what I was hoping you'd say, which I suppose means it's the right answer. I'll write it down before I lose my nerve, and I'll read it out wearing his lenses, because I'd like them to see I've stopped hiding behind them." } },
+      lines = { { id = "go_default", text = "I was afraid you'd say that, and hoping you would, which I suppose means it's the right answer. I'll write it down before I lose my nerve, and I'll read it out wearing his lenses, because I'd like them to see I've stopped hiding behind them." } },
       choices = { { text = "Good luck, High Tinker.", next = "END" } },
     },
     gnomeregan_his = {
@@ -447,7 +447,7 @@ P:NPC {
     },
     lenses = {
       lines = {
-        { id = "le_default", text = "Because they're very good lenses, and because I'd like to remember that I didn't see it coming. That's the useful part to remember." },
+        { id = "le_default", text = "I'd like to remember that I didn't see it coming. That's the useful part to remember. And they're very good lenses." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -521,7 +521,7 @@ P:NPC {
 
     eng = {
       lines = {
-        { id = "en_default", text = "Then you know the rule: measure twice, and keep your eyebrows somewhere safe. What are you building?" },
+        { id = "en_default", text = "An engineer! You know the rule: measure twice, and keep your eyebrows somewhere safe. What are you building?" },
       },
       choices = {
         { text = "Something that explodes.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -566,7 +566,7 @@ P:NPC {
     },
     lock_why = {
       lines = {
-        { id = "lw_default", text = "Because a book's a very tempting machine with no safety catch, and gnomes pull levers to find out what they do. I trusted the wrong advisor once already, so I'm in no hurry to trust whatever whispers out of those pages." },
+        { id = "lw_default", text = "I trusted the wrong advisor once already, and you've seen what became of Gnomeregan. A book like that is a very tempting machine with no safety catch, and gnomes pull levers to find out what they do, so I'm in no hurry to trust whatever whispers out of those pages." },
       },
       choices = {
         { text = "That's fair, High Tinker.", next = "BACK", fx = { affinity = 1 } },
@@ -575,7 +575,7 @@ P:NPC {
     },
     mage = {
       lines = {
-        { id = "mg_default", text = "Then you're one of the few who got out with their spellbooks, and I'd guess you left half your class behind. Bink, our mage trainer, keeps a list in the Hall of Mysteries of every student who made it to the surface, and it's a short list." },
+        { id = "mg_default", text = "One of the few who got out with their spellbooks, and I'd guess you left half your class behind. Bink, our mage trainer, keeps a list in the Hall of Mysteries of every student who made it to the surface, and it's a short list." },
         { id = "mg_last", when = { origin = "gnome_last_student" },
           text = "The last one up from the lecture halls, I'm told, still carrying a satchel of notes nobody else lived to read. I'm so sorry, and I'm so glad you're here, both at once." },
       },
@@ -603,7 +603,7 @@ P:NPC {
       },
       choices = {
         { text = "Your workshop's picked clean, High Tinker. I'm sorry.", next = "rogue_shop" },
-        { text = "What's left down there belongs to whoever can carry it.", next = "BACK", reply = "Then you'd better bring it to me first, so I can decide what belongs to whom, because I'd hate for my workshop to end up in the market.", fx = { align = { order = -1 }, affinity = -1 } },
+        { text = "What's left down there belongs to whoever can carry it.", next = "BACK", reply = "Bring it to me first, then, so I can decide what belongs to whom, because I'd hate for my workshop to end up in the market.", fx = { align = { order = -1 }, affinity = -1 } },
         { text = "Everything I bring up goes back to our people.", next = "BACK", reply = "Oh, that's wonderful! I'll forgive the missing permit entirely; every scrap you bring up is a little piece of home.", fx = { align = { order = 1 }, affinity = 2 } },
       },
     },
@@ -619,7 +619,7 @@ P:NPC {
     rear = {
       big = true,
       lines = {
-        { id = "re_default", text = "Then you were one of the gnomes standing between the troggs and the ones running, while I was at the front of the line giving orders. I've never known quite how to thank people like you, so I'll just say it badly: thank you." },
+        { id = "re_default", text = "So you were one of the gnomes standing between the troggs and the ones running, while I was at the front of the line giving orders. I've never known quite how to thank people like you, so I'll just say it badly: thank you." },
         { id = "re_guard", when = { origin = "gnome_rearguard" },
           text = "The rearguard, at the last gate. I read every name on that roster, and there were more names than there were gnomes coming out, and you're one of the ones who came out." },
       },
@@ -814,7 +814,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than the heroes would like tae admit, for half o' what we know about the Dark Iron came from dwarves who crept intae Thaurissan's halls an' crept back out. Their names are seldom written down, which is the price o' that sort o' work." } },
+      lines = { { id = "xrogue_default", text = "A good deal more than the heroes would like tae admit, for half o' what we know about the Dark Iron came from dwarves who crept intae Thaurissan's halls an' crept back out. Their names are seldom written down, which is the price o' that sort o' work." } },
       choices = {
         { text = "Then I'll serve the same way, and never ask for a name.", next = "BACK", reply = "That's a rare thing tae hear in this hall. I'll keep a page for ye in my heart, if no' in my books.", fx = { align = { honor = 1 } } },
         { text = "Then I'll make sure my name gets written down, Historian.", next = "BACK", reply = "Ha, then I'll write it, but ye'll have tae earn it first, an' I'll be listenin' very closely tae what ye do.", fx = { align = { honor = -1 } } },
@@ -826,7 +826,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "That a sorcerer-thane who thinks he's master o' a fire is usually its servant before the night's out. Thaurissan called Ragnaros intae the world tae win a war, an' the Searing Gorge is what's left o' his victory." } },
       choices = {
         { text = "Power must be held in check, or it burns the holder.", next = "BACK", reply = "It must. The Searing Gorge is a very large reminder o' what happens when it isnae, an' it's still smokin'.", fx = { align = { order = 1 } } },
-        { text = "Thaurissan simply wasn't strong enough. A greater mage might have managed.", next = "BACK", reply = "That's what Thaurissan thought, an' it's what every sorcerer since has thought, an' I've a very long shelf o' their mistakes.", fx = { align = { order = -1 } } },
+        { text = "Thaurissan simply wasn't strong enough. A greater mage might have managed.", next = "BACK", reply = "Thaurissan thought the same, an' so has every sorcerer since, an' I've a very long shelf o' their mistakes.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -887,7 +887,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Where were we? Ah, I remember; I always remember." },
-        { id = "h_again2", text = "Go on, ask me what ye like. I've nowhere to be, for I'm a historian, an' the mountain's not going anywhere either." },
+        { id = "h_again2", text = "I've nowhere to be, for I'm a historian, an' the mountain's not going anywhere either." },
       },
       choices = {
         { text = "What do dwarven records say about druids?", next = "druid_q", when = { class = "DRUID" } },
@@ -977,7 +977,7 @@ P:NPC {
     },
     books_lordaeron = {
       lines = {
-        { id = "bl_default", text = "Because somebody had to, before the people who saw it stopped talking. Grief makes poor witnesses and worse historians, and I tried to be neither." },
+        { id = "bl_default", text = "Grief makes poor witnesses and worse historians, and I tried to be neither. Somebody had to write it down before the people who saw it stopped talking." },
       },
       choices = {
         { text = "That's a hard thing to write.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -1382,7 +1382,7 @@ P:NPC {
     },
     xcl_ulda = {
       big = true,
-      lines = { { id = "xcl_ulda_default", text = "Then you've stood where the titans' own keeper stood guard, and you've seen more of where we come from than any Prospector of mine. The discs say the earthen were shaped from stone and that we dwarves are their children, and there are those in this city who'd rather not hear it, but I'd rather know." } },
+      lines = { { id = "xcl_ulda_default", text = "You've stood where the titans' own keeper stood guard, and you've seen more of where we come from than any Prospector of mine. The discs say the earthen were shaped from stone and that we dwarves are their children, and there are those in this city who'd rather not hear it, but I'd rather know." } },
       choices = {
         { text = "The League should share what the discs say, whoever it upsets.", next = "BACK", reply = "Perhaps it should, and I've argued the same, but the King must hear it first, and then the Senate, and then we'll see.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some truths should wait until the King decides how to tell them.", next = "BACK", reply = "That's the King's view as well, and I'll keep the discs in my study until he's ready, though it's very hard to keep quiet about them.", fx = { align = { order = 1 } } },
@@ -1430,8 +1430,8 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior! Don't touch anything with a label, please, and especially don't lean on it; that case has stood since before yer grandsire's beard came in." },
       },
       again = {
-        { id = "h_again", text = "What else? The catalogue can wait, as it always does, like a seam o' ore that isnae going anywhere." },
-        { id = "h_again2", text = "Go on, then. Questions are the one thing we never run short of here, after dust." },
+        { id = "h_again", text = "The catalogue can wait, as it always does, like a seam o' ore that isnae going anywhere." },
+        { id = "h_again2", text = "Questions are the one thing we never run short of here, after dust." },
       },
       choices = {
         { text = "Does the League respect the places it digs?", next = "druid_q", when = { class = "DRUID" } },
@@ -1598,7 +1598,7 @@ P:NPC {
     },
     stone_made = {
       lines = {
-        { id = "sm_default", text = "That's what the discs suggest, and I've had sleepless nights over it. If the stone and the Titans' discs say the same thing, then I've some very uncomfortable letters to write to the Senate." },
+        { id = "sm_default", text = "The discs suggest as much, and I've had sleepless nights over it. If the stone and the Titans' discs say the same thing, then I've some very uncomfortable letters to write to the Senate." },
       },
       choices = {
         { text = "I have another question for you, High Explorer.", next = "BACK", fx = { affinity = 1, learn = { "uldaman" } } },
@@ -2112,7 +2112,7 @@ P:NPC {
     },
     xpt_stonehallow = {
       big = true,
-      lines = { { id = "xpt_stonehallow_default", text = "Because the Senate prefers tae argue about the quarry from a warm room in the High Seat, an' I prefer tae be cold an' right. If it weren't for wanderin' companies like yers, Gol'Bolar would've been lost tae the troggs a season ago." } },
+      lines = { { id = "xpt_stonehallow_default", text = "Gol'Bolar would've been lost tae the troggs a season ago, if no' for wanderin' companies like yers. The Senate prefers tae argue about the quarry from a warm room in the High Seat, an' I prefer tae be cold an' right." } },
       choices = {
         { text = "The Senate should send soldiers. That's what it's for.", next = "BACK", reply = "Aye, it should, an' I've said so in the Senate till I'm hoarse, but it'll send soldiers when it's finished arguin', which is never.", fx = { align = { order = 1 } } },
         { text = "Companies like ours get it done faster than any Senate.", next = "BACK", reply = "They do. I'll still be makin' my report, though, for somebody has tae tell the Senate what ye've done for them.", fx = { affinity = 1, align = { order = -1 } } },
@@ -2163,14 +2163,14 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Some o' it, an' every year the gnomes ask for more, for they lost everythin' in Gnomeregan an' the Ward is all they have left. I argue for them, mostly, though the Senate likes tae know what it's payin' for." } },
       choices = {
         { text = "The Ward should be accountable to the Senate. That's fair.", next = "BACK", reply = "I'll say so in the Senate. The gnomes will grumble, an' I'll have tae buy them a round after, but I'll say it.", fx = { align = { order = 1 } } },
-        { text = "Magic shouldn't need a senator's blessing to be studied.", next = "BACK", reply = "That's what the gnomes say too. But the Senate pays for the Ward, an' whoever pays wants a say.", fx = { align = { order = -1 } } },
+        { text = "Magic shouldn't need a senator's blessing to be studied.", next = "BACK", reply = "The gnomes say so too. But the Senate pays for the Ward, an' whoever pays wants a say.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xlock = {
       big = true,
-      lines = { { id = "xlock_default", text = "Because the Alliance needs every weapon it can get, an' because a warlock trained under our eye is safer than one trained in a cave. I vote tae keep ye, but I'll no' vote twice if ye give me cause." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the Alliance needs every weapon it can get, an' because a warlock trained under our eye is safer than one trained in a cave. I'll admit, though, that bringin' yer {pet} tae a senator's elbow is no' the way tae keep my vote, so send it back a few paces before somebody writes it in the minutes." },
+      lines = { { id = "xlock_default", text = "I vote tae keep ye, but I'll no' vote twice if ye give me cause. The Alliance needs every weapon it can get, an' a warlock trained under our eye is safer than one trained in a cave." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Alliance needs every weapon it can get, an' a warlock trained under our eye is safer than one trained in a cave. I'll admit, though, that bringin' yer {pet} tae a senator's elbow is no' the way tae keep my vote, so send it back a few paces before somebody writes it in the minutes." },
       },
       choices = {
         { text = "I'll give the Senate no cause, Senator. My word on it.", next = "BACK", reply = "I'll hold ye tae it. My vote's on the line every time one o' yer sort does somethin' daft in this city.", fx = { align = { light = 1 } } },
@@ -2179,7 +2179,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because the kaldorei will no' see their trees fed tae our forges, an' I cannae say I blame them. The Senate thinks yer people are stubborn, an' they think the same o' us." } },
+      lines = { { id = "dq_default", text = "Put yerself in their boots for a moment. The kaldorei will no' see their trees fed tae our forges, an' I cannae say I blame them. The Senate thinks yer people are stubborn, an' they think the same o' us." } },
       choices = {
         { text = "Ashenvale isn't Ironforge's to cut.", next = "BACK", reply = "No, it isnae. I'll tell the Senate ye said so, an' they'll grumble about cold forges for a week.", fx = { align = { order = -1 } } },
         { text = "A fair treaty could serve both peoples.", next = "BACK", reply = "It could, an' I've drafted one, but the Senate an' Darnassus are both too stubborn tae read it, so it sits on my desk.", fx = { align = { order = 1 } } },
@@ -2233,7 +2233,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? Quick, now, for the troggs don't take recess." },
-        { id = "h_again2", text = "Go on. I've a speech tae write, an' I'd welcome the delay." },
+        { id = "h_again2", text = "There's a speech tae write, an' I'd welcome any delay." },
       },
       choices = {
         { text = "You don't trust my people, Senator.", next = "prej", when = { prejudiced = true } },
@@ -2339,7 +2339,7 @@ P:NPC {
     },
     warrior = {
       lines = {
-        { id = "wa_default", text = "That's what I like tae hear, an' it's more than I hear in the Senate in a month o' sittings. Mind ye, the Rockjaw come up in threes, an' the third one's always behind ye." },
+        { id = "wa_default", text = "Now that's grand, an' it's more than I hear in the Senate in a month o' sittings. Mind ye, the Rockjaw come up in threes, an' the third one's always behind ye." },
         { id = "wa_ward", when = { origin = "dwarf_military_ward" },
           text = "Ward-trained, are ye? Then ye'll know the drill better than my diggers, who swing a pick at a trogg as if it were a seam o' copper." },
       },
@@ -2595,7 +2595,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another? Story or ale, ye're welcome either way." },
-        { id = "h_again2", text = "What else? The kegs aren't goin' anywhere, which is the trouble." },
+        { id = "h_again2", text = "The kegs aren't goin' anywhere, which is the trouble, so ask away." },
       },
       choices = {
         { text = "Half of Ironforge cheered for Sara Balloo?", next = "dd_fb_balloo", when = { questDone = TODO_QUEST("A King's Tribute") } },
@@ -2634,7 +2634,7 @@ P:NPC {
     },
     regulars_john = {
       lines = {
-        { id = "rj_default", text = "More than ye'd think, for a dwarf cannae stand bein' asked twice in front o' his friends. John knows it, too; he's a clever man." },
+        { id = "rj_default", text = "Every time, for a dwarf cannae stand bein' asked twice in front o' his friends. John knows it, too; he's a clever man." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { affinity = 1 } } },
     },

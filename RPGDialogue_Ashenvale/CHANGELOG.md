@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.45.0 (2026-12-17): Small Hours
+- New branches for quieter NPCs.
+
 ## 1.44.0 (2026-12-17): Tales by the Fire
 - New branches for quieter NPCs.
 

@@ -31,6 +31,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    ct_horde = {
+      lines = {
+        { id = "ct_horde_d", narr = "Her form flickers, and the air around her grows a shade colder.", text = "The orcs offered us a place when no one else would have opened the door, and the Dark Lady accepted it. Thrall's envoys come down the lifts, and they hold their breath and look at the walls, and we are very polite to them. What the court makes of them depends on the day, and on which of them has held their breath the longest." },
+      },
+      choices = {
+        { text = "Which of the Horde's peoples does the court respect most?", next = "ct_respect" },
+        { text = "Do the envoys ever bring trouble?", next = "ct_envoy" },
+        { text = "Keep faith with the Horde. They took you in honestly.", next = "ct_faith", fx = { align = { honor = 1 } } },
+        { text = "Use the Horde while it serves you, and no longer.", next = "ct_use", fx = { align = { honor = -1 } } },
+        { text = "Let me ask you about something else.", next = "BACK" },
+      },
+    },
+    ct_respect = {
+      lines = { { id = "ct_respect_d", text = "The tauren, which surprises the living. They grieve for what was done to us and do not pretend otherwise, and Cairne's people believe we may be cured one day, which is touching and almost certainly wrong. The orcs we understand better, because they too were made into a weapon by something that wanted one." } },
+      choices = {
+        { text = "And what of the trolls?", next = "BACK", reply = "The trolls are amused by us. I have not yet decided whether to be insulted." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    ct_envoy = {
+      lines = { { id = "ct_envoy_d", text = "A grunt once drew his axe on an abomination in the War Quarter, because it smiled at him, I am told. The abomination was only being friendly, which is a sentence I never expected to say. The grunt went home to Orgrimmar with his axe and without his dignity, and the Dark Lady sent Thrall a very courteous letter." } },
+      choices = {
+        { text = "I'd love to read that letter.", next = "BACK", reply = "You would not. Courtesy from the Dark Lady cuts deeper than her arrows.", fx = { affinity = 1 } },
+        { text = "Let me take this elsewhere.", next = "BACK" },
+      },
+    },
+    ct_faith = {
+      lines = { { id = "ct_faith_d", text = "You speak like a tauren, and I do not mean it unkindly. Thrall has kept his word to us, and the Dark Lady repays what she owes, so faith will be kept for as long as it is returned. I will see to that myself, and I am very thorough." } },
+      choices = {
+        { text = "Then the Horde is in good hands.", next = "BACK", reply = "In cold ones, but steady. That is better than most hands.", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    ct_use = {
+      lines = { { id = "ct_use_d", text = "Spoken like one of us. Do not say it so plainly above ground, where the orcs have ears and very little sense of humour. The Dark Lady does what serves the Forsaken, and for now the Horde serves us well, and I see no reason to say more than that." } },
+      choices = {
+        { text = "For now, then.", next = "BACK", reply = "For now is the only time the dead concern themselves with." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     d2_ruin = {
       lines = {
         { id = "d2_ruin_1", text = "It does, and the Dark Lady prefers it so. The prince walked in to the cheers of the city and killed his father on that floor, and she would rather rule from the crypts beneath than sit in a chair with that much blood under it." },
@@ -92,6 +132,7 @@ P:NPC {
       },
       choices = {
         { text = "What is the Crown of Will?", next = "crown" },
+        { text = "What does the Dark Lady's court make of the Horde?", next = "ct_horde" },
         { text = "Who is Mug'Thol?", next = "mugthol" },
         { text = "What is it you do for the Dark Lady?", next = "counsel" },
         { text = "Who is Melisara?", next = "melisara" },
@@ -194,8 +235,8 @@ P:NPC {
           text = "That complete Tome of the Cabal was the most interesting thing I've held in years. The selection here is mostly geography, and I've read every page of it twice." },
       },
       again = {
-        { id = "h_again", text = "What else? I'll stop drawing for you, it's no hardship." },
-        { id = "h_again2", text = "Go on, I've nothing better to read." },
+        { id = "h_again", text = "I'll stop drawing for you; it's no hardship. Another question?" },
+        { id = "h_again2", text = "I've nothing better to read, so give me a question." },
         { id = "h_again3", text = "Yes, anything. The coastline of Silverpine can wait, since it's waited this long." },
       },
       choices = {
@@ -210,7 +251,7 @@ P:NPC {
       },
     },
     job = {
-      lines = { { id = "jo_default", text = "Because the city needed mapmakers more than readers, and someone in the Overseer's office looked at my old trade and wrote cartographer. I copied deeds and charters in Lordaeron, which is close enough to maps for a clerk, apparently." } },
+      lines = { { id = "jo_default", text = "Someone in the Overseer's office looked at my old trade and wrote cartographer. I copied deeds and charters in Lordaeron, which is close enough to maps for a clerk, apparently. The city needed mapmakers more than readers." } },
       choices = {
         { text = "Are the maps any use?", next = "maps" },
         { text = "I have another question for you.", next = "BACK" },

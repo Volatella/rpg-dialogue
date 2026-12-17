@@ -37,7 +37,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there another book, or another question?" },
-        { id = "h_again2", text = "Go on, but softly, please, because voices carry up here." },
+        { id = "h_again2", text = "Softly, please, because voices carry up here." },
       },
       choices = {
         { text = "What sort of books do you keep here?", next = "books" },
@@ -118,7 +118,7 @@ P:NPC {
     },
     x_priest = {
       lines = {
-        { id = "x_priest_l0", text = "Then you'll know the Cathedral keeps its own library, and a better-guarded one than ours. Their archivist and Master Mazen trade copies by the cartload, and argue about the bindings." },
+        { id = "x_priest_l0", text = "You'll know the Cathedral keeps its own library, then, and a better-guarded one than ours. Their archivist and Master Mazen trade copies by the cartload, and argue about the bindings." },
       },
       choices = {
         { text = "I'll ask after your copies there. Something else.", next = "BACK" },
@@ -197,7 +197,7 @@ P:NPC {
       },
       choices = {
         { text = "Listen to your mum. Stay out from under the bridges.", next = "BACK", reply = "All right. Billy won't, though, and then I'll have to go and get him.", fx = { align = { order = 1 } } },
-        { text = "A little exploring never hurt anyone.", next = "BACK", reply = "That's what Billy says! Only don't tell my mum you said it.", fx = { align = { order = -1 } } },
+        { text = "A little exploring never hurt anyone.", next = "BACK", reply = "Billy says that! Only don't tell my mum you said it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
         { id = "h_default", text = "I'm Adam, and that's Billy, and he says there's a fish under the bridge as big as a boat. There isn't, because I've looked, and all I ever saw was an old boot." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not busy, the fish aren't biting." },
+        { id = "h_again", text = "I'm not busy, the fish aren't biting. Ask me something." },
         { id = "h_again2", text = "You can ask me another one if you like." },
       },
       choices = {
@@ -238,7 +238,7 @@ P:NPC {
       choices = { { text = "Maybe he would. Something else.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because my dad says the harbor's too deep for boys, and the lake's all the way out past Goldshire. Anyway, it's nice here, and sometimes the cheese man's wife gives us the broken bits." } },
+      lines = { { id = "w_default", text = "My dad says the harbor's too deep for boys, and the lake's all the way out past Goldshire. Anyway, it's nice here, and sometimes the cheese man's wife gives us the broken bits." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     x_croc = {
@@ -277,7 +277,7 @@ P:NPC {
     },
     e3_count2 = {
       lines = {
-        { id = "e3_count2_l0", text = "Because if you count something every day you know when it changes, and then you know something happened. My dad says that's how the harbor master knows when a ship's late." },
+        { id = "e3_count2_l0", text = "Ducks all look the same, but they're not, and I'd know! If you count something every day you know when it changes, and then you know something happened. My dad says that's how the harbor master knows when a ship's late." },
       },
       choices = {
         { text = "Your dad's right. Something else.", next = "BACK" },
@@ -334,7 +334,7 @@ P:NPC {
     ab_fi_troll = {
       lines = { { id = "abft_default", text = "A great Amani brute in the hills above Aerie Peak, wi' tusks like plough blades and paint all over his face. He took my finger and I took his axe, and I reckon I had the better o' the trade, for that axe hangs over my bed tae this day." } },
       choices = {
-        { text = "A fair trade, by any measure.", next = "BACK", reply = "That's what I tell Christoph, and he says the axe snores less than I do.", fx = { affinity = 1 } },
+        { text = "A fair trade, by any measure.", next = "BACK", reply = "I tell Christoph so, and he says the axe snores less than I do.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -364,7 +364,7 @@ P:NPC {
         { id = "h_default", text = "Aedis Brom, late o' more campaigns than I've fingers left tae count them on. Christoph and I fought the Horde from Darrowmere tae the Black Morass, and now we fight over who buys the first round." },
       },
       again = {
-        { id = "h_again", text = "What else, then? The ale's no' getting any colder, mind." },
+        { id = "h_again", text = "The ale's no' getting any colder, mind, so say yer piece." },
         { id = "h_again2", text = "Aye, go on, I've breath enough for another." },
       },
       choices = {
@@ -501,8 +501,8 @@ P:NPC {
         { id = "h_default", text = "Christoph Faral, once a sellsword and now a man who walks to the tavern for his health. A warm room and a cold ale are all Aedis and I ask of the world these days." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Ask while Aedis catches his breath, because it won't be for long." },
-        { id = "h_again2", text = "Ask away, for we've the whole afternoon." },
+        { id = "h_again", text = "Quick, while Aedis catches his breath, because it won't be for long." },
+        { id = "h_again2", text = "We've the whole afternoon, so there's no rush." },
       },
       choices = {
         { text = "Aedis says he started the brawl in Lordaeron.", next = "brawl" },
@@ -662,7 +662,7 @@ P:NPC {
       },
     },
     ad_ho_listen = {
-      lines = { { id = "adhi_default", text = "That's what Miss Danna said too, only she said it nicer. I do listen to him, I just don't agree, and Mum says that's allowed as long as you're polite about it." } },
+      lines = { { id = "adhi_default", text = "Miss Danna said that too, only she said it nicer. I do listen to him, I just don't agree, and Mum says that's allowed as long as you're polite about it." } },
       choices = {
         { text = "Your mum sounds very wise.", next = "BACK", reply = "She is, except about bedtime." },
         { text = "Let me ask you something different.", next = "BACK" },
@@ -715,7 +715,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Can I ask you something now? Oh, you go first, then." },
-        { id = "h_again2", text = "What else? Ask me something about statues, I know all of them now." },
+        { id = "h_again2", text = "I know all the statues now. Ask me about one!" },
       },
       choices = {
         { text = "What has Miss Danna taught you today?", next = "lesson" },
@@ -743,7 +743,7 @@ P:NPC {
       },
     },
     statue2 = {
-      lines = { { id = "s2_default", text = "Because she's the only one who looks like she's about to go somewhere, and the others just look stern. I'd like to go somewhere too, when I'm big." } },
+      lines = { { id = "s2_default", text = "She's the only one who looks like she's about to go somewhere. The others just look stern. I'd like to go somewhere too, when I'm big." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     questions = {
@@ -763,7 +763,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Geoff says that, but Miss Danna says the clever ones are the ones who get to be old. I can't decide which, so I'm going to be both." },
       },
       choices = {
-        { text = "Brave is better. Someone has to go first.", next = "BACK", reply = "That's what Geoff says, only he's never gone first at anything.", fx = { align = { honor = 1 } } },
+        { text = "Brave is better. Someone has to go first.", next = "BACK", reply = "Geoff says so, only he's never gone first at anything.", fx = { align = { honor = 1 } } },
         { text = "Clever is better. Brave people get hurt.", next = "BACK", reply = "I knew it! I'm telling Geoff right now.", fx = { align = { honor = -1 } } },
       },
     },
@@ -847,7 +847,7 @@ P:NPC {
     },
     d6_brave2 = {
       lines = {
-        { id = "d6_brave2_a", text = "That's what I'll do when I'm a knight, only with a horse, so I can put my arm out from higher up. Miss Danna says a guard's bravery is the quiet kind, and I said I'd do the loud kind, and she sighed at me." },
+        { id = "d6_brave2_a", text = "I'll do that when I'm a knight, only with a horse, so I can put my arm out from higher up. Miss Danna says a guard's bravery is the quiet kind, and I said I'd do the loud kind, and she sighed at me." },
         { id = "d6_brave2_dwarf", when = { race = "Dwarf" }, text = "A hammer! Can I hold it, just for a second, and is it really heavy? I'll get a hammer instead of a sword, then, and I'll put my arm out like the gate guard does, and then hit them with the hammer if they don't stop." },
       },
       choices = {
@@ -862,7 +862,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Tell me something else, quick, before she calls us." },
-        { id = "h_again2", text = "What else?" },
+        { id = "h_again2", text = "Yeah?" },
       },
       choices = {
         { text = "Why the Stockade?", next = "stockade" },
@@ -878,7 +878,7 @@ P:NPC {
       },
     },
     stockade = {
-      lines = { { id = "s_default", text = "Because that's where they keep the bandits, the ones with the red masks! Jimmy's brother says you can hear them shouting through the bars at night, and I want to hear it too.", fx = { learn = { "defias" } } } },
+      lines = { { id = "s_default", text = "Are you joking? That's where they keep the bandits, the ones with the red masks! Jimmy's brother says you can hear them shouting through the bars at night, and I want to hear it too.", fx = { learn = { "defias" } } } },
       choices = { { text = "Your teacher's right about that one. Something else.", next = "BACK" } },
     },
     grown = {
@@ -906,11 +906,11 @@ P:NPC {
     },
     x_stance = {
       lines = {
-        { id = "x_stance_l0", text = "That's what Miss Danna says, and she means reading. I think heroes should be allowed to fight and read, as long as the fighting comes first." },
+        { id = "x_stance_l0", text = "Miss Danna says so, and she means reading. I think heroes should be allowed to fight and read, as long as the fighting comes first." },
       },
       choices = {
         { text = "Heroes protect people. Fighting is just part of it.", next = "BACK", reply = "Oh. Then I'll protect Jimmy, because he needs it.", fx = { align = { light = 1 } } },
-        { text = "Heroes win. That's all that matters.", next = "BACK", reply = "That's what I said! Wait till I tell Andi.", fx = { align = { light = -1 } } },
+        { text = "Heroes win. That's all that matters.", next = "BACK", reply = "Yes! Wait till I tell Andi.", fx = { align = { light = -1 } } },
       },
     },
     x_war = {
@@ -992,7 +992,7 @@ P:NPC {
         { id = "yjimmypupil4", text = "Lots. Gran says the Defias are making the farms hard. Some people at the market say the farmers should fight the Defias, and some say they should give them what they want so they stop." },
       },
       choices = {
-        { text = "The farmers should stand up to them.", next = "BACK", reply = "That's what Gran says too. I hope my dad is brave.", fx = { align = { order = 1 } } },
+        { text = "The farmers should stand up to them.", next = "BACK", reply = "Gran says so too. I hope my dad is brave.", fx = { align = { order = 1 } } },
         { text = "Better to keep the peace and stay safe.", next = "BACK", reply = "I just want Mum and Dad home. I don't care who wins.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1002,7 +1002,7 @@ P:NPC {
         { id = "h_default", text = "I'm Jimmy, and my feet hurt, and we've walked past three bakeries without stopping at any of them. Miss Danna says learning comes first, but I learn better after a bun." },
       },
       again = {
-        { id = "h_again", text = "What else? Is it about food?" },
+        { id = "h_again", text = "Is it about food?" },
         { id = "h_again2", text = "You can ask me another thing." },
       },
       choices = {
@@ -1073,7 +1073,7 @@ P:NPC {
     },
     e3_gran2 = {
       lines = {
-        { id = "e3_gran2_l0", text = "That's what I said! Gran says the middle has the meat in it and the edges are just pastry, but she gives me the edges anyway and pretends she doesn't like them." },
+        { id = "e3_gran2_l0", text = "I said so! Gran says the middle has the meat in it and the edges are just pastry, but she gives me the edges anyway and pretends she doesn't like them." },
       },
       choices = {
         { text = "Your gran sounds lovely. Something else.", next = "BACK" },

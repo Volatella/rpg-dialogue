@@ -51,7 +51,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I did want to, only later, after I'd seen something besides Mulgore. I thought the Earth Mother would wait for me, and she will, but I wasn't counting on the centaurs being out here too." } },
       choices = {
-        { text = "See the world first. The Circle will wait for you.", next = "BACK", reply = "That's what I thought too, and I'm glad someone agrees, though I'll wait until my legs stop shaking.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "See the world first. The Circle will wait for you.", next = "BACK", reply = "I thought so too, and I'm glad someone agrees, though I'll wait until my legs stop shaking.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Go home and study. Wandering nearly killed you.", next = "BACK", reply = "Maybe I should, but the books at home don't smell like the canyons, and I'd miss that.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -72,7 +72,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Horde" }, text = "You're a druid, from Thunder Bluff maybe? My mother wanted me to study with the druids, but I wanted to see the canyons first, and now look at me." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin? I've heard about the Forsaken, but nobody told me they could glow. Are you here to help me get back to Freewind?" },
       },
-      again = { { id = "h_again", text = "What else? I'm listening, just a bit nervous, and the Earth Mother knows I've reason to be." }, { id = "h_again2", text = "Ask me anything; it helps to talk." } },
+      again = { { id = "h_again", text = "I'm listening, just a bit nervous, and the Earth Mother knows I've reason to be." }, { id = "h_again2", text = "It helps to talk, so put anything to me." } },
       choices = {
         { text = "Why didn't you want to study with the druids?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
         { text = "You seem to have wandered a long way from home.", next = "b1_1" },
@@ -110,7 +110,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "Then you'll know the way better than me! Please, take me back, and I'll tell everyone a cousin from Mulgore found me." } },
+      lines = { { id = "x_1_l", text = "You'll know the way better than me! Please, take me back, and I'll tell everyone a cousin from Mulgore found me." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     s_1 = {
@@ -177,14 +177,14 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "The Grimtotem think little of anyone who isn't Grimtotem, and less of the Horde's new allies. They would call you an abomination and I would call you a guest, and that difference is why they hold the pinnacles and we hold Freewind." } },
       choices = {
-        { text = "I'll stand with Freewind against the Grimtotem.", next = "BACK", reply = "Then you are more than a guest, and Freewind will remember that, though the Grimtotem will too.", fx = { align = { order = 1 } } },
+        { text = "I'll stand with Freewind against the Grimtotem.", next = "BACK", reply = "No longer a guest, then, and Freewind will remember that, though the Grimtotem will too.", fx = { align = { order = 1 } } },
         { text = "The Grimtotem's quarrel isn't mine. I'll keep out of it.", next = "BACK", reply = "That is your right, and I will not press you, but they will not keep out of yours if you walk their canyons.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because I watch their camps and send word to Freewind, and they have learned whose eyes those are. A warrior at my side means they must come at me openly, and the Galak have never cared for a fair fight." } },
+      lines = { { id = "xwarcl_default", text = "They have learned whose eyes watch their camps and send word to Freewind. With a warrior at my side, they must come at me openly, and the Galak have never cared for a fair fight." } },
       choices = {
         { text = "I'll guard you, and Freewind can answer them properly.", next = "BACK", reply = "Then I will feel safer than I have in a long while, and the Galak will think twice before they come.", fx = { align = { order = 1 } } },
         { text = "Let me hunt their killers down first, before they strike.", next = "BACK", reply = "Brave, and perhaps foolish, but if you find them before they find me, I will thank the Earth Mother twice.", fx = { align = { order = -1 } } },
@@ -231,9 +231,9 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "Because they believe all the Needles are theirs, and every tauren who passes is a thief to them. I do not hate them for it, but I will not let them take another of our people, and I've seen too many of our wounded left in the canyons." } },
+      lines = { { id = "xhpriest_default", text = "Too many of our wounded have been left in the canyons, and I have seen them there. The Galak believe all the Needles are theirs and every tauren who passes is a thief to them; I do not hate them for it, but I will not let them take another of our people." } },
       choices = {
-        { text = "I'll heal anyone the Galak hurt, and stand with you.", next = "BACK", reply = "Then you are welcome beside me, healer, and I will be glad of your hands when the spears fly.", fx = { align = { light = 1 } } },
+        { text = "I'll heal anyone the Galak hurt, and stand with you.", next = "BACK", reply = "Welcome beside me, healer, and I will be glad of your hands when the spears fly.", fx = { align = { light = 1 } } },
         { text = "The Galak earned what's coming to them. I'll fight first.", next = "BACK", reply = "They have earned some of it, but not all, and I would rather we did not forget the difference.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -266,7 +266,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Galak", min = 25 } }, text = "The Galak below the mesa are fewer than they were, and I have seen you on the canyon road often enough to know why. Be careful, because they will come looking for you." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead paladin, with the Light still in you. Freewind watches everything that climbs these mesas, and you are a new thing to watch." },
       },
-      again = { { id = "h_again", text = "What else, friend? Speak; the mesa has time, even if the Galak do not give us much of it." }, { id = "h_again2", text = "Speak, friend." } },
+      again = { { id = "h_again", text = "The mesa has time, friend, even if the Galak do not give us much of it." }, { id = "h_again2", text = "Yes, friend?" } },
       choices = {
         { text = "What are the Grimtotem doing to the mesas?", next = "druid_q", when = { class = "DRUID" } },
         { text = "I've heard little of the Grimtotem.", next = "b1_1" },
@@ -297,7 +297,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "The Galak hold the canyon floors and raid anyone who comes near. They are cruel, but at least they are honest about being enemies, which is more than the Grimtotem offer." } },
+      lines = { { id = "b2_1_l", text = "Cruel, but at least honest about being enemies, which is more than the Grimtotem offer. The Galak hold the canyon floors and raid anyone who comes near." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -361,7 +361,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Without thanks and without limit, and they would put a chain on a beast like {pet} and call it mastery. You let it walk beside you as an equal, and that is the difference." },
       },
       choices = {
-        { text = "I take only what I need, and thank the land for it.", next = "BACK", reply = "Then you hunt as the Earth Mother intended, and the land will give you its best in return.", fx = { align = { honor = 1 } } },
+        { text = "I take only what I need, and thank the land for it.", next = "BACK", reply = "The Earth Mother intended us to hunt so, and the land will give you its best in return.", fx = { align = { honor = 1 } } },
         { text = "The land gives what it gives. Thanks feed no one.", next = "BACK", reply = "Thanks feed the spirit, if not the belly, and a hunter without thanks soon finds the land empty.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -411,7 +411,7 @@ P:NPC {
           text = "A rogue of the Horde. The Grimtotem are many, and they fight like cornered bulls, but a blade in the dark is something they don't expect." },
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The Grimtotem would spit at you, so you're already on my side." },
       },
-      again = { { id = "h_again", text = "What else? Speak plainly, the way the Bloodhoof do." }, { id = "h_again2", text = "Ask, if you have more." } },
+      again = { { id = "h_again", text = "Say it plainly, the way the Bloodhoof do." }, { id = "h_again2", text = "If you have more, I am listening." } },
       choices = {
         { text = "What does Magatha want from the Needles?", next = "druid_q", when = { class = "DRUID" } },
         { text = "The Grimtotem seem to be up to something.", next = "b1_1" },
@@ -441,7 +441,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Because the Needles are home to us too, and running is not the tauren way. The Earth Mother gave us this land as she gave us Mulgore." } },
+      lines = { { id = "b2_1_l", text = "Run from the Galak? The Needles are home to us too, and running is not the tauren way. The Earth Mother gave us this land as she gave us Mulgore." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -523,7 +523,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "That's what the last one said too, pal! Still, if you're honest, you're welcome to watch me win, because I don't need sabotage when I've got this engine, and this engine cost more than my house." } },
+      lines = { { id = "xrogue_default", text = "The last one said so too, pal! Still, if you're honest, you're welcome to watch me win, because I don't need sabotage when I've got this engine, and this engine cost more than my house." } },
       choices = {
         { text = "Fair races are the only ones worth winning.", next = "BACK", reply = "Easy to say when you're not the one losing, pal, but sure, I'll win fair this time, mostly.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A win's a win, however you get it.", next = "BACK", reply = "There's a goblin philosophy if I ever heard one, buddy, and I'll drink to it after the heat.", fx = { align = { honor = -1 } } },
@@ -590,7 +590,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! How fast can you run in that cat shape of yours, anyway? Because I bet I can beat you, and I know the gnomes can't." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! You've come to bless the car, I hope, because the gnomes have been at it with their spanners and I could use all the help I can get." },
       },
-      again = { { id = "h_again", text = "What else, pal? Talk quick, like me, because the next heat won't wait." }, { id = "h_again2", text = "More? Sure, I got a minute between laps." } },
+      again = { { id = "h_again", text = "Talk quick, like me, pal, because the next heat won't wait." }, { id = "h_again2", text = "More? Sure, I got a minute between laps." } },
       choices = {
         { text = "Doesn't the racing frighten the wildlife out here?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Racing out here looks like madness.", next = "b1_1" },
@@ -732,7 +732,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "After every race, hon, from whoever came second and lost their bet. Pozzik and Fizzle both swear I favour the other side, which I take as proof I'm doing the job right, because if only one of 'em were angry I'd be in trouble." } },
       choices = {
-        { text = "Fair times are worth a little anger. Stay honest.", next = "BACK", reply = "That's what I tell myself every night, hon, and it helps when somebody's shouting at me about their bet.", fx = { align = { order = 1 } } },
+        { text = "Fair times are worth a little anger. Stay honest.", next = "BACK", reply = "Every night I remind myself, hon, and it helps when somebody's shouting at me about their bet.", fx = { align = { order = 1 } } },
         { text = "Tilt the clock a little. Nobody would know.", next = "BACK", reply = "I'd know, hon, and that's one person too many, so the clock stays straight.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -764,7 +764,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Good, maybe the drivers will stop accusing me of fixing the times if someone like you is standing next to me." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Stand over here, by the clock, because I'd rather you were close when the next car comes off the track." },
       },
-      again = { { id = "h_again", text = "What else, hon? Make it quick, because the clock is running and it never stops for anybody." }, { id = "h_again2", text = "Make it fast; the cars sure are." } },
+      again = { { id = "h_again", text = "Make it quick, hon, because the clock is running and it never stops for anybody." }, { id = "h_again2", text = "Make it fast; the cars sure are." } },
       choices = {
         { text = "What's the strangest thing you've timed out here?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Someone must be winning.", next = "b1_1" },
@@ -846,7 +846,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because gnomish engineering is precise and goblin engineering is loud, and somebody has to prove that precise wins. Ironforge and Gnomeregan have built things together for a long time, so you know exactly what I mean." } },
+      lines = { { id = "xdsham_default", text = "Ironforge and Gnomeregan have built things together for a long time, so you know exactly what I mean: gnomish engineering is precise, goblin engineering is loud, and somebody has to prove that precise wins!" } },
       choices = {
         { text = "Win it fairly, Wizzle. No gusts from me.", next = "BACK", reply = "Oh, thank you, that's very sporting of you, and if I win, I'll make sure to mention your restraint.", fx = { align = { honor = 1 } } },
         { text = "One little gust couldn't hurt. For the Alliance.", next = "BACK", reply = "That's very kind, but no, no, no, the whole point is to prove precision wins, not wind, though I'm touched.", fx = { align = { honor = -1 } } },
@@ -905,14 +905,14 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Fairly is the goal, and Daisy keeps the times very strictly, but the goblins do love a shortcut, and between you and me, we've answered one or two with shortcuts of our own. It's all in good fun, mostly, until someone's car catches fire." } },
       choices = {
-        { text = "Win it fairly, or the victory means nothing.", next = "BACK", reply = "That's what I keep telling everyone, though I admit we've answered a shortcut or two with one of our own.", fx = { align = { honor = 1 } } },
+        { text = "Win it fairly, or the victory means nothing.", next = "BACK", reply = "Agreed, though I admit we've answered a shortcut or two with one of our own.", fx = { align = { honor = 1 } } },
         { text = "If the goblins cheat, beat them at their own game.", next = "BACK", reply = "Oh, we try, but the goblins are very, very good at it, and we keep getting our own tricks backwards.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because everything is machinery if you look closely enough, or at least that's what they taught us in Gnomeregan. I imagine a druid is a very clever machine that doesn't know it, and I mean that as the highest compliment I have." } },
+      lines = { { id = "xdruid_default", text = "Gnomeregan taught us that everything is machinery if you look closely enough. I imagine a druid is a very clever machine that doesn't know it, and I mean that as the highest compliment I have." } },
       choices = {
         { text = "Measure away. Understanding never hurt anyone.", next = "BACK", reply = "Thank you, and I'll start with your pulse and then move on to your spellcasting, if you'll allow it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Nature isn't a machine. Some things can't be measured.", next = "BACK", reply = "You may be right, though I'd still like to try, purely in the interests of science, with your permission.", fx = { align = { order = 1 } } },
@@ -930,7 +930,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because gnomish engineering is precise and goblin engineering is loud, and somebody has to prove that precise wins. I know the Horde favours the goblins, but a good machine is a good machine, and I'd like you to see ours run." } },
+      lines = { { id = "xhsham_default", text = "Somebody has to prove that precise beats loud, and it may as well be us! I know the Horde favours the goblins, but a good machine is a good machine, and I'd like you to see ours run." } },
       choices = {
         { text = "I'll keep the winds out of it. Win it fairly.", next = "BACK", reply = "Thank you, and I'm grateful, because a win's only worth having if I know the car did it on its own.", fx = { align = { order = 1 } } },
         { text = "For the right price, the winds might shift.", next = "BACK", reply = "No, no, thank you, though I admire the business sense, and I'll tell Pozzik you'd make a fine goblin.", fx = { align = { order = -1 } } },

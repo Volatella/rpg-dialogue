@@ -72,12 +72,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Shadow's in no hurry, and neither am I." },
-        { id = "h_again2", text = "Ask. I'm listening, and so is she." },
+        { id = "h_again2", text = "I'm listening, and so is she." },
         { id = "h_again3", text = "Shadow's put her head back down, so I suppose you're staying. Go on." },
       },
       choices = {
         { text = "Mercy toward a beast is the kaldorei way.", next = "BACK", reply = "It is. Durgan understood that.", fx = { align = { light = 1 } } },
-        { text = "A beast that attacks deserves to die.", next = "BACK", reply = "Then you would have killed the bear. Go.", fx = { align = { light = -1 } } },
+        { text = "A beast that attacks deserves to die.", next = "BACK", reply = "And you would have killed the bear. Go.", fx = { align = { light = -1 } } },
         { text = "Thundris says Slate growls at Durgan longer every night.", next = "durgan_end",
           when = { class = "HUNTER", thread = { id = "hun_alliance", beat = "b2_dorion", state = "unfolding" },
                    any = { { thread = { id = "hun_alliance", beat = "b3_thundris" } }, { thread = { id = "hun_alliance", beat = "b3_daera" } } } } },
@@ -145,7 +145,7 @@ P:NPC {
     },
     bond_loss = {
       lines = {
-        { id = "bl_default", text = "Then you grieve it, properly, and you don't tame another until you've finished. I've seen hunters replace a companion the same day, and every beast they've had since has known it." },
+        { id = "bl_default", text = "You grieve it, properly, and you don't tame another until you've finished. I've seen hunters replace a companion the same day, and every beast they've had since has known it." },
       },
       choices = {
         { text = "Shadow's growing old. What will you do?", next = "bond_shadow" },
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll go alone with my companion, as the test asks.", next = "BACK", reply = "Good. Shadow would approve, and she rarely approves of anything.", fx = { align = { honor = 1 } } },
-        { text = "I'll find a way around the rules if I must.", next = "BACK", reply = "Then you'll have a bow, and Vartrus will know how you earned it, and so will you.", fx = { align = { honor = -1 } } },
+        { text = "I'll find a way around the rules if I must.", next = "BACK", reply = "You'll have a bow, and Vartrus will know how you earned it, and so will you.", fx = { align = { honor = -1 } } },
         { text = "Have you seen the bow yourself?", next = "hr_ancients2" },
       },
     },

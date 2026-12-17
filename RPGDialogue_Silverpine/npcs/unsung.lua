@@ -120,7 +120,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "y_default", text = "Because they grow without sunlight, they keep for weeks, and the dead can eat them without trouble. Before I died I grew turnips, and frankly, mushrooms are much better company." } },
+      lines = { { id = "y_default", text = "Before I died I grew turnips. Frankly, mushrooms are much better company: they grow without sunlight, they keep for weeks, and the dead can eat them without trouble." } },
       choices = { { text = "Ha! Turnips never did talk back. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xhsham = {
@@ -136,7 +136,7 @@ P:NPC {
       big = true,
       lines = { { id = "dq_default", text = "Some of them, I think, because the ones off the crypt walls are a funny colour, and those I sell only to the apothecaries. The ones from the old logs by the lake are clean as you like, so buy those, dear, and don't ask about the others." } },
       choices = {
-        { text = "Then sell only the clean ones, Gwyn, and mark the rest.", next = "BACK", reply = "That's what I've been doing, dear, mostly. You're kinder than the apothecaries, I'll say that.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then sell only the clean ones, Gwyn, and mark the rest.", next = "BACK", reply = "I've been doing just that, dear, mostly. You're kinder than the apothecaries, I'll say that.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Sell them all. The buyer can take care.", next = "BACK", reply = "Caveat emptor, as my mother used to say. Still, I'd rather not lose any more customers.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -226,7 +226,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A proper shirt under the mail, so it doesn't chafe, and a cloak that isn't held together with worgen hair. I can't make you plate, but I can make you look as though you meant to come out of the house today." } },
       choices = {
         { text = "Sew me something decent, then, Andrea.", next = "BACK", reply = "Decent is all I make, dear. Come back in two days and you'll have the finest shirt in Silverpine.", fx = { align = { order = 1 } } },
-        { text = "Mail and blood are all a warrior needs to wear.", next = "BACK", reply = "Then you'll chafe and bleed and come back to me in a week. I'll keep a shirt ready.", fx = { align = { order = -1 } } },
+        { text = "Mail and blood are all a warrior needs to wear.", next = "BACK", reply = "Chafe and bleed, then, and come back to me in a week. I'll keep a shirt ready.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -386,7 +386,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "More than the Sepulcher likes to count. The worgen take the ones who stray south, the gnolls take the careless ones in the Dead Fields, and the bogs take whoever's left. If you're the praying kind, pray for the ones who set out tomorrow, because the ones who set out last week are past it." } },
+      lines = { { id = "xhpriest_default", text = "Too many, more than the Sepulcher likes to count. The worgen take the ones who stray south, the gnolls take the careless ones in the Dead Fields, and the bogs take whoever's left. If you're the praying kind, pray for the ones who set out tomorrow, because the ones who set out last week are past it." } },
       choices = {
         { text = "Then I'll pray for tomorrow's travellers, and walk with some.", next = "BACK", reply = "Good. They'll be glad of the company, and I'll stop counting heads every morning.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fools who wander off the road deserve the bogs.", next = "BACK", reply = "Maybe they do, but they're still my customers, and I'd rather they kept walking, living or not.", fx = { align = { light = -1 } } },

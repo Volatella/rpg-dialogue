@@ -68,7 +68,7 @@ P:NPC {
           text = "A troll, and you'll know your way around a fish, I'd guess. Sit down, I want an opinion on this stew from someone who's eaten worse." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I stir the pot, and mind the sawtooth claws on the table." },
+        { id = "h_again", text = "Talk while I stir the pot, and mind the sawtooth claws on the table." },
         { id = "h_again2", text = "Anything more? Talk while I stir, because this pot burns the moment I look away." },
       },
       choices = {

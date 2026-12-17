@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "We did, and he was the first to fall, because the Syndicate knew to aim at the one calling the lightning. If the spirits could not save him, I have to wonder whether these hills are too full of the dead for them to hear us." } },
       choices = {
-        { text = "Then I'll honor him by freeing your brothers.", next = "BACK", reply = "Then you honor all of us. Drull and Tog'thar are strong, and if they still breathe, they'll fight beside you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll honor him by freeing your brothers.", next = "BACK", reply = "You honor all of us. Drull and Tog'thar are strong, and if they still breathe, they'll fight beside you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Next time I'll knife the Syndicate before they nock an arrow.", next = "BACK", reply = "Hah, that is how the Syndicate fought us, and I can't say it's wrong. Strike first, and strike for my brother.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -140,8 +140,8 @@ P:NPC {
           text = "The Forsaken tell me you broke the Hillsbrad farms for Darthalia. They fight cold, these dead ones, but I hear you fought with fire in your blood, and that is how it should be done." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I sharpen; an orc's blade should never be duller than his tongue." },
-        { id = "h_again2", text = "Go on, I'm listening. This blade's got more nicks than a quilboar's hide, so I'll be at it a while." },
+        { id = "h_again", text = "Talk while I sharpen; an orc's blade should never be duller than his tongue." },
+        { id = "h_again2", text = "I'm listening. This blade's got more nicks than a quilboar's hide, so I'll be at it a while." },
       },
       choices = {
         { text = "Would a druid have saved them, Krusk?", next = "druid_q", when = { class = "DRUID" } },
@@ -167,7 +167,7 @@ P:NPC {
       lines = { { id = "a_default", text = "We went in to look around and they were waiting, more humans than we'd ever seen in one place outside a war. We fought well, and it made no difference; they took the ones who fell, and I ran, and that shame burns hotter than any wound." },
         { id = "a_freed", when = { questDone = TODO_QUEST("The Rescue") }, text = "We went in to look around and they were waiting, more than we'd ever seen outside a war. Drull and Tog'thar are free now, thanks to you, but I still see that courtyard when I sleep." } },
       choices = {
-        { text = "Running kept you alive to free them.", next = "BACK", reply = "That's what I tell myself in the long hours. It doesn't make the shame lighter, but it makes it useful.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Running kept you alive to free them.", next = "BACK", reply = "In the long hours, I try to believe it. It doesn't make the shame lighter, but it makes it useful.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "An orc stands with his brothers, even to the end.", next = "BACK", reply = "I know it, and I will carry that until I bring them home. Do not think I have forgotten it for a single night.", fx = { align = { honor = 1 }, affinity = -1 } },
         { text = "These Syndicate fight like more than common bandits.", next = "syndicate" },
       },
@@ -203,7 +203,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     camp = {
-      lines = { { id = "c_default", text = "Then you know why I couldn't leave them there. Nobody of ours goes back into a cage while I can still stand." } },
+      lines = { { id = "c_default", text = "Aye, you understand why I couldn't leave them there. Nobody of ours goes back into a cage while I can still stand." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     scourge = {
@@ -325,8 +325,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin. Helcular hated your kind, and I suspect you'd hate what I'm doing here, so let's agree not to stand too close to each other." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick; I have rites to study." },
-        { id = "h_again2", text = "Ask, and then help me." },
+        { id = "h_again", text = "Be quick; I have rites to study." },
+        { id = "h_again2", text = "Then help me, please." },
       },
       choices = {
         { text = "Raising Helcular binds his spirit against its will. Have you considered that?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -372,7 +372,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     warlock = {
-      lines = { { id = "w_default", text = "Then you'll know the rod is the key and the grave is the lock. Nobody in Southshore will recognize what's happening until the dead are already standing." } },
+      lines = { { id = "w_default", text = "The rod is the key and the grave is the lock. Nobody in Southshore will recognize what's happening until the dead are already standing." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     priest = {
@@ -437,7 +437,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I was busy, and they were quiet, and that's all I'll say on it. Dun Garok's dwarves know these hills better than we do, I'll admit it, but they don't know them as well as a tauren nose would." } },
       choices = {
         { text = "I'll help you track them. A guard needs his gear.", next = "BACK", reply = "Would you? I'd be grateful, and I'd be less of a joke at the gate. Mind the dwarves; they're quiet.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A guard who loses his gear should earn it back himself.", next = "BACK", reply = "That's what the High Executor said too, word for word. I suppose I'll start earning it back, then, one step at a time.", fx = { align = { honor = -1 } } },
+        { text = "A guard who loses his gear should earn it back himself.", next = "BACK", reply = "The High Executor said so too, word for word. I suppose I'll start earning it back, then, one step at a time.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -561,7 +561,7 @@ P:NPC {
       big = true,
       lines = { { id = "t_default", text = "Samsa, who collects skulls at the gate, asks if I'd like to borrow one to throw. Apothecary Lydon asked if he could study my embarrassment, since he hasn't felt any in years." } },
       choices = {
-        { text = "Laugh with them. It's the best defense.", next = "BACK", reply = "That's what the old soldiers say, and I'm trying, honestly I am. It's hard to laugh when Samsa keeps it up all day.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Laugh with them. It's the best defense.", next = "BACK", reply = "Old soldiers swear by it, and I'm trying, honestly I am. It's hard to laugh when Samsa keeps it up all day.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "A guard who loses his weapon should be disciplined.", next = "BACK", reply = "You and the High Executor, both. I'd take the discipline over another week of Samsa's jokes.", fx = { align = { order = 1 }, affinity = -2 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -659,7 +659,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because I'm stuck at this post while everyone else gets to fight, and skulls are the closest thing I have to a war story. I've got a dozen now, and I've named most of them, which the others find unsettling." } },
+      lines = { { id = "xrogue_default", text = "Stuck at this post while everyone else fights, what else would I collect? Skulls are the closest thing I have to a war story. I've got a dozen now, and I've named most of them, which the others find unsettling." } },
       choices = {
         { text = "Collecting skulls is no way to honor a fight.", next = "BACK", reply = "Maybe not, but it's the only fight I'm allowed. Come back when you've stood at this post for a month.", fx = { align = { honor = 1 } } },
         { text = "A trophy is a trophy. I'll bring you more.", next = "BACK", reply = "There's a friend! I'll keep a space on the shelf for whatever you bring.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -699,7 +699,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I have nowhere to be." },
-        { id = "h_again2", text = "Go on, tell me about the fighting. The most action I've seen this week was a rat in the grain store, and the rat won." },
+        { id = "h_again2", text = "Tell me about the fighting. The most action I've seen this week was a rat in the grain store, and the rat won." },
       },
       choices = {
         { text = "Southshore's guards are soft. Let me test them.", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
@@ -719,7 +719,7 @@ P:NPC {
     },
     skulls = {
       big = true,
-      lines = { { id = "s_default", text = "Because they did it to us first, in the plague years, tossing our bodies on carts and burning them in heaps. A skull on my wall is the most dignity any human ever showed one of us." } },
+      lines = { { id = "s_default", text = "Dignity, little as it is. In the plague years they tossed our bodies on carts and burned them in heaps. A skull on my wall is more respect than any human ever showed one of us." } },
       choices = {
         { text = "Fair trade. Every skull is a debt repaid.", next = "BACK", reply = "That's how I see it. The farmer on the end there owes me an arm, and he's paying it off slowly.", fx = { align = { light = -1 }, affinity = 2 } },
         { text = "There's no dignity in it. It's plain desecration.", next = "BACK", reply = "Desecration is what they did to us on those carts, so don't lecture me about it. I'll keep my skulls.", fx = { align = { light = 1 }, affinity = -2 } },
@@ -743,7 +743,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "I'm sure they are, and I'm sure you'd enjoy it, but the High Executor wants raids planned, not wandered into. Ask her first, and then go and test them as hard as you like." } },
       choices = {
         { text = "Understood. I'll ask before I strike.", next = "BACK", reply = "Good. Darthalia likes a soldier who asks, and she likes one who comes back even more.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I don't wait for permission to fight humans.", next = "BACK", reply = "Then you'll answer to the High Executor when you get back, if you get back. Don't say I didn't warn you.", fx = { align = { order = -1 } } },
+        { text = "I don't wait for permission to fight humans.", next = "BACK", reply = "You'll answer to the High Executor when you get back, if you get back. Don't say I didn't warn you.", fx = { align = { order = -1 } } },
       },
     },
     living = {
@@ -827,7 +827,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Watch for their magi, who throw fire from the back of the mound while the brutes swing clubs at the front. Kill the magi first and the rest fall apart, or so Drum Fel, who holds Hammerfall, tells me, and he's lived long enough to be right about these things." } },
       choices = {
         { text = "I'll take their magi first, as Drum Fel advises.", next = "BACK", reply = "Good. Drum Fel has buried enough recruits who forgot that advice.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll hit whatever's closest. Plans don't survive ogres.", next = "BACK", reply = "That's what the last fool said too. I'll put his name and yours in the same ledger.", fx = { align = { order = -1 } } },
+        { text = "I'll hit whatever's closest. Plans don't survive ogres.", next = "BACK", reply = "The last fool said so too. I'll put his name and yours in the same ledger.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -842,7 +842,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "That's what I'd like to know, since they've been moving men around the Arathi Highlands like they mean to finish the orcs off for good. A rogue who came back with their plans would be worth a dozen warriors to me." } },
+      lines = { { id = "xrogue_default", text = "I'd like to know that myself, since they've been moving men around the Arathi Highlands like they mean to finish the orcs off for good. A rogue who came back with their plans would be worth a dozen warriors to me." } },
       choices = {
         { text = "I'll find their plans and bring them back.", next = "BACK", reply = "Good. Bring me something worth reading, and I'll make sure it gets to someone who can use it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the orcs handle Hammerfall themselves.", next = "BACK", reply = "Then the orcs will die, and the Alliance will come for Tarren Mill next. Think that through before you walk away.", fx = { align = { order = -1 } } },
@@ -909,7 +909,7 @@ P:NPC {
       },
     },
     why_test = {
-      lines = { { id = "wt_default", text = "Because the mound is a better judge than I am, and the ogres don't stop to be polite. If you can handle their enforcers, you can handle Hammerfall." } },
+      lines = { { id = "wt_default", text = "Waste my time on you? The mound is a better judge than I am, and the ogres don't stop to be polite. Handle their enforcers, and you can handle Hammerfall." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     hammerfall = {
@@ -1039,9 +1039,9 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a bat hears everything, and loud riders give them headaches, which makes them cranky in the air. You'll get a smoother flight than most, and you'll land where you meant to, which isn't something I can promise the orcs." } },
+      lines = { { id = "xrogue_default", text = "Ever had someone shout in your ear for an hour? A bat hears everything, and loud riders make them cranky in the air. You'll get a smoother flight than most, and you'll land where you meant to, which is more than I can promise the orcs." } },
       choices = {
-        { text = "I'll treat them gently. They deserve a quiet rider.", next = "BACK", reply = "Then you'll be their favourite rider today. Bats remember a gentle hand.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll treat them gently. They deserve a quiet rider.", next = "BACK", reply = "They'll love you for it. Bats remember a gentle hand.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A mount is a mount. It goes where I say.", next = "BACK", reply = "It goes where you say until it doesn't. Hold on tight over Lordamere.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Zarise.", next = "BACK" },
       },
@@ -1189,8 +1189,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Bandages, which surprises the Deathguards, since they've forgotten how much the living bleed. The orcs who pass through on the way to Hammerfall buy them by the armful, and I've started ordering more from the Undercity just to keep up." } },
       choices = {
-        { text = "A good soldier carries supplies. Readiness wins wars.", next = "BACK", reply = "That's what I keep telling the Deathguards. They nod, and then they come back missing an arm.", fx = { align = { order = 1 } } },
-        { text = "Real warriors fight through it. Bandages are for later.", next = "BACK", reply = "Then you'll come back to me for them afterwards, I expect. I'll keep the shelf stocked.", fx = { align = { order = -1 } } },
+        { text = "A good soldier carries supplies. Readiness wins wars.", next = "BACK", reply = "Try telling the Deathguards. They nod, and then they come back missing an arm.", fx = { align = { order = 1 } } },
+        { text = "Real warriors fight through it. Bandages are for later.", next = "BACK", reply = "Afterwards, then, I expect. I'll keep the shelf stocked.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Kayren.", next = "BACK" },
       },
     },
@@ -1223,7 +1223,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the apothecaries burn them all night, and the Deathguards like a light at their posts even though they can see perfectly well in the dark. Habit, I suppose, or something they miss from when they were alive." } },
+      lines = { { id = "xmage_default", text = "Habit, I suppose, or something they miss from when they were alive. The apothecaries burn them all night, and the Deathguards like a light at their posts, though they can see perfectly well in the dark." } },
       choices = {
         { text = "Keep the candles for them. Some habits are worth keeping.", next = "BACK", reply = "I thought so too. Some of them still light a candle for the dead they knew.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The dead don't need light. Sell them to the living.", next = "BACK", reply = "The living buy plenty too, but the dead buy more. I'll keep both happy.", fx = { align = { light = -1 } } },
@@ -1283,8 +1283,8 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "Arrows and shot are on the middle shelf, and I'd ask {pet} to keep its nose away from the bottom one, where the poisons are. A hunter who buys from me comes back, and I'd like your companion to come back with you." },
       },
       choices = {
-        { text = "I'll shop here, then, and keep coming back.", next = "BACK", reply = "Then you'll be one of my regulars, and I'll keep the arrows sharp for you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll buy where it's cheapest, not where it's friendly.", next = "BACK", reply = "Then you'll find me cheapest more often than not, though I'd like to think friendliness counts for something.", fx = { align = { order = -1 } } },
+        { text = "I'll shop here, then, and keep coming back.", next = "BACK", reply = "A regular! I'll keep the arrows sharp for you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll buy where it's cheapest, not where it's friendly.", next = "BACK", reply = "More often than not, that's me, though I'd like to think friendliness counts for something.", fx = { align = { order = -1 } } },
       },
     },
     dead = {

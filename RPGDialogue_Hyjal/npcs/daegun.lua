@@ -97,7 +97,7 @@ P:NPC {
           text = "A druid. Your kind tends the mountain and mine cleans it, and I think we will get along, if you do not lecture me about the fires." },
       },
       again = {
-        { id = "h_again", text = "Ask what you need. I am listening, and a blademaster's ears are as sharp as his edge." },
+        { id = "h_again", text = "I am listening, and a blademaster's ears are as sharp as his edge." },
         { id = "h_again2", text = "There is more you want to know. Speak plainly; I prefer it." },
       },
       choices = {
@@ -118,7 +118,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "w_default", text = "Because the Legion made my people its slaves, and on this mountain we finally stood against it. We won, but the ones who ran were never hunted down, and a war that leaves its enemy breathing is not over, only resting." },
+        { id = "w_default", text = "A war that leaves its enemy breathing is not over, only resting. On this mountain we finally stood against the Legion that made my people its slaves, and we won, but the ones who ran were never hunted down." },
       },
       choices = {
         { text = "Is this vengeance, or duty?", next = "why_vengeance" },
@@ -232,7 +232,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience is the harder strength.", next = "BACK", reply = "It is. Few young warriors believe it until someone calmer than they are opens them up, and I would rather you learned it from me.", fx = { align = { order = 1 } } },
-        { text = "I'd rather strike first and keep striking.", next = "BACK", reply = "Then you will win many fights and lose the last one, young warrior, and I hope you learn otherwise before that one finds you.", fx = { align = { order = -1 } } },
+        { text = "I'd rather strike first and keep striking.", next = "BACK", reply = "You will win many fights and lose the last one, young warrior, and I hope you learn otherwise before that one finds you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -249,7 +249,7 @@ P:NPC {
         { id = "xa_default", text = "We did. Your sorceress brought her people over the sea, and Thrall brought ours, and the night elves held the summit while we held the slopes. Now your people and mine kill each other in Ashenvale over firewood, and I wonder sometimes what the dead would make of it." },
       },
       choices = {
-        { text = "I'd fight beside the Horde again, gladly.", next = "BACK", reply = "Then you are rarer than you know, friend, and if we ever stand on the same field again, I will be glad to see you on my side of it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd fight beside the Horde again, gladly.", next = "BACK", reply = "Rarer than you know, friend, and if we ever stand on the same field again, I will be glad to see you on my side of it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hyjal was one battle. Ashenvale is the war.", next = "BACK", reply = "You are probably right, and that is what grieves me, because I bled on this mountain beside your people and now I am told to forget it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -284,14 +284,14 @@ P:NPC {
       },
       choices = {
         { text = "I command them. If one forgets that, I remind it slowly.", next = "BACK", reply = "That is what Gul'dan's warlocks told us, too, every one of them, and I watched what they became, so forgive me if I keep my hand near my blade.", fx = { align = { light = -1 } } },
-        { text = "I know the price. I'll pay it carefully.", next = "BACK", reply = "Then you are wiser than my people were, and I will trust you a little, though the demons on this mountain will test that promise.", fx = { align = { light = 1 } } },
+        { text = "I know the price. I'll pay it carefully.", next = "BACK", reply = "Wiser than my people were, and I will trust you a little, though the demons on this mountain will test that promise.", fx = { align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     xorc = {
       big = true,
       lines = {
-        { id = "xo_default", text = "Because Orgrimmar has its own wars, and I could not ask anyone to carry my debts up a mountain. Hellscream broke the blood-curse with his own life, and I think every one of us owes the Legion something for that." },
+        { id = "xo_default", text = "My debts are mine to carry up a mountain, and Orgrimmar has its own wars. Hellscream broke the blood-curse with his own life, and I think every one of us owes the Legion something for that." },
       },
       choices = {
         { text = "Then I'll stand with you. That's the Horde.", next = "BACK", reply = "Lok'tar, then, and I am not too proud to say it warms me, because the fires are lonely up here and the debt is heavier with only one to carry it.", fx = { affinity = 1, align = { honor = 1 } } },

@@ -79,7 +79,7 @@ P:NPC {
     xforsaken = {
       lines = { { id = "xforsaken_default", text = "The alchemist laughs too much and collects things that should be burned. But the Horde has made them allies, and an ally is an ally. Do you trust them?" } },
       choices = {
-        { text = "They're Horde. That's enough for me.", next = "BACK", reply = "Then you are a better ally than I am. I will try to match you.", fx = { align = { order = 1 } } },
+        { text = "They're Horde. That's enough for me.", next = "BACK", reply = "A better ally than I am, then. I will try to match you.", fx = { align = { order = 1 } } },
         { text = "No. I watch them as I watch the demons.", next = "BACK", reply = "Quietly, then. Do not let the warchief's people hear you.", fx = { align = { order = -1 } } },
       },
     },
@@ -97,8 +97,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Altsoba of the Ragetotem. I sell weapons to those who pass through Bloodvenom Post, and I keep them sharp, because in Felwood a dull blade is a death sentence." },
       },
       again = {
-        { id = "h_again", text = "What else, young one? My whetstone is never far from my hand." },
-        { id = "h_again2", text = "Speak. I am listening, though my hands are busy." },
+        { id = "h_again", text = "My whetstone is never far from my hand, young one." },
+        { id = "h_again2", text = "I am listening, though my hands are busy." },
       },
       choices = {
         { text = "How did you come to Bloodvenom Post?", next = "xcame" },
@@ -190,7 +190,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Nightwind, and in life I walked these woods when they were green and whole. Now the festival brings me back to see them poisoned, and still I come." } },
       again = {
         { id = "h_again", text = "What more, traveller? The river does not sleep, and neither do I." },
-        { id = "h_again2", text = "Speak. The demons have long ears in these woods." },
+        { id = "h_again2", text = "Quietly, now. The demons have long ears in these woods." },
       },
       choices = {
         { text = "Why rest in a forest so poisoned?", next = "nw_poison" },
@@ -206,7 +206,7 @@ P:NPC {
     },
     nw_poison = {
       lines = {
-        { id = "nwp_default", narr = "The spirit lays a pale hand on the twisted bark of a nearby tree.", text = "Because it was not always poisoned, traveller. This was Felwood before it had that name, green and deep and full of furbolg song. The demons fouled it in the war at Hyjal. If the elders abandon a land when it sickens, who will remember what it was meant to be?" },
+        { id = "nwp_default", narr = "The spirit lays a pale hand on the twisted bark of a nearby tree.", text = "Green and deep and full of furbolg song: that was this land before it had the name Felwood, traveller, until the demons fouled it in the war at Hyjal. It was not always poisoned. If the elders abandon a land when it sickens, who will remember what it was meant to be?" },
       },
       choices = {
         { text = "Can it be healed?", next = "nw_po_heal" },
@@ -267,7 +267,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because those who loved a place should not abandon it in its grief. If I remember Felwood as it was, then something of it survives." } },
+      lines = { { id = "w_default", text = "Would you leave a friend alone in grief? Those who loved a place should not abandon it in its grief either. If I remember Felwood as it was, then something of it survives." } },
       choices = { { text = "A fine reason. Something else.", next = "BACK" } },
     },
     hope = {
@@ -306,7 +306,7 @@ P:NPC {
       },
     },
     festival2 = {
-      lines = { { id = "fs2_default", text = "Because no one else will. The other elders keep watch over cities and great halls, where a blessing is easy to give. Felwood needs one more than any of them, and I would not have the ancestors look down and see it forgotten by their own children." } },
+      lines = { { id = "fs2_default", text = "Look around and count the other elders here, traveller. There are none. They keep watch over cities and great halls, where a blessing is easy to give, yet Felwood needs one more than any of them, and I would not have the ancestors look down and see it forgotten by their own children." } },
       choices = {
         { text = "I'm a night elf. Thank you for not forgetting.", next = "festival3", when = { race = "NightElf" } },
         { text = "Can we turn to something else, then?", next = "BACK" },
@@ -373,7 +373,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "The Shadow Council kept me in a cage and killed my friend Trey Lightforge in front of me. Their warlock Rakaiah did it, and she's still down there, gloating over his sword." },
       },
-      again = { { id = "h_again", text = "Ask what you need to. Then go and finish it." } },
+      again = { { id = "h_again", text = "Tell me what you need, then go and finish it." } },
       choices = {
         { text = "How long were you held in Shadow Hold?", next = "yark_long" },
         { text = "I'm a Sentinel's {g:brother|sister} too. What do you need?", next = "yark_elf", when = { race = "NightElf" } },
@@ -406,7 +406,7 @@ P:NPC {
       choices = { { text = "Then Darnassus will hear it. Something else.", next = "BACK" } },
     },
     light = {
-      lines = { { id = "li_default", text = "Then you know what he was. Trey used to say the Light didn't care whether you prayed to it or to Elune, so long as you stood up when it counted. Stand up for him down there." } },
+      lines = { { id = "li_default", text = "You know what he was, then. Trey used to say the Light didn't care whether you prayed to it or to Elune, so long as you stood up when it counted. Stand up for him down there." } },
       choices = { { text = "I will. Something else.", next = "BACK" } },
     },
     rakaiah = {

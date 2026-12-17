@@ -87,8 +87,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Vaelastrasz, consort of the red flight, and I came to this lair to stop Nefarian's work. He captured me instead and fed his corruption into my blood, so that I would guard his halls against the very heroes I hoped to aid." },
       },
       again = {
-        { id = "h_again", text = "Speak quickly. I cannot hold it back much longer." },
-        { id = "h_again2", text = "Ask, while I am still myself." },
+        { id = "h_again", text = "Hurry, for I cannot hold it back much longer." },
+        { id = "h_again2", text = "While I am still myself, I will answer." },
       },
       choices = {
         { text = "What is Nefarian making here?", next = "work" },
@@ -211,7 +211,7 @@ P:NPC {
         { id = "h_horde", when = { faction = "Horde" }, text = "The Horde, yes, Thrall's errand runners. Your warchief should have left the Blackrock clan in its mountain, because it was always mine." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. You will not leave with the answers." },
+        { id = "h_again", text = "By all means, pry. You will not leave with the answers." },
         { id = "h_again2", text = "Please, continue. I find mortal curiosity charming, in small doses." },
         { id = "h_again3", text = "Another question? How very brave of you." },
       },
@@ -315,7 +315,7 @@ P:NPC {
       },
     },
     chromaggus_fail = {
-      lines = { { id = "cf_default", text = "Because he cannot be taught, only aimed. Each flight's blood fights the others inside him, and his breath changes with his moods. A weapon that chooses its own edge is a curiosity, not an army." } },
+      lines = { { id = "cf_default", text = "A curiosity, not an army. He cannot be taught, only aimed; each flight's blood fights the others inside him, and his breath changes with his moods. A weapon that chooses its own edge is hardly a weapon at all." } },
       choices = {
         { text = "Then the true chromatic flight isn't finished.", next = "chromaggus_flight" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -370,7 +370,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "y_default", text = "Because I wanted to watch, of course. Your kind is so very interesting when it is desperate, and every hero who falls here teaches me something new for my experiments." } },
+      lines = { { id = "y_default", text = "Why else keep a gallery? Your kind is so very interesting when it is desperate, and every hero who falls here teaches me something new for my experiments." } },
       choices = {
         { text = "Then watch closely now.", next = "end_fight" },
         { text = "Let me take this in another direction.", next = "BACK" },

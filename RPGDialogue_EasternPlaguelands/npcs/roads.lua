@@ -188,7 +188,7 @@ P:NPC {
         { text = "I've been through Stratholme, Carlin. Its masters are dead.", next = "xcl_strat", when = { cleared = "Stratholme" } },
         { text = "I'll leave you to your memories.", next = "END" },
       },
-      again = { { id = "h_again", text = "What else would you hear? I've little but stories now, but I've plenty of those." } },
+      again = { { id = "h_again", text = "I've little but stories now, but I've plenty of those." } },
     },
     xrogue = {
       big = true,
@@ -711,7 +711,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because knights keep going in and not coming out, and a device doesn't leave a widow behind when it fails. I'd much rather send a box full of holy vapour into that place than one more brave person, if I can help it." } },
+      lines = { { id = "xapala_default", text = "A device doesn't leave a widow behind when it fails! Knights keep going in and not coming out, and I'd much rather send a box full of holy vapour into that place than one more brave person, if I can help it." } },
       choices = {
         { text = "Some work only a knight can do.", next = "BACK", reply = "Some, yes, and I'd never pretend otherwise. But this work I'd rather leave to a box.", fx = { align = { honor = 1 } } },
         { text = "Cleverness saves lives. That's honour enough.", next = "BACK", reply = "Thank you! I'll tell the knights you said so, though they may not agree.", fx = { affinity = 1, align = { honor = -1 } } },

@@ -56,14 +56,14 @@ P:NPC {
           text = "Well, if it isn't a Stormpike born and raised in the snow! I'd know that frost-burn anywhere, {g:lad|lass}. Ye don't need my speech about the valley, for ye grew up listening to the Frostwolf horns same as I did." },
       },
       again = {
-        { id = "h_again", text = "What else is on yer mind? I've nowhere to be until the next batch of recruits wanders past." },
-        { id = "h_again2", text = "Go on, ask. Talking about the valley is the next best thing to being there." },
+        { id = "h_again", text = "Got more on yer mind? I've nowhere to be until the next batch of recruits wanders past." },
+        { id = "h_again2", text = "Talking about the valley is the next best thing to being there. What else?" },
         { id = "h_again3", text = "Something else? Out with it, then, before my beard freezes from memory alone." },
       },
       choices = {
-        { text = "Why does Ironforge care about a valley in Alterac?", next = "valley" },
+        { text = "What does Ironforge want with a valley in Alterac?", next = "valley" },
         { text = "Who are you fighting up there?", next = "foe" },
-        { text = "Why stand here in the city, and not up there?", next = "post" },
+        { text = "Shouldn't a Stormpike be up in the valley, not here?", next = "post" },
         { text = "I've got some of these Alterac marks.", next = "marks", when = { carrying = 20560 } },
         { text = "These marks of honor must mean something to the Guard.", next = "marks", when = { ["not"] = { carrying = 20560 } } },
         { text = "Who leads the Guard up there?", next = "officers" },
@@ -84,8 +84,8 @@ P:NPC {
     -- Why the dwarves are in Alterac
     valley = {
       lines = {
-        { id = "va_default", text = "Because there's iron in those hills the like of which Khaz Modan hasn't seen in a generation, and older things besides. Vanndar took the expedition up to dig and to study, and we built Dun Baldar so there'd be a roof over our heads while we did it." },
-        { id = "va_gnome", when = { race = "Gnome" }, text = "Because there's iron in those hills the like of which Khaz Modan hasn't seen in a generation, and a gnome could build a fair few contraptions out of it. Vanndar took the expedition up to dig and to study, and we built Dun Baldar to keep the snow off while we did." },
+        { id = "va_default", text = "There's ore in those hills the like of which Khaz Modan hasn't seen in a generation, lad, iron and plenty of it, and older things besides. Vanndar took the expedition up to dig and to study, and we built Dun Baldar so there'd be a roof over our heads while we did it." },
+        { id = "va_gnome", when = { race = "Gnome" }, text = "Ah, you'll like this part. There's iron in those hills the like of which Khaz Modan hasn't seen in a generation, and a gnome could build a fair few contraptions out of it. Vanndar took the expedition up to dig and to study, and we built Dun Baldar to keep the snow off while we did." },
       },
       choices = {
         { text = "What sort of older things?", next = "valley_relics" },
@@ -161,9 +161,9 @@ P:NPC {
     -- Why the emissary is in the capital
     post = {
       lines = {
-        { id = "po_default", text = "Because I took an axe in the knee at Stonehearth and Captain Stonehearth decided I'd do more good talking than limping. So I stand in the capitals and tell good folk where the fight is, and I'm better at it than I'd like to admit." },
-        { id = "po_ironforge", when = { zone = "Ironforge" }, text = "Because I took an axe in the knee at Stonehearth and the captain sent me home to recruit. In Ironforge that's an easy job, mind, since every second dwarf in the Commons has a cousin in the Stormpike already." },
-        { id = "po_darnassus", when = { zone = "Darnassus" }, text = "Because I took an axe in the knee at Stonehearth and the captain sent me as far from the snow as she could find. I'm not sure she meant it kindly, because I've not had a decent mug of stout since I set foot on this tree." },
+        { id = "po_default", text = "An axe at Stonehearth, right in this knee, and that was the end of my marchin'. Captain Stonehearth decided I'd do more good talking than limping. So I stand in the capitals and tell good folk where the fight is, and I'm better at it than I'd like to admit." },
+        { id = "po_ironforge", when = { zone = "Ironforge" }, text = "Took an axe in the knee at Stonehearth, and the captain packed me off home to recruit. In Ironforge that's an easy job, mind, since every second dwarf in the Commons has a cousin in the Stormpike already." },
+        { id = "po_darnassus", when = { zone = "Darnassus" }, text = "Ask my knee. It took an axe at Stonehearth, and the captain sent me as far from the snow as she could find. I'm not sure she meant it kindly, for I've not had a decent mug of stout since I set foot on this tree." },
       },
       choices = {
         { text = "Captain Stonehearth? Tell me about her.", next = "officers" },
@@ -234,7 +234,7 @@ P:NPC {
 
     -- Race
     k_dwarf = {
-      lines = { { id = "kd_default", text = "Because the Stormpike are Bronzebeards too, cousin, with Ironforge stone in Dun Baldar's walls and Ironforge ale in its cellars. If the orcs push us out of Alterac, the next fight is at the foot of Dun Morogh, an' I'd sooner it stayed in someone else's mountains." } },
+      lines = { { id = "kd_default", text = "Bleed for them? Cousin, the Stormpike are Bronzebeards too, with Ironforge stone in Dun Baldar's walls and Ironforge ale in its cellars. Let the orcs push us out of Alterac, an' the next fight is at the foot of Dun Morogh, and I'd sooner it stayed in someone else's mountains." } },
       choices = {
         { text = "Then I'll fight for my clan's cousins.", next = "BACK", fx = { affinity = 2 } },
         { text = "Dun Morogh can defend itself.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -313,7 +313,7 @@ P:NPC {
       },
     },
     xmage = {
-      lines = { { id = "xm_default", text = "More than ye'd think, for the towers and bunkers are won and lost with a bit of fire and a lot of patience. Captain Stonehearth is a mage herself, so ye'd find a friendly ear at the outpost if ye came north." } },
+      lines = { { id = "xm_default", text = "Plenty, for the towers and bunkers are won and lost with a bit of fire and a lot of patience. Captain Stonehearth is a mage herself, so ye'd find a friendly ear at the outpost if ye came north." } },
       choices = {
         { text = "Tell me more about Captain Stonehearth.", next = "officers_balinda" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -379,9 +379,9 @@ P:NPC {
           text = "{g:Brother|Sister}, you know the name Frostwolf, for every orc of the Horde knows it. Come and hear what the Stormpike do to the valley that kept our clan alive." },
       },
       again = {
-        { id = "h_again", text = "What else do you wish to know? I have time, and the spirits are patient." },
-        { id = "h_again2", text = "Speak. A Frostwolf gives a straight answer or none." },
-        { id = "h_again3", text = "Ask what you will. The valley is far, but I carry it with me." },
+        { id = "h_again", text = "I have time, and the spirits are patient." },
+        { id = "h_again2", text = "A Frostwolf gives a straight answer or none." },
+        { id = "h_again3", text = "The valley is far, but I carry it with me." },
       },
       choices = {
         { text = "How did the Frostwolves come to Alterac?", next = "clan" },
@@ -389,7 +389,7 @@ P:NPC {
         { text = "Who leads the clan now?", next = "drek" },
         { text = "I carry marks from the valley.", next = "marks", when = { carrying = 20560 } },
         { text = "What are these marks of honor?", next = "marks", when = { ["not"] = { carrying = 20560 } } },
-        { text = "Why are you here, and not in the valley?", next = "post" },
+        { text = "A Frostwolf in the city, so far from the snow?", next = "post" },
         { text = "I am an orc. What should the Frostwolves mean to me?", next = "k_orc", when = { race = "Orc" } },
         { text = "Why should a Darkspear fight for an orc clan's valley?", next = "k_troll", when = { race = "Troll" } },
         { text = "The Earth Mother does not love war, Frostwolf.", next = "k_tauren", when = { race = "Tauren" } },
@@ -407,13 +407,13 @@ P:NPC {
     clan = {
       lines = { { id = "cl_default", text = "We were sent there in chains of a kind, when Gul'dan cast our chieftain Durotan out of the Horde for speaking against him. Alterac was meant to be our grave, but the mountains took us in, and the white wolves taught us to live where no orc had lived before." } },
       choices = {
-        { text = "Why did Durotan speak against Gul'dan?", next = "clan_durotan" },
+        { text = "What made Durotan speak against Gul'dan?", next = "clan_durotan" },
         { text = "How did your clan win the wolves over?", next = "clan_wolves" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     clan_durotan = {
-      lines = { { id = "cd_default", text = "Because he saw what Gul'dan's warlocks were doing to our people and to our world, and he would not keep silent about it. He left Alterac to warn the Horde, and he and his mate never came home, but their son did." } },
+      lines = { { id = "cd_default", text = "Silence was never in him. Durotan saw what Gul'dan's warlocks were doing to our people and to our world, and he left Alterac to warn the Horde. He and his mate never came home, but their son did." } },
       choices = {
         { text = "Their son. You mean Thrall.", next = "clan_thrall" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -502,8 +502,8 @@ P:NPC {
     -- Why the emissary is here
     post = {
       lines = {
-        { id = "po_default", text = "Because the clan alone cannot hold the valley, and Drek'Thar sent some of us south to call on the whole Horde. I would rather be on the walls of the keep, but a Frostwolf goes where the elders send." },
-        { id = "po_undercity", when = { zone = "Undercity" }, text = "Because the clan alone cannot hold the valley, and Drek'Thar sent me here where the Forsaken keep their city. It is not where I would choose to stand, but the Dark Lady's people fight without fear, and the clan needs that." },
+        { id = "po_default", text = "Drek'Thar knows the clan alone cannot hold the valley, so he sent some of us south to call on the whole Horde. I would rather be on the walls of the keep, but a Frostwolf goes where the elders send." },
+        { id = "po_undercity", when = { zone = "Undercity" }, text = "Drek'Thar sent me here, where the Forsaken keep their city, to ask for help the clan cannot do without. It is not where I would choose to stand, but the Dark Lady's people fight without fear, and the clan needs that." },
       },
       choices = {
         { text = "Do you miss the mountains?", next = "post_miss" },
@@ -541,7 +541,7 @@ P:NPC {
       big = true,
       lines = { { id = "mh_default", text = "Good, for the marks are only the proof, not the purpose. Still, I have seen warriors come to the valley only to fill their packs, and I wonder sometimes whether they would fight at all if there were nothing to carry home." } },
       choices = {
-        { text = "Honor comes from the fight itself. The marks mean nothing.", next = "BACK", reply = "Then you understand the valley as my father did, and I would stand beside you at the Iceblood line without asking what you hoped to carry home.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Honor comes from the fight itself. The marks mean nothing.", next = "BACK", reply = "My father understood the valley the same way, and I would stand beside you at the Iceblood line without asking what you hoped to carry home.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A warrior should be paid. Even the clan knows that.", next = "BACK", reply = "The clan knows it, and I will not pretend a warrior's family eats honor, but take care the coin does not become the reason you lift the axe at all.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -556,7 +556,7 @@ P:NPC {
       },
     },
     k_troll = {
-      lines = { { id = "kt_default", text = "Because the Warchief gave your people a home when no one else would, and that debt runs through every Frostwolf. Besides, I have heard that Darkspear trolls do not mind the cold so long as there is something to throw a spear at." } },
+      lines = { { id = "kt_default", text = "Ask yourself who gave your people a home when no one else would. The Warchief did, and he is Durotan's son, so that debt is paid in this valley as much as anywhere. Besides, I have heard that Darkspear trolls do not mind the cold so long as there is something to throw a spear at." } },
       choices = {
         { text = "Da cold, I can bear. Da dwarves, I can spear.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
         { text = "The Darkspear pay their debts. I'll go.", next = "BACK", fx = { affinity = 1 } },

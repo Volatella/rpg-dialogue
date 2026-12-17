@@ -63,13 +63,13 @@ P:NPC {
           text = "The Sentinels let me keep a desk up here among the trees, though I don't think they've ever once read my reports. Warsong Gulch is their fight, they tell me, and Alterac is the dwarves' problem." },
       },
       again = {
-        { id = "h_again", text = "What else, soldier? The reports won't read themselves, but they can wait a moment." },
-        { id = "h_again2", text = "Go on. I've time for anyone who's been to the front." },
-        { id = "h_again3", text = "Ask, then, and I'll answer as straight as an old officer can." },
+        { id = "h_again", text = "The reports won't read themselves, soldier, but they can wait a moment." },
+        { id = "h_again2", text = "I've time for anyone who's been to the front." },
+        { id = "h_again3", text = "Straight answers are what an old officer has left, so try me." },
       },
       choices = {
         { text = "I have all three marks, General.", next = "turnin", when = ALL_MARKS },
-        { text = "Why do you want a mark from every battleground?", next = "task" },
+        { text = "A mark from every battleground? That's asking a lot.", next = "task" },
         { text = "Three fronts, one war? It doesn't feel that way.", next = "fronts" },
         { text = "This feels more like a bloody game with ranks than a war.", next = "sport" },
         { text = "Tell me about the battlegrounds themselves.", next = "fields" },
@@ -100,7 +100,7 @@ P:NPC {
     -- What he wants
     task = {
       lines = {
-        { id = "tk_default", text = "Because any fool can win the same fight a hundred times over, and most of them do. A soldier who's carried a flag in Ashenvale, held a mine in Arathi and marched on Dun Baldar knows this war, and I want those soldiers counted." },
+        { id = "tk_default", text = "Any fool can win the same fight a hundred times over, and most of them do; I've seen too many of that kind. A soldier who's carried a flag in Ashenvale, held a mine in Arathi and marched on Dun Baldar knows this war, and I want those soldiers counted." },
         { id = "tk_quest", when = { questActive = TODO_QUEST("Concerted Efforts") }, text = "You've already taken the order, so you know what I'm after: one mark from each field, carried in by the same hands. I want those soldiers counted, because they're the only ones who see the whole war." },
       },
       choices = {
@@ -244,12 +244,12 @@ P:NPC {
     wsg = {
       lines = { { id = "wsg_default", text = "The Warsong Outriders have a lumber mill in that gulch and the Silverwing Sentinels want it burned, so we raid it for their flag and they raid Silverwing Hold for ours. It's the smallest of the three fields and the angriest, because the elves take every tree personally." } },
       choices = {
-        { text = "Why steal a flag? Why not burn the mill?", next = "wsg_flag", fx = { learn = { "warsong" } } },
+        { text = "Wouldn't burning the mill do more than stealing a flag?", next = "wsg_flag", fx = { learn = { "warsong" } } },
         { text = "Another field, General.", next = "BACK", fx = { learn = { "warsong" } } },
       },
     },
     wsg_flag = {
-      lines = { { id = "wsgf_default", text = "Because the orcs would only build another, and a mill's easy to rebuild while a stolen banner is shame that lasts. Every flag that comes back to Silverwing Hold tells the Warsong their camp isn't safe, and frightened loggers cut fewer trees." } },
+      lines = { { id = "wsgf_default", text = "Burn it, and the orcs build another by spring. A mill's easy to rebuild, but a stolen banner is shame that lasts. Every flag that comes back to Silverwing Hold tells the Warsong their camp isn't safe, and frightened loggers cut fewer trees." } },
       choices = { { text = "Shame as a weapon. I like it.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     ab = {
@@ -320,7 +320,7 @@ P:NPC {
     },
     k_dishonor = {
       big = true,
-      lines = { { id = "kd_default", text = "Because word of each one reaches Orgrimmar, soldier, and the Horde's officers make sure their grunts hear it before every battle. Each dead cook puts another angry orc on the field against us, so do your killing where it does the Alliance some good." } },
+      lines = { { id = "kd_default", text = "Word of each one reaches Orgrimmar, soldier, whether you care or not, and the Horde's officers make sure their grunts hear it before every battle. Each dead cook puts another angry orc on the field against us, so do your killing where it does the Alliance some good." } },
       choices = {
         { text = "You're right. I'll keep my blade for soldiers.", next = "BACK", reply = "Good, because the Alliance needs every blade you've got, and I'd rather you spent your anger on men who can fight back than give the Horde another grievance.", fx = { align = { honor = 1 } } },
         { text = "The Horde's all the same to me, armed or not.", next = "BACK", reply = "Then the Horde will be all the same to them about you, soldier, and they'll come for every farmer in Arathi just as you came for their cooks. Think on that before your next battle, I beg you.", fx = { opinion = { horde = "hate" }, align = { honor = -1 } } },
@@ -420,13 +420,13 @@ P:NPC {
           text = "The wind up here is clean, and the tauren listen better than any orc. I hope they're listening to me about Alterac, because the Frostwolves need every warrior they can get." },
       },
       again = {
-        { id = "h_again", text = "What else, warrior? Speak, and don't waste time." },
-        { id = "h_again2", text = "Go on. I've time for anyone who's fought for the Horde." },
-        { id = "h_again3", text = "Ask, then. War doesn't wait, but I can." },
+        { id = "h_again", text = "Say it, warrior, and don't waste time." },
+        { id = "h_again2", text = "Anyone who's fought for the Horde gets my time." },
+        { id = "h_again3", text = "War doesn't wait, but I can." },
       },
       choices = {
         { text = "I have all three marks, Warbringer.", next = "turnin", when = ALL_MARKS },
-        { text = "Why does the Horde need to prove itself?", next = "proof" },
+        { text = "Who does the Horde still have to prove itself to?", next = "proof" },
         { text = "Not every battle seems honorable to me.", next = "honor" },
         { text = "Tell me about the battlegrounds.", next = "fields" },
         { text = "Some say this is only a blood sport with ranks.", next = "sport" },
@@ -447,7 +447,7 @@ P:NPC {
         { id = "ti_default", text = "Then I'll send word to the Outriders, the Defilers and the Frostwolves that a warrior of the Horde fought for all of them. But tell me, warrior, what did you fight for?" },
       },
       choices = {
-        { text = "For the Horde's honor.", next = "BACK", reply = "Then you fought for the right thing, warrior, and Thrall himself would say so, because the Horde's honor is the only thing that ever set us free.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "For the Horde's honor.", next = "BACK", reply = "The right thing, warrior, and Thrall himself would say so, because the Horde's honor is the only thing that ever set us free.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "For victory. Honor can come after.", next = "BACK", reply = "Hmph, you sound like a grunt who has never had to live with what he did to win, but you are young yet, and the years will teach you otherwise.", fx = { align = { honor = -1 } } },
         { text = "For the warriors beside me.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
@@ -456,8 +456,8 @@ P:NPC {
     -- Proving the Horde
     proof = {
       lines = {
-        { id = "pf_default", text = "Because the humans kept us in camps for years and called us monsters, and many of them still believe it. Every fair fight the Horde wins on those fields tells them that we are warriors, not beasts, and that we're not going back in the pens." },
-        { id = "pf_tauren", when = { race = "Tauren" }, text = "Because the humans kept us orcs in camps and called us monsters, and some still believe it. Your people never wore those chains, but they chose to stand beside us, and that makes the Horde's name yours to defend too." },
+        { id = "pf_default", text = "See these scars on my wrists? The humans kept us in camps for years and called us monsters, and many of them still believe it. Every fair fight the Horde wins on those fields tells them that we are warriors, not beasts, and that we're not going back in the pens." },
+        { id = "pf_tauren", when = { race = "Tauren" }, text = "Ask any orc of my years about the camps. The humans kept us there and called us monsters, and some still believe it. Your people never wore those chains, but they chose to stand beside us, and that makes the Horde's name yours to defend too." },
       },
       choices = {
         { text = "Who are we proving it to?", next = "proof_who" },
@@ -498,7 +498,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Warbringer.", next = "BACK" } },
     },
     proof_why = {
-      lines = { { id = "pw_default", text = "Because the Alliance still remembers the orcs who burned Stormwind, not the orcs who broke free and built Durotar. Until they learn the difference, they'll keep sending soldiers into Ashenvale and Alterac to finish what their camps began." } },
+      lines = { { id = "pw_default", text = "For us, maybe they are. The Alliance still remembers the orcs who burned Stormwind, not the orcs who broke free and built Durotar, and until they learn the difference, they'll keep sending soldiers into Ashenvale and Alterac to finish what their camps began." } },
       choices = {
         { text = "So who are we proving it to?", next = "proof_who" },
         { text = "Then we'll teach them the difference.", next = "BACK", fx = { trait = { brave = 1 } } },
@@ -533,7 +533,7 @@ P:NPC {
       big = true,
       lines = { { id = "ha_default", text = "Some do, and I've seen a human knight let a wounded grunt crawl away in Alterac when she could have finished him. Others hunt our peons and call it war. Should we answer them in kind, or keep to our own laws?" } },
       choices = {
-        { text = "Keep to our laws, whatever they do.", next = "BACK", reply = "Then you are the kind of warrior Thrall built the new Horde for, and I would trust you on any field, whatever the Alliance chooses to be.", fx = { align = { honor = 1 } } },
+        { text = "Keep to our laws, whatever they do.", next = "BACK", reply = "Thrall built the new Horde for warriors like you, and I would trust you on any field, whatever the Alliance chooses to be.", fx = { align = { honor = 1 } } },
         { text = "Answer them in kind. They started it.", next = "BACK", reply = "I understand the anger, for I have felt it too, but if we fight as the humans' worst fight, then what were the camps and the chains for?", fx = { align = { honor = -1 } } },
         { text = "What happened to the knight?", next = "BACK", fx = { trait = { curious = 1 } } },
       },
@@ -643,7 +643,7 @@ P:NPC {
       },
     },
     k_dishonor = {
-      lines = { { id = "kd_default", text = "Because Thrall's Horde does not murder farmers, warrior, and if you can't understand that, you don't belong in it. The Alliance tells its children we're monsters, and you've given them proof." } },
+      lines = { { id = "kd_default", text = "You should never have needed telling, warrior. Thrall's Horde does not murder farmers, and if you can't understand that, you don't belong in it. The Alliance tells its children we're monsters, and you've given them proof." } },
       choices = {
         { text = "It won't happen again.", next = "BACK", fx = { trait = { honest = 1 } } },
         { text = "The Alliance kills our peons too.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -658,7 +658,7 @@ P:NPC {
       choices = { { text = "Then I'll fight for them too.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } } },
     },
     k_forsaken = {
-      lines = { { id = "kfs_default", text = "Because the Horde took you in when no one else would, and because the Alliance would put you back in the ground. Fight with honor, and the orcs will learn to trust you, even if it takes longer than you'd like." } },
+      lines = { { id = "kfs_default", text = "Trust is earned, Forsaken, not given. The Horde took you in when no one else would, and the Alliance would put you back in the ground. Fight with honor, and the orcs will learn to trust you, even if it takes longer than you'd like." } },
       choices = {
         { text = "Trust has to be earned, and I'll earn it.", next = "BACK", fx = { affinity = 1 } },
         { text = "I don't need the orcs' trust.", next = "BACK", fx = { trait = { proud = 1 } } },

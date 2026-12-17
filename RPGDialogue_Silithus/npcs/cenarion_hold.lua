@@ -113,7 +113,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_maralith_default", text = "I'll gladly put you to work, but understand that the Hold is a druids' camp first and a fortress second, and my soldiers don't take orders from adventurers. Fight with us, follow the signals, and don't go chasing a hive on your own because you've counted five swords and think it enough." } },
       choices = {
-        { text = "We'll follow your signals, Commander. The Hold's order comes first.", next = "BACK", reply = "Then you will be welcome on every wall and in every tent, and my captains will be glad to have allies who listen.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "We'll follow your signals, Commander. The Hold's order comes first.", next = "BACK", reply = "You will be welcome on every wall and in every tent, and my captains will be glad to have allies who listen.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We fight our own way. Just point us at the hives.", next = "BACK", reply = "The hives are south, and they will be glad to see you, but if you break my lines doing it, I will not be the one who rescues you.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -197,7 +197,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I fear anyone who mistakes power for wisdom, and the cult is full of them. You will be treated as any ally while you fight beside us, but I see your demon is loose among the tents this very moment, so keep it at your side, because I have not changed my mind about the rest." },
       },
       choices = {
-        { text = "That's fair. What I keep answers to me, and to the Hold's peace.", next = "BACK", reply = "Then you will be treated as any other at the Hold, and I hope the day never comes when I must remind you of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "That's fair. What I keep answers to me, and to the Hold's peace.", next = "BACK", reply = "Fair is all I ask. You will be treated as any other at the Hold, and I hope the day never comes when I must remind you of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The cult were weak. I am not.", next = "BACK", reply = "Many said the same before they knelt to the Hammer, so forgive me if I watch you a little more closely than the others.", fx = { align = { light = -1 } } },
         { text = "I understand, Commander.", next = "BACK" },
       },
@@ -236,8 +236,8 @@ P:NPC {
         { id = "h_dd_vyral", tags = { "news" }, when = { questDone = TODO_QUEST("Vyral the Vile") }, text = "Huum Wildmane tells me Vyral the Vile is dead in his cave at Twilight's Run, and that you were the one who went in after him. The Twilight's Hammer will be slower to gather now, and that buys the Hold something I can never get enough of, which is time." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Ask, before the next runner finds me; even a kaldorei's patience has limits tonight." },
-        { id = "h_again2", text = "Go on. I've a hundred things to see to, and all of them can wait a while." },
+        { id = "h_again", text = "Quickly, before the next runner finds me; even a kaldorei's patience has limits tonight." },
+        { id = "h_again2", text = "I've a hundred things to see to, and all of them can wait a while." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask what you like. I won't be sleeping for a while yet." },
       },
       choices = {
@@ -282,7 +282,7 @@ P:NPC {
     circle_peace = {
       lines = { { id = "cp_default", text = "The Circle serves the land, not a banner, as Malfurion taught us, and the bugs have never asked anyone's allegiance before they bite. The infantry keep the peace inside these walls, and they've had to remind a few hotheads of it rather firmly." } },
       choices = {
-        { text = "Then I'll keep the peace here, whatever banner they fly.", next = "BACK", reply = "Then you are welcome here, and you will find the Hold a quieter place than most in this desert because of it.", fx = { affinity = 1, align = { order = 1 }, standing = { cenarion_hold = 1 } } },
+        { text = "Then I'll keep the peace here, whatever banner they fly.", next = "BACK", reply = "Welcome, then, and you will find the Hold a quieter place than most in this desert because of it.", fx = { affinity = 1, align = { order = 1 }, standing = { cenarion_hold = 1 } } },
         { text = "I'll keep it as long as they do, and not a moment longer.", next = "BACK", reply = "That is honest, at least, and I will take honesty over pretty promises, though I hope you never test the limit.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -723,7 +723,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "That's what I'd like tae know, because they hum for the Twilight's Hammer too, an' I'd hate tae think ye had anythin' in common wi' them. It's somethin' in yer power, Light or shadow, an' the rocks o' Silithus are listenin' for it." } },
+      lines = { { id = "xhcast_default", text = "I'd like tae know that masel', because they hum for the Twilight's Hammer too, an' I'd hate tae think ye had anythin' in common wi' them. It's somethin' in yer power, Light or shadow, an' the rocks o' Silithus are listenin' for it." } },
       choices = {
         { text = "Then let them hear the Light, and nothing the cult brings.", next = "BACK", reply = "Aye, an' I'll pray ye're right, because I'd hate tae think the stones have already made their choice.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Shadow speaks louder here. Perhaps the stones prefer it.", next = "BACK", reply = "That's exactly what worries me, an' I'll thank ye not tae test it anywhere near my samples.", fx = { align = { light = -1 } } },
@@ -790,8 +790,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid of the Circle, and about time too. Ye'll feel the crystals better than my instruments do, I'd wager, so tell me if they make yer teeth ache as well." },
       },
       again = {
-        { id = "h_again", text = "What else, {g:lad|lass}? I've got rocks to sort, but they're nae going anywhere; they've waited since the titans set them down." },
-        { id = "h_again2", text = "Go on, ask. It's nice to talk to something that answers back." },
+        { id = "h_again", text = "There's rocks to sort, {g:lad|lass}, but they're nae going anywhere; they've waited since the titans set them down." },
+        { id = "h_again2", text = "It's nice to talk to something that answers back." },
       },
       choices = {
         { text = "Do the crystals harm the land, or only the bugs?", next = "xdruid", when = { class = "DRUID" } },
@@ -855,7 +855,7 @@ P:NPC {
       },
     },
     work_why = {
-      lines = { { id = "ww_default", text = "Because I don't pretend to know more than I do, which is rarer than ye'd think among scholars. The Commander asked me one question when I arrived, whether I'd tell him bad news straight, and I said aye, and here I am." } },
+      lines = { { id = "ww_default", text = "One question, that's all the Commander asked me when I arrived: would I tell him bad news straight. I said aye, an' here I am. I dinnae pretend to know more than I do, which is rarer than ye'd think among scholars." } },
       choices = { { text = "That's a good answer.", next = "BACK", fx = { affinity = 1 } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
 
@@ -1153,7 +1153,7 @@ P:NPC {
     },
     op_circle_r4 = {
       lines = {
-        { id = "op_circle_r4", text = "Then you'll understand why I count grain carts as carefully as any worm. The Circle is only as strong as its supply." },
+        { id = "op_circle_r4", text = "You'll understand why I count grain carts as carefully as any worm. The Circle is only as strong as its supply." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1272,8 +1272,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman of the Alliance! The Hold is glad of you, and so am I, because the winds have been foul since the cult began its summonings." },
       },
       again = {
-        { id = "h_again", text = "What else? I have ledgers, but I have ears too, and tauren ears are larger than most." },
-        { id = "h_again2", text = "Ask, then. A well-informed soldier eats less of my bread worrying." },
+        { id = "h_again", text = "I have ledgers, but I have ears too, and tauren ears are larger than most." },
+        { id = "h_again2", text = "A well-informed soldier eats less of my bread worrying." },
       },
       choices = {
         { text = "What have the cult's summonings done to the winds?", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -1297,7 +1297,7 @@ P:NPC {
     },
 
     supply = {
-      lines = { { id = "s_default", text = "Because nothing grows here that we can eat, and nothing flows here that we can drink but the oasis. Every arrow, every bandage and every sack of morrowgrain comes up the road from Un'Goro, and the desert wants all of it." } },
+      lines = { { id = "s_default", text = "The desert wants all of it: every arrow, every bandage and every sack of morrowgrain that comes up the road from Un'Goro. Nothing grows here that we can eat, and nothing flows here that we can drink but the oasis." } },
       choices = {
         { text = "I'd guess the silithid threaten the caravans most.", next = "supply_worms" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1478,7 +1478,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Badly, though he'd have my rank for saying so, because Mar'alith was never a man to sit still, and now he sits and stares south. His wife Natalia went out on a dig in the southern desert and never came back, and I've watched the horizon for her every day since." } },
       choices = {
         { text = "Then tell him plainly. A captain owes his commander the truth.", next = "BACK", reply = "I have, and he thanked me, and then he went back to staring south, so you'll forgive me if I've stopped.", fx = { align = { honor = 1 } } },
-        { text = "Then keep quiet. A grieving man needs his hope more than truth.", next = "BACK", reply = "That's what I've been doing, and it's harder than any watch I've ever stood, but I'll keep at it.", fx = { align = { honor = -1 } } },
+        { text = "Then keep quiet. A grieving man needs his hope more than truth.", next = "BACK", reply = "I've been doing it, and it's harder than any watch I've ever stood, but I'll keep at it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1516,7 +1516,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The view won't watch itself, and I've been watching it longer than your grandfather's grandfather lived." },
-        { id = "h_again2", text = "Go on, and be quick about it." },
+        { id = "h_again2", text = "Speak, and be quick about it." },
       },
       choices = {
         { text = "Should druids guard this hold instead of soldiers?", next = "xdruid", when = { class = "DRUID" } },
@@ -1615,7 +1615,7 @@ P:NPC {
       },
       choices = {
         { text = "Horde or Alliance, I'll keep the peace here.", next = "BACK", reply = "Good, and if you do, you'll find me less rude than usual, which is still rude, but it's the best I've got.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If someone draws on me, I won't wait for your leave.", next = "BACK", reply = "Then you'll wait for my sentinel's blade, which is quicker than my leave and a lot less forgiving.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "If someone draws on me, I won't wait for your leave.", next = "BACK", reply = "My sentinel's blade will come quicker than my leave, and a lot less forgiving.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1803,7 +1803,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? I've a pot on, but it'll keep, and so will I; my people are good at waiting." },
-        { id = "h_again2", text = "Go on. It's nice to talk to someone who isn't counting arrows." },
+        { id = "h_again2", text = "How nice to talk to someone who isn't counting arrows." },
       },
       choices = {
         { text = "How do you keep the water clean in Silithus?", next = "xdruid", when = { class = "DRUID" } },
@@ -1846,7 +1846,7 @@ P:NPC {
       },
     },
     auberdine_why = {
-      lines = { { id = "aw_default", text = "Because the Circle asked who'd keep an inn in a desert, and nobody else put their hand up. Soldiers fight better with a bed and a meal behind them, and I can't hold a bow to save my life." } },
+      lines = { { id = "aw_default", text = "I can't hold a bow to save my life, so when the Circle asked who'd keep an inn in a desert, mine was the only hand that went up. Soldiers fight better with a bed and a meal behind them." } },
       choices = { { text = "Takes nerve to admit that.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     food = {
@@ -1858,7 +1858,7 @@ P:NPC {
     },
     food_cult = {
       lines = {
-        { id = "fc_default", text = "That's what puzzles me! I've seen them hunting worms from the camp out west, and they don't look like they're starving. There must be a trick to it." },
+        { id = "fc_default", text = "It puzzles me too! I've seen them hunting worms from the camp out west, and they don't look like they're starving. There must be a trick to it." },
         { id = "fc_done", when = { questDone = TODO_QUEST("Kitchen Assistance") },
           text = "And there was a trick to it, and it's delicious, and I'm not sure how I feel about that. Whatever else they are, someone in that cult knows his way around a smokehouse." },
       },
@@ -1961,7 +1961,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Somethin' with a stinger and a bad attitude, out north where he had no business picking herbs, and now I'm brewing antidotes at cost, which hurts me nearly as much as the venom hurts him. If you're fighting out there, pal, buy your own antidotes before you go, because I'm not nursing two of you for free." } },
       choices = {
-        { text = "Look after your own first. That's what family is for.", next = "BACK", reply = "That's what Ma always said, pal, and I'll keep at it, even if Noggle's the most expensive cousin in Kalimdor.", fx = { align = { honor = 1 } } },
+        { text = "Look after your own first. That's what family is for.", next = "BACK", reply = "Ma always said so, pal, and I'll keep at it, even if Noggle's the most expensive cousin in Kalimdor.", fx = { align = { honor = 1 } } },
         { text = "He knew the risks. Let him pay the price.", next = "BACK", reply = "He's paying it, pal, believe me, with every groan, and I'm the one who has to listen to him.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2021,7 +2021,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Bad enough that he's started calling me by his mother's name, pal, and Noggle's mother was a terrifying woman who audited her own children, so that's no compliment. I've slowed the venom with every tonic I know, but slowing isn't curing, and I'll take a prayer, a potion or a miracle, whichever turns up first and cheapest." } },
       choices = {
-        { text = "Prayer and potions together. Neither should have to work alone.", next = "BACK", reply = "That's what I've been sayin', pal, and if you can bring the prayer, I'll bring the potion, and we'll see who wins.", fx = { align = { light = 1 } } },
+        { text = "Prayer and potions together. Neither should have to work alone.", next = "BACK", reply = "I've been sayin' it all along, pal, and if you can bring the prayer, I'll bring the potion, and we'll see who wins.", fx = { align = { light = 1 } } },
         { text = "Trust your tonics. A prayer won't draw venom out.", next = "BACK", reply = "I'm trusting them, pal, but I'd trust them a lot more if I had better venom to work with.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2069,7 +2069,7 @@ P:NPC {
         { id = "h_dd_poison", when = { questDone = TODO_QUEST("The Perfect Poison") }, text = "I hear you've been fetching venom sacs for that Ravenholdt fellow down the street, pal, and I won't pretend that doesn't sting a little, professionally speaking. Next time, bring me first refusal and I'll beat his price, probably." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I've got a pot about to boil over, and the last one that boiled over took the tent flap with it, so make it snappy." },
+        { id = "h_again", text = "Make it snappy, pal; I've got a pot about to boil over, and the last one that boiled over took the tent flap with it." },
         { id = "h_again2", text = "Go ahead, pal, ask. Noggle's not going anywhere, and neither is his bill." },
       },
       choices = {
@@ -2125,7 +2125,7 @@ P:NPC {
       },
     },
     alchemist = {
-      lines = { { id = "al_default", text = "Then you know venom's tricky, pal: every critter brews its own, and the cure has to match. If you've got samples you don't need, I'm buying, and if you've got advice, I'm listening, for once, and for free." } },
+      lines = { { id = "al_default", text = "You know venom's tricky, pal: every critter brews its own, and the cure has to match. If you've got samples you don't need, I'm buying, and if you've got advice, I'm listening, for once, and for free." } },
       choices = {
         { text = "I'd share what I know for nothing.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
         { text = "Advice costs extra, Beetix.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },

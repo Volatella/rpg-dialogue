@@ -63,8 +63,8 @@ P:NPC {
           text = "You must have come up on a skycutter from below the clouds, which makes you the strangest thing I've seen all week, and I've seen a cirrusfly the size of my hand. Welcome to Thendal Village." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? Ask away." },
-        { id = "h_again2", text = "Go on, I've time. The grove can spare me for a little while." },
+        { id = "h_again", text = "Happy to tell you more, if you like." },
+        { id = "h_again2", text = "I've time. The grove can spare me for a little while." },
       },
       choices = {
         { text = "I killed the ursera matriarch in the southern caves.", next = "dd_matriarch", when = { killed = { name = "Urs'anah" } } },
@@ -132,7 +132,7 @@ P:NPC {
     },
     nerves_no = {
       lines = {
-        { id = "nn_default", text = "Then you're braver than I was, because I couldn't keep my hands still through the whole thing and nearly dropped my relic at Rorian's feet. Do keep a little caution about you, though, since the grove isn't as gentle as it looks." },
+        { id = "nn_default", text = "You held steady? I couldn't keep my hands still through the whole thing and nearly dropped my relic at Rorian's feet. Do keep a little caution about you, though, since the grove isn't as gentle as it looks." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -228,7 +228,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll keep the grove's peace, whatever my order says.", next = "BACK", reply = "Good, and the grove will be grateful. Keep that in mind when your order calls.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "My order first. The grove can look after itself.", next = "BACK", reply = "Then you'll learn the hard way, I suppose. The grove is the only thing they share.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "My order first. The grove can look after itself.", next = "BACK", reply = "The hard way, I suppose. The grove is the only thing they share.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -312,8 +312,8 @@ P:NPC {
           text = "An orc, and a shaman's people, I'm told. The Earthen Ring speaks to the elements and they speak back, so if you ever learned how they do it, I'd sit at your feet like a child to hear it." },
       },
       again = {
-        { id = "h_again", text = "What else is on your mind? Ask; the silence will keep." },
-        { id = "h_again2", text = "Go on. I've grown used to waiting for answers." },
+        { id = "h_again", text = "The silence will keep, so say what's on your mind." },
+        { id = "h_again2", text = "I've grown used to waiting for answers." },
       },
       choices = {
         { text = "Why learn the other elements, if the wind is gone?", next = "fourwinds" },
@@ -329,7 +329,7 @@ P:NPC {
     },
     fourwinds = {
       lines = {
-        { id = "fw_default", text = "Because the wind doesn't stand alone and never did. Those of us who would seek an audience with the spirits of the four winds again study earth and fire and water too, and the natural world besides, hoping that understanding the whole will open the door the wind closed behind it." },
+        { id = "fw_default", text = "Gone? The wind never stood alone. Those of us who would seek an audience with the spirits of the four winds again study earth and fire and water too, and the natural world besides, hoping that understanding the whole will open the door the wind closed behind it." },
       },
       choices = {
         { text = "And if the door stays shut?", next = "fourwinds2" },
@@ -342,7 +342,7 @@ P:NPC {
         { id = "f2_default", text = "Then we go to the door ourselves. The burden falls to us to brave the elemental plane and bring the spirits home, and our survival depends on it, whatever the High Order says about standing on our own feet." },
       },
       choices = {
-        { text = "We owe them that. I'll go to the door with you.", next = "BACK", reply = "Then you'll go with me, and the spirits will know you when we find them. Thank you.", fx = { affinity = 2, align = { honor = 1 }, trait = { pious = 1 } } },
+        { text = "We owe them that. I'll go to the door with you.", next = "BACK", reply = "Come, then, and the spirits will know you when we find them. Thank you.", fx = { affinity = 2, align = { honor = 1 }, trait = { pious = 1 } } },
         { text = "We should learn to live without them, not chase them.", next = "BACK", reply = "Some days I wonder if that's wisdom, and then I remember what we owe them. I'll keep going.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -390,7 +390,7 @@ P:NPC {
     },
     sapta2 = {
       lines = {
-        { id = "s2_default", text = "Because the earth remembers what we were, even if the wind's gone quiet. If the stone still knows us as children of the four winds, then perhaps the winds haven't forgotten us either, and only can't, or won't, say so yet." },
+        { id = "s2_default", text = "If the stone still knows us as children of the four winds, then perhaps the winds haven't forgotten us either. The earth remembers what we were, even while the wind's gone quiet, and maybe the winds only can't, or won't, say so yet." },
       },
       choices = {
         { text = "That's a hopeful way to read it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -412,7 +412,7 @@ P:NPC {
     },
     xmainland = {
       lines = {
-        { id = "xm_default", text = "Then you're luckier than any of us, and I hope you never learn what the silence is like. Is it true that your elements simply answer when you call, without any bargaining or pleading?" },
+        { id = "xm_default", text = "Luckier than any of us, and I hope you never learn what the silence is like. Is it true that your elements simply answer when you call, without any bargaining or pleading?" },
         { id = "xm_tauren", when = { race = "Tauren" },
           text = "Then you're luckier than any of us, and I hope your Earth Mother keeps it that way. Grand Skyseer Ayessa says the tauren of Mulgore welcomed our people as if we'd always been neighbors, so tell me, do your elements answer when you call, or must you plead?" },
       },
@@ -441,7 +441,7 @@ P:NPC {
     },
     xho = {
       lines = {
-        { id = "xh_default", text = "Because you're a child of Zephras before you're anything else, and I'll not turn a child of Zephras away for the colour of their robes. Mind what you say near the standing stones, though, because not every Windshaper is as forgiving as I am." },
+        { id = "xh_default", text = "The colour of your robes matters less to me than where you were born, and you're a child of Zephras before you're anything else. Mind what you say near the standing stones, though, since not every Windshaper is as forgiving as I am." },
       },
       choices = {
         { text = "Thank you, Boro.", next = "BACK", fx = { affinity = 2 } },
@@ -562,7 +562,7 @@ P:NPC {
       choices = {
         { text = "A blade is mastered by sweat, not by shortcuts.", next = "BACK", reply = "Good. Then you'll not complain when I make you sweat.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Strike from behind if it wins; nobody remembers how.", next = "BACK", reply = "The dead remember, and so do the ones who saw you do it.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'd rather fall than run from a fight.", next = "BACK", reply = "Then you'll fall, and often, and I'll admire it each time. Just know that the isle needs living warriors more than brave ones.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather fall than run from a fight.", next = "BACK", reply = "You'll fall, and often, and I'll admire it each time. Just know that the isle needs living warriors more than brave ones.", fx = { align = { honor = 1 } } },
         { text = "Then I'll give ground, and come back when it suits me.", next = "BACK", reply = "Good. A fight you walk away from is a fight you can win tomorrow, with friends at your back.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -578,8 +578,8 @@ P:NPC {
           text = "A warrior from below the clouds. I'd like to see how your people fight, because ours have had ten thousand years to grow comfortable, and comfortable warriors are dead ones." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, and stand straight while you ask it." },
-        { id = "h_again2", text = "Ask, then. I've drills to run." },
+        { id = "h_again", text = "Be quick, and stand straight while you ask it." },
+        { id = "h_again2", text = "Drills are waiting, so be quick." },
       },
       choices = {
         { text = "I've died more than once already. What am I doing wrong?", next = "dd_deaths", when = { deaths = { min = 5 } } },
@@ -609,14 +609,14 @@ P:NPC {
         { id = "f2_default", text = "Fear's useful before the fight, when it tells you to sharpen your blade and check your straps. Once the fight's begun, it's only a hand on your arm, pulling you the wrong way at the worst moment, so which of those are you going to listen to?" },
       },
       choices = {
-        { text = "I'll keep my fear and use it. It keeps me alive.", next = "BACK", reply = "Then you'll do, and you'll live to see a few battles yet. Use it well.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "I'll keep my fear and use it. It keeps me alive.", next = "BACK", reply = "Fear kept is fear used, and you'll live to see a few battles yet. Use it well.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll train it out of me. Discipline first.", next = "BACK", reply = "Discipline's good, but don't train out what makes you duck. I've buried two recruits who stopped ducking.", fx = { affinity = 2, align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     protect = {
       lines = {
-        { id = "pr_default", text = "Because the beasts have turned strange, refugees have turned bandit, and there are grey robes on the roads who'd happily see us all on our knees before the Windlord. The Peacekeepers can't be everywhere, so somebody has to stand between the village and all of that." },
+        { id = "pr_default", text = "Walk the roads for a day and count. The beasts have turned strange, refugees have turned bandit, and there are grey robes about who'd happily see us all on our knees before the Windlord. The Peacekeepers can't be everywhere, so somebody has to stand between the village and all of that." },
       },
       choices = {
         { text = "Then I'll stand there.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
@@ -635,7 +635,7 @@ P:NPC {
     },
     xblade = {
       lines = {
-        { id = "xb_default", text = "Then you know what discipline costs, and you know the Blades guarded the Shal'nan for longer than most of us have been alive. They guard all of us now, which means they need more recruits than they've ever had, so don't let anyone tell you that dream's finished." },
+        { id = "xb_default", text = "Discipline costs, as you know, and the Blades guarded the Shal'nan for longer than most of us have been alive. They guard all of us now, which means they need more recruits than they've ever had, so don't let anyone tell you that dream's finished." },
       },
       choices = {
         { text = "I'll be worthy of them.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
@@ -704,7 +704,7 @@ P:NPC {
     dd_ursera = {
       lines = { { id = "du_default", text = "Hunger and desperation, the same as drives any of us. The isle's magic thins and the land gives less, and a beast doesn't understand pylons, only that the berries are gone. So we hunt them, and if we're any good, we take no pleasure in it." } },
       choices = {
-        { text = "A hunter should earn every kill by patience and skill.", next = "BACK", reply = "Then you understand the wilds better than most who come to my door.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A hunter should earn every kill by patience and skill.", next = "BACK", reply = "Few who come to my door understand the wilds so well.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Poison the waterhole and the beasts come to you.", next = "BACK", reply = "They do, and so does everything else that drinks there. That's no hunt; that's a blight.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then cull them cleanly and keep the village safe.", next = "BACK", reply = "That's the hunter's answer, and it's mine too, most days. Clean kills, and nothing wasted.", fx = { align = { order = 1 } } },
         { text = "Then we should leave them be and let the wild sort itself out.", next = "BACK", reply = "The wild will sort itself out, aye, and some of what it sorts will be children. Still, I'd rather you felt that way than not.", fx = { align = { order = -1 } } },
@@ -721,7 +721,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Say it before the light goes; I like to see a student's face when I answer." },
-        { id = "h_again2", text = "Ask. I'm listening." },
+        { id = "h_again2", text = "I'm listening." },
       },
       choices = {
         { text = "The ursera seem half starved. Is that why they attack?", next = "dd_ursera", when = { killed = { name = "Ursera", min = 20 } } },
@@ -744,13 +744,13 @@ P:NPC {
       },
       again = { { id = "hp_again", text = "Anything else?" } },
       choices = {
-        { text = "Why the Serpent Sting first?", next = "hp_sting" },
+        { text = "The Serpent Sting comes first, then?", next = "hp_sting" },
         { text = "What makes a good hunter, in your eyes?", next = "hp_good" },
         { text = "Let's speak of something else, Tai'ree.", next = "hello" },
       },
     },
     hp_sting = {
-      lines = { { id = "hps_default", text = "Because it keeps working while you don't, and on Zephras you'll always be doing three things at once. Put it on the vuldren, then shoot, then step back, and by the time it reaches you, it's half dead from the sting alone." } },
+      lines = { { id = "hps_default", text = "First, always. It keeps working while you don't, and on Zephras you'll always be doing three things at once. Put it on the vuldren, then shoot, then step back, and by the time it reaches you, it's half dead from the sting alone." } },
       choices = {
         { text = "Let the poison do the work. Smart.", next = "BACK", reply = "Smart is the only kind of hunter that grows old here.", fx = { align = { honor = -1 } } },
         { text = "Poison feels like a coward's weapon.", next = "BACK", reply = "The vuldren don't care how you feel, and neither will the ones waiting below.", fx = { align = { honor = 1 } } },
@@ -937,8 +937,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Destin Thriceforged, and these are my blades. Nothing fancy, just shortswords, axes and clubs, but they're made in the old style that Luminarian set down, and they'll hold an edge longer than you'll hold your nerve." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm listening, though my hands are busy." },
-        { id = "h_again2", text = "Go on, ask. Steel doesn't mind waiting." },
+        { id = "h_again", text = "I'm listening, though my hands are busy." },
+        { id = "h_again2", text = "Steel doesn't mind waiting, so neither do I." },
       },
       choices = {
         { text = "A good blade deserves an honest price, paid in full.", next = "BACK", reply = "Spoken like someone who's swung a cheap one and learned the hard way.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1046,7 +1046,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I can talk and stitch at once." },
-        { id = "h_again2", text = "Go on, ask. The needle doesn't mind." },
+        { id = "h_again2", text = "The needle doesn't mind a pause. What is it?" },
       },
       choices = {
         { text = "A crafter's hours should be paid for honestly.", next = "BACK", reply = "Oh, I could hug you for that, but I've pins all over my apron.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1076,7 +1076,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Everyone wants them for everything, from lamps to the pylons, and nobody's finding new ones fast enough. Some say we should save every stone for the pylons and trade in coin instead, and some say that's the elders' worry and not a tailor's." } },
       choices = {
         { text = "Save the stones for the pylons. The isle comes first.", next = "BACK", reply = "You sound like an elder already. You may be right, though my purse doesn't like it.", fx = { align = { order = 1 } } },
-        { text = "Folk need to trade. Let them spend what they find.", next = "BACK", reply = "That's what I say over supper, and my sister says I'll sink us all. Maybe we're both right.", fx = { align = { order = -1 } } },
+        { text = "Folk need to trade. Let them spend what they find.", next = "BACK", reply = "Over supper I say the same, and my sister says I'll sink us all. Maybe we're both right.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1126,7 +1126,7 @@ P:NPC {
       big = true,
       lines = { { id = "h2_default", text = "More every season, on the skycutters, with my pockets full of their grandparents' rings. Some families say a young one ought to serve Zephras first, and some say the world below needs us more now, and I hear both sides at every fitting." } },
       choices = {
-        { text = "Serve the isle first. Zephras is still falling apart.", next = "BACK", reply = "That's what the elders say, and it sounds right when the pylons flicker. My customers don't always agree.", fx = { align = { order = 1 } } },
+        { text = "Serve the isle first. Zephras is still falling apart.", next = "BACK", reply = "The elders say so, and it sounds right when the pylons flicker. My customers don't always agree.", fx = { align = { order = 1 } } },
         { text = "Let them go. They can't help anyone if they never leave.", next = "BACK", reply = "Maybe so. I'd only like them to write now and then, so I know the stitching held.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1202,8 +1202,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Fevrath Skyhammer. I make armor and shields for anyone in Thendal who means to stand between the village and whatever's coming for it, and lately that's more people than it used to be." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up, because I'm not putting this hammer down for anyone." },
-        { id = "h_again2", text = "Ask, if you must. I'll keep working." },
+        { id = "h_again", text = "This hammer isn't going down for anyone, so talk over it." },
+        { id = "h_again2", text = "If you've more, I'll keep working while you say it." },
       },
       choices = {
         { text = "A shield's worth what it stops, and I'll pay that.", next = "BACK", reply = "Now there's somebody who's been hit properly at least once in their life.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1380,7 +1380,7 @@ P:NPC {
     kind = {
       lines = { { id = "ki_default", text = "A wind one, I think, because it moves when there's no breeze. Meeri says it's lonely, and I say it's just shy, and we're going to keep watching till one of us is right." } },
       choices = {
-        { text = "Maybe it's come back to stay.", next = "BACK", reply = "That's what I said! Wait till I tell Windshaper Boro.", fx = { affinity = 1 } },
+        { text = "Maybe it's come back to stay.", next = "BACK", reply = "It has! Wait till I tell Windshaper Boro.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1518,7 +1518,7 @@ P:NPC {
       big = true,
       lines = { { id = "wh_default", text = "Grandmother says our people asked them for too much and never gave anything back. Haal says the spirits were just being mean, and we argue about it every single day." } },
       choices = {
-        { text = "Your grandmother's right. We owe them an apology.", next = "BACK", reply = "Then you can say sorry too! It will like that, I think.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Your grandmother's right. We owe them an apology.", next = "BACK", reply = "You can say sorry too! It will like that, I think.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Haal has a point. They left you on your own.", next = "BACK", reply = "Don't tell him that, he'll be unbearable.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },

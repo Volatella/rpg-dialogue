@@ -122,8 +122,8 @@ P:NPC {
           text = "You're young for the work I have, {class}. Come back when you've a few more scars, and I'll put you to use." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak quickly; I'm watching the lake." },
-        { id = "h_again2", text = "Go on, {class}. The elementals aren't going anywhere, more's the pity." },
+        { id = "h_again", text = "Keep it brief; I'm watching the lake." },
+        { id = "h_again2", text = "The elementals aren't going anywhere, {class}, more's the pity." },
       },
       choices = {
         { text = "What's wrong with the elementals?", next = "elementals" },
@@ -148,7 +148,7 @@ P:NPC {
     },
     elementals_sure = {
       lines = {
-        { id = "es_default", text = "Because they wear bracers, {class}, and water doesn't forge its own jewellery. Whoever bound them left his mark on every one, and a mark can be read." },
+        { id = "es_default", text = "Water doesn't forge its own jewellery, {class}, and they wear bracers. Whoever bound them left his mark on every one, and a mark can be read." },
       },
       choices = {
         { text = "And once you've read the mark?", next = "elementals_then" },

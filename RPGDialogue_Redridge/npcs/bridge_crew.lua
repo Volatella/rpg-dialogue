@@ -102,7 +102,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The old bridge stood longer than my grandfather lived and the fish never complained, so I'd say the lake has made its peace with stone. It's the catapult shot sinking in the shallows that worries me, because the murlocs have started building on it." } },
       choices = {
-        { text = "Stone that's well laid belongs there. Build it properly.", next = "BACK", reply = "That's what I keep telling the lads. A well-laid stone sits in the lake like it grew there.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Stone that's well laid belongs there. Build it properly.", next = "BACK", reply = "I keep telling the lads so. A well-laid stone sits in the lake like it grew there.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Give the lake its shallows back. Build less, and build lighter.", next = "BACK", reply = "Lighter? You'd have this bridge float off in the first spring flood. No, it's stone or nothing.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -122,8 +122,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Measure twice before you call your lightning near my bridge, friend. These stones took us a year to set." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk slowly; I like to think while I listen." },
-        { id = "h_again2", text = "Go on. The mortar needs a minute to set, and my back needs ten." },
+        { id = "h_again", text = "Talk slowly; I like to think while I listen." },
+        { id = "h_again2", text = "The mortar needs a minute to set, and my back needs ten." },
       },
       choices = {
         { text = "Why is this bridge the hardest?", next = "hardest" },
@@ -143,7 +143,7 @@ P:NPC {
       },
     },
     hardest = {
-      lines = { { id = "h2_default", fx = { learn = { "everstill_bridge" } }, text = "Because the orcs sank our tools, the gnolls carried off our iron, and the rains will flood the footings if we're not done before they come. A bridge is patient work, and nobody has given us any patience." } },
+      lines = { { id = "h2_default", fx = { learn = { "everstill_bridge" } }, text = "The orcs sank our tools, the gnolls carried off our iron, and the rains will flood the footings if we're not done before they come. A bridge is patient work, and nobody's given us any patience." } },
       choices = {
         { text = "Will you finish in time?", next = "hardest_time" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -172,7 +172,7 @@ P:NPC {
       big = true,
       lines = { { id = "w_default", fx = { learn = { "blackrock" } }, text = "The Blackrock, when they came over the hills. They burned the old span so Lakeshire couldn't send for help, and they'd do it again if they could, so we keep one eye on the far shore while we work." } },
       choices = {
-        { text = "Then the town should wall the bridge and guard it.", next = "BACK", reply = "That's what I've told Oslow for a year, and he agrees, and then the Marshal can't spare the men. Maybe you'll have better luck asking.", fx = { align = { order = 1 } } },
+        { text = "Then the town should wall the bridge and guard it.", next = "BACK", reply = "I've told Oslow that for a year, and he agrees, and then the Marshal can't spare the men. Maybe you'll have better luck asking.", fx = { align = { order = 1 } } },
         { text = "Then strike the Blackrock first, before they strike again.", next = "BACK", reply = "Then go and strike them, and I'll set the stones faster for knowing you're up there. Just come back down in one piece.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -225,10 +225,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than anything, but the foreman says I'd drop a sword like I drop the stones, which is only sometimes! Still, the soldiers at the barracks let me watch them drill, and I practise with a stick when nobody's looking." } },
+      lines = { { id = "xwarcl_default", text = "Oh, I'd love to, but the foreman says I'd drop a sword like I drop the stones, which is only sometimes! Still, the soldiers at the barracks let me watch them drill, and I practise with a stick when nobody's looking." } },
       choices = {
         { text = "Keep practising, Jess. Every warrior started with a stick.", next = "BACK", reply = "Really? I'll practise twice as hard, then, and maybe someday I'll show Oslow he's wrong. Not today, though, he's watching.", fx = { align = { honor = 1 } } },
-        { text = "Stick to stones, lad. Soldiering's a hard road.", next = "BACK", reply = "That's what Mum says too, and Oslow, and Dmitri. I'll stick to stones, then, but I'll still practise with the stick.", fx = { align = { honor = -1 } } },
+        { text = "Stick to stones, lad. Soldiering's a hard road.", next = "BACK", reply = "Mum says so too, and Oslow, and Dmitri. I'll stick to stones, then, but I'll still practise with the stick.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Jess?", next = "BACK" },
       },
     },
@@ -239,7 +239,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Only from the bridge, but I've seen condors as big as a cart and once a spider the size of my head! Can I pet your {pet}? Just once? I'll be careful, I promise." },
       },
       choices = {
-        { text = "Watch the beasts from the bridge, Jess. That's the safe way.", next = "BACK", reply = "That's what Dmitri says, but the bridge is awfully far from the good bits. I'll try, though.", fx = { align = { honor = 1 } } },
+        { text = "Watch the beasts from the bridge, Jess. That's the safe way.", next = "BACK", reply = "Dmitri says that, but the bridge is awfully far from the good bits. I'll try, though.", fx = { align = { honor = 1 } } },
         { text = "Go see for yourself. You'll never learn on a bridge.", next = "BACK", reply = "Do you think so? I'd love to, really I would, but Oslow would have my ears. Maybe on my day off.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Jess.", next = "BACK" },
       },
@@ -292,11 +292,11 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! A real one? Can you call lightning? Can you do it now? I won't tell Oslow, honest." },
       },
       again = {
-        { id = "h_again", text = "What else? Dmitri's not looking, so I've a minute." },
-        { id = "h_again2", text = "Ask me anything! Well, anything about bridges, I don't know much else." },
+        { id = "h_again", text = "Dmitri's not looking, so I've a minute." },
+        { id = "h_again2", text = "Anything you like! Well, anything about bridges; I don't know much else." },
       },
       choices = {
-        { text = "Why did you join the crew?", next = "why" },
+        { text = "How did you end up on the crew?", next = "why" },
         { text = "Have you ever seen the Blackrock?", next = "orcs" },
         { text = "Foreman Oslow seems to shout at everyone.", next = "oslow" },
         { text = "Do you want to be an adventurer?", next = "adventure" },
@@ -311,7 +311,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the orcs burned the bridge and I wanted to do something about it, and I'm no good with a sword. The foreman said a strong back was nearly as useful, so here I am." } },
+      lines = { { id = "w_default", text = "Nearly as useful, that's me. The orcs burned the bridge, I wanted to do something about it, and I'm no good with a sword, but the foreman said a strong back was nearly as useful as one. So here I am." } },
       choices = {
         { text = "Nearly as useful?", next = "why_useful" },
         { text = "Can we turn to something else?", next = "BACK" },

@@ -57,7 +57,7 @@ P:NPC {
         { id = "xalt_eitrigg_kin", when = { alt = { kin = true } }, text = "{alt}, the {altclass}. They asked me what I regretted from the Second War, and nobody asks an old soldier that, so I told them the truth and they heard me out to the end." },
       },
       choices = {
-        { text = "A warrior should hear the hard truths, not the songs.", next = "BACK", reply = "That's what I believe, and it's why I send the others off disappointed. The truth will keep you alive longer than any song.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "A warrior should hear the hard truths, not the songs.", next = "BACK", reply = "I believe it too, and it's why I send the others off disappointed. The truth will keep you alive longer than any song.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Songs keep warriors fighting. The truth can wait.", next = "BACK", reply = "They do, and I've sung them too, in my time. But the truth catches up eventually, and it's better to meet it early.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Eitrigg.", next = "BACK" },
       },
@@ -97,8 +97,8 @@ P:NPC {
           text = "You were human once, and I owe a human my life, so you may speak freely. Few of my kind will say that to you, and I know why, but I am too old to hate by habit." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while I have the patience, which is longer than most think." },
-        { id = "h_again2", text = "Go on. An old soldier has more stories than he has hours." },
+        { id = "h_again", text = "I've more patience than most in this city think, {class}. Use some of it while it lasts." },
+        { id = "h_again2", text = "An old soldier has more stories than he has hours, so pick the next one." },
         { id = "h_again3", when = { disposition = { min = 65 } }, text = "Ask what you will. I find I don't mind your questions." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "You say it straight, {class}. Good, because the old Horde drowned in fine words, and I have had my fill of them." },
         { id = "h_tone_blunt2", when = { chance = 0.5, tone = "blunt" }, text = "No flourishes and no flattery. Tirion spoke to me that way when I was dying in his fields, and it is how I would rather be spoken to still." },
@@ -206,7 +206,7 @@ P:NPC {
       },
       choices = {
         { text = "Honor doesn't care what race it's born in.", next = "BACK", reply = "It doesn't, and Tirion proved it to me. I'm glad to hear a young orc say so.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "Humans killed our people. Debts to them are foolish.", next = "BACK", reply = "Then you'd have me forget the man who saved my life. I won't, and I don't ask you to understand it.", fx = { affinity = -1, align = { honor = -1 } } },
+        { text = "Humans killed our people. Debts to them are foolish.", next = "BACK", reply = "Foolish, is it? You'd have me forget the man who saved my life. I won't, and I don't ask you to understand it.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I'd guess Thrall shares your view.", tag = "Persuade", next = "thrall_secret",
           check = { pass = { any = { { disposition = { min = 65 } }, { race = "Scourge" }, { trait = "kind" }, { class = "PALADIN" } } } },
           fail = { next = "thrall_closed", fx = { affinity = -1 } } },
@@ -281,7 +281,7 @@ P:NPC {
     warrior = {
       lines = { { id = "wa_default", text = "In front of you, where your enemy can see it. If you ever have to hide what you did with your axe, then you did the wrong thing with it, and I learned that one far too late." } },
       choices = {
-        { text = "I'll keep it in front, then.", next = "BACK", reply = "Then you'll never lie awake wondering whether you did right. I've done enough of that for both of us.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll keep it in front, then.", next = "BACK", reply = "Keep it there, and you'll never lie awake wondering whether you did right. I've done enough of that for both of us.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Winning matters more than how it looks.", next = "BACK", reply = "It does, until you have to live with how you won. I learned that one far too late, and I hope you don't.", fx = { align = { honor = -1 } } },
       },
     },

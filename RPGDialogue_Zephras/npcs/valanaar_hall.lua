@@ -48,8 +48,8 @@ P:NPC {
           text = "Go and learn how to train that companion properly. A tamed beast that doesn't know what you want of it is only a hungry animal following you about." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm listening, which is most of what I do." },
-        { id = "h_again2", text = "Go on. The hall's quiet for once." },
+        { id = "h_again", text = "I'm listening, which is most of what I do." },
+        { id = "h_again2", text = "The hall's quiet for once." },
       },
       choices = {
         { text = "What does taming a beast involve?", next = "taming" },
@@ -71,7 +71,7 @@ P:NPC {
         { id = "hp_default", text = "A great deal of ground that doesn't move under your feet, I'm told, and beasts none of us has ever heard breathe. The lessons won't change, though: the aspects you'll learn, the stings, the beast you keep fed and alive, and later, the trick of lying so still that death passes you over." },
         { id = "hp_tamed", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "You've bonded with a beast of the isle, so you'll carry a piece of Zephras with you wherever you go below. Keep it fed and keep it alive, and it will remember the winds for both of you." },
       },
-      again = { { id = "hp_again", text = "What else? I'm listening." } },
+      again = { { id = "hp_again", text = "Mm? I'm listening." } },
       choices = {
         { text = "Which aspect should I learn first?", next = "hp_aspect" },
         { text = "How do I keep my companion's trust?", next = "hp_trust" },
@@ -82,7 +82,7 @@ P:NPC {
     hp_aspect = {
       lines = { { id = "hpa_default", text = "The Monkey first, for it'll keep a vuldren's teeth out of you, and the Hawk once you're ready, for it puts the wind behind every arrow. I hunt by ear in the Monkey still, because a hunter who can't see well had better be hard to hit." } },
       choices = {
-        { text = "I'll learn to fight from safety first.", next = "BACK", reply = "Then you'll last, and lasting is most of a hunter's skill.", fx = { align = { order = 1 } } },
+        { text = "I'll learn to fight from safety first.", next = "BACK", reply = "Wise. Lasting is most of a hunter's skill.", fx = { align = { order = 1 } } },
         { text = "I'd rather strike hard and fast.", next = "BACK", reply = "Then strike, and keep your beast between you and what you strike.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -102,7 +102,7 @@ P:NPC {
       },
     },
     hp_visit = {
-      lines = { { id = "hpv_default", text = "Then you've come a long way, and up, which is the stranger part. I'll teach you as I teach my own, but the beasts here don't know your kind, so they'll be more wary of you, not less, and you'll have to be twice as patient." } },
+      lines = { { id = "hpv_default", text = "A long way, and up, which is the stranger part. I'll teach you as I teach my own, but the beasts here don't know your kind, so they'll be more wary of you, not less, and you'll have to be twice as patient." } },
       choices = {
         { text = "Then I'll be twice as patient.", next = "BACK", reply = "Good. I'll hear whether you mean it.", fx = { trait = { cautious = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -131,10 +131,10 @@ P:NPC {
     bond = {
       big = true,
       lines = {
-        { id = "bo_default", text = "Then you're its, as much as it's yours, and any hunter who forgets that loses the beast or loses a hand. I've known hunters who talk to their companions like family and hunters who treat them like a good bow, and both of them caught their supper." },
+        { id = "bo_default", text = "It's yours, and you're its, and any hunter who forgets that loses the beast or loses a hand. I've known hunters who talk to their companions like family and hunters who treat them like a good bow, and both of them caught their supper." },
       },
       choices = {
-        { text = "A companion is family. I'll treat it that way.", next = "BACK", reply = "Then your beast is lucky, and it'll know it before you do. I may not see it well, but I'll hear it purr.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "A companion is family. I'll treat it that way.", next = "BACK", reply = "Your beast is lucky, and it'll know it before you do. I may not see it well, but I'll hear it purr.", fx = { affinity = 2, align = { light = 1 }, trait = { kind = 1 } } },
         { text = "It's a weapon with teeth. I'll keep it sharp.", next = "BACK", reply = "Keep it sharp, then, and keep your fingers out of its mouth. A weapon with teeth can choose its own target.", fx = { affinity = -1, align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -204,7 +204,7 @@ P:NPC {
     },
     xcliff = {
       lines = {
-        { id = "xc_default", text = "Then you'll have learned to shoot with the wind at your back, and you'll have to unlearn it, because the winds below the clouds won't help you. Siroccas had the best cliff hunters in the isles, and I'd like to think a few of them are still out there." },
+        { id = "xc_default", text = "Siroccas, were you? You'll have learned to shoot with the wind at your back, and you'll have to unlearn it, because the winds below the clouds won't help you. They had the best cliff hunters in the isles, and I'd like to think a few of them are still out there." },
       },
       choices = {
         { text = "I'd like to think so too.", next = "BACK", fx = { affinity = 2 } },
@@ -279,8 +279,8 @@ P:NPC {
           text = "You did right by the Bulwark, and by my family's name, and I'll not forget it. Come to me whenever you need training, and I'll make sure you're worth what you've done." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick; I've recruits to bruise." },
-        { id = "h_again2", text = "Speak up, friend, because the hall's loud tonight." },
+        { id = "h_again", text = "Make it quick; I've recruits to bruise." },
+        { id = "h_again2", text = "You'll have to raise your voice, friend; the hall's loud tonight." },
       },
       choices = {
         { text = "What is the Skybreaker Bulwark?", next = "bulwark" },
@@ -320,7 +320,7 @@ P:NPC {
     },
     bulwark2 = {
       lines = {
-        { id = "b2_default", text = "Because a shield's the one thing a warrior carries for someone else's sake. A sword is for you; a shield is for whoever's standing behind you, and every Skybreaker who's held that one stood in front of somebody." },
+        { id = "b2_default", text = "A sword is for you. A shield is for whoever's standing behind you, the one thing a warrior carries for someone else's sake, and every Skybreaker who's held that one stood in front of somebody." },
       },
       choices = {
         { text = "And you mean to teach that?", next = "front" },
@@ -366,7 +366,7 @@ P:NPC {
     },
     xpylon = {
       lines = {
-        { id = "xp_default", text = "Then you stood the worst watch a warrior can stand, guarding something nobody could attack and nobody could save. Don't let anyone tell you it was wasted; you were there when it mattered, even if there was nothing to hit." },
+        { id = "xp_default", text = "The worst watch a warrior can stand, guarding something nobody could attack and nobody could save. Don't let anyone tell you it was wasted; you were there when it mattered, even if there was nothing to hit." },
       },
       choices = {
         { text = "It felt wasted.", next = "BACK", fx = { affinity = 1 } },
@@ -383,7 +383,7 @@ P:NPC {
     },
     xblade = {
       lines = {
-        { id = "xb_default", text = "Then you'll have drilled until your arms shook, and somebody will have told you the Blades guarded the Shal'nan for longer than anyone can remember without losing him. They lost him anyway, in the end, and that's the lesson I'd have you take from them: guard well, and never think the guarding's done." },
+        { id = "xb_default", text = "So you drilled until your arms shook, and somebody told you the Blades guarded the Shal'nan for longer than anyone can remember without losing him. They lost him anyway, in the end, and that's the lesson I'd have you take from them: guard well, and never think the guarding's done." },
       },
       choices = {
         { text = "I'll remember it.", next = "BACK", fx = { affinity = 2 } },
@@ -471,8 +471,8 @@ P:NPC {
           text = "It's nearly whole again, but nearly isn't good enough for a thing the spirits built. Go on; I'll keep it steady until you're back." },
       },
       again = {
-        { id = "h_again", text = "What else? Pass me that while you ask." },
-        { id = "h_again2", text = "Go on. My hands are busy, but my ears aren't." },
+        { id = "h_again", text = "Pass me that while you ask." },
+        { id = "h_again2", text = "My hands are busy, but my ears aren't." },
       },
       choices = {
         { text = "What did this construct do?", next = "construct" },
@@ -507,17 +507,17 @@ P:NPC {
     parts2 = {
       big = true,
       lines = {
-        { id = "p2_default", text = "Because they're gifts, and you don't throw a gift into the lake because it's grown inconvenient. Some of my own order say we should strip the broken ones and be done with it, and some say every one should be mended, whatever it costs, and I've never been able to choose." },
+        { id = "p2_default", text = "Would you throw a gift into the lake because it's grown inconvenient? Some of my own order say we should strip the broken ones and be done with it, and some say every one should be mended, whatever it costs, and I've never been able to choose." },
       },
       choices = {
-        { text = "Mend every one you can. They're the spirits' gifts.", next = "BACK", reply = "That's what my heart says, and it's good to hear it said by someone else. I'll keep my tools out.", fx = { affinity = 2, align = { order = 1 }, trait = { pious = 1 } } },
-        { text = "Strip the broken ones. Keep the working ones alive.", next = "BACK", reply = "That's what my head says, most mornings, and I'll not pretend it's wrong. It still feels like betrayal.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Mend every one you can. They're the spirits' gifts.", next = "BACK", reply = "My heart says so, and it's good to hear it said by someone else. I'll keep my tools out.", fx = { affinity = 2, align = { order = 1 }, trait = { pious = 1 } } },
+        { text = "Strip the broken ones. Keep the working ones alive.", next = "BACK", reply = "My head says so, most mornings, and I'll not pretend it's wrong. It still feels like betrayal.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     custody = {
       lines = {
-        { id = "cu_default", text = "Because the spirits gave them into our keeping, and they always have been the Windshapers' to tend. The High Order wants to open them up and see what makes them move, and I understand the wish, but you don't learn how a heart works by cutting it out of somebody." },
+        { id = "cu_default", text = "The spirits gave them into our keeping, and they have always been the Windshapers' to tend. The High Order wants to open them up and see what makes them move, and I understand the wish, but you don't learn how a heart works by cutting it out of somebody." },
       },
       choices = {
         { text = "Should the High Order be kept away?", next = "custody2" },
@@ -656,8 +656,8 @@ P:NPC {
           text = "Thank you for coming all this way with word from Aamelia. Knowing she's safe has done more for me than any bandage." },
       },
       again = {
-        { id = "h_again", text = "What else? The orchard can spare me a few minutes, and Aamelia won't miss me for longer than that." },
-        { id = "h_again2", text = "Go on, talk to me. It beats counting the ceiling beams." },
+        { id = "h_again", text = "The orchard can spare me a few minutes, and Aamelia won't miss me for longer than that." },
+        { id = "h_again2", text = "Talk to me. It beats counting the ceiling beams." },
       },
       choices = {
         { text = "Who did this to you?", next = "wounds" },
@@ -775,7 +775,7 @@ P:NPC {
 
   topics = {
     advice = { { id = "tp_ad", text = "Don't walk the lowlands alone after dark, and if a giant construct starts moving, let it." } },
-    windstones = { { id = "tp_stones", text = "That's what the bandits wanted, mostly, windstones and apples. I don't know what they wanted the apples for." } },
+    windstones = { { id = "tp_stones", text = "Windstones and apples, mostly, is what the bandits wanted. I don't know what they wanted the apples for." } },
     _none = { { id = "tp_none", text = "I grow apples, friend. Ask someone who's allowed out of bed." } },
   },
 }
@@ -894,8 +894,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Melasa Fairmend. I teach first aid, which on this isle lately means teaching people how to keep their friends alive until somebody better can get to them. Linen, a steady hand and a cool head are most of it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a few moments before the next one comes in." },
-        { id = "h_again2", text = "Ask; I can roll bandages and talk." },
+        { id = "h_again", text = "I've a few moments before the next one comes in." },
+        { id = "h_again2", text = "I can roll bandages and talk." },
       },
       choices = {
         { text = "The spirit healer keeps sending me back.", next = "dd_deaths", when = { deaths = { min = 5 } } },
@@ -947,7 +947,7 @@ P:NPC {
     healing2 = {
       big = true,
       lines = {
-        { id = "h2_default", text = "Because a bandage doesn't depend on anyone answering. We leaned on the spirits for everything once, and look where that left us, so I'd rather every child on the isle knew how to stop a bleed than wait for a miracle." },
+        { id = "h2_default", text = "We leaned on the spirits for everything once, and look where that left us. A bandage doesn't depend on anyone answering, so I'd rather every child on the isle knew how to stop a bleed than wait for a miracle." },
       },
       choices = {
         { text = "You're right. I'd rather know a knot than pray for one.", next = "BACK", reply = "Good, then you'll make a fine medic. Sit down and I'll show you a proper knot.", fx = { affinity = 2, align = { order = 1 } } },
@@ -998,7 +998,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Good. Questions are the beginning of mastery." },
-        { id = "h_again2", text = "Go on. I have time for a curious mind." },
+        { id = "h_again2", text = "A curious mind always has my time." },
       },
       choices = {
         { text = "True mastery comes from study, not from shortcuts.", next = "BACK", reply = "A sentence I would have written myself, had you not said it first.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1141,7 +1141,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Halavuul Cragwind, and I teach mining, which is an odd trade for a people who live in the sky. Still, there's copper in Zephras and tools need making, so somebody has to know how to get it out." },
       },
-      again = { { id = "h_again", text = "What else? Mind the dust." } },
+      again = { { id = "h_again", text = "Mind the dust, and ask." } },
       choices = {
         { text = "A miner should only dig the seams that are rightfully theirs.", next = "BACK", reply = "That's the old rule, and the mountain has its own ways of enforcing it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "If a seam's unguarded, it's anyone's for the taking.", next = "BACK", reply = "Unguarded is not the same as unclaimed, and the High Order knows the difference.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -1303,7 +1303,7 @@ P:NPC {
       lines = { { id = "u2_default", text = "Sometimes it is, and I won't pretend otherwise. Some of those bandits were farmers a year ago, and whether you treat them as criminals or as people who lost everything is a choice I make every day." } },
       choices = {
         { text = "The law has to hold, or the isle falls apart.", next = "BACK", reply = "The constables would like you. I'm not sure I do, but you're not wrong.", fx = { align = { order = 1 } } },
-        { text = "Give them a way back. They're still shen'dorei.", next = "BACK", reply = "That's what I tell myself in the dark. It's good to hear it said in daylight.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Give them a way back. They're still shen'dorei.", next = "BACK", reply = "In the dark I believe it. It's good to hear it said in daylight.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1339,7 +1339,7 @@ P:NPC {
       big = true,
       lines = { { id = "c3_default", text = "That depends on who finds them first. Some in Valanaar want them locked up for good, and some want them given a second chance, and I've argued both sides depending on the day and what I'd last seen at a cult fire." } },
       choices = {
-        { text = "Give them the chance. Mercy is how we win them back.", next = "BACK", reply = "Then you'll be disappointed now and again, and you'll have to keep choosing it anyway.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
+        { text = "Give them the chance. Mercy is how we win them back.", next = "BACK", reply = "Mercy will disappoint you now and again, and you'll have to keep choosing it anyway.", fx = { align = { light = 1 }, trait = { kind = 1 } } },
         { text = "Once someone has called on Al'Akir, they can't be trusted.", next = "BACK", reply = "That's safer, and colder. I can't say you're wrong.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1531,7 +1531,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Culli Springwind, and I've lived in Valanaar all my life, so if you want to know who's who or where anything is, you've asked the right woman. I hear everything eventually, usually twice." },
       },
-      again = { { id = "h_again", text = "What else would you like to know, dear?" } },
+      again = { { id = "h_again", text = "Is there more you'd like to know, dear?" } },
       choices = {
         { text = "What's the news in Valanaar?", next = "news" },
         { text = "Where do the skycutters go?", next = "docks" },

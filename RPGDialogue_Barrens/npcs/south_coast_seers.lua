@@ -45,7 +45,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more on your mind? The tide has time, and so do I." },
-        { id = "h_again2", text = "Go on, I'm listening, and so is the sea." },
+        { id = "h_again2", text = "I'm listening, and so is the sea." },
       },
       choices = {
         { text = "What does water teach a shaman?", next = "water" },
@@ -178,7 +178,7 @@ P:NPC {
   nodes = {
     ms_shore = {
       lines = {
-        { id = "mst_default", narr = "She plants the butt of her spear in the wet sand and leans on it.", text = "Because the first time I saw it, as a calf following my father to the coast, I could not stop looking. The plains are wide, but the sea is deep, and I wanted to know what lived at the bottom of it. Some of the elders still think I was kicked in the head by a kodo as a child." },
+        { id = "mst_default", narr = "She plants the butt of her spear in the wet sand and leans on it.", text = "The first time I saw it, as a calf following my father to the coast, I could not stop looking. The plains are wide, but the sea is deep, and I wanted to know what lived at the bottom of it. Some elders still think a kodo kicked me in the head as a child." },
       },
       choices = {
         { text = "What do the elders say about it?", next = "ms_sh_elders" },
@@ -225,8 +225,8 @@ P:NPC {
           text = "Isha Awak's heart beat for you, and now something of him stays with you. I can see him behind your eyes, and one day, if you're patient, your eyes will learn to see as his did." },
       },
       again = {
-        { id = "h_again", text = "Ask, but keep your voice low. The sea carries sound." },
-        { id = "h_again2", text = "What else, {class}? The tide is patient." },
+        { id = "h_again", text = "Keep your voice low, for the sea carries sound." },
+        { id = "h_again2", text = "The tide is patient, {class}, and so am I." },
       },
       choices = {
         { text = "Why does a tauren hunt the sea instead of the plains?", next = "ms_shore" },
@@ -267,7 +267,7 @@ P:NPC {
       big = true,
       lines = { { id = "pr_default", text = "He's a worthy challenge and honourable prey, and a hunter is lucky to live in the same waters as such a creature. His spirit dwells in his heart, and to hear its beat is to know your fate, so whoever hunts him must hunt him with respect." } },
       choices = {
-        { text = "I'll hunt him for the honour of it, as you say.", next = "BACK", reply = "Then you have listened, and the sea will know it. Go with respect in your heart, and if the Earth Mother wills it, you'll hear that great heart beating before you strike.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll hunt him for the honour of it, as you say.", next = "BACK", reply = "You have listened, and the sea will know it. Go with respect in your heart, and if the Earth Mother wills it, you'll hear that great heart beating before you strike.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast is a beast. I'll hunt him for his heart.", next = "BACK", reply = "A beast is never only a beast, hunter, and the ones who think so rarely come back from deep water. Hunt him if you must, but do not be surprised if he hunts you in turn.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -312,7 +312,7 @@ P:NPC {
       },
     },
     shallows2 = {
-      lines = { { id = "sl2_default", text = "Because they come back to the same sand every year, as my people came back to the same plains, and a hunter does not take what returns faithfully. The murlocs I would gladly thin, if they did not breed faster than I can throw." } },
+      lines = { { id = "sl2_default", text = "Faithful things deserve faith. They come back to the same sand every year, as my people came back to the same plains, and a hunter does not take what returns faithfully. The murlocs I would gladly thin, if they did not breed faster than I can throw." } },
       choices = {
         { text = "I'm a hunter. I'll thin the murlocs for you.", next = "BACK", reply = "Then go up the coast, where the nests are thickest, and mind their spears. They are small, but they are many.", when = { class = "HUNTER" } },
         { text = "Can we turn to something else, Mahren?", next = "BACK" },

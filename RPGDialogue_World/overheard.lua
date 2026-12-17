@@ -673,7 +673,7 @@ P:Exchange { id = "ex_uc_inn_romance", a = { role = "innkeeper" }, b = { role = 
 P:Exchange { id = "ex_uc_trainer_mages", a = { role = "trainer" }, b = { role = "trainer" }, when = { zone = "Undercity" },
   lines = {
     { who = "a", text = "My apprentice asked why we bother learning frost spells when we feel no cold ourselves." },
-    { who = "b", text = "Because the living still do, and the Scarlets in particular feel it beautifully. Tell him to keep practicing." },
+    { who = "b", text = "The living still feel it, and the Scarlets in particular feel it beautifully. Tell him to keep practicing." },
   } }
 
 P:Exchange { id = "ex_uc_guard_night", a = { role = "guard" }, b = { role = "guard" }, when = { zone = "Undercity", timeOfDay = "night" },

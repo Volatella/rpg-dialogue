@@ -46,8 +46,8 @@ P:NPC {
           text = "Horde, Alliance, I see neither. The wind does not ask which banner you carry, and neither does the Windseeker, so let us speak as mortals speak to mortals." },
       },
       again = {
-        { id = "h_again", text = "Ask, mortal. I have waited years; I can wait for your questions." },
-        { id = "h_again2", text = "What else? The wind is listening, so choose your words." },
+        { id = "h_again", text = "I have waited years, mortal; I can wait for your questions." },
+        { id = "h_again2", text = "The wind is listening, so choose your words." },
       },
       choices = {
         { text = "Who is Thunderaan?", next = "thunderaan" },
@@ -111,7 +111,7 @@ P:NPC {
       },
     },
     camp_judge = {
-      lines = { { id = "cj_default", text = "Because you will help me or you will not, and a lie would not change your mind. The Windseeker does not need my honesty, but you do, mortal, so I give it freely." } },
+      lines = { { id = "cj_default", text = "Honesty costs me nothing, mortal, and you need it more than the Windseeker does. You will help me or you will not, and a lie would not change your mind, so I give it freely." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } } },
     },
 
@@ -132,19 +132,19 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because a world with one elemental lord in chains and another sitting on a burning throne is not a world in balance. Free the Windseeker, and the Firelord loses his trophy, and perhaps the sky remembers who opened the door." } },
+      lines = { { id = "wh_default", text = "Is that balance, mortal: one elemental lord in chains and another on a burning throne? Free the Windseeker, and the Firelord loses his trophy, and perhaps the sky remembers who opened the door." } },
       choices = {
         { text = "And if Thunderaan turns on us?", next = "why_turn" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_turn = {
-      lines = { { id = "wt_default", text = "Then you will have to defeat him, and take his strength into your blade. Either way the Firelord loses, and either way you win, so I do not see why you hesitate." } },
+      lines = { { id = "wt_default", text = "You will have to defeat him, then, and take his strength into your blade. Either way the Firelord loses, and either way you win, so I do not see why you hesitate." } },
       choices = { { text = "That's not as reassuring as you think.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
 
     bindings = {
-      lines = { { id = "bi_default", text = "Then you have walked where few mortals walk, and come back. Show me, and I will tell you what remains; you are closer now than anyone has been in an age of the world." } },
+      lines = { { id = "bi_default", text = "Few mortals walk where you have walked, and come back. Show me, and I will tell you what remains; you are closer now than anyone has been in an age of the world." } },
       choices = { { text = "What remains?", next = "need" } },
     },
     shaman = {

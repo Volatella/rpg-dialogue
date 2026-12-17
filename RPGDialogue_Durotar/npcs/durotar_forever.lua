@@ -99,8 +99,8 @@ P:NPC {
         { id = "h_skin", when = { profession = "Skinning" }, text = "Already skinning, are you? Good. Let me see your knife, then, and we'll talk about what you're doing wrong." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while I've a hide in my lap and nothing better to do." },
-        { id = "h_again2", text = "Go on. I'm listening, though the leather isn't." },
+        { id = "h_again", text = "I've a hide in my lap and nothing better to do, so ask whatever you like." },
+        { id = "h_again2", text = "I'm still listening, though the leather in my hands isn't." },
       },
       choices = {
         { text = "What's worth skinning around here?", next = "beasts" },
@@ -137,7 +137,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Because the Horde wears leather, carries leather and sleeps under leather, and none of it grows on trees. Every hide you take is one more grunt who doesn't freeze at night out on the Barrens." },
+        { id = "w_default", text = "Look around you. The Horde wears leather, carries leather and sleeps under leather, and none of it grows on trees. Every hide you take is one more grunt who doesn't freeze at night out on the Barrens." },
       },
       choices = {
         { text = "And it sells, I'd imagine.", next = "sells" },
@@ -271,7 +271,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've rocks waiting, and they don't split themselves." },
-        { id = "h_again2", text = "Speak up, recruit. I've been deafened by better hammers than your questions." },
+        { id = "h_again2", text = "Better hammers than your questions have deafened me, recruit, so try me." },
       },
       choices = {
         { text = "Where's the ore in Durotar?", next = "ore" },
@@ -415,8 +415,8 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "Hello there! The Darkspear brought their herb lore with them from the islands, so Zor'la might suit you, but I'll tell you about all of them before you choose." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? There's no question too small." },
-        { id = "h_again2", text = "Go on, ask. I'd rather you asked me than wasted coin learning the wrong trade." },
+        { id = "h_again", text = "There's no question too small for me, so don't be shy about the next one." },
+        { id = "h_again2", text = "I'd rather you asked about the trades than wasted coin learning the wrong one." },
       },
       choices = {
         { text = "What are professions, exactly?", next = "what" },
@@ -452,7 +452,7 @@ P:NPC {
     },
     why_two = {
       lines = {
-        { id = "wt_default", text = "Because a craft takes your whole life if you let it, and nobody has three lives. A gatherer and a crafter make a good pair, like mining with blacksmithing, or herbs with alchemy, because one feeds the other." },
+        { id = "wt_default", text = "Nobody has three lives, {class}, and a craft takes your whole one if you let it. A gatherer and a crafter make a good pair, like mining with blacksmithing, or herbs with alchemy; one feeds the other." },
       },
       choices = {
         { text = "Pick what pays. Coin keeps a warrior alive.", next = "BACK", reply = "Coin's a fair reason, and I won't argue with it. Just make sure it's a craft you can stand to do every day.", fx = { align = { honor = -1 } } },
@@ -568,7 +568,7 @@ P:NPC {
       },
     },
     zl_shaman = {
-      lines = { { id = "zl_shaman_l", text = "Then you know the earth here is angry, mon, and tired too, from all the fighting the orcs did before they came. Go gentle with it, and it'll give you more herbs than it gives the others." } },
+      lines = { { id = "zl_shaman_l", text = "You know the earth here is angry, mon, and tired too, from all the fighting the orcs did before they came. Go gentle with it, and it'll give you more herbs than it gives the others." } },
       choices = {
         { text = "I'll go gently, Zor'la.", next = "BACK" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -582,8 +582,8 @@ P:NPC {
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "A shaman, good. The earth spirits and the roots, they speak the same tongue, so you'll pick this up quick." },
       },
       again = {
-        { id = "h_again", text = "Ask Zor'la another, mon. De peacebloom be listenin' too, so ask nice." },
-        { id = "h_again2", text = "Ask, ask, mon. The herbs not be goin' anywhere." },
+        { id = "h_again", text = "Zor'la got another answer for you, mon. De peacebloom be listenin' too, so be nice." },
+        { id = "h_again2", text = "De herbs not be goin' anywhere, mon, so take your time." },
       },
       choices = {
         { text = "What grows in Durotar?", next = "herbs" },
@@ -710,8 +710,8 @@ P:NPC {
           text = "I've been studying the residue you brought, mon. Zalazane's hexes are clever, but they're not so clever as he thinks, and that gives me hope." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ask quick, I've spells cooling." },
-        { id = "h_again2", text = "Go on, I be listenin', and the isles still out there waitin'." },
+        { id = "h_again", text = "Quick now, mon, I got spells coolin' on de bench." },
+        { id = "h_again2", text = "I be listenin', mon, though my eyes keep goin' back to de isles out dere." },
         { id = "h_again3", when = { questDone = QPZ }, text = "Ask what you like, mon. You earned a little of my time." },
       },
       choices = {
@@ -738,7 +738,7 @@ P:NPC {
     },
     leave = {
       lines = {
-        { id = "le_default", text = "Because Thrall's Horde give us a home and a place among them, and Vol'jin owed them for saving us from the humans and the sea witch. We came to Durotar to build it with them, and Zalazane, he see his chance while our backs be turned." },
+        { id = "le_default", text = "Zalazane, he wait until our backs be turned, mon. Thrall's Horde give us a home and a place among them, and Vol'jin owed them for saving us from the humans and the sea witch, so we came to Durotar to build it with them, and that be when he see his chance." },
       },
       choices = {
         { text = "Then Thrall owes you help taking them back.", next = "owe" },
@@ -796,7 +796,7 @@ P:NPC {
     },
     wear = {
       lines = {
-        { id = "we_default", text = "Then you'll be wading back across to the isles to stand guard for Zalazane, mon, and I'll have to send somebody else to take it off your corpse. So don't." },
+        { id = "we_default", text = "Do that and you'll be wading back across to the isles to stand guard for Zalazane, mon, and I'll have to send somebody else to take it off your corpse. So don't." },
       },
       choices = {
         { text = "Understood.", next = "BACK" },
@@ -804,7 +804,7 @@ P:NPC {
     },
     isles = {
       lines = {
-        { id = "i_default", text = "Because I can see them from here, mon, every morning, and I lived there all my life before Sen'jin. My body is on the mainland but the rest of me still sits on that beach waiting to go home." },
+        { id = "i_default", text = "Every morning I can see them from here, mon, and I lived there all my life before Sen'jin. My body is on the mainland but the rest of me still sits on that beach waiting to go home." },
       },
       choices = {
         { text = "What was it like there?", next = "isles_like" },
@@ -1162,7 +1162,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Morok'ra needs feeding." },
-        { id = "h_again2", text = "Ask, but keep your voice low." },
+        { id = "h_again2", text = "Keep your voice low, and I'll tell you what I can." },
       },
       choices = {
         { text = "What happened to it?", next = "found" },
@@ -1193,7 +1193,7 @@ P:NPC {
         { id = "me_default", text = "Ended it? It still had fight in it. That's the only thing that counts, in a beast or in an orc." },
       },
       choices = {
-        { text = "Anything that still fights deserves a chance.", next = "BACK", reply = "That's what I said, and Morok'ra proves it every day. Look at him now, still fighting.", fx = { align = { light = 1 } } },
+        { text = "Anything that still fights deserves a chance.", next = "BACK", reply = "I said so, and Morok'ra proves it every day. Look at him now, still fighting.", fx = { align = { light = 1 } } },
         { text = "A crippled beast is a burden. Mercy is quicker.", next = "BACK", reply = "Quicker, sure, and I'd have lost the best beast I ever had. Morok'ra limps, but he still bites harder than anything in my pens.", fx = { align = { light = -1 } } },
       },
     },
@@ -1285,8 +1285,8 @@ P:NPC {
           text = "Their weapons hang on the barracks wall now. Every recruit who passes through Razor Hill looks at them, and I tell them who carried them, and how they fell." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak." },
-        { id = "h_again2", text = "Ask what you need. I'm not going anywhere." },
+        { id = "h_again", text = "If there's more, say it plainly and say it now." },
+        { id = "h_again2", text = "Nothing's pulling me away, so tell me what you need." },
       },
       choices = {
         { text = "Tell me about Tiragarde Keep.", next = "keep" },
@@ -1315,8 +1315,8 @@ P:NPC {
         { id = "rt_default", text = "Gar'Thok says not yet, and Gar'Thok answers to the Warchief. Thrall wants Durotar held and quiet, not a war on every shore, and I understand it even when I don't like it. What would you do?" },
       },
       choices = {
-        { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "That's what I tell myself, every day, though it chafes. The Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
-        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "That's what my heart says, and I've had to swallow it. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
+        { text = "Obey the Warchief. A quiet Durotar is a strong one.", next = "BACK", reply = "I tell myself so every day, though it chafes. The Warchief knows best, and I'll trust him.", fx = { align = { order = 1 } } },
+        { text = "Burn them out. Leaving them there dishonors our dead.", next = "BACK", reply = "My heart says the same, and I've had to swallow it. Maybe one day Gar'Thok will say yes, and I'll be first to the shore.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1368,7 +1368,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Because we can't bring the bodies home, and an orc who isn't remembered dies twice. A weapon on the wall says that they fought, and that the Horde hasn't forgotten them." },
+        { id = "w_default", text = "An orc who isn't remembered dies twice, my grandfather said. We can't bring the bodies home, so a weapon on the wall says that they fought, and that the Horde hasn't forgotten them." },
       },
       choices = {
         { text = "Honor the dead, and the living fight harder.", next = "BACK", reply = "They do, and that's why I hang every weapon I can find. That axe by the door belonged to a grunt who fell on Tiragarde's walls, and nobody passes it without nodding.", fx = { align = { honor = 1 } } },

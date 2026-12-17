@@ -81,13 +81,13 @@ P:NPC {
           text = "A dwarf. Thaddeus Brillyard, the dwarf who rides with us at the keep, will take to you, though he never takes to anyone at first." },
       },
       again = {
-        { id = "h_again", text = "Ask, while I can still answer." },
-        { id = "h_again2", text = "Go on. There's time enough for that, at least." },
+        { id = "h_again", text = "While I can still answer, I will." },
+        { id = "h_again2", text = "There's time enough for that, at least." },
       },
       choices = {
         { text = "What happened to you?", next = "what" },
         { text = "Who is Abigail?", next = "abigail" },
-        { text = "Why fight so long, Marshal?", next = "why" },
+        { text = "You've been fighting a long time, Marshal.", next = "why" },
         { text = "Let me pray with you.", next = "xpray", when = { class = { "PRIEST", "PALADIN" } } },
         { text = "What's in this log of yours?", next = "mr_log" },
         { text = "Demar sent me. He called you one of his best.", next = "mr_demar" },
@@ -142,7 +142,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "wy_default", text = "Because the orcs came through in the First War and killed my family, and I swore I'd drive the last of them out of these glades. It started as duty, I think, and somewhere along the road it turned into something that ate me." },
+        { id = "wy_default", text = "Since the First War, when the orcs came through and killed my family. I swore I'd drive the last of them out of these glades. It started as duty, I think. Somewhere along the road it turned into something that ate me." },
         { id = "wy_horde", when = { faction = "Horde" },
           text = "Your kind came through in the First War and killed my family, and I swore I'd see every one of you out of these glades. Don't expect me to make peace with you now, at the end." },
       },
@@ -253,8 +253,8 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage? Keep your fireballs to yourself around here, chum, because the ponds aren't the only thing full of gas, and I'm not insured." },
       },
       again = {
-        { id = "h_again", text = "What else, chum? Time's money, and the future's expensive." },
-        { id = "h_again2", text = "Ask away, chum, but nothin' about the engine." },
+        { id = "h_again", text = "Time's money, chum, and the future's expensive." },
+        { id = "h_again2", text = "Nothin' about the engine, chum, and we're square." },
       },
       choices = {
         { text = "What does this engine actually do?", next = "engine" },
@@ -278,7 +278,7 @@ P:NPC {
     },
 
     w9_bottle2 = {
-      lines = { { id = "w9_bottle2_d", text = "Then you learn to swim very fast, chum, because the pond's the safest place to be when the bottle goes. My boots are a record of every lesson, and I've learned a lot of lessons, and I'm about two lessons away from needing new boots." } },
+      lines = { { id = "w9_bottle2_d", text = "You learn to swim very fast, chum, because the pond's the safest place to be when the bottle goes. My boots are a record of every lesson, and I've learned a lot of lessons, and I'm about two lessons away from needing new boots." } },
       choices = {
         { text = "I'll keep my lantern away.", next = "BACK", reply = "Smart, chum! See, you're practically an investor already." },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -306,7 +306,7 @@ P:NPC {
     },
     gas = {
       lines = {
-        { id = "ga_default", text = "Because it's free, chum! Nobody owns a swamp's burps, not even Melbin down at the port, and the ponds out here put out tons of the stuff, which is pure profit if you can catch it." },
+        { id = "ga_default", text = "Nobody owns a swamp's burps, chum, not even Melbin down at the port! The ponds out here put out tons of the stuff, and it's free. Pure profit, if you can catch it!" },
       },
       choices = {
         { text = "That must be dangerous to collect.", next = "gas_danger" },
@@ -433,7 +433,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Whoa, whoa, where'd you come from? The crowd can't cheer what it can't see, kid, so stay visible if you want to get paid." },
       },
       again = {
-        { id = "h_again", text = "What else, kid? Talk fast, I've got scouting to do and a war out there givin' away my product." },
+        { id = "h_again", text = "Talk fast, kid; I've got scouting to do and a war out there givin' away my product." },
         { id = "h_again2", text = "Keep talkin', kid. I like a contender who talks, because talkers sell tickets." },
       },
       choices = {
@@ -585,7 +585,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Little one has more words? Say them quietly, because the purple ones have ears." },
-        { id = "h_again2", text = "What else? Clubtoe is listening, and watching the road too." },
+        { id = "h_again2", text = "Clubtoe is listening, and watching the road too." },
       },
       choices = {
         { text = "Who are the purple ones?", next = "purple" },
@@ -612,7 +612,7 @@ P:NPC {
     },
     purple_why = {
       lines = {
-        { id = "pw_default", text = "Because the purple ones promise power, and they talk big words, and ogres like big words. Then the ogres go up to Krol'dok or onto the stones, and they do not come back the same." },
+        { id = "pw_default", text = "Ogres like big words, and the purple ones talk big words. They promise power. Then the ogres go up to Krol'dok or onto the stones, and they do not come back the same." },
       },
       choices = {
         { text = "Krol'dok is their fortress?", next = "purple_kroldok" },

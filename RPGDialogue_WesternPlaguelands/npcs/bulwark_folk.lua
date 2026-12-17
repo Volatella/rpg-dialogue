@@ -44,7 +44,7 @@ P:NPC {
       },
     },
     hs_stones2 = {
-      lines = { { id = "hss2_1", text = "Because de stone be how de Scourge listen to dem dat command it, mon, an' a broke stone be one less ear. You want to start, wear the Dawn's commission, an' then the stones show demselves when you kill the walkers." } },
+      lines = { { id = "hss2_1", text = "Every broke stone be one less ear, mon. De Scourge listen to dem dat command it through de stones. You want to start, wear the Dawn's commission, an' then the stones show demselves when you kill the walkers." } },
       choices = {
         { text = "Then I'll bring Garush a sackful.", next = "BACK", reply = "Dat be de spirit! Bring them by the bagful, an' Hasana keep the good bandages ready for you.", fx = { affinity = 1 } },
         { text = "Stones for tokens. A fair trade.", next = "BACK" },
@@ -92,7 +92,7 @@ P:NPC {
         { id = "h_alliance", when = { faction = "Alliance" },
           text = "An Alliance face at de Bulwark! De Forsaken be twitchy about dat, so you best keep close to me an' Garush, mon." },
       },
-      again = { { id = "h_again", text = "What else, mon? Hasana got time for you." } },
+      again = { { id = "h_again", text = "Hasana got time for you, mon." } },
       choices = {
         { text = "The Dawn's friends should pay what's fair, nothing more.", next = "BACK", reply = "Dat be de way, mon. The Dawn don't run on greed, it run on scourgestones and good hearts.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the newcomers extra. They'll never know the difference.", next = "BACK", reply = "Ha! Hasana would know, mon, and de loa be watchin' de ledger too.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -129,7 +129,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wy_default", text = "Because de Scourge don't care what tusks you got, mon, it eat everybody de same. De Dawn be the only ones fightin' it for everybody, an' Hasana like that kind of fight." } },
+      lines = { { id = "wy_default", text = "Tusks or no tusks, de Scourge eat everybody de same, mon. De Dawn be the only ones fightin' it for everybody, an' Hasana like that kind of fight." } },
       choices = {
         { text = "Does your tribe mind?", next = "why_tribe" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -217,7 +217,7 @@ P:NPC {
     bd_land2 = {
       lines = { { id = "bdl2_1", text = "The Earth Mother is patient, and grass comes back to a burned plain in time. But the farms to the east, Felstone and Dalson's and the one they call Gahrron's Withering, are worse than burned, and I think it will take more than rain." } },
       choices = {
-        { text = "I'm a shaman. The earth spirits here are silent.", next = "BACK", when = { class = "SHAMAN" }, reply = "Then you feel it more than I do, and I am sorry for it. Speak to them anyway; silence is not the same as gone." },
+        { text = "I'm a shaman. The earth spirits here are silent.", next = "BACK", when = { class = "SHAMAN" }, reply = "You feel it more than I do, and I am sorry for it. Speak to them anyway; silence is not the same as gone." },
         { text = "The Dawn is cleansing those farms, I hear.", next = "BACK", reply = "Then the Dawn does the Earth Mother's work, whatever they call it. I will tell them so, when I pass." },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -299,7 +299,7 @@ P:NPC {
 
     why = {
       big = true,
-      lines = { { id = "wy_default", text = "Because a weapon that good shouldn't sit in the hands of men who burn the living for being afraid. I'd rather it were buried, or used against the Scourge, than left for them." } },
+      lines = { { id = "wy_default", text = "The Earth Mother would rather it were buried, or turned on the Scourge, than left with men who burn the living for being afraid. A weapon that good should not sit in such hands." } },
       choices = {
         { text = "Use it against the Scourge. That's what it's for.", next = "BACK", reply = "That is my hope as well, and the Earth Mother would want it so. Let it take the Scourge until the old blood is washed from it.", fx = { align = { light = -1 } } },
         { text = "Bury it. Weapons made by murderers carry their stain.", next = "BACK", reply = "Perhaps you are right, and it carries their hatred with it. I will think on it on the road to Hearthglen.", fx = { affinity = 1, align = { light = 1 } } },
@@ -385,8 +385,8 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "Werg Thickblade. Good to see a green face at this wall, {class}. I sell leatherworking supplies, and I'd trade the lot for one dry afternoon in Durotar." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak fast, because the wind off the Plaguelands bites." },
-        { id = "h_again2", text = "Speak. The wind's cold and I'm not getting warmer." },
+        { id = "h_again", text = "Quick, because the wind off the Plaguelands bites." },
+        { id = "h_again2", text = "The wind's cold and I'm not getting warmer." },
         { id = "h_again3", text = "Hrm. Go on, then." },
       },
       choices = {
@@ -477,7 +477,7 @@ P:NPC {
       lines = { { id = "wl2_default", text = "He says the Scourge is everyone's war, and he'd sooner fight it beside a human who means it than sit safe behind one who doesn't. I told him that was soft talk. I've thought about it most nights since, and I've not told him that." } },
       choices = {
         { text = "He has the right of it.", next = "BACK", reply = "Maybe. Don't tell him I said maybe." },
-        { text = "An orc fights for the Horde first.", next = "BACK", reply = "That's what I said. It sounded better before I'd watched what comes out of Andorhal." },
+        { text = "An orc fights for the Horde first.", next = "BACK", reply = "I said so once. It sounded better before I'd watched what comes out of Andorhal." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -618,13 +618,13 @@ P:NPC {
       },
       choices = {
         { text = "Why not just burn the mill down instead?", next = "x3_mill2" },
-        { text = "Rafters are a rogue's home. Leave it to me.", next = "BACK", when = { class = "ROGUE" }, reply = "That's what I hoped to hear, and if you're quiet about it, they'll never know who to blame." },
+        { text = "Rafters are a rogue's home. Leave it to me.", next = "BACK", when = { class = "ROGUE" }, reply = "I hoped to hear it, and if you're quiet about it, they'll never know who to blame." },
         { text = "Rafters, not cellars. I'll remember. Anything else?", next = "BACK" },
       },
     },
     x3_mill2 = {
       lines = {
-        { id = "x3_mill2_1", text = "Because a fire is seen from Hearthglen within the hour, and they'd have the mill rebuilt in a week with the Abbey's gold. Termites don't smoke, and by the time the Crusade notices the sag in the roof, every plank they've cut this season is already hollow." },
+        { id = "x3_mill2_1", text = "Ha! Fire is seen from Hearthglen within the hour, and they'd have the mill rebuilt in a week with the Abbey's gold. Termites don't smoke. By the time the Crusade notices the sag in the roof, every plank they've cut this season is already hollow." },
       },
       choices = {
         { text = "Slow and quiet. I like it. Something else.", next = "BACK" },
@@ -642,12 +642,12 @@ P:NPC {
           text = "You're a bit green for Plaguewood, if you don't mind my saying so. Come back when the Plaguelands can't eat you in one bite, and I'll have a job waiting." },
       },
       again = {
-        { id = "h_again", text = "What else? I've all night, and so do the termites." },
-        { id = "h_again2", text = "Go on, ask. It's not often anyone here wants to talk to me." },
+        { id = "h_again", text = "I've all night, and so do the termites." },
+        { id = "h_again2", text = "It's not often anyone here wants to talk to me." },
       },
       choices = {
         { text = "You know a lot about beams. Were you a carpenter?", next = "lv_craft" },
-        { text = "Why termites?", next = "plan" },
+        { text = "Termites? Truly?", next = "plan" },
         { text = "What did the Crusade do to you?", next = "grudge" },
         { text = "What's it like, living at the Bulwark?", next = "bulwark" },
         { text = "Termites, Mickey? I'd rather just shoot them.", next = "xhunt", when = { class = "HUNTER" } },
@@ -677,7 +677,7 @@ P:NPC {
 
     -- The plan
     plan = {
-      lines = { { id = "p_default", text = "Because the Crusade builds everything from Northridge timber: their palisades, their siege towers, and the pyres they burn folk like me on. Take away the wood and Hearthglen starts to look very bare, and bare walls don't keep out the Dark Lady's armies." } },
+      lines = { { id = "p_default", text = "Everything the Crusade builds comes from Northridge timber: their palisades, their siege towers, and the pyres they burn folk like me on. Take away the wood and Hearthglen starts to look very bare, and bare walls don't keep out the Dark Lady's armies." } },
       choices = {
         { text = "And the termites won't spread anywhere else?", next = "plan2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -718,7 +718,7 @@ P:NPC {
       },
     },
     bulwark2 = {
-      lines = { { id = "b2_default", text = "Because plenty of the Dawn wear the Light on their sleeves, and the last people who did that in Lordaeron burned us. Garush is an orc and Hasana is a troll, though, so I think the Dawn's quarrel is with the Scourge and not with us." } },
+      lines = { { id = "b2_default", text = "Garush is an orc and Hasana is a troll, so I think the Dawn's quarrel is with the Scourge and not with us. Still, plenty of them wear the Light on their sleeves, and the last people who did that in Lordaeron burned us." } },
       choices = {
         { text = "Do you trust them?", next = "bulwark3" },
         { text = "Let me ask you about something else.", next = "BACK" },

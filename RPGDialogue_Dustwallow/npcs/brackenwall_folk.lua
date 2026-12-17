@@ -40,7 +40,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Logok keeps the inn for the Stonemaul and for the Horde. Everybody calls Logok \"Little\", and Logok thinks it is very funny, and so far nobody has explained why." },
         { id = "h_dd_spies", tags = { "news" }, when = { questDone = TODO_QUEST("Theramore Spies") }, text = "Nazeer says you find the little Theramore spies on the islands and squash them. Logok is glad, because they watch Logok's inn and never once buy stew." },
       },
-      again = { { id = "h_again", text = "What else does small friend want? Logok has more stew, and more bed, and more talk, and Logok will not sit on any of them." } },
+      again = { { id = "h_again", text = "Small friend wants more? Logok has more stew, and more bed, and more talk, and Logok will not sit on any of them." } },
       choices = {
         { text = "The Stonemaul and the Horde are stronger together.", next = "BACK", reply = "Yes! Logok says the same. More friends, more stew.", fx = { align = { order = 1 } } },
         { text = "The Stonemaul should go back to their own ways.", next = "BACK", reply = "Logok does not like that talk. Pay first.", fx = { align = { order = -1 } } },
@@ -273,7 +273,7 @@ P:NPC {
         { text = "Spirit is worth a scar. Strength earns loyalty.", next = "BACK", fx = { align = { honor = 1 } },
           reply = "That's the orc way, and the wind rider way too. Good." },
         { text = "I'd have put him down. A beast that bites can't be trusted.", next = "BACK", fx = { align = { honor = -1 } },
-          reply = "Then you'd have a dead rider and no friend, and I'd have a lot less to tell you." },
+          reply = "And lose a rider and a friend both? I'd have a lot less to tell you, then." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

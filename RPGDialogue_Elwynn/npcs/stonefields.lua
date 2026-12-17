@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Gramma thinks the Maclures cursed them, and I don't argue with Gramma, but I'll say the soil on our side of the river has gone tired these last few years. If a druid can tell me whether it's a curse or just poor dirt, I'd be glad to know." } },
       choices = {
         { text = "It's tired soil, not a curse. The Maclures aren't to blame.", next = "BACK", reply = "Tired soil? Well, I suppose that's what my husband always said, rest him. Don't tell Gramma I agreed.", fx = { align = { honor = 1 } } },
-        { text = "Could be a curse. I'd not put it past a Maclure.", next = "BACK", reply = "That's what Gramma says, and I'll not be the one to argue with her. Mind you don't say it near the boy.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Could be a curse. I'd not put it past a Maclure.", next = "BACK", reply = "Gramma says the same, and I'll not be the one to argue with her. Mind you don't say it near the boy.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -78,7 +78,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "For pies, of course, and Billy, the Maclure boy who hangs round my fence, won't stop talking about them. That {pet} of yours looks well fed, so don't let it near my window when the pie's cooling, mind." },
       },
       choices = {
-        { text = "I'll bring you the best boar I can find.", next = "BACK", reply = "That's what I like to hear, and I'll make the pie worth it. The Maclure boy can watch.", fx = { align = { honor = 1 } } },
+        { text = "I'll bring you the best boar I can find.", next = "BACK", reply = "Bring it, and I'll make the pie worth it. The Maclure boy can watch.", fx = { align = { honor = 1 } } },
         { text = "I'll bring whatever I catch. Boar's boar.", next = "BACK", reply = "Boar's boar, but some's tougher than others. Bring me a young one if you can.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -145,7 +145,7 @@ P:NPC {
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Goldtooth") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Mind my kitchen, and no, your spirits won't tell me who stole my necklace; I already know." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I knead; I can do both." },
+        { id = "h_again", text = "Talk while I knead; I can do both." },
         { id = "h_again2", text = "Still here? Then make yourself useful and hand me that bowl." },
       },
       choices = {
@@ -230,7 +230,7 @@ P:NPC {
     },
     pie_cook = {
       lines = {
-        { id = "pc_default", text = "Then you know it: low fire, long wait. A pie that's rushed is a pie that's wasted, and a cook who rushes is no cook of mine." },
+        { id = "pc_default", text = "You know it, then: low fire, long wait. A pie that's rushed is a pie that's wasted, and a cook who rushes is no cook of mine." },
       },
       choices = { { text = "Yes, Auntie.", next = "BACK", fx = { affinity = 2 } } },
     },
@@ -402,7 +402,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "They should be, but old Brackwell says Princess is a prize sow and a free creature, and Marshal Dughan won't fine a man over a pig. If there's a law that protects my carrots, I've never heard of it, and believe me, I've asked." } },
       choices = {
         { text = "There should be. A neighbor must answer for his beast.", next = "BACK", reply = "There should, and I've told the Marshal so till I'm blue in the face, and he just laughs and asks after the carrots.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The law can't fix this. Deal with the pig yourself.", next = "BACK", reply = "That's what I'm asking you to do, dear. Off you go.", fx = { align = { order = -1 } } },
+        { text = "The law can't fix this. Deal with the pig yourself.", next = "BACK", reply = "I'm asking you to do just that, dear. Off you go.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Ma.", next = "BACK" },
       },
     },
@@ -427,7 +427,7 @@ P:NPC {
           reply = "Easy to say with someone else's barn, but you're not wrong, and I've a loft that's stood empty since the last harvest. Don't you tell the Maclures I said so.",
           fx = { align = { light = 1 } } },
         { text = "Elwynn can barely feed itself. Send them on.", next = "BACK",
-          reply = "That's what I told myself, and I'll not pretend it wasn't true. It only sits badly when a little one waves at you from the back of the cart.",
+          reply = "I told myself the same, and I'll not pretend it wasn't true. It only sits badly when a little one waves at you from the back of the cart.",
           fx = { align = { light = -1 } } },
         { text = "I'll let you get back to the field.", next = "END" },
       },
@@ -461,8 +461,8 @@ P:NPC {
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Princess Must Die!") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your spirits do something about that pig? Princess is eating our whole crop, and I'm not a crier." },
       },
       again = {
-        { id = "h_again", text = "What else? I've weeding, and the weeds don't wait." },
-        { id = "h_again2", text = "Go on. Quick, before she smells the carrots." },
+        { id = "h_again", text = "I've weeding, and the weeds don't wait, so ask." },
+        { id = "h_again2", text = "Quick, before she smells the carrots." },
       },
       choices = {
         { text = "Tommy Joe and Maybell are together now, Ma.", next = "dd_escape_ma", when = { questDone = TODO_QUEST("The Escape") } },
@@ -516,7 +516,7 @@ P:NPC {
     },
     princess_why = {
       lines = {
-        { id = "pw_default", text = "Because my vegetables are better than anything on that pumpkin patch. I'd be flattered if I weren't starving." },
+        { id = "pw_default", text = "Better than anything on that pumpkin patch, my vegetables are, that's why. I'd be flattered if I weren't starving." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -627,8 +627,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because everybody accuses me of something, and you look like you'd do something worse than shout about it. I only know where things are, that's all, and if you ever lose something, I'll tell you where it went for a slice of pie." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because everybody accuses me of something, and that thing behind you has been looking at me since you came up as if it already knows what I've done. I only know where things are, that's all, and if you ever lose something, I'll tell you where it went for a slice of pie." },
+        { id = "xlock_default", text = "You look like you'd do something worse than shout about it, and everybody accuses me of something. I only know where things are, that's all, and if you ever lose something, I'll tell you where it went for a slice of pie." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Everybody accuses me of something, and that thing behind you has been looking at me since you came up as if it already knows what I've done. I only know where things are, honest, and if you ever lose something, I'll tell you where it went for a slice of pie." },
       },
       choices = {
         { text = "I believe you, Billy. Knowing things isn't stealing.", next = "BACK", reply = "Thank you! Nobody ever believes me, but you do. I'll tell you anything you want for a pie.", fx = { affinity = 1, align = { order = -1 } } },
@@ -686,10 +686,10 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because I was where I wasn't meant to be, by the mine, and Ma would've skinned me. And nobody believes a Maclure anyway, so what's the point of telling?" } },
+      lines = { { id = "xapala_default", text = "Ma would've skinned me, that's why. I was where I wasn't meant to be, by the mine. And nobody believes a Maclure anyway, so what's the point of telling?" } },
       choices = {
         { text = "The truth matters, Billy, even when it gets you in trouble.", next = "BACK", reply = "It does, I know, but it's hard. I'll try, I promise.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Sometimes keeping quiet is the smart thing, Billy.", next = "BACK", reply = "That's what I keep telling Ma! She never listens.", fx = { align = { honor = -1 } } },
+        { text = "Sometimes keeping quiet is the smart thing, Billy.", next = "BACK", reply = "I keep telling Ma! She never listens.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -718,7 +718,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What? I'm listening, I'm always listening, that's how I know things." },
-        { id = "h_again2", text = "Ask me something else, only not about the necklace." },
+        { id = "h_again2", text = "Something else, maybe, only not about the necklace." },
       },
       choices = {
         { text = "I'm not sure you didn't take it, Billy.", next = "sure" },
@@ -802,7 +802,7 @@ P:NPC {
         { id = "ro_default", text = "Really? No, Ma would skin me, and so would Maybell, and so would Auntie Bernice, and she's not even my auntie." },
       },
       choices = {
-        { text = "Smart lad.", next = "BACK", reply = "That's what Ma says too, sometimes. Not often, though.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Smart lad.", next = "BACK", reply = "Ma says so too, sometimes. Not often, though.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Your loss.", next = "BACK", reply = "I know, I know, but I like my skin where it is.", fx = { align = { honor = -1 } } },
       },
     },

@@ -66,7 +66,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've lost my page again anyway." },
-        { id = "h_again2", text = "Ask me something! I like it far better than reading alone." },
+        { id = "h_again2", text = "I like questions far better than reading alone!" },
       },
       choices = {
         { text = "What brought you all the way to Dalaran?", next = "why" },
@@ -168,7 +168,7 @@ P:NPC {
     },
     xmage = {
       lines = {
-        { id = "xm_default", text = "Then you're exactly who I need! This diagram is meant to show a ward anchored to stone, and either it's upside down or I am. It's for La'tanja's list, so please don't laugh." },
+        { id = "xm_default", text = "Oh, you're exactly who I need! This diagram is meant to show a ward anchored to stone, and either it's upside down or I am. It's for La'tanja's list, so please don't laugh." },
       },
       choices = {
         { text = "It's upside down. Turn it over.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -244,7 +244,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The list is long, and the afternoon isn't." },
-        { id = "h_again2", text = "Go on. I can listen and read at the same time." },
+        { id = "h_again2", text = "I can listen and read at the same time." },
       },
       choices = {
         { text = "What's on the list?", next = "list" },
@@ -422,7 +422,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? I'm in no hurry; the dead have waited this long." },
-        { id = "h_again2", text = "Go on. I'd rather talk than read, for a little while." },
+        { id = "h_again2", text = "I'd rather talk than read, for a little while." },
       },
       choices = {
         { text = "Where did your people come from?", next = "ancestors" },
@@ -484,7 +484,7 @@ P:NPC {
     },
     ranath2 = {
       lines = {
-        { id = "r2_default", text = "Because he looks at me as if he recognises something, and then he looks away. Whatever he isn't telling me, I think it's the thing I came all this way to hear." },
+        { id = "r2_default", text = "Have you seen the way he looks at me? As if he recognises something, and then he looks away. Whatever he isn't telling me, I think it's the thing I came all this way to hear." },
       },
       choices = {
         { text = "He said he doesn't know if you'll thank him.", next = "ranath3", when = { heardLine = "dal_ranath.s2_default" } },

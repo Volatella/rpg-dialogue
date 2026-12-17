@@ -79,7 +79,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, slave of Thrall, before the guards notice you?" },
-        { id = "h_again2", text = "Speak, then, since you've walked so far to hear me." },
+        { id = "h_again2", text = "You've walked so far to hear me, so I'll listen." },
       },
       choices = {
         { text = "Why did you betray Kargath?", next = "why" },
@@ -114,7 +114,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because Kargath is a dusty fort full of soldiers who'll die defending a Warchief who's never even seen it. The Blackrock have a mountain, an army and dragons at their call, and I like to be on the side that's winning." },
+        { id = "wh_default", text = "I like to be on the side that's winning. Look at the Blackrock: a mountain, an army and dragons at their call. Kargath is a dusty fort full of soldiers who'll die defending a Warchief who's never even seen it." },
       },
       choices = {
         { text = "Winning? They're renegades hiding in a mountain.", next = "why_power" },

@@ -78,7 +78,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Quickly, though, because I can hear boots on the stair." },
-        { id = "h_again2", text = "Go on, I'm listening. It's not as if I have anywhere to be." },
+        { id = "h_again2", text = "I'm listening. It's not as if I have anywhere to be." },
       },
       choices = {
         { text = "Why are they holding you?", next = "why" },
@@ -228,12 +228,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? The fire will last a while yet, even if my patience won't." },
-        { id = "h_again2", text = "Ask, then. The hyenas have gone quiet, so we have a little while." },
+        { id = "h_again2", text = "The hyenas have gone quiet, so we have a little while to talk." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "Go on, since you've come all this way. I don't get many visitors who know what they're looking at." },
       },
       choices = {
         { text = "What are you working on out here?", next = "orb" },
-        { text = "Why live out here alone?", next = "alone" },
+        { text = "You live a long way from anyone.", next = "alone" },
         { text = "Something is bound inside that circle.", next = "circle" },
         { text = "How hard are the fragments to take, and who bleeds for them?", next = "fragments", when = { class = "WARLOCK" } },
         { text = "I'll find your fragments. Whatever it takes.", next = "BUSINESS", when = { ["not"] = { questDone = TODO_QUEST("The Orb of Soran'ruk") }, class = "WARLOCK" } },
@@ -268,7 +268,7 @@ P:NPC {
       choices = { { text = "Then I'll try to be remembered better. Something else.", next = "BACK" } },
     },
     alone = {
-      lines = { { id = "al_default", text = "Because the Crossroads would set a grunt at my tent flap and Taurajo would stand in my light with sad eyes, and I prefer the hyenas. They at least are honest about what they want from me." } },
+      lines = { { id = "al_default", text = "Hyenas, at least, are honest about what they want from me. The Crossroads would set a grunt at my tent flap, and Taurajo would stand in my light with sad eyes. I prefer the hyenas." } },
       choices = {
         { text = "The solitude must wear on you.", next = "alone2" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -302,7 +302,7 @@ P:NPC {
       },
     },
     circle3 = {
-      lines = { { id = "ci3_default", text = "Because a name is a handle, and a demon that has your handle can call on you as easily as you call on it. The ones who give their names freely are the ones Gul'dan's council collected, and you can see how well that went for the orcs." } },
+      lines = { { id = "ci3_default", text = "A name is a handle. A demon that holds yours can call on you as easily as you call on it. The ones who gave their names freely are the ones Gul'dan's council collected, and you can see how well that went for the orcs." } },
       choices = { { text = "Then I'll keep mine to myself. Something else.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     fragments = {
@@ -315,14 +315,14 @@ P:NPC {
       },
     },
     fragments2 = {
-      lines = { { id = "fr2_default", text = "Because he's a Dalaran wizard who reached for things outside his schooling and found them reaching back, which is a story I've heard more than once. He keeps them the way a drunk keeps bottles, and I'd not like to see what he's become now." } },
+      lines = { { id = "fr2_default", text = "He's a Dalaran wizard who reached for things outside his schooling and found them reaching back. I've heard that story more than once. He keeps them the way a drunk keeps bottles, and I'd not like to see what he's become now." } },
       choices = {
         { text = "That could be any warlock's story.", next = "BACK", reply = "It could, and it nearly was mine, which is why I'd rather send you than go. Take that as the compliment it is." },
         { text = "I'll bring you the large fragment.", next = "BUSINESS" },
       },
     },
     sfk_dead = {
-      lines = { { id = "sd_default", text = "Then you know Silverpine better than I do, and you know what the worgen are. Your Dark Lady's people have no love for Arugal either, I hear, so you'll not mind taking something of his." } },
+      lines = { { id = "sd_default", text = "Silverpine's your country more than mine, and you know what the worgen are. Your Dark Lady's people have no love for Arugal either, I hear, so you'll not mind taking something of his." } },
       choices = { { text = "None at all. What else should I know?", next = "BACK", fx = { affinity = 1 } } },
     },
     use = {

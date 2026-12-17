@@ -45,7 +45,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "More than they'd like. You, for one, sit like someone listening to the floor, and I'd say you've earned your rest." } },
+      lines = { { id = "xdsham_default", text = "A few, though they'd never say so. You, for one, sit like someone listening to the floor, and I'd say you've earned your rest." } },
       choices = {
         { text = "A well-run inn is a blessing, Melika. Thank you.", next = "BACK", reply = "Kind of you to notice, and Farley will never believe it. Sit by the fire and I'll bring you something warm.", fx = { align = { order = 1 } } },
         { text = "I'll sit where I please. No need for fuss.", next = "BACK", reply = "Sit where you like, then, so long as it's not on the hearth. One of you tried that already.", fx = { align = { order = -1 } } },
@@ -143,7 +143,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Quick, the stew won't stir itself." },
-        { id = "h_again2", text = "What else? I've three tables waiting, so make it a good one." },
+        { id = "h_again2", text = "I've three tables waiting, so make it a good one." },
       },
       choices = {
         { text = "Something smells good from the kitchen.", next = "kitchen" },

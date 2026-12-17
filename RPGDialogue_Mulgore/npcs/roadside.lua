@@ -49,7 +49,7 @@ P:NPC {
     },
     op_dwarves_r2 = {
       lines = {
-        { id = "op_dwarves_r2", text = "That's what the earth tells me through my hooves every morning. Thank you for saying it plainly." },
+        { id = "op_dwarves_r2", text = "The earth tells me the same through my hooves every morning. Thank you for saying it plainly." },
       },
       choices = {
         { text = "I have another question for you, Morin.", next = "BACK" },
@@ -75,7 +75,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Not as much as the dwarves digging to the north. They carry the Light too, I'm told, and they tear the earth open without asking. You I'll watch, but if you help us guard the road, I'll count you as a friend of the braves." } },
       choices = {
-        { text = "I'll guard the road with you, Morin.", next = "BACK", reply = "Then you're welcome on my road, Light or no Light. The braves will be glad of another spear, or hammer, or whatever it is you carry.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll guard the road with you, Morin.", next = "BACK", reply = "You are welcome on my road, Light or no Light. The braves will be glad of another spear, or hammer, or whatever it is you carry.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll guard what I choose, not your road.", next = "BACK", reply = "Then I'll watch you and the dwarves both, and trust neither. The road needs guarding, whoever chooses to do it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The dwarves, I believe, or the beasts they've driven off their land, for they blast the earth at Bael'dun and the plains shake for miles. A warrior who goes there will find guns waiting, so stay low and strike quickly, and come back to me before you go too deep." } },
       choices = {
         { text = "I'll scout first, and fight only if I must.", next = "BACK", reply = "Good, and the dwarves won't see you coming, not with all the noise their machines make. Come back with what you find, and we'll decide together.", fx = { align = { order = 1 } } },
-        { text = "I'll charge their camp and break them.", next = "BACK", reply = "Then you'll find their guns waiting, as I said, and they won't be kind. Come back alive if you can, and tell me how far you got.", fx = { align = { order = -1 } } },
+        { text = "I'll charge their camp and break them.", next = "BACK", reply = "Their guns will be waiting, as I said, and they will not be kind. Come back alive if you can, and tell me how far you got.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -106,7 +106,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll follow the tracks and judge fairly.", next = "BACK", reply = "Good, and I'll trust your judgement when you come back. The truth is more use to me than another dead dwarf.", fx = { align = { honor = 1 } } },
-        { text = "Dwarves are guilty enough. I'll hunt them anyway.", next = "BACK", reply = "Then you'll find them guilty, as you wanted, and I'll never know the truth. I'd rather know, friend, before I blame them.", fx = { align = { honor = -1 } } },
+        { text = "Dwarves are guilty enough. I'll hunt them anyway.", next = "BACK", reply = "Guilty, then, as you wanted, and I will never know the truth. I would rather know, friend, before I blame them.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -117,7 +117,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll spoil their digging while I'm there.", next = "BACK", reply = "Spoil it if you can, and quietly, but don't get caught. I'd rather have you back alive than a broken pump.", fx = { align = { honor = -1 } } },
-        { text = "I'll look, and fight beside the braves when it's time.", next = "BACK", reply = "That's what I hoped to hear. Look your fill, come back to me, and the braves will stand with you when the time comes.", fx = { align = { honor = 1 } } },
+        { text = "I'll look, and fight beside the braves when it's time.", next = "BACK", reply = "Look your fill, and come back to me. The braves will stand with you when the time comes.", fx = { align = { honor = 1 } } },
         { text = "What are the dwarves digging for?", next = "dwarves" },
       },
     },
@@ -187,7 +187,7 @@ P:NPC {
         { text = "Walk with the Earth Mother.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Ask what you need. The road will still be here when we are done." },
+        { id = "h_again", text = "The road will still be here when we are done." },
         { id = "h_again2", text = "There is more on your mind, I think. Speak it." },
       },
     },
@@ -261,7 +261,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I do not know. The night elves taught us that healing comes from the green and growing earth, and the Light comes from somewhere else. But if it heals, it heals, and I am curious to see what yours mends." } },
       choices = {
-        { text = "Then I'll heal the land and its people.", next = "BACK", reply = "Then you'll find a welcome at my fire, and a curious one. Show me what your Light mends, and I'll show you how the green does it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll heal the land and its people.", next = "BACK", reply = "There will be a welcome at my fire for you, and a curious one. Show me what your Light mends, and I will show you how the green does it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Light heals people. Land is your business.", next = "BACK", reply = "Perhaps it is, and I'll keep it. But you might be surprised how much the land and its people share, child.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -279,8 +279,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That a bear fights only to protect its cubs and its den, and stops the moment the danger has passed. Our family learned that from the night elves long ago, and the few warriors who learn it fight hard and stop in time." } },
       choices = {
-        { text = "I'll fight only to protect, and stop when it's done.", next = "BACK", reply = "Then you've learned the bear's lesson already, and I'm glad. Few warriors stop in time, and fewer stop willingly.", fx = { align = { honor = 1 } } },
-        { text = "I'll fight until there's nothing left to fight.", next = "BACK", reply = "Then you'll fight forever, child, because there is always something more to fight. Even the bear lies down once her cubs are safe.", fx = { align = { honor = -1 } } },
+        { text = "I'll fight only to protect, and stop when it's done.", next = "BACK", reply = "You have learned the bear's lesson already, and I am glad. Few warriors stop in time, and fewer stop willingly.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight until there's nothing left to fight.", next = "BACK", reply = "Forever, child, because there is always something more to fight. Even the bear lies down once her cubs are safe.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -291,7 +291,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A hunter bonds with a beast and a druid becomes one, but both of us must respect the creature's spirit, or the bond turns sour. Your {pet} has a gentle spirit; I can sense it. You've treated it well, and the Earth Mother sees that." },
       },
       choices = {
-        { text = "My beast and I share the hunt as equals.", next = "BACK", reply = "Then you'll be a fine hunter, and the beast will thank you in its way. That's the respect I spoke of, and it's rarer than you'd think.", fx = { align = { honor = 1 } } },
+        { text = "My beast and I share the hunt as equals.", next = "BACK", reply = "As equals is right. The beast will thank you in its way; that is the respect I spoke of, and it is rarer than you would think.", fx = { align = { honor = 1 } } },
         { text = "I command my beast. That's the way of it.", next = "BACK", reply = "Then I hope it never decides otherwise, child. I would not want to be standing next to you on that day.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -435,7 +435,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "The night elves taught my family to walk with the wild until we became part of it. Your path is older among the tauren, speaking with the elements and asking their aid, and I think the Earth Mother is glad of both." } },
       choices = {
-        { text = "Both paths serve her, so we should share what each learns.", next = "BACK", reply = "That's what I believe too, and my family has lived by it for generations. Hamuul learned from the kaldorei, and look how many druids he's raised since.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Both paths serve her, so we should share what each learns.", next = "BACK", reply = "I believe it too, and my family has lived by it for generations. Hamuul learned from the kaldorei, and look how many druids he has raised since.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The night elves' ways are theirs. Tauren need only the old rites.", next = "BACK", reply = "The old rites are good, and I honour them. But the night elves gave us something worth keeping, and I'd not throw it away.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -472,8 +472,8 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Everything worth having takes something in return, and we thank the beast that feeds us. From what I've heard, your Light takes pain, so if you thank it the way we thank the beasts, I think you're closer to us than you seem." } },
       choices = {
-        { text = "I thank it, every time it burns.", next = "BACK", reply = "Then you're closer to us than you seem, as I said. Sit by my fire some night and say the words with me.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I thank nothing. I take what I need.", next = "BACK", reply = "Then you'll find the plains less generous than you'd like. Ask the goblins how their hills are faring.", fx = { align = { light = -1 } } },
+        { text = "I thank it, every time it burns.", next = "BACK", reply = "Closer to us than you seem, as I said. Sit by my fire some night and say the words with me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I thank nothing. I take what I need.", next = "BACK", reply = "Take without thanks and the plains will be less generous than you would like. Ask the goblins how their hills are faring.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -534,8 +534,8 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Often, and mostly about the Palemane gnolls, because the druids say even a gnoll has its place on the plains while my students would sooner see the Palemane gone. I take only what I need from the beasts, but I'm not sure a gnoll who spears my cat counts as one." } },
       choices = {
-        { text = "The Palemane threaten Bloodhoof, so they must be driven from Mulgore.", next = "BACK", reply = "That's what my students say, and I'm half inclined to agree. Still, take only the Palemane who threaten us, and leave the rest to the druids.", fx = { align = { order = 1 } } },
-        { text = "The plains have room for the gnolls, if they keep to the west.", next = "BACK", reply = "That's what the druids say, and maybe they're right. But a gnoll who spears my cat has wandered far from the west.", fx = { align = { order = -1 } } },
+        { text = "The Palemane threaten Bloodhoof, so they must be driven from Mulgore.", next = "BACK", reply = "My students say the same, and I am half inclined to agree. Still, take only the Palemane who threaten us, and leave the rest to the druids.", fx = { align = { order = 1 } } },
+        { text = "The plains have room for the gnolls, if they keep to the west.", next = "BACK", reply = "The druids would agree with you, and maybe they are right. But a gnoll who spears my cat has wandered far from the west.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -579,13 +579,13 @@ P:NPC {
         { text = "What does the Light take from me, Yaw?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "Good hunting, Yaw.", next = "END" },
       },
-      again = { { id = "h_again", text = "Ask on. A hunter learns by asking as much as by tracking." } },
+      again = { { id = "h_again", text = "A hunter learns by asking as much as by tracking." } },
     },
     good = {
       lines = { { id = "g_default", text = "Patience first, and respect after, and only then the bow. A hunter who kills for sport forgets that the plains are watching him." } },
       choices = {
-        { text = "Every kill should be honored.", next = "BACK", reply = "Then you'll be a good hunter, and you've saved me a long speech. Go and practise on the plainstriders.", fx = { align = { light = 1 } } },
-        { text = "A beast is a beast. Meat's meat.", next = "BACK", reply = "Then you're no hunter of mine. Meat's meat, until there's none left, and then you'll wish you'd listened.", fx = { align = { light = -1 } } },
+        { text = "Every kill should be honored.", next = "BACK", reply = "Well said, and you have saved me a long speech. Go and practise on the plainstriders.", fx = { align = { light = 1 } } },
+        { text = "A beast is a beast. Meat's meat.", next = "BACK", reply = "No hunter of mine says that. Meat is meat, until there is none left, and then you will wish you had listened.", fx = { align = { light = -1 } } },
       },
     },
     plains = {
@@ -605,8 +605,8 @@ P:NPC {
         { id = "yr_mid", when = { minLevel = 20 }, text = "You have walked far from Bloodhoof since I first saw you, and the beasts of the Barrens have left their marks on you. Ask what you will, and I will tell you what I know of the road ahead." },
       },
       again = {
-        { id = "yr_again", text = "What else would you know of the road? The plains have time, and so do I." },
-        { id = "yr_again2", text = "Ask on, young hunter. A question is a lighter thing to carry than a mistake." },
+        { id = "yr_again", text = "More of the road? The plains have time, and so do I." },
+        { id = "yr_again2", text = "Questions are lighter to carry than mistakes, young hunter." },
       },
       choices = {
         { text = "I am ready to take a companion, Yaw.", next = "y_tame", when = { minLevel = 10 } },
@@ -632,7 +632,7 @@ P:NPC {
     },
     y_tame2 = {
       big = true,
-      lines = { { id = "yt2_default", text = "Because the first beast that walks beside you is not yet your companion, only your lesson. A companion must be chosen, and it must choose you, and that takes more than a rod and an afternoon on the plains." } },
+      lines = { { id = "yt2_default", text = "A rod and an afternoon on the plains will not make a companion. The first beast that walks beside you is only your lesson. A companion must be chosen, and it must choose you." } },
       choices = {
         { text = "Then I'll wait for the beast that chooses me.", next = "y_road", reply = "The Earth Mother will send it, when you are both ready. Watch for the one that does not run.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll choose the strongest. Choosing is the hunter's right.", next = "y_road", reply = "It is your right, and many hunters use it. But the strongest beast may not stay, and the faithful one always does.", fx = { align = { light = -1 } } },

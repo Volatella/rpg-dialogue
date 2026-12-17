@@ -93,7 +93,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I serve the Argent Dawn, and they sent me here to watch the Twilight's Hammer and learn what they want in these ruins. What I've learned is that they want something old and very hungry woken up." },
         { id = "h_elf", when = { race = "NightElf" }, text = "These were temples once, sister of the moon, built when Ashenvale's shore still stood above the sea. The Sundering drowned them, and now worse things than water fill them." },
       },
-      again = { { id = "h_again", text = "Ask what you must, friend. The water is cold and the dark is long, and a voice is welcome in it." }, { id = "h_again2", text = "Ask, but keep watch on the water while you do." } },
+      again = { { id = "h_again", text = "The water is cold and the dark is long, friend, and a voice is welcome in it." }, { id = "h_again2", text = "Keep watch on the water while we talk." } },
       choices = {
         { text = "Who are the Twilight's Hammer?", next = "hammer" },
         { text = "What is down there that they worship?", next = "akumai" },
@@ -150,7 +150,7 @@ P:NPC {
       },
     },
     joined = {
-      lines = { { id = "jn_default", text = "Because the Dawn asks no one which banner they were born under, only whether they will stand against the dark. My sisters in Ashenvale thought me foolish to take a human order's oath, and some of them still do." } },
+      lines = { { id = "jn_default", text = "My sisters in Ashenvale thought me foolish to take a human order's oath, and some of them still do. But the Dawn asks no one which banner they were born under, only whether they will stand against the dark." } },
       choices = {
         { text = "Every race should answer the Dawn's call.", next = "BACK", reply = "That is the Dawn's hope as well, though hope is slow work.", fx = { align = { order = -1 } } },
         { text = "Your first duty is to your own people.", next = "BACK", reply = "Perhaps, and yet the dark does not care whose people it takes.", fx = { align = { order = 1 } } },
@@ -158,7 +158,7 @@ P:NPC {
       },
     },
     north = {
-      lines = { { id = "no_default", text = "Then you know why I watch this water so closely, whatever colours you wear. The Dawn takes help from orc and troll and Forsaken alike, so long as their blades are pointed at the right enemy." } },
+      lines = { { id = "no_default", text = "You know why I watch this water so closely, then, whatever colours you wear. The Dawn takes help from orc and troll and Forsaken alike, so long as their blades are pointed at the right enemy." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     elune = {

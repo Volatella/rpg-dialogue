@@ -50,7 +50,7 @@ P:NPC {
       again = { { id = "h_again_x", text = "Back for more cookies? I knew it." }, { id = "h_again", text = "Anything else? The bell is getting tired." } },
       choices = {
         { text = "Do tauren even keep Winter Veil?", next = "tauren" },
-        { text = "Why split the cart with Whulwert?", next = "whulwert" },
+        { text = "You and Whulwert share one cart?", next = "whulwert" },
         { text = "Where do the sweets come from?", next = "x_from" },
         { text = "I'm a goblin too.", next = "x_gb", when = { race = "Goblin" } },
         { text = "Do you sell to the Forsaken?", next = "x_fs", when = { race = "Scourge" } },
@@ -83,7 +83,7 @@ P:NPC {
       },
     },
     whulwert = {
-      lines = { { id = "w_default", text = "Because the company says rich and poor shouldn't have to queue together. I get the happier customers, and he gets the bigger tips, and we both pretend we don't mind." } },
+      lines = { { id = "w_default", text = "Don't look at me, pal, it's company policy. Rich and poor shouldn't have to queue together, they say. I get the happier customers, he gets the bigger tips, and we both pretend we don't mind." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     x_from = {
@@ -114,7 +114,7 @@ P:NPC {
     },
     x_gb = {
       lines = {
-        { id = "xg1", text = "Then you know the score, sweetheart. Big holiday, small margins, lots of volume. Whulwert does the fancy stuff, and I do the cookies, and between us we cover every customer in the city." },
+        { id = "xg1", text = "You know the score, sweetheart. Big holiday, small margins, lots of volume. Whulwert does the fancy stuff, and I do the cookies, and between us we cover every customer in the city." },
       },
       choices = {
         { text = "Smart. Something else.", next = "BACK" },
@@ -210,7 +210,7 @@ P:NPC {
       },
     },
     w5_finest2 = {
-      lines = { { id = "w5_finest2_l", text = "Because one day, a chieftain's mate will want something nobody else on the bluff has. When that day comes, I will be standing here, and Seersa will be ringing her bell over there, and I will make in one sale what she makes in a season of cookies." } },
+      lines = { { id = "w5_finest2_l", text = "Patience, pal. One day a chieftain's mate will want something nobody else on the bluff has, and I'll be standing right here while Seersa rings her bell over there. One sale, and I make what she makes in a season of cookies." } },
       choices = {
         { text = "Patience is the quality end of selling.", next = "BACK", reply = "Exactly. You have the soul of a fine-goods merchant. I will not charge you for saying it." },
         { text = "I have another question for you.", next = "BACK" },
@@ -244,7 +244,7 @@ P:NPC {
     },
     x_seersa3 = {
       lines = {
-        { id = "xs3", text = "Because Venture's tearing up Mulgore, and I'm selling to tauren. You think they'd buy my gift-wrap if they knew my cousin was cutting their trees? Keep it quiet, friend." },
+        { id = "xs3", text = "Keep your voice down, friend. Venture's tearing up Mulgore, and I'm selling to tauren. Think they'd buy my gift-wrap if they knew my cousin was cutting their trees?" },
       },
       choices = {
         { text = "I'll keep it quiet. Something else.", next = "BACK" },
@@ -412,7 +412,7 @@ P:NPC {
     },
     x_stay = {
       lines = {
-        { id = "xs1", text = "Because Magatha wishes it. She sits at Cairne's council, and she wants her people near her. I go where she goes, and I do not need to like it." },
+        { id = "xs1", text = "I go where she goes. Magatha wishes it; she sits at Cairne's council, and she wants her people near her. I do not need to like it." },
       },
       choices = {
         { text = "Loyal to her, then. Something else.", next = "BACK" },
@@ -610,7 +610,7 @@ P:NPC {
     ywrong = {
       lines = { { id = "ywrong_x", text = "Once, when a young brave tried to steal a flame from the Alliance fires and brought the guards running back here. The elders scolded him, and the warriors cheered him. Should he have been punished, or praised?" } },
       choices = {
-        { text = "Praised. Stealing their flames is the tradition.", next = "BACK", reply = "That's what the warriors said, loudly. The elders sighed.", fx = { align = { honor = -1 } } },
+        { text = "Praised. Stealing their flames is the tradition.", next = "BACK", reply = "The warriors said so, loudly. The elders sighed.", fx = { align = { honor = -1 } } },
         { text = "Punished. He brought danger to the festival.", next = "BACK", reply = "The elders thought so too. He spent a week carrying water.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -642,7 +642,7 @@ P:NPC {
       lines = { { id = "w5_fire_l", text = "Here, on the bluff, two summers past. The tauren built the bonfire so high you could see it from the Barrens, and when the sun went down the shamans walked straight through the flames and came out singing. I nearly dropped my whole tray of ribbons." } },
       choices = {
         { text = "Walked through the fire?", next = "w5_fire2" },
-        { text = "I am of the earth and fire both. The flames know us.", next = "BACK", when = { class = "SHAMAN" }, reply = "Then you'll have to show me, one year. I'll hold your ribbons." },
+        { text = "I am of the earth and fire both. The flames know us.", next = "BACK", when = { class = "SHAMAN" }, reply = "I'd like to see that one year. I'll hold your ribbons." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -666,13 +666,13 @@ P:NPC {
         { id = "xl1", text = "Many summers, friend, more than I care to count. I start in the south, by the great bonfires of the Barrens, and walk north with the sun. Thunder Bluff is always a highlight." },
       },
       choices = {
-        { text = "Why Thunder Bluff?", next = "x_long2" },
+        { text = "What draws you to Thunder Bluff?", next = "x_long2" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     x_long2 = {
       lines = {
-        { id = "xl2", text = "Because the tauren honour An'she, the sun, and they sing to the fire in a way no one else does. When the drums start on the bluff, even I stop selling for a moment." },
+        { id = "xl2", text = "Even I stop selling for a moment when the drums start on the bluff. The tauren honour An'she, the sun, and they sing to the fire like no one else." },
       },
       choices = {
         { text = "What songs do they sing?", next = "x_long3" },
@@ -809,7 +809,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the Horde is a family, and a family shares what it has. The tribe honours those who give, and that honour opens doors that gold cannot." } },
+      lines = { { id = "w_default", text = "Ask any tribe whom it honours most, and it will name the giver. The Horde is a family, and a family shares what it has. That honour opens doors that gold cannot." } },
       choices = {
         { text = "Giving freely is its own reward.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "I give for the standing it buys.", next = "BACK", fx = { align = { light = -1 } } },
@@ -897,7 +897,7 @@ P:NPC {
         { id = "h_default", text = "Senior Sergeant Taiga. The Horde is gathering supplies for a great war in the south, and every city must give. Thunder Bluff will not be the one found wanting." },
         { id = "h_q", when = { questActive = TODO_QUEST("The Horde Needs Your Help!") }, text = "You've taken the call! Good, now get to Orgrimmar and see the war effort with your own eyes." },
       },
-      again = { { id = "h_again_x", text = "More questions, brave? Quickly, then." }, { id = "h_again", text = "What else, soldier? Time is short." } },
+      again = { { id = "h_again_x", text = "More questions, brave? Quickly, then." }, { id = "h_again", text = "Time is short, soldier. Anything more?" } },
       choices = {
         { text = "Why should the tauren fight a war so far from Mulgore?", next = "ta_why" },
         { text = "What war in the south?", next = "war" },
@@ -912,7 +912,7 @@ P:NPC {
     },
     ta_why = {
       lines = {
-        { id = "taw_default", narr = "She plants her spear butt in the earth and meets your eyes.", text = "Because the thing beneath Silithus will not stay in Silithus. The insects of Ahn'Qiraj are already pouring through the desert. If we wait until they reach Mulgore, there will be no Mulgore left to defend. Cairne knows it. So do I." },
+        { id = "taw_default", narr = "She plants her spear butt in the earth and meets your eyes.", text = "The thing beneath Silithus will not stay in Silithus. The insects of Ahn'Qiraj are already pouring through the desert. Wait until they reach Mulgore, and there will be no Mulgore left to defend. Cairne knows it. So do I." },
       },
       choices = {
         { text = "What did you see in Silithus?", next = "ta_wh_seen" },
@@ -951,7 +951,7 @@ P:NPC {
     },
     ta_wh_home = {
       lines = {
-        { id = "tawh_default", text = "That's what the Grimtotem say, and look how well loved they are. If the silithid reach the Barrens, Mulgore falls next. Guarding home means fighting far from it, sometimes." },
+        { id = "tawh_default", text = "The Grimtotem say the same, and look how well loved they are. If the silithid reach the Barrens, Mulgore falls next. Guarding home means fighting far from it, sometimes." },
       },
       choices = {
         { text = "Fair point, Sergeant.", next = "BACK" },

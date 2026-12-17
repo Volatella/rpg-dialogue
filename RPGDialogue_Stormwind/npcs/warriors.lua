@@ -37,7 +37,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Where your feet are decides whether you live, and why you fight decides whether you stand. Your spirits must teach the same." } },
       choices = {
-        { text = "Never forget why you fight. Well said, Wu Shen.", next = "BACK", reply = "Then you already know half of what I teach, and the other half is only practice. Come back when your feet are ready.", fx = { align = { honor = 1 } } },
+        { text = "Never forget why you fight. Well said, Wu Shen.", next = "BACK", reply = "You already know half of what I teach, and the other half is only practice. Come back when your feet are ready.", fx = { align = { honor = 1 } } },
         { text = "Why I fight doesn't matter. Winning does.", next = "BACK", reply = "Winning without a reason is how men end up fighting for whoever pays most. I have buried a few of them, and I would rather not bury you.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -74,10 +74,10 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a spell cast from a fallen body goes nowhere, and every mage I have trained in footwork has outlived the ones who laughed at me. The Sanctum teaches the mind, and I teach the ground beneath it." } },
+      lines = { { id = "xmage_default", text = "A spell cast from a fallen body goes nowhere, and every mage I have trained in footwork has outlived the ones who laughed at me. The Sanctum teaches the mind, and I teach the ground beneath it." } },
       choices = {
         { text = "Then I'll learn footwork too. Discipline in everything.", next = "BACK", reply = "Discipline in everything, yes. You may be the first mage this year to say so without being made to.", fx = { align = { order = 1 } } },
-        { text = "My spells keep enemies at bay. My feet don't matter.", next = "BACK", reply = "Then you will stand still while they reach you, and your spells will go into the ceiling. I have seen it more than once.", fx = { align = { order = -1 } } },
+        { text = "My spells keep enemies at bay. My feet don't matter.", next = "BACK", reply = "They will reach you while you stand still, and your spells will go into the ceiling. I have seen it more than once.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -106,7 +106,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Both, but the training first, because the Light will help you, but it won't stand for you. I've seen paladins fall because they believed they couldn't." } },
       choices = {
-        { text = "Then I'll train as hard as I pray.", next = "BACK", reply = "Then you will outlive most paladins I have known, and I mean that as a compliment. Come to the yard early.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll train as hard as I pray.", next = "BACK", reply = "Train like that and you will outlive most paladins I have known, and I mean that as a compliment. Come to the yard early.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Light is all I need, Wu Shen.", next = "BACK", reply = "The Light may be enough, but your legs are not, and they will be the first to fail. Train anyway, for my sake.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -141,9 +141,9 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, here among the warriors. Every lesson in this hall is the same lesson, and though your spirits may teach otherwise, your feet will learn it just the same." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your weight on the balls of your feet while you ask." },
+        { id = "h_again", text = "Keep your weight on the balls of your feet while you ask." },
         { id = "h_again3", when = { class = "WARRIOR" }, text = "Ask, then, and shift your stance while you do it; I want to see the change before you've finished the question." },
-        { id = "h_again2", text = "Go on. The drills will wait for one more question." },
+        { id = "h_again2", text = "The drills will wait for one more question." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -220,7 +220,7 @@ P:NPC {
     },
 
     army = {
-      lines = { { id = "a_default", text = "Because the Second War emptied it and the Third scattered what was left. Half my students go to Redridge or Duskwood and never come back to Old Town, and I can't tell whether that's the kingdom's failure or its last good habit." } },
+      lines = { { id = "a_default", text = "Old Town was full of soldiers once. The Second War emptied it and the Third scattered what was left. Half my students go to Redridge or Duskwood and never come back, and I can't tell whether that's the kingdom's failure or its last good habit." } },
       choices = {
         { text = "I'll need somewhere to go when you're done with me.", next = "army_go" },
         { text = "The nobles should pay for more soldiers.", next = "army_nobles" },
@@ -319,7 +319,7 @@ P:NPC {
       },
     },
     ws_taunt = {
-      lines = { { id = "wst_default", text = "Then you'd make a fine rogue and a poor warrior. In Defensive Stance your whole purpose is to be the most interesting thing on the field, so that the mage and the priest behind you can be the least, and Taunt is how you shout it." } },
+      lines = { { id = "wst_default", text = "A fine rogue you'd make, and a poor warrior. In Defensive Stance your whole purpose is to be the most interesting thing on the field, so that the mage and the priest behind you can be the least, and Taunt is how you shout it." } },
       choices = {
         { text = "Then I'll stand in front and draw every blow.", next = "BACK", reply = "Good, and you'll hate it on the first day and be proud of it by the tenth.", fx = { align = { honor = 1 } } },
         { text = "Let the casters look after themselves.", next = "BACK", reply = "Then they will die, and you will be alone with whatever killed them. Think about that arithmetic.", fx = { align = { honor = -1 } } },
@@ -402,7 +402,7 @@ P:NPC {
     },
 
     ws_northshire = {
-      lines = { { id = "wsn_default", text = "Then you were taught to stand properly before you were taught anything else, because Llane teaches stance as if it were scripture. He and I disagree on almost everything but that, and on that we are both right." } },
+      lines = { { id = "wsn_default", text = "Ah, so you were taught to stand properly before you were taught anything else, because Llane teaches stance as if it were scripture. He and I disagree on almost everything but that, and on that we are both right." } },
       choices = {
         { text = "He taught me the Light and the blade go together.", next = "BACK", reply = "He would. I teach that the blade and the ground go together, and the Light can join us if it likes.", fx = { align = { light = 1 } } },
         { text = "I took the blade and left the sermons.", next = "BACK", reply = "Most do, and Llane knows it, and he preaches anyway. That is a kind of courage too.", fx = { align = { light = -1 } } },
@@ -478,7 +478,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "More than anything. A shaman recruit would be a first. Come back and I'll see what you're made of." } },
+      lines = { { id = "xdsham_default", text = "I'd like nothing better. A shaman recruit would be a first. Come back and I'll see what you're made of." } },
       choices = {
         { text = "I'll train honestly and fight fairly, Ilsa.", next = "BACK", reply = "Honest and fair, eh? Then you'll fit right in with Ander, and I'll try not to hold it against you.", fx = { align = { honor = 1 } } },
         { text = "I'll fight however wins.", next = "BACK", reply = "Ha! Now that's the spirit I like to see. Come back and we'll find out whether you mean it.", fx = { align = { honor = -1 } } },
@@ -511,7 +511,7 @@ P:NPC {
       },
       choices = {
         { text = "Then I'll aim it, and never let it rule me.", next = "BACK", reply = "Good, because if it does rule you, it won't be your anger anymore, it'll be the thing at your heel. Aim well.", fx = { align = { light = 1 } } },
-        { text = "My anger and I get along well enough.", next = "BACK", reply = "That's what they all say, right up until it starts talking back. Keep an eye on each other, then.", fx = { align = { light = -1 } } },
+        { text = "My anger and I get along well enough.", next = "BACK", reply = "Everyone says so, right up until it starts talking back. Keep an eye on each other, then.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -540,7 +540,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Only in what you call it, recruit. Anger is anger, and the Light just gives it a better excuse." } },
       choices = {
-        { text = "Righteous anger is the Light's fire. It's different.", next = "BACK", reply = "That's what every paladin says, and every one of them swings just as hard as I do. Different excuse, same arm.", fx = { align = { light = 1 } } },
+        { text = "Righteous anger is the Light's fire. It's different.", next = "BACK", reply = "Every paladin tells me that, and every one of them swings just as hard as I do. Different excuse, same arm.", fx = { align = { light = 1 } } },
         { text = "You're right. Anger is anger, whatever we call it.", next = "BACK", reply = "Now that's something I've never heard a paladin say. Come back sometime, and I'll buy you a drink at the Pig.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -566,8 +566,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, recruit! Ever swung a sword that big? Your spirits won't help you lift it." },
       },
       again = {
-        { id = "h_again", text = "What else, recruit? Quick, my arm's getting cold." },
-        { id = "h_again2", text = "Go on, ask. I'm only polishing this, and it's polished." },
+        { id = "h_again", text = "Quick, recruit, my arm's getting cold." },
+        { id = "h_again2", text = "I'm only polishing this, and it's polished. Ask." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -647,7 +647,7 @@ P:NPC {
     },
 
     gnome = {
-      lines = { { id = "g_default", text = "Because nobody expects it, which is half of winning! A gnome who gets inside a troll's reach with a blade that size is a gnome who goes home to tell the tale, and the troll doesn't." } },
+      lines = { { id = "g_default", text = "Nobody expects it, and that's half of winning! A gnome who gets inside a troll's reach with a blade that size is a gnome who goes home to tell the tale, and the troll doesn't." } },
       choices = {
         { text = "And getting inside the reach?", next = "gnome_reach" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -683,7 +683,7 @@ P:NPC {
       lines = { { id = "icsl_default", text = "It feels like it, aye, but every blow you take is rage in the bank, and a warrior with a full purse of it can end a fight in three swings. Think of it as being paid to be hit, and suddenly it's a better job than most in Old Town." } },
       choices = {
         { text = "Then I'll take every blow and bank it.", next = "BACK", reply = "Ha! That's the spirit, recruit, and the bruises will tell you you've been well paid.", fx = { align = { order = 1 } } },
-        { text = "I'd rather they never land a blow at all.", next = "BACK", reply = "Then you'll be poor and pretty. Some warriors manage it, but not many.", fx = { align = { order = -1 } } },
+        { text = "I'd rather they never land a blow at all.", next = "BACK", reply = "Poor and pretty, that's how you'll end up. Some warriors manage it, but not many.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -742,7 +742,7 @@ P:NPC {
     ic_dwarf = {
       lines = { { id = "icd_default", text = "Axes are lovely, and the Ironforge ones are the best you'll find, so I'll not try to change you. An axe bites deeper and catches on bone, though, so you'll learn to pull it free with your hips instead of your arms, or the second enemy will catch you tugging." } },
       choices = {
-        { text = "My grandfather's axe never caught on anything.", next = "BACK", reply = "Then your grandfather was a better warrior than most, or a better liar. Both, if he was a dwarf.", fx = { trait = { witty = 1 } } },
+        { text = "My grandfather's axe never caught on anything.", next = "BACK", reply = "Your grandfather was a better warrior than most, or a better liar. Both, if he was a dwarf.", fx = { trait = { witty = 1 } } },
         { text = "Show me the hip trick, then.", next = "BACK", fx = { affinity = 1 } },
       },
     },
@@ -830,7 +830,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Wherever the line was about to break, I expect, because a bear that can heal itself holds a gap better than three recruits. But you'd have to stay there, and not wander off after something in the trees." } },
       choices = {
-        { text = "I'd hold the line wherever you put me, Ander.", next = "BACK", reply = "That's what I like to hear. I'll find a gap that needs a bear, and they're never in short supply.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd hold the line wherever you put me, Ander.", next = "BACK", reply = "Good. I'll find a gap that needs a bear, and they're never in short supply.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If the forest calls, I'll go, line or no line.", next = "BACK", reply = "And the line will close up behind you, as best it can. Just tell us before you go, so we don't leave a hole.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -898,8 +898,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The line needs every hand. Your spirits might help hold it, if they're steady." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time; the recruits are running laps." },
-        { id = "h_again2", text = "Go on. Shield down for a moment, I won't tell Wu." },
+        { id = "h_again", text = "The recruits are running laps, so I've time for another question." },
+        { id = "h_again2", text = "Shield down for a moment; I won't tell Wu if you won't." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -937,7 +937,7 @@ P:NPC {
       },
     },
     practise_why = {
-      lines = { { id = "pw_default", text = "Because if they want you, they don't want the healer, and the healer is what keeps you all alive. It's not pride, it's arithmetic." } },
+      lines = { { id = "pw_default", text = "Arithmetic, not pride. While they want you, they aren't wanting the healer, and the healer is what keeps you all alive." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
@@ -990,12 +990,12 @@ P:NPC {
       },
     },
     ag_sunder = {
-      lines = { { id = "ags_default", text = "Because a Sunder makes them angrier at you than a good blow does, and it opens their armour for every blade behind you. In the line you're not trying to win the fight yourself, you're trying to make sure everyone else can." } },
+      lines = { { id = "ags_default", text = "In the line you're not trying to win the fight yourself; you're trying to make sure everyone else can. A Sunder makes them angrier at you than a good blow does, and it opens their armour for every blade behind you." } },
       choices = { { text = "Then I'll sunder until they hate me. Something else.", next = "BACK", fx = { trait = { stern = 1 } } } },
     },
     ag_two = {
       big = true,
-      lines = { { id = "agt_default", text = "Then you've a choice to make, and you'll make it a hundred times before you're my age. You can Taunt the one and let the other through, or step away from your own enemy to fetch them both, and either way somebody gets hurt; the craft is choosing who." } },
+      lines = { { id = "agt_default", text = "You've a choice to make, and you'll make it a hundred times before you're my age. You can Taunt the one and let the other through, or step away from your own enemy to fetch them both, and either way somebody gets hurt; the craft is choosing who." } },
       choices = {
         { text = "I'd leave my own enemy to save the healer.", next = "BACK", reply = "So would I, and I'd take the blow in the back for it. That's the line.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'd kill mine first, then deal with the rest.", next = "BACK", reply = "Quicker, and sometimes right, and the healer will have opinions about it afterwards. Listen to them.", fx = { align = { honor = -1 } } },
@@ -1004,7 +1004,7 @@ P:NPC {
     },
     ag_wall = {
       lines = {
-        { id = "agw_default", text = "Then you've the last thing a defender learns before the hard years start, and you're to use it when everything else has failed, not before. Shield Wall is the moment you stop fighting and simply refuse to fall, and I've seen it buy a whole party the ten heartbeats it needed." },
+        { id = "agw_default", text = "That's the last thing a defender learns before the hard years start, and you're to use it when everything else has failed, not before. Shield Wall is the moment you stop fighting and simply refuse to fall, and I've seen it buy a whole party the ten heartbeats it needed." },
         { id = "agw_human", when = { race = "Human" }, text = "Then you've the thing that held Stormwind's gate in the First War, for a while, and I was behind one of those shields. Use it when everything else has failed, because it is the moment you stop fighting and simply refuse to fall." },
       },
       choices = {

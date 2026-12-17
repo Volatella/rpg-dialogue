@@ -86,7 +86,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? I've the washing to see to." },
-        { id = "h_again2", text = "Go on, I'm listening, though Markus will need shouting at in a moment." },
+        { id = "h_again2", text = "Say your piece quick, dear, because Markus will need shouting at in a moment." },
       },
       choices = {
         { text = "Who's hiding in the bushes by your well?", next = "well" },
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep complaining. The guards owe you protection.", next = "BACK", reply = "You're right, and I know it, though it's hard to keep knocking on a door that never opens. I'll go to the Marshal again tomorrow, and I'll keep on going until somebody listens.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "Keep your head down. The law won't save you here.", next = "BACK", reply = "That's what my head says too, though my heart hates hearing it. I'll keep the shutters closed and my boy close, and pray the Light keeps watch where the guards won't.", fx = { align = { order = -1 } } },
+        { text = "Keep your head down. The law won't save you here.", next = "BACK", reply = "My head says the same, though my heart hates hearing it. I'll keep the shutters closed and my boy close, and pray the Light keeps watch where the guards won't.", fx = { align = { order = -1 } } },
         { text = "I don't know, Clara.", next = "BACK" },
       },
     },
@@ -136,7 +136,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ambush = {
-      lines = { { id = "am_default", text = "Then you'll have seen they never go far. Please don't start anything near the house, dear, not with Markus in the garden." },
+      lines = { { id = "am_default", text = "You'll have seen they never go far. Please don't start anything near the house, dear, not with Markus in the garden." },
       },
       choices = {
         { text = "I'll wait until the boy is inside.", next = "BACK", fx = { affinity = 2, trait = { cautious = 1 } } },

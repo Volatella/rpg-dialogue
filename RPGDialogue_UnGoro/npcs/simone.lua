@@ -70,7 +70,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? I adore questions, they're like little presents." },
-        { id = "h_again2", text = "Go on, darling. Precious and I have all the time in the world." },
+        { id = "h_again2", text = "Precious and I have all the time in the world, darling." },
       },
       choices = {
         { text = "What brings you to the crater?", next = "why" },
@@ -206,14 +206,14 @@ P:NPC {
       },
     },
     reveal_why = {
-      lines = { { id = "rw_default", text = "Because I'm a demon, sweet, and the old tree wants proof you can bring one down by yourself. The bow you're dreaming of was grown for hunters, and the ancients don't hand it to just anyone." } },
+      lines = { { id = "rw_default", text = "The old tree wants proof you can bring down a demon by yourself, sweet, and I happen to be one. The bow you're dreaming of was grown for hunters, and the ancients don't hand it to just anyone." } },
       choices = {
         { text = "Then I'll prove it on you.", next = "reveal_rules" },
         { text = "Why play the troll at all?", next = "reveal_mask" },
       },
     },
     reveal_mask = {
-      lines = { { id = "rm_default", text = "Because it's fun, darling, and because a troll girl with a puppy is so much less alarming than the truth. Half the crater's been charmed by me, and the other half was eaten." } },
+      lines = { { id = "rm_default", text = "Fun, darling, pure fun. A troll girl with a puppy is so much less alarming than the truth. Half the crater's been charmed by me, and the other half was eaten." } },
       choices = { { text = "Not me. Let's finish this.", next = "reveal_rules" } },
     },
     reveal_rules = {

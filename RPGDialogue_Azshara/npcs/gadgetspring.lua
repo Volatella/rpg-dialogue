@@ -42,7 +42,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? I've a schematic on the boil." },
-        { id = "h_again2", text = "Go on, ask away, the rocket needs another hour to cool anyway." },
+        { id = "h_again2", text = "The rocket needs another hour to cool anyway, so fire away." },
       },
       choices = {
         { text = "Pulling sailors from the wreck was the right thing to do.", next = "BACK", reply = "It was! And they'll need rope, so if you see any more, send them my way.", fx = { align = { light = 1 } } },
@@ -85,7 +85,7 @@ P:NPC {
       lines = { { id = "na_default", text = "Terrified, dear, every night! But they mostly stay out by the wreck and the ruins, and I've rigged the porch with enough blasting powder to make them think twice. Blimo says we should move somewhere safer, and I say there's no such thing." } },
       choices = {
         { text = "Blimo's right. Move somewhere safe.", next = "BACK", reply = "Oh, he'd love to hear you say that, dear, and he'll never let me forget it. But I've put too much powder in that porch to leave it now.", fx = { align = { order = 1 } } },
-        { text = "Stay. It's your home, so defend it.", next = "BACK", reply = "That's what I keep telling him, dear, and now I've got a witness! Blasting powder and a stubborn wife, that's the best defence there is.", fx = { align = { order = -1 } } },
+        { text = "Stay. It's your home, so defend it.", next = "BACK", reply = "I keep telling him so, dear, and now I've got a witness! Blasting powder and a stubborn wife, that's the best defence there is.", fx = { align = { order = -1 } } },
         { text = "The porch is rigged with powder?", next = "porch" },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -198,7 +198,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've time; nobody else is coming." },
-        { id = "h_again2", text = "Go on, I don't mind. It's nice to talk to someone who isn't on fire." },
+        { id = "h_again2", text = "I don't mind at all. It's nice to talk to someone who isn't on fire." },
       },
       choices = {
         { text = "Clearing out the naga made this beach safer for everyone.", next = "BACK", reply = "It did! I've slept a whole week without the hissing. Thank you, really.", fx = { align = { light = 1 } } },
@@ -219,13 +219,13 @@ P:NPC {
       lines = { { id = "he_default", text = "I like Jubie, and Jubie likes it here, so I suppose I like it here. Mostly I count the naga on the beach every morning and hope the number doesn't go up. I'd move to Ratchet tomorrow, but she won't hear of it." } },
       choices = {
         { text = "Tell her you're leaving. Your safety matters too.", next = "BACK", reply = "I couldn't, not really, she'd be all alone with the naga and her powder. But it's kind of you to think of me.", fx = { align = { honor = -1 } } },
-        { text = "Stay with her. That's what marriage is.", next = "BACK", reply = "That's what I keep telling myself, every morning when I count the naga. It helps, a little.", fx = { align = { honor = 1 } } },
+        { text = "Stay with her. That's what marriage is.", next = "BACK", reply = "Thank you. It helps, a little, every morning when I count the naga.", fx = { align = { honor = 1 } } },
         { text = "Why Ratchet, of all places?", next = "ratchet" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     ratchet = {
-      lines = { { id = "ra_default", text = "Because it has a dock, and a bank, and a great many goblins with guns who'd rather shoot pirates than customers. Nobody in Ratchet keeps blasting powder under the porch, or if they do, they're polite enough not to tell you about it." } },
+      lines = { { id = "ra_default", text = "Goblins with guns, mostly, who'd rather shoot pirates than customers, and a dock and a bank besides. Nobody in Ratchet keeps blasting powder under the porch, or if they do, they're polite enough not to tell you about it." } },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "ratchet" } } } },
     },
     cliffs = {

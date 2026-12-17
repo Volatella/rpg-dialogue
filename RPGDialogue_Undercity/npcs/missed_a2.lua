@@ -252,7 +252,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Still here? Ask, then, and I'll see whether it's worth an answer." },
-        { id = "h_again2", text = "Go on. The round can spare me a minute, and so can the eyes on it." },
+        { id = "h_again2", text = "The round can spare me a minute, and so can the eyes on it." },
       },
       choices = {
         { text = "What do you do down here?", next = "work" },
@@ -372,7 +372,7 @@ P:NPC {
     },
     w3_win = {
       lines = {
-        { id = "w3_win_1", text = "Because then they'd stop asking my opinion and start asking for my winnings back, and I'd rather be listened to than rich. Besides, Brother Malach doesn't care for wagering, and I'd not like him to summon something just for me." },
+        { id = "w3_win_1", text = "And lose my audience? They'd stop asking my opinion and start asking for my winnings back, and I'd rather be listened to than rich. Besides, Brother Malach doesn't care for wagering, and I'd not like him to summon something just for me." },
       },
       choices = {
         { text = "Sensible. Something else.", next = "BACK" },
@@ -395,7 +395,7 @@ P:NPC {
     ymalach = {
       lines = { { id = "ymalach_x", text = "He did offer, once, against a single Scarlet captive with a broken arm. I said no. I told myself it was because the fight was beneath me, but my hands were shaking and I think he saw it." } },
       choices = {
-        { text = "Good. A crippled prisoner is no fair fight.", next = "BACK", reply = "That's what I told myself. Thank you for saying it aloud.", fx = { align = { honor = 1 } } },
+        { text = "Good. A crippled prisoner is no fair fight.", next = "BACK", reply = "I'd only ever said it to myself. Thank you for saying it aloud.", fx = { align = { honor = 1 } } },
         { text = "A Scarlet is a Scarlet. You should've taken it.", next = "BACK", reply = "Maybe so. Angela would say the same, and I'd hate that you agreed with her.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -410,8 +410,8 @@ P:NPC {
         { id = "yh_warrior", when = { class = "WARRIOR" }, text = "A warrior. Finally, someone who might agree with me that Edward drops his guard on every third swing." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while they're resetting the sand, and watch Tyler's left foot." },
-        { id = "h_again2", text = "Go on, but I'm watching the gate while I listen." },
+        { id = "h_again", text = "Talk while they're resetting the sand, and watch Tyler's left foot." },
+        { id = "h_again2", text = "I'm watching the gate while I listen, so don't take it personally." },
       },
       choices = {
         { text = "Why Tyler over Edward?", next = "tyler" },
@@ -567,7 +567,7 @@ P:NPC {
         { id = "yh_tauren", when = { race = "Tauren" }, text = "A tauren, down in the city! Selina, look, they've let the mountains in. Forgive me, friend, but you are the most interesting thing on today's walk." },
       },
       again = {
-        { id = "h_again", text = "What else shall we talk of? We've the whole ring ahead of us, and Reginald has nothing." },
+        { id = "h_again", text = "We've the whole ring ahead of us, and Reginald has nothing, so what shall we talk of?" },
         { id = "h_again2", text = "Do go on. Reginald has run out of things to say, and I welcome the change." },
       },
       choices = {
@@ -664,7 +664,7 @@ P:NPC {
       choices = {
         { text = "The stone. It doesn't change on you.", next = "BACK", reply = "Spoken like a Killian. Brom would hand you a pick on the spot.", fx = { trait = { reserved = 1 } } },
         { text = "The sky, and the open plains beneath it.", next = "BACK", when = { race = "Tauren" }, reply = "Plains! I've never seen a horizon that wasn't a cave wall or a hedge. You'll have to describe one to Mattie sometime." },
-        { text = "The sky. I need air above me.", next = "BACK", reply = "Then you and Mattie would get on, and you can take her up the lifts next week instead of me." },
+        { text = "The sky. I need air above me.", next = "BACK", reply = "You and Mattie would get on. You can take her up the lifts next week instead of me." },
         { text = "Does Mattie mind that you don't share it?", next = "x3_light2" },
       },
     },
@@ -707,7 +707,7 @@ P:NPC {
       lines = { { id = "ytogether_x", text = "Not really. Brom wants me back at the face, and I keep finding reasons not to go. A cave-in killed my partner the spring before the plague, and every time I hold a pick I hear the timber crack. Should a man go back to it?" } },
       choices = {
         { text = "Go back. Family needs you at the face.", next = "BACK", reply = "Brom would kiss you for saying that. I'll think on it, honestly.", fx = { align = { order = 1 } } },
-        { text = "No. You've earned the right to walk away.", next = "BACK", reply = "That's what Mattie says too. Maybe I'll start listening.", fx = { align = { order = -1 } } },
+        { text = "No. You've earned the right to walk away.", next = "BACK", reply = "You and Mattie both, then. Maybe I'll start listening.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -725,8 +725,8 @@ P:NPC {
         { id = "yh_dwarf", when = { race = "Dwarf" }, text = "A dwarf in the Undercity? You'd appreciate these walls, I'd wager, though I'd not let the Deathguard catch you admiring them." },
       },
       again = {
-        { id = "h_again", text = "What else, then? Keep up while you ask it." },
-        { id = "h_again2", text = "Go on. Mattie doesn't mind, and I mind only a little, so long as we keep walking." },
+        { id = "h_again", text = "Keep up while you ask it." },
+        { id = "h_again2", text = "Mattie doesn't mind, and I mind only a little, so long as we keep walking." },
       },
       choices = {
         { text = "Killian. Like the mining trainer?", next = "family" },
@@ -852,7 +852,7 @@ P:NPC {
       },
     },
     ywhy = {
-      lines = { { id = "ywhy_x", text = "Because it keeps my hands steady. Out in the Plaguelands a man freezes, thinking of his old life. Down here there's only the gate and whatever comes through it, and I like that very much." } },
+      lines = { { id = "ywhy_x", text = "The pit keeps my hands steady. Out in the Plaguelands a man freezes, thinking of his old life. Down here there's only the gate and whatever comes through it, and I like that very much." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     ylife = {
@@ -865,9 +865,9 @@ P:NPC {
       },
     },
     yturnin = {
-      lines = { { id = "yturnin_x", text = "Because he ran to warn his family about the grain, and the captains wouldn't listen. He was right, and I was a coward. You'd have reported him, wouldn't you?" } },
+      lines = { { id = "yturnin_x", text = "I was a coward, plainly. He ran to warn his family about the grain, the captains wouldn't listen, and he was right. You'd have reported him, wouldn't you?" } },
       choices = {
-        { text = "Yes. An army can't stand on deserters.", next = "BACK", reply = "Then you'd have done your duty and Tyler would be ash. I'm glad I'm not you.", fx = { align = { order = 1 } } },
+        { text = "Yes. An army can't stand on deserters.", next = "BACK", reply = "You'd have done your duty, and Tyler would be ash. I'm glad I'm not you.", fx = { align = { order = 1 } } },
         { text = "No. He was right to go to his kin.", next = "BACK", reply = "Aye. That's what I tell myself between bouts.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -883,7 +883,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Say it plain; Malach's circle is warming again and I'll need both hands." },
-        { id = "h_again2", text = "Go on, while the gate's still shut and Tyler's still stretching." },
+        { id = "h_again2", text = "Quick, while the gate's still shut and Tyler's still stretching." },
       },
       choices = {
         { text = "What does he send in?", next = "sends" },

@@ -122,9 +122,9 @@ P:NPC {
           text = "Ye fell, didn't ye? I can always tell, for folk who've fallen look at a gryphon the way a drowned man looks at a boat." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, now; I've a patrol over Jintha'Alor an' Skyrender's already pawin' the stones." },
+        { id = "h_again", text = "Quick, now; I've a patrol over Jintha'Alor an' Skyrender's already pawin' the stones." },
         { id = "h_again2", text = "Aye? Out wi' it, the bird's gettin' restless." },
-        { id = "h_again3", text = "Go on, then, but I'll no' promise a long answer." },
+        { id = "h_again3", text = "I'll no' promise a long answer, mind." },
       },
       choices = {
         { text = "Why do you hate the trolls so much?", next = "hate" },
@@ -141,7 +141,7 @@ P:NPC {
     },
 
     hate = {
-      lines = { { id = "ha_default", text = "Because they've been throwin' spears at my kin since before I was born, an' they took the Hinterlands for their own long before we came. They want us gone, an' I want them gone, an' that's the whole of it." } },
+      lines = { { id = "ha_default", text = "That's the whole of it, lad: they want us gone, an' I want them gone. They've been throwin' spears at my kin since before I was born, an' they had the Hinterlands long before we came." } },
       choices = {
         { text = "Is there no way to peace with them?", next = "hate_peace" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -304,7 +304,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? I've an eye on ye an' the other on that ridge, an' the ridge is winnin'." },
-        { id = "h_again2", text = "Go on. I can listen an' watch at once, it's the talkin' that costs me." },
+        { id = "h_again2", text = "I can listen an' watch at once; it's the talkin' that costs me." },
         { id = "h_again3", text = "Aye? Ask, an' I'll keep one eye on ye an' one on the road." },
       },
       choices = {
@@ -541,7 +541,7 @@ P:NPC {
       },
     },
     ck_fl_far = {
-      lines = { { id = "ck_fl_far_l", text = "That's what I'd have said at yer age, an' I did say it, loudly. See every hill an' every sea, dear, an' then come home an' tell the old folk all about it. The Peak will still be here; it always is." } },
+      lines = { { id = "ck_fl_far_l", text = "I'd have said the same at yer age, an' I did say it, loudly. See every hill an' every sea, dear, an' then come home an' tell the old folk all about it. The Peak will still be here; it always is." } },
       choices = {
         { text = "I'll come back and tell you, then.", next = "BACK", reply = "Ye'd better, dear. I'll have the kettle on.", fx = { affinity = 1 } },
         { text = "Something else, then.", next = "BACK" },
@@ -553,8 +553,8 @@ P:NPC {
           text = "Claira Kindfeather, an' that's my Howin over there, pretendin' he isnae listenin'. We've lived at the Peak longer than most o' the gryphons, an' we like tae watch the young riders come an' go." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? I've all the time in the world." },
-        { id = "h_again2", text = "Go on, dear. Howin's only on his second lap, so there's nae hurry." },
+        { id = "h_again", text = "Something more, dear? I've all the time in the world." },
+        { id = "h_again2", text = "Howin's only on his second lap, dear, so there's nae hurry." },
         { id = "h_again3", text = "Aye? Ask away, I like the company." },
       },
       choices = {
@@ -771,13 +771,13 @@ P:NPC {
           text = "Ye're the one who brought Sharpbeak home! Claira's no' stopped smilin' since, an' I've been round the keep twice tellin' everyone about it, which is two more times than usual." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a few more laps in me, an' half the keep still hasnae had its hello today." },
+        { id = "h_again", text = "I've a few more laps in me, an' half the keep still hasnae had its hello today." },
         { id = "h_again2", text = "Aye? I can talk an' walk on the spot, I've had the practice." },
-        { id = "h_again3", text = "Go on, then. Claira says I never run out, an' she's right." },
+        { id = "h_again3", text = "Claira says I never run out, an' she's right." },
       },
       choices = {
         { text = "Did you ever learn to fly a gryphon yourself?", next = "hk_fly" },
-        { text = "Why do you walk the keep all day?", next = "walk" },
+        { text = "You walk the keep from dawn to dusk, Howin.", next = "walk" },
         { text = "Do you know all the gryphons?", next = "gryphons" },
         { text = "What's new at the Peak?", next = "news" },
         { text = "Who do you like best in the keep?", next = "best" },
@@ -791,7 +791,7 @@ P:NPC {
     },
 
     walk = {
-      lines = { { id = "wa_default", text = "Because if ye stop walkin', ye stop, an' I'm no' ready tae stop. Besides, somebody has tae know where everyone is, an' it might as well be me." } },
+      lines = { { id = "wa_default", text = "Somebody has tae know where everyone is, an' it might as well be me. Besides, I'm no' ready tae stop, an' when ye stop walkin', ye stop." } },
       choices = {
         { text = "That's wise, Howin.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },

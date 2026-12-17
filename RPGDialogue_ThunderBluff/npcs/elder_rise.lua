@@ -81,7 +81,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something more? Be brief, if you can; the Grimtotem do not waste breath the way the plains-folk do." },
-        { id = "h_again2", text = "Ask what you came to ask. The Elder Crone's time is not the only time I guard." },
+        { id = "h_again2", text = "The Elder Crone's time is not the only time I guard. Say what you came to say." },
       },
       choices = {
         { text = "Why would Magatha make peace with troggs?", next = "troggs" },
@@ -123,7 +123,7 @@ P:NPC {
     },
     xorig_magatha2 = {
       lines = {
-        { id = "xmg2_default", text = "Then you understood her better than most of her students ever do. I won't repeat what you just said, but I'd advise you not to say it again on the Elder Rise, where the tents are thin." },
+        { id = "xmg2_default", text = "Few of her students ever understood her so well. I won't repeat what you just said, but I'd advise you not to say it again on the Elder Rise, where the tents are thin." },
       },
       choices = {
         { text = "I won't hide from the Grimtotem, Rahauro.", next = "BACK", fx = { trait = { brave = 1 } } },
@@ -131,7 +131,7 @@ P:NPC {
       },
     },
     troggs = {
-      lines = { { id = "t_default", text = "Because peace is cheaper than war, and the Elder Crone is wiser than the orcs who would rather fight first. She offered, the troggs answered with clubs, and now she knows what they are, which is worth something even at that price." } },
+      lines = { { id = "t_default", text = "Ask any widow whether peace is cheaper than war. The Elder Crone knows it, and she is wiser than the orcs who would rather fight first. She offered; the troggs answered with clubs. Now she knows what they are, and that is worth something even at that price." } },
       choices = {
         { text = "Her diplomats paid that price, not her.", next = "troggs_cost", fx = { learn = { "troggs" } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "troggs" } } },
@@ -141,7 +141,7 @@ P:NPC {
       big = true,
       lines = { { id = "tc_default", text = "They went willingly, as Grimtotem do when she asks. A leader who never risks her people never learns anything, and the Elder Crone grieves each of them, whatever the Bloodhoof whisper about her." } },
       choices = {
-        { text = "A leader should go first into danger.", next = "BACK", reply = "Then you would understand the Elder Crone better than most Bloodhoof do. She has walked into more danger than any of the young bulls who whisper about her.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "A leader should go first into danger.", next = "BACK", reply = "The Elder Crone would agree with you, and few Bloodhoof understand that. She has walked into more danger than any of the young bulls who whisper about her.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "A leader who dies first leads no one.", next = "BACK", reply = "A leader who never risks herself leads no one worth following. Keep your caution, if it comforts you, but don't mistake it for wisdom.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -237,8 +237,8 @@ P:NPC {
           text = "A young bull with the plains still in his hide. Don't go telling my father you've come to be a druid unless you mean it, because he'll believe you." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, if you can, I've seedlings that need turning." },
-        { id = "h_again2", text = "Go on. I can listen and sort seeds at once; my grandmother could do it with a kodo calving beside her." },
+        { id = "h_again", text = "Quickly, if you can, I've seedlings that need turning." },
+        { id = "h_again2", text = "I can listen and sort seeds at once; my grandmother could do it with a kodo calving beside her." },
       },
       choices = {
         { text = "What is morrowgrain?", next = "morrow" },
@@ -285,7 +285,7 @@ P:NPC {
       lines = { { id = "soil_d", text = "It is, and Ghede reminds me of it every time a caravan comes up the lifts. He complains about every sack, but he sorts them better than any druid would, and I'd be lost without him." } },
       choices = {
         { text = "Ghede seems to enjoy complaining.", next = "soil_ghede" },
-        { text = "The druids rely on him, then.", next = "BACK", reply = "More than they know, and more than he would admit." },
+        { text = "The druids rely on him, then.", next = "BACK", reply = "Far more than they know, and more than he would admit." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -415,7 +415,7 @@ P:NPC {
     },
     first_still = {
       big = true,
-      lines = { { id = "fs_default", text = "Then you'll learn slower, and the bear will teach you the hard way instead of the easy one. The young bulls on Hunter Rise always think the claws are the lesson, and they always come back here bruised." } },
+      lines = { { id = "fs_default", text = "Slower, and the hard way, with the bear teaching you instead of me. The young bulls on Hunter Rise always think the claws are the lesson, and they always come back here bruised." } },
       choices = {
         { text = "Stillness first, then. I'll try.", next = "BACK", reply = "Good, that's all I ask of a young druid. The bear is patient with those who are patient with it, and much less so with anyone else.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll learn by doing, bruises and all.", next = "BACK", reply = "Then I'll see you back here soon with fur in your teeth and a bruise on your pride. Come in quietly when you do, and I won't say I told you.", fx = { align = { order = -1 } } },
@@ -564,10 +564,10 @@ P:NPC {
         { id = "h_dr_dire", when = { class = "DRUID", minLevel = 40 },
           text = "You've grown into a dire bear, haven't you? I can smell the den on you from here, and I mean that kindly, because that shape keeps whole war bands alive." },
       },
-      again = { { id = "h_again", text = "What else? Quick, the wind's changing, and the plains won't wait for us." } },
+      again = { { id = "h_again", text = "Quick, the wind's changing, and the plains won't wait for us." } },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "DRUID" } },
-        { text = "Why do you prefer the plains?", next = "plains" },
+        { text = "You'd rather be out on the plains?", next = "plains" },
         { text = "Do you have kin among the druids here?", next = "nara" },
         { text = "What's the cat form like?", next = "cat" },
         { text = "Sheal says you're always in a hurry.", next = "sheal" },
@@ -580,7 +580,7 @@ P:NPC {
       },
     },
     plains = {
-      lines = { { id = "p_default", text = "Because that's where the Earth Mother actually is, running with the plainstriders and hunting with the lions. The Hall of Elders is beautiful, and it's also where the old ones go to talk for a very long time." } },
+      lines = { { id = "p_default", text = "That's where the Earth Mother actually is, running with the plainstriders and hunting with the lions. The Hall of Elders is beautiful. It's also where the old ones go to talk for a very, very long time." } },
       choices = {
         { text = "The elders must have some wisdom worth hearing.", next = "plains_elders" },
         { text = "I have another question for you.", next = "BACK" },
@@ -602,7 +602,7 @@ P:NPC {
       },
     },
     moonglade = {
-      lines = { { id = "mg_default", text = "Because that's where the Cenarion Circle meets, kaldorei and tauren both, and a young druid learns there's more to the craft than Mulgore. They come back changed and quieter, and usually wanting to tell me everything at once.", fx = { learn = { "cenarion_circle" } } } },
+      lines = { { id = "mg_default", text = "The Cenarion Circle meets there, kaldorei and tauren both, and a young druid learns there's more to the craft than Mulgore. They come back changed and quieter, and usually wanting to tell me everything at once.", fx = { learn = { "cenarion_circle" } } } },
       choices = {
         { text = "Have you been there yourself?", next = "moon_go" },
         { text = "I'd like to talk about something else.", next = "BACK" },

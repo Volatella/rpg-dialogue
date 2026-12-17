@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "You should report it. They're bandits now.", next = "BACK", reply = "You're right, I know you are. It's just that I remember his face.", fx = { align = { order = 1 } } },
-        { text = "Leave him be. He's not hurt anyone yet.", next = "BACK", reply = "That's what I told myself. I hope we're both right.", fx = { align = { order = -1 } } },
+        { text = "Leave him be. He's not hurt anyone yet.", next = "BACK", reply = "I hope so. I hope we're both right.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -127,7 +127,7 @@ P:NPC {
     xgive = {
       lines = { { id = "xxgive_d", text = "There's a soldier in the barracks with a wound that won't close, and a goldthorn draught might help him. But it might also help ten others, if I sell it to the alchemist instead." } },
       choices = {
-        { text = "Give it to the soldier. One life you can save matters.", next = "BACK", reply = "That's what my heart says. I'll take it to the infirmary tomorrow.", fx = { align = { light = 1 } } },
+        { text = "Give it to the soldier. One life you can save matters.", next = "BACK", reply = "Yes. I'll take it to the infirmary tomorrow, first thing.", fx = { align = { light = 1 } } },
         { text = "Sell it. Ten draughts serve the garrison better.", next = "BACK", reply = "That's the sensible answer, and I hate that it is.", fx = { align = { light = -1 } } },
       },
     },
@@ -475,7 +475,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "My shop's the first one off the dock, so I see every face that comes to Theramore. Most are lost, a few are trouble, and some just need a spool of thread." } },
-      again = { { id = "h_again", text = "What else can I help you find? Directions, thread, a dry corner to stand in; I've a little of all three." } },
+      again = { { id = "h_again", text = "Directions, thread, a dry corner to stand in; I've a little of all three." } },
       choices = {
         { text = "A friendly face makes a new town easier.", next = "BACK", reply = "It does. That's why I'm here.", fx = { align = { light = 1 } } },
         { text = "Newcomers can find their own way.", next = "BACK", reply = "They can. Most get lost.", fx = { align = { light = -1 } } },
@@ -547,7 +547,7 @@ P:NPC {
     },
     xgossip = {
       narr = "She glances at the open door before she answers, and lowers her voice.",
-      lines = { { id = "xxgossip_d", text = "More than I'd like, and I keep most of it behind the counter where it belongs. Lately it's all about the hoofprints by the burnt inn, and whether the Horde's up to something or someone wants it to look that way." } },
+      lines = { { id = "xxgossip_d", text = "Too much, and I keep most of it behind the counter where it belongs. Lately it's all about the hoofprints by the burnt inn, and whether the Horde's up to something or someone wants it to look that way." } },
       choices = {
         { text = "What do you think?", next = "xthink" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -556,7 +556,7 @@ P:NPC {
     xthink = {
       lines = { { id = "xxthink_d", text = "I think a peace is a fragile thing and there are folk on both sides who'd like to see it break. Some say Theramore's too soft on the Horde, and some say it's the only sense left in the world." } },
       choices = {
-        { text = "Jaina's right. Peace with Thrall is worth protecting.", next = "BACK", reply = "Then you and I would get along, and the Lady too, I expect.", fx = { align = { light = 1 } } },
+        { text = "Jaina's right. Peace with Thrall is worth protecting.", next = "BACK", reply = "You and I would get along, I think, and the Lady too.", fx = { align = { light = 1 } } },
         { text = "Trusting orcs will cost Theramore dearly someday.", next = "BACK", reply = "Well, you're not alone in saying so. I hope you're wrong, that's all.", fx = { align = { light = -1 } } },
       },
     },
@@ -625,7 +625,7 @@ P:NPC {
       },
       choices = {
         { text = "Stay with Theramore. This is your home now.", next = "BACK", reply = "I believe it is. My needles have grown used to the damp, at least.", fx = { align = { order = 1 } } },
-        { text = "Follow the Lady wherever she goes.", next = "BACK", reply = "That's what my heart says too. Heaven help my seams, though.", fx = { align = { order = -1 } } },
+        { text = "Follow the Lady wherever she goes.", next = "BACK", reply = "Oh, I'd follow her to the far end of Kalimdor if she asked. Heaven help my seams, though.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -777,7 +777,7 @@ P:NPC {
     hl_de_why = {
       lines = { { id = "hldewhy_default", text = "Fever, mostly, and fear of the dragons, and letters from home saying the farm needs hands. The marsh wears a soldier down long before any enemy does, and some of them simply stop being able to bear it." } },
       choices = {
-        { text = "Then the marsh is the real enemy.", next = "BACK", reply = "That's what I've always said, and nobody ever listens to the medic." },
+        { text = "Then the marsh is the real enemy.", next = "BACK", reply = "I've always said so, and nobody ever listens to the medic." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -789,7 +789,7 @@ P:NPC {
       },
     },
     hl_de_heal = {
-      lines = { { id = "hldeheal_default", text = "That's what my mother taught me in Southshore: you treat whoever is bleeding on your floor, and let the magistrates sort out the rest. I'm glad to hear someone else say it plainly." } },
+      lines = { { id = "hldeheal_default", text = "My mother taught me the same in Southshore: you treat whoever is bleeding on your floor, and let the magistrates sort out the rest. I'm glad to hear someone else say it plainly." } },
       choices = {
         { text = "Your mother sounds wise.", next = "BACK", reply = "She is, and stubborn as a mule, and I'm told I take after her in both.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -801,7 +801,7 @@ P:NPC {
       choices = {
         { text = "Would you ever treat a deserter?", next = "hl_desert" },
         { text = "First aid saves more lives than swords.", next = "BACK", reply = "It does. Thank you for saying so.", fx = { align = { light = 1 } } },
-        { text = "First aid is for those who can't fight.", next = "BACK", reply = "Then you'll bleed when it matters. Sit.", fx = { align = { light = -1 } } },
+        { text = "First aid is for those who can't fight.", next = "BACK", reply = "You'll bleed when it matters. Sit.", fx = { align = { light = -1 } } },
         { text = "What's the worst you see here?", next = "worst" },
         { text = "Who taught you?", next = "teacher" },
         { text = "How did you become a medic?", next = "xhow" },
@@ -879,10 +879,10 @@ P:NPC {
       },
     },
     xlisten = {
-      lines = { { id = "xxlisten_d", text = "Because a soldier would sooner die brave than change his socks, I sometimes think. Should I order them, or let them learn the hard way?" } },
+      lines = { { id = "xxlisten_d", text = "Pride, mostly. A soldier would sooner die brave than change his socks, I sometimes think. Should I order them, or let them learn the hard way?" } },
       choices = {
         { text = "Order them. Their lives are worth a little pride.", next = "BACK", reply = "I think I will, then. Captain Vimes owes me a favour or two.", fx = { align = { order = 1 } } },
-        { text = "Let them learn. Grown soldiers choose for themselves.", next = "BACK", reply = "That's what they'd say too. I'll leave the salve on the shelf and wait for them to come limping.", fx = { align = { order = -1 } } },
+        { text = "Let them learn. Grown soldiers choose for themselves.", next = "BACK", reply = "Fine, then. I'll leave the salve on the shelf and wait for them to come limping.", fx = { align = { order = -1 } } },
       },
     },
     xsleep = {
@@ -969,8 +969,8 @@ P:NPC {
     },
     w7_report2 = {
       lines = {
-        { id = "w7_report2_l1", text = "Because every way I wrote it, it sounded like the Horde did it, and I don't think they did. If I'd written it badly, I could have started a war; so I wrote what I saw, and nothing more, and hoped it was enough." },
-        { id = "w7_report2_l2", when = { faction = "Horde" }, text = "Because every draft sounded like an accusation against your people, and I don't believe it was them. I wrote only what I saw. I hope, for both our sakes, that someone finds the truth soon." },
+        { id = "w7_report2_l1", text = "I wrote it a dozen ways, and every one of them sounded like the Horde did it, which I don't believe. Write it badly and I could have started a war, so I wrote what I saw, and nothing more, and hoped it was enough." },
+        { id = "w7_report2_l2", when = { faction = "Horde" }, text = "Every draft sounded like an accusation against your people, and I don't believe it was them. I wrote only what I saw. I hope, for both our sakes, that someone finds the truth soon." },
       },
       choices = {
         { text = "You did the right thing.", next = "BACK", reply = "I hope so. The Lady thought so, at least." },
@@ -1151,7 +1151,7 @@ P:NPC {
     xreport = {
       lines = { { id = "xxreport_d", text = "He said ghost stories make the recruits jumpy, and jumpy recruits shoot at herons. Should I have put it in anyway?" } },
       choices = {
-        { text = "Yes. A sentry reports what he sees, whatever it is.", next = "BACK", reply = "That's what I thought. I'll write it in tonight, and the sergeant can scowl.", fx = { align = { order = 1 } } },
+        { text = "Yes. A sentry reports what he sees, whatever it is.", next = "BACK", reply = "I thought so. I'll write it in tonight, and the sergeant can scowl.", fx = { align = { order = 1 } } },
         { text = "No. Some things are better kept to yourself.", next = "BACK", reply = "Maybe you're right. I've kept it this long, and nobody's died of it yet.", fx = { align = { order = -1 } } },
       },
     },
@@ -1169,7 +1169,7 @@ P:NPC {
       },
     },
     xhunter = {
-      lines = { { id = "xxhunter_d", text = "Then you're welcome on my watch any night. A hunter who knows raptors is worth ten guards who've only read about them, and I've only read about them." } },
+      lines = { { id = "xxhunter_d", text = "You're welcome on my watch any night. A hunter who knows raptors is worth ten guards who've only read about them, and I've only read about them." } },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -1677,7 +1677,7 @@ P:NPC {
       },
     },
     tb_sh_stay = {
-      lines = { { id = "tbshstay_default", text = "That's what I keep telling myself, and it sounds right every time I say it. There will be other ships, won't there? Theramore is nothing but ships." } },
+      lines = { { id = "tbshstay_default", text = "I keep telling myself so, and it sounds right every time I say it. There will be other ships, won't there? Theramore is nothing but ships." } },
       choices = {
         { text = "There will, and you'll be a better medic by then.", next = "BACK", reply = "Thank you. I think I needed someone to say it out loud.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1775,7 +1775,7 @@ P:NPC {
       },
     },
     xstart = {
-      lines = { { id = "xxstart_d", text = "That's what the doctor said, more or less, though he also said I used twice the linen I needed. Do you think a healer should be brave, or careful?" } },
+      lines = { { id = "xxstart_d", text = "The doctor said much the same, though he also said I used twice the linen I needed. Do you think a healer should be brave, or careful?" } },
       choices = {
         { text = "Careful. A steady hand saves more lives than courage.", next = "BACK", reply = "That's very sensible, and I'll try to remember it when my hands are shaking.", fx = { align = { order = 1 } } },
         { text = "Brave. Sometimes you must act before you're sure.", next = "BACK", reply = "Oh, I like that. I'll tell the doctor you said so, and he'll frown at me.", fx = { align = { order = -1 } } },

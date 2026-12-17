@@ -84,7 +84,7 @@ P:NPC {
       choices = { { text = "Pour me something, and let's talk of other things.", next = "BACK" } },
     },
     op_orcs_2 = {
-      lines = { { id = "op_orcs_r2", text = "That's what my father said, and he rebuilt the Lion's Pride with his own two hands, so I'll not argue with you. Keep that sword close; I keep a cudgel under the bar myself." } },
+      lines = { { id = "op_orcs_r2", text = "My father said the same, and he rebuilt the Lion's Pride with his own two hands, so I'll not argue with you. Keep that sword close; I keep a cudgel under the bar myself." } },
       choices = { { text = "Pour me something, and let's talk of other things.", next = "BACK" } },
     },
     op_orcs_3 = {
@@ -92,12 +92,12 @@ P:NPC {
       choices = { { text = "Pour me something, and let's talk of other things.", next = "BACK" } },
     },
     op_orcs_4 = {
-      lines = { { id = "op_orcs_r4", text = "Then you'll have that drink, and we'll not talk about orcs at all tonight. My brother Frandis went north too, and I know what that question costs." } },
+      lines = { { id = "op_orcs_r4", text = "Have that drink, and we'll not talk about orcs at all tonight. My brother Frandis went north too, and I know what that question costs." } },
       choices = { { text = "Pour me something, and let's talk of other things.", next = "BACK" } },
     },
     xpt_farley = {
       big = true,
-      lines = { { id = "xpt_farley_default", text = "More than any inn in the kingdom, friend, and I've sent them off to Fargodeep and Jasperlode and the Deadmines with a good meal in them. Some came back rich and some came back limping, and a few I still keep a candle for." } },
+      lines = { { id = "xpt_farley_default", text = "Plenty, friend, more than any inn in the kingdom, and I've sent them off to Fargodeep and Jasperlode and the Deadmines with a good meal in them. Some came back rich and some came back limping, and a few I still keep a candle for." } },
       choices = {
         { text = "Then let's drink to the ones who didn't come back.", next = "BACK", reply = "Aye, let's, and I'll pour this one myself. To the ones who aren't here to complain about the ale.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Those who didn't come back should have planned better.", next = "BACK", reply = "Some of them planned very well, friend, and the Deadmines didn't care. I'll keep my candles lit.", fx = { align = { honor = -1 } } },
@@ -117,8 +117,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Only the arm-wrestling, and Dobbins handles that with a bucket of water. Most warriors drink, sleep and go, and the good ones pay for what they break before I have to ask." } },
       choices = {
-        { text = "I'll pay for anything I break, Farley.", next = "BACK", reply = "That's what I like to hear, and Dobbins will be glad of it too. The good ones always pay.", fx = { align = { honor = 1 } } },
-        { text = "If it breaks under me, it wasn't built well.", next = "BACK", reply = "Then you'll pay for that and the rebuilding both, friend. I built those tables myself.", fx = { align = { honor = -1 } } },
+        { text = "I'll pay for anything I break, Farley.", next = "BACK", reply = "Good man. Dobbins will be glad of it too, and the good ones always pay.", fx = { align = { honor = 1 } } },
+        { text = "If it breaks under me, it wasn't built well.", next = "BACK", reply = "You'll pay for that and the rebuilding both, friend. I built those tables myself.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -198,8 +198,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman at the Lion's Pride! Sit, sit. I'll tell you now, I've never watered a drink in my life, and your spirits can check if they like." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? So much to do, and here I am talking instead." },
-        { id = "h_again2", text = "Go on, go on. Dobbins can mind the bar a minute." },
+        { id = "h_again", text = "So much to do, friend, and here I am talking instead. What can I get you?" },
+        { id = "h_again2", text = "Dobbins can mind the bar a minute. What can I do for you?" },
         { id = "h_again3", text = "Anything else? I've a cheese to cut and a story to finish." },
         { id = "h_tone_polite", when = { chance = 0.5, tone = "polite" }, text = "'Mister Farley,' is it? Listen to that, Dobbins! You'll have the regulars minding their manners, and they'll never forgive you for it." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "Straight to the point, eh? That's all right, friend; half my guests talk that way after a long road, and the other half after a third ale." },

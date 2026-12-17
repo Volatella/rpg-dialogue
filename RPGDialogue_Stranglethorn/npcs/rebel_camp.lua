@@ -57,7 +57,7 @@ P:NPC {
     },
     op_sw_distrust = {
       lines = {
-        { id = "opsd_default", text = "That's what the men say around the fire, and I tell them to hold their tongues. I don't tell them they're wrong, and I've noticed they've stopped asking me to." },
+        { id = "opsd_default", text = "The men say it around the fire, and I tell them to hold their tongues. I don't tell them they're wrong, and I've noticed they've stopped asking me to." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -71,7 +71,7 @@ P:NPC {
       big = true,
       lines = { { id = "xpt_doren_default", text = "Kurzen happened, or whatever got into his head out here; one day he was our commander and the next he was something else, and most of the men followed him. A company is only as good as the one leading it, so remember that before you follow anyone into this jungle." } },
       choices = {
-        { text = "A soldier follows orders, Lieutenant. That's what discipline means.", next = "BACK", reply = "That's what I believed too, right up until the orders were to burn a village with the people still in it. Discipline is a fine thing until it marches you somewhere you can't come back from.", fx = { align = { order = 1 } } },
+        { text = "A soldier follows orders, Lieutenant. That's what discipline means.", next = "BACK", reply = "I believed it too, right up until the orders were to burn a village with the people still in it. Discipline is a fine thing until it marches you somewhere you can't come back from.", fx = { align = { order = 1 } } },
         { text = "No one should follow a leader blindly. Your men chose wrong.", next = "BACK", reply = "Some did, and some just didn't know which way to run when the Colonel changed. I'll not judge the ones who stayed too harshly, because I nearly stayed myself.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -101,7 +101,7 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "Because Kurzen is here, and somebody has to stop him before his madness spreads any further. I didn't choose this jungle, but I won't leave it until that's done." } },
+      lines = { { id = "dt_default", text = "Somebody has to stop Kurzen before his madness spreads any further, and he is here. I didn't choose this jungle. I won't leave it until that's done." } },
       choices = {
         { text = "Thank you. Let me ask something else.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -135,8 +135,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf with totems. Kurzen's men started hearing things in this jungle too, so I'll have to ask what you're hearing." },
       },
       again = {
-        { id = "h_again", text = "Go on. I've a few minutes before the next patrol comes in." },
-        { id = "h_again2", text = "What else? Keep it short; I've a camp to run." },
+        { id = "h_again", text = "There's a few minutes yet before the next patrol comes in, so let's use them." },
+        { id = "h_again2", text = "I've a camp to run, so keep it short." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Quietly. Half the camp's asleep and the other half pretends to be." },
       },
       choices = {
@@ -309,7 +309,7 @@ P:NPC {
         { id = "io_default", text = "I've thought it. I look at every face at roll call and think it, and that's what this has done to us." },
       },
       choices = {
-        { text = "Trust your men until there's proof.", next = "BACK", reply = "That's what I'd like to do, and maybe I needed to hear someone say it. I'll hold my tongue until there's proof, but I'll keep my eyes open.", fx = { align = { honor = 2 }, affinity = 1 } },
+        { text = "Trust your men until there's proof.", next = "BACK", reply = "I'd like to, and maybe I needed to hear someone say it. I'll hold my tongue until there's proof, but I'll keep my eyes open.", fx = { align = { honor = 2 }, affinity = 1 } },
         { text = "Then watch them, all of them.", next = "BACK", reply = "I am watching them, and I hate every moment of it. A camp where everyone watches everyone is halfway to the Colonel's camp already.", fx = { align = { honor = -2 }, trait = { cautious = 1 } } },
       },
     },
@@ -348,13 +348,13 @@ P:NPC {
 
     soldier = {
       lines = {
-        { id = "s_default", text = "Then you know there's a moment when you stop telling yourself it's strategy. Mine was a burning village. What was yours?" },
+        { id = "s_default", text = "Ah. There's a moment when you stop telling yourself it's strategy. Mine was a burning village. What was yours?" },
       },
       choices = {
         { text = "I'd rather not talk about it.", next = "BACK", fx = { affinity = 1, trait = { cautious = 1 } } },
         { text = "I obeyed it. I still think about that.", next = "soldier_obeyed", fx = { trait = { pious = 1 } } },
         { text = "I refused it, and paid for it.", next = "soldier_refused", fx = { align = { honor = 2 } } },
-        { text = "I never had that moment, because orders were orders.", next = "BACK", reply = "Then you were luckier than I was, or you looked away at the right moments. Either way, I hope you never meet the village that ends it.", fx = { align = { order = 2 } } },
+        { text = "I never had that moment, because orders were orders.", next = "BACK", reply = "Lucky, or you looked away at the right moments. Either way, I hope you never meet the village that ends it.", fx = { align = { order = 2 } } },
       },
     },
     soldier_obeyed = {
@@ -372,7 +372,7 @@ P:NPC {
       },
       choices = {
         { text = "Habit and the Light. It's enough.", next = "BACK", reply = "I envy you that, I'll admit it. Habit's all I've got some days, and the Light hasn't spoken to me since we came into this jungle.", fx = { align = { light = 2 }, affinity = 1 } },
-        { text = "It isn't. That's why I'm out here.", next = "BACK", reply = "Then you've walked further than most of us, and I hope it was worth it. We're all out here because something at home stopped making sense.", fx = { align = { light = -1 }, trait = { brave = 1 }, affinity = 1 } },
+        { text = "It isn't. That's why I'm out here.", next = "BACK", reply = "Further than most of us, and I hope it was worth it. We're all out here because something at home stopped making sense.", fx = { align = { light = -1 }, trait = { brave = 1 }, affinity = 1 } },
       },
     },
 
@@ -428,7 +428,7 @@ P:NPC {
     },
     k_rogue = {
       lines = {
-        { id = "xro_default", text = "Then you know how it ends when someone talks, so I'll be watching what I say around you. Thorsen went in quiet and came back out half-dead, and somebody in this camp knew he was going." },
+        { id = "xro_default", text = "You know how it ends when someone talks, so I'll be watching what I say around you. Thorsen went in quiet and came back out half-dead, and somebody in this camp knew he was going." },
       },
       choices = {
         { text = "Then let me find your informant.", next = "informant" },
@@ -625,7 +625,7 @@ P:NPC {
     },
     op_light_faith = {
       lines = {
-        { id = "oplf_default", text = "Then you'll understand why I keep praying for Kurzen, even now. Thank you; it's a lonely thing to believe in a camp full of tired men." },
+        { id = "oplf_default", text = "Perhaps you understand why I keep praying for Kurzen, even now. Thank you; it's a lonely thing to believe in a camp full of tired men." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -721,7 +721,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Traces of the elixir Kurzen's medicine men hand out to their soldiers, which makes a frightened man brave and a brave man reckless. A rogue might think it a fine thing to carry into a fight, but I watched one of Kurzen's men on it wade out to fight a river crocolisk bare-handed, and we buried what the crocolisk left." } },
       choices = {
         { text = "I'll leave it alone, Brother. It's your study.", next = "BACK", reply = "Thank you, friend, I'd rather it stayed in the flask than in someone's belly. Courage that comes from a bottle never lasts.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A little courage in a bottle might be useful, Brother.", next = "BACK", reply = "That's what Kurzen's medicine men say too, and look what came of it. I'll keep it under lock, if it's all the same to you.", fx = { align = { order = -1 } } },
+        { text = "A little courage in a bottle might be useful, Brother.", next = "BACK", reply = "Kurzen's medicine men said so too, and look what came of it. I'll keep it under lock, if it's all the same to you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
     },
@@ -880,7 +880,7 @@ P:NPC {
       },
     },
     residue_right = {
-      lines = { { id = "rr_default", text = "That's what I thought: something carried, not brewed, which means someone's bringing it to them." } },
+      lines = { { id = "rr_default", text = "As I thought: something carried, not brewed, which means someone's bringing it to them." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "kurzen" } } } },
     },
     residue_wrong = {
@@ -892,7 +892,7 @@ P:NPC {
         { id = "xdr_default", text = "Could you? The jungle grows the poison and, I'm told, the answer to it, and I've only my books and my glassware to tell one from the other. If you know the plants here, walk the riverbank with me tomorrow." },
       },
       choices = {
-        { text = "I'll walk it with you, Brother.", next = "BACK", reply = "Then you're welcome, and I'll be glad of the company. The jungle and I are poor friends, but perhaps you can make introductions.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll walk it with you, Brother.", next = "BACK", reply = "You're welcome, and I'll be glad of the company. The jungle and I are poor friends, but perhaps you can make introductions.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "The jungle's cures aren't the Light's, Brother. Don't mix them.", next = "BACK", reply = "You may be right, but a cure is a cure, wherever it grows. I'd take an answer from the jungle before I'd bury another man for want of it.", fx = { align = { light = -1 } } },
       },
     },
@@ -955,7 +955,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the Colonel told them magic was the cause of everything that went wrong, and they believed him. I never knew if he was telling the truth or just looking for someone to blame, and I'm still not sure now." } },
+      lines = { { id = "xmage_default", text = "The Colonel told them magic was the cause of everything that went wrong, and they believed him. Was he telling the truth, or just looking for someone to blame? I never knew, and I'm still not sure now." } },
       choices = {
         { text = "Kurzen lied to them. Magic didn't do this.", next = "BACK", reply = "I've thought so myself, but saying it in that camp would have cost me my neck. Thank you for saying it aloud.", fx = { align = { order = -1 } } },
         { text = "He may have been right. Someone should investigate.", next = "BACK", reply = "Maybe, and I'd be the last to stop anyone looking. Just be careful, because whatever's out there doesn't like being looked at.", fx = { affinity = 1, align = { order = 1 } } },
@@ -969,7 +969,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Without a second thought, because they saw demons in every shadow, real or not. A real one like yours, standing there and staring at them with those eyes, would have set the whole camp screaming, and I'm not sure I'd have blamed them." },
       },
       choices = {
-        { text = "Their madness was their own. I'd have walked in anyway.", next = "BACK", reply = "Then you're braver than I was, or madder. Either way, I'd not want to see you walk in there.", fx = { align = { honor = -1 } } },
+        { text = "Their madness was their own. I'd have walked in anyway.", next = "BACK", reply = "You're braver than I was, or madder. Either way, I'd not want to see you walk in there.", fx = { align = { honor = -1 } } },
         { text = "I'd have left my companion behind, out of respect.", next = "BACK", reply = "That's more respect than they deserve, but it's kind of you. They'd have shot you all the same, mind.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -1010,7 +1010,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Speak softly; the jungle listens." },
-        { id = "h_again2", text = "Go on, I'm listening. I'm always listening, these days." },
+        { id = "h_again2", text = "Talk to me. I'm always listening, these days." },
       },
       choices = {
         { text = "What was it like in there?", next = "inside" },

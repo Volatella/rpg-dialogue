@@ -77,8 +77,8 @@ P:NPC {
           text = "Not one of Krom'zar's riders reached the hills, and my grunts sing about it at night. Lanti'gah, my peon, doesn't sing, and he's taken to walking the perimeter facing west." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a war to run, and the Kolkar don't respect talk, only blood." },
-        { id = "h_again2", text = "Speak. The centaur don't wait, and neither do I, and my boots are full of sand besides." },
+        { id = "h_again", text = "There's more on your tongue, I can see it. Spit it out, because I've a war to run, and the Kolkar don't respect talk, only blood." },
+        { id = "h_again2", text = "The centaur don't wait, and neither do I, and my boots are full of sand besides." },
       },
       choices = {
         { text = "What do you make of humans, Regthar?", next = "hu_view" },
@@ -198,7 +198,7 @@ P:NPC {
       choices = { { text = "For the Horde.", next = "END" } },
     },
     st_ride = {
-      lines = { { id = "sr_default", text = "That's what I wanted to hear. Mount up, the lot of you, and don't come back while there's a centaur track pointing west!" } },
+      lines = { { id = "sr_default", text = "Ha! Exactly the answer I wanted. Mount up, the lot of you, and don't come back while there's a centaur track pointing west!" } },
       choices = { { text = "For the Horde.", next = "END" } },
     },
     after = {

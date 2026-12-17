@@ -69,7 +69,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "Then you know more than Azshara ever did. Pay that price yourself, and never let anyone else pay it for you." } },
+      lines = { { id = "op_r4_default", text = "Azshara never learned that much. Pay that price yourself, and never let anyone else pay it for you." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xdsham = {
@@ -85,7 +85,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every night, and most of all for those who stand on the line in Ashenvale. We cannot hold a shield for you, but we send healers with the Sentinels, and many a warrior has come home because a priestess stood behind them." } },
       choices = {
-        { text = "Then I'll guard your healers with my life.", next = "BACK", reply = "Then you will be the dearest friend the Sisterhood has, and they will not let you fall. That is a fair trade on any battlefield.", fx = { align = { light = 1 } } },
+        { text = "Then I'll guard your healers with my life.", next = "BACK", reply = "The Sisterhood will hold you dear for that, and they will not let you fall. That is a fair trade on any battlefield.", fx = { align = { light = 1 } } },
         { text = "I'd rather trust my shield than a prayer.", next = "BACK", reply = "Trust it, then, but do not be surprised when the prayer arrives with it. My sisters are stubborn that way.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -130,7 +130,7 @@ P:NPC {
       },
       choices = {
         { text = "Power doesn't need permission.", next = "BACK", reply = "That is exactly what Azshara believed, and the sea now rolls over her palace. Power that asks nothing takes everything in the end.", fx = { align = { light = -1 } } },
-        { text = "Asking first is wiser. I'll remember.", next = "BACK", reply = "Then you have learned in one afternoon what took my people a sundered world. I am glad of it, mage.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Asking first is wiser. I'll remember.", next = "BACK", reply = "In one afternoon you have learned what took my people a sundered world. I am glad of it, mage.", fx = { align = { light = 1 }, affinity = 1 } },
       },
     },
     warlock_a = {
@@ -192,8 +192,8 @@ P:NPC {
         { id = "h_novice", when = { origin = "nightelf_priestess" }, text = "One of our own novices, home from the road. I remember the night Elune's light first found you, child, because you were so startled you dropped the water jug in the moonwell, and the elder sisters have never let me forget it." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? I have time; the moon is patient, and so am I." },
-        { id = "h_again2", text = "Go on. Elune has heard stranger questions than yours, mostly from children." },
+        { id = "h_again", text = "I have time; the moon is patient, and so am I." },
+        { id = "h_again2", text = "Elune has heard stranger questions than yours, mostly from children." },
         { id = "h_again3", when = { class = "PRIEST" }, text = "Ask, young priest. A teacher who tires of questions should stop teaching." },
       },
       choices = {
@@ -222,10 +222,10 @@ P:NPC {
     xsilence = {
       big = true,
       lines = {
-        { id = "xsi_default", text = "Because she isn't silent, child, only quiet, and the two sound alike for the first few centuries. Her light found you before you knew how to ask for it, so now she waits to hear what you'll ask for when you do know. Tell me, when she says nothing, what do you do?" },
+        { id = "xsi_default", text = "Quiet, child, not silent; the two sound alike for the first few centuries. Her light found you before you knew how to ask for it, so now she waits to hear what you'll ask for when you do know. Tell me, when she says nothing, what do you do?" },
       },
       choices = {
-        { text = "I keep praying. Her quiet is an answer of its own.", next = "BACK", reply = "Then you have already learned what took me a century, child. Her quiet answers more prayers than any voice could.", fx = { affinity = 3, align = { light = 1 }, trait = { pious = 1 } } },
+        { text = "I keep praying. Her quiet is an answer of its own.", next = "BACK", reply = "It took me a century to learn that, child. Her quiet answers more prayers than any voice could.", fx = { affinity = 3, align = { light = 1 }, trait = { pious = 1 } } },
         { text = "I act on my own judgment and trust she'd approve.", next = "BACK", reply = "She may, and I hope she does, but judgment alone grows lonely after a few centuries. Pray now and then, if only to keep her company.", fx = { affinity = -1, align = { light = -1 }, trait = { ambitious = 1 } } },
         { text = "Did she ever speak plainly to you, Priestess?", next = "xsilence_you" },
       },
@@ -243,14 +243,14 @@ P:NPC {
     light = {
       big = true,
       lines = {
-        { id = "l_default", text = "Because your race and mine are allies, and because a wound doesn't care who closes it. Laurena and I write to each other, and we've agreed that the sick should never have to choose between us." },
+        { id = "l_default", text = "A wound doesn't care who closes it, and your race and mine are allies besides. Laurena and I write to each other, and we've agreed that the sick should never have to choose between us." },
         { id = "l_human", when = { race = "Human" },
-          text = "Because Laurena asked me to, and because I've watched her students heal Sentinels on the road to Astranaar. A priest who heals my people is welcome in my Temple, whatever she prays to." },
+          text = "Laurena asked me to, and I've watched her students heal Sentinels on the road to Astranaar. A priest who heals my people is welcome in my Temple, whatever she prays to." },
       },
       choices = {
         { text = "Is the Light the same as Elune's light?", next = "light_same" },
         { text = "Then the Light and Elune serve the same good.", next = "BACK", reply = "Perhaps they do, and that is what Laurena and I both believe on our better days. The sick certainly cannot tell the difference.", fx = { align = { light = 1 }, affinity = 2 } },
-        { text = "Faith is a tool, Priestess. I use what works.", next = "BACK", reply = "Then you will find Elune's tools work very poorly in faithless hands. Faith is no hammer, priest, whatever your Church may say.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
+        { text = "Faith is a tool, Priestess. I use what works.", next = "BACK", reply = "Elune's tools work very poorly in faithless hands. Faith is no hammer, priest, whatever your Church may say.", fx = { align = { light = -1 }, affinity = -1, trait = { skeptical = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -570,9 +570,9 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because most of those who come to me at night aren't wounded in any way a prayer can mend. They want to be heard, and once they've been heard, Elune or your Light can do the rest far more easily." } },
+      lines = { { id = "xapriest_default", text = "Sit with me some night and count how many come in bleeding; it is very few. Most aren't wounded in any way a prayer can mend. They want to be heard, and once they've been heard, Elune or your Light can do the rest far more easily." } },
       choices = {
-        { text = "Then I'll learn to listen before I pray.", next = "BACK", reply = "Then you are already a better healer than most who come here. Listening is half of every cure.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll learn to listen before I pray.", next = "BACK", reply = "Already a better healer than most who come here. Listening is half of every cure.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A healer's work is the body, and the rest is for friends.", next = "BACK", reply = "It is, until the friends are gone and only the healer remains. Then the rest falls to you, whether you like it or not.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -602,7 +602,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Sometimes, usually about a beast they couldn't save, and Elune doesn't weigh that grief any less because it was for an animal. Your {pet} has the look of a companion that's been through a few things with you, so be kind to each other." },
       },
       choices = {
-        { text = "I grieve every companion I've lost.", next = "BACK", reply = "Then you are a good hunter, and Elune hears every one of those griefs. Come and name them, if you wish.", fx = { align = { light = 1 } } },
+        { text = "I grieve every companion I've lost.", next = "BACK", reply = "A good hunter grieves, and Elune hears every one of those griefs. Come and name them, if you wish.", fx = { align = { light = 1 } } },
         { text = "Beasts die. I don't dwell on it.", next = "BACK", reply = "That is one way to bear it, and I will not quarrel with it. Elune does not mind if you come to grieve later.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -621,7 +621,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because our ancestors went from wonder to hunger without noticing the step between, and the Well of Eternity swallowed a whole kingdom for it. I don't think every mage is Azshara, but I'd like you to notice the step, if you ever come to it." },
+        { id = "xmage_default", text = "Wonder, then hunger, and our ancestors never noticed the step between; the Well of Eternity swallowed a whole kingdom for it. I don't think every mage is Azshara, but I'd like you to notice the step, if you ever come to it." },
       },
       choices = {
         { text = "I'll watch for the step. Thank you, Priestess.", next = "BACK", reply = "You are welcome, mage, and I hope you never need to remember this conversation. Watch closely, all the same.", fx = { align = { order = 1 } } },
@@ -635,7 +635,7 @@ P:NPC {
         { id = "ws_default", text = "Elune once heard a man who served the Twilight's Hammer, and he'd done worse than summon an imp, I promise you. Whether you want her to listen is the harder question, and only you can answer it." },
       },
       choices = {
-        { text = "I want to be heard. Even like this.", next = "BACK", reply = "Then you will be heard, exactly as you are. Elune does not need you to be clean before she listens.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "I want to be heard. Even like this.", next = "BACK", reply = "Exactly as you are, you will be heard. Elune does not need you to be clean before she listens.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "I don't need a goddess. I've made other arrangements.", next = "BACK", reply = "Your pact will not mourn you when you are gone, but Elune would. I hope you remember that one day.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Priestess.", next = "BACK" },
       },
@@ -644,7 +644,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I do, because they never chose the corruption that took them, and Elune does not turn away from the lost. Athridas in Dolanaar believes it too, and I would rather stand beside him than beside those who only count the dead." } },
       choices = {
-        { text = "Then I'll spare any Gnarlpine I can, and help seek a cure.", next = "BACK", reply = "Then you walk the same path as Athridas, and I am glad to know it. Every one you spare is one less ghost in Teldrassil.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll spare any Gnarlpine I can, and help seek a cure.", next = "BACK", reply = "Athridas walks that same path, and I am glad to know you walk it too. Every one you spare is one less ghost in Teldrassil.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A maddened furbolg kills just the same, so I'll do what's needed.", next = "BACK", reply = "It does, and I will not blame you for defending yourself. Only grieve them a little afterward, if you can.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -669,7 +669,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm in no hurry tonight." },
-        { id = "h_again2", text = "Go on; I'm listening, and the moon is listening with me." },
+        { id = "h_again2", text = "I'm listening, and the moon is listening with me." },
       },
       choices = {
         { text = "Train me, please.", next = "BUSINESS", when = { class = "PRIEST" } },
@@ -719,7 +719,7 @@ P:NPC {
         { id = "fo_default", text = "I believe Elune hears anyone who turns back toward her, however far they've wandered. Some of my sisters think I'm soft for it, and perhaps I am, but I've never regretted being soft." },
       },
       choices = {
-        { text = "Mercy should be earned, not given.", next = "BACK", reply = "Then you and many of my sisters agree, and I will not quarrel with either of you. I will only go on being soft.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
+        { text = "Mercy should be earned, not given.", next = "BACK", reply = "Many of my sisters agree with you, and I will not quarrel with any of you. I will only go on being soft.", fx = { align = { light = -1 }, trait = { stern = 1 } } },
         { text = "Mercy freely given is the only kind that heals.", next = "BACK", reply = "Yes, exactly that, and I am glad to hear someone say it outside my own heart. Elune bless you for it.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "I'd guess someone thinks you're soft.", next = "forgive2" },
       },
@@ -800,7 +800,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "A Sentinel with an orc arrow in her side who refused to stop running until the fight was done, so I healed her at a sprint. Prayer is all very well in the Temple, but out there you heal whoever is in front of you, whatever they're doing." } },
       choices = {
-        { text = "Then I'll heal whoever's in front of me, whatever comes.", next = "BACK", reply = "Then you will be a healer the Sentinels will thank for centuries. Bring linen, and lots of it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll heal whoever's in front of me, whatever comes.", next = "BACK", reply = "The Sentinels will thank you for centuries. Bring linen, and lots of it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd let the stubborn ones bleed until they stop running.", next = "BACK", reply = "You may, but they will still need you when they fall, and they always fall. Run after them anyway.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -818,7 +818,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Stay where they can see you, and don't charge three trees ahead and then wonder why the healing never reached you. The Sentinels learned that lesson in Ashenvale with their own blood, and it costs nothing to learn it here." } },
       choices = {
-        { text = "I'll stay in sight and hold my ground.", next = "BACK", reply = "Then you will come home in one piece, and so will your healer. That is all I ask of anyone.", fx = { align = { order = 1 } } },
+        { text = "I'll stay in sight and hold my ground.", next = "BACK", reply = "That way you come home in one piece, and so does your healer. That is all I ask of anyone.", fx = { align = { order = 1 } } },
         { text = "If I wait for the healer, the fight's already lost.", next = "BACK", reply = "Then the fight is already lost, warrior, and so are you. Stay close enough for us to reach you.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -830,7 +830,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They will, though most forget to try until the hunter shouts. Keep your {pet} where the healer can see it and tell them its name, because people heal what they've been introduced to." },
       },
       choices = {
-        { text = "I'll watch my companion's back as it watches mine.", next = "BACK", reply = "Then you will both live longer, and that is all any healer wants. Watch each other's flanks.", fx = { align = { honor = 1 } } },
+        { text = "I'll watch my companion's back as it watches mine.", next = "BACK", reply = "Do, and you will both live longer, and that is all any healer wants. Watch each other's flanks.", fx = { align = { honor = 1 } } },
         { text = "My companion can take care of itself.", next = "BACK", reply = "Most of the time, perhaps, but not when the arrows fly. I have seen too many companions bleed out alone.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -1000,7 +1000,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "It always does, though some say I tease. Perhaps your spirits can tell whether it is true." } },
       choices = {
-        { text = "I believe you, Lariia. Faith sees clearly.", next = "BACK", reply = "Then you see more than most who pass this pool. The moon is grateful for believers.", fx = { align = { light = 1 } } },
+        { text = "I believe you, Lariia. Faith sees clearly.", next = "BACK", reply = "Few who pass this pool see so much. The moon is grateful for believers.", fx = { align = { light = 1 } } },
         { text = "It is a trick of the light.", next = "BACK", reply = "Perhaps it is, and I have heard that before from wiser heads. Still, I like the trick, and it has never once lied to me.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1027,7 +1027,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It tells me when the clouds come in from Darkshore and when the Sentinels ride out, and few in this city bother to notice either. Whether it tells me about a fight I'll leave you to decide, warrior, because you'd only laugh if I said yes." } },
       choices = {
-        { text = "I'll trust your pool. Signs are worth heeding.", next = "BACK", reply = "Then you are wiser than most warriors I have met. The pool rarely tells me anything that turns out to be wrong.", fx = { align = { light = 1 } } },
+        { text = "I'll trust your pool. Signs are worth heeding.", next = "BACK", reply = "Most warriors I have met would never heed a pool. It rarely tells me anything that turns out to be wrong.", fx = { align = { light = 1 } } },
         { text = "I trust what I can see with my own eyes.", next = "BACK", reply = "Most warriors do, and I do not blame you for it. The pool will be here if you ever want a second opinion.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1039,8 +1039,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} watched the pool with me just now, did you notice? I think it saw something I missed." },
       },
       choices = {
-        { text = "I'll listen when the owls go quiet.", next = "BACK", reply = "Then you will hear something the rest of us miss. The owls are never wrong.", fx = { align = { light = 1 } } },
-        { text = "Owls are owls. I don't read omens in them.", next = "BACK", reply = "Then you will miss what they could tell you, and they will not mind. The owls do not care whether we listen.", fx = { align = { light = -1 } } },
+        { text = "I'll listen when the owls go quiet.", next = "BACK", reply = "You will hear something the rest of us miss. The owls are never wrong.", fx = { align = { light = 1 } } },
+        { text = "Owls are owls. I don't read omens in them.", next = "BACK", reply = "They will not mind. The owls do not care whether we listen, only what we miss.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1082,7 +1082,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Tonight it shows more than a shadow, because your servant is standing at the edge of the pool and the water has gone dark all around its reflection. The pool doesn't judge, it only shows, so look into it yourself some night when you've come alone and see what you make of it." },
       },
       choices = {
-        { text = "I'll look, and I'll face what I see.", next = "BACK", reply = "Then you are braver than most, and I will pray you like what you find. The pool is always honest.", fx = { align = { light = 1 } } },
+        { text = "I'll look, and I'll face what I see.", next = "BACK", reply = "Braver than most. I will pray you like what you find. The pool is always honest.", fx = { align = { light = 1 } } },
         { text = "I know what I carry. I needn't look.", next = "BACK", reply = "Perhaps you do, but the pool might still surprise you. It surprised me the first time.", fx = { align = { light = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1333,8 +1333,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The priestesses give me every task as a sacred trust, even the dusting, so I wonder whether your spirits give you tasks too." },
       },
       again = {
-        { id = "h_again", text = "What else? The bell won't ring for my lessons for a while yet, so ask away." },
-        { id = "h_again2", text = "Ask me anything; I'll tell you if I know, and if I don't I'll find out." },
+        { id = "h_again", text = "The bell won't ring for my lessons for a while yet, so ask away." },
+        { id = "h_again2", text = "I'll tell you if I know, and if I don't I'll find out." },
       },
       choices = {
         { text = "Who was Lady Sathrah?", next = "sathrah", when = { any = { { questActive = TODO_QUEST("Tears of the Moon") }, { questActive = TODO_QUEST("Sathrah's Sacrifice") }, { questDone = TODO_QUEST("Sathrah's Sacrifice") } } } },
@@ -1505,7 +1505,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than anyone, and most leave a note with it, saying who should have the box if they don't come home from Ashenvale. I keep every one of those notes sealed, and I'm always glad to hand the box back to its owner instead." } },
+      lines = { { id = "xwarcl_default", text = "Nearly all of them, and most leave a note with it, saying who should have the box if they don't come home from Ashenvale. I keep every one of those notes sealed, and I'm always glad to hand the box back to its owner instead." } },
       choices = {
         { text = "I'll leave a note. A warrior plans for the worst.", next = "BACK", reply = "Then I will keep it sealed and pray I never have to open it. Come back for your box yourself.", fx = { align = { order = 1 } } },
         { text = "No note. I'm coming back for it myself.", next = "BACK", reply = "Good, then I will expect you, and I will be glad to see you. The box will wait.", fx = { align = { order = -1 } } },
@@ -1530,7 +1530,7 @@ P:NPC {
         { id = "xrogue_default", text = "Not often, because the Sentinels outside are very good at their work, but once is enough to make a banker careful. Store what you like and take it back whenever you wish, and leave everyone else's boxes exactly where they are." },
       },
       choices = {
-        { text = "Your boxes are safe from me. I'm no thief.", next = "BACK", reply = "Then you will be welcome here as long as you like. The Sentinels will be glad to hear it, too.", fx = { align = { honor = 1 } } },
+        { text = "Your boxes are safe from me. I'm no thief.", next = "BACK", reply = "Welcome here as long as you like, in that case. The Sentinels will be glad to hear it, too.", fx = { align = { honor = 1 } } },
         { text = "Watch my hands all you like. You'll see nothing.", next = "BACK", reply = "I will watch them anyway, and the Sentinels will watch the rest of you. We will all see nothing together.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1552,7 +1552,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "A few do, when they go into the long sleep at the Enclave, and I keep a separate ledger for them so nothing is lost if they stay away for years. One box has waited since the city was founded, and I still dust it every month." } },
       choices = {
         { text = "Their things should wait for them, however long they sleep.", next = "BACK", reply = "They should, and they will, for as long as I keep this ledger. Some of them may outlive me.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "After a few years, I'd open the box and move on.", next = "BACK", reply = "Then you would make a poor kaldorei banker, I am afraid. Our sleepers sometimes stay away for centuries.", fx = { align = { honor = -1 } } },
+        { text = "After a few years, I'd open the box and move on.", next = "BACK", reply = "A poor kaldorei banker you would make, I am afraid. Our sleepers sometimes stay away for centuries.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1616,7 +1616,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise policy.", next = "BACK", reply = "It is, and it has served me for centuries. What I do not see, I cannot be blamed for.", fx = { align = { order = 1 }, trait = { cautious = 1 } } },
-        { text = "I'd have peeked.", next = "BACK", reply = "Then you would make a very poor banker, and probably a very short-lived one. Some of those boxes are sealed for good reason.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
+        { text = "I'd have peeked.", next = "BACK", reply = "Peeked? You would make a very poor banker, and probably a very short-lived one. Some of those boxes are sealed for good reason.", fx = { align = { order = -1 }, trait = { curious = 1 } } },
       },
     },
     stolen = {

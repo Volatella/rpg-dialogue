@@ -17,7 +17,7 @@ P:NPC {
   greetings = {
     { id = "dp_svw", when = { metBefore = true, disposition = { min = 60 } }, text = "Oh, it's you, how lovely! Gil, Paige, say hello to our friend, and stop pulling at my skirt." },
     { id = "dp_svc", when = { metBefore = true, disposition = { max = 34 } }, text = "Oh. It's you. Come along, children, we've a long way still to walk." },
-    { id = "g_default", text = "Good day to you. Forgive us if we don't stop long, because if I stand still Gil will start asking how far it is again." },
+    { id = "g_default", text = "Good day to you. Forgive us if we don't stop long; the moment I stand still, Gil will start asking how far it is again." },
     { id = "g_back", when = { metBefore = true }, text = "Oh, hello again! We're still walking, as you can see, and it's still not far." },
   },
   notice = {
@@ -236,7 +236,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Do you want to know something else about Fizzles?" },
-        { id = "h_again2", text = "What else? Mommy says we have to keep walking." },
+        { id = "h_again2", text = "Mommy says we have to keep walking, so hurry." },
       },
       choices = {
         { text = "Who is Fizzles?", next = "fizzles" },
@@ -297,7 +297,7 @@ P:NPC {
     },
     e3_carrot2 = {
       lines = {
-        { id = "e3_carrot2_l0", text = "That's what I think, and I'm going to tell Gil you said so. If Fizzles eats the carrot, that means he's mostly a bunny now, and I'll be sad for him, but he'll be happy, so that's all right." },
+        { id = "e3_carrot2_l0", text = "I think so too, and I'm going to tell Gil you said so. If Fizzles eats the carrot, that means he's mostly a bunny now, and I'll be sad for him, but he'll be happy, so that's all right." },
       },
       choices = {
         { text = "That's very wise. Something else.", next = "BACK" },
@@ -377,8 +377,8 @@ P:NPC {
         { id = "h_default", text = "I'm Lisan Pierce, and those two are Janey Anship and Suzanne. We study at the Sanctum, and we've spent most of a month trying to decide whether what we want to make is a spell or a potion." },
       },
       again = {
-        { id = "h_again", text = "What else did you want to ask? I can spare a moment while Janey's talking." },
-        { id = "h_again2", text = "Go on, though I'll be writing as you talk, so speak slowly if you want to be quoted correctly." },
+        { id = "h_again", text = "I can spare a moment while Janey's talking." },
+        { id = "h_again2", text = "Slowly, if you want to be quoted correctly, because I'll be writing as you talk." },
       },
       choices = {
         { text = "Which do you say it is, spell or potion?", next = "which" },
@@ -405,7 +405,7 @@ P:NPC {
       choices = { { text = "That's reassuring. Something else.", next = "BACK" } },
     },
     outside = {
-      lines = { { id = "o_default", text = "Because the masters upstairs like quiet, and we are not quiet. When it gets too heated we walk it off along the canals and through the Trade District, and by the time we're back somebody has usually had an idea." } },
+      lines = { { id = "o_default", text = "Have you heard us argue? The masters upstairs like quiet, and we are not quiet. When it gets too heated we walk it off along the canals and through the Trade District, and by the time we're back somebody has usually had an idea." } },
       choices = { { text = "A sensible habit. Something else.", next = "BACK" } },
     },
     enjoy = {
@@ -440,7 +440,7 @@ P:NPC {
     },
     x_stance = {
       lines = {
-        { id = "x_stance_l0", text = "That's what Janey would say, and it's how half of Dalaran's apprentices lost their eyebrows. I'd rather have a slow spell than a quick accident." },
+        { id = "x_stance_l0", text = "Janey would say so, and it's how half of Dalaran's apprentices lost their eyebrows. I'd rather have a slow spell than a quick accident." },
       },
       choices = {
         { text = "Caution is how good magic gets made. Keep your notes.", next = "BACK", reply = "Thank you! I'll tell Janey a passing {class} agreed with me.", fx = { align = { order = 1 } } },
@@ -449,7 +449,7 @@ P:NPC {
     },
     x_mage = {
       lines = {
-        { id = "x_mage_l0", text = "Then you'll know how long the stairs are, and how cross they get if you're late. Did you ever make anything new, or only learn the old spells?" },
+        { id = "x_mage_l0", text = "You'll know how long the stairs are, and how cross they get if you're late. Did you ever make anything new, or only learn the old spells?" },
       },
       choices = {
         { text = "Only the old ones, so far. Something else.", next = "BACK" },
@@ -480,7 +480,7 @@ P:NPC {
       choices = {
         { text = "A spell. Test it piece by piece.", next = "q7_vote2", reply = "Thank you! I'm writing that down with today's date and underlining it twice." },
         { text = "A potion. Anyone can drink one.", next = "q7_vote2", reply = "Oh, Suzanne will be unbearable, and I'll have to write it down anyway." },
-        { text = "Both. Prove the spell, then bottle it.", next = "q7_vote2", fx = { trait = { witty = 1 } }, reply = "That's what Suzanne says, nearly word for word, and I hate that it's sensible." },
+        { text = "Both. Prove the spell, then bottle it.", next = "q7_vote2", fx = { trait = { witty = 1 } }, reply = "Suzanne says so, nearly word for word, and I hate that it's sensible." },
       },
     },
     q7_vote2 = {
@@ -544,8 +544,8 @@ P:NPC {
         { id = "h_default", text = "I'm Suzanne. Lisan wants our little project to be a spell and Janey changes her mind every other day, and I think it ought to be a potion, so you can see how well we're getting on." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you, while they draw breath?" },
-        { id = "h_again2", text = "Ask away, I'm not the one arguing." },
+        { id = "h_again", text = "Quick, while they draw breath." },
+        { id = "h_again2", text = "I'm not the one arguing, so you may as well talk to me." },
       },
       choices = {
         { text = "Why a potion?", next = "potion" },
@@ -561,7 +561,7 @@ P:NPC {
       },
     },
     potion = {
-      lines = { { id = "p_default", text = "Because anybody can drink a potion, and only a mage can cast a spell. If the thing is as useful as we hope, I'd like a farmer in Elwynn to have it too, and not only the people in that tower." } },
+      lines = { { id = "p_default", text = "Anybody can drink a potion, and only a mage can cast a spell. If the thing is as useful as we hope, I'd like a farmer in Elwynn to have it too, and not only the people in that tower." } },
       choices = {
         { text = "What does Lisan say to that?", next = "lisan" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -581,7 +581,7 @@ P:NPC {
     },
     x_name = {
       lines = {
-        { id = "x_name_l0", text = "Because Janey wants her name on things more than I do, and Lisan wants to be right more than I do, and somebody has to want the thing to work. I'd be happy to see a fisherman use it and never know my name." },
+        { id = "x_name_l0", text = "Janey wants her name on things more than I do, and Lisan wants to be right more than I do, and somebody has to want the thing to work. I'd be happy to see a fisherman use it and never know my name." },
       },
       choices = {
         { text = "Do you have family by the water?", next = "x_name2" },
@@ -610,7 +610,7 @@ P:NPC {
         { id = "x_stance_l0", text = "I think so, but Lisan says the Sanctum would want to sell it, and Janey says we should sell it ourselves and buy a house. I just want it to exist." },
       },
       choices = {
-        { text = "Give it away. That's what it's for.", next = "BACK", reply = "That's what I said, and they both laughed at me.", fx = { align = { light = 1 } } },
+        { text = "Give it away. That's what it's for.", next = "BACK", reply = "I said so, and they both laughed at me.", fx = { align = { light = 1 } } },
         { text = "Sell it. Your work deserves payment.", next = "BACK", reply = "Janey would hug you for that, so be careful near her.", fx = { align = { light = -1 } } },
       },
     },
@@ -665,12 +665,12 @@ P:NPC {
       choices = {
         { text = "Yes, once. It was terrifying.", next = "q7_water2", fx = { trait = { kind = 1 } }, reply = "I'm sorry. Thank you for telling me, truly." },
         { text = "Never. I'm a strong swimmer.", next = "q7_water2", fx = { trait = { brave = 1 } }, reply = "Most of the men off the piers were strong swimmers too, my father says." },
-        { text = "I fish. The water and I get along.", next = "q7_water2", when = { profession = "Fishing" }, reply = "Then you'll know how quickly a friend can turn." },
+        { text = "I fish. The water and I get along.", next = "q7_water2", when = { profession = "Fishing" }, reply = "You'll know how quickly a friend can turn, then." },
       },
     },
     q7_water2 = {
       lines = {
-        { id = "q7_water2_l0", text = "That's what I need to understand, you see, because a draught you must drink beforehand is no good to someone who has already fallen in. I've started to think it should be a charm you wear, which Lisan will love and Janey will want to make prettier." },
+        { id = "q7_water2_l0", text = "Exactly what I need to understand, you see, because a draught you must drink beforehand is no good to someone who has already fallen in. I've started to think it should be a charm you wear, which Lisan will love and Janey will want to make prettier." },
       },
       choices = {
         { text = "A charm makes good sense.", next = "BACK" },

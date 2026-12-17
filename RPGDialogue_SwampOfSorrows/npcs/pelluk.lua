@@ -66,7 +66,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more you would ask? I am in no hurry." },
-        { id = "h_again2", text = "Ask, if you like. The nets will wait." },
+        { id = "h_again2", text = "The nets will wait." },
         { id = "h_again3", text = "Something more, friend?" },
       },
       choices = {

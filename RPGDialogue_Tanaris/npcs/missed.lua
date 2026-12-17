@@ -34,8 +34,8 @@ P:NPC {
         { id = "h_meet", when = { questActive = TODO_QUEST("Meet at the Grave") }, text = "I am Gaeriyan. The woman in the northern snows has sent you about a sword, and about the one who carried it, and it happens that I know where the thing it needs was hidden." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask of the dead?" },
-        { id = "h_again2", text = "Speak, while the elixir still holds you here." },
+        { id = "h_again", text = "Is there more you would ask of the dead?" },
+        { id = "h_again2", text = "The elixir still holds you here, so make use of it." },
       },
       choices = {
         { text = "Why do you linger here, instead of moving on?", next = "ga_linger" },
@@ -127,7 +127,7 @@ P:NPC {
       },
     },
     sands_south = {
-      lines = { { id = "sands_south_d", text = "More than I would like. Far to the south the ground is broken open, and things with too many legs crawl out of it at night and go back down before the sun, and the goblins have not yet decided whether to fear them or to sell them." } },
+      lines = { { id = "sands_south_d", text = "Too much for my liking. Far to the south the ground is broken open, and things with too many legs crawl out of it at night and go back down before the sun, and the goblins have not yet decided whether to fear them or to sell them." } },
       choices = {
         { text = "The goblins will try selling them first.", next = "BACK", reply = "Very likely, and I shall watch that bargain from up here with some interest." },
         { text = "Back to other matters.", next = "BACK" },
@@ -155,7 +155,7 @@ P:NPC {
       },
     },
     whytell = {
-      lines = { { id = "wt_default", text = "Because you went to the trouble of dying to ask me, and that is a courtesy the dead do not often receive. And because a secret that outlives everyone who needed it is only a stone with nothing under it." } },
+      lines = { { id = "wt_default", text = "A secret that outlives everyone who needed it is only a stone with nothing under it. And you went to the trouble of dying to ask me, which is a courtesy the dead do not often receive." } },
       choices = { { text = "Thank you. Another question.", next = "BACK", fx = { affinity = 1 } } },
     },
     seen = {
@@ -226,7 +226,7 @@ P:NPC {
         { id = "x8_hol_2", when = { race = "Gnome" }, text = "Are you? Oh, a gnome on holiday is the rarest creature in the world! Sit, lie down, and absolutely do nothing. But tell me honestly, fellow gnome, when did you last do nothing?" },
       },
       choices = {
-        { text = "Never. I can't sit still.", next = "BACK", reply = "Then you need this island more than I do, and that is saying something.", fx = { trait = { brave = 1 } } },
+        { text = "Never. I can't sit still.", next = "BACK", reply = "Never! You need this island more than I do, and that is saying something.", fx = { trait = { brave = 1 } } },
         { text = "Just now, listening to you.", next = "BACK", reply = "Oh, that's lovely! You're a natural at doing nothing.", fx = { affinity = 1 } },
         { text = "What's the secret to doing nothing?", next = "x8_hol2" },
       },
@@ -279,8 +279,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Winkey! I spent eleven years calibrating pressure valves, and then one morning I calculated that I had spent ninety-four percent of my life indoors, so I came to find the sunniest place on the map and lie down on it." } },
       again = {
-        { id = "h_again", text = "What else would you like to know? I've nothing scheduled, which is the whole idea." },
-        { id = "h_again2", text = "Go on, ask! Talking doesn't count as work." },
+        { id = "h_again", text = "I've nothing scheduled, which is the whole idea." },
+        { id = "h_again2", text = "Talking doesn't count as work!" },
       },
       choices = {
         { text = "Why this island?", next = "island" },
@@ -312,7 +312,7 @@ P:NPC {
     w9_eat2 = {
       lines = { { id = "w9_eat2_d", text = "I am resting, I promise! I just rest more precisely than most people. Besides, if I let the grill wander about, the crab comes out like boot leather, and nobody swims all the way out here for boot leather." } },
       choices = {
-        { text = "I'd swim out for good crab.", next = "BACK", reply = "Then you're welcome any time! Bring your own plate, though." },
+        { text = "I'd swim out for good crab.", next = "BACK", reply = "You're welcome any time! Bring your own plate, though." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

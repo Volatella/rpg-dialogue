@@ -195,7 +195,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Karu, and I do the cooking, since Papa is busy with the spirits and Trok would burn water. Okla helps a little, when she isn't off looking for rocks." } },
       again = {
-        { id = "h_again", text = "What else? I have to stir this in a moment." },
+        { id = "h_again", text = "I have to stir this in a moment, so be quick." },
         { id = "h_again2", text = "You can ask, but I'm watching the pot." },
       },
       choices = {
@@ -255,7 +255,7 @@ P:NPC {
         { id = "yyshaman_d", text = "Papa says I've got the patience for it, and Trok doesn't. But I like cooking, and fire is good for both, so maybe I'll be a cooking shaman. Is that a thing?" },
       },
       choices = {
-        { text = "It is if you make it one.", next = "BACK", reply = "That's what I think too!", fx = { affinity = 1 } },
+        { text = "It is if you make it one.", next = "BACK", reply = "I think so too! A cooking shaman!", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -427,7 +427,7 @@ P:NPC {
       },
     },
     where2 = {
-      lines = { { id = "wh2_default", text = "Because of the centaur, and because of the big carts, which don't stop for anybody. Once a cart went by and a whole sack of shiny green rocks fell off, and I picked them all up, and Papa made me give them back to the goblin. He gave me one anyway." } },
+      lines = { { id = "wh2_default", text = "The centaur, mostly, and the big carts, which don't stop for anybody. Once a cart went by and a whole sack of shiny green rocks fell off, and I picked them all up, and Papa made me give them back to the goblin. He gave me one anyway!" } },
       choices = {
         { text = "I'm a miner. I'll bring you something shiny someday.", next = "BACK", reply = "You will? Promise? I'll leave a space right in the middle for it!", when = { profession = "Mining" } },
         { text = "That was nice of the goblin. Something else.", next = "BACK" },
@@ -442,7 +442,7 @@ P:NPC {
       },
     },
     karu2 = {
-      lines = { { id = "kr2_default", text = "Because she keeps them all in a little bag by the pot, and she counts them when she thinks nobody's looking. I'm going to make her a necklace for her naming day, but it's a secret, so you mustn't tell." } },
+      lines = { { id = "kr2_default", text = "It's a secret, so you mustn't tell! She keeps them all in a little bag by the pot and counts them when she thinks nobody's looking, and I'm going to make her a necklace for her naming day." } },
       choices = { { text = "I won't tell. Something else.", next = "BACK" } },
     },
   },
@@ -543,7 +543,7 @@ P:NPC {
       },
       choices = {
         { text = "Your papa is right. Respect the spirits.", next = "BACK", reply = "Yes, all right, I'll try. When the bees stop.", fx = { align = { light = 1 } } },
-        { text = "Command them. Show them who's in charge.", next = "BACK", reply = "That's what I did with the bees! It didn't work.", fx = { align = { light = -1 } } },
+        { text = "Command them. Show them who's in charge.", next = "BACK", reply = "I did that with the bees! It didn't work.", fx = { align = { light = -1 } } },
       },
     },
     ysorry = {
@@ -665,8 +665,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Captain Gerogg Hammertoe, Bael'dun guard. The Explorers' League digs and I keep the diggers alive, which is a harder job than anyone in Ironforge imagined when they sent us out here." } },
       again = {
-        { id = "h_again", text = "What else, {class}? I've a watch to change." },
-        { id = "h_again2", text = "Speak up, and keep it short." },
+        { id = "h_again", text = "There's a watch to change, {class}, so be brisk." },
+        { id = "h_again2", text = "Keep it short, and speak up." },
       },
       choices = {
         { text = "Bael'dun must be held, whatever the cost.", next = "BACK", reply = "Aye. We'll hold it.", fx = { align = { order = 1 } } },
@@ -828,7 +828,7 @@ P:NPC {
       lines = { { id = "h_default", text = "They call me Digger, and I'll answer to it. I'm the one who decides where the League's picks go in at Bael Modan and, more to the point, where they stop.", fx = { learn = { "explorers_league" } } } },
       again = {
         { id = "h_again", text = "Aye, what else? Ask while I sift." },
-        { id = "h_again2", text = "Go on, I can talk and brush." },
+        { id = "h_again2", text = "Don't mind me, I can talk and brush at once." },
       },
       choices = {
         { text = "Careful digging preserves history.", next = "BACK", reply = "Aye! Every layer tells a story.", fx = { align = { order = 1 } } },
@@ -853,7 +853,7 @@ P:NPC {
       },
     },
     w5_layers2 = {
-      lines = { { id = "w5_layers2_l", text = "That's what we're here to find out, isn't it? Under the grey the stone goes smooth, too smooth, like somebody dressed it. Nature doesnae do that. I've written it in my report three times, and three times they've sent back asking if I'm sure." } },
+      lines = { { id = "w5_layers2_l", text = "Aye, and that's what we're here to find out, isn't it? Under the grey the stone goes smooth, too smooth, like somebody dressed it. Nature doesnae do that. I've written it in my report three times, and three times they've sent back asking if I'm sure." } },
       choices = {
         { text = "Then write it a fourth time, and underline it.", next = "BACK", reply = "Ha! I like ye. Aye, I'll underline it twice." },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -890,7 +890,7 @@ P:NPC {
     },
     yask = {
       lines = {
-        { id = "yyask_d", text = "Because the League answers to Ironforge, and Ironforge answers to the past, nae to the folk standing on top of it. That's my own grumble, mind. The General would call it treason over supper." },
+        { id = "yyask_d", text = "Between you an' me? The League answers to Ironforge, an' Ironforge answers to the past, nae to the folk standin' on top of it. That's my own grumble, mind. The General would call it treason over supper." },
       },
       choices = {
         { text = "Knowledge matters. Dig, and share what you find.", next = "BACK", reply = "That's the League's creed, and I'll drink to it. Gladly.", fx = { align = { order = 1 } } },
@@ -989,7 +989,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Heggin Stonewhisker, chief engineer, which means everything that breaks in Bael'dun is my fault by sundown. I keep the crane lifting and the flying machines flying, and I do it with whatever parts the last supply flight remembered to bring." } },
       again = {
         { id = "h_again", text = "Aye, what else? Talk while I tighten this." },
-        { id = "h_again2", text = "Go on, but mind the chain." },
+        { id = "h_again2", text = "Mind the chain, and ask what ye like." },
       },
       choices = {
         { text = "Good engineering keeps the dig safe.", next = "BACK", reply = "Aye, it does. Most dinnae notice.", fx = { align = { order = 1 } } },
@@ -1120,7 +1120,7 @@ P:NPC {
     },
     x4_capt2 = {
       lines = {
-        { id = "x4_capt2_1", text = "Because a captain who drinks with his men is one of them, and a captain who gets drunk with them is no captain at all. He walks that line every night, and I keep pouring, because one ale's a fine thing for a tired dwarf to hold." },
+        { id = "x4_capt2_1", text = "A captain who drinks with his men is one of them, lad. A captain who gets drunk with them is no captain at all. He walks that line every night, and I keep pourin', for one ale's a fine thing for a tired dwarf to hold." },
       },
       choices = {
         { text = "That's wisdom, from both of you.", next = "BACK", reply = "Aye, well, mine comes in a barrel. His comes harder." },
@@ -1149,8 +1149,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Malgin Barleybrew, Morale Officer, and aye, it's a real commission with a seal on it. A dig this far from home runs on powder and ale, and the General's wise enough to know which of the two runs out first." } },
       again = {
-        { id = "h_again", text = "What else can I tell ye? The night's young, or the day is, I've lost track." },
-        { id = "h_again2", text = "Go on, I'm a grand listener. It's most of the job." },
+        { id = "h_again", text = "The night's young, or the day is; I've lost track. What can I tell ye?" },
+        { id = "h_again2", text = "Pull up a stool. I'm a grand listener; it's most of the job." },
       },
       choices = {
         { text = "Good beer keeps the lads cheerful.", next = "BACK", reply = "Aye! Morale is my job.", fx = { align = { light = 1 } } },

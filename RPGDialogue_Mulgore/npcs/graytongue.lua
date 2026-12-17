@@ -82,8 +82,8 @@ P:NPC {
         { id = "h_dd_burial", tags = { "news" }, when = { questDone = TODO_QUEST("A Sacred Burial") }, text = "Lorekeeper Raintotem sent word that you stood over the honored dead at Red Rocks while the quilboar came to dig. The ancestors saw it, young one, and so did the Earth Mother, and so did I." },
       },
       again = {
-        { id = "h_again", text = "What else would you know, young one? Ask plainly. An old seer has no patience left for questions dressed up as compliments." },
-        { id = "h_again2", text = "Ask. The mesa has time, as the Earth Mother does." },
+        { id = "h_again", text = "Put it plainly, young one. An old seer has no patience left for questions dressed up as compliments." },
+        { id = "h_again2", text = "The mesa has time, as the Earth Mother does." },
       },
       choices = {
         { text = "What is the Rite of Strength?", next = "rite" },
@@ -169,7 +169,7 @@ P:NPC {
       choices = { { text = "I'll learn to listen.", next = "BACK", fx = { affinity = 1 } } },
     },
     druid = {
-      lines = { { id = "d_default", text = "Then you will take shapes that are not your own, and you will be tempted to stay in them. Return to yourself every night, young one, so the beast remembers who is in charge." } },
+      lines = { { id = "d_default", text = "You will take shapes that are not your own, and you will be tempted to stay in them. Return to yourself every night, young one, so the beast remembers who is in charge." } },
       choices = {
         { text = "I'll remember who I am.", next = "BACK", fx = { affinity = 2 } },
         { text = "I'd like to talk about something else.", next = "BACK" },

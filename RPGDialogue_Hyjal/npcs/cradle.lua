@@ -96,8 +96,8 @@ P:NPC {
           text = "You were here, on the day. I can see it in how you look at the slopes, counting the places where the line broke. Most of the kaldorei who stood on this mountain would rather not see me again, and yet here you are." },
       },
       again = {
-        { id = "h_again", text = "Ask. I have nothing but time and very little of it is pleasant." },
-        { id = "h_again2", text = "What else would you know? Speak, or let me return to watching." },
+        { id = "h_again", text = "I have nothing but time, and very little of it is pleasant." },
+        { id = "h_again2", text = "Tell me, or let me return to watching." },
       },
       choices = {
         { text = "That hardly sounds like a victory.", next = "victory" },
@@ -129,10 +129,10 @@ P:NPC {
     xsurvivor = {
       big = true,
       lines = {
-        { id = "xsv_default", text = "Then you know the sound it made, which nobody who wasn't here believes when I describe it. Afterward, the Sentinels went home to grieve their lost eternity, and I stayed to hunt what crawled out of the ashes, so tell me, which of those did you do?" },
+        { id = "xsv_default", text = "You know the sound it made, which nobody who wasn't here believes when I describe it. Afterward, the Sentinels went home to grieve their lost eternity, and I stayed to hunt what crawled out of the ashes, so tell me, which of those did you do?" },
       },
       choices = {
-        { text = "I went home. Someone had to carry the living.", next = "BACK", reply = "Then you did the harder thing, perhaps, and I will not mock you for it, though the Legion was very glad of every blade that went home.", fx = { affinity = -1, align = { honor = 1 }, trait = { kind = 1 } } },
+        { text = "I went home. Someone had to carry the living.", next = "BACK", reply = "The harder thing, perhaps, and I will not mock you for it, though the Legion was very glad of every blade that went home.", fx = { affinity = -1, align = { honor = 1 }, trait = { kind = 1 } } },
         { text = "I kept fighting. Grief could wait for the Legion to be gone.", next = "BACK", reply = "Then we are of a kind, you and I, and the Sentinels will thank neither of us for it, but the forest is cleaner for our stubbornness.", fx = { affinity = 2, align = { honor = -1 }, trait = { stern = 1 } } },
         { text = "The mountain must still remember that day.", next = "xsurvivor_mem" },
       },
@@ -215,7 +215,7 @@ P:NPC {
 
     cradle = {
       lines = {
-        { id = "cr_default", text = "Because the raven allows me to. Jereman keeps this place, and keeps it quiet, and for some reason it has decided an outcast with fel in his veins is worth tolerating. I have not asked why; one does not interrogate a Wild God." },
+        { id = "cr_default", text = "One does not interrogate a Wild God, so I have not asked why. Jereman keeps this place, and keeps it quiet, and the raven has decided an outcast with fel in his veins is worth tolerating. It allows me to stay." },
       },
       choices = {
         { text = "Jereman is a Wild God?", next = "cradle_jereman" },
@@ -518,7 +518,7 @@ P:NPC {
     },
     maerion = {
       lines = {
-        { id = "m_default", text = "Because he watches what I cannot see, the hiding things that smell of the Legion. Carrion birds and demon hunters are alike in that way: the world finds us unpleasant, and needs us all the same." },
+        { id = "m_default", text = "Carrion birds and demon hunters are alike: the world finds us unpleasant, and needs us all the same. He watches what I cannot see, the hiding things that smell of the Legion." },
       },
       choices = {
         { text = "Do you trust him?", next = "maerion_trust" },

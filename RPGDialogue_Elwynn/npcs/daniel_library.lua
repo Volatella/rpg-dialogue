@@ -81,8 +81,8 @@ P:NPC {
           text = "A paladin in the library! The Holy Light section is just there, though I'd guess you've read it already." },
       },
       again = {
-        { id = "h_again", text = "What else can I help you with? Anything at all, really." },
-        { id = "h_again2", text = "Go on. I've a moment before Brother Paxton comes looking." },
+        { id = "h_again", text = "Anything at all I can help with, really, just say." },
+        { id = "h_again2", text = "I've a moment before Brother Paxton comes looking." },
       },
       choices = {
         { text = "Is anything missing from the shelves?", next = "books" },
@@ -105,7 +105,7 @@ P:NPC {
       },
     },
     books_who = {
-      lines = { { id = "bw_default", text = "That's what Brother Paxton thinks, though he won't say it at supper. The Abbey has novices coming and going every day, and I'd hate to think it was one of them." },
+      lines = { { id = "bw_default", text = "Brother Paxton thinks the same, though he won't say it at supper. The Abbey has novices coming and going every day, and I'd hate to think it was one of them." },
       },
       choices = {
         { text = "Then we should find out who.", next = "books_judge" },
@@ -139,7 +139,7 @@ P:NPC {
       },
     },
     trades_why = {
-      lines = { { id = "tw_default", text = "Because a trade lasts longer than a sword arm, my father said, and he was a cobbler who never went hungry. A book teaches you what a thing is, and a trade teaches you how to make it." },
+      lines = { { id = "tw_default", text = "My father was a cobbler, and he never went hungry a day in his life. A trade lasts longer than a sword arm, he used to say. A book teaches you what a thing is, and a trade teaches you how to make it." },
       },
       choices = {
         { text = "A trade is honest work. Your father was right.", next = "BACK", reply = "He was, though he'd never admit it about anything else. I think he'd have liked you.", fx = { align = { order = 1 }, affinity = 1 } },

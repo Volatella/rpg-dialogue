@@ -107,7 +107,7 @@ P:Pool {
     { id = "l_dwarf", when = { race = "Dwarf" }, text = "You're a dwarf, so tell Bertrand these stones are laid straight. He won't believe me, but he'll believe one of his own." },
   },
   choices = {
-    { text = "Keep your son with you. Stone is safer than steel.", next = "END", reply = "That's what I tell him. He'll hate me for it, but he'll be alive to hate me.", fx = { align = { order = 1 } } },
+    { text = "Keep your son with you. Stone is safer than steel.", next = "END", reply = "I tell him so. He'll hate me for it, but he'll be alive to hate me.", fx = { align = { order = 1 } } },
     { text = "Let him ride. He has to choose his own path.", next = "END", reply = "Maybe you're right. My father wanted me to farm, and here I am laying stone.", fx = { align = { order = -1 } } },
     { text = "Back to work, then.", next = "END" } },
   topics = {

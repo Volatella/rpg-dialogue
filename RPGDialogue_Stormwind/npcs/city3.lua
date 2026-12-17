@@ -212,7 +212,7 @@ P:NPC {
       },
     },
     library = {
-      lines = { { id = "li_default", text = "Because no one shouts in a library. I come to meditate. The guards know to leave me be, and Milton Sheaf, the librarian, knows better than to recommend me books." } },
+      lines = { { id = "li_default", text = "No one shouts in a library. I come to meditate. The guards know to leave me be, and Milton Sheaf, the librarian, knows better than to recommend me books." } },
       choices = {
         { text = "Do you feel watched here?", next = "library_watch" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -396,11 +396,11 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "What are ye lookin' at? A dwarf who talks tae the wind, is it? Well, the wind's got nothin' tae say tae me." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk's thirsty work." },
+        { id = "h_again", text = "Talk's thirsty work, so pass the jug and ask." },
         { id = "h_again2", text = "Aye? Make it quick or make it a fight." },
       },
       choices = {
-        { text = "Why do you fight so much?", next = "fight" },
+        { text = "You seem to get into a lot of fights.", next = "fight" },
         { text = "You seem to have a few friends about.", next = "friends" },
         { text = "Old Town looks older than the rest of the city.", next = "oldtown" },
         { text = "You had some part in the diplomat's disappearance, Fist.", next = "plan", when = { questActive = TODO_QUEST("The Missing Diplomat") } },
@@ -417,7 +417,7 @@ P:NPC {
       },
     },
     fight = {
-      lines = { { id = "f_default", text = "Because nobody pays me to think. They pay me to stand in a door an' look unfriendly, an' it's honest work, mostly." } },
+      lines = { { id = "f_default", text = "Nobody pays me to think. They pay me to stand in a door an' look unfriendly, an' it's honest work, mostly." } },
       choices = { { text = "Someone must be paying you.", next = "who" }, { text = "Suits me.", next = "BACK" } },
     },
     who = {
@@ -527,7 +527,7 @@ P:NPC {
   nodes = {
     dw_back = {
       lines = {
-        { id = "dw_back_default", text = "That's what my uncle said, kin, wi' a good deal more cursin'. But Elmore came south after the Second War tae help rebuild this city, an' I'd learn from him in a pigsty if that's where he kept his anvil." },
+        { id = "dw_back_default", text = "My uncle said the same, kin, wi' a good deal more cursin'. But Elmore came south after the Second War tae help rebuild this city, an' I'd learn from him in a pigsty if that's where he kept his anvil." },
       },
       choices = {
         { text = "A good smith learns from anyone. Your uncle's wrong.", next = "BACK", reply = "Aye, I think so too, though I'll no' tell him at Winter Veil. He still thinks Stormwind steel bends in the rain.", fx = { align = { order = -1 } } },
@@ -552,7 +552,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll pay for a bracer, Furen, and come back to complain.", next = "BACK", reply = "Ha! Fair enough. I'll make it strong enough that ye'll have nothin' tae complain about.", fx = { align = { honor = 1 } } },
-        { text = "Keep your bracer. A backfire won't touch me.", next = "BACK", reply = "That's what the last one said, an' he came back wi' a wrist like a burnt sausage. The offer stands.", fx = { align = { honor = -1 } } },
+        { text = "Keep your bracer. A backfire won't touch me.", next = "BACK", reply = "The last one said so too, an' he came back wi' a wrist like a burnt sausage. The offer stands.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Furen.", next = "BACK" },
       },
     },
@@ -570,7 +570,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Every one I've sold it tae has come back alive, an' I've seen the ones who wanted tae stay light carried out o' Old Town on a door. Elmore says it's no' proper work, but Elmore never had a knife come at him in an alley." } },
       choices = {
         { text = "Elmore's right that proper work is done the proper way.", next = "BACK", reply = "Aye, I suppose he is. I'll keep makin' it the proper way an' the other way, and nae tell him which.", fx = { align = { order = 1 } } },
-        { text = "Tradition be hanged. If it keeps you alive, wear it.", next = "BACK", reply = "That's what I keep sayin'! Ye'd get on wi' my customers, friend.", fx = { align = { order = -1 } } },
+        { text = "Tradition be hanged. If it keeps you alive, wear it.", next = "BACK", reply = "Ha! I keep sayin' that! Ye'd get on wi' my customers, friend.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -639,7 +639,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? What else needs fixin'?" },
-        { id = "h_again2", text = "Go on, I'm listenin', since the hammer's restin' anyway." },
+        { id = "h_again2", text = "The hammer's restin' anyway, so I'm listenin'." },
       },
       choices = {
         { text = "Elmore must be a hard master.", next = "master" },
@@ -696,7 +696,7 @@ P:NPC {
       },
     },
     orders_why = {
-      lines = { { id = "ow_default", text = "Because mine have never come back split. Well, once, but we dinnae talk about once." } },
+      lines = { { id = "ow_default", text = "Mine have never come back split. Well, once, but we dinnae talk about once." } },
       choices = { { text = "Now I want to know.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     why_here = {
@@ -758,7 +758,7 @@ P:NPC {
       lines = { { id = "xcl_stocks_default", text = "Too few guards and too many Defias, and they all knew each other from Westfall, so they'd planned it long before the first cell door opened. I asked the House of Nobles for twelve more men in the spring, and they sent me a letter about the cost of lamp oil." } },
       choices = {
         { text = "Write it all down truthfully, Warden. The Captain should know.", next = "BACK", reply = "Honestly? Light, you're right, I know you're right, but you don't know the Captain. I'll try.", fx = { align = { honor = 1 } } },
-        { text = "Bury the report, Warden. What the Captain doesn't know can't hurt you.", next = "BACK", reply = "That's what I've been telling myself all week, and it's never once let me sleep. Thank you anyway.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Bury the report, Warden. What the Captain doesn't know can't hurt you.", next = "BACK", reply = "I've told myself that all week, and it's never once let me sleep. Thank you anyway.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "The prisoners who survived will pay for it, I'd guess.", next = "xcl_stocks2" },
       },
     },
@@ -806,7 +806,7 @@ P:NPC {
       },
       choices = {
         { text = "Chains and gags are wise, Warden. Better safe than burned.", next = "BACK", reply = "Better safe than burned, exactly. I've had enough fire for one career.", fx = { align = { order = 1 } } },
-        { text = "Treat them like any other prisoner, Warden. Chains breed fury.", next = "BACK", reply = "Then you've never seen something like that loose in a cell block, and I hope you never do.", fx = { align = { order = -1 } } },
+        { text = "Treat them like any other prisoner, Warden. Chains breed fury.", next = "BACK", reply = "You've never seen something like that loose in a cell block, and I hope you never do.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

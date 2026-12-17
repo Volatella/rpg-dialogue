@@ -112,7 +112,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The boars'll wait, more's the pity." },
-        { id = "h_again2", text = "Go on, I'm listenin', though I'm watchin' the treeline too." },
+        { id = "h_again2", text = "I'm listenin', though I'm watchin' the treeline too." },
       },
       choices = {
         { text = "There seem to be boars everywhere this year.", next = "boars" },
@@ -154,7 +154,7 @@ P:NPC {
       },
     },
     mail = {
-      lines = { { id = "m_default", text = "More than half, an' it's always the heavy parcels, too. Grelin's camped out by the troll caves wi' his notebooks, so I send it on wi' whoever's goin' that way, which is usually ye." },
+      lines = { { id = "m_default", text = "Half of it, an' it's always the heavy parcels, too. Grelin's camped out by the troll caves wi' his notebooks, so I send it on wi' whoever's goin' that way, which is usually ye." },
       },
       choices = {
         { text = "What's Grelin doing near the trolls?", next = "mail_grelin" },

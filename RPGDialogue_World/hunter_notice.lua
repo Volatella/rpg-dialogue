@@ -208,7 +208,7 @@ P:Pool {
     { id = "n_hn_pet", cat = "pet", when = { pet = BEAST },
       text = "Your beast's eyeing my dried meat like it's already paid for it. I'll sell you a bag for it, if you like, and you'll both be happier." },
     { id = "n_hn_noammo", cat = "gear", when = { class = "HUNTER", minLevel = 10, ["not"] = { carrying = AMMO } },
-      text = "You've not a single arrow or shot on you, hunter, and that's a dangerous way to leave town. If I don't sell them, the next shop along will." },
+      text = "You've not a single arrow or shot on you, hunter, and that's a dangerous way to leave town. Buy them here or at the next shop along, but buy them." },
     { id = "n_hn_rhok", cat = "gear", when = { equipped = RHOKDELAR },
       text = "That bow's never come off any merchant's shelf, and I'd not know what to charge if it did. Keep it close in the crowds, friend." },
     { id = "n_hn_monkey", cat = "aura", when = { aura = MONKEY, class = "HUNTER" },

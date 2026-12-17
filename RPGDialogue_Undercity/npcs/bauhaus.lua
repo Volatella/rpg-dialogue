@@ -74,7 +74,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Overseer?", next = "BACK" } },
     },
     op_forsaken_r3 = {
-      lines = { { id = "opfk_r3", text = "Then you'll find yourself on the right side of the census, which is where everyone ought to want to be." } },
+      lines = { { id = "opfk_r3", text = "You'll find yourself on the right side of the census, which is where everyone ought to want to be." } },
       choices = { { text = "Let me take this another way, Overseer.", next = "BACK" } },
     },
     hello = {
@@ -107,7 +107,7 @@ P:NPC {
     },
 
     census = {
-      lines = { { id = "ce_default", text = "Because a city that doesn't know who lives in it, in whatever sense, is not a city but a crowd. The Dark Lady wishes to rule a people, and a people must first be counted." } },
+      lines = { { id = "ce_default", text = "Count them, and you have a people; leave them uncounted, in whatever sense they live, and you have only a crowd. The Dark Lady wishes to rule a people, and a people must first be counted." } },
       choices = {
         { text = "How do you count people who don't want to be found?", next = "census_hidden" },
         { text = "I would rather hear about something else.", next = "BACK" },

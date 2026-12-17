@@ -108,7 +108,7 @@ P:NPC {
 
     coward = {
       lines = {
-        { id = "co_default", text = "Because the Ancients told me not to, and because I am not a fighter. I have known proud people who ignored the Ancients, and I have helped to bury several of them." },
+        { id = "co_default", text = "I helped to bury several proud people who ignored the Ancients. They told me not to fight, and I am not a fighter." },
       },
       choices = {
         { text = "That's wisdom, not cowardice.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

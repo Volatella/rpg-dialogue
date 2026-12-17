@@ -82,8 +82,8 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "It would, because the young ones scatter before a man gets within a stone's throw of them, and then they come back for my drying racks after dark. If you can get close enough to see the whites of their eyes, you'll do better than most of the Abbey's recruits." } },
       choices = {
-        { text = "I'll thin the pack so they leave your drying racks alone.", next = "BACK", reply = "That's what I need, and I'll thank you for it. Mind the racks on your way back.", fx = { align = { light = 1 } } },
-        { text = "I'll kill every wolf on that ridge, pups and all.", next = "BACK", reply = "Then you'll leave nothing for next year, and the deer will eat my crops instead. Take the hungry ones.", fx = { align = { light = -1 } } },
+        { text = "I'll thin the pack so they leave your drying racks alone.", next = "BACK", reply = "I'd be grateful. Mind the racks on your way back.", fx = { align = { light = 1 } } },
+        { text = "I'll kill every wolf on that ridge, pups and all.", next = "BACK", reply = "Leave nothing for next year, and the deer will eat my crops instead. Take the hungry ones.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -104,7 +104,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "My grandfather did, every one, and I thought it was soft until the year I stopped and the wolves got bolder. Now I mutter something before I skin them, and I'll thank you not to tell my wife Helene, because she'd laugh." } },
       choices = {
         { text = "Every creature deserves a word at the end, Eagan.", next = "BACK", reply = "Grandfather would've liked you. Keep it between us, mind.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A wolf's a wolf. Save your prayers for people.", next = "BACK", reply = "That's what I thought too, until the wolves got bolder. Try it once and see.", fx = { align = { light = -1 } } },
+        { text = "A wolf's a wolf. Save your prayers for people.", next = "BACK", reply = "I thought the same, until the wolves got bolder. Try it once and see.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Eagan?", next = "BACK" },
       },
     },

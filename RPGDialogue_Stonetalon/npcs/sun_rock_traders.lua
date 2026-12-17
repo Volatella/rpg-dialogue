@@ -56,8 +56,8 @@ P:NPC {
     },
     x8_boots = {
       lines = {
-        { id = "x8_boots_1", text = "Because they tell me where you've been and where you're going, and yours have the Barrens' dust on them under the mountain mud. So where are you headed, {class}, up the switchbacks or down the road?" },
-        { id = "x8_boots_2", when = { minLevel = 30 }, text = "Because they tell me where you've been, and yours have seen more than these mountains. You'll be through here on the way somewhere worse, I expect, so where are you headed, {class}?" },
+        { id = "x8_boots_1", text = "Barrens dust under mountain mud, that's what yours say. Boots tell me where you've been and where you're going. So where are you headed, {class}, up the switchbacks or down the road?" },
+        { id = "x8_boots_2", when = { minLevel = 30 }, text = "Boots tell me where you've been, and yours have seen more than these mountains. You'll be through here on the way somewhere worse, I expect, so where are you headed, {class}?" },
       },
       choices = {
         { text = "Up the switchbacks, toward the peak.", next = "x8_boots2" },
@@ -85,8 +85,8 @@ P:NPC {
           text = "You're young to be up here, {class}. Buy water, keep to the road, and stay away from the webs to the south, because Besseleth doesn't care how young you are." },
       },
       again = {
-        { id = "h_again", text = "What else? I've crates to count, but I can count and listen." },
-        { id = "h_again2", text = "Go on, then. The kodo's not unloading itself." },
+        { id = "h_again", text = "I've crates to count, but I can count and listen." },
+        { id = "h_again2", text = "The kodo's not unloading itself, so talk while I work." },
       },
       choices = {
         { text = "How does it all get up here?", next = "road" },
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Talk first. They're still tauren.", next = "BACK", reply = "They are, and the tauren will thank you for saying it. Just remember the Grimtotem took the water, so talk with your hand near your axe.", fx = { align = { light = 1 } } },
-        { text = "Escort every caravan and strike back hard.", next = "BACK", reply = "That's what Maggran wants, and I can't say he's wrong. Strike back hard, and the next caravan might reach me with its water.", fx = { align = { light = -1 } } },
+        { text = "Escort every caravan and strike back hard.", next = "BACK", reply = "Maggran wants the same, and I can't say he's wrong. Strike back hard, and the next caravan might reach me with its water.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -243,8 +243,8 @@ P:NPC {
           text = "An enchanter, so you've come for my formulas, or for directions to Hgarth, or both. Most enchanters who reach Sun Rock want both, and they want the directions first." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I'm only sorting thread." },
-        { id = "h_again2", text = "Ask, {class}. Craft goes better with talk." },
+        { id = "h_again", text = "I'm only sorting thread, so there's time for more." },
+        { id = "h_again2", text = "Craft goes better with talk, {class}." },
       },
       choices = {
         { text = "Where do I find Hgarth?", next = "hgarth" },
@@ -296,7 +296,7 @@ P:NPC {
 
     formulas = {
       lines = {
-        { id = "fo_default", text = "Because Hgarth sends his students down to me when they need one, and because a formula weighs less than a crate of iron on a kodo's back. A tauren trader taught me to sell what travels light." },
+        { id = "fo_default", text = "Sell what travels light, a tauren trader taught me once. A formula weighs less than a crate of iron on a kodo's back, and Hgarth sends his students down to me when they need one." },
       },
       choices = {
         { text = "Do tauren trust enchanting?", next = "formulas_trust" },
@@ -329,7 +329,7 @@ P:NPC {
         { id = "ma_default", text = "We did, for grey dye, and some at Sun Rock said it was wrong to make anything from that burning. I said wasting it was worse, since the trees had already given everything they had." },
       },
       choices = {
-        { text = "Nothing should be wasted, not even ash.", next = "BACK", reply = "That's what I said, and I'm glad someone agrees. The ash dye takes beautifully, too, a grey like a storm coming in.", fx = { align = { light = 1 } } },
+        { text = "Nothing should be wasted, not even ash.", next = "BACK", reply = "I said so, and I'm glad someone agrees. The ash dye takes beautifully, too, a grey like a storm coming in.", fx = { align = { light = 1 } } },
         { text = "Some things should be left alone to mourn.", next = "BACK", reply = "Perhaps some things should, and I've wondered. But the ash will go to the wind either way, and I'd rather it went into cloth.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -420,7 +420,7 @@ P:NPC {
           text = "A Forsaken at the butcher's stall. I'll sell to anyone, but if you're buying for the smell, I'd rather not know." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk quick, the flies are bad today." },
+        { id = "h_again", text = "Talk quick, the flies are bad today." },
         { id = "h_again2", text = "Still here? Then you're hungry, or curious, and I can help with both." },
       },
       choices = {
@@ -475,7 +475,7 @@ P:NPC {
       },
       choices = {
         { text = "Then the spirits are right to be angry.", next = "BACK", reply = "Then they'll be angry at the ones who killed it badly, not me. I'm only the butcher, but I'll take a clean kill any day.", fx = { align = { order = 1 } } },
-        { text = "It's only meat. Spirits have nothing to do with it.", next = "BACK", reply = "That's what I say to the tauren, and they shake their heads at me. Kill it quick anyway, because meat with fear in it is meat nobody wants.", fx = { align = { order = -1 } } },
+        { text = "It's only meat. Spirits have nothing to do with it.", next = "BACK", reply = "I say so to the tauren, and they shake their heads at me. Kill it quick anyway, because meat with fear in it is meat nobody wants.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -587,7 +587,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I can talk and string at the same time." },
-        { id = "h_again2", text = "Go on. The glue's drying either way." },
+        { id = "h_again2", text = "The glue's drying either way." },
       },
       choices = {
         { text = "Why does an orc make bows?", next = "why" },
@@ -618,7 +618,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wh_default", text = "Because I watched three good grunts die on these cliffs with axes in their hands and nothing to swing them at. The harpies sat on the rocks and laughed, and I went and learned the bow the next season." },
+        { id = "wh_default", text = "Harpies, that's why. Three good grunts died on these cliffs with axes in their hands and nothing to swing them at, while the harpies sat on the rocks and laughed. I went and learned the bow the next season." },
       },
       choices = {
         { text = "Did the others mock you for it?", next = "why_mock" },
@@ -685,7 +685,7 @@ P:NPC {
       choices = { { text = "Aim low. Something else.", next = "BACK" } },
     },
     smith = {
-      lines = { { id = "sm_default", text = "Because no smith worth his anvil wants to haul it up a mountain, and the tauren here never needed one. Iron comes up from Thunder Bluff when there's room on the kodo, and I make do with leather and wood and a lot of cursing." } },
+      lines = { { id = "sm_default", text = "Would you haul an anvil up a mountain? No smith worth his anvil would, and the tauren here never needed one. Iron comes up from Thunder Bluff when there's room on the kodo, and I make do with leather and wood and a lot of cursing." } },
       choices = {
         { text = "So you mend armour by cursing at it?", next = "smith2" },
         { text = "A bowyer who mends armour is a rare thing.", next = "smith2" },
@@ -700,7 +700,7 @@ P:NPC {
       },
     },
     smith3 = {
-      lines = { { id = "sm3_default", text = "That's what I told him, and he laughed and paid double. If the Horde ever sends a real smith up here, I'll gladly go back to bows and nothing else. Until then, bring me whatever's broken, and don't expect it pretty." } },
+      lines = { { id = "sm3_default", text = "I told him so, and he laughed and paid double. If the Horde ever sends a real smith up here, I'll gladly go back to bows and nothing else. Until then, bring me whatever's broken, and don't expect it pretty." } },
       choices = { { text = "Not pretty. Something else.", next = "BACK" } },
     },
   },

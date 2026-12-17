@@ -50,7 +50,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "That the fish decides when the fight starts, not you, and if you yank too early you lose him. I've watched young soldiers lose a hundred fights by swinging too soon, and I've never seen one lose by waiting a breath longer." } },
       choices = {
         { text = "You're right. Patience wins more fights than strength.", next = "BACK", reply = "Now there's a soldier who'd make a fisher, given a few quiet years. Sit with that thought a while, and the fights will come to you.", fx = { align = { order = 1 } } },
-        { text = "Waiting gets you killed. Strike first and strike hardest.", next = "BACK", reply = "That's what the last soldier told me, and the snapper took his line and half his pole. Strike first if you like, kid, but strike at the right time.", fx = { align = { order = -1 } } },
+        { text = "Waiting gets you killed. Strike first and strike hardest.", next = "BACK", reply = "The last soldier told me the same, and the snapper took his line and half his pole. Strike first if you like, kid, but strike at the right time.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -88,7 +88,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Close enough, since both of us sit very still for a long time and strike before the other fellow knows what happened. The difference is that a fish never holds a grudge, and I'd guess your marks aren't so forgiving." } },
       choices = {
-        { text = "I strike only when I must. Patience is everything.", next = "BACK", reply = "Then you'd make a fine fisher, if you ever tired of pockets. Patience does most of the work, and the strike does the rest.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I strike only when I must. Patience is everything.", next = "BACK", reply = "You'd make a fine fisher, if you ever tired of pockets. Patience does most of the work, and the strike does the rest.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A grudge is fine, so long as they never see me coming.", next = "BACK", reply = "Ha! Mind you don't grudge the wrong fish, then, because some of 'em bite back. Patience still matters, even for the angry ones.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Heming.", next = "BACK" },
       },
@@ -125,7 +125,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That you can't hurry a fish and you can't bully the sea, and most folk learn both too late. You paladins charge at things, which suits a battlefield, but out here the patient man eats and the hasty one goes home with an empty line and a sore temper." } },
       choices = {
         { text = "I'll mind that, Heming. Patience is a discipline.", next = "BACK", reply = "You'll be a better paladin for it, and a better fisher too. The Light waited a long while for you, so you can wait for a snapper.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd rather charge and miss than sit and wait.", next = "BACK", reply = "Then you'll go home with a lot of exercise and no supper. Charge if you like, but the fish will laugh at you.", fx = { align = { order = -1 } } },
+        { text = "I'd rather charge and miss than sit and wait.", next = "BACK", reply = "A lot of exercise and no supper, that's what you'll take home. Charge if you like, but the fish will laugh at you.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -150,8 +150,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Ever turned into a fish? I've always wondered what they think of my bait, and I'd guess it isn't much." },
       },
       again = {
-        { id = "h_again", text = "What else is on your mind? The fish aren't biting anyhow." },
-        { id = "h_again2", text = "Go on, ask. An old man likes to be asked." },
+        { id = "h_again", text = "The fish aren't biting anyhow, so tell me what's on your mind." },
+        { id = "h_again2", text = "An old man likes to be asked things, so don't stop now." },
       },
       choices = {
         { text = "I sent Negolash to the bottom, old man.", next = "dd_heming_n", when = { killed = { name = "Negolash" } } },
@@ -183,7 +183,7 @@ P:NPC {
     },
     tourney_why = {
       lines = {
-        { id = "tw_default", text = "Because a man my age doesn't need a prize to tell him he can fish. I come down and watch the young ones sweat, and I give a word of advice to anyone who asks me kindly." },
+        { id = "tw_default", text = "At my age? I don't need a prize to tell me I can fish. I come down and watch the young ones sweat, and I give a word of advice to anyone who asks me kindly." },
       },
       choices = {
         { text = "You must have some advice, then.", next = "tourney_advice" },
@@ -323,7 +323,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because spirits get moody and powder doesn't, friend, or not often anyway, and when it does, well, you only need eyebrows for show. I once watched a shaman call lightning on a raptor and fry his own kodo instead, pal, and my blunderbuss never did that to anybody's kodo." } },
+      lines = { { id = "xhsham_default", text = "Spirits get moody, pal. Powder doesn't, or not often, and when it does, well, eyebrows are only for show. I once watched a shaman call lightning on a raptor and fry his own kodo instead. My blunderbuss never did that to anybody's kodo." } },
       choices = {
         { text = "I trust the elements over powder. They've never misfired on me.", next = "BACK", reply = "Never? Friend, I've seen a shaman get struck by his own lightning, which costs nothing but your hair. Powder's honest, it only explodes when you ask it to, mostly.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll use whatever works. Show me a blunderbuss.", next = "BACK", reply = "Now you're talkin'! A shaman with a blunderbuss, that's a whole new market, friend. Grab one off the rack and feel the weight.", fx = { align = { honor = -1 } } },
@@ -332,7 +332,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a dagger only works up close, and sometimes the trouble's across the room, and that's when you want something that goes bang. I've sold pistols to Bloodsail captains up and down this coast, and to the Blackwater captains who shoot at them, and that's what I call a healthy market." } },
+      lines = { { id = "xrogue_default", text = "Sometimes the trouble's across the room, pal, and a dagger only works up close. That's when you want something that goes bang. I've sold pistols to Bloodsail captains up and down this coast, and to the Blackwater captains who shoot at them. Everybody wins, except whoever gets shot." } },
       choices = {
         { text = "I'd sell to Booty Bay, not the Bloodsail. Pick a side.", next = "BACK", reply = "Pick a side? Pal, that's the dumbest thing a merchant could do, the side you pick loses half your customers. I'll stay neutral and stay rich.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Gold's gold. Sell to whoever has it.", next = "BACK", reply = "You're a rogue after my own heart, pal. Gold's the only side that never surrenders.", fx = { align = { honor = -1 } } },
@@ -353,7 +353,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because claws don't reach the far side of a river, friend, and a raptor pack doesn't wait for you to finish changing. I've sold rifles to tauren and night elves both, and they all swore they'd never use it until the day they did." } },
+      lines = { { id = "xdruid_default", text = "Claws don't reach the far side of a river, friend, and a raptor pack won't wait for you to finish changing. I've sold rifles to tauren and night elves both. Every one swore they'd never use it, right up until the day they did." } },
       choices = {
         { text = "I'll keep to claw and root. Your guns only frighten the wild.", next = "BACK", reply = "Frighten the wild? Friend, the wild don't need my help bein' frightened, it's got trolls for that. Suit yourself, but my offer stands.", fx = { align = { order = 1 } } },
         { text = "A sensible druid uses whatever works. Show me the rifles.", next = "BACK", reply = "A druid with sense, I love it! The tigers can keep their claws, and you can keep a rifle on your back for the river crossings.", fx = { affinity = 1, align = { order = -1 } } },
@@ -387,7 +387,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! Now, I know your kind doesn't care for guns, buddy, but hear me out: a rifle never once turned into a bear and ate its owner." },
       },
       again = {
-        { id = "h_again", text = "What else can I sell you, pal? I mean, help you with? It's the same thing, really." },
+        { id = "h_again", text = "Now, what can I sell you, pal? I mean, help you with? It's the same thing, really." },
         { id = "h_again2", text = "Anything else? I've got time, sparks and sprockets, I've got stock, and stock's money sitting still." },
       },
       choices = {
@@ -475,7 +475,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A soldier who can loose an arrow can pull a beast off a wounded friend, and I'd argue that matters more than a pretty swing. The old regiments drilled with bows as well as blades, as I understand it, and it never did them any harm." } },
       choices = {
-        { text = "A hunter should take the shot cleanly, not cripple and chase.", next = "BACK", reply = "That's what a good bow is for, a clean, quiet shot. The gun crowd blows a hole in the beast and calls it sport.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A hunter should take the shot cleanly, not cripple and chase.", next = "BACK", reply = "A good bow's for exactly that, a clean, quiet shot. The gun crowd blows a hole in the beast and calls it sport.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Shoot from cover and never give the beast a chance.", next = "BACK", reply = "Well, I sell the bows, I don't tell folk how to use them. But a hunter who never gives a chance gets careless when he needs one.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The old drills were right. Every soldier should know the bow.", next = "BACK", reply = "You'd have made a fine sergeant, and the drill masters would have liked you. Every soldier who can draw a bow is one more who comes home.", fx = { align = { order = 1 } } },
         { text = "I trust my blade. Drills are for recruits.", next = "BACK", reply = "Your blade, maybe, but trust it from a distance some time and you'll see what I mean. Drills are for anyone who'd like to keep living.", fx = { align = { order = -1 } } },
@@ -489,8 +489,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Oil every morning, wax on the string every evening, and never leave it leaning against a wet tent, which is exactly what every hunter at Nesingwary's camp does. The damp twists the wood, and then your shot goes left when you need it straight. Keep the stave off the ground at night, too, or {pet} will chew the tip." },
       },
       choices = {
-        { text = "Oil and wax, every day, without fail. I'll keep the routine.", next = "BACK", reply = "Then your bow will outlast you, and the damp won't get a look in. You'd be surprised how few hunters say that and mean it.", fx = { align = { order = 1 } } },
-        { text = "I'll string it when I need it and trust my aim.", next = "BACK", reply = "Then you'll be back at my stall within the month asking why it cracked. I'll fix it, but I'll tell you I told you so.", fx = { align = { order = -1 } } },
+        { text = "Oil and wax, every day, without fail. I'll keep the routine.", next = "BACK", reply = "Your bow will outlast you, and the damp won't get a look in. You'd be surprised how few hunters say that and mean it.", fx = { align = { order = 1 } } },
+        { text = "I'll string it when I need it and trust my aim.", next = "BACK", reply = "You'll be back at my stall within the month asking why it cracked. I'll fix it, but I'll tell you I told you so.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -520,7 +520,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a bow lets you strike from cover without telling the whole jungle where you are, and a gun tells everyone. The goblins here love their noise, but I've seen a single arrow end a fight that a dozen guns only made worse." } },
+      lines = { { id = "xrogue_default", text = "Ever fired a gun in the jungle? The whole jungle knows where you are after. A bow lets you strike from cover and stay there. The goblins here love their noise, but I've seen a single arrow end a fight that a dozen guns only made worse." } },
       choices = {
         { text = "Guns are for goblins who like the noise. I'll take a bow.", next = "BACK", reply = "My thinking too, and the goblins here think I'm mad for it. A quiet bow has saved more lives than any blunderbuss I've seen.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Noise has its uses. Sometimes you want them to hear.", next = "BACK", reply = "Sometimes, I'll grant you, if you want the whole jungle on your heels. I prefer leaving the tigers guessing.", fx = { align = { honor = -1 } } },
@@ -538,7 +538,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because the hunters who come through here need bows that won't fail them, and better they buy one from me than from some goblin who glues the joints. It's honest work in a dishonest town, and I find that worth the damp, most days." } },
+      lines = { { id = "xapriest_default", text = "Honest work in a dishonest town, that's why. The hunters who come through here need bows that won't fail them, and better they buy one from me than from some goblin who glues the joints. Most days, I find that worth the damp." } },
       choices = {
         { text = "Honest work in a crooked place matters. Keep at it.", next = "BACK", reply = "Thank you, I needed to hear that today. Some weeks the goblins make me wonder why I bother.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Glue's cheaper. You'd earn more cutting corners like the rest.", next = "BACK", reply = "I would, and then the hunters would die in the jungle, and I'd sleep badly. Let the others cut corners, I'll keep mine square.", fx = { align = { honor = -1 } } },
@@ -571,7 +571,7 @@ P:NPC {
         { id = "h_huntcl", when = { class = "HUNTER" }, text = "A hunter, at last, someone who'll actually listen to a bowyer go on about yew and string and the damp." },
       },
       again = {
-        { id = "h_again", text = "What else, friend?" },
+        { id = "h_again", text = "Something more I can do for you, friend?" },
         { id = "h_again2", text = "Anything more? I'm only stringing bows." },
       },
       choices = {

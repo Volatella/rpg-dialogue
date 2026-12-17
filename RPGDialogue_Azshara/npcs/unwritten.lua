@@ -97,7 +97,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? I should check on the wounded soon." },
-        { id = "h_again2", text = "Go on. I can spare a moment." },
+        { id = "h_again2", text = "I can spare a moment." },
       },
       choices = {
         { text = "How did you survive the wreck?", next = "xsurvive" },
@@ -179,7 +179,7 @@ P:NPC {
   start = "hello",
   nodes = {
     ylife = {
-      lines = { { id = "ylife_x", text = "Because of Alexandra. She took her vows at the Cathedral of Light in Stormwind, and I couldn't bear to be left behind. I wasn't brave like her, so I took up a hammer instead. The Light took me anyway, which still surprises me." } },
+      lines = { { id = "ylife_x", text = "Honestly? I followed a girl. Alexandra took her vows at the Cathedral of Light in Stormwind and I couldn't bear to be left behind, so, not being brave like her, I took up a hammer instead. The Light took me anyway, which still surprises me." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     yvoyage = {
@@ -234,7 +234,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I need to keep my eyes on the water." },
-        { id = "h_again2", text = "Speak, friend. I'll listen and watch at once." },
+        { id = "h_again2", text = "Listening and watching at once is half my job, friend." },
       },
       choices = {
         { text = "How long have you known Alexandra?", next = "xalex" },
@@ -244,7 +244,7 @@ P:NPC {
 
         { text = "What happened to the ship?", next = "wreck" },
         { text = "What brought a paladin to Azshara?", next = "why" },
-        { text = "Why did you become a paladin?", next = "ylife" },
+        { text = "How did you come to be a paladin?", next = "ylife" },
         { text = "What happened on the voyage?", next = "yvoyage" },
         { text = "What would you do if Lindros betrays the camp?", next = "w_betray" },
         { text = "Farewell, Patrick.", next = "END" },
@@ -410,7 +410,7 @@ P:NPC {
       },
       choices = {
         { text = "Knowledge isn't worth any price.", next = "BACK", fx = { align = { order = 1 } }, reply = "Spoken like someone who still has a library. Keep it." },
-        { text = "I'd have done the same.", next = "BACK", fx = { align = { order = -1 } }, reply = "Then you're more honest than the others on this beach." },
+        { text = "I'd have done the same.", next = "BACK", fx = { align = { order = -1 } }, reply = "You're more honest than the others on this beach, at least." },
         { text = "Let's speak of something else, Lindros.", next = "BACK" },
       },
     },
@@ -476,7 +476,7 @@ P:NPC {
     },
     x8_forget2 = {
       lines = {
-        { id = "x8_forget2_1", text = "Because memory is all that the elders carry back to the living each year, and one day I will not come. When the last of us who walked these streets is gone, the city will exist only in what people like you chose to keep." },
+        { id = "x8_forget2_1", text = "One year I will not come back. Memory is all the elders carry to the living, and when the last of us who walked these streets is gone, the city will exist only in what people like you chose to keep." },
       },
       choices = {
         { text = "Then I'll keep what I can.", next = "BACK" },
@@ -511,7 +511,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The stars are patient. What else would you ask?" },
-        { id = "h_again2", text = "Speak, child. The night is long." },
+        { id = "h_again2", text = "Stay a while, child; the night is long." },
       },
       choices = {
         { text = "Why stand here, among these ruins?", next = "ruins" },
@@ -527,7 +527,7 @@ P:NPC {
       },
     },
     ruins = {
-      lines = { { id = "r_default", text = "Because these stones were once a city, and I walked its streets when I was young. Most who come to Azshara see only ruins and satyrs, but I still see the lanterns." } },
+      lines = { { id = "r_default", text = "I still see the lanterns. Most who come to Azshara see only ruins and satyrs, but these stones were once a city, and I walked its streets when I was young." } },
       choices = {
         { text = "What happened to it?", next = "happened" },
         { text = "I'd like to talk about something else.", next = "BACK" },

@@ -33,7 +33,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something more? I should be going soon." },
-        { id = "h_again2", text = "Ask, if you like, though I keep looking at the sun; it moves faster when I'm worried, I swear it does." },
+        { id = "h_again2", text = "I keep looking at the sun, forgive me; it moves faster when I'm worried, I swear it does." },
       },
       choices = {
         { text = "What do you truly want to be, Antur?", next = "an_want" },
@@ -150,7 +150,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     tauren = {
-      lines = { { id = "t_default", text = "Then you know how it feels, standing at the edge of the mesa with the whole of Mulgore below you. Tell me it ends well, even if it is a lie." } },
+      lines = { { id = "t_default", text = "You know how it feels, standing at the edge of the mesa with the whole of Mulgore below you. Tell me it ends well, even if it is a lie." } },
       choices = { { text = "It ends well. Go and see.", next = "BACK", fx = { affinity = 1 } } },
     },
   
@@ -165,7 +165,7 @@ P:NPC {
     },
     ytell = {
       lines = {
-        { id = "yanturf_ytell_d", text = "Because he would be quiet, the way he gets when he is hurt, and talk to his furs for a week. He has carried the trade alone since my mother died. I am afraid that if I leave it, I leave him too." },
+        { id = "yanturf_ytell_d", text = "He has carried the trade alone since my mother died. Tell him, and he would go quiet, the way he does when he is hurt, and talk to his furs for a week. I am afraid that if I leave it, I leave him too." },
       },
       choices = {
         { text = "Tell him. A daughter's path is her own.", next = "BACK", reply = "Perhaps you are right. I will tell him after the Rite, when I am brave enough.", fx = { align = { honor = 1 } } },
@@ -211,7 +211,7 @@ P:NPC {
         { id = "h_default", text = "I am a small piece of a very old thing. The young shaman call me to learn whether the stone will listen to them, and some days I listen." },
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "You carry the totem of earth, or you soon will. Then hear me well, for the stone does not repeat itself." },
       },
-      again = { { id = "h_again", text = "Ask. Stone is patient, but even stone wears thin under a hundred small questions." } },
+      again = { { id = "h_again", text = "Stone is patient, but even stone wears thin under a hundred small questions." } },
       choices = {
         { text = "What does the earth want of a shaman?", next = "want" },
         { text = "Why are you so small?", next = "small" },
@@ -360,13 +360,13 @@ P:NPC {
         { id = "h_eng", when = { profession = "Engineering" }, text = "You smell of oil and gunpowder, mon! An engineer! Rinling always has work for a tinkerer." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Keep smilin', because Silas be watchin' from somewhere, and he don't like a frown near de gallery." },
+        { id = "h_again", text = "Keep smilin', mon, because Silas be watchin' from somewhere, and he don't like a frown near de gallery." },
         { id = "h_again2", text = "Anything more? The targets ain't goin' anywhere." },
       },
       choices = {
         { text = "How did a sand troll end up with the Faire?", next = "ri_how" },
         { text = "Why do you buy engineering parts?", next = "parts" },
-        { text = "Why must I keep smiling?", next = "smile" },
+        { text = "Must I really keep smiling?", next = "smile" },
         { text = "How did a troll join the Faire?", next = "faire" },
         { text = "I've brought you some gizmos.", next = "gizmo", when = { profession = "Engineering" } },
         { text = "How long have you been with the Faire?", next = "xlong" },
@@ -464,7 +464,7 @@ P:NPC {
       choices = { { text = "Wise. Something else.", next = "BACK" } },
     },
     smile = {
-      lines = { { id = "s_default", text = "Because dat be the job, and Silas Darkmoon pays for it. A sad customer don't come back, mon, and a customer who don't come back don't buy more tickets." } },
+      lines = { { id = "s_default", text = "Silas Darkmoon pays for de smile, mon, so dat be de job. A sad customer don't come back, and a customer who don't come back don't buy more tickets. So you smile." } },
       choices = {
         { text = "The Faire's a fine thing for weary folk.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The Faire's just a pretty way to take coin.", next = "BACK", fx = { align = { light = -1 } } },
@@ -544,7 +544,7 @@ P:NPC {
         { id = "h_default", text = "I am Stamp Thunderhorn, and I feed the Faire wherever it goes. When we camp in Mulgore I cook as my grandmother did, and everyone eats twice." },
         { id = "h_tauren", when = { race = "Tauren" }, text = "A child of Mulgore at my grill! Sit, and I will give you a taste of home before the Faire takes me away again." },
       },
-      again = { { id = "h_again", text = "What else? Quickly, cousin, the skewers are spitting and I can hear the frog legs beginning to complain." } },
+      again = { { id = "h_again", text = "Quickly, cousin, the skewers are spitting and I can hear the frog legs beginning to complain." } },
       choices = {
         { text = "What's on the grill?", next = "food" },
         { text = "A tauren who travels with the Faire?", next = "travel" },
@@ -604,7 +604,7 @@ P:NPC {
     },
     xstay = {
       lines = {
-        { id = "x_xstay", text = "Because the world is big, and I wanted to see what everyone else eats. In Stormwind I ate fish pie, in Booty Bay I ate something I will not name, and I came home to plains bread." },
+        { id = "x_xstay", text = "The world is big, and I wanted to see what everyone else eats. In Stormwind I ate fish pie. In Booty Bay I ate something I will not name. Then I came home to plains bread, and it tasted better than ever." },
       },
       choices = {
         { text = "Should tauren travel so far?", next = "xfar" },
@@ -700,7 +700,7 @@ P:NPC {
     hello = {
       narr = "The elder's outline wavers like heat over the grass, then settles.",
       lines = { { id = "h_default", text = "I am Elder Bloodhoof, and I hunted these plains when Bloodhoof Village was a ring of tents and a cookfire. Each year at the Lunar Festival the living remember us, and so we come back to be remembered." } },
-      again = { { id = "h_again", text = "Ask what you will, young one. The night is long, and I am in no hurry." } },
+      again = { { id = "h_again", text = "The night is long, young one, and I am in no hurry." } },
       choices = {
         { text = "What were the plains like in your day?", next = "eb_day" },
         { text = "Who were you, in life?", next = "life" },
@@ -774,8 +774,8 @@ P:NPC {
     },
     w7_hunt2 = {
       lines = {
-        { id = "w7_hunt2_l1", text = "Because it had run so well, and so far, and it had earned its life. A hunter takes what the Earth Mother offers, and that day, she was offering me a lesson instead of meat. I came home empty-handed, and my mother was very cross." },
-        { id = "w7_hunt2_l2", when = { class = "HUNTER" }, text = "Because it had earned its life. You know this, I think: some hunts end with meat, and some with a lesson. That one fed me for the rest of my days, though not in the way my mother wanted." },
+        { id = "w7_hunt2_l1", text = "That day the Earth Mother was offering me a lesson instead of meat. It had run so well, and so far, that it had earned its life. I came home empty-handed, and my mother was very cross." },
+        { id = "w7_hunt2_l2", when = { class = "HUNTER" }, text = "It had earned its life. You know this, I think: some hunts end with meat, and some with a lesson. That one fed me for the rest of my days, though not in the way my mother wanted." },
       },
       choices = {
         { text = "A wise choice.", next = "BACK", reply = "It did not feel wise at the time. It felt like hunger." },
@@ -800,7 +800,7 @@ P:NPC {
     holds = {
       lines = { { id = "ho_default", text = "The memory of the living holds me, and nothing more. While a calf of this village can say my name, I am not gone, and that is the oldest promise our people make to one another." } },
       choices = {
-        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Then you understand the tauren better than most who visit us. Remembering is a kind of hunting, and you must keep at it.", fx = { align = { order = 1 } } },
+        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "You understand the tauren better than most who visit us. Remembering is a kind of hunting, and you must keep at it.", fx = { align = { order = 1 } } },
         { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "And so they do, but even a young bull walks on ground his fathers cleared. Rest a moment in that thought.", fx = { align = { order = -1 } } },
       },
     },
@@ -823,7 +823,7 @@ P:NPC {
       },
     },
     kin = {
-      lines = { { id = "k_default", text = "Then you are my kin many times over, and I am glad to see the line still runs strong. Tell your grandchildren that an old hunter stood here, and that he was proud." } },
+      lines = { { id = "k_default", text = "My kin many times over! I am glad to see the line still runs strong. Tell your grandchildren that an old hunter stood here, and that he was proud." } },
       choices = { { text = "I'll remember that. Something else.", next = "BACK" } },
     },
   
@@ -889,7 +889,7 @@ P:NPC {
     hello = {
       narr = "The spirit tilts his great head, as if something only he can hear has spoken.",
       lines = { { id = "h_default", text = "I am Elder Dreamseer, and in life I read the dreams of my people for the signs the Earth Mother gave them. Now, for a few nights in the new year, I am the one who visits their sleep." } },
-      again = { { id = "h_again", text = "Speak, dreamer. I am listening, even when my eyes are closed." } },
+      again = { { id = "h_again", text = "I am listening, dreamer, even when my eyes are closed." } },
       choices = {
         { text = "Can dreams be trusted, Elder?", next = "ds_trust" },
         { text = "Who were you, in life?", next = "life" },
@@ -935,7 +935,7 @@ P:NPC {
     },
     ds_tr_heed = {
       lines = {
-        { id = "dsthe_default", narr = "He nods, pleased.", text = "Then you will find the world speaks to you more than you knew. Keep a stone by your bed, and hold it when you wake, so you remember what you saw before the morning steals it." },
+        { id = "dsthe_default", narr = "He nods, pleased.", text = "The world will speak to you more than you knew. Keep a stone by your bed, and hold it when you wake, so you remember what you saw before the morning steals it." },
       },
       choices = {
         { text = "I'll try that.", next = "BACK", fx = { affinity = 1 } },
@@ -989,7 +989,7 @@ P:NPC {
     holds = {
       lines = { { id = "ho_default", text = "The dreams hold me, child, and the ones who still dream of me. When a tauren wakes and remembers an old voice telling them to be careful, that was probably me." } },
       choices = {
-        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "Then you will dream well. The old ways are only dreams that many people agreed to keep.", fx = { align = { order = 1 } } },
+        { text = "The old ways deserve honour. I'm glad they're kept.", next = "BACK", reply = "You will dream well, child. The old ways are only dreams that many people agreed to keep.", fx = { align = { order = 1 } } },
         { text = "The dead should rest. The living make their own way.", next = "BACK", reply = "Perhaps, but the living dream of us whether they mean to or not. Ask your own sleep tonight and see.", fx = { align = { order = -1 } } },
       },
     },
@@ -1078,7 +1078,7 @@ P:NPC {
     hello = {
       narr = "He lifts one ghostly hand and traces a line between two stars.",
       lines = { { id = "h_default", text = "I am Elder Skyseer, and I watched the sky over Mulgore for all of my long life. I read the weather for the hunters and the seasons for the planters, and now I come back each year to see if the stars have kept their places." } },
-      again = { { id = "h_again", text = "Ask, {class}. The stars will wait for us." } },
+      again = { { id = "h_again", text = "Stars will wait for us, {class}." } },
       choices = {
         { text = "What do you read in the stars, Elder?", next = "sy_stars" },
         { text = "Who were you, in life?", next = "life" },
@@ -1267,7 +1267,7 @@ P:NPC {
     hello = {
       narr = "He sets one broad hand against the frozen ground, as if feeling for a heartbeat.",
       lines = { { id = "h_default", text = "I am Elder Stonespire, and I raised the standing stones my people still gather around. I am honoured each Lunar Festival, and this year it has carried me to the snows of Everlook, far from my stones." } },
-      again = { { id = "h_again", text = "Speak, child. I have all the patience of rock." } },
+      again = { { id = "h_again", text = "Child, I have all the patience of rock." } },
       choices = {
         { text = "What do the stones remember, Elder?", next = "ss_stones" },
         { text = "Who were you, in life?", next = "life" },
@@ -1298,7 +1298,7 @@ P:NPC {
         { id = "ssc_default", text = "Winters when the snow buried the trees to their crowns and the frostsabers came down to the furbolg dens to sleep beside them for warmth. The stone remembers that kindness more than the cold." },
       },
       choices = {
-        { text = "That's a gentle memory.", next = "BACK", reply = "Then you understand stone better than most.", fx = { affinity = 1 } },
+        { text = "That's a gentle memory.", next = "BACK", reply = "It is. You understand stone better than most.", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1341,8 +1341,8 @@ P:NPC {
     },
     w7_raise2 = {
       lines = {
-        { id = "w7_raise2_l1", text = "Because the calf would see it standing for the longest, and the elder had already seen enough. A stone is a promise to those who come after; it is right that they should touch it first." },
-        { id = "w7_raise2_l2", when = { race = { "Orc", "Troll", "Scourge" } }, text = "Because the stone was for those who would come after. Your people are new to Kalimdor, so you understand that: what you build here, you build for your young. Touch the stone first, and let your elders touch it last." },
+        { id = "w7_raise2_l1", text = "A stone is a promise to those who come after. The calf will see it standing the longest, and the elder has already seen enough, so it is right that the young should touch it first." },
+        { id = "w7_raise2_l2", when = { race = { "Orc", "Troll", "Scourge" } }, text = "The stone is for those who come after. Your people are new to Kalimdor, so you understand that: what you build here, you build for your young. Let the young touch it first, and your elders last." },
       },
       choices = {
         { text = "A wise custom.", next = "BACK", reply = "It was my mother's. I only carried it on." },
@@ -1619,7 +1619,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Thontek Rumblehoof, and they named me for the noise I made as a calf, running through the tents. Now I am a brave of Bloodhoof Village, and I make that noise on purpose." } },
-      again = { { id = "h_again", text = "What else? I have stories, and every one of them is louder than the last, so stand back a little." } },
+      again = { { id = "h_again", text = "I have stories, and every one of them is louder than the last, so stand back a little." } },
       choices = {
         { text = "What do you do for the village?", next = "duty" },
         { text = "Tell me about this famous stomp.", next = "stomp" },
@@ -1824,7 +1824,7 @@ P:NPC {
       },
     },
     rites = {
-      lines = { { id = "ri_default", text = "Because a young tauren must learn the land before he can call himself its child. Elder Bloodhoof's people walk the Rites of Strength, Vision and Wisdom, and each one asks a different kind of courage." } },
+      lines = { { id = "ri_default", text = "Strength, Vision and Wisdom: Elder Bloodhoof's people walk all three, and each asks a different kind of courage. A young tauren must learn the land before he can call himself its child." } },
       choices = { { text = "Then I will finish them. Something else.", next = "BACK" } },
     },
     redrocks = {
@@ -1879,7 +1879,7 @@ P:NPC {
         { id = "x_xjudge", text = "They watch, and they hope, and sometimes they grieve. Some elders say the dead should guide the living closely, and some say the young must find their own way." },
       },
       choices = {
-        { text = "I'll heed the ancestors' guidance.", next = "BACK", reply = "Then you will never walk alone, though you may walk slowly.", fx = { align = { order = 1 } } },
+        { text = "I'll heed the ancestors' guidance.", next = "BACK", reply = "You will never walk alone, though you may walk slowly.", fx = { align = { order = 1 } } },
         { text = "I'll find my own path.", next = "BACK", reply = "So did I, once. The ancestors forgave me, and they will forgive you.", fx = { align = { order = -1 } } },
       },
     },

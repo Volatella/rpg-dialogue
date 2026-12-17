@@ -50,7 +50,7 @@ P:NPC {
     },
     op_peace_for = {
       lines = {
-        { id = "oppf_default", text = "Then you'd get on with my cartographers, who'd rather map a swamp than burn one. I've no objection to a quiet year, so long as the ogres agree to it too." },
+        { id = "oppf_default", text = "You'd get on with my cartographers, who'd rather map a swamp than burn one. I've no objection to a quiet year, so long as the ogres agree to it too." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -68,7 +68,7 @@ P:NPC {
     },
     xpt_company = {
       big = true,
-      lines = { { id = "xpt_company_default", text = "Then you'll find plenty to fight, because the swamp breeds trouble faster than we can kill it, and Nethergarde's humans think the Horde has no business this side of the mountains. Stonard was built by orcs who stayed when the rest were rounded up into camps, and we don't intend to leave now." } },
+      lines = { { id = "xpt_company_default", text = "Plenty to fight here, because the swamp breeds trouble faster than we can kill it, and Nethergarde's humans think the Horde has no business this side of the mountains. Stonard was built by orcs who stayed when the rest were rounded up into camps, and we don't intend to leave now." } },
       choices = {
         { text = "Stonard should hold, whatever the humans think.", next = "BACK", reply = "It will hold, while I command it. The humans can grumble from Nethergarde all they like.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "This swamp isn't worth Horde blood. Let the humans have it.", next = "BACK", reply = "Let them have it? Our fathers' blood is in these stones, and I'll not hand it to Nethergarde for the asking.", fx = { align = { order = -1 } } },
@@ -103,7 +103,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Murlocs in the reeds, crocolisks in the shallows and worse near the Pool of Tears, and none of it shows itself until it has you by the leg. I've lost more scouts to this swamp than to any enemy, and I'd send a warrior with each scout if I had enough." } },
       choices = {
-        { text = "Send me out with them. I'll keep them alive.", next = "BACK", reply = "Then you'll go with the next patrol, and I'll expect them all back. Don't make me a liar.", fx = { align = { light = 1 } } },
+        { text = "Send me out with them. I'll keep them alive.", next = "BACK", reply = "Good. You'll go with the next patrol, and I'll expect them all back. Don't make me a liar.", fx = { align = { light = 1 } } },
         { text = "Scouts who can't handle the swamp shouldn't be scouts.", next = "BACK", reply = "Maybe not, but they're the only scouts I've got. Teach them, or keep your opinions to yourself.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -129,7 +129,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Something more reliable than a runner, if you've got it. I lose dispatches to murlocs and mud every month, and a message that can't be ambushed on the road would be worth more to me than any fireball." } },
       choices = {
-        { text = "Then I'll carry your dispatches myself, and they'll arrive.", next = "BACK", reply = "Then you'll be my most reliable runner, and I'll owe you for it. Don't lose the satchels.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll carry your dispatches myself, and they'll arrive.", next = "BACK", reply = "My most reliable runner, then, and I'll owe you for it. Don't lose the satchels.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'm no courier, Commander. Find another way.", next = "BACK", reply = "No, you're not, and I'll find someone who is. But a dispatch that arrives would save more lives than you know.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -202,7 +202,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Next item. Keep it short, grunt; I've dispatches waiting." },
-        { id = "h_again2", text = "Go on, I'm writing as you talk." },
+        { id = "h_again2", text = "I'm writing as you talk, so talk." },
       },
       choices = {
         { text = "What do you make of humans, Commander?", next = "hu_view" },
@@ -232,7 +232,7 @@ P:NPC {
     scout = {
       big = true,
       lines = {
-        { id = "s_default", text = "Because the Dark Portal isn't far, and neither are the ogres or the old temple. A Horde that knows the ground wins fights before they start." },
+        { id = "s_default", text = "Know the ground and you win the fight before it starts. The Dark Portal isn't far, and neither are the ogres or the old temple." },
       },
       choices = {
         { text = "I'd guess little of this swamp is mapped.", next = "scout_maps" },
@@ -588,7 +588,7 @@ P:NPC {
       },
     },
     xcl_st2 = {
-      lines = { { id = "xcl_st2_default", text = "Because the Darkspear are Horde, and Hakkar hungers for troll blood above every other kind. If the Atal'ai ever woke their god, Vol'jin's people would be the first he called to him, and the Warchief knows it." } },
+      lines = { { id = "xcl_st2_default", text = "Hakkar hungers for troll blood above every other kind, and the Darkspear are Horde. Should the Atal'ai ever wake their god, Vol'jin's people would be the first he called to him, and the Warchief knows it." } },
       choices = {
         { text = "Then the Horde was right to keep watch.", next = "BACK" },
       },
@@ -625,7 +625,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Closer than an orc, at least, since you don't clank and you don't shout, but the Atal'ai have eyes in the water and the trees. Get me a look at the inner rings, and don't touch anything that hums, however much you want to." } },
       choices = {
         { text = "I'll look and touch nothing, as you ask.", next = "BACK", reply = "Good. Look and leave, and come back with what you saw. That's worth more than any trinket.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If it hums, it's worth something. I'll touch it.", next = "BACK", reply = "Then you'll find out why the Atal'ai sank it. Touch nothing, or you'll answer for it.", fx = { align = { order = -1 } } },
+        { text = "If it hums, it's worth something. I'll touch it.", next = "BACK", reply = "Touch it and you'll find out why the Atal'ai sank it. Touch nothing, or you'll answer for it.", fx = { align = { order = -1 } } },
         { text = "Never mind that for now.", next = "BACK" },
       },
     },
@@ -658,8 +658,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "The Light, in a Forsaken body. Strange times bring strange servants, and the temple beneath the Pool of Tears stirs stranger every night." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly; the temple doesn't wait, and the old Horde learned too late what waits for those who listen to whispers." },
-        { id = "h_again2", text = "Ask, then, but don't ask me to go down there again tonight." },
+        { id = "h_again", text = "Be plain; the temple doesn't wait, and the old Horde learned too late what waits for those who listen to whispers." },
+        { id = "h_again2", text = "Don't ask me to go down there again tonight, but anything else, I'll answer." },
       },
       choices = {
         { text = "Do the swamp beasts make good companions, Fel'zerul?", next = "xhhunt", when = { class = "HUNTER", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
@@ -708,7 +708,7 @@ P:NPC {
     },
     atalai_use = {
       lines = {
-        { id = "au_default", text = "Because powerful spells don't vanish because you look away from them, and the Horde needs to understand them before someone uses them on us. I'd rather a spell be in Orgrimmar's books than in an enemy's hand." },
+        { id = "au_default", text = "Look away from a powerful spell and it doesn't vanish. It waits for someone to use it on us. I'd rather it sat in Orgrimmar's books than in an enemy's hand." },
       },
       choices = {
         { text = "That's how warlocks always start.", next = "BACK", fx = { trait = { skeptical = 1 } } },
@@ -718,7 +718,7 @@ P:NPC {
 
     warlock = {
       lines = {
-        { id = "w_default", text = "Because I know dark magic when I see it, and I know where it leads. I walked the same road as the Burning Blade, and I stopped where the Warchief told us to stop, and they didn't." },
+        { id = "w_default", text = "I walked the same road as the Burning Blade. I stopped where the Warchief told us to stop; they didn't. I know dark magic when I see it, and I know where it leads." },
       },
       choices = {
         { text = "Something must have made you stop.", next = "warlock_stop" },
@@ -937,7 +937,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken who glows! Wait till I tell Neeka, she'll say I'm making it up, because I do make things up, but not this time." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, I've got a run at noon, and Lok'tar, I mean to beat my own time." },
+        { id = "h_again", text = "Talk fast, I've got a run at noon, and Lok'tar, I mean to beat my own time." },
       },
       choices = {
         { text = "Do you ever run into humans out there?", next = "hu_view" },
@@ -1200,7 +1200,7 @@ P:NPC {
     },
     k_warrior = {
       lines = {
-        { id = "xwa_default", text = "Then you'll understand. We lost the road, and then we lost the light, and then the murlocs came out of the reeds all at once, and I fell with my axe still on my back. Don't ever march with your axe on your back." },
+        { id = "xwa_default", text = "You'll understand, then. We lost the road, and then we lost the light, and then the murlocs came out of the reeds all at once, and I fell with my axe still on my back. Don't ever march with your axe on your back." },
         { id = "xwa_grunt", when = { origin = "orc_razor_hill_grunt" },
           text = "A grunt out of Razor Hill. Then you were taught right, and I was taught right too, and I still fell with my axe on my back when the murlocs came out of the reeds. Don't ever march like that." },
       },
@@ -1282,7 +1282,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Greshka the grimoire seller eats alone with her book, and Fel'zerul hardly eats at all, so if you sit with the scouts, you'll be the first of your sort they've talked to in months. Be friendly, because they've questions about the temple, and they're scared to ask either of those two." } },
       choices = {
-        { text = "I'll sit with the scouts. Stonard eats together.", next = "BACK", reply = "Then you'll be the talk of the common room, and the scouts will thank you for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll sit with the scouts. Stonard eats together.", next = "BACK", reply = "The scouts will thank you for it, and you'll be the talk of the common room.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll take my bowl to a quiet corner.", next = "BACK", reply = "Quiet corner, then, and nobody will bother you. But the scouts would have liked the company.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1443,7 +1443,7 @@ P:NPC {
         { id = "xhhunt_pet", when = { pet = { type = "Beast" } }, text = "It does, and by the look of {pet}, your friend has been eating some of it on the way back. Bring me boar or jaguar from the dry ground, and it can lie by the hearth while you eat." },
       },
       choices = {
-        { text = "I'll hunt for Stonard's pot, then.", next = "BACK", reply = "Then you'll have my thanks, and the scouts' too. Boar or jaguar, whatever's fresh.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll hunt for Stonard's pot, then.", next = "BACK", reply = "My thanks, and the scouts' too. Boar or jaguar, whatever's fresh.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I hunt for myself. Stonard can buy its meat.", next = "BACK", reply = "It can, and it does, at a price. But a hunter who feeds the pot gets the first bowl.", fx = { align = { order = -1 } } },
       },
     },

@@ -31,7 +31,7 @@ P:NPC {
       choices = {
         { text = "Armor for recruits should be sound, even if it's plain.", next = "BACK", reply = "Plain and sound is all I make. A pretty helm won't stop a kobold's pick.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Recruits can make do with whatever's cheapest to forge.", next = "BACK", reply = "And then I'd be burying them in it. Not while I've a forge in Northshire.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'll treat your work with respect, Godric.", next = "BACK", reply = "Then you'll be the first through that door who means it, and I'll believe it when your shield comes back with only honest dents.", fx = { align = { honor = 1 } } },
+        { text = "I'll treat your work with respect, Godric.", next = "BACK", reply = "Hmph. Few who come through that door mean it, so I'll believe it when your shield comes back with only honest dents.", fx = { align = { honor = 1 } } },
         { text = "Armour's meant to be dented. That's its job.", next = "BACK", reply = "It's meant to take a blow, aye, not to be dropped in the mud and walked on. There's a difference, and you'll learn it when you're paying for the repairs.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -56,7 +56,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a sword only matters if you're still standing to swing it, and the shield is what keeps you standing. Every recruit who comes back from the kobold camps with a split shield and no split skull agrees with me." } },
+      lines = { { id = "xwarcl_default", text = "What good is a sword to a man lying on his back? The shield is what keeps you standing to swing it. Every recruit who comes back from the kobold camps with a split shield and no split skull agrees with me." } },
       choices = {
         { text = "Shield first, then. I'll learn to trust it.", next = "BACK", reply = "That's the most sense a recruit's spoken in this yard all month. Keep it high and keep it close, and it'll repay you.", fx = { align = { order = 1 } } },
         { text = "A good sword ends the fight before I need a shield.", next = "BACK", reply = "Every lad says that until the first kobold gets inside his swing. Come back after Echo Ridge and tell me if you still believe it.", fx = { align = { order = -1 } } },
@@ -110,7 +110,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "That it's heavy for a reason, and the reason's the lad behind you who isn't wearing any. Brother Sammuel's students always want it polished, and I tell them polish is for parades, and parades are for kings." } },
       choices = {
         { text = "I'll wear it for the lad behind me, not for show.", next = "BACK", reply = "That's the whole lesson, and you've learned it faster than most of Sammuel's lot. Keep that in mind when the plate gets heavy.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "A paladin should look the part. Polish matters.", next = "BACK", reply = "Then you'll look very fine while the Defias take aim at the shine. Polish it if you must, but keep the straps oiled first.", fx = { align = { honor = -1 } } },
+        { text = "A paladin should look the part. Polish matters.", next = "BACK", reply = "Very fine you'll look, too, while the Defias take aim at the shine. Polish it if you must, but keep the straps oiled first.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -131,7 +131,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've rivets cooling." },
-        { id = "h_again2", text = "Go on, then. I can talk and file at once." },
+        { id = "h_again2", text = "I can talk and file at once, so ask what you like." },
       },
       choices = {
         { text = "Show me your armor.", next = "BUSINESS" },
@@ -244,7 +244,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because you all leave Northshire for Goldshire and Stormwind and wherever else, and you forget the fellow who stitched your first jerkin by candlelight. I don't mind, really, but a word of thanks now and then would warm the evenings." } },
+      lines = { { id = "xrogue_default", text = "Oh, you all forget the fellow who stitched your first jerkin by candlelight, once you're off to Goldshire and Stormwind and wherever else. I don't mind, really, but a word of thanks now and then would warm the evenings." } },
       choices = {
         { text = "I'll come back and thank you, Dermot. You have my word.", next = "BACK", reply = "Oh, you needn't, really, though I'll admit it would be nice. I'll be here by the window, mending the next lot of sleeves.", fx = { align = { honor = 1 } } },
         { text = "Thanks don't pay for candles. Your coin's enough.", next = "BACK", reply = "It is, and I'll not pretend otherwise, but coin doesn't keep a body warm in the evenings. Off you go, then, and mind the brambles.", fx = { align = { honor = -1 } } },
@@ -298,7 +298,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a hem half pinned." },
-        { id = "h_again2", text = "Go on, I'm listening, though my needle isn't." },
+        { id = "h_again2", text = "My ears are yours, though my needle isn't." },
       },
       choices = {
         { text = "Show me what you've sewn.", next = "BUSINESS" },
@@ -491,12 +491,12 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, by the look o' ye! Well, if the stone talks tae ye, ye'll know how tae hold a blade better than these humans." },
       },
       again = {
-        { id = "h_again", text = "What else is on yer mind, then? Out with it afore the forge cools." },
+        { id = "h_again", text = "Somethin' more on yer mind? Out with it afore the forge cools." },
         { id = "h_again2", text = "Still here? Ask away, {g:lad|lass}, for I've a blade tae quench." },
       },
       choices = {
         { text = "Show me your weapons.", next = "BUSINESS" },
-        { text = "Why leave Ironforge for an abbey?", next = "why" },
+        { text = "What brought a dwarf from Ironforge to an abbey?", next = "why" },
         { text = "How should I hold a sword, then?", next = "grip" },
         { text = "What's the right way to hold a dagger, Janos?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I've rarely seen a mage carry a dagger.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
@@ -511,7 +511,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the humans pay in good silver, an' the forges back home have more smiths than anvils, an' nobody here argues wi' me about Bronzebeard politics over breakfast." } },
+      lines = { { id = "w_default", text = "Silver, lad, good silver, that's the first of it. The forges back home have more smiths than anvils, an' nobody here argues wi' me about Bronzebeard politics over breakfast." } },
       choices = {
         { text = "Coin's a fine reason to travel.", next = "BACK", reply = "It is, an' I'll no' pretend otherwise, because a dwarf likes his purse heavy. But I'll no' deny the quiet breakfasts are worth somethin' too.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "Arming the young is the better reason.", next = "BACK", reply = "Aye, maybe, an' I'll admit it when I watch them walk off tae the kobold camps. I'd like tae think my steel brings a few of them back.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -597,10 +597,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than anyone else in Northshire, because you're always the first one in. I don't mind it; the Light gives me something to give, and you give the kobolds something to hit besides the priests." } },
+      lines = { { id = "xwarcl_default", text = "Every time, it seems, because you're always the first one in. I don't mind it; the Light gives me something to give, and you give the kobolds something to hit besides the priests." } },
       choices = {
         { text = "I'll stand in front, so others don't have to.", next = "BACK", reply = "That's a good heart, and I'll pray it keeps you standing. I'll be right behind you with my hands ready.", fx = { align = { light = 1 } } },
-        { text = "I'll take the hits because I like the fight.", next = "BACK", reply = "Then you'll keep me busy, and I'll not complain, though I wish you'd like it a little less. Come and see me when the fight's done.", fx = { align = { light = -1 } } },
+        { text = "I'll take the hits because I like the fight.", next = "BACK", reply = "I'll not complain, though I wish you liked it a little less. Come and see me when the fight's done, and we'll count the bruises together.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -620,7 +620,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "All of them, at least once, and usually the week they learn their first fireball and try it on a wolf by the vineyards. The Light mends burns well enough, but I wish the Light could mend impatience." } },
       choices = {
-        { text = "I'll be careful with my fire, Brother. Patience first.", next = "BACK", reply = "Then you'll be the first of Khelden's students to manage it, and I'll be very glad. The wolves will be glad too.", fx = { align = { order = 1 } } },
+        { text = "I'll be careful with my fire, Brother. Patience first.", next = "BACK", reply = "None of Khelden's students has managed it yet, so I'll be very glad if you're the first. The wolves will be glad too.", fx = { align = { order = 1 } } },
         { text = "Burns are how you learn. A few scars never hurt.", next = "BACK", reply = "They may be, but I've stitched up a few who learned the lesson too well. Do me a kindness and burn the wolves, not yourself.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -674,10 +674,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else on your mind, child?" },
-        { id = "h_again2", text = "Ask what you like; my feet are tired but my ears are not." },
+        { id = "h_again2", text = "My feet are tired, but my ears are not." },
       },
       choices = {
-        { text = "Why walk, instead of staying in the Abbey?", next = "walk" },
+        { text = "You walk the valley rather than wait in the Abbey?", next = "walk" },
         { text = "What do the Abbey's scribes use for ink, Brother?", next = "ink" },
         { text = "Khelden's students seem to burn themselves often.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Is there anything the Light turns away, Brother?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -692,7 +692,7 @@ P:NPC {
       },
     },
     walk = {
-      lines = { { id = "w_default", text = "Because the hurt ones don't always come inside. A recruit with a wolf bite will limp on rather than admit it, so I go and find him first." } },
+      lines = { { id = "w_default", text = "A recruit with a wolf bite will limp on rather than admit it. The hurt ones don't always come inside, so I go and find them first." } },
       choices = {
         { text = "Pride gets soldiers killed.", next = "walk_pride" },
         { text = "I would rather hear about something else.", next = "BACK" },

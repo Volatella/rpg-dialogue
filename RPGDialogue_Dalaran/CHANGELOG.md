@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.26.0 (2026-12-17): Small Hours
+- Many NPCs answer in their own voice instead of the same "Because..." cadence.
+
 ## 1.25.0 (2026-12-17): Voices Under the Ruins
 - The Arcane Sentry speaks as a construct, not a human guard.
 - Bankers have a Dalaran hello line.

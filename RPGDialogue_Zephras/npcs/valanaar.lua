@@ -53,8 +53,8 @@ P:NPC {
           text = "You trained with the Empyrean Blades, didn't you? Their oldest swords were Ban'aethal work, some of them Luminarian's own, and I used to watch the recruits come to have them sharpened and pretend they weren't nervous." },
       },
       again = {
-        { id = "h_again", text = "What else? It helps, a little, to talk." },
-        { id = "h_again2", text = "Go on. I'm not going anywhere, as you can see." },
+        { id = "h_again", text = "Stay a little. It helps, a little, to talk." },
+        { id = "h_again2", text = "I'm not going anywhere, as you can see." },
       },
       choices = {
         { text = "What happened to Ban'aethal?", next = "banaethal" },
@@ -98,10 +98,10 @@ P:NPC {
     resaan2 = {
       big = true,
       lines = {
-        { id = "r2_default", text = "Because he'd have gone anyway, and because some of us needed what he went to fetch. I've had a long while to decide whether he was brave or foolish, and I still change my mind every evening." },
+        { id = "r2_default", text = "Some of us needed what he went to fetch, and he'd have gone anyway. I've had a long while to decide whether he was brave or foolish, and I still change my mind every evening." },
       },
       choices = {
-        { text = "He was brave. He gave his life for others.", next = "BACK", reply = "That's what I tell myself in the mornings, and it holds until dusk. Thank you for saying it aloud.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "He was brave. He gave his life for others.", next = "BACK", reply = "It holds until dusk, when I tell it to myself in the mornings. Thank you for saying it aloud.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "He should have stayed with you. The others weren't his to save.", next = "BACK", reply = "Perhaps he should have, and some evenings I believe it. But then he would not have been Resaan.", fx = { align = { light = -1 } } },
         { text = "Is there anything I can do for you?", next = "heirloom_ask" },
       },
@@ -177,7 +177,7 @@ P:NPC {
         { id = "bd_default", text = "I try not to, but it's hard when they rob people who have just as little. The Peacekeepers caught one who'd killed one of their own for windstones, a man whose family escaped Shen'dramar on one of the last skycutters before it broke apart, and they mean to execute him." },
       },
       choices = {
-        { text = "He lost everything. Show him mercy.", next = "BACK", reply = "That's what I'd want, if it were Resaan. But I'm not the one who has to sign it.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
+        { text = "He lost everything. Show him mercy.", next = "BACK", reply = "I'd want the same, if it were Resaan. But I'm not the one who has to sign it.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
         { text = "He killed a Peacekeeper. The law must hold.", next = "BACK", reply = "It must, I suppose, or there's nothing left holding us together. I only wish it didn't feel so cruel.", fx = { opinion = { zep_bandit = "hang" }, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -339,7 +339,7 @@ P:NPC {
         { id = "se_default", text = "The High Order and the Windshapers have their skycutters running again, but I'm grounded, and the elders swear nothing's changed. Something has, and if they won't tell us plain folk what it is, then what are they saving us from, eh?" },
       },
       choices = {
-        { text = "People deserve the truth, even frightening truth.", next = "BACK", reply = "That's what I've been shouting for a week! Donaal, did you hear? The stranger agrees with me!", fx = { opinion = { zep_council = "secretive" }, affinity = 2, align = { order = -1 } } },
+        { text = "People deserve the truth, even frightening truth.", next = "BACK", reply = "I've been shouting it for a week! Donaal, did you hear? The stranger agrees with me!", fx = { opinion = { zep_council = "secretive" }, affinity = 2, align = { order = -1 } } },
         { text = "The elders know best. Panic helps nobody.", next = "BACK", reply = "Panic? I'm not panicking, I'm drinking, which is entirely different. Pass the bottle, friend.", fx = { opinion = { zep_council = "trust" }, affinity = -1, align = { order = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -497,11 +497,11 @@ P:NPC {
       },
     },
     mainland_yes = {
-      lines = { { id = "mly_default", text = "That's what I tell myself when the beds are empty. A few more customers and a little less sky, and I'd call it a fair trade." } },
+      lines = { { id = "mly_default", text = "When the beds are empty, I remind myself of that. A few more customers and a little less sky, and I'd call it a fair trade." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     mainland_no = {
-      lines = { { id = "mln_default", text = "That's what Swimmers says, between drinks, and he's not wrong as often as he's loud. I'll keep the good room for our own folk, then, just in case." } },
+      lines = { { id = "mln_default", text = "Swimmers says so, between drinks, and he's not wrong as often as he's loud. I'll keep the good room for our own folk, then, just in case." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     mainland_kt = {
@@ -624,8 +624,8 @@ P:NPC {
           text = "A dwarf! I'm told your people take their ale and their roasts very seriously, and I'd love to hear how you keep a fire going in a mountain." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask while the pot simmers." },
-        { id = "h_again2", text = "Go on, I can stir and talk at once; it's most of the job." },
+        { id = "h_again", text = "The pot's simmering, so there's time for more." },
+        { id = "h_again2", text = "I can stir and talk at once; it's most of the job." },
       },
       choices = {
         { text = "Your recipes must be very old.", next = "recipes" },
@@ -673,7 +673,7 @@ P:NPC {
       },
       choices = {
         { text = "Exactly. Let the old ways grow into new ones.", next = "BACK", reply = "That's it exactly, and you'd make a fine cook with that attitude. Have a bite of this.", fx = { affinity = 2, align = { order = -1 } } },
-        { text = "The old recipes should be kept exactly as they were.", next = "BACK", reply = "Then you'd be eating the same supper as a ghost, friend. I'll keep mine fresh, thank you.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "The old recipes should be kept exactly as they were.", next = "BACK", reply = "You'd be eating the same supper as a ghost, friend. I'll keep mine fresh, thank you.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -701,7 +701,7 @@ P:NPC {
         { id = "ch_default", text = "I have to, or I'd stop sending recipes into the wind for them. Everyone says we're all that's left, and I say that's a very sad thing to believe on an empty stomach." },
       },
       choices = {
-        { text = "Keep hoping. Someone will reach them one day.", next = "BACK", reply = "That's what I'll do, every season, and I'll keep a crab on the fire for them. Thank you.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "Keep hoping. Someone will reach them one day.", next = "BACK", reply = "I will, every season, and I'll keep a crab on the fire for them. Thank you.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "It's kinder to accept they're gone.", next = "BACK", reply = "Kinder, perhaps, but not tastier. I'll keep cooking for them anyway.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

@@ -83,8 +83,8 @@ P:NPC {
           text = "You've a nerve walking into a Brigade camp wearing those colors. Say your piece and be off, before one of my riflemen decides you're a target." },
       },
       again = {
-        { id = "h_again", text = "What else? The extractor doesn't fill itself." },
-        { id = "h_again2", text = "Speak up. The wind's loud out here." },
+        { id = "h_again", text = "The extractor doesn't fill itself, so be brief." },
+        { id = "h_again2", text = "You'll have to raise your voice; the wind's loud out here." },
       },
       choices = {
         { text = "Do you miss the snows of Dun Morogh?", next = "bw_snow" },
@@ -160,7 +160,7 @@ P:NPC {
       },
     },
     morale3 = {
-      lines = { { id = "mr3_default", text = "Then you'll be the most popular dwarf in Silithus, and I'll see you promoted on the spot. Make it Thunderbrew, if you can. The lads have opinions about the Southshore stuff." } },
+      lines = { { id = "mr3_default", text = "Ha! You'll be the most popular dwarf in Silithus, and I'll see you promoted on the spot. Make it Thunderbrew, if you can. The lads have opinions about the Southshore stuff." } },
       choices = { { text = "Thunderbrew it is. Something else.", next = "BACK" } },
     },
     circle = {
@@ -228,7 +228,7 @@ P:NPC {
       },
       again = { { id = "h_again", text = "Anything else? I've a camp full of thirsty soldiers to shout at." },
         { id = "h_again_b1", text = "What now? Speak up, the hive drowns out half of what anyone says." },
-        { id = "h_again_b2", text = "Go on, then. The bugs aren't going anywhere, more's the pity." },
+        { id = "h_again_b2", text = "The bugs aren't going anywhere, more's the pity." },
       },
       choices = {
         { text = "What does field duty actually involve?", next = "duty" },
@@ -250,7 +250,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because King Magni has an eye on Kalimdor, and because somebody had to stand between the hives and the Circle's druids, who are brave enough but can't hold a shield wall to save their lives. Half our supplies sank on the way over, mind, so we're making do." } },
+      lines = { { id = "wh_default", text = "Ask the King first: Magni has an eye on Kalimdor. And somebody had to stand between the hives and the Circle's druids, who are brave enough but can't hold a shield wall to save their lives. Half our supplies sank on the way over, mind, so we're making do." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hive = {
@@ -317,13 +317,13 @@ P:NPC {
         { id = "b_line_default", text = "North picket, where the ground drops toward Hive'Zora and the drones come up at dusk. Stand with the footmen, keep your shield high, and don't chase anything back into the tunnels, however slow it looks." },
       },
       choices = {
-        { text = "Why not chase them?", next = "line_chase" },
+        { text = "Shouldn't we run the slow ones down?", next = "line_chase" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     line_chase = {
       lines = {
-        { id = "b_line_chase_default", text = "Because the slow one's bait, {g:lad|lass}, and its friends are waiting just inside the dark. I learned that the way every captain learns it, and I'd rather ye didn't." },
+        { id = "b_line_chase_default", text = "I learned it the way every captain learns it, {g:lad|lass}, an' I'd rather ye didn't: the slow one's bait, an' its friends are waiting just inside the dark." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -381,9 +381,9 @@ P:NPC {
         { id = "h_kits", when = { questActive = TODO_QUEST("Armor Kits for the Field") },
           text = "Armor kits! You've no idea how many dents a silithid can put in a breastplate. Bring them as soon as you can." },
       },
-      again = { { id = "h_again", text = "What else? I've a ledger with too many minus signs in it." },
+      again = { { id = "h_again", text = "I've a ledger with too many minus signs in it." },
         { id = "h_again_b1", text = "Anything else? Talk while I count, I'm used to it." },
-        { id = "h_again_b2", text = "Go on. The ledger won't balance any quicker for my staring at it." },
+        { id = "h_again_b2", text = "The ledger won't balance any quicker for my staring at it." },
       },
       choices = {
         { text = "How did you lose your supplies?", next = "lost" },
@@ -401,7 +401,7 @@ P:NPC {
 
     w9_front = {
       lines = {
-        { id = "w9_front_d", text = "More than the captain would like. A lieutenant with a ledger is useful, but a lieutenant who knows what a silithid actually does to a shield is better, so I take a patrol out once a week and come back with notes, and bruises." },
+        { id = "w9_front_d", text = "Oftener than the captain would like. A lieutenant with a ledger is useful, but a lieutenant who knows what a silithid actually does to a shield is better, so I take a patrol out once a week and come back with notes, and bruises." },
         { id = "w9_front_v1", when = { class = "PALADIN" }, text = "Of course, as you would, I expect. A paladin who never leaves the tent forgets what the Light is for, so once a week I take a patrol out to the hives, and I come back with notes, bruises and a little more faith." },
       },
       choices = {
@@ -437,7 +437,7 @@ P:NPC {
       },
     },
     hand_end = {
-      lines = { { id = "he_default", text = "Because Ironforge asked, and because if these hives spill out, there'll be no Plaguelands left to save. I keep telling myself that, and most days I believe it." } },
+      lines = { { id = "he_default", text = "Most days I believe it. Ironforge asked, and if these hives spill out, there'll be no Plaguelands left to save. I keep telling myself that." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     captain = {
@@ -543,7 +543,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Fine, but make them short." },
-        { id = "h_again2", text = "What else? Speak while you walk." },
+        { id = "h_again2", text = "Walk with me and talk." },
       },
       choices = {
         { text = "Why fight the dwarves, when the silithid threaten us all?", next = "ki_why" },
@@ -561,7 +561,7 @@ P:NPC {
 
     ki_why = {
       lines = {
-        { id = "kiw_default", narr = "She folds her arms and stares out at the dunes, where a dust cloud marks a distant patrol.", text = "Because when the silithid are gone, someone will hold this desert, and it will not be the dwarves. Every stone of silithyst we bring in is power for the Horde after the war. The Alliance knows it too. That is why they race us." },
+        { id = "kiw_default", narr = "She folds her arms and stares out at the dunes, where a dust cloud marks a distant patrol.", text = "Silithyst is power, and power for the Horde after the war. When the silithid are gone, someone will hold this desert, and it will not be the dwarves. The Alliance knows it too; that is why they race us." },
       },
       choices = {
         { text = "Shouldn't we beat the silithid first?", next = "ki_wh_first" },
@@ -617,7 +617,7 @@ P:NPC {
     },
 
     w9_org2 = {
-      lines = { { id = "w9_org2_d", text = "Because when the gates open, someone will ask what the Legion was given and what it did with it, and I mean to have the answer written down. We have done more with less than any camp in this desert, and the dwarves know it." } },
+      lines = { { id = "w9_org2_d", text = "I keep a ledger for the day the gates open. Someone will ask what the Legion was given and what it did with it, and I mean to have the answer written down. We have done more with less than any camp in this desert, and the dwarves know it." } },
       choices = {
         { text = "The Legion has done the Horde proud.", next = "BACK", reply = "It has. Now go and do your part of it." },
         { text = "Let me take this in another direction.", next = "BACK" },

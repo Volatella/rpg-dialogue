@@ -80,7 +80,7 @@ P:NPC {
           text = "A shaman, and young. The Warchief brought the old ways back to our people, and every one of you who walks them makes the spirits a little less wary of orcs." },
       },
       again = {
-        { id = "h_again", text = "Ask what else troubles you. There is time." },
+        { id = "h_again", text = "If something else troubles you, there is time." },
         { id = "h_again2", text = "The spirits are still talking, and so may you. What more would you have from an old far seer?" },
       },
       choices = {
@@ -102,7 +102,7 @@ P:NPC {
       },
     },
     trees = {
-      lines = { { id = "t_default", text = "Because the land remembers, {class}. We came to Durotar from the camps with nothing, and the spirits of this land took us in when they had every reason to refuse, so when the land cries out, the Horde is not free to shrug." } },
+      lines = { { id = "t_default", text = "We came to Durotar from the camps with nothing, {class}, and the spirits of this land took us in when they had every reason to refuse. The land remembers. When it cries out, the Horde is not free to shrug." } },
       choices = {
         { text = "Then the Horde should answer.", next = "trees_end" },
         { text = "The goblins are allies. We need their trade.", next = "trees_end" },
@@ -130,7 +130,7 @@ P:NPC {
     },
     alliance_why = {
       big = true,
-      lines = { { id = "aw_default", text = "Because the Warchief seeks peace with some of them, and peace is built on knowing what the other side fears. A warrior learns his enemy's sword arm, and a far seer learns his enemy's heart." } },
+      lines = { { id = "aw_default", text = "A warrior learns his enemy's sword arm. A far seer learns his enemy's heart. The Warchief seeks peace with some of them, and peace is built on knowing what the other side fears." } },
       choices = {
         { text = "Knowing them may yet save lives.", next = "BACK", reply = "They may, and that is the hope I carry into every council. A heart understood is a war that may never need fighting.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their hearts don't matter. Their walls do.", next = "BACK", reply = "Walls fall, and hearts remain, young one. Learn both, and you'll see further than most warriors ever do.", fx = { align = { light = -1 } } },

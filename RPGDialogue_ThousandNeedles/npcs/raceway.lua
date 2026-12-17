@@ -40,7 +40,7 @@ P:NPC {
   start = "hello",
   nodes = {
     pj_pozzik = {
-      lines = { { id = "pj_pozzik_default", text = "Because every gnome I've met is a spy, kid, or an engineer, which on this track is the same thing with better gloves. Fizzle's crew have copied my exhaust twice and my paint job once, and you want me to take a gnome at face value? Face value's the worst rate in the business." } },
+      lines = { { id = "pj_pozzik_default", text = "Face value's the worst rate in the business, kid. Fizzle's crew have copied my exhaust twice and my paint job once, and every gnome I've met is a spy or an engineer, which on this track is the same thing with better gloves." } },
       choices = {
         { text = "They copied your paint? What happened?", next = "pj_pozzik2" },
         { text = "Judge me by what I do, Pozzik, not by Fizzle.", next = "BACK", reply = "Fair enough, kid, I'll judge you by what you do, and right now what you're doin' is standin' in my pit without a pass.", fx = { align = { honor = 1 } } },
@@ -200,13 +200,13 @@ P:NPC {
           text = "A paladin at my raceway! Don't look at the gnomes' car like that, look at mine, because ours is the one built with real goblin genius." },
       },
       again = {
-        { id = "h_again", text = "What else, kid? Talk fast, because the next heat's in ten minutes and every minute's a wager I'm not taking." },
+        { id = "h_again", text = "Talk fast, kid, because the next heat's in ten minutes and every minute's a wager I'm not taking." },
         { id = "h_again2", text = "Still here? Good, because spectators who stay are spectators who bet, and spectators who bet are my favourite kind of people." },
       },
       choices = {
         { text = "Does the racing disturb the salt flats?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Someone must win more often than not.", next = "wins" },
-        { text = "Why race at all?", next = "why" },
+        { text = "What's the point of all this racing?", next = "why" },
         { text = "How do you make a rocket car faster?", next = "faster" },
         { text = "Somebody must pay for all this.", next = "sponsors" },
         { text = "I'm cheering for the goblins.", next = "cheer", when = { faction = "Horde" } },
@@ -241,7 +241,7 @@ P:NPC {
     },
     why = {
       big = true,
-      lines = { { id = "y_default", text = "Because some arguments you can't win talking, kid. You need a mile of salt, two rockets and a crowd, plus wagers, mostly wagers." } },
+      lines = { { id = "y_default", text = "Ever win an argument with a gnome by talking, kid? You need a mile of salt, two rockets and a crowd, plus wagers. Mostly wagers." } },
       choices = {
         { text = "I've an opinion on gnomes, if you want it.", next = "op_gnomes" },
         { text = "Makes a strange kind of sense.", next = "BACK", fx = { affinity = 2, learn = { "mirage_raceway" } } },
@@ -444,7 +444,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Every single heat, and I've drawn up three hundred pages of safety improvements that Pozzik calls gnome nonsense. The goblins treat a crash like a party, but I've pulled drivers out of the wreckage, and there's nothing funny about it, not one bit." } },
       choices = {
         { text = "Keep pressing for safety. Every life matters, even a goblin's.", next = "BACK", reply = "Thank you, I will, and I'll add a page on goblin safety, which will be very short but very important.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Racers know the risks. Let them crash if they want to.", next = "BACK", reply = "That's what Pozzik says too, but he's the first one running to the wreck, so I don't think he means it.", fx = { align = { light = -1 } } },
+        { text = "Racers know the risks. Let them crash if they want to.", next = "BACK", reply = "Pozzik says so too, but he's the first one running to the wreck, so I don't think he means it.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -470,7 +470,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Constantly. The heat swells the pistons, the salt eats the gears and the lightning makes the compass spin, and every time Pozzik says it's my engineering. I'd love to know whether the elements here simply dislike machines." } },
       choices = {
-        { text = "Respect the land, and it may treat your machines kinder.", next = "BACK", reply = "That's what the shaman at Freewind said too, so perhaps I'll leave a little offering by the track tomorrow.", fx = { align = { light = 1 } } },
+        { text = "Respect the land, and it may treat your machines kinder.", next = "BACK", reply = "The shaman at Freewind said so too, so perhaps I'll leave a little offering by the track tomorrow.", fx = { align = { light = 1 } } },
         { text = "Build better machines. The elements don't care.", next = "BACK", reply = "Exactly my plan, and I've seventeen improvements drawn up, though the lightning keeps scrambling my compass.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -544,7 +544,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     why = {
-      lines = { { id = "y_default", text = "Because they're there, and because they're wrong. Mostly the second." } },
+      lines = { { id = "y_default", text = "They're there, and they're wrong. Mostly the second." } },
       choices = {
         { text = "What do you make of goblins, Fizzle?", next = "op_goblins" },
         { text = "Fair enough. Being wrong is a perfectly good reason.", next = "BACK", fx = { affinity = 1, learn = { "mirage_raceway" } } },

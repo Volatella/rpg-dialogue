@@ -49,11 +49,11 @@ P:NPC {
           text = "Two dozen robo-mechanical guts, from the bots in Gnomeregan. They wander about down there like cattle on an open range, so go and do some unkind things to them on my behalf." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, I've a drill cooling." },
-        { id = "h_again2", text = "Go on, I've time while the gears settle. Not much, but some." },
+        { id = "h_again", text = "Talk fast, then, for I've a drill cooling." },
+        { id = "h_again2", text = "The gears need a moment to settle, so you've a moment too. Not much, but some." },
       },
       choices = {
-        { text = "Why are you called the Shilent?", next = "name" },
+        { text = "How did you come by the name Shilent?", next = "name" },
         { text = "How does a gyrodrillmatic excavationator work?", next = "drill" },
         { text = "Why use a goblin power supply?", next = "goblin" },
         { text = "Do you really think you can retake the city?", next = "retake" },
@@ -74,7 +74,7 @@ P:NPC {
     },
 
     name = {
-      lines = { { id = "na_default", text = "Because I talked the whole way through a twelve-hour shift at the Institute, and someone called me Shoni the Silent as a joke, and it came out wrong after a few ales. It stuck, and by now I've decided it's a title, and I'd thank you to say it properly." } },
+      lines = { { id = "na_default", text = "Long story. I talked the whole way through a twelve-hour shift at the Institute, and someone called me Shoni the Silent as a joke, and it came out wrong after a few ales. It stuck, and by now I've decided it's a title, and I'd thank you to say it properly." } },
       choices = {
         { text = "Shoni the Shilent. Properly said.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "I have another question for you, Shoni.", next = "BACK" },
@@ -135,7 +135,7 @@ P:NPC {
       },
     },
     fall_thermaplugg = {
-      lines = { { id = "ft_default", text = "That's what they say in Tinker Town, and I believe it, though I worked two floors under him once and he always said good morning. People are complicated, and traitors are worse." } },
+      lines = { { id = "ft_default", text = "So they say in Tinker Town, and I believe it, though I worked two floors under him once and he always said good morning. People are complicated, and traitors are worse." } },
       choices = {
         { text = "Traitors should pay, all of them.", next = "BACK", reply = "They should, and I'll hold the wrench while they do. I just can't stop remembering him saying good morning, which is very inconvenient.", fx = { align = { light = -1 } } },
         { text = "Take the city back first. Justice can wait.", next = "BACK", reply = "That's my view, more or less, about ninety percent of it. The other ten percent wants a word with Thermaplugg first, with a very large spanner.", fx = { align = { light = 1 } } },
@@ -144,14 +144,14 @@ P:NPC {
     },
 
     where = {
-      lines = { { id = "wh_default", text = "Because Ironforge's tunnels are full of dwarves who think they invented the very idea of digging, and Stormwind has room, cheap rent and a regent who doesn't ask questions about loud noises at night. Also the dwarves here lend me tools, and the ones in Ironforge want them back." } },
+      lines = { { id = "wh_default", text = "Have you met Ironforge's tunnellers? Full of dwarves who think they invented the very idea of digging! Stormwind has room, cheap rent and a regent who doesn't ask questions about loud noises at night. Also the dwarves here lend me tools, and the ones in Ironforge want them back." } },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
     deadmines = {
-      lines = { { id = "dm_default", text = "Because the Defias hired goblins to build their fleet, and goblins build the best shredders anywhere, and the Defias pay well with money they've stolen from somebody else. Somewhere under Moonbrook there's a whole ship, I'm told, and I'd love to know how they got it down there.", fx = { learn = { "deadmines", "defias" } } } },
+      lines = { { id = "dm_default", text = "Goblins, of course! The Defias hired them to build their fleet, and goblins build the best shredders anywhere, and the Defias pay well with money they've stolen from somebody else. Somewhere under Moonbrook there's a whole ship, I'm told, and I'd love to know how they got it down there.", fx = { learn = { "deadmines", "defias" } } } },
       choices = {
         { text = "The Defias are thieves. Hang the lot of them.", next = "BACK", reply = "I'd settle for hanging their goblins' shredders, since that's what really worries me, though I'll leave the rest to the guard and the rope.", fx = { align = { order = 1 }, opinion = { defias = "hardline" } } },
         { text = "The Defias were cheated by the nobles first.", next = "BACK", reply = "Maybe they were, and I'm no expert on Stormwind's money, but cheated people still shouldn't build shredders out of stolen gold. That's just sloppy ethics.", fx = { align = { order = -1 }, opinion = { defias = "masons_wronged" } } },
@@ -174,7 +174,7 @@ P:NPC {
     },
 
     xdeadmines = {
-      lines = { { id = "xdm_default", text = "Then you've seen Sneed's shredder up close! Was it as beautiful as they say, all pistons and teeth, or did you mostly see the teeth?" } },
+      lines = { { id = "xdm_default", text = "You've seen Sneed's shredder up close! Was it as beautiful as they say, all pistons and teeth, or did you mostly see the teeth?" } },
       choices = {
         { text = "Mostly the teeth.", next = "BACK", fx = { trait = { witty = 1 } } },
         { text = "It was a fine machine. A shame to break it.", next = "BACK", fx = { affinity = 1 } },
@@ -191,7 +191,7 @@ P:NPC {
     },
 
     xrearguard = {
-      lines = { { id = "xrg_default", text = "Then you held the doors while the rest of us ran, and I owe you a drink at the very least. Did you see the old engineering hall on your way out? I need to know whether the floor's still there, or whether I'm drilling into a lake." } },
+      lines = { { id = "xrg_default", text = "You held the doors while the rest of us ran, and I owe you a drink at the very least. Did you see the old engineering hall on your way out? I need to know whether the floor's still there, or whether I'm drilling into a lake." } },
       choices = {
         { text = "It was flooded, the last I saw.", next = "BACK", fx = { affinity = 1, learn = { "gnomeregan" } } },
         { text = "I didn't look back. I couldn't.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -233,7 +233,7 @@ P:NPC {
 
     goblin = {
       big = true,
-      lines = { { id = "go_default", text = "Because it works, and that's the only reason I need. The goblins in the Deadmines built a shredder with a power core better than anything we have left, and the Tinkmaster turned his nose up at it, but I'd use troll mojo if it got me through the rock." } },
+      lines = { { id = "go_default", text = "It works! That's the only reason I need. The goblins in the Deadmines built a shredder with a power core better than anything we have left, and the Tinkmaster turned his nose up at it, but I'd use troll mojo if it got me through the rock." } },
       choices = {
         { text = "Use whatever works. Pride never dug a tunnel.", next = "BACK", reply = "Exactly! Pride never dug a tunnel, pride never drained a canal, and pride certainly never took back Gnomeregan. Write that down for me, would you?", fx = { align = { order = -1 } } },
         { text = "Goblin parts fail. Build it the gnomish way, properly.", next = "BACK", reply = "Goblin parts fail, gnomish parts fail, everybody's parts fail, and the trick is having more parts than failures. I'm about sixty percent there.", fx = { align = { order = 1 } } },
@@ -258,7 +258,7 @@ P:NPC {
     },
 
     gnome = {
-      lines = { { id = "gn_default", text = "Then you know the old service shafts under the eastern wing? We might come up through one of them, if they haven't collapsed, so come and look at my maps and tell me which ones you remember." } },
+      lines = { { id = "gn_default", text = "Oh, wonderful! Do you remember the old service shafts under the eastern wing? We might come up through one of them, if they haven't collapsed, so come and look at my maps and tell me which ones you remember." } },
       choices = {
         { text = "Show me the maps.", next = "BACK", fx = { affinity = 2 } },
         { text = "I'd rather forget them.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -314,8 +314,8 @@ P:NPC {
           text = "A letter came from Gershala on the last ship, and it says a {class} came to help him. I knew it was you before I read the name." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have time; I have had little else since I came here." },
-        { id = "h_again2", text = "Ask. The park is quiet, and I do not mind talking." },
+        { id = "h_again", text = "I have time, if you have questions; I have had little else since I came here." },
+        { id = "h_again2", text = "Stay a while longer. The park is quiet, and I do not mind talking." },
       },
       choices = {
         { text = "What troubles your brother?", next = "gershala" },
@@ -354,7 +354,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because Darnassus has its own troubles, and its Sentinels are stretched thin from Ashenvale to the coast. The humans have heroes enough that they send them to fight in other people's lands, and I thought perhaps one of them might come to ours." } },
+      lines = { { id = "wh_default", text = "Forgive me; I came because I had nowhere else to turn. Darnassus has its own troubles, and its Sentinels are stretched thin from Ashenvale to the coast. The humans have heroes enough to send them into other people's lands, and I hoped one of them might come to ours." } },
       choices = {
         { text = "That's a fair hope.", next = "BACK", fx = { affinity = 1, learn = { "sentinels" } } },
         { text = "Darnassus has troubles of its own?", next = "why_darnassus" },
@@ -459,7 +459,7 @@ P:NPC {
     },
 
     xwatch = {
-      lines = { { id = "xw_default", text = "Then you have seen him walking the shore at night, muttering to himself. Tell me true, as one of Auberdine to another: does he look well, or does he look like a man who has stopped eating?" } },
+      lines = { { id = "xw_default", text = "Ah, you have seen him walking the shore at night, muttering to himself. Tell me true, as one of Auberdine to another: does he look well, or does he look like a man who has stopped eating?" } },
       choices = {
         { text = "He's tired, but he's well.", next = "xwatch_after", fx = { trait = { kind = 1 } } },
         { text = "He's thin. He needs you home.", next = "xwatch_after", fx = { trait = { honest = 1 } } },
@@ -490,9 +490,9 @@ P:NPC {
     },
 
     xhuman = {
-      lines = { { id = "xh_default", text = "Because we stood together at Mount Hyjal, or so I am told, and because I would help a human's brother if he came to me. If that is not enough, I can only say please, which is all I have left to offer." } },
+      lines = { { id = "xh_default", text = "Is an old debt not enough? We stood together at Mount Hyjal, or so I am told, and I would help a human's brother if he came to me. If that is not enough, I can only say please, which is all I have left to offer." } },
       choices = {
-        { text = "The Alliance is bound together. I'll go.", next = "BACK", reply = "Then you have my thanks, and my brother's when you reach him. We do not forget those who keep faith.", fx = { align = { order = 1 } } },
+        { text = "The Alliance is bound together. I'll go.", next = "BACK", reply = "You have my thanks, then, and my brother's when you reach him. We do not forget those who keep faith.", fx = { align = { order = 1 } } },
         { text = "I'll go because you asked, not for any alliance.", next = "BACK", reply = "That is honest, and I value honesty above oaths. Go well, and tell my brother his worried sibling sent you.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

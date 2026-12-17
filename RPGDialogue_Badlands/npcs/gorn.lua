@@ -49,8 +49,8 @@ P:NPC {
           text = "You have been in Lethlor Ravine killing the black dragons' brood. Good. Every whelp you kill is one less mouth that will grow up to lie to the Horde the way its elders did." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak, then, the way a warrior should." },
-        { id = "h_again2", text = "Ask, then, and don't dress it up. I've no patience left for fine words." },
+        { id = "h_again", text = "Speak, then, the way a warrior should." },
+        { id = "h_again2", text = "Don't dress it up. I've no patience left for fine words." },
       },
       choices = {
         { text = "Thrall's law binds the Horde now. I will keep it.", next = "BACK", reply = "Good. I killed for Blackhand once, and I'd rather die for Thrall than do that again.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -119,7 +119,7 @@ P:NPC {
 
     honor = {
       lines = {
-        { id = "ho_default", text = "Because the Warchief tells us we are free of the old masters, and I believe him. But a debt doesn't vanish because you've stopped paying it, and the Horde's old allies are a debt that the young pay for." },
+        { id = "ho_default", text = "The Warchief says we are free of the old masters, and I believe him. But a debt does not vanish when you stop paying it. The Horde's old allies are a debt, and it is always the young who pay." },
       },
       choices = {
         { text = "The young shouldn't pay for the old Horde's sins.", next = "honor_debt" },
@@ -182,14 +182,14 @@ P:NPC {
       },
       choices = {
         { text = "The Horde's shame is all of ours now.", next = "BACK", reply = "All of ours? You're kinder than the Horde deserves, tauren. Your people never chose that shame, and still you'd share it.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "Your shame is yours. I'm here for the drakes.", next = "BACK", reply = "Then you'll have the drakes, and I'll have my shame, and we'll both be satisfied. That's fair enough for me.", fx = { align = { honor = -1 } } },
+        { text = "Your shame is yours. I'm here for the drakes.", next = "BACK", reply = "You'll have the drakes, and I'll have my shame, and we'll both be satisfied. That's fair enough for me.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xcaster = {
       big = true,
       lines = {
-        { id = "xc_default", text = "Because I've watched warlocks break better chains than these, and the Blackrock have warlocks. A dead drake stays dead, so I'll risk waking them now over someone else freeing them later." },
+        { id = "xc_default", text = "I have watched warlocks break better chains than these, and the Blackrock keep warlocks. A dead drake stays dead. I'd sooner wake them myself today than find someone else has freed them tomorrow." },
       },
       choices = {
         { text = "Killing is surer than any binding.", next = "BACK", reply = "It is, and every orc who served the dragons knows it. I'll sleep easier once I've seen their carcasses with my own eyes.", fx = { align = { light = -1 } } },

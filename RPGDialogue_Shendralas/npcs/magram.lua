@@ -93,11 +93,11 @@ P:NPC {
           text = "Hagiak's warriors tell me you said I trust bones more than warriors. They told me quickly, outsider, because they wanted to see what I would do, and I have done nothing, which frightens them more." },
       },
       again = {
-        { id = "h_again", text = "What else? The bones will not raise themselves while we talk." },
-        { id = "h_again2", text = "Speak, outsider. I am listening." },
+        { id = "h_again", text = "The bones will not raise themselves while we talk." },
+        { id = "h_again2", text = "I am listening, outsider." },
       },
       choices = {
-        { text = "Why raise the dead at all?", next = "why" },
+        { text = "What good are the dead to the Magram?", next = "why" },
         { text = "These outcasts seem to trouble the clan.", next = "outcasts" },
         { text = "Something has happened to your khan.", next = "khan" },
         { text = "The Magram can't have many friends among the clans.", next = "clans" },
@@ -118,7 +118,7 @@ P:NPC {
     -- Why the dead ------------------------------------------------------------------------
     why = {
       lines = {
-        { id = "wh_default", text = "Because the dead do not tire, do not desert and do not beg for food when the hunting is poor. A clan that respects only strength would be foolish to leave so much strength lying in the dirt." },
+        { id = "wh_default", text = "Look at them. They do not tire, they do not desert, and they do not beg for meat when the hunting is poor. A clan that respects only strength would be foolish to leave so much of it lying in the dirt." },
       },
       choices = {
         { text = "The dead have no say in it, then.", next = "why_say" },
@@ -132,7 +132,7 @@ P:NPC {
         { id = "ws_default", text = "The dead are dead, outsider. If they wished to have a say, they should have been strong enough to stay alive, and that is the only law Shen'dralas has ever kept." },
       },
       choices = {
-        { text = "The strong should protect the weak, not use them.", next = "BACK", reply = "Then you have never watched a Gelkis protect the weak, outsider, because they do it by kneeling in the dirt and waiting for the earth to save them.", fx = { align = { light = 1 } } },
+        { text = "The strong should protect the weak, not use them.", next = "BACK", reply = "You have never watched a Gelkis protect the weak, outsider, because they do it by kneeling in the dirt and waiting for the earth to save them.", fx = { align = { light = 1 } } },
         { text = "A hard law, but an honest one.", next = "BACK", reply = "Honest, yes, and the valley has never pretended otherwise, so perhaps your bones will be useful to someone after all, though not today.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -211,8 +211,8 @@ P:NPC {
         { id = "aj_default", text = "It meant the Gelkis learned that killing a Magram khan only buys a short rest. It also meant that an outsider showed more loyalty to this clan than some of those born to it, which I do not understand, but I will not refuse." },
       },
       choices = {
-        { text = "I did it for the clan. That's all.", next = "BACK", reply = "Then you understand more than some who were born in this valley. I will not ask you why; the answer would only spoil it.", fx = { affinity = 2, align = { honor = 1 } } },
-        { text = "I did it for the reward. Don't make it more.", next = "BACK", reply = "Then you are honest about your greed, which is more than the Gelkis manage, and I prefer a mercenary who knows {g:his|her} price to a friend who does not.", fx = { align = { honor = -1 } } },
+        { text = "I did it for the clan. That's all.", next = "BACK", reply = "Good. Some born in this valley understand less. I will not ask you why; the answer would only spoil it.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I did it for the reward. Don't make it more.", next = "BACK", reply = "Honest about your greed, at least, which is more than the Gelkis manage, and I prefer a mercenary who knows {g:his|her} price to a friend who does not.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -326,7 +326,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     cr_ask_with = {
-      lines = { { id = "caw_default", text = "Then you are a fool too, but an honest one, and I prefer honest fools to the other kind. Mind which side of the valley you sleep on." } },
+      lines = { { id = "caw_default", text = "A fool too, but an honest one, and I prefer honest fools to the other kind. Mind which side of the valley you sleep on." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xforsaken = {
@@ -556,7 +556,7 @@ P:NPC {
       lines = { { id = "do_default", text = "Once. They left the clan and kept its craft, and a Magram who does that is a spear pointed at the clan's back. You did what the clan needed, outsider; whether you did it gladly is your own business." } },
       choices = {
         { text = "Traitors get what traitors earn. I'd do it again.", next = "BACK", reply = "Good. Say that at Orgrul's fire and you will find the Magram warm to you faster than you would like.", fx = { align = { light = -1 } } },
-        { text = "I'd sooner have brought them home alive.", next = "BACK", reply = "Then you think like a Gelkis, outsider, and I will pretend I did not hear it, because you fight like a Magram.", fx = { align = { light = 1 } } },
+        { text = "I'd sooner have brought them home alive.", next = "BACK", reply = "You think like a Gelkis, outsider, and I will pretend I did not hear it, because you fight like a Magram.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -589,8 +589,8 @@ P:NPC {
           text = "Orgrul says you called the red-clad humans fools. For once the necromancer and I agree on something, so I'll tell my warriors to stop spitting when you pass." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk does not fill bellies." },
-        { id = "h_again2", text = "Ask, outsider, and keep your eyes on the ridge while you do; the pigs never stop for talk." },
+        { id = "h_again", text = "Talk does not fill bellies. Be quick." },
+        { id = "h_again2", text = "Keep your eyes on the ridge while you talk, outsider; the pigs never stop for chatter." },
       },
       choices = {
         { text = "I killed Orgrul's outcasts. They were Magram once.", next = "dd_outcasts", when = { questDone = TODO_QUEST("Outcast Necromancers") } },
@@ -635,7 +635,7 @@ P:NPC {
     },
     hunger = {
       lines = {
-        { id = "hu_default", text = "Because the front eats faster than the hunters can feed it, and the quilboar foul every patch of ground they leave. Orgrul's dead do not need to eat, which is a fine thing for Orgrul to say, but my warriors are still alive." },
+        { id = "hu_default", text = "The front eats faster than my hunters can feed it, and the quilboar foul every patch of ground they leave. Orgrul likes to say his dead never need to eat. A fine boast, but my warriors are still alive." },
       },
       choices = {
         { text = "Then let the dead hold the line.", next = "hunger_dead" },
@@ -765,7 +765,7 @@ P:NPC {
       lines = { { id = "ds_default", text = "Hungry warriors who will ride against Gelkis camps the moment they can stand. The Earth Mother feeds every creature, I know; Uthek has told me so a hundred times. But the Earth Mother does not have to bury what they kill." } },
       choices = {
         { text = "Hunger makes no clan better. I'd feed yours just as gladly.", next = "BACK", reply = "Perhaps you would. Uthek would like you, outsider, and I am not sure yet whether that is praise.", fx = { align = { light = 1 } } },
-        { text = "I was paid to do it. Your feud isn't mine.", next = "BACK", reply = "Then you are a spear for hire, and I will remember which way you pointed last.", fx = { align = { light = -1 } } },
+        { text = "I was paid to do it. Your feud isn't mine.", next = "BACK", reply = "A spear for hire, and I will remember which way you pointed last.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -788,7 +788,7 @@ P:NPC {
         { id = "h_priest", when = { class = { "PRIEST", "PALADIN" } },
           text = "A healer of the outsiders. Look at what the Magram do in that valley and tell me your gods would allow it." },
       },
-      again = { { id = "h_again", text = "What else? We should not linger here long." } },
+      again = { { id = "h_again", text = "We should not linger here long. Speak." } },
       choices = {
         { text = "I fed hungry warriors. I won't apologise for that.", next = "dd_starve", when = { questDone = TODO_QUEST("Threat of Starvation") } },
         { text = "The Magram seem busy in the valley.", next = "valley" },
@@ -880,7 +880,7 @@ P:NPC {
     },
     xearth = {
       lines = {
-        { id = "xe_default", text = "Then you feel it in the valley floor, like a bruise that will not heal. The bones belong to the earth, and every one the Magram pull up is taken from her." },
+        { id = "xe_default", text = "You feel it in the valley floor, like a bruise that will not heal. The bones belong to the earth, and every one the Magram pull up is taken from her." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK", fx = { affinity = 1 } } },
     },

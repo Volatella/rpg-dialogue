@@ -80,13 +80,13 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Ask, while my patience lasts." },
-        { id = "h_again2", text = "Go on. The storm is quiet tonight, and I am feeling generous." },
+        { id = "h_again2", text = "The storm is quiet tonight, and I am feeling generous." },
       },
       choices = {
         { text = "The Burning Legion's gifts are worth whatever they cost me.", next = "BACK", reply = "Ah, a true student of the Altar. The Legion keeps careful accounts, mind, and so shall I.", fx = { align = { light = -1 } } }, -- dp_stance
         { text = "I'll bind a demon, but I'll never kneel to one.", next = "BACK", reply = "A cautious answer. Caution is dull, but the dull ones do tend to keep their souls.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "What is the Altar of Storms?", next = "altar" },
-        { text = "Why do you love blood so much?", next = "blood" },
+        { text = "What is it about blood, Mor'zul?", next = "blood" },
         { text = "Who else keeps you company out here?", next = "gorzeeki" },
         { text = "Teach me to bind a dreadsteed.", next = "xsteed", when = { class = "WARLOCK" } },
         { text = "My felsteed serves me well enough.", next = "felsteed", when = { class = "WARLOCK", minLevel = 40 } },
@@ -146,7 +146,7 @@ P:NPC {
 
     blood = {
       lines = {
-        { id = "bl_default", text = "Because it's honest, and nothing else in this world is. Blood tells you what a creature is, how strong, how mad, how afraid, and it never lies about it the way words do." },
+        { id = "bl_default", text = "Words lie, and blood never does. It tells you what a creature is, how strong, how mad, how afraid. Nothing else in this world is so honest." },
       },
       choices = {
         { text = "You drink it, don't you?", next = "blood_drink" },

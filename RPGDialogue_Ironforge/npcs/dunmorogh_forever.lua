@@ -52,8 +52,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? Keep yer voice down; he's dozin'." },
-        { id = "h_again2", text = "Go on, I'm listenin', though one ear's on the lad." },
-        { id = "h_again3", text = "What else, friend?" },
+        { id = "h_again2", text = "I'm listenin', though one ear's on the lad." },
+        { id = "h_again3", text = "Something more, friend? I'll keep him warm while we talk." },
       },
       choices = {
         { text = "How did you find him?", next = "found" },
@@ -127,7 +127,7 @@ P:NPC {
       },
       choices = {
         { text = "A weapon won't give him back his home.", next = "BACK", reply = "No, it willnae, an' I've told him so, but it gives him a reason tae get out o' bed in the mornin', an' that's a start for a lad who's lost everythin'.", fx = { align = { honor = 1 } } },
-        { text = "Good. Let him make the troggs pay.", next = "BACK", reply = "That's what he says, near enough, an' I'll no' stop him, but I'd like tae see him build somethin' that isnae meant tae kill, one o' these days.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Good. Let him make the troggs pay.", next = "BACK", reply = "He says the same, near enough, an' I'll no' stop him, but I'd like tae see him build somethin' that isnae meant tae kill, one o' these days.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -140,7 +140,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because he was dyin' in the snow on my doorstep, an' I'm no' the sort tae step over a body. My mam took in every lost lamb an' every lost lad in Coldridge, an' I'd not be able tae look at her grave if I didnae do the same." },
+        { id = "wy_default", text = "My mam took in every lost lamb an' every lost lad in Coldridge, an' I'd not be able tae look at her grave if I didnae do the same. He was dyin' in the snow on my doorstep, an' I'm no' the sort tae step over a body." },
       },
       choices = {
         { text = "Your mother would be proud.", next = "BACK", fx = { affinity = 2 } },
@@ -231,7 +231,7 @@ P:NPC {
       },
       choices = {
         { text = "Go anyway. Some of them will be waiting.", next = "BACK", reply = "You're right, of course, and I'll go when my feet work. Possibly sooner, if Grund pushes.", fx = { affinity = 1 } },
-        { text = "There's no hurry. Heal first.", next = "BACK", reply = "That's what I keep telling myself, and it's lovely to hear someone else say it." },
+        { text = "There's no hurry. Heal first.", next = "BACK", reply = "I keep telling myself so, and it's lovely to hear someone else say it." },
       },
     },
     q4_dwarves = {
@@ -279,7 +279,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I don't mind, talking keeps the shivers off." },
-        { id = "h_again2", text = "Go on, ask, I've nowhere to be, and no feet to get there on." },
+        { id = "h_again2", text = "I've nowhere to be, and no feet to get there on, so talk all you like." },
       },
       choices = {
         { text = "How did you end up in the snow?", next = "snow" },
@@ -342,7 +342,7 @@ P:NPC {
       },
       choices = {
         { text = "Next time, you'll be ready.", next = "BACK", reply = "You think so, really, because I've drawn the barrel seven times and I think the eighth will finally fire without catching my eyebrows alight.", fx = { affinity = 1, align = { light = -1 } } },
-        { text = "Guns won't keep your people safe. Each other will.", next = "BACK", reply = "That's what Grund says, and I believe him, I do, but I'd still feel a great deal safer with each other and a very loud gun in my pocket.", fx = { align = { light = 1 } } },
+        { text = "Guns won't keep your people safe. Each other will.", next = "BACK", reply = "Grund says so too, and I believe him, I do, but I'd still feel a great deal safer with each other and a very loud gun in my pocket.", fx = { align = { light = 1 } } },
       },
     },
 
@@ -422,8 +422,8 @@ P:NPC {
           text = "The wind's quieter now Durgen Dirgehammer's dead, an' I've stopped seein' Dark Irons in my dreams. I'll be goin' home tae the Aerie soon, once I've had one more look at that mountain." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire'll keep a while yet." },
-        { id = "h_again2", text = "Ask away, friend, the hills are patient an' so am I." },
+        { id = "h_again", text = "The fire'll keep a while yet. Sit, an' ask." },
+        { id = "h_again2", text = "The hills are patient, friend, an' so am I." },
         { id = "h_again3", text = "Somethin' more? The wind's in no hurry." },
       },
       choices = {
@@ -487,7 +487,7 @@ P:NPC {
         { id = "wc_default", text = "Better than we did, which isnae sayin' much. We left for the Hinterlands after the war an' we liked the sky better than the stone, an' some in Ironforge never forgave us for it." },
       },
       choices = {
-        { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "That's what the King says, an' he means it, an' I'll drink to it at his table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
+        { text = "The clans should stand together. Old wars are over.", next = "BACK", reply = "The King says so, an' he means it, an' I'll drink to it at his table, but there's grudges in that city older than me granddad.", fx = { align = { order = 1 } } },
         { text = "Every clan should go its own way.", next = "BACK", reply = "Spoken like a Wildhammer, an' maybe ye've a bit o' the sky in ye after all, because it's the stone-bound lot who cannae bear to let us go.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -510,7 +510,7 @@ P:NPC {
     },
     magni_visit = {
       lines = {
-        { id = "mv_default", text = "Because if I walk intae the High Seat, I'll be there a week drinkin' an' tellin' lies, an' the Dark Irons'll be through the floor by the time I'm sober. Tell him his old friend Farsen sends his regards, an' he'll know what that means." },
+        { id = "mv_default", text = "Me, in the High Seat? I'd be there a week drinkin' an' tellin' lies, an' the Dark Irons'd be through the floor by the time I'm sober. Tell him his old friend Farsen sends his regards, an' he'll know what that means." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },

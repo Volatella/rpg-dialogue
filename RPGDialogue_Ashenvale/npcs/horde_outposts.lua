@@ -40,7 +40,7 @@ P:NPC {
   nodes = {
     dd_naga = {
       lines = {
-        { id = "ddn_default", text = "Because somethin' in Blackfathom Deeps be callin' them, and the water spirits be cryin' about it. The naga be old, older than the Horde, and dey come from under the sea where no shaman go, so we watch, and we kill them when they come too close." },
+        { id = "ddn_default", text = "Somethin' in Blackfathom Deeps be callin' dem, and de water spirits be cryin' about it. De naga be old, older than de Horde, and dey come from under de sea where no shaman go. So we watch, mon, and we kill dem when dey come too close." },
       },
       choices = {
         { text = "Then we should go into Blackfathom and end it.", next = "BACK", reply = "Brave talk, and maybe one day you do it. Go wit' friends, and listen to de water before you go too deep." },
@@ -60,8 +60,8 @@ P:NPC {
           text = "A shaman! Den you already hear what I hear, da water talking too fast and too frightened. Da Ring could use you, if you ever want to walk dat road." },
       },
       again = {
-        { id = "h_again", text = "What else? Da sea, she be patient, so I be patient too." },
-        { id = "h_again2", text = "Ask, mon. I got time between da waves." },
+        { id = "h_again", text = "Da sea, she be patient, so I be patient too." },
+        { id = "h_again2", text = "I got time between da waves, mon." },
       },
       choices = {
         { text = "How did a Darkspear come to join the Earthen Ring?", next = "je_ring" },
@@ -193,7 +193,7 @@ P:NPC {
     moon_enemies = {
       lines = {
         { id = "me_default", fx = { learn = { "elune" } },
-          text = "Because dey remember trolls from da old empires and orcs from Grom's axe, and dey forget nothin'. Yet dey left a temple to deir own goddess drowned in Blackfathom for ten thousand years, mon, and still dey call us da ones who don't respect sacred places." },
+          text = "Dey remember trolls from da old empires and orcs from Grom's axe, and dey forget nothin'. Yet dey left a temple to deir own goddess drowned in Blackfathom for ten thousand years, mon, and still dey call us da ones who don't respect sacred places. Funny, eh?" },
       },
       choices = {
         { text = "They abandoned their own temple. They've no right to lecture us.", next = "BACK", reply = "Dat be how I feel on a bad night, mon. Da naga and da cultists keep it now, and no Sentinel ever came to take it back.", fx = { align = { honor = -1 }, opinion = { night_elves = "arrogant" } } },
@@ -202,7 +202,7 @@ P:NPC {
       },
     },
     xwhy = {
-      lines = { { id = "xw_default", text = "Because da sea don't care whose ruin it be, and when da water go sick, it be sick at Zoram'gar too. Da elves and us, we drink from da same coast, whether we like it or not." } },
+      lines = { { id = "xw_default", text = "Sick water don't ask whose ruin it be, mon. When da sea go bad at da elf stones, it be bad at Zoram'gar too. Da elves and us, we drink from da same coast, whether we like it or not." } },
       choices = {
         { text = "Then the elves should help clean it.", next = "BACK", reply = "They should, mon, and maybe one day they will. Da water don't care who start the cleanin'.", fx = { align = { honor = 1 } } },
         { text = "Let the elves rot. We fix what's ours.", next = "BACK", reply = "Ours be the whole coast, mon, whether we like it or no. Sick water swim to Zoram'gar too.", fx = { align = { honor = -1 } } },
@@ -345,9 +345,9 @@ P:NPC {
           text = "Darkspear blood, good. You know da sea like I know da sea, and you know when something in it be wrong." },
       },
       again = {
-        { id = "h_again3", text = "Go on, mon. Da naga don't come till dark, so I got time to be asked things." },
-        { id = "h_again", text = "What else? Talk fast, da tide be turning." },
-        { id = "h_again2", text = "Ask, mon. I got nothing better to do but glare." },
+        { id = "h_again3", text = "Naga don't come till dark, mon, so I got time to be asked things." },
+        { id = "h_again", text = "Talk fast, da tide be turning." },
+        { id = "h_again2", text = "Glarin' is all I got to do, mon, so talk." },
       },
       choices = {
         { text = "What are those charms hanging over your tent?", next = "mq_charms" },
@@ -526,8 +526,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Sit, mon, and ask. Marukai do da glaring for both of us, so I got time." },
-        { id = "h_again", text = "What else, mon? De charms be on my mind, but I listen." },
-        { id = "h_again2", text = "Ask. Talking of dem keep dem close." },
+        { id = "h_again", text = "De charms be on my mind, mon, but I listen." },
+        { id = "h_again2", text = "Talking of dem keep dem close, so talk on." },
       },
       choices = {
         { text = "Tell me about your kin.", next = "kin" },
@@ -641,8 +641,8 @@ P:NPC {
           text = "I've been dreaming of that fight for years, and it was better than the dream. I don't know what I'll do now, so maybe I'll go find another hydra." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask fast, I'm itching to go." },
-        { id = "h_again2", text = "Go on. Then we go hunting." },
+        { id = "h_again", text = "Make it fast, I'm itching to go." },
+        { id = "h_again2", text = "Finish up, and then we go hunting." },
       },
       choices = {
         { text = "What do you know about the naga on this strand?", next = "mu_naga" },
@@ -708,7 +708,7 @@ P:NPC {
     why = {
       lines = { { id = "wh_default", text = "She took a boat from Zoram'gar the first season we were here, and my shield-brother was in it. I heard him shouting all the way down, and I swore on the beach that night that she'd die by my hand." } },
       choices = {
-        { text = "A blood oath must be kept. I'll stand with you.", next = "BACK", reply = "Then you're Horde in your blood, and I'm glad of you. We'll find her together, and the sea will give my brother back his name.", fx = { align = { honor = 1 } } },
+        { text = "A blood oath must be kept. I'll stand with you.", next = "BACK", reply = "Horde in your blood! I'm glad of you. We'll find her together, and the sea will give my brother back his name.", fx = { align = { honor = 1 } } },
         { text = "Oaths made in grief are foolish. Still, I'll help.", next = "BACK", reply = "Foolish, maybe, but an oath is an oath, and I'll keep it. Glad of your help all the same.", fx = { align = { honor = -1 } } },
         { text = "Tell me about your shield-brother.", next = "brother" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -734,7 +734,7 @@ P:NPC {
       },
     },
     brazier_fight = {
-      lines = { { id = "bf_default", text = "That's what makes it a good plan! Bring a friend if you have one, because the naga don't come one at a time and neither do Vorsha's heads." } },
+      lines = { { id = "bf_default", text = "It's what makes it a good plan! Bring a friend if you have one, because the naga don't come one at a time and neither do Vorsha's heads." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     naga = {
@@ -883,7 +883,7 @@ P:NPC {
       },
     },
     xwar = {
-      lines = { { id = "xw_default", text = "Then you're worth three of my runners. The axe crate went off the road near the lake when the kodo bolted, and it's heavy enough that the elves couldn't be bothered to drag it far. Bring it back without dropping it and I'll say your name to Kuray'bin." } },
+      lines = { { id = "xw_default", text = "You're worth three of my runners. The axe crate went off the road near the lake when the kodo bolted, and it's heavy enough that the elves couldn't be bothered to drag it far. Bring it back without dropping it and I'll say your name to Kuray'bin." } },
       choices = { { text = "I'll keep both hands on it. Something else.", next = "BACK" } },
     },
     hello = {
@@ -896,9 +896,9 @@ P:NPC {
           text = "One of the clans! Then you know what wood means to us now, walls and fires and a roof that isn't a Lordaeron prison camp. Help me get the supplies back where they belong." },
       },
       again = {
-        { id = "h_again3", text = "Ask, and I'll answer while I count. I can do both, which is why they gave me the job." },
-        { id = "h_again", text = "What else? Make it quick, I've saw blades to count before dark." },
-        { id = "h_again2", text = "Go on. Then go find my supplies." },
+        { id = "h_again3", text = "I'll answer while I count. I can do both, which is why they gave me the job." },
+        { id = "h_again", text = "Make it quick, I've saw blades to count before dark." },
+        { id = "h_again2", text = "Once you're done talking, go find my supplies." },
       },
       choices = {
         { text = "Why does the Horde need this forest?", next = "need" },
@@ -1035,7 +1035,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The pot won't stir itself, and I have hungry grunts." },
-        { id = "h_again2", text = "What else can I do for you, before the next patrol comes in starving?" },
+        { id = "h_again2", text = "Before the next patrol comes in starving, is there more I can do for you?" },
       },
       choices = {
         { text = "A warm bowl keeps the raiders fighting.", next = "BACK", reply = "That it does. Torek's lads would be dead without my stew.", fx = { align = { order = 1 } } },
@@ -1227,7 +1227,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else before you fly? The wind riders grow impatient on the perch." },
-        { id = "h_again2", text = "What else? Thunder is getting restless on the perch." },
+        { id = "h_again2", text = "Thunder is getting restless on the perch." },
       },
       choices = {
         { text = "A wind rider deserves a careful rider.", next = "BACK", reply = "They do. Most don't hold on properly.", fx = { align = { light = 1 } } },
@@ -1352,6 +1352,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    qws_lumber = {
+      lines = {
+        { id = "qws_lumber_l", narr = "He scratches the boar's ear slowly and lets out a long breath through his tusks.", text = "Dey trouble everything, mon. Every tree da Warsong cut, a nest come down wit' it, and da beasts dat live here come runnin' past da post wit' dere eyes white. Some of da wolves in my pens came to me dat way, half-starved and scared of every axe." },
+      },
+      choices = {
+        { text = "Which beasts suffer the most?", next = "qws_worst" },
+        { text = "Do the Warsong peons ever visit your pens?", next = "qws_peons" },
+        { text = "Cutting the forest wounds every creature living in it.", next = "qws_wound", fx = { align = { light = 1 } } },
+        { text = "Beasts move on. The Horde needs the wood.", next = "qws_need", fx = { align = { light = -1 } } },
+        { text = "Let me ask about something else, Qeeju.", next = "BACK" },
+      },
+    },
+    qws_worst = {
+      lines = { { id = "qws_worst_l", text = "Da birds, mon, because dey can't take dere eggs wit' dem. Then da bears, because a bear who lose her den get angry, and an angry bear walk right into da camp. Da peons call dat an attack. I call it a bear goin' home." } },
+      choices = {
+        { text = "That's a fair way to see it.", next = "BACK", reply = "Fair don't help da bear, but it help me sleep.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    qws_peons = {
+      lines = { { id = "qws_peons_l", text = "Sometimes, at night, when dey too tired to sleep. Dey sit wit' da wolves and don't say nothin', and da wolves let dem. A peon who cut trees all day and a wolf who lost his forest, dey got more in common than either one be knowin'." } },
+      choices = {
+        { text = "That's a quiet kind of kindness.", next = "BACK", reply = "Da best kind, mon. Nobody be shoutin' about it.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    qws_wound = {
+      lines = { { id = "qws_wound_l", text = "You talk like da old witch doctors back home, and dey be right more often than da warlords. But I be a stable master, not a shaman, and I can't stop no axe. All I can do be catchin' what run out of da trees and givin' it somewhere to rest." } },
+      choices = {
+        { text = "That's more than most would do.", next = "BACK", reply = "Maybe. It still don't feel like much, mon.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    qws_need = {
+      lines = { { id = "qws_need_l", text = "Dat be what da Warsong say, and maybe dey right, because da Horde got to build somethin' in dis land. Still, da beasts don't move on so easy as you think, mon. Dey move into da next valley, and da next valley already full, so somebody go hungry." } },
+      choices = {
+        { text = "War costs everyone something.", next = "BACK", reply = "Dat it do, mon. Even da ones who never pick a side.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true,
@@ -1360,10 +1400,11 @@ P:NPC {
           text = "Ah, a Darkspear, far from da Echo Isles like me! Qeeju, and dese be my stables, and you be welcome to sit wit' da beasts any time you miss da sound of da sea, because dey breathe slow like da tide." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? De boar be wantin' his song soon." },
-        { id = "h_again2", text = "Ask. Da beasts don't mind." },
+        { id = "h_again", text = "Dat boar be wantin' his song soon, mon, so quick now." },
+        { id = "h_again2", text = "Da beasts don't mind us talkin'." },
       },
       choices = {
+        { text = "Do the Warsong lumber camps trouble the forest's beasts?", next = "qws_lumber" },
         { text = "Quiet beasts are happy beasts.", next = "BACK", reply = "Dat be true, mon. You learn well.", fx = { align = { light = 1 } } },
         { text = "Beasts need discipline, not coddling.", next = "BACK", reply = "Den keep your own beast, mon, and see how long it stay.", fx = { align = { light = -1 } } },
         { text = "I'd like to use the stables.", next = "BUSINESS" },

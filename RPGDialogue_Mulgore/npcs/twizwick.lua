@@ -42,8 +42,8 @@ P:NPC {
           text = "A gnome! Now there's a customer who already knows which end of the wrench to hold, though your lot use far too many cogs and not nearly enough explosives." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time is money, and I've got plenty of both up here." },
-        { id = "h_again2", text = "Go on, ask, the questions are free and the lessons ain't." },
+        { id = "h_again", text = "Time is money, pal, and I've got plenty of both up here." },
+        { id = "h_again2", text = "Questions are free, but the lessons ain't. Keep 'em comin'." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS" },
@@ -89,7 +89,7 @@ P:NPC {
       lines = { { id = "project_d", text = "A steam-driven plough, pal, for the tauren farmers down below, so they can turn a field in an hour instead of a day. It's had two test runs, and only one of 'em set the field on fire, which in engineering is what we call progress." } },
       choices = {
         { text = "Do the tauren actually want a steam plough?", next = "project_want" },
-        { text = "One fire out of two isn't bad.", next = "BACK", reply = "That's what I said! The farmer was less excited about it, but I'm told he's coming round." },
+        { text = "One fire out of two isn't bad.", next = "BACK", reply = "I said so! The farmer was less excited about it, but I'm told he's coming round." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -133,7 +133,7 @@ P:NPC {
       },
     },
     ve_more = {
-      lines = { { id = "vem_default", text = "Because a Venture contract has more small print than a gnome's diary, pal, and somewhere in it they own your eyebrows. The tauren chase 'em off the lake and they come right back, and I sell 'em nothing, and that's my little protest." } },
+      lines = { { id = "vem_default", text = "Ever read a Venture contract, pal? More small print than a gnome's diary, and somewhere in there they own your eyebrows. The tauren chase 'em off the lake, they come right back, and I sell 'em nothing. That's my little protest." } },
       choices = {
         { text = "That's a good protest.", next = "BACK", fx = { affinity = 1, learn = { "venture_company" } } },
         { text = "Can we turn to something else?", next = "BACK" },

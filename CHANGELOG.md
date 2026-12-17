@@ -2,6 +2,39 @@
 
 All notable changes to RPG Dialogue. The core and each content pack get their own version numbers once they exist (see DESIGN.md §1).
 
+## 0.125.0 (2026-12-17): Small Hours
+- Voice pass: about 2,700 NPC answers that all opened with "Because..." now sound like the person saying them. Dwarves tell you a story, trolls turn it back on you, Forsaken answer dry, goblins talk money, and plenty just state the fact and leave it there. The "if I don't do it, then..." formula is gone too, and about 240 bare "Why do you...?" player questions are worded more naturally.
+- A second voice pass reshaped about 2,200 more answers that still opened the same flat way. Each one now starts somewhere different: an image, a memory, a question back at you, a short verdict, a name.
+- About 2,100 "What else?" and "Go on," lines, the ones people say when you come back to them, now sound like the person saying them: the smith keeps hammering, the goblin watches the clock, the dwarf pulls up a stool. Another ~3,200 return lines followed: the "What else would you like to know?" family, the rest of the "Go on"s, and the "Ask..."/"Speak..." openings that had become the new habit. Only a handful of curt guards and warlords still just say "Speak."
+- When you take a stand, people answer you, not a formula: about 4,200 replies that opened "Then you're...", "That's what..." or "More than..." now agree, argue, laugh, warn or tell you who said the same before you.
+- Migi sneaked into Grommash Hold on a dare, and was carried out by his belt.
+- Orphan Matron Battlewail chooses the bedtime stories the orphans hear.
+- Ox sings old Mulgore hunting songs at the anvil.
+- Mor'vek climbed Fire Plume Ridge once to harden a spear, and lost his eyebrows.
+- Mu'uta explains where his fletching feathers come from.
+- Mylini Frostmoon won't sell moonglaives, and has the scar to explain why.
+- Narm Faulk wonders what has become of the Silver Hand since Lordaeron fell.
+- Nizzik talks about his Venture Company contract.
+- Parqual Fintallas saved what he could from the royal library.
+- Pat has heard all about the Stockade riot, from a schoolgirl's point of view.
+- Pawe Mistrunner tends the spirit fires.
+- A Priestess of Elune in Everlook has come to like the goblins.
+- Qeeju's pens fill up with the beasts the Warsong lumber camps drive out of the trees.
+- Quixxil still hasn't forgiven Umi for the mechanical yeti.
+- Razal'blade explains what a Darkspear eats in the Badlands.
+- Sranda's stock includes salvage off the dead.
+- Renn'az keeps some of the old troll ways.
+- Rifleman Torrig fights a losing war against Silithus sand.
+- Scout Bloodfist once gave water to a dying dwarf.
+- Senior Sergeant Kai'jin caught a starving grunt stealing supplies.
+- Rown Leaftender weighs selling herbs to alchemists against giving them to healers.
+- Saern Priderunner explains the runners' message songs.
+- Sheza Wildmane sells her drums to people who aren't tauren.
+- Sentinel Selarin keeps an eye on the dwarves digging in Darkshore's ruins.
+- Sentinel Shaya once fought one-handed against the Gnarlpine.
+- Sharlindra says what the Dark Lady's court makes of the Horde.
+- Silvaria raised a nightsaber cub, and let her go.
+
 ## 0.124.0 (2026-12-17): Tales by the Fire
 - Denni'ka uses every part of the beast, and offers the heart to the loa.
 - Drull misses his mate and young son at Razor Hill.

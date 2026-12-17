@@ -87,13 +87,13 @@ P:NPC {
         { id = "h_dd_ogres", tags = { "news" }, when = { questDone = TODO_QUEST("The Ogres of Feralas") }, text = "Rok Orhan says you broke the Gordunni outpost for her. Ogres are fine work, but don't forget there are tauren in those hills who need killing more." },
       },
       again = {
-        { id = "h_again", text = "What else? Out with it, {class}; I've horns to count and a report for Belgrom that won't write itself." },
+        { id = "h_again", text = "Out with it, {class}; I've horns to count and a report for Belgrom that won't write itself." },
         { id = "h_again2", text = "More questions? Fine, but make them good ones; I've a camp to guard." },
       },
       choices = {
         { text = "Why does Belgrom hate the Grimtotem?", next = "belgrom" },
         { text = "Who are the Grimtotem?", next = "grimtotem" },
-        { text = "Why horns?", next = "horns" },
+        { text = "Horns? Not heads or ears?", next = "horns" },
         { text = "How do the tauren here feel about this?", next = "camp" },
         { text = "Give me the bounty.", next = "BUSINESS" },
         { text = "Rok Orhan has me fighting ogres. Is that a problem?", next = "dd_ogres", when = { questDone = TODO_QUEST("The Ogres of Feralas") } },
@@ -182,7 +182,7 @@ P:NPC {
     },
 
     horns = {
-      lines = { { id = "ho_default", text = "Because a horn can't be faked, and a tauren doesn't give his up while he's breathing. One horn, one Grimtotem; that's arithmetic even a grunt can do." } },
+      lines = { { id = "ho_default", text = "Try faking a horn sometime. A tauren doesn't give his up while he's breathing. One horn, one Grimtotem. That's arithmetic even a grunt can do." } },
       choices = {
         { text = "That's grim, Krueg.", next = "BACK", fx = { trait = { kind = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
@@ -251,8 +251,8 @@ P:NPC {
           text = "Bones, and nothing more. Well, I suppose a journey this long was never going to end with tea. Thank you for looking, {name}, and for coming back to tell me." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have more answers than this camp has ears for." },
-        { id = "h_again2", text = "Ask on, ask on." },
+        { id = "h_again", text = "I have more answers than this camp has ears for." },
+        { id = "h_again2", text = "More, more! I am only getting started." },
         { id = "h_again_b1", text = "There is more, I hope? My scrolls never ask me anything." },
       },
       choices = {
@@ -269,7 +269,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because the artifacts he carried are older than my people's memory of the Earth Mother, and an old tauren would like to understand the world a little better before he joins her. Also because I am stubborn, which my students call patience to my face." } },
+      lines = { { id = "wh_default", text = "The artifacts he carried are older than my people's memory of the Earth Mother, and an old tauren would like to understand the world a little better before he joins her. Also, I am stubborn. My students call it patience, to my face." } },
       choices = {
         { text = "And what do they call it behind your back?", next = "why_back" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -469,7 +469,7 @@ P:NPC {
     },
     danger_stance = {
       big = true,
-      lines = { { id = "ds_default", text = "Because a rider that fights carries no one home. Some of the braves say I'm too soft, and that the elves should learn to keep their beasts away from ours." } },
+      lines = { { id = "ds_default", text = "A wind rider is for carrying, not for killing, and a rider that fights carries no one home. Some of the braves say I'm too soft, and that the elves should learn to keep their beasts away from ours." } },
       choices = {
         { text = "You're right. Keep the peace in the sky.", next = "BACK", reply = "Thank you, friend. I have flown these clouds for twenty summers, and the riders who go looking for fights are the ones I end up singing for.", fx = { align = { light = 1 } } },
         { text = "The braves are right. Teach the elves a lesson.", next = "BACK", reply = "Perhaps they are, but it is my wind riders who would bleed for the lesson, and I will not give it.", fx = { align = { light = -1 } } },

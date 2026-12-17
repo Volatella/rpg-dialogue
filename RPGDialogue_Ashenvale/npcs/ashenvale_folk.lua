@@ -49,8 +49,8 @@ P:NPC {
           text = "A druid, and awake! You've no idea how rare that seems to me just now. I'm waiting on one of your sort, who's been waking from the Dream for about three months and hasn't quite managed it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've nothing to do but wait, so I may as well talk." },
-        { id = "h_again2", text = "Ask away, while I keep half an eye on the road." },
+        { id = "h_again", text = "Waiting is all I have to do, so I may as well talk." },
+        { id = "h_again2", text = "I'll keep half an eye on the road while we talk." },
       },
       choices = {
         { text = "How did you and Kerlonian meet?", next = "li_met" },
@@ -122,7 +122,7 @@ P:NPC {
       },
     },
     romantic = {
-      lines = { { id = "ro_default", text = "Then you can wait for him next time, and I'll go to the inn at Astranaar. No, I don't mean that, or not entirely, because I'd wait another thousand years if he asked me to, though I'd complain about it." } },
+      lines = { { id = "ro_default", text = "You can wait for him next time, and I'll go to the inn at Astranaar. No, I don't mean that, or not entirely, because I'd wait another thousand years if he asked me to, though I'd complain about it." } },
       choices = {
         { text = "Love that waits is worth more than gold.", next = "BACK", reply = "Is it? I'll remind myself of that the next time he oversleeps by a century. You're kind to say it.", fx = { align = { order = 1 } } },
         { text = "Life is short. Go and drag him here yourself.", next = "BACK", reply = "Ha! If I could drag a druid out of the Dream, I'd have done it long ago. But I like the way you think.", fx = { align = { order = -1 } } },
@@ -254,7 +254,7 @@ P:NPC {
       },
     },
     xdruid = {
-      lines = { { id = "xd_default", text = "Then you'll know why the treants hurt so much to look at. In the Dream they are still whole, green and slow and kind, and it's only here that the sickness has them. If you can, speak to them the old way before you have to strike, because some part of them might hear it." } },
+      lines = { { id = "xd_default", text = "You'll know why the treants hurt so much to look at. In the Dream they are still whole, green and slow and kind, and it's only here that the sickness has them. If you can, speak to them the old way before you have to strike, because some part of them might hear it." } },
       choices = { { text = "I will speak first. Something else.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } } },
     },
     xrace = {
@@ -278,8 +278,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Oh, do stay a little longer! The frogs are good company, but they never ask me anything." },
-        { id = "h_again", text = "What else? I've all day, and the well doesn't mind waiting." },
-        { id = "h_again2", text = "Ask! I like questions. They're like seeds, hehe." },
+        { id = "h_again", text = "I've all day, and the well doesn't mind waiting." },
+        { id = "h_again2", text = "More questions? I like questions. They're like seeds, hehe." },
       },
       choices = {
         { text = "What is Dartol's Rod?", next = "rod" },
@@ -307,7 +307,7 @@ P:NPC {
       lines = { { id = "rs_default", text = "I asked myself that too, all night by the well. But Raene's people are dying out there, and a tool that lets them walk where they couldn't before might save some of them, so I decided yes." } },
       choices = {
         { text = "Dartol's friends hid it for a reason. Be careful.", next = "BACK", reply = "I will, I promise, and I'll watch it closely. Dartol's friends weren't fools.", fx = { align = { order = 1 } } },
-        { text = "A tool that saves lives should be used.", next = "BACK", reply = "That's what I keep telling myself, and it helps to hear it from someone else. Raene's people need every chance.", fx = { align = { order = -1 } } },
+        { text = "A tool that saves lives should be used.", next = "BACK", reply = "It helps to hear it from someone else, because I've been arguing it with myself all week. Raene's people need every chance.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -425,8 +425,8 @@ P:NPC {
           text = "I counted the horns twice, and I felt a little better each time, and then I felt worse. I don't think grief listens to arithmetic." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, I don't like talking about her for long." },
-        { id = "h_again2", text = "Go on. I am listening, and the forest is listening with me." },
+        { id = "h_again", text = "Be quick, please; I don't like talking about her for long." },
+        { id = "h_again2", text = "The forest is listening with me, so say what you will." },
       },
       choices = {
         { text = "Shael'dryn told me about the corruption in her grove.", next = "dd_raene", when = { questDone = TODO_QUEST("Raene's Cleansing") } },
@@ -564,7 +564,7 @@ P:NPC {
       lines = { { id = "ca2_default", text = "Raene Wolfrunner knows, and disapproves, and sends a scout past every few days to see whether I've been eaten. And there's a Horde camp further up the strand, trolls mostly, who must know I'm here and have decided I'm not worth the walk." } },
       choices = {
         { text = "Go back to Astranaar. No relic is worth dying for.", next = "BACK", reply = "You're very sensible, and so is Raene, and I'm going to ignore you both. But I'll move the tent a little, I promise.", fx = { align = { order = 1 } } },
-        { text = "Stay. Nobody found anything by playing safe.", next = "BACK", reply = "That's what I tell the scout every time! She doesn't laugh either.", fx = { align = { order = -1 } } },
+        { text = "Stay. Nobody found anything by playing safe.", next = "BACK", reply = "I tell the scout that every time! She doesn't laugh either.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -600,7 +600,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "Yes? Ask, please, ask, because the alternative is that I go back to listening for splashing." },
         { id = "h_again", text = "Anything else? I'm always glad of someone to talk at." },
-        { id = "h_again2", text = "Go on. I've been talking to the statuette, so you're a welcome change." },
+        { id = "h_again2", text = "You're a welcome change; I've been talking to the statuette." },
       },
       choices = {
         { text = "What was Zoram?", next = "zoram" },
@@ -649,7 +649,7 @@ P:NPC {
     },
 
     risk = {
-      lines = { { id = "ri_default", text = "Because if nobody does, the sea keeps them, and the naga keep them, and everything Zoram knew is lost for another ten thousand years. I'm not brave, I'm only curious, and some days that's the same thing." } },
+      lines = { { id = "ri_default", text = "I'm not brave, only curious, and some days that comes to the same thing. Leave the old things, and the sea keeps them, and the naga keep them, and everything Zoram knew is lost for another ten thousand years." } },
       choices = {
         { text = "That's a good enough reason.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -722,7 +722,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Speak softly." },
-        { id = "h_again2", text = "What else may I do for you, before the next rider comes in?" },
+        { id = "h_again2", text = "Before the next rider comes in, may I do anything more for you?" },
       },
       choices = {
         { text = "A companion left in good hands rests easier.", next = "BACK", reply = "It does. I treat each one as my own.", fx = { align = { light = 1 } } },
@@ -759,7 +759,7 @@ P:NPC {
     good = {
       lines = { { id = "go_default", text = "One who thinks of the beast as a companion and not a weapon. You can tell the difference in the way they call them back; one sort calls, the other sort commands." } },
       choices = {
-        { text = "A companion is an equal. I call mine.", next = "BACK", reply = "Then your beast is lucky, and you'll find it comes back gladly. That's how it should be.", fx = { align = { order = -1 } } },
+        { text = "A companion is an equal. I call mine.", next = "BACK", reply = "Your beast is lucky, and you'll find it comes back gladly. That's how it should be.", fx = { align = { order = -1 } } },
         { text = "A beast needs a firm hand. I command.", next = "BACK", reply = "Then it will obey, and you'll never know what it might have given you freely. Think on that.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

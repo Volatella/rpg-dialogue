@@ -43,8 +43,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because it hatched in the middle of a bidding war, and the winning bidder was frozen stiff before he'd paid, which left me with an unpaid lot and a very confused basilisk. Now the Cartel's rule is that I can't list anything alive, which I think is very unfair to hunters, frankly, and to my commission." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because it hatched in the middle of a bidding war, and now the Cartel won't let me list anything alive. Not that I'd ever list {pet}, of course, so you can stop holding that lead quite so tight, friend." },
+        { id = "xhuntcl_default", text = "A basilisk egg once hatched in the middle of a bidding war, and the winning bidder was frozen stiff before he'd paid, which left me with an unpaid lot and a very confused basilisk. Now the Cartel's rule is that I can't list anything alive, which I think is very unfair to hunters, frankly, and to my commission." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "It hatched in the middle of a bidding war, and now the Cartel won't let me list anything alive. Not that I'd ever list {pet}, of course, so you can stop holding that lead quite so tight, friend." },
       },
       choices = {
         { text = "The Cartel's right. Live beasts shouldn't go up for bidding.", next = "BACK", reply = "Easy for you to say, friend, you weren't the one holding a lot that kept staring at the bidders, but I'll grant the paperwork's simpler now.", fx = { align = { order = 1 } } },
@@ -99,7 +99,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Pelts from beasts that had no business being hunted, eggs from nests that should have hatched, that sort of thing. I don't hunt them, I only sell them, and if I didn't, someone in Booty Bay would, and they'd keep the commission too." } },
+      lines = { { id = "xdruid_default", text = "Pelts from beasts that had no business being hunted, eggs from nests that should have hatched, that sort of thing. I don't hunt them, I only sell them. Turn them away and they'd be on a counter in Booty Bay by Tuesday, with someone else keeping the commission." } },
       choices = {
         { text = "Trade's trade. You didn't kill anything yourself.", next = "BACK", reply = "Exactly what I tell myself every night, pal, and most nights I even believe it before the lamp goes out.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "If no one bought them, no one would hunt them.", next = "BACK", reply = "Maybe so, friend, but folks always buy, because that's what folks do, and I'd rather the commission stayed in Gadgetzan.", fx = { align = { light = 1 } } },
@@ -150,7 +150,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, at the auction house! Are you buying or blessing? Because I've got a few lots that could use a blessing before anyone touches them." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for you, friend? The ledger's open, and it's hungry." },
+        { id = "h_again", text = "The ledger's open, friend, and it's hungry." },
         { id = "h_again2", text = "Still with me? Good, because talking is free, and that makes it the only thing in here that is." },
       },
       choices = {
@@ -180,7 +180,7 @@ P:NPC {
       },
     },
     cut = {
-      lines = { { id = "c_default", text = "Because neutrality costs money, friend, and neutrality's the best product we sell. Somebody has to pay the Bruisers who keep both sides civil, and somebody has to haul your goods across a desert, and that somebody is the commission." } },
+      lines = { { id = "c_default", text = "Who pays the Bruisers who keep both sides civil, friend? Who hauls your goods across a desert? The commission does. Neutrality costs money, and neutrality's the best product we sell." } },
       choices = {
         { text = "Peace between the factions is worth paying for.", next = "BACK", reply = "Now there's a customer who sees the big picture, pal, and you just keep thinking that way every time you see the fee.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sounds like a goblin excuse for gouging.", next = "cut_gouge", fx = { affinity = -1, align = { order = -1 } } },
@@ -301,7 +301,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "You'd be the first mage who offered, and I'd thank you for it, because every bucket you conjure is a bucket off my bill. The heat here kills more animals than the scorpids do, and anyone who'd spare water for a beast that isn't theirs is welcome in my stable." } },
       choices = {
-        { text = "Every creature deserves water in this heat.", next = "BACK", reply = "Then you'll get along with me fine, friend, because that's all I've been saying to the Water Company for years.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every creature deserves water in this heat.", next = "BACK", reply = "We'll get along fine, friend, because I've been saying that to the Water Company for years.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I won't waste spells on animals.", next = "BACK", reply = "No skin off my nose, pal, but if your mount ever needs a bucket, you'll be paying the Water Company like everyone else.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -355,7 +355,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, pal? I've got a raptor that wants its lunch, and it doesn't take credit." },
-        { id = "h_again2", text = "Ask away, but quickly, because the water's warming up while we chat, and warm water's money down the trough." },
+        { id = "h_again2", text = "Quick, because the water's warming up while we chat, and warm water's money down the trough." },
       },
       choices = {
         { text = "How do the beasts in your care feel about this desert?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -488,7 +488,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "That's what I tell my students, and it's true, but I've watched a rogue use blasting powder to open a strongbox and lose half a strongbox, two eyebrows and all the profit. If you want to make things go bang, learn it properly, from someone who still has all his digits and charges a fair rate." } },
+      lines = { { id = "xrogue_default", text = "True, and I tell my students so, but I've watched a rogue use blasting powder to open a strongbox and lose half a strongbox, two eyebrows and all the profit. If you want to make things go bang, learn it properly, from someone who still has all his digits and charges a fair rate." } },
       choices = {
         { text = "Patience and care. That's the right way.", next = "BACK", reply = "Now you sound like one of my good students, friend, and the good ones are the ones who still have eyebrows.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Sometimes you just need things to go bang.", next = "BACK", reply = "Oh, I know that feeling, pal, and I'll sell you the powder, but you'll stand behind the crate when you light it.", fx = { align = { order = -1 } } },
@@ -563,8 +563,8 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest, at the engineering hut! You're the first one who's come here without singed eyebrows, so either you're careful or you're lost." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I've got a fuse burning somewhere, I'm sure of it, and I'd like to be standing near something heavy when I find it." },
-        { id = "h_again2", text = "Go on, ask, buddy, but stand behind the crate while you do; it's cheaper to replace than you." },
+        { id = "h_again", text = "I've got a fuse burning somewhere, pal, I'm sure of it, and I'd like to be standing near something heavy when I find it." },
+        { id = "h_again2", text = "Stand behind the crate while you talk, buddy; it's cheaper to replace than you." },
       },
       choices = {
         { text = "Do your explosions trouble the desert's creatures?", next = "xdruid", when = { class = "DRUID" } },
@@ -589,7 +589,7 @@ P:NPC {
         { id = "s_gnome", when = { race = "Gnome" }, text = "You'll say gnomish, and I'll say goblin, and we'll both be right about half the time. If you want the goblin path anyway, Nixx Sprocketspring is right next door, and he won't tell your friends." } },
       choices = {
         { text = "Explosions are the honest choice.", next = "BACK", reply = "There's a goblin's heart in you, friend, and Nixx will be glad to hear it, so go tell him Buzzek sent you.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "I'd rather build things that work properly.", next = "BACK", reply = "Then you'd better find yourself a gnome, pal, because I've never built anything that worked properly and I'm not about to start.", fx = { affinity = -1, align = { order = 1 } } },
+        { text = "I'd rather build things that work properly.", next = "BACK", reply = "Better find yourself a gnome, pal, because I've never built anything that worked properly and I'm not about to start.", fx = { affinity = -1, align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -684,7 +684,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Up in the hills round the edges, mostly, and in the old troll ruins, which is the trouble, because something always lives on top of the good veins. The deeper you dig the warmer the rock gets, too, and nobody's explained that to me yet." } },
       choices = {
         { text = "Take what the earth offers, and never more.", next = "BACK", reply = "A shaman's way, I suppose, friend, and maybe that's why the earth likes you, but my investors would like a little more than that.", fx = { align = { honor = 1 } } },
-        { text = "Dig it all out. The earth makes more.", next = "BACK", reply = "That's what I like to hear, pal, though between us, I'm not entirely sure it does, and I'd hate to be the one who finds out.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Dig it all out. The earth makes more.", next = "BACK", reply = "Ha! Music to my ears, pal, though between us, I'm not entirely sure it does, and I'd hate to be the one who finds out.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -717,7 +717,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than they should, and the Wastewanders are the worst, because they'll wait until you've dug out a nice vein and then take the whole lot, which is theft, not business. I tell my students to mine fast, mine quiet, and never mine alone." } },
+      lines = { { id = "xapala_default", text = "Too often, and the Wastewanders are the worst, because they'll wait until you've dug out a nice vein and then take the whole lot, which is theft, not business. I tell my students to mine fast, mine quiet, and never mine alone." } },
       choices = {
         { text = "Then I'll guard the miners while they dig.", next = "BACK", reply = "That's mighty kind, friend, and the boys will appreciate it, especially the ones who've been robbed twice this month.", fx = { align = { light = 1 } } },
         { text = "Miners should learn to defend their own claims.", next = "BACK", reply = "They're learning, pal, the hard way, and I'd rather they learned it with a guard watching than a bandit teaching.", fx = { align = { light = -1 } } },
@@ -766,7 +766,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else you want to know, pal, or shall I get back to my ore samples? They're worth more than this conversation, no offense." },
-        { id = "h_again2", text = "Ask, then. My time's not free, pal, but my opinions very nearly are." },
+        { id = "h_again2", text = "My time's not free, pal, but my opinions very nearly are." },
       },
       choices = {
         { text = "Does mining here harm anything still living?", next = "xdruid", when = { class = "DRUID" } },

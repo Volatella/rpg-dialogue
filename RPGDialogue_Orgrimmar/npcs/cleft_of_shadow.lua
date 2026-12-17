@@ -88,8 +88,8 @@ P:NPC {
         { id = "h_rfc", when = { questActive = TODO_QUEST("Hidden Enemies") }, text = "Shenthul, and you've been asking about Ragefire, I hear. The Warchief has good reason to worry about what's festering down there, so keep your blade close when you go." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I have all the time in the world, and none to waste." },
-        { id = "h_again2", text = "Go on. Nobody's listening, I've made sure of it." },
+        { id = "h_again", text = "I have all the time in the world, friend, and none to waste. Choose well." },
+        { id = "h_again2", text = "Nobody's listening; I've made sure of it. Carry on." },
       },
       choices = {
         { text = "What do rogues do for the Horde?", next = "work" },
@@ -115,7 +115,7 @@ P:NPC {
       lines = { { id = "wh_default", text = "Is it? One knife in the dark saves a hundred grunts from dying on a pike wall, and I've never met a grunt who'd rather die honorably than live. Grezz Ragefist, who trains the warriors, disagrees with me loudly, but Grezz has never seen what we prevent." } },
       choices = {
         { text = "A hundred lives saved is worth any shame.", next = "BACK", reply = "There it is, and you'll do well down here. Grezz can shout all he likes, but the grunts live.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "Some victories aren't worth having. Grezz is right.", next = "BACK", reply = "Then you're Grezz's kind, and the Horde needs that too. But don't come to me when the pike wall falls.", fx = { align = { honor = 1 } } },
+        { text = "Some victories aren't worth having. Grezz is right.", next = "BACK", reply = "Grezz's kind, are you? The Horde needs that too, but don't come to me when the pike wall falls.", fx = { align = { honor = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -195,7 +195,7 @@ P:NPC {
   start = "hello",
   nodes = {
     xorig_bdef = {
-      lines = { { id = "xbd_default", text = "Then you know what I spend half my lessons warning against, which is a demon you serve instead of one that serves you. The Blade doesn't forgive deserters, so tell me, do you sleep with your back to the wall these days?" } },
+      lines = { { id = "xbd_default", text = "A pact gone wrong, then, which is exactly what I spend half my lessons warning against: a demon you serve instead of one that serves you. The Blade doesn't forgive deserters, so tell me, do you sleep with your back to the wall these days?" } },
       choices = {
         { text = "Always, and with a knife under my pillow.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "Let them come. I know their tricks now.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
@@ -209,9 +209,9 @@ P:NPC {
         { id = "h_lock40", when = { class = "WARLOCK", minLevel = 40 }, text = "I'm Mirket, and you've lasted long enough that I've stopped keeping a grave dug for you. Show me your hands anyway, because old habits keep old warlocks alive." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, because my next student's late." },
-        { id = "h_again2", text = "Go on, then. I keep a tally of wasted minutes, and I've started a new column for you." },
-        { id = "h_again3", text = "Ask. You've used four minutes so far, which is about average for someone who hasn't been bitten yet." },
+        { id = "h_again", text = "My next student's late, so you may as well have his minutes. Be quick about it." },
+        { id = "h_again2", text = "I keep a tally of wasted minutes, you know, and I've just started a new column for you." },
+        { id = "h_again3", text = "You've used four minutes so far, which is about average for someone who hasn't been bitten yet." },
       },
       choices = {
         { text = "Teach me what you know.", next = "BUSINESS", when = { class = "WARLOCK" } },
@@ -233,7 +233,7 @@ P:NPC {
       },
     },
     tolerate = {
-      lines = { { id = "to_default", text = "Because the Warchief is practical, whatever the shaman whisper in his ear. Every warlock in the Cleft is one the Horde can watch, and one the Searing Blade didn't get to first." } },
+      lines = { { id = "to_default", text = "Better here than in the hills, where nobody sees them. The Warchief is practical, whatever the shaman whisper in his ear: every warlock in the Cleft is one the Horde can watch, and one the Searing Blade didn't get to first." } },
       choices = {
         { text = "Who are the Searing Blade?", next = "searing" },
         { text = "I have another question for you.", next = "BACK" },
@@ -248,7 +248,7 @@ P:NPC {
       },
     },
     searing2 = {
-      lines = { { id = "se2_default", text = "Because if a warlock goes into Ragefire and comes out again, half the city will wonder what she agreed to while she was down there. I send my students in with a warrior and a shaman beside them, so there are witnesses, and I've found that works better than any amount of honesty." } },
+      lines = { { id = "se2_default", text = "Think how it looks. A warlock goes into Ragefire alone, comes out again, and half the city wonders what she agreed to while she was down there. I send my students in with a warrior and a shaman beside them, as witnesses. That works better than any amount of honesty." } },
       choices = { { text = "Witnesses. That's clever.", next = "BACK", reply = "It's arithmetic. A warlock alone is a suspect, and a warlock in a party is a weapon." } },
     },
     demons = {
@@ -263,7 +263,7 @@ P:NPC {
       lines = { { id = "le_default", text = "Then the warlock dies, and usually the warlock deserved it for being careless. I've buried three students who thought they were stronger than they were, and I'll bury more, because the Horde needs the power whether or not it likes the price." } },
       choices = {
         { text = "Power the Horde needs is worth the risk.", next = "BACK", reply = "You understand it, then. Most who come down that ramp pretend they don't.", fx = { align = { light = -1 } } },
-        { text = "No power is worth bargaining with demons.", next = "BACK", reply = "Then you're in the wrong trade and the wrong part of the city, so go back up the ramp.", fx = { affinity = -1, align = { light = 1 } } },
+        { text = "No power is worth bargaining with demons.", next = "BACK", reply = "No power at all? Wrong trade and wrong part of the city, so go back up the ramp.", fx = { affinity = -1, align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -299,7 +299,7 @@ P:NPC {
       lines = { { id = "st_default", text = "Honesty, which is rarer down here than talent. So I'll ask you what I ask every pupil who comes down these steps: why would anyone want a power that can eat them alive?" } },
       choices = {
         { text = "To protect the Horde, whatever it costs me.", next = "st_protect", fx = { trait = { brave = 1 }, align = { honor = 1 } } },
-        { text = "Because I want it, and I'm not ashamed of that.", next = "st_want", fx = { affinity = 1, trait = { honest = 1 }, align = { honor = -1 } } },
+        { text = "I want it, and I'm not ashamed of that.", next = "st_want", fx = { affinity = 1, trait = { honest = 1 }, align = { honor = -1 } } },
         { text = "I don't want it. I'm only curious.", next = "st_curious", fx = { trait = { curious = 1 } } },
       },
     },
@@ -318,7 +318,7 @@ P:NPC {
     lock_slip = {
       lines = { { id = "ls_default", text = "Once is a lesson and twice is a funeral, so tell me you drew a fresh circle afterward instead of shouting at it. The void doesn't care how loud you are, only how sure." } },
       choices = {
-        { text = "I drew a fresh one, and bound it again.", next = "BACK", reply = "Then you'll do. Most of them run to Kurgul crying instead, and Kurgul feeds them tea." },
+        { text = "I drew a fresh one, and bound it again.", next = "BACK", reply = "Fresh and bound again? You'll do. Most of them run to Kurgul crying instead, and Kurgul feeds them tea." },
         { text = "I shouted at it, honestly.", next = "BACK", reply = "Of course you did. Draw a hundred circles tonight, and don't come back until your wrist aches." },
       },
     },
@@ -341,7 +341,7 @@ P:NPC {
       },
     },
     steed2 = {
-      lines = { { id = "fs2_default", text = "Because it was bred in the Nether to carry Legion riders to war, and carrying you is the nearest thing to war it can find. Don't mistake its eagerness for loyalty; it would carry a doomguard just as happily, and probably faster." } },
+      lines = { { id = "fs2_default", text = "Ha! Ask the Nether that bred it. It was made to carry Legion riders to war, and carrying you is the nearest thing to war it can find. Don't mistake its eagerness for loyalty. It would carry a doomguard just as happily, and probably faster." } },
       choices = { { text = "Let's talk about something else.", next = "BACK" } },
     },
     doom = {
@@ -357,7 +357,7 @@ P:NPC {
       lines = { { id = "do2_default", text = "It's arithmetic with a die in the middle, which is the worst kind. A doomguard can break a line that would kill twenty grunts, and the ritual costs one warlock, and I've never once been able to make those numbers feel right. What would you do?" } },
       choices = {
         { text = "One life for twenty is a fair trade.", next = "BACK", reply = "The sums agree with you. I'm only telling you the sums won't help you sleep.", fx = { align = { light = -1 } } },
-        { text = "I won't ask friends to stand in that circle.", next = "BACK", reply = "Then you'll never call one, and the Horde may pay for your scruples one day. I'm not sure that's wrong.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I won't ask friends to stand in that circle.", next = "BACK", reply = "Scruples like that mean you'll never call one, and the Horde may pay for them one day. I'm not sure that's wrong.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -434,8 +434,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? My grimoires don't like being left open." },
-        { id = "h_again2", text = "Go on, I'm listening, and so is your demon, though it'll pretend it isn't." },
-        { id = "h_again3", text = "Ask away. The Duke of Ashes used to interrupt at this point, but he's not here, thank the ancestors." },
+        { id = "h_again2", text = "There's more? I'm listening, and so is your demon, though it'll pretend it isn't." },
+        { id = "h_again3", text = "The Duke of Ashes used to interrupt at this point, but he's not here, thank the ancestors. Carry on." },
       },
       choices = {
         { text = "Show me your grimoires.", next = "BUSINESS", when = { class = "WARLOCK" } },
@@ -494,7 +494,7 @@ P:NPC {
       },
     },
     names_why = {
-      lines = { { id = "nw_default", text = "Because a demon whose name you remember behaves a little better, the way a whelp does when you know its mother. They hate it, of course, which is half the reason I do it." } },
+      lines = { { id = "nw_default", text = "They hate it, and that's half the reason I do it. A demon whose name you remember behaves a little better, the way a whelp does when you know its mother." } },
       choices = { { text = "Back to the other questions.", next = "BACK" } },
     },
     duke = {
@@ -644,7 +644,7 @@ P:NPC {
       lines = { { id = "ho_default", text = "So is dying, friend, and the Alliance doesn't send their soldiers home just because ours fight fair. A poisoned blade ends a fight quicker, and quicker means fewer orcs coming home on a stretcher." } },
       choices = {
         { text = "A quick end is a mercy to both sides.", next = "BACK", reply = "It is, and you see it plainer than most grunts do. Fewer stretchers for everybody.", fx = { align = { honor = -1 } } },
-        { text = "I'd rather win clean or not at all.", next = "BACK", reply = "Then you'll win less often and bury more grunts. I've never found honor much comfort at a graveside.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather win clean or not at all.", next = "BACK", reply = "Clean wins are rarer than you think, and the grunts pay for them. I've never found honor much comfort at a graveside.", fx = { align = { honor = 1 } } },
         { text = "Who taught you poisons?", next = "teacher" },
       },
     },
@@ -673,7 +673,7 @@ P:NPC {
       },
     },
     af_alliance = {
-      lines = { { id = "aa_default", text = "Then you'll want something quick, because the Alliance wears thick plate and runs to its priests. Come back when you know the job, and I'll have the pieces waiting." } },
+      lines = { { id = "aa_default", text = "Something quick, then, because the Alliance wears thick plate and runs to its priests. Come back when you know the job, and I'll have the pieces waiting." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     af_none = {
@@ -700,7 +700,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     alchemist = {
-      lines = { { id = "al_default", text = "Then you know already that the difference between a cure and a poison is mostly how much you pour. Don't let anyone in the Drag tell you otherwise, because they've never had to measure anything that bites back." } },
+      lines = { { id = "al_default", text = "An alchemist already knows the difference between a cure and a poison is mostly how much you pour. Don't let anyone in the Drag tell you otherwise, because they've never had to measure anything that bites back." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     apothecary = {
@@ -753,7 +753,7 @@ P:NPC {
       },
     },
     hg_ch_seal = {
-      lines = { { id = "hg_ch_seal_l", text = "Because Orgrimmar sits on top of a great hole full of fire, and nobody can seal a mountain. The Warchief says it's watched, and it is, by me mostly, because I'm the one sitting next to it." } },
+      lines = { { id = "hg_ch_seal_l", text = "Seal a mountain? You try it. Orgrimmar sits on top of a great hole full of fire. The Warchief says it's watched, and it is, by me mostly, since I'm the one sitting next to it." } },
       choices = {
         { text = "So you're the Horde's guard on the chasm, then.", next = "BACK", reply = "For no pay and a bad back, aye. Buy some candles, and I'll call that a wage.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -767,7 +767,7 @@ P:NPC {
       },
     },
     hg_ch_guards = {
-      lines = { { id = "hg_ch_guards_l", text = "That's what I've told every captain who walks past, and they all nod and none of them go. When they finally do it, I'll sell them torches at cost, and I've never said that to anyone before." } },
+      lines = { { id = "hg_ch_guards_l", text = "I've told every captain who walks past the same, and they all nod and none of them go. When they finally do it, I'll sell them torches at cost, and I've never said that to anyone before." } },
       choices = {
         { text = "I'll hold you to that price.", next = "BACK", reply = "You won't, because you're not a captain. Nice try, though." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
@@ -803,7 +803,7 @@ P:NPC {
       },
     },
     cleft = {
-      lines = { { id = "cl_default", text = "Because nobody in the Drag wanted me next to their stall, with the smell of the powders. Down here everybody smells odd anyway, so I fit in nicely." } },
+      lines = { { id = "cl_default", text = "Sniff the air, friend. My powders stink, and nobody in the Drag wanted me next to their stall. Down here everybody smells odd anyway, so I fit in nicely." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     worst = {
@@ -823,7 +823,7 @@ P:NPC {
       },
     },
     count = {
-      lines = { { id = "ct_default", text = "Because the Cleft has more light fingers than anywhere in Orgrimmar, and half of Shenthul's students practice on my counter. I've never shorted a customer by a single grain, and I'll be cursed before I let anyone short me." } },
+      lines = { { id = "ct_default", text = "Half of Shenthul's students practice on my counter, that's why. The Cleft has more light fingers than anywhere in Orgrimmar. I've never shorted a customer by a single grain, and I'll be cursed before I let anyone short me." } },
       choices = {
         { text = "Have you told Shenthul?", next = "count_shenthul" },
         { text = "I have another question for you.", next = "BACK" },

@@ -115,7 +115,7 @@ P:Views { topic = "loramus", views = {
     { id = "b", when = { race = "NightElf" }, text = "Perhaps. The demon hunters gave their eyes and their peace to that war, and your people still do not know how to thank them, or whether they should." },
   } },
   { id = "tainted", text = "Anyone who keeps demons on a leash is half a demon himself.", fx = { opinion = { loramus = "distrust" }, trait = { pious = 1 }, align = { order = -1, light = 1 } }, replies = {
-    { id = "a", text = "That's what most folk say, and they keep clear of his island. I can't say they're wrong to.", fx = { affinity = 1 } },
+    { id = "a", text = "Can't blame you. Most folk keep clear of his island, and I can't say they're wrong to.", fx = { affinity = 1 } },
     { id = "b", text = "Maybe more than half, these days. He'd tell you it's the price of the work, and then he'd change the subject." },
   } },
   { id = "learn", text = "I'd like to hear what he knows. The Legion isn't finished with us.", fx = { opinion = { loramus = "trust" }, trait = { curious = 1 } }, replies = {
@@ -203,7 +203,7 @@ P:Views { topic = "abyssal_council", views = {
 
 P:Views { topic = "natalia", views = {
   { id = "pity", text = "She wasn't evil. Something got inside her head at that crystal.", fx = { opinion = { natalia = "pity" }, trait = { kind = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "That's what her husband tells himself, and I hope it's true. She was a good woman before Hive'Regal.", fx = { affinity = 1 } },
+    { id = "a", text = "Her husband tells himself so, and I hope it's true. She was a good woman before Hive'Regal.", fx = { affinity = 1 } },
     { id = "b", text = "Maybe, but the cult that has her now doesn't care whose fault it was, and neither do the people they've killed." },
   } },
   { id = "stop", text = "Whatever she was, she's dangerous now. She has to be stopped.", fx = { opinion = { natalia = "hate" }, trait = { stern = 1 }, align = { light = -1, order = 1 } }, replies = {
@@ -311,7 +311,7 @@ P:Views { topic = "scourge", views = {
     { id = "b", text = "Plenty were. Some woke up and the rest still march for the Lich King, and that's the only difference between the Forsaken and the Scourge." },
   } },
   { id = "victims", text = "Each of those ghouls was somebody's neighbor once, and that's horrible.", fx = { opinion = { scourge = "pity" }, trait = { kind = 1 }, align = { light = 1, order = -1 } }, replies = {
-    { id = "a", text = "That's what breaks the new recruits, more than the fighting does: recognizing the farmer from the next village over." },
+    { id = "a", text = "Aye, and it breaks the new recruits more than the fighting does: recognizing the farmer from the next village over." },
     { id = "b", text = "Remember that, but strike anyway. Pity won't stop a ghoul, and they'd want you to put them down." },
   } },
   { id = "fear", text = "The Plague is still spreading. The Scourge could take Kalimdor next.", fx = { opinion = { scourge = "fear" }, trait = { cautious = 1 }, align = { order = 1 } }, replies = {
@@ -406,7 +406,7 @@ P:Views { topic = "stratholme", views = {
     { id = "b", text = "It's been tried, more than once. Even the Scarlets only hold a corner of it, and they're half mad from the effort." },
   } },
   { id = "mercy", text = "He killed a city before the Plague could take it. Maybe that was mercy.", fx = { opinion = { stratholme = "doubt" }, trait = { skeptical = 1 }, align = { light = -1, order = 1 } }, replies = {
-    { id = "a", text = "That's what he told himself, I've no doubt. Uther didn't think so, and neither did Jaina.", fx = { affinity = -1 } },
+    { id = "a", text = "He told himself so, I've no doubt. Uther didn't think so, and neither did Jaina.", fx = { affinity = -1 } },
     { id = "b", text = "Maybe, but there were children in that city who hadn't eaten the grain. Mercy has to be careful about who it kills." },
   } },
   { id = "avoid", text = "There's nothing left in Stratholme worth dying for.", fx = { opinion = { stratholme = "fear" }, trait = { cautious = 1 } }, replies = {
@@ -436,7 +436,7 @@ P:Views { topic = "internment", views = {
     { id = "b", text = "Lok'tar, {class}. Remember them always, but never let the memory make you a slave again." },
   } },
   { id = "cruel", when = { faction = "Horde" }, text = "Locking up a people and calling it peace is the Alliance all over.", fx = { opinion = { internment = "hate" }, trait = { stern = 1 }, align = { order = -1 } }, replies = {
-    { id = "a", text = "That's what Thrall saw, and why he burned Durnholde. The humans called it mercy, but it was a cage with rations.", fx = { affinity = 1 } },
+    { id = "a", text = "Thrall saw it the same way, and it's why he burned Durnholde. The humans called it mercy, but it was a cage with rations.", fx = { affinity = 1 } },
     { id = "b", when = { race = "Tauren" }, text = "Even a wild kodo will die in a pen, given time. The humans did not understand what they were doing to the orcs." },
   } },
   { id = "needed", when = { faction = "Alliance" }, text = "After the Second War, the camps were the only sane choice Lordaeron had.", fx = { opinion = { internment = "necessary" }, trait = { practical = 1 }, align = { order = 1 } }, replies = {

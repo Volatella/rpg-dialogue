@@ -174,7 +174,7 @@ P:NPC {
     },
 
     noble = {
-      lines = { { id = "no_default", text = "Then you'll know there was always someone like me just behind the door, listening for the bell. I hope you were kind to yours; most of the families were, and the ones who weren't, we remembered." } },
+      lines = { { id = "no_default", text = "You'll know there was always someone like me just behind the door, listening for the bell. I hope you were kind to yours; most of the families were, and the ones who weren't, we remembered." } },
       choices = {
         { text = "I tried to be. I hope I was.", next = "BACK", fx = { affinity = 1 } },
         { text = "I barely noticed them, to tell the truth.", next = "BACK", fx = { affinity = -1 } },

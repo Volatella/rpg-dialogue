@@ -96,7 +96,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask? I can watch that tower and talk at once." },
-        { id = "h_again2", text = "Speak. The tower will keep while we talk." },
+        { id = "h_again2", text = "The tower will keep while we talk." },
       },
       choices = {
         { text = "Do you think Xylem is dangerous?", next = "danger" },
@@ -119,7 +119,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the Highborne were cautious too, at the beginning. My people learned what follows from ten thousand years of mourning it, and so we watch even those who mean well." } },
+      lines = { { id = "w_default", text = "Caution is how it always begins; the Highborne were cautious too, at first. My people learned what follows by mourning it for ten thousand years, and so we watch even those who mean well." } },
       choices = { { text = "There's another matter I'd like to raise.", next = "BACK" } },
     },
     coast = {
@@ -226,7 +226,7 @@ P:NPC {
     ydrake = {
       lines = { { id = "ydrake_x", text = "His name was Halden. He came back, mostly. He lost an arm and most of his nerve, and went home to Lakeshire. The Archmage sent a letter of condolence, which was three lines long. I've wondered if I'll be next." } },
       choices = {
-        { text = "A good apprentice learns patience before power.", next = "BACK", reply = "That's what the Archmage says, almost word for word. I'm still learning it.", fx = { align = { order = 1 } } },
+        { text = "A good apprentice learns patience before power.", next = "BACK", reply = "The Archmage says it almost word for word. I'm still learning it.", fx = { align = { order = 1 } } },
         { text = "Power first. Patience is for people without talent.", next = "BACK", reply = "The Archmage would turn you into a newt for saying that. I'm only half joking.", fx = { align = { order = -1 } } },
         { text = "Then leave, before you are.", next = "yleave" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -236,7 +236,7 @@ P:NPC {
       lines = { { id = "yleave_x", text = "Leave? And give up the finest teacher in Kalimdor? It's tempting, some nights. What would you do in my place, stay and learn, or leave and live?" } },
       choices = {
         { text = "Stay. Great knowledge comes at great risk.", next = "BACK", reply = "Yes. That's what I tell myself. I'll finish my ward, then.", fx = { align = { order = 1 } } },
-        { text = "Leave. No teacher is worth your life.", next = "BACK", reply = "That's what Halden said, the night he left. I'll think on it.", fx = { align = { order = -1 } } },
+        { text = "Leave. No teacher is worth your life.", next = "BACK", reply = "Halden thought so too, the night he left. I'll think on it.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

@@ -54,14 +54,14 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Not this month, because they're mending more than they're making. A tabard that's been in a fight is a tabard that needs thread, and the militia's tabards have been in a lot of fights." } },
       choices = {
         { text = "Then I'll buy some thread and mend my own.", next = "BACK", reply = "That's the spirit, and you'll find my thread holds better than the militia's tailoring. Mind the needle.", fx = { align = { order = 1 } } },
-        { text = "I'll get a new tabard when this one's done.", next = "BACK", reply = "Then you'll be back for thread soon after, I'd wager. Tabards don't last long on this hill.", fx = { align = { order = -1 } } },
+        { text = "I'll get a new tabard when this one's done.", next = "BACK", reply = "Back for thread soon after, I'd wager. Tabards don't last long on this hill.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "More than anyone, because the Goretusk hides sell in Stormwind if they're cured right. My salt goes to the hunters or to Salma's kitchen, and I can never decide which matters more." },
+        { id = "xhuntcl_default", text = "The hunters, mostly, because the Goretusk hides sell in Stormwind if they're cured right. My salt goes to them or to Salma's kitchen, and I can never decide which matters more." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} keeps sniffing at my salt. Good thing it's not the dye, or we'd both be blue." },
       },
       choices = {
@@ -74,7 +74,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Mage robes, is it? You'll want the dyed linen, then, since the Stormwind tailors swear the colour holds an enchantment better, though I've never seen a scrap of proof. I'll sell it to you either way, and gladly." } },
       choices = {
         { text = "Proof matters. I'll test it before I believe it.", next = "BACK", reply = "A careful customer, and a rare one. Test away, and let me know if the tailors were lying.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If it feels right, it works. That's half of magic.", next = "BACK", reply = "Then you'll like the blue, which feels very magical, I'm told. I'll wrap it for you.", fx = { align = { order = -1 } } },
+        { text = "If it feels right, it works. That's half of magic.", next = "BACK", reply = "You'll like the blue, which feels very magical, I'm told. I'll wrap it for you.", fx = { align = { order = -1 } } },
         { text = "How's trade on the hill?", next = "thread" },
       },
     },
@@ -132,7 +132,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a crate to unpack, if it hasn't been robbed." },
-        { id = "h_again2", text = "Go on. I'm counting spools, but I can count and listen." },
+        { id = "h_again2", text = "I'm counting spools, but I can count and listen." },
       },
       choices = {
         { text = "Show me your goods.", next = "BUSINESS" },
@@ -254,8 +254,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because mine's from the coast and his is from a wagon, and mine doesn't have dirt in it. A hide cured with dirty salt goes off in a week, and then you'll come back to me anyway, so save yourself the walk." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because mine's from the coast and his is from a wagon, and mine doesn't have dirt in it. Your {pet} keeps nosing at my stall, mind, and if it eats anything, you're paying for it." },
+        { id = "xhuntcl_default", text = "Coast salt against wagon salt, and his comes with the dirt thrown in. A hide cured with dirty salt goes off in a week, and then you'll come back to me anyway, so save yourself the walk." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Mine's from the coast and his comes off a wagon, dirt and all. Your {pet} keeps nosing at my stall, mind, and if it eats anything, you're paying for it." },
       },
       choices = {
         { text = "I'll buy the good salt. The hides deserve it.", next = "BACK", reply = "Good choice, and you'll thank me when the hides fetch a fair price. Clean salt, clean coin.", fx = { align = { order = 1 } } },
@@ -317,7 +317,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Haggling's thirsty work, and I've had no water since dawn." },
-        { id = "h_again2", text = "Go on, I'm listening, though not to offers below cost." },
+        { id = "h_again2", text = "I'm listening, though not to offers below cost." },
       },
       choices = {
         { text = "Show me your goods.", next = "BUSINESS" },
@@ -337,7 +337,7 @@ P:NPC {
     },
     price = {
       big = true,
-      lines = { { id = "p_default", text = "Because one wagon in two gets here, and someone has to pay for the other one. Christopher eats his losses and calls it kindness. I'd rather still be selling next year." } },
+      lines = { { id = "p_default", text = "Every other wagon never arrives, and someone has to pay for it. Christopher eats his losses and calls it kindness. I'd rather still be selling next year." } },
       choices = {
         { text = "Hard roads cost coin. Your price is fair.", next = "BACK", reply = "It is, and I'm glad someone says so. Christopher will learn eventually.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Then I'll buy from Christopher and let him eat the loss.", next = "BACK", reply = "Then he'll go broke, and you'll be back here. Your choice.", fx = { align = { honor = -1 }, affinity = -1, trait = { greedy = 1 } } },
@@ -418,13 +418,13 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Raids and fire and men falling off them, and some of them don't settle now when they hear steel. A warrior who rides one will need a soft hand, because they've been through as much as their riders." } },
       choices = {
-        { text = "I'll ride gently. They've earned it.", next = "BACK", reply = "Then you'll get the best ride out of them they've got. They know a kind hand.", fx = { align = { honor = 1 } } },
+        { text = "I'll ride gently. They've earned it.", next = "BACK", reply = "They'll give you the best ride they've got. They know a kind hand.", fx = { align = { honor = 1 } } },
         { text = "A horse should be used to steel. I'll ride hard.", next = "BACK", reply = "They'll throw you, then, and I'll not blame them. Gently, or not at all.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "Then you're quieter than the Defias, who've been trying to rob my stable since spring and never once got past the old grey mare. She bites, and she knows a stranger's step." } },
+      lines = { { id = "xro_default", text = "Quieter than the Defias, at least, who've been trying to rob my stable since spring and never once got past the old grey mare. She bites, and she knows a stranger's step." } },
       choices = {
         { text = "I'd never steal a farmer's horse.", next = "BACK", reply = "Good, because the grey mare would make sure you didn't. She's a fine judge of character.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Good mare. I'd have tried the back gate.", next = "BACK", reply = "The back gate has a goose, friend, and the goose is worse than the mare. I'll take that as a compliment.", fx = { align = { honor = -1 } } },
@@ -459,9 +459,9 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Go on, then, and talk low, because the grey in the end stall was at Moonbrook when the Defias burned it and he's not forgotten the smell. If you can get him to eat from your hand, you'll have done more than I have in a month." } },
+      lines = { { id = "xdruid_default", text = "Talk low, then, because the grey in the end stall was at Moonbrook when the Defias burned it and he's not forgotten the smell. If you can get him to eat from your hand, you'll have done more than I have in a month." } },
       choices = {
-        { text = "He served the militia. He's earned whatever time he needs.", next = "BACK", reply = "That's what I've been telling Gryan, and it's good to hear from someone who knows beasts. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "He served the militia. He's earned whatever time he needs.", next = "BACK", reply = "I've been telling Gryan so, and it's good to hear from someone who knows beasts. Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A horse that bolts gets riders killed. Retire him.", next = "BACK", reply = "Retire him, aye, but not put him down. He'll rest here as long as I do.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -483,7 +483,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Gently, though; they're listening." },
-        { id = "h_again2", text = "Go on. I'll keep brushing while you talk." },
+        { id = "h_again2", text = "Talk while I brush; the horse doesn't mind." },
       },
       choices = {
         { text = "The stable, please.", next = "BUSINESS" },
@@ -584,7 +584,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because there isn't any, not since the Defias burned the fields and the farmers fled. I buy flour from Elwynn and bake it here, and every loaf reminds me what we lost." } },
+      lines = { { id = "xwarcl_default", text = "What Westfall wheat? The Defias burned the fields and the farmers fled. I buy flour from Elwynn and bake it here, and every loaf reminds me what we lost." } },
       choices = {
         { text = "I'll fight so Westfall grows its own wheat again.", next = "BACK", reply = "Do that, and I'll bake you the first loaf of Westfall wheat in years. Light knows I'd like to.", fx = { align = { honor = 1 } } },
         { text = "Elwynn flour is good enough. Let the past go.", next = "BACK", reply = "It's good flour, but it's not ours. I'll not let go just yet.", fx = { align = { honor = -1 } } },
@@ -665,7 +665,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The next batch won't knead itself." },
-        { id = "h_again2", text = "Go on. Have a crust while you think." },
+        { id = "h_again2", text = "Have a crust while you think." },
       },
       choices = {
         { text = "Let me buy some bread.", next = "BUSINESS" },
@@ -757,8 +757,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Anything else? Say it in fewer words, and stay below the grass line." },
-        { id = "hello_again2", text = "Go on, and keep it low." },
-        { id = "hello_again3", text = "Ask." },
+        { id = "hello_again2", text = "Keep it low, and tell me the rest." },
+        { id = "hello_again3", text = "Something more?" },
       },
       choices = {
         { text = "What's so important about that tower?", next = "tower" },
@@ -942,8 +942,8 @@ P:NPC {
         { id = "hello_2", when = { questDone = TODO_QUEST("The Defias Brotherhood") }, text = "Protector Bialon, People's Militia. So the traitor kept his word, and you saw to the rest. I was wrong about him, by a little. I'd have stood here another year to be wrong like that." },
       },
       again = {
-        { id = "hello_again1", text = "What else? I'm watching him, but I can listen." },
-        { id = "hello_again2", text = "Go on." },
+        { id = "hello_again1", text = "I'm watching him, but I can listen." },
+        { id = "hello_again2", text = "Yes?" },
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
@@ -990,7 +990,7 @@ P:NPC {
     traitor = {
       big = true,
       lines = {
-        { id = "traitor_1", text = "That's what I said to Stoutmantle. He said a man who's done wrong has to be let turn round somewhere, or he never will. I don't know that I agree. But I've not put my spear through the fellow, so I suppose I've agreed that far." },
+        { id = "traitor_1", text = "I said as much to Stoutmantle. He said a man who's done wrong has to be let turn round somewhere, or he never will. I don't know that I agree. But I've not put my spear through the fellow, so I suppose I've agreed that far." },
       },
       choices = {
         { text = "Stoutmantle's right. People must be allowed to change.", next = "BACK", reply = "Maybe so. It's a hard thing to grant the man who burned your barn.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -1071,7 +1071,7 @@ P:NPC {
         { id = "q7_word_l0", text = "You tell me, then, since you've looked at him. Will he lead us true, or into a ditch full of his old friends?" },
       },
       choices = {
-        { text = "True. He fears them more than us.", next = "q7_word2", fx = { trait = { kind = 1 } }, reply = "That's what Stoutmantle said, near enough." },
+        { text = "True. He fears them more than us.", next = "q7_word2", fx = { trait = { kind = 1 } }, reply = "Stoutmantle said the same, near enough." },
         { text = "Watch him at every turn.", next = "q7_word2", fx = { trait = { cautious = 1 } }, reply = "Now you sound like me, and I'm glad of the company." },
         { text = "I'd trust him as far as I trust myself.", next = "q7_word2", when = { class = "ROGUE" }, fx = { trait = { witty = 1 } }, reply = "And how far's that, I wonder?" },
       },
@@ -1130,7 +1130,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else? I can talk, so long as I keep looking." },
-        { id = "hello_again2", text = "Go on. My eyes are busy, but my ears aren't." },
+        { id = "hello_again2", text = "My eyes are busy, but my ears aren't." },
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
@@ -1180,7 +1180,7 @@ P:NPC {
         { id = "watching_1", text = "No, it won't. But Stoutmantle can't be everywhere with sixty militia, and I can tell him where to be. Twice this month a patrol's reached a farm before the Defias did, because I saw their dust." },
       },
       choices = {
-        { text = "Knowing where to strike is half the battle.", next = "BACK", reply = "That's what Stoutmantle says. I'm glad it sounds true from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Knowing where to strike is half the battle.", next = "BACK", reply = "Stoutmantle says so too. I'm glad it sounds true from someone else.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "You're hiding on a tower while others fight.", next = "BACK", reply = "I've said that to myself, on quiet days. Then I see dust, and I've no time for it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1315,8 +1315,8 @@ P:NPC {
         { id = "hello_2", when = { questDone = TODO_QUEST("The People's Militia") }, text = "Protector Dutfield, and you've fought the Defias for Stoutmantle already, I hear. Then you've done more than half the folk on this hill. Shake my hand; I'd like to be able to say I had." },
       },
       again = {
-        { id = "hello_again1", text = "What else? I've a moment before the next one comes sniffing." },
-        { id = "hello_again2", text = "Go on, friend." },
+        { id = "hello_again1", text = "I've a moment before the next one comes sniffing." },
+        { id = "hello_again2", text = "There's more? Speak, friend." },
         { id = "hello_again3", text = "Aye, ask!" },
       },
       choices = {
@@ -1504,7 +1504,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Anything else? Speak up, friend; there's a farmer behind you with a grievance and muddy boots." },
-        { id = "hello_again2", text = "Go on, but briefly." },
+        { id = "hello_again2", text = "Briefly, then. The Protector has a great deal to do." },
         { id = "hello_again3", text = "Yes?" },
       },
       choices = {
@@ -1617,7 +1617,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right on every count.", next = "q7_read2", reply = "I usually am, and it's a lonely sort of gift." },
-        { text = "You're wrong this time, Gariel.", next = "q7_read2", reply = "Then you're a better liar than most, and I'll remember that too." },
+        { text = "You're wrong this time, Gariel.", next = "q7_read2", reply = "A better liar than most, then, and I'll remember that too." },
       },
     },
     q7_read2 = {
@@ -1760,8 +1760,8 @@ P:NPC {
         { id = "h_inn", when = { atInn = true, timeOfDay = "night" }, text = "The innkeeper lets me keep my samples on this table if I buy supper. It's the best arrangement I've made since I came to Westfall." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I'll answer while I label these." },
-        { id = "h_again2", text = "Go on. I can talk and write at the same time, though my handwriting suffers for it." },
+        { id = "h_again", text = "Let me label these while you talk." },
+        { id = "h_again2", text = "I can talk and write at the same time, though my handwriting suffers for it." },
       },
       choices = {
         { text = "What makes you think it's poison and not drought?", next = "poison" },
@@ -1808,7 +1808,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "wy_default", text = "Because sick land doesn't stay where it's put. What runs into these wells runs into the sea, and what's in the sea ends up on every table in Stormwind. I'd rather catch it here than read about the famine later." },
+        { id = "wy_default", text = "What's in these wells runs into the sea, and what's in the sea ends up on every table in Stormwind. Sick land doesn't stay where it's put. I'd rather catch it here than read about the famine later." },
       },
       choices = {
         { text = "The land comes first. Folk can always farm elsewhere.", next = "BACK",

@@ -84,8 +84,8 @@ P:NPC {
           text = "Horde, are ye? A week ago I'd have reached for my pick, but I can't lift it now, and the dead at that altar don't care whose side ye're on." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, but I may drift off in the middle of yer question." },
-        { id = "h_again2", text = "Go on, then, while I've still got breath for it." },
+        { id = "h_again", text = "Mind, I may drift off in the middle o' yer question." },
+        { id = "h_again2", text = "While I've still got breath for it, aye." },
       },
       choices = {
         { text = "What happened to your unit?", next = "unit" },
@@ -183,7 +183,7 @@ P:NPC {
       },
       choices = {
         { text = "Lathoric dies for this. No mercy.", next = "BACK", reply = "Aye, an' I'll no' weep for him. Just mind the beast when its master falls.", fx = { align = { honor = -1 } } },
-        { text = "He'll face Ironforge's justice if he yields.", next = "BACK", reply = "More than he gave us, an' more than I'd give him. But ye're a better soul than me, an' I'll no' argue.", fx = { align = { honor = 1 } } },
+        { text = "He'll face Ironforge's justice if he yields.", next = "BACK", reply = "Aye, an' that's more than he gave us, an' more than I'd give him. But ye're a better soul than me, an' I'll no' argue.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },

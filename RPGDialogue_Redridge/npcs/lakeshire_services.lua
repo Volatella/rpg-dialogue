@@ -46,7 +46,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, love? I've hay to fork." },
-        { id = "h_again2", text = "Go on, ask, love, only mind the straw and the goat." },
+        { id = "h_again2", text = "Mind the straw and the goat, love." },
       },
       choices = {
         { text = "I'd like to stable a beast.", next = "BUSINESS", when = { class = "HUNTER" } },
@@ -81,7 +81,7 @@ P:NPC {
         { text = "Those workers should be braver.", next = "BACK", fx = { align = { honor = 1 } },
           reply = "Easy to say from this side of the water, love, but I'll pass it on." },
         { text = "I'd down tools too. No wage is worth an orc arrow.", next = "BACK", fx = { align = { honor = -1 } },
-          reply = "That's what they tell Oslow, word for word. You'd fit right in." },
+          reply = "They tell Oslow that, word for word. You'd fit right in." },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -109,7 +109,7 @@ P:NPC {
       },
     },
     st_left = {
-      lines = { { id = "stl_default", text = "More than you'd think, love, in a place like Redridge. I keep them as long as I can and find them homes when I can't, and there's a boar out at the Jainrose place that used to belong to a very brave woman." } },
+      lines = { { id = "stl_default", text = "Oh, a good many, love, in a place like Redridge. I keep them as long as I can and find them homes when I can't, and there's a boar out at the Jainrose place that used to belong to a very brave woman." } },
       choices = {
         { text = "That's kind of you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -230,10 +230,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Ask, and I'll keep half an eye on the bridge while you do." },
-        { id = "h_again2", text = "Ask away, I'm just restocking." },
+        { id = "h_again2", text = "I'm just restocking." },
       },
       choices = {
-        { text = "Folk under siege deserve a fair price more than anyone.", next = "BACK", reply = "That's what I tell myself every time the carts don't come, dear. We're all in this together.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Folk under siege deserve a fair price more than anyone.", next = "BACK", reply = "Bless you, dear. Every time the carts don't come I say the same, and we're all in this together.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "When the roads close, a clever trader raises prices.", next = "BACK", reply = "A clever one, maybe, but not a neighbourly one. I have to look these people in the eye at chapel.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Let me see your supplies.", next = "BUSINESS" },
         { text = "Tell me about your husband.", next = "husband" },
@@ -291,7 +291,7 @@ P:NPC {
         { text = "Then charge more. You've earned it.", next = "BACK", fx = { align = { light = -1 } },
           reply = "And have my neighbours go without? No, dear, I'll make it up some other way." },
         { text = "Keep your prices fair. The town's suffering enough.", next = "BACK", fx = { align = { light = 1 } },
-          reply = "That's what I tell myself every time I count the till. Thank you, dear." },
+          reply = "Thank you, dear. I remind myself of that every time I count the till." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -398,8 +398,8 @@ P:NPC {
           text = "A cook! Come here, let me see your knife. Oh, that's dull as a sermon, we'll fix that before you cut anything else." },
       },
       again = {
-        { id = "h_again", text = "What else? The stew needs stirring, but I can do two things at once." },
-        { id = "h_again2", text = "Ask away, love." },
+        { id = "h_again", text = "The stew needs stirring, but I can do two things at once." },
+        { id = "h_again2", text = "Whatever you need, love." },
       },
       choices = {
         { text = "I helped Breanna with her goulash, Crystal.", next = "dd_crystal_g", when = { questDone = TODO_QUEST("Redridge Goulash") } },
@@ -478,7 +478,7 @@ P:NPC {
     },
 
     hunter = {
-      lines = { { id = "hu_default", text = "Then you're my favourite sort of customer! Condor's tough, so stew it long, and goretusk wants a hot fire and a little salt. Crocolisk you'll want to ask Breanna about, because hers comes out tender and mine comes out like a boot." } },
+      lines = { { id = "hu_default", text = "My favourite sort of customer! Condor's tough, so stew it long, and goretusk wants a hot fire and a little salt. Crocolisk you'll want to ask Breanna about, because hers comes out tender and mine comes out like a boot." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -531,13 +531,13 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it while I've the knife in my hand, I'm not stopping." },
-        { id = "h_again2", text = "Ask. I'm listening while I scrape." },
+        { id = "h_again2", text = "My scraper doesn't need my ears." },
       },
       choices = {
         { text = "A clean kill and a clean cut honour the beast.", next = "BACK", reply = "Aye, and they make a better hide besides. You'll do.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Who cares how it dies? A hide's a hide.", next = "BACK", reply = "The buyers care, when it comes in torn and full of arrow holes. So should you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me in skinning.", next = "BUSINESS", when = { profession = "Skinning" } },
-        { text = "Why live all the way out here?", next = "why" },
+        { text = "You live a long way from town.", next = "why" },
         { text = "Is it safe, with the orcs so close?", next = "safe" },
         { text = "What do the hills give you?", next = "hides" },
         { text = "Those are worg pelts on your rack.", next = "worg" },
@@ -549,7 +549,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because skinning stinks, and Lakeshire folk complain. Out here the only ones who complain are the vultures, and they're too busy waiting for leftovers." } },
+      lines = { { id = "wh_default", text = "Vultures are the only neighbours who complain out here, and they're too busy waiting for leftovers. Skinning stinks, and Lakeshire folk would never stop grumbling." } },
       choices = {
         { text = "Don't you get lonely?", next = "wh_lonely" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -582,7 +582,7 @@ P:NPC {
       },
     },
     hi_render = {
-      lines = { { id = "hir_default", text = "Because I went once and came back with an arrow in my pack and my best knife left behind. The Blackrock camp down there is thick with orcs and their wolves, and no hide's worth that." } },
+      lines = { { id = "hir_default", text = "Ask my best knife, if you can find it down there. The one time I went, I came back with an arrow in my pack and left the knife behind. The Blackrock camp is thick with orcs and their wolves, and no hide's worth that." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
 

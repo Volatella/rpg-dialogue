@@ -62,7 +62,7 @@ P:NPC {
       },
     },
     op_jaina_1 = {
-      lines = { { id = "op_jaina_r1", text = "Then you and she would get on, and I hope you're both right. I'll keep the garrison ready all the same, because hope has never yet held a wall." } },
+      lines = { { id = "op_jaina_r1", text = "You and she would get on, and I hope you're both right. I'll keep the garrison ready all the same, because hope has never yet held a wall." } },
       choices = { { text = "Let me ask you something else.", next = "BACK" } },
     },
     op_jaina_2 = {
@@ -83,7 +83,7 @@ P:NPC {
     },
     xpt_bolvar = {
       big = true,
-      lines = { { id = "xpt_bolvar_default", text = "More than the army would like to admit. The regulars hold the roads and the walls, but it's companies like yours that go into the Deadmines and the Stockade and come back with what we needed to know, and half my reports these days are written by people who never swore an oath to anyone." } },
+      lines = { { id = "xpt_bolvar_default", text = "They matter more than the army would like to admit. The regulars hold the roads and the walls, but it's companies like yours that go into the Deadmines and the Stockade and come back with what we needed to know, and half my reports these days are written by people who never swore an oath to anyone." } },
       choices = {
         { text = "Then the Crown should bring free companies under its banner.", next = "BACK", reply = "I've argued for it at council, and the House of Nobles argued back about the cost. Until they relent, the Crown will pay you in thanks and bounties.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We fight better without the Crown's leash, Highlord.", next = "BACK", reply = "Perhaps you do, and I'll not pretend the army could do your work. Only remember whose roads you walk on, and whose people you're protecting.", fx = { align = { order = -1 } } },
@@ -114,7 +114,7 @@ P:NPC {
     },
     xcl_onyxia = {
       big = true,
-      lines = { { id = "xcl_onyxia_default", text = "Then you saw an end I couldn't see coming for years, though I sat in the same chamber every day. I've ordered every decree she touched read again, and I'll answer for each one I signed, because the boy will ask me one day and he deserves the truth." } },
+      lines = { { id = "xcl_onyxia_default", text = "Dead, and you saw the end of her, which I couldn't see coming for years, though I sat in the same chamber every day. I've ordered every decree she touched read again, and I'll answer for each one I signed, because the boy will ask me one day and he deserves the truth." } },
       choices = {
         { text = "Answer for it openly, Highlord. The people deserve the whole truth.", next = "BACK", reply = "You're right, and it will cost me, and I'll pay it. A regent who hides his mistakes teaches a boy king to hide his.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Read the old decrees quietly. Shame weakens a throne more than dragons.", next = "BACK", reply = "There's sense in that, and the court would thank you for it. But I'll not have Anduin learn that a throne survives on silence.", fx = { align = { honor = -1 } } },
@@ -148,8 +148,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because driving them out would only drive them deeper, where I can't see them, and SI:7 would rather they stayed in a cellar it already watches. Don't mistake that for approval, because the Second War taught every man in this hall what fel magic costs." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because driving them out would only drive them deeper, where I can't see them, and SI:7 would rather they stayed in a cellar it already watches. That tolerance does not extend to a demon in this hall, so dismiss it now, before my guards decide the matter for you." },
+        { id = "xlock_default", text = "Drive them out and they only go deeper, where I can't see them, and SI:7 would rather they stayed in a cellar it already watches. Don't mistake that for approval. The Second War taught every man in this hall what fel magic costs." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Drive them out and they only go deeper, where I can't see them, and SI:7 would rather they stayed in a cellar it already watches. That tolerance does not extend to a demon in this hall, so dismiss it now, before my guards decide the matter for you." },
       },
       choices = {
         { text = "What I keep leashed stays on the battlefield, Highlord, and nowhere else.", next = "BACK", reply = "See that you do. If what you call ever turns on this city, I'll not ask SI:7 to watch the cellar; I'll ask it to close it.", fx = { align = { light = 1 } } },
@@ -182,7 +182,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every day I sit in this hall, though I'd never say so before the court. A paladin is meant to stand between the weak and the dark, and instead I stand between the nobles and the treasury, which is a darker place than it sounds." } },
       choices = {
-        { text = "The kingdom needs a steady hand here more than another sword.", next = "BACK", reply = "That's what I tell myself each morning, and some mornings I believe it. Thank you for saying it aloud.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The kingdom needs a steady hand here more than another sword.", next = "BACK", reply = "I tell myself the same each morning, and some mornings I believe it. Thank you for saying it aloud.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the court squabble. A paladin belongs where the fighting is.", next = "BACK", reply = "You speak for my heart, and the oath I took when I first held a hammer. But a boy needs a regent more than the field needs one more paladin.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -234,13 +234,13 @@ P:NPC {
         { text = "We hold the Alliance together because nobody else will.", next = "BACK",
           reply = "That's the hard truth of it, and I'm glad to hear a citizen say it without being ordered to. Some nights it's the only reason I sleep.",
           fx = { align = { order = 1 } } },
-        { text = "Why do you sign them, Highlord?", next = "hu_strain2" },
+        { text = "Do you believe in what you sign, Highlord?", next = "hu_strain2" },
       },
     },
     hu_strain2 = {
       lines = {
         { id = "hum_strain2",
-          text = "Because I'm told the kingdom can't afford to do otherwise, and the people telling me are better at sums than I am. A soldier learns to trust his quartermaster, friend, though I sometimes wonder whether that's a habit a regent ought to keep." },
+          text = "Honestly? I'm told the kingdom can't afford to do otherwise, and the people telling me are better at sums than I am. A soldier learns to trust his quartermaster, friend, though I sometimes wonder whether that's a habit a regent ought to keep." },
       },
       choices = {
         { text = "I'd like to talk about something else, Highlord.", next = "BACK" },
@@ -312,8 +312,8 @@ P:NPC {
         { id = "h_druidcl", when = { race = "NightElf", class = "DRUID", faction = "Alliance" }, text = "A druid of the kaldorei in the Regent's hall. Your people's envoys have been unfailingly courteous, and I'd like Stormwind to deserve that courtesy." },
       },
       again = {
-        { id = "h_again", text = "What else? Briefly; the council sits at noon." },
-        { id = "h_again2", text = "Go on. I have a moment, for once." },
+        { id = "h_again", text = "Briefly, if you would; the council sits at noon." },
+        { id = "h_again2", text = "I have a moment, for once, so let's use it." },
       },
       choices = {
         { text = "How fares the young king, Anduin?", next = "bv_anduin" },
@@ -473,7 +473,7 @@ P:NPC {
       big = true,
       lines = { { id = "ch_default", text = "His Grace has my ear whenever he wants it, and the Cathedral's doors are the one thing in this city nobody argues about. Pray for the king, both of them, if you would." } },
       choices = {
-        { text = "I pray for them every day.", next = "BACK", narr = "He bows his head to you, briefly, the way he would to a priest of the Cathedral.", reply = "Then you're doing more for them than half this court. Thank you, and the Light keep you.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I pray for them every day.", next = "BACK", narr = "He bows his head to you, briefly, the way he would to a priest of the Cathedral.", reply = "Every day? That's more than half this court does for them. Thank you, and the Light keep you.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Prayers won't bring a king home, my lord.", next = "BACK", reply = "No, but they keep me on my feet while the searching goes on. I'll not apologise for leaning on them.", fx = { align = { light = -1 } } },
         { text = "Pray for the people outside the walls too.", next = "church_outside" },
       },

@@ -36,8 +36,8 @@ P:NPC {
         { id = "h_default", text = "I am Brine. I came to the driest place I could find to learn about water, because you only understand a thing properly when you've had to go without it." },
       },
       again = {
-        { id = "h_again", text = "Ask what else you carried up the hill with you." },
-        { id = "h_again2", text = "Go on. I've nothing but time and a little water." },
+        { id = "h_again", text = "What more did you carry up the hill with you?" },
+        { id = "h_again2", text = "I've nothing but time and a little water." },
       },
       choices = {
         { text = "Why study water where there is none?", next = "dry" },
@@ -99,7 +99,7 @@ P:NPC {
       },
     },
     task2 = {
-      lines = { { id = "t2_default", text = "Because each has kept itself pure with ruin all around it, and you need to taste what that's like before Islen sends you to water that hasn't. Bring them all back to her, and don't spill any on the road." } },
+      lines = { { id = "t2_default", text = "Don't spill any on the road, mind. Each one has kept itself pure with ruin all around it, and you need to taste what that's like before Islen sends you to water that hasn't. Bring all three back to her." } },
       choices = { { text = "I'll carry them carefully. Something else.", next = "BACK" } },
     },
     live = {
@@ -180,7 +180,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes, I thought you'd ask something more. Go on, the kettle's barely warm." },
-        { id = "h_again2", text = "Ask away, {class}, and I'll try to look surprised at the question." },
+        { id = "h_again2", text = "Try me, {class}, and I'll do my best to look surprised at the question." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "There's more you want to know about her, I expect. Every one of Gakin's students asks the same three things, though not always in the same order." },
       },
       choices = {
@@ -197,7 +197,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because a city is terribly loud to a man with my sort of ears. In Stormwind I saw every stone's whole history every time I crossed the street, and here there's only grass, which remembers very little and says less." } },
+      lines = { { id = "w_default", text = "Stormwind nearly drove me mad. Every stone showed me its whole history each time I crossed the street; a city is terribly loud to a man with my sort of ears. Here there is only grass, and grass remembers very little and says less." } },
       choices = {
         { text = "Don't your friends want you back?", next = "why2" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -256,7 +256,7 @@ P:NPC {
       lines = { { id = "h3_default", text = "It is, and I'm glad that it troubles you, because a warlock it didn't trouble is one I'd not have helped. The demon you're after feeds on exactly this, so see that you remain the one holding the bait." } },
       choices = {
         { text = "The lovers are long dead. Their tree can serve the living.", next = "BACK", reply = "That's very nearly what Gakin said, and he's lived a long while on that sort of sense. I only hope the tree sees it the same way.", fx = { align = { light = -1 } } },
-        { text = "I'll take only what I need, and leave the rest of the tree.", next = "BACK", reply = "Then you'll come back from Ordil'Aran a little better than you went, which is rare for that errand. I've watched worse students take an axe to the whole trunk.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll take only what I need, and leave the rest of the tree.", next = "BACK", reply = "Few come back from Ordil'Aran better than they went, but that's how you'll do it. I've watched worse students take an axe to the whole trunk.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll remember who holds the bait. Something else.", next = "BACK" },
       },
     },
@@ -377,7 +377,7 @@ P:NPC {
         { id = "x4_scouts2_1", text = "Nobody knows, and that's what worries me. Ak'Zeloth thinks the Blade may be buying them off, and Thun'grim thinks the Kolkar just want to burn the cultists out before the cultists burn them." },
       },
       choices = {
-        { text = "Let them fight each other.", next = "BACK", reply = "That's what the grunts at Far Watch say too. I hope they're right." },
+        { text = "Let them fight each other.", next = "BACK", reply = "The grunts at Far Watch say the same. I hope they're right." },
         { text = "Someone should warn the Crossroads.", next = "BACK", reply = "Someone has. Thork has too few grunts to do anything about it." },
       },
     },
@@ -410,8 +410,8 @@ P:NPC {
         { id = "h_default", text = "I'm Vrang Wildgore. I forge what I sell, I trap what I eat, and I've never owed anyone a thing, until a savannah lion opened my leg and made a liar of me." },
       },
       again = {
-        { id = "h_again", text = "What else? Sit, if you're staying, so I needn't look up." },
-        { id = "h_again2", text = "Go on, {class}. I've nowhere to run off to, as you can see." },
+        { id = "h_again", text = "Sit, if you're staying, so I needn't look up." },
+        { id = "h_again2", text = "Nowhere to run off to, as you can see, so put your questions, {class}." },
       },
       choices = {
         { text = "What happened to your leg?", next = "leg" },
@@ -447,7 +447,7 @@ P:NPC {
       },
     },
     pride = {
-      lines = { { id = "p_default", text = "More than the leg does. But I have obligations, and an orc who lets his word fail to spare his pride has kept the wrong one of the two." } },
+      lines = { { id = "p_default", text = "Aye, it hurts more than the leg does. But I have obligations, and an orc who lets his word fail to spare his pride has kept the wrong one of the two." } },
       choices = { { text = "That's the right one to keep. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     camp = {
@@ -548,7 +548,7 @@ P:NPC {
         { id = "x4_fight2_1", text = "Tell that to the songs, which only ever name the warrior. Do you think a peon who holds the door deserves the same honour as the warrior who charges?" },
       },
       choices = {
-        { text = "He does. Every orc who stands is a warrior.", next = "BACK", reply = "That's what Regthar says too, when he's sober. Then he forgets my name again.", fx = { align = { honor = 1 } } },
+        { text = "He does. Every orc who stands is a warrior.", next = "BACK", reply = "Regthar says the same, when he's sober. Then he forgets my name again.", fx = { align = { honor = 1 } } },
         { text = "No. The charge is where the danger is.", next = "BACK", reply = "Fair. Then I'll stay safe behind my door and outlive him.", fx = { align = { honor = -1 } } },
         { text = "The songs don't matter. Doing it does.", next = "BACK" },
       },
@@ -556,12 +556,12 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Lanti'gah, and I keep this hole in the ground standing while Regthar goes out and shouts at centaur. I mind the stores, I walk the line at night, and I feed those pigs, which nobody thanks me for." } },
       again = {
-        { id = "h_again", text = "What else? I've a perimeter to walk." },
-        { id = "h_again2", text = "Go on. One ear's on you, the other's on those pigs past the wire." },
+        { id = "h_again", text = "Make it quick. I've a perimeter to walk." },
+        { id = "h_again2", text = "One ear's on you, the other's on those pigs past the wire." },
       },
       choices = {
         { text = "A clean bunker keeps the soldiers healthy.", next = "BACK", reply = "It does! Finally, someone who understands.", fx = { align = { order = 1 } } },
-        { text = "A bunker doesn't need sweeping.", next = "BACK", reply = "Then you'll live in filth.", fx = { align = { order = -1 } } },
+        { text = "A bunker doesn't need sweeping.", next = "BACK", reply = "Fine. Live in filth.", fx = { align = { order = -1 } } },
         { text = "What's wrong with the pigs?", next = "pigs" },
         { text = "How close do the Kolkar come?", next = "kolkar" },
         { text = "Regthar says you'd spare the centaur who run.", next = "spare" },
@@ -585,7 +585,7 @@ P:NPC {
     w5_stores2 = {
       lines = { { id = "w5_stores2_l", text = "He says a warrior should remember every enemy who stood against him. I say they smell of horse and they take up room I could fill with salt. Some nights I want to burn the lot, and some nights I count them, and I'm proud of every one." } },
       choices = {
-        { text = "Keep the banners. A beaten foe deserves to be remembered.", next = "BACK", reply = "That's what Regthar says, word for word. He'll like you.", fx = { align = { honor = 1 } } },
+        { text = "Keep the banners. A beaten foe deserves to be remembered.", next = "BACK", reply = "Word for word what Regthar says. He'll like you.", fx = { align = { honor = 1 } } },
         { text = "Burn them. Trophies just feed old grudges.", next = "BACK", reply = "Don't let Regthar hear you. Though I'll admit I've thought it with a torch in my hand.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -915,7 +915,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because I ran the numbers, pal, and the numbers stank. The company pays a pilot in scrip, bills him for the fuel, and docks him for every tree he doesn't cut, so I figured the plans were worth more to somebody else than my whole career was to them." } },
+      lines = { { id = "w_default", text = "Scrip, pal. The company pays a pilot in scrip, bills him for fuel and docks him for every tree he doesn't cut. I ran the numbers and they stank. Way I figured it, those plans were worth more to somebody else than my whole career was to them." } },
       choices = {
         { text = "So it's only about the money.", next = "why2" },
         { text = "Let me take this in another direction.", next = "BACK" },

@@ -105,8 +105,8 @@ P:NPC {
           text = "An'drak, and this is Evermore. You've the look of the Frostwolves about you, and if so, you'll know a good wolf when you see one." },
       },
       again = {
-        { id = "h_again", text = "What else? Evermore's in no hurry, and neither am I." },
-        { id = "h_again2", text = "Go on. He's listening too, believe it or not." },
+        { id = "h_again", text = "Evermore's in no hurry, and neither am I." },
+        { id = "h_again2", text = "He's listening too, believe it or not." },
       },
       choices = {
         { text = "Why is he called Evermore?", next = "name" },
@@ -149,7 +149,7 @@ P:NPC {
         { id = "ag_default", text = "Older than most wolves get, and slower in the mornings. Some say a hunter should let an old beast go before it fails him in the field, and others say you stay with it to the end. What would you do?" },
       },
       choices = {
-        { text = "Stay with him to the end. He's earned that.", next = "BACK", reply = "That's what I'll do, then, and Evermore will hunt beside me till he can't. He's earned his last run.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Stay with him to the end. He's earned that.", next = "BACK", reply = "I'll do it, then, and Evermore will hunt beside me till he can't. He's earned his last run.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Let him rest, and find a younger hunting partner.", next = "BACK", reply = "Maybe that's wiser, but I couldn't do it. Evermore stays, and I'll carry the slower mornings.", fx = { align = { honor = -1 } } },
         { text = "That's between you and Evermore.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -272,8 +272,8 @@ P:NPC {
           text = "Gruga Bloodblade, and it be good to see a Darkspear face in this hall of orcs. The Raiders be fighting for the islands where our grandmothers were born, so you know what this be about." },
       },
       again = {
-        { id = "h_again", text = "What else you want to know? Ask fast, mon, the boats don't wait." },
-        { id = "h_again2", text = "Go on, mon, Gruga got all day and nothing but war to talk about." },
+        { id = "h_again", text = "Fast, mon, de boats don't wait." },
+        { id = "h_again2", text = "Gruga got all day, mon, and nothin' but war to talk about." },
       },
       choices = {
         { text = "Who are we fighting there?", next = "enemy" },
@@ -439,7 +439,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else, mon, or shall we get to the weavin'?" },
-        { id = "h_again2", text = "Ask, ask. Mon'ye don't charge for talking." },
+        { id = "h_again2", text = "Mon'ye don't charge for talking, so talk." },
       },
       choices = {
         { text = "How does the weaving work?", next = "how" },
@@ -476,7 +476,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because a warrior who love the look of his armor stand taller in it, and a grunt standing tall has already half-won before the first swing. And because some folk spend their whole lives in hand-me-downs, and they deserve to look grand for once." },
+        { id = "wy_default", text = "A warrior who love de look of his armor stand taller in it, mon, and a grunt standing tall has already half-won before de first swing. And some folk spend their whole lives in hand-me-downs. They deserve to look grand for once." },
       },
       choices = {
         { text = "That's kinder than I expected.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -501,7 +501,7 @@ P:NPC {
       },
     },
     senjin_isles = {
-      lines = { { id = "si_default", fx = { learn = { "echo_isles" } }, text = "Because the Echo Isles be ours by right, and Zalazane took them, mon, with his madness and his hexed trolls walking around like puppets. Vol'jin brought us to the mainland, and every Darkspear in Sen'jin looks out at those islands every evening." },
+      lines = { { id = "si_default", fx = { learn = { "echo_isles" } }, text = "De Echo Isles be ours by right, and Zalazane took them, mon, with his madness and his hexed trolls walking around like puppets. Vol'jin brought us to the mainland, and every Darkspear in Sen'jin looks out at those islands every evening." },
       },
       choices = {
         { text = "Will the Darkspear take them back?", next = "senjin_back" },

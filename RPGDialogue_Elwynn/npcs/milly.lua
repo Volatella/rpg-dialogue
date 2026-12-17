@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust carefully, Milly. I'll earn yours fairly.", next = "BACK", reply = "I'll hold you to that, and I'll count my fingers anyway. It's nothing personal.", fx = { align = { light = 1 } } },
-        { text = "Desperate folk can't be choosy. Take whatever help comes.", next = "BACK", reply = "That's what I told myself, and here you are. Bring my grapes home and I'll not ask questions.", fx = { align = { light = -1 } } },
+        { text = "Desperate folk can't be choosy. Take whatever help comes.", next = "BACK", reply = "I told myself the same, and here you are. Bring my grapes home and I'll not ask questions.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -131,8 +131,8 @@ P:NPC {
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Milly's Harvest") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your spirits chase the Defias out of our vineyard? They've taken it, and I'm counting the weeks of lost bread." },
       },
       again = {
-        { id = "h_again", text = "What else? You can talk while I sort these." },
-        { id = "h_again2", text = "Go on, my hands are busy but my ears aren't." },
+        { id = "h_again", text = "Pull up a crate and talk while I sort these." },
+        { id = "h_again2", text = "My hands are busy, but my ears aren't." },
       },
       choices = {
         { text = "Where are your crates?", next = "BUSINESS" },
@@ -202,7 +202,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     farm = {
-      lines = { { id = "f_default", text = "Then you know what it is to lose a harvest. They say Westfall's lost to the Defias, so don't you let them say it about Northshire." } },
+      lines = { { id = "f_default", text = "You know what it is to lose a harvest. They say Westfall's lost to the Defias, so don't you let them say it about Northshire." } },
       choices = {
         { text = "I won't.", next = "BACK", fx = { affinity = 2, standing = { northshire = 1 } } },
         { text = "Westfall wasn't lost. It was left.", next = "farm_left" },

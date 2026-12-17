@@ -61,7 +61,7 @@ P:NPC {
       },
     },
     op_stormwind_r1 = {
-      lines = { { id = "opsw_r1", text = "That's what I tell my soldiers, and most days I believe it. A good man can only send what he has, and I'll make do with it." } },
+      lines = { { id = "opsw_r1", text = "I tell my soldiers so, and most days I believe it. A good man can only send what he has, and I'll make do with it." } },
       choices = { { text = "Can we turn to something else, Commander?", next = "BACK" } },
     },
     op_stormwind_r2 = {
@@ -83,7 +83,7 @@ P:NPC {
       },
     },
     xpt_company2 = {
-      lines = { { id = "xpt_company2_default", text = "Because the Cult of the Damned will raise a fallen hero far more gladly than a fallen farmer, and they're patient about it. I've seen men I trained walking with the Scourge at Andorhal, and I don't mean to see you there too." } },
+      lines = { { id = "xpt_company2_default", text = "I've seen men I trained walking with the Scourge at Andorhal, and I don't mean to see you there too. The Cult of the Damned will raise a fallen hero far more gladly than a fallen farmer, and they're patient about it." } },
       choices = {
         { text = "I'll ask about something else.", next = "BACK" },
       },
@@ -124,7 +124,7 @@ P:NPC {
     hu_val = {
       lines = {
         { id = "huval_default", key = true,
-          text = "Because Lordaeron bled for Stormwind first. When the orcs burned our city, Terenas took in every survivor who reached his shores and raised an Alliance to win our home back, and I don't intend to be the generation that forgets it." },
+          text = "Lordaeron bled for Stormwind first. When the orcs burned our city, Terenas took in every survivor who reached his shores and raised an Alliance to win our home back, and I don't intend to be the generation that forgets it." },
       },
       choices = {
         { text = "There's nothing left here to save, Commander.", next = "hu_val_2" },
@@ -204,7 +204,7 @@ P:NPC {
           text = "The lake round Caer Darrow was quiet last night, and my scouts say the lights in the Scholomance are out for the first time since the plague. I've a feeling you know why, soldier, and I'd like to hear it." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, the dead don't wait on our conversations." },
+        { id = "h_again", text = "Be quick about it, the dead don't wait on our conversations." },
         { id = "h_again2", text = "Out with it, then, while the scouts are still on the road." },
       },
       choices = {
@@ -255,7 +255,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll earn their trust in battle, the hard way.", next = "BACK", reply = "Good. Stand beside them once when the ghouls come over the rise, and the muttering stops.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I don't need their trust. Only their silence.", next = "BACK", reply = "Then you'll get their silence, and their muttering besides. I'll take your fire either way.", fx = { align = { honor = -1 } } },
+        { text = "I don't need their trust. Only their silence.", next = "BACK", reply = "Silence, and their muttering besides. I'll take your fire either way.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Commander.", next = "BACK" },
       },
     },
@@ -270,7 +270,7 @@ P:NPC {
     },
     need_men = {
       lines = {
-        { id = "nm_default", text = "Because Stormwind has a great many walls to man and this is the farthest of them. So I hire who I can, I strike where it hurts, and I make every sword count twice." },
+        { id = "nm_default", text = "This is the farthest of Stormwind's walls, and it has a great many to man. So I hire who I can, I strike where it hurts, and I make every sword count twice." },
       },
       choices = {
         { text = "Do you really expect to take Andorhal with this?", tag = "Persuade", next = "need_truth",
@@ -336,7 +336,7 @@ P:NPC {
     paladin = {
       big = true,
       lines = {
-        { id = "pa_default", text = "Then you're one of his best, for he doesn't waste a paladin on a trip this long. Out here the Light isn't a sermon, it's a weapon, and I'll ask you to use it every day you're under my command." },
+        { id = "pa_default", text = "One of his best, I'd wager, for he doesn't waste a paladin on a trip this long. Out here the Light isn't a sermon, it's a weapon, and I'll ask you to use it every day you're under my command." },
       },
       choices = {
         { text = "It's what I'm for.", next = "BACK", reply = "Good. I'll keep you busy, then.", fx = { affinity = 2, align = { light = 1, order = 1 }, standing = { chillwind_camp = 1 } } },
@@ -606,7 +606,7 @@ P:NPC {
     },
     xcl_strat = {
       big = true,
-      lines = { { id = "xcl_strat_default", text = "Then you've seen what a Scourge city looks like from the inside, and I don't envy you the dreams. Every cauldron in these fields was brewed to a plan drawn up somewhere, and I always suspected Stratholme, so whatever you broke in there, my cauldrons will be the poorer for it." } },
+      lines = { { id = "xcl_strat_default", text = "You've seen what a Scourge city looks like from the inside, and I don't envy you the dreams. Every cauldron in these fields was brewed to a plan drawn up somewhere, and I always suspected Stratholme, so whatever you broke in there, my cauldrons will be the poorer for it." } },
       choices = {
         { text = "The Light burned them out. I only carried it in.", next = "BACK", reply = "Modest of you, and probably wrong. The Light doesn't carry itself in.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "It wasn't the Light that did it, but steel and stubbornness.", next = "BACK", reply = "Stubbornness is a gift of the Light too, child, or so I like to think. Well done, whatever did it.", fx = { align = { light = -1 } } },
@@ -700,7 +700,7 @@ P:NPC {
     hu_mac_x = {
       lines = {
         { id = "humacx_default", key = true,
-          text = "Because it's where our dead are, and humans can't bear to leave their dead behind; we'd sooner fight over a graveyard than move to a safer one. It's sentimental, I'll grant you, but it's also why we're here at all, holding a camp in a dead kingdom." },
+          text = "It's where our dead are, and humans can't bear to leave their dead behind; we'd sooner fight over a graveyard than move to a safer one. It's sentimental, I'll grant you, but it's also why we're here at all, holding a camp in a dead kingdom." },
       },
       choices = {
         { text = "My people understand that more than you'd think.", next = "BACK", fx = { affinity = 1 },
@@ -748,7 +748,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else on your mind? Ask away, I've a jar or two to label while you talk." },
-        { id = "h_again2", text = "Go on, I'm listening, so long as you don't mind me working." },
+        { id = "h_again2", text = "I'm listening, so long as you don't mind me working." },
       },
       choices = {
         { text = "You don't approve of the termites, High Priestess?", next = "dd_termites", when = { questDone = TODO_QUEST("A Plague Upon Thee") } },
@@ -1088,7 +1088,7 @@ P:NPC {
     },
     key_krinkle = {
       lines = {
-        { id = "kk_default", text = "Because Krinkle Goodsteel will make a mold for anything if the gold is right, and nobody this side of the sea will touch the job. I don't ask how he sleeps at night, and I expect he doesn't ask how I do." },
+        { id = "kk_default", text = "Nobody this side of the sea will touch the job except Krinkle Goodsteel, who'll make a mold for anything if the gold is right. I don't ask how he sleeps at night, and I expect he doesn't ask how I do." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
@@ -1314,7 +1314,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? You're still here, so you must want something else." },
-        { id = "h_again2", text = "Go on, then, but keep your voice down, the soldiers listen." },
+        { id = "h_again2", text = "Keep your voice down, the soldiers listen." },
       },
       choices = {
         { text = "What happened at Caer Darrow?", next = "darrow" },
@@ -1541,7 +1541,7 @@ P:NPC {
     },
     xcl_strat = {
       big = true,
-      lines = { { id = "xcl_strat_default", text = "Then you've seen what Arthas left behind, and what moved into the rooms after him. The Dawn lost good people trying to map those streets, living and Forsaken both, and I'll be writing to whoever they left behind that the city has answered for them at last." } },
+      lines = { { id = "xcl_strat_default", text = "You've seen what Arthas left behind, and what moved into the rooms after him. The Dawn lost good people trying to map those streets, living and Forsaken both, and I'll be writing to whoever they left behind that the city has answered for them at last." } },
       choices = {
         { text = "Write their names first. They paid more than I did.", next = "BACK", reply = "I will, and I'm glad you asked. They'd have liked to know someone came back.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Write mine first. I'm the one who came back.", next = "BACK", reply = "I'll write you, {class}, and then I'll write them, and they'll still be dead. Mind that.", fx = { align = { honor = -1 } } },
@@ -1565,7 +1565,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because an Alliance blade and a Horde blade look the same to me but not to each other, and one quick hand on a hilt can undo a month of trust. At the door steel is only steel, and at the table we're only people who fight the dead." } },
+      lines = { { id = "xwarcl_default", text = "One quick hand on a hilt can undo a month of trust. An Alliance blade and a Horde blade look the same to me, but not to each other. At the door, steel is only steel. At the table, we're only people who fight the dead." } },
       choices = {
         { text = "Then I'll leave it there gladly. Your table, your rules.", next = "BACK", reply = "Thank you. You'll find the company friendlier for it, and the stew no worse.", fx = { align = { honor = 1 } } },
         { text = "A soldier who disarms in the Plaguelands is a fool, officer.", next = "BACK", reply = "A fool, perhaps, but a living one, and the table's had no blood on it yet. Leave the steel at the door.", fx = { align = { honor = -1 } } },
@@ -1630,8 +1630,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! The Argent Dawn has need of anyone who can coax life back into this ground, and I've seen your kind do it." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? The Dawn has no secrets worth keeping from a friend." },
-        { id = "h_again2", text = "Ask what you like, friend; the Dawn's work keeps till you're done." },
+        { id = "h_again", text = "The Dawn has no secrets worth keeping from a friend." },
+        { id = "h_again2", text = "Take whatever time you like, friend; the Dawn's work keeps till you're done." },
       },
       choices = {
         { text = "Does it bother you, how many of the enemy I've killed?", next = "dd_honor", when = { honorKills = { min = 100 } } },
@@ -1946,7 +1946,7 @@ P:NPC {
     },
     termites = {
       lines = {
-        { id = "te_default", text = "Because I'm one man with a jar and they're a whole garrison with swords. A mill is wood from top to bottom, and the Plaguewood termites will eat through it faster than any carpenter could mend it." },
+        { id = "te_default", text = "Look at me: one man with a jar, against a whole garrison with swords. A mill is wood from top to bottom, though, and the Plaguewood termites will eat through it faster than any carpenter could mend it." },
       },
       choices = {
         { text = "You'd ruin your own mill, then.", next = "termites_ruin" },
@@ -1971,7 +1971,7 @@ P:NPC {
     },
     refugee = {
       lines = {
-        { id = "rf_default", text = "Then you know, and I don't need to explain anything to you. It's strange coming back, isn't it, seeing the roads you walked as a child and nobody left on them to say hello to." },
+        { id = "rf_default", text = "You know, and I don't need to explain anything to you. It's strange coming back, isn't it, seeing the roads you walked as a child and nobody left on them to say hello to." },
       },
       choices = {
         { text = "It is. I'm glad you came back.", next = "BACK", fx = { affinity = 3 } },
@@ -2067,7 +2067,7 @@ P:NPC {
       },
       choices = {
         { text = "Rules first, then. I'll keep my beast on this side of the post.", next = "BACK", reply = "Thank you! The birds will be ever so grateful, and so will your beast.", fx = { align = { order = 1 } } },
-        { text = "My beast goes where I go, and the birds can lump it.", next = "BACK", reply = "Then you'll have a roost full of angry gryphons and very few feathers. Please, the post.", fx = { align = { order = -1 } } },
+        { text = "My beast goes where I go, and the birds can lump it.", next = "BACK", reply = "A roost full of angry gryphons and very few feathers, that's what. Please, the post.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Bibilfaz.", next = "BACK" },
       },
     },
@@ -2170,7 +2170,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "No, and that's why I'm still in business, though I'd rather be in Tinker Town eating cake. Some places are only reached the long way, and my birds don't mind it half as much as the people riding them." } },
       choices = {
         { text = "Some places should stay hard to reach.", next = "BACK", reply = "They should, and my birds agree. The long way's the best view.", fx = { align = { order = 1 } } },
-        { text = "Every place should be one spell away.", next = "BACK", reply = "Then you'd put me out of business! The birds would miss you, though.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Every place should be one spell away.", next = "BACK", reply = "I'd be out of business! The birds would miss you, though.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },

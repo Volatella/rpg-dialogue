@@ -93,7 +93,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "If Thrall ordered it I'd march, and I'd do it well, but he hasn't, and I won't let some inn-burner give the order in his place. A warrior who swings at whoever he's told to hate is just a weapon in someone else's hand." } },
       choices = {
-        { text = "The Warchief's word is the line. I hold it.", next = "BACK", reply = "Then you're the kind of grunt I want in this camp. Hold it, and let the inn-burner sweat.", fx = { align = { order = 1 } } },
+        { text = "The Warchief's word is the line. I hold it.", next = "BACK", reply = "The kind of grunt I want in this camp. Hold it, and let the inn-burner sweat.", fx = { align = { order = 1 } } },
         { text = "If Theramore spills orc blood, I won't wait for orders.", next = "BACK", reply = "If they do, you'll have orders soon enough, and I'll give them myself. Until then, the Warchief's word is the only one that matters here.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -130,8 +130,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because Theramore already believes we burned that inn, and something from the Nether loping past their sentries would be all the proof they need. Lady Proudmoore holds her people back, but even she cannot hold them forever if we hand them a reason." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because Theramore already believes we burned that inn, and your demon standing here in plain sight of the road would be all the proof they need. Lady Proudmoore holds her people back, but even she cannot hold them forever, so send it away before a scout sees it from the trees." },
+        { id = "xlock_default", text = "One glimpse is all it would take. Theramore already believes we burned that inn, and something from the Nether loping past their sentries would be all the proof they need. Lady Proudmoore holds her people back, but even she cannot hold them forever if we hand them a reason." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Look at the road, then at your demon. Theramore already believes we burned that inn, and that thing in plain sight would be all the proof they need. Lady Proudmoore holds her people back, but not forever, so send it away before a scout sees it from the trees." },
       },
       choices = {
         { text = "You're right. I'll keep what serves me close until this is settled.", next = "BACK", reply = "Good, that's the sense I need from everyone in this camp. When this is over, you can let them stretch their legs.", fx = { affinity = 1, align = { order = 1 } } },
@@ -212,8 +212,8 @@ P:NPC {
         { id = "h_dd_spies", tags = { "news" }, when = { questDone = TODO_QUEST("Theramore Spies") }, text = "Nazeer says you cleared out the Theramore spies on the islands. Good work, but I'd rather the humans never hear whose hands did it." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it useful." },
-        { id = "h_again2", text = "Go on. I'm listening, and the marsh isn't." },
+        { id = "h_again", text = "Speak, and make it useful." },
+        { id = "h_again2", text = "I'm listening, and the marsh isn't." },
       },
       choices = {
         { text = "What do you make of Mok'Morokk?", next = "kr_mok" },
@@ -256,7 +256,7 @@ P:NPC {
     },
     kr_mok_stay = {
       lines = {
-        { id = "krms_default", text = "Because the Stonemaul who survived follow him, and the Horde needs every axe in this marsh with Theramore across the water. An ogre at your back is better than an ogre in the reeds. Most days." },
+        { id = "krms_default", text = "Count the Stonemaul who lived through it. They follow him, and with Theramore across the water the Horde needs every axe in this marsh. An ogre at your back is better than an ogre in the reeds. Most days." },
       },
       choices = {
         { text = "Most days?", next = "BACK", reply = "On the other days I sleep with my axe. Go on, now.", fx = { affinity = 1 } },
@@ -581,7 +581,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because their paladins are sworn to put the dead back in the ground, and you walk about with their Light in your hands. I'm glad you're ours, but I'd keep you well away from the marsh road, because a paper peace burns quickly." } },
+      lines = { { id = "xfpala_default", text = "Think on what their paladins swear: to put the dead back in the ground. And here you walk about with their Light in your hands. I'm glad you're ours, but I'd keep you well away from the marsh road. A paper peace burns quickly." } },
       choices = {
         { text = "I'll keep off their road and keep the peace.", next = "BACK", reply = "Good, that's one less paladin I'll have to explain to the Lady. Stay on our side of the marsh, and the peace holds.", fx = { align = { order = 1 } } },
         { text = "If their paladins want a fight, they'll get one.", next = "BACK", reply = "And then I'll have a war on my hands, and a dead paladin to explain. Keep off their road, and save the fight for when the Warchief calls it.", fx = { align = { order = -1 } } },
@@ -672,7 +672,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Lower your voice when you ask it." },
-        { id = "h_again2", text = "Go on. Nobody's listening; I've checked twice." },
+        { id = "h_again2", text = "Nobody's listening; I've checked twice." },
       },
       choices = {
         { text = "Will the peace with Theramore hold?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },

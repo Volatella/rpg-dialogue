@@ -48,7 +48,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, pal? The spigots can wait a minute. Well, thirty seconds, because the Company docks me for drips." },
-        { id = "h_again2", text = "Ask away, friend! The Water Company values your questions." },
+        { id = "h_again2", text = "The Water Company values your questions, friend!" },
       },
       choices = {
         { text = "Where does Gadgetzan's water come from?", next = "source" },

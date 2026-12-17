@@ -61,7 +61,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Daniel, and I lay stone for Foreman Oslow. Dmitri does the talking for the crew, so if it's news you're after you'd do better with him, but I'll answer what I can." } },
       again = {
         { id = "h_again", text = "Was there something else? I can talk while this sets." },
-        { id = "h_again2", text = "Go on, then." },
+        { id = "h_again2", text = "Spit it out, then; these stones won't lift themselves." },
       },
       choices = {
         { text = "How's the bridge coming along?", next = "bridge" },
@@ -213,13 +213,13 @@ P:NPC {
       lines = { { id = "h_default", text = "Guard Hiett, Lakeshire watch. I keep this post by day and a place on the wall when the horn goes, and of the two I'd choose the wall." } },
       again = {
         { id = "h_again", text = "Anything else? Make it short." },
-        { id = "h_again2", text = "Go on, {class}." },
+        { id = "h_again2", text = "Speak your piece, {class}." },
       },
       choices = {
         { text = "Lakeshire's watch keeps the gnolls out, so its rules should be kept.", next = "BACK", reply = "They should, and the Marshal's earned that much. Tell it to the farmhands who sneak out past curfew.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Marris's curfew does more harm than the gnolls do.", next = "BACK", reply = "Say that after you've seen a farmhand dragged off the road at night. The curfew stays, friend.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Hiett? Like the fletcher?", next = "kim" },
-        { text = "Why do you prefer the wall?", next = "wall" },
+        { text = "You'd rather be on the wall?", next = "wall" },
         { text = "How is the watch holding up?", next = "holding" },
         { text = "Where do the gnolls hide from arrows?", next = "shoot", when = { class = "HUNTER" } },
         { text = "Have you lost friends on the wall?", next = "ylost" },
@@ -242,7 +242,7 @@ P:NPC {
       choices = { { text = "A thrifty family. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     wall = {
-      lines = { { id = "w_default", text = "Because I can do something up there. A sword on a street corner waits for trouble to arrive, but a bow on the wall goes out to meet it at two hundred paces, and I've never been much good at waiting." } },
+      lines = { { id = "w_default", text = "Waiting was never my strength. A sword on a street corner waits for trouble to arrive, but a bow on the wall goes out to meet it at two hundred paces, and up there I can do something." } },
       choices = { { text = "I know the feeling. Something else.", next = "BACK" } },
     },
     holding = {
@@ -360,8 +360,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Quickcoin, auctioneer, Booty Bay licensed and bonded, workin' the Azeroth Commerce Authority's stall here at Three Corners. Everything comin' down the road from Lakeshire, Darkshire and Stormwind goes past this crossroads, so I figured, why not take a little off the top on its way through?" },
       },
       again = {
-        { id = "h_again", text = "What else, pal? The bids won't place themselves." },
-        { id = "h_again2", text = "Go on, I can talk and count at the same time." },
+        { id = "h_again", text = "The bids won't place themselves, pal." },
+        { id = "h_again2", text = "I can talk and count at the same time." },
       },
       choices = {
         { text = "An auction's only worth anything if every bid is honest.", next = "BACK", reply = "Honest bids, honest fees, honest Bruisers! Trust is the cheapest overhead a house can buy, pal.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -525,7 +525,7 @@ P:NPC {
       },
       choices = {
         { text = "Refund the farmer. It's only fair.", next = "BACK", reply = "Fair? Fair ain't in the small print, pal. But fine, I'll ask the boss, and he'll say no.", fx = { align = { honor = 1 } } },
-        { text = "The small print says no refunds. Good for you.", next = "BACK", reply = "That's what I said! Read the small print, folks, it's there for a reason, and the reason is me.", fx = { align = { honor = -1 } } },
+        { text = "The small print says no refunds. Good for you.", next = "BACK", reply = "Exactly what I said! Read the small print, folks, it's there for a reason, and the reason is me.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -534,7 +534,7 @@ P:NPC {
       choices = { { text = "Sounds exhausting. Something else.", next = "BACK" } },
     },
     chased = {
-      lines = { { id = "ch_default", text = "Because I was, pal, by a gnoll with a club and a terrible sense of humour. He chased me halfway to the bridge, and then he stopped to eat a seed packet, which saved my life, so I owe that farmer in Elwynn a thank-you note." } },
+      lines = { { id = "ch_default", text = "Chased? Pal, a gnoll with a club and a terrible sense of humour ran me halfway to the bridge, then stopped to eat a seed packet, which saved my life. I owe that farmer in Elwynn a thank-you note." } },
       choices = { { text = "Send it free of charge.", next = "BACK", reply = "Free? Ha! I'll knock off a copper, that's my best gratitude rate." } },
     },
     letters = {

@@ -59,7 +59,7 @@ P:NPC {
     },
     op_ash_need = {
       lines = {
-        { id = "opan_default", text = "That's what the Warsong say, and they say it with axes. I won't argue with you, but I've noticed that the elves never seem to run short of arrows." },
+        { id = "opan_default", text = "The Warsong say the same, and they say it with axes. I won't argue with you, but I've noticed that the elves never seem to run short of arrows." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
@@ -112,7 +112,7 @@ P:NPC {
       },
       choices = {
         { text = "Judge me by my deeds, then. I'll fight with honor.", next = "BACK", reply = "Then I'll judge you by them, and gladly, if they're honest. The Horde has room for that.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Power is power. The Horde needs every weapon.", next = "BACK", reply = "That's what the Shadow Council said, and look where it got us. I'll watch you all the same.", fx = { align = { honor = -1 } } },
+        { text = "Power is power. The Horde needs every weapon.", next = "BACK", reply = "The Shadow Council said that too, and look where it got us. I'll watch you all the same.", fx = { align = { honor = -1 } } },
         { text = "Can't argue with that.", next = "BACK" },
       },
     },
@@ -170,8 +170,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin, at Valormok. We buried nearly every warrior in this camp, and I'd have given my own axe for someone with healing hands that night." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak; I've had nothing but the wind and the graves of my warriors to talk to for weeks." },
-        { id = "h_again2", text = "Go on. We've time, until the satyr come again." },
+        { id = "h_again", text = "I've had nothing but the wind and the graves of my warriors to talk to for weeks." },
+        { id = "h_again2", text = "We've time, until the satyr come again." },
       },
       choices = {
         { text = "What happened to your warriors?", next = "betrayal" },
@@ -223,7 +223,7 @@ P:NPC {
     },
 
     belgrom = {
-      lines = { { id = "be_default", text = "Because she told him what he wanted to hear, and told it well. He's a great warrior and a poor judge of elves, and too many orcs have died for that already, but he still commands us, and honour says we make the best of it." } },
+      lines = { { id = "be_default", text = "She told him what he wanted to hear, and told it well. He's a great warrior and a poor judge of elves, and too many orcs have died for that already. But he still commands us, and honour says we make the best of it." } },
       choices = {
         { text = "You're more loyal than he deserves.", next = "belgrom_loyal" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -247,7 +247,7 @@ P:NPC {
       },
     },
     camp_why = {
-      lines = { { id = "cw_default", text = "Because this forest hasn't given us our finest hours, but we're young and our blood's hot, and we'll have a victory out of it yet. If we left now, the dead would have died for nothing." } },
+      lines = { { id = "cw_default", text = "Leave now, and the dead died for nothing. This forest hasn't given us our finest hours, but we're young and our blood's hot, and we'll have a victory out of it yet." } },
       choices = {
         { text = "Then I'll stand with you.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 }, standing = { valormok = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -359,7 +359,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If they mind, they've not said so to me, and I've been digging a good while. The Highborne were demon-lovers who brought ruin on their own city, so I don't lose sleep over their ghosts. Ag'tor would tell you to leave it be, but Ag'tor isn't the one buying his way back to Orgrimmar." } },
       choices = {
-        { text = "Dig away. The Horde needs coin more than ghosts need tablets.", next = "BACK", reply = "That's what I keep telling them in Orgrimmar. The Horde needs coin, and the dead don't spend it.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Dig away. The Horde needs coin more than ghosts need tablets.", next = "BACK", reply = "I keep telling them that in Orgrimmar. The Horde needs coin, and the dead don't spend it.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "The dead deserve better, even Highborne dead.", next = "BACK", reply = "Even demon-loving Highborne? You've a soft heart for a shaman. I'll keep digging.", fx = { align = { honor = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -429,8 +429,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin, and before you ask, no, I'm not selling anything blessed. Highborne tablets, yes, and they'd make your Light itch." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast; I've accounts to keep." },
-        { id = "h_again2", text = "Go on. You're better company than Ag'tor, at least." },
+        { id = "h_again", text = "Talk fast; I've accounts to keep." },
+        { id = "h_again2", text = "You're better company than Ag'tor, at least." },
       },
       choices = {
         { text = "Do the spirits here mind you digging up the Highborne ruins?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -567,7 +567,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "They'll carry you, the same way they carry everything else they hate. Beasts and orcs are alike in that, and the dead, I think, have learned it too." } },
       choices = {
         { text = "Duty means carrying what you hate. I know it well.", next = "BACK", reply = "You do, I can see it. We'll carry each other, then.", fx = { align = { order = 1 } } },
-        { text = "I carry nothing I don't choose to.", next = "BACK", reply = "Then you're luckier than most of us. My beasts don't get to choose.", fx = { align = { order = -1 } } },
+        { text = "I carry nothing I don't choose to.", next = "BACK", reply = "Lucky you. My beasts don't get to choose.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -606,7 +606,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "Couldn't say, shaman, but it troubles the beasts. The wind comes off the bay full of salt and storm, and they shake their heads at it as if it stings. Talk to it if you like, and I'll keep the harness oiled." } },
       choices = {
         { text = "I'll ask the wind's leave before I fly.", next = "BACK", reply = "Good, shaman. They'll fly smoother if the wind's in a good mood.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I fly where I please. The wind can follow.", next = "BACK", reply = "Then you'll fly with a wind that's in a temper, and my beasts will feel it. Don't blame me.", fx = { align = { order = -1 } } },
+        { text = "I fly where I please. The wind can follow.", next = "BACK", reply = "The wind's in a temper, and my beasts will feel it. Don't blame me.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -618,7 +618,7 @@ P:NPC {
       },
       choices = {
         { text = "Fair. The beasts come first.", next = "BACK", reply = "Good. Glad we understand each other.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "What's mine stays with me.", next = "BACK", reply = "Then you'll walk back to Orgrimmar. Your choice.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "What's mine stays with me.", next = "BACK", reply = "And you'll walk back to Orgrimmar. Your choice.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep it away.", next = "BACK" },
       },
     },

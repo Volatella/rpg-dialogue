@@ -47,8 +47,8 @@ P:NPC {
         { id = "h_dd_honor", when = { honorKills = { min = 100 } }, text = "Borook hears you been bloodying the Alliance, {rank}, and plenty of it. Good, mon, because the Raiders need fighters who already know what de other side looks like when it falls." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Talk fast, dis wind steals the words out of your mouth." },
-        { id = "h_again2", text = "Go on, mon. Borook be listening, when the wind lets him." },
+        { id = "h_again", text = "Talk fast, mon, dis wind steals de words right out of your mouth." },
+        { id = "h_again2", text = "Borook be listening, mon, when the wind lets him." },
       },
       choices = {
         { text = "Why recruit up here, of all places?", next = "bluff" },
@@ -100,7 +100,7 @@ P:NPC {
       },
     },
     wind_warmer = {
-      lines = { { id = "wind_warmer_d", text = "Because the Raiders need a voice in Thunder Bluff, mon, and Borook be the voice. When the islands be ours again, Borook will go home and never complain about the wind again, but until then he stays." } },
+      lines = { { id = "wind_warmer_d", text = "Somebody gotta speak for de Raiders up here, mon, and Borook got de biggest mouth. When de islands be ours again, Borook go home and never complain about de wind no more. Till then, he stays." } },
       choices = {
         { text = "I hope you get home soon.", next = "BACK" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -118,7 +118,7 @@ P:NPC {
     },
     bluff = {
       lines = {
-        { id = "bl_default", text = "Because de tauren be the strongest fighters in the Horde, and they don't run when the tide comes in. So the Raiders sent Borook here to find dem, on the top of a mountain, as far from de sea as a troll can get." },
+        { id = "bl_default", text = "Funny thing, mon. De Raiders want de strongest fighters in de Horde, de ones who don't run when de tide come in, so dey send Borook up a mountain, as far from de sea as a troll can get, to find de tauren." },
       },
       choices = {
         { text = "The tauren don't mind fighting for troll land?", next = "bluff_tauren" },

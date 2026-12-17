@@ -66,8 +66,8 @@ P:NPC {
       lines = {
         { id = "h_default", text = "I am Stampi, and I take the lots Gullem has no patience for, which is anything that glows, ticks or came off a ship. He says I shout too much, but nobody has ever missed a bid of mine." },
       },
-      again = { { id = "h_again_x", text = "Ask away! The bids can wait a moment." },
-        { id = "h_again", text = "What else, friend? Ask quickly, before something interesting comes in." },
+      again = { { id = "h_again_x", text = "The bids can wait a moment! What is it?" },
+        { id = "h_again", text = "Quickly, friend, before something interesting comes in!" },
         { id = "h_again2", text = "Yes, {class}? I am listening with one ear, I promise." },
       },
       choices = {
@@ -151,7 +151,7 @@ P:NPC {
     },
     x_gb = {
       lines = {
-        { id = "xg1", text = "Then you know how to bid, and I know how to watch you bid. Gullem says to count our coins twice after a goblin leaves, but I say a good haggle is worth a short purse." },
+        { id = "xg1", text = "You know how to bid, and I know how to watch you bid. Gullem says to count our coins twice after a goblin leaves, but I say a good haggle is worth a short purse." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },

@@ -118,7 +118,7 @@ P:NPC {
     hu_valley = {
       lines = {
         { id = "hum_valley", key = true,
-          text = "Because the Abbey's been teaching the Light longer than most of the noble houses have had names, recruit, and the kingdom likes its soldiers to start near the Light. It also likes them to start somewhere the kobolds can't kill too many of them, though nobody says that part aloud." },
+          text = "The Abbey's been teaching the Light longer than most noble houses have had names, recruit, and the kingdom likes its soldiers to start near the Light. It also likes them to start somewhere the kobolds can't kill too many of them, though nobody says that part aloud." },
       },
       choices = {
         { text = "And the Defias by the vineyards, Marshal?", next = "hu_valley2" },
@@ -248,8 +248,8 @@ P:NPC {
         { id = "h_warcl", when = { class = "WARRIOR", faction = "Alliance" }, text = "A warrior. Good, I'll put you where the line's thinnest, and in Northshire that's everywhere." },
       },
       again = {
-        { id = "h_again", text = "What else do you need, recruit? Be quick about it." },
-        { id = "h_again2", text = "Go on, then. The maps aren't going anywhere, and neither, sadly, are the kobolds." },
+        { id = "h_again", text = "Be quick, recruit. What do you need?" },
+        { id = "h_again2", text = "The maps aren't going anywhere, and neither, sadly, are the kobolds. What is it?" },
         { id = "h_again3", when = { minLevel = 20 }, text = "Something else? You've earned a few more minutes than most." },
         { id = "h_tone_blunt", when = { chance = 0.5, tone = "blunt" }, text = "Straight to it, recruit. Good, because I've no time for speeches and neither have the kobolds." },
         { id = "h_tone_plain", when = { chance = 0.5, tone = "blunt", metBefore = true }, text = "You talk like a soldier, recruit, plain and to the point. That's the first thing I teach them, and the last thing most of them learn." },
@@ -539,14 +539,14 @@ P:NPC {
     },
     priest_fight = {
       lines = {
-        { id = "pf_default", text = "Then you swing whatever you're holding; the Light won't mind, and neither will I. After that, you heal the idiot who let it through." },
+        { id = "pf_default", text = "Swing whatever you're holding; the Light won't mind, and neither will I. After that, you heal the idiot who let it through." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
 
     allies = {
       lines = {
-        { id = "al_default", text = "Because the Alliance is supposed to mean something. We're enlisting anyone willing to defend their home and their alliance, and that means you as much as any farm lad from Elwynn." },
+        { id = "al_default", text = "What was all the dying for, if the Alliance doesn't mean something? We're enlisting anyone willing to defend their home and their alliance, and that means you as much as any farm lad from Elwynn." },
         { id = "al_dwarf", when = { race = "Dwarf" },
           text = "Ironforge stood with us in the Second War, so I'll not turn a dwarf away from a kobold, and you lot are better in tunnels than we are anyway." },
         { id = "al_skyborne", when = { race = "Skyborne" },
@@ -562,8 +562,8 @@ P:NPC {
         { id = "lo_default", text = "Lordaeron, yes. Then you know why I don't laugh at kobolds, or bandits, or anything else that grows while nobody's watching it." },
       },
       choices = {
-        { text = "That's why I'm here.", next = "BACK", reply = "Then you're welcome here, and you'll understand my orders better than most. Watch the small things, recruit.", fx = { affinity = 3, align = { order = 1 } } },
-        { text = "I came south to look after myself, not to stand watch.", next = "BACK", reply = "Then you'd best look after yourself somewhere else. I've no use for a soldier who won't stand watch.", fx = { align = { order = -1 } } },
+        { text = "That's why I'm here.", next = "BACK", reply = "Lordaeron's survivors are welcome here, and you'll understand my orders better than most. Watch the small things, recruit.", fx = { affinity = 3, align = { order = 1 } } },
+        { text = "I came south to look after myself, not to stand watch.", next = "BACK", reply = "Look after yourself somewhere else, then. I've no use for a soldier who won't stand watch.", fx = { align = { order = -1 } } },
         { text = "Nobody watched for us.", next = "lordaeron_watch" },
       },
     },
@@ -588,7 +588,7 @@ P:NPC {
     veteran_need = {
       lines = { { id = "vn_default", text = "Always, though not for kobolds. Go and do what we trained you for, somewhere it matters more than my woods." } },
       choices = {
-        { text = "Then I'll go where the fight matters most.", next = "BACK", reply = "That's what I hoped you'd say. Stormwind needs that more than my woods do.", fx = { align = { order = 1 } } },
+        { text = "Then I'll go where the fight matters most.", next = "BACK", reply = "I hoped you'd say so. Stormwind needs that more than my woods do.", fx = { align = { order = 1 } } },
         { text = "I'll go where I please, Marshal.", next = "BACK", reply = "You will, I expect, but I hope your feet take you somewhere useful. Go with the Light, recruit.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -625,7 +625,7 @@ P:NPC {
       },
     },
     warlock2 = {
-      lines = { { id = "warlock2_l", text = "Because the orcs had warlocks, and we lost the First War. That's all the answer I've ever been given, and it's enough to keep me writing the letters." } },
+      lines = { { id = "warlock2_l", text = "That's all the answer I've ever been given: the orcs had warlocks, and we lost the First War. It's enough to keep me writing the letters." } },
       choices = { { text = "Let me take this another way, Marshal.", next = "BACK" } },
     },
     rogue = {

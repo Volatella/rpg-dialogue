@@ -97,8 +97,8 @@ P:NPC {
           text = "A dwarf. Your king hangs his traitors, I've heard, and doesn't keep them as bargaining chips. I envy you that." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, because the sergeant owes me four silver and he's off duty within the hour." },
-        { id = "h_again2", text = "Go on. I'm on watch, not deaf." },
+        { id = "h_again", text = "Make it quick, because the sergeant owes me four silver and he's off duty within the hour." },
+        { id = "h_again2", text = "I'm on watch, not deaf." },
       },
       choices = {
         { text = "I killed Fangore myself. No trial needed.", next = "dd_berton_f", when = { killed = { name = "Fangore" } } },
@@ -151,7 +151,7 @@ P:NPC {
       },
     },
     stockade = {
-      lines = { { id = "s_default", text = "Then you saw what passes for justice in there: killers fed and housed while the families in Lakeshire bury what's left. I hope you didn't stay long." },
+      lines = { { id = "s_default", text = "So you saw what passes for justice in there: killers fed and housed while the families in Lakeshire bury what's left. I hope you didn't stay long." },
       },
       choices = { { text = "Not long. Something else.", next = "BACK" } },
     },

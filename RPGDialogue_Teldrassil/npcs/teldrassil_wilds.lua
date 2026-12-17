@@ -206,7 +206,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1, learn = { "cenarion_circle" } } } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the city tends its gardens too carefully, and I need to see what grows when no one is watching. The lake shows me the truth of things." } },
+      lines = { { id = "w_default", text = "I need to see what grows when no one is watching, and the city tends its gardens too carefully. The lake shows me the truth of things." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     lake = {
@@ -214,7 +214,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     druid = {
-      lines = { { id = "d_default", text = "Then you feel what I feel, and I am glad not to be alone in it. Listen to the timberlings; they will tell you more than I can." } },
+      lines = { { id = "d_default", text = "You feel it too. I am glad not to be alone in it. Listen to the timberlings; they will tell you more than I can." } },
       choices = { { text = "I will listen.", next = "BACK", fx = { affinity = 2 } } },
     },
     ne_sick = {
@@ -349,7 +349,7 @@ P:NPC {
       },
       choices = {
         { text = "After what they did to you, they had it coming.", next = "BACK", reply = "That's kind of you to say, though I'm not sure the spiders knew they were doing anything wrong. Still, I won't pretend I'm sorry.", fx = { align = { light = -1 } } },
-        { text = "I took no pleasure in it. They're only beasts.", next = "BACK", reply = "That's what Dirania says too. She told me to hate the venom and not the spider, and I am trying.", fx = { align = { light = 1 } } },
+        { text = "I took no pleasure in it. They're only beasts.", next = "BACK", reply = "Dirania says so too. She told me to hate the venom and not the spider, and I am trying.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -371,7 +371,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? Talking keeps my mind off the pain." },
-        { id = "h_again2", text = "Ask what you like, friend." },
+        { id = "h_again2", text = "Tell me what's on your mind, friend." },
       },
       choices = {
         { text = "I've cleared a lot of those spiders out of the cave.", next = "dd_spiders", when = { killed = { name = "Webwood", min = 15 } } },
@@ -527,8 +527,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Thistle boar, if you ask me, and the stags from the high slopes when I can get them. Your {pet} looks like it has been eating well already, so I suspect you're a good hunter, but don't let it near my pots." },
       },
       choices = {
-        { text = "I'll hunt with respect and bring you the best cuts.", next = "BACK", reply = "Then you will be welcome at my table any time, hunter. The stags of the high slopes are the best.", fx = { align = { light = 1 } } },
-        { text = "I'll hunt what's easiest. Respect won't fill a pot.", next = "BACK", reply = "Then you will bring me tough meat and I will make it tender, which is my whole trade. But respect would help the stew.", fx = { align = { light = -1 } } },
+        { text = "I'll hunt with respect and bring you the best cuts.", next = "BACK", reply = "My table is yours any time, hunter. The stags of the high slopes are the best.", fx = { align = { light = 1 } } },
+        { text = "I'll hunt what's easiest. Respect won't fill a pot.", next = "BACK", reply = "Tough meat I can make tender, which is my whole trade. But respect would help the stew.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -547,8 +547,8 @@ P:NPC {
         { id = "xro_default", text = "My spice cupboard is guarded by my good opinion of my guests, which you are testing. Ask, and I will share; take, and you will eat elsewhere." },
       },
       choices = {
-        { text = "I'd only ever ask, Zarrin.", next = "BACK", reply = "Then you will always be welcome, and my spices will always be shared. That is the old way.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I was only testing your lock.", next = "BACK", reply = "Then you have found that it is not locked at all, only trusted. I would rather keep it that way.", fx = { align = { honor = -1 } } },
+        { text = "I'd only ever ask, Zarrin.", next = "BACK", reply = "Ask, and you will always be welcome, and my spices will always be shared. That is the old way.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I was only testing your lock.", next = "BACK", reply = "*He smiles thinly.* It is not locked at all, only trusted. I would rather keep it that way.", fx = { align = { honor = -1 } } },
         { text = "Who eats here, mostly?", next = "guests" },
       },
     },
@@ -589,7 +589,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Taste this while you think; I fear it wants a pinch more moonroot." },
-        { id = "h_again2", text = "Ask away, friend; I can talk and cook at once." },
+        { id = "h_again2", text = "I can talk and cook at once, friend, so carry on." },
       },
       choices = {
         { text = "Do you miss the days when your people were immortal?", next = "op_ask" },

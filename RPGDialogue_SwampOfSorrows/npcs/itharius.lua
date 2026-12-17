@@ -74,9 +74,9 @@ P:NPC {
           text = "A druid. The Cenarion Circle answered my call once, when the temple fell to madness, and I have not forgotten it. Speak freely, child of the Dream." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Choose your question carefully." },
-        { id = "h_again2", text = "Ask. The whelps are sleeping, so I have a little time." },
-        { id = "h_again3", text = "Speak on, mortal. I am listening." },
+        { id = "h_again", text = "Choose your question carefully, mortal." },
+        { id = "h_again2", text = "The whelps are sleeping, so I have a little time." },
+        { id = "h_again3", text = "I am listening, mortal." },
       },
       choices = {
         { text = "I've heard of green dragons attacking travelers.", next = "it_four" },
@@ -197,7 +197,7 @@ P:NPC {
     },
     eranikus_why = {
       lines = {
-        { id = "ew_default", text = "Because a soul worthy of redemption is worth any number of sacrifices, and Eranikus was worthy once. If I abandon him, I abandon the reason my flight exists at all." },
+        { id = "ew_default", text = "Eranikus was worthy once, and a soul worthy of redemption is worth any number of sacrifices. Abandon him, and I abandon the very reason my flight exists." },
       },
       choices = {
         { text = "That loyalty speaks well of you.", next = "BACK", reply = "It speaks of hope, mortal, which is a heavier thing to carry than loyalty. I thank you all the same.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -223,7 +223,7 @@ P:NPC {
 
     whelps = {
       lines = {
-        { id = "wh_default", text = "Because they are young and foolish and the swamp is full of things that would take them, the Atal'ai among them. Someone of my flight must teach them patience, and I am the one who stayed." },
+        { id = "wh_default", text = "I am the one who stayed. They are young and foolish, and the swamp is full of things that would take them, the Atal'ai among them, so someone of my flight must teach them patience." },
       },
       choices = {
         { text = "They don't seem patient.", next = "whelps_temper" },
@@ -243,7 +243,7 @@ P:NPC {
 
     visage = {
       lines = {
-        { id = "vi_default", text = "Because a dragon in a cave frightens mortals into foolishness, and an elf in a cave merely puzzles them. The quel'dorei are a graceful people, and their shape suits my temper well enough." },
+        { id = "vi_default", text = "A dragon in a cave frightens mortals into foolishness. An elf in a cave merely puzzles them, and a puzzled mortal listens. The quel'dorei are a graceful people, and their shape suits my temper well enough." },
       },
       choices = {
         { text = "Other dragons must walk among us like this.", next = "visage_others" },
@@ -282,7 +282,7 @@ P:NPC {
     xtemple = {
       big = true,
       lines = {
-        { id = "xt_default", text = "Then you have seen what madness does to the proudest of us, and I hope you were swift. Tell me plainly, mortal, did they fight like dragons or like beasts?" },
+        { id = "xt_default", text = "You have seen what madness does to the proudest of us, and I hope you were swift. Tell me plainly, mortal, did they fight like dragons or like beasts?" },
       },
       choices = {
         { text = "Like dragons. I honored them, even in killing them.", next = "BACK", reply = "Then they were honoured, and so are you for remembering it. Thank you, mortal.", fx = { align = { honor = 1 }, affinity = 1 } },

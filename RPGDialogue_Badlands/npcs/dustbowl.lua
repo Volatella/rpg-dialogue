@@ -471,7 +471,7 @@ P:NPC {
     },
     xcl_ulda = {
       big = true,
-      lines = { { id = "xcl_ulda_default", text = "Then you've seen the old stone servants walk without any elemental I could name inside them, which is maddening! My rock elementals are bound by force and they resent every moment of it, but whatever moves Archaedas was made to serve, and gladly, as far as anyone can tell." } },
+      lines = { { id = "xcl_ulda_default", text = "You've seen the old stone servants walk without any elemental I could name inside them, which is maddening! My rock elementals are bound by force and they resent every moment of it, but whatever moves Archaedas was made to serve, and gladly, as far as anyone can tell." } },
       choices = {
         { text = "Binding a creature against its will is cruelty, Lotwil.", next = "BACK", reply = "Cruelty? It's science! Though I'll admit, when you put it that way, Lucien has said something similar. Eleven times.", fx = { align = { light = 1 } } },
         { text = "They're rocks, Lotwil. Bind as many as you like.", next = "BACK", reply = "Exactly what I've been saying! Lucien worries far too much about their feelings.", fx = { affinity = 1, align = { light = -1 } } },
@@ -569,7 +569,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     rock = {
-      lines = { { id = "r_default", text = "Because it's honest! Fire lies about how hot it is, water won't hold still and air's never where you left it, but rock just sits there being exactly what it is." } },
+      lines = { { id = "r_default", text = "It's honest! Fire lies about how hot it is, water won't hold still, air's never where you left it, but rock? Rock just sits there being exactly what it is. I find that enormously restful." } },
       choices = {
         { text = "The shamans say binding elementals is cruel. Is it?", next = "op_elements" },
         { text = "I have another question for you.", next = "BACK" },

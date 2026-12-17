@@ -46,15 +46,15 @@ P:NPC {
           text = "You brought her back alive. I'd have bet my sword against it, and I'd have lost it, so I'll keep my mouth shut about lost causes for a week or so." },
       },
       again = {
-        { id = "h_again", text = "What else? The tide's turning." },
-        { id = "h_again2", text = "Go on, then. Ask." },
+        { id = "h_again", text = "The tide's turning, so if there's more, say it now." },
+        { id = "h_again2", text = "I've a moment before the patrol." },
       },
       choices = {
         { text = "What did you see of the Earthen Ring travellers?", next = "pair" },
         { text = "Tell me about Fenris Isle.", next = "fenris" },
         { text = "Why don't you care for paladins?", next = "paladins" },
         { text = "What threatens the Sepulcher?", next = "threats" },
-        { text = "Why patrol at night?", next = "night" },
+        { text = "You always draw the night patrol?", next = "night" },
         { text = "Goodbye, Baldren.", next = "END" },
       },
     },
@@ -96,7 +96,7 @@ P:NPC {
           text = "She did, as it turns out, and I was wrong, which I'll admit once and then never again. Tell me, was it stubbornness or faith that sent you in after her?" },
       },
       choices = {
-        { text = "Nobody gets left behind if I can help it.", next = "BACK", reply = "Then you're a better soldier than most, and the Dark Lady could use a few more like you. Go carefully on the isle.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Nobody gets left behind if I can help it.", next = "BACK", reply = "A better soldier than most, and the Dark Lady could use a few more like you. Go carefully on the isle.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "It was a chance to win favour. I took it.", next = "BACK", reply = "Favour's worth winning, and I'll not fault you for it. Just come back with the elf, or the favour's wasted.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -121,7 +121,7 @@ P:NPC {
     },
     paladins = {
       lines = {
-        { id = "pa_default", text = "Because the last paladins I saw before you lot turned up were wearing red, and they were burning my patrol mates on the lakeshore. I know you're Forsaken, and I know you're not them, but the glow looks the same from where I'm standing." },
+        { id = "pa_default", text = "The last paladins I saw before your lot turned up wore red, and they were burning my patrol mates on the lakeshore. I know you're Forsaken. I know you're not them. But the glow looks the same from where I'm standing." },
       },
       choices = {
         { text = "Has anything changed your mind?", tag = "Persuade", next = "changed",
@@ -182,7 +182,7 @@ P:NPC {
     night = {
       big = true,
       lines = {
-        { id = "n_default", text = "Because that's when the worgen hunt and the gnolls row their boats, and someone has to be on the shore when they do. Most of the Deathguard grumble about it, but I'd rather see trouble coming than hear about it afterward. Would you take the night watch, if it were yours?" },
+        { id = "n_default", text = "That's when the worgen hunt and the gnolls row their boats, and someone ought to be on the shore when they do. The others grumble about it. Me, I'd rather see trouble coming than hear about it afterward. Would you take the night watch, if it were yours?" },
       },
       choices = {
         { text = "What do you see on the water?", next = "shore" },
@@ -264,7 +264,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else, dear? I've the stones to finish." },
-        { id = "h_again2", text = "Go on. I'm not going anywhere." },
+        { id = "h_again2", text = "I'm not going anywhere, dear." },
       },
       choices = {
         { text = "Tell me about Edward.", next = "edward" },
@@ -280,7 +280,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because the Sepulcher is the nearest the Forsaken have to a churchyard, and I find I'd rather be near the dead who stay quiet than the living who don't. The Banshee Queen gave us our minds back, and I've chosen to spend mine remembering." },
+        { id = "wy_default", text = "The Sepulcher is the nearest the Forsaken have to a churchyard. I find I prefer the dead who stay quiet to the living who don't. The Banshee Queen gave us back our minds, and I have chosen to spend mine remembering." },
       },
       choices = {
         { text = "You speak warmly of the Banshee Queen.", next = "queen" },
@@ -448,7 +448,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more I can help with? I'm afraid helping is most of what I'm good for these days." },
-        { id = "h_again2", text = "Go on; my mace and I are listening." },
+        { id = "h_again2", text = "My mace and I are listening." },
       },
       choices = {
         { text = "What's this diplomatic mess?", next = "mess" },
@@ -512,7 +512,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Because Danitha wants eyes beyond Tirisfal, and I volunteered before anyone could stop me. The Sepulcher sees everything that moves between the Undercity and the south, and a paladin who listens more than he preaches picks up all sorts." },
+        { id = "w_default", text = "Danitha wanted eyes beyond Tirisfal, and I volunteered before anyone could stop me. Everything that moves between the Undercity and the south passes the Sepulcher, and a paladin who listens more than he preaches picks up all sorts." },
         { id = "w_fpal", when = { class = "PALADIN", race = "Scourge" },
           text = "Same reason you'll end up somewhere strange before long: Danitha wants eyes beyond Tirisfal. The Sepulcher sees everything that moves between the Undercity and the south, and the Keep needs friends out here more than it needs another knight on the walls." },
       },
@@ -578,7 +578,7 @@ P:NPC {
     ott = {
       big = true,
       lines = {
-        { id = "o_default", text = "Because I bought a sword from him once, an ordinary-looking thing, and when I took it to the Undercity for maintenance the smiths there swore it came from a famous master. It came from Ott, a plain orc in Tarren Mill who has never been asked to do anything special. I'd like to give him the chance; wouldn't you?" },
+        { id = "o_default", text = "I bought a sword from him once, an ordinary-looking thing, and the smiths in the Undercity swore it came from a famous master. It came from Ott, a plain orc in Tarren Mill whom nobody has ever asked for anything special. I'd like to give him the chance. Wouldn't you?" },
       },
       choices = {
         { text = "Yes. Talent deserves its chance.", next = "BACK", reply = "It does, and that sword proved it. I'll keep sending him business, whether he grumbles or not.", fx = { affinity = 1, align = { light = 1 } } },
@@ -659,8 +659,8 @@ P:NPC {
           text = "One of Banon's people. I'm sorry; I keep seeing him in every tauren I meet, and it isn't fair to any of you. Winds' blessings to you." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, friend, while the winds are quiet. Banon's debt still waits on me, and I mean to pay it." },
-        { id = "h_again2", text = "Ask; I owe you that much, and more." },
+        { id = "h_again", text = "The winds are quiet, friend, so ask what you will. Banon's debt still waits on me, and I mean to pay it." },
+        { id = "h_again2", text = "You have earned every answer I can give, and more." },
       },
       choices = {
         { text = "What are the shen'dorei?", next = "shendorei", when = { ["not"] = { race = "Skyborne" } } },

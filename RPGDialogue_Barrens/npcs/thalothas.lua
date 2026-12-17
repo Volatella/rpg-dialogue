@@ -47,7 +47,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? The tide's not for an hour." },
-        { id = "h_again2", text = "Go on, friend. I've time between cargoes." },
+        { id = "h_again2", text = "I've time between cargoes, friend. What would you know?" },
       },
       choices = {
         { text = "What happened with Northwatch Hold?", next = "northwatch" },
@@ -66,7 +66,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because some of Theramore's soldiers came to Kalimdor to fight orcs and were told to keep the peace instead. A ship that sails out of a Horde-friendly port looks like an enemy to men who are itching for one." } },
+      lines = { { id = "w_default", text = "Some of Theramore's soldiers came to Kalimdor to fight orcs and were told to keep the peace instead. To men itching for an enemy, a ship sailing out of a Horde-friendly port looks very much like one." } },
       choices = {
         { text = "So it was spite, not orders?", next = "why_end" },
         { text = "I'd like to talk about something else, Captain.", next = "BACK" },
@@ -107,11 +107,11 @@ P:NPC {
       },
     },
     eo_free = {
-      lines = { { id = "eof_default", text = "That's what I told myself the day I took this ship, and most days I believe it. On the others I sail a little farther out and don't look back toward the north." } },
+      lines = { { id = "eof_default", text = "I told myself so the day I took this ship, and most days I believe it. On the others I sail a little farther out and don't look back toward the north." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     eo_oath = {
-      lines = { { id = "eoo_default", text = "Then you'll find plenty of my kin in Theramore who agree with you, and you're welcome to them. I'll keep my oaths to my crew, which is all the kingdom I have left." } },
+      lines = { { id = "eoo_default", text = "Plenty of my kin in Theramore agree with you, and you're welcome to them. I'll keep my oaths to my crew, which is all the kingdom I have left." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     eo_proud = {

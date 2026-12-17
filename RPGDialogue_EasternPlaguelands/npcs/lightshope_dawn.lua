@@ -43,7 +43,7 @@ P:NPC {
           text = "A paladin, the Light's sword and shield together. My trial isn't yours to take, but you understand already that the Light must sometimes strike, so we'll get along." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. The crypt is patient, and so am I." },
+        { id = "h_again", text = "The crypt is patient, and so am I." },
         { id = "h_again2", text = "There's more on your mind; I can see it. Go on." },
       },
       choices = {
@@ -275,7 +275,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The ledger's waitin', an' it's no' a patient book." },
-        { id = "h_again2", text = "Ask away, but quick. There's a cart o' bandages tae count before dark." },
+        { id = "h_again2", text = "Quick, mind. There's a cart o' bandages tae count before dark." },
       },
       choices = {
         { text = "Do the officers really count every Scourge I kill?", next = "dd_scourge", when = { killed = { name = { "Skeletal", "Ghoul", "Rotting", "Zombie", "Gargoyle", "Abomination" }, min = 100 } } },
@@ -310,7 +310,7 @@ P:NPC {
 
     strangers = {
       big = true,
-      lines = { { id = "st_default", text = "Because the Crusade sends spies, an' the Cult sends worse, an' I've seen what both would do wi' a crate o' our holy water. Earn the Dawn's trust first, an' my door's open; that's fair, an' it keeps the chapel standin'." } },
+      lines = { { id = "st_default", text = "Seen what a cultist would do wi' a crate o' our holy water? I have, an' the Crusade's spies are no better. Earn the Dawn's trust first an' my door's open. That's fair, an' it keeps the chapel standin'." } },
       choices = {
         { text = "That's sensible. Trust has to be earned.", next = "BACK", reply = "Aye, it does, an' it's nice tae hear it said wi'out a scowl. Bring me a few tokens an' we'll talk.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Hoarding supplies while folk die isn't sensible. It's cold.", next = "BACK", reply = "Cold, is it? Ye'll think different when ye see what the Cult does wi' a crate o' holy water. I'll keep my door shut, thanks.", fx = { align = { order = -1 } } },
@@ -327,7 +327,7 @@ P:NPC {
     },
     mantles_why = {
       big = true,
-      lines = { { id = "mw_default", text = "Because standin' is somethin' the Dawn gives ye, an' the tokens are somethin' ye give back. A body that won't give back isn't one I'd trust wi' the chapel's best enchantments." } },
+      lines = { { id = "mw_default", text = "Give an' take, {g:lad|lass}. Standin' is somethin' the Dawn gives ye, an' the tokens are somethin' ye give back, an' a body that won't give back isnae one I'd trust wi' the chapel's best enchantments." } },
       choices = {
         { text = "Fair. Service should cost something.", next = "BACK", reply = "It should, an' it does here. Bring me yer tokens an' the chapel's best is yers.", fx = { align = { honor = 1 } } },
         { text = "Sounds like a tithe dressed up as a test.", next = "BACK", reply = "Call it what ye like, but it's kept the chapel stocked through two winters. The tokens stay.", fx = { align = { honor = -1 } } },

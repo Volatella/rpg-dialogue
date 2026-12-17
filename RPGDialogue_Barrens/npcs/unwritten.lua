@@ -32,7 +32,7 @@ P:NPC {
         { id = "h_q", when = { questActive = TODO_QUEST("Wenikee Boltbucket") }, text = "Sputtervalve sent you after me? Then he wants his report, and he can have it, as soon as somebody helps me get it." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk quietly, and keep your head below the rock." },
+        { id = "h_again", text = "Talk quietly, and keep your head below the rock." },
         { id = "h_again2", text = "Anything more, or are you just enjoying the scenery?" },
       },
       choices = {
@@ -57,7 +57,7 @@ P:NPC {
     w5_inside2 = {
       lines = { { id = "w5_inside2_l", text = "That's the trouble, isn't it? Sputtervalve pays me, so Sputtervalve gets the report. But Grezzik taught me to pick a lock when I was six. If I see trouble coming his way, I don't know which hand I'll write the warning with." } },
       choices = {
-        { text = "Family comes before any contract. Warn him.", next = "BACK", reply = "That's what my mother would say. My mother never had to work for Sputtervalve.", fx = { align = { honor = 1 } } },
+        { text = "Family comes before any contract. Warn him.", next = "BACK", reply = "My mother would say the same. My mother never had to work for Sputtervalve.", fx = { align = { honor = 1 } } },
         { text = "Business is business. Keep the job.", next = "BACK", reply = "Spoken like a true goblin. I hate that you're probably right.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -125,7 +125,7 @@ P:NPC {
       },
       choices = {
         { text = "Cut the ropes. People matter more than reports.", next = "BACK", reply = "Ha! You'd be a terrible spy. A good friend, though, maybe.", fx = { align = { order = -1 } } },
-        { text = "Stick to the job. Report and let Ratchet decide.", next = "BACK", reply = "That's what I keep telling myself. It works better in daylight.", fx = { align = { order = 1 } } },
+        { text = "Stick to the job. Report and let Ratchet decide.", next = "BACK", reply = "I keep telling myself that. It works better in daylight.", fx = { align = { order = 1 } } },
       },
     },
     ykezan = {
@@ -317,7 +317,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quickly now. The foreman counts heads at dusk." },
-        { id = "h_again2", text = "Ask, but look busy while you do." },
+        { id = "h_again2", text = "Look busy while you talk, because somebody's always watchin'." },
       },
       choices = {
         { text = "What's the hardest part of living a lie?", next = "fz_lie" },
@@ -363,7 +363,7 @@ P:NPC {
     },
     fz_li_service = {
       lines = {
-        { id = "fzls_default", narr = "He nods, but his eyes stay on the miners.", text = "That's what Orgrimmar tells me, and I follow orders. Still, it's easy to say 'no dishonor' from the city. Harder to say it holding the whip." },
+        { id = "fzls_default", narr = "He nods, but his eyes stay on the miners.", text = "Orgrimmar tells me the same, and I follow orders. Still, it's easy to say 'no dishonor' from the city. Harder to say it holding the whip." },
       },
       choices = {
         { text = "Fair enough.", next = "BACK" },
@@ -531,7 +531,7 @@ P:NPC {
         { id = "h_default", text = "Grenthar, of de Darkspear. I watch the road for the Crossroads, and anything dat come over the hill with bad intent gets an axe to think about." },
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear face out here! Sen'jin's children be scattered all over these plains now, but we still find each other." },
       },
-      again = { { id = "h_again", text = "What else, mon? The road be quiet for now." } },
+      again = { { id = "h_again", text = "The road be quiet for now, mon, so talk on." } },
       choices = {
         { text = "Watching the road keeps the Crossroads safe.", next = "BACK", reply = "It do, mon. An' a sharp axe keep it safer still.", fx = { align = { order = 1 } } },
         { text = "The road's safe enough.", next = "BACK", reply = "Not with de centaur about.", fx = { align = { order = -1 } } },
@@ -653,7 +653,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am the Herald of Thrall, sent to speak the Warchief's words where he cannot go himself. When a great deed is done for the Horde, I am the one who cries it across the plains." } },
-      again = { { id = "h_again", text = "Speak, and I will answer in the Warchief's name." } },
+      again = { { id = "h_again", text = "I will answer in the Warchief's name, so say what you must." } },
       choices = {
         { text = "The Warchief leads the Horde wisely.", next = "BACK", reply = "He does! You understand.", fx = { align = { order = 1 } } },
         { text = "The Warchief is too soft on the Alliance.", next = "BACK", reply = "Your words reach no one.", fx = { align = { order = -1 } } },
@@ -693,7 +693,7 @@ P:NPC {
     xonyxia = {
       narr = "He straightens on his crate as if the crowd were still there.",
       lines = {
-        { id = "x_xonyxia", text = "More than you know, for a grunt who hears his name cried believes the Warchief himself has seen him. Some of them have never been thanked for anything in their lives, not in the camps and not since." },
+        { id = "x_xonyxia", text = "Oh, it matters, for a grunt who hears his name cried believes the Warchief himself has seen him. Some of them have never been thanked for anything in their lives, not in the camps and not since." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -756,7 +756,7 @@ P:NPC {
       },
       choices = {
         { text = "I fight for glory. Let them hear my name.", next = "BACK", reply = "Then fight well, and I will be listening.", fx = { align = { honor = -1 } } },
-        { text = "I fight for the Horde, not for my name.", next = "BACK", reply = "Then yours is the kind of name I cry the loudest.", fx = { align = { honor = 1 } } },
+        { text = "I fight for the Horde, not for my name.", next = "BACK", reply = "Yours is the kind of name I cry the loudest.", fx = { align = { honor = 1 } } },
       },
     },
     yhonor = {
@@ -815,7 +815,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because nobody else does, and everybody here is sweating through their armor. Light cloth breathes, my friend, and the sun out here doesn't care how brave you are." } },
+      lines = { { id = "w_default", text = "Sweat, my friend, sweat! Everybody here is sweating through their armor, and nobody else sells light cloth. It breathes, and the sun out here doesn't care how brave you are." } },
       choices = {
         { text = "Not much call for silk at the oasis.", next = "oasis" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -940,7 +940,7 @@ P:NPC {
         { id = "h_default", text = "Pizznukle. I sell leather to people who get shot at, which out here is everybody. Kiknikle sells robes to people who don't know it yet." },
         { id = "h_lw", when = { profession = "Leatherworking" }, text = "You work leather yourself, I see it on your hands. Then you know a good hide when you see one, and these are good hides." },
       },
-      again = { { id = "h_again", text = "What else? I'm not getting any younger." } },
+      again = { { id = "h_again", text = "Spit it out, I'm not getting any younger." } },
       choices = {
         { text = "Sturdy leather lasts.", next = "BACK", reply = "Lasts longer than you, if you cut it right. That's the whole trick.", fx = { align = { order = 1 } } },
         { text = "Cheap leather falls apart.", next = "BACK", reply = "Not mine. Buy or don't.", fx = { align = { order = -1 } } },
@@ -1132,7 +1132,7 @@ P:NPC {
     },
     xmean = {
       lines = {
-        { id = "x_xmean", text = "More than I can say, and I don't say it, because Mogg doesn't need to know what we came from. Let him grow up free and loud and foolish, the way orc children should." },
+        { id = "x_xmean", text = "Too much to say, and I don't say it, because Mogg doesn't need to know what we came from. Let him grow up free and loud and foolish, the way orc children should." },
       },
       choices = {
         { text = "He should learn the past, so it never returns.", next = "BACK", reply = "Perhaps you're right, but not yet, not while he's so small.", fx = { align = { order = 1 } } },
@@ -1217,8 +1217,8 @@ P:NPC {
         { id = "h_q", when = { questActive = TODO_QUEST("Quell the Silverwing Usurpers") }, text = "The Silverwing are out in the woods again, so put them down and bring me proof." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I watch." },
-        { id = "h_again2", text = "Speak, but keep it short." },
+        { id = "h_again", text = "Talk while I watch the water." },
+        { id = "h_again2", text = "Keep it short, and I'll answer." },
       },
       choices = {
         { text = { normal = "What threatens the rampart?", polite = "If I may, captain, what threatens the rampart?", blunt = "Who's attacking you?" }, next = "silverwing" },
@@ -1243,7 +1243,7 @@ P:NPC {
     w5_quiet2 = {
       lines = { { id = "w5_quiet2_l", text = "It is. Most of it. Every tenth log stays here and goes into my walls, and Orgrimmar's tally comes up short by that much. I have not been asked about it. If I am asked, I will answer." } },
       choices = {
-        { text = "The Warchief's orders come first, every log of them.", next = "BACK", reply = "Then you can come hold this gate when the Sentinels break it, and tell them about the orders.", fx = { align = { order = 1 } } },
+        { text = "The Warchief's orders come first, every log of them.", next = "BACK", reply = "Orders, is it? Come hold this gate when the Sentinels break it, and tell them about the orders.", fx = { align = { order = 1 } } },
         { text = "A captain should hold his own walls first. Good.", next = "BACK", reply = "Glad someone sees it. Keep it to yourself on the way through Orgrimmar.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1354,7 +1354,7 @@ P:NPC {
         { id = "h_default", text = "Waterseer has called me with fouled water from the old wells, and I taste the sickness in it. I am the sea's answer, and I will not stay long." },
         { id = "h_shaman", when = { class = "SHAMAN" }, text = "You hear the elements as she does. Then you already know I do not come for your sake, but for the water's." },
       },
-      again = { { id = "h_again", text = "Ask. The tide is turning." } },
+      again = { { id = "h_again", text = "Be swift, mortal; the tide is turning." } },
       choices = {
         { text = "Water gives life to the Barrens.", next = "BACK", reply = "It does. The deep remembers.", fx = { align = { light = 1 } } },
         { text = "Water is just water.", next = "BACK", reply = "The deep does not forgive.", fx = { align = { light = -1 } } },
@@ -1499,7 +1499,7 @@ P:NPC {
         { id = "h_q", when = { questActive = TODO_QUEST("Mending Old Wounds") }, text = "You're here about the hurt ones? Good, because I can only stitch so fast, and they keep coming." },
       },
       again = {
-        { id = "h_again", text = "What else? Stop squirming." },
+        { id = "h_again", text = "Stop squirming, and ask what you came to ask." },
         { id = "h_again2", text = "Something more, or are you just here for the company?" },
       },
       choices = {
@@ -1970,7 +1970,7 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "A child of the herds comes to the old bull. The Earth Mother smiles on this, and so do I." },
       },
       again = {
-        { id = "h_again", text = "Ask on. An old bull has more stories than hooves, and nowhere better to put them." },
+        { id = "h_again", text = "An old bull has more stories than hooves, and nowhere better to put them." },
         { id = "h_again2", text = "The night is long, young one. Ask what you like." },
       },
       choices = {
@@ -2016,7 +2016,7 @@ P:NPC {
       },
     },
     elder = {
-      lines = { { id = "e_default", text = "Because I have lived long enough to remember the old camps before the orcs ever came to Kalimdor. The young ones bring me coins and tell me I am wise, and I let them believe it." } },
+      lines = { { id = "e_default", text = "Wise? I let them believe it. I have lived long enough to remember the old camps, before the orcs ever came to Kalimdor, and the young ones bring me coins and call me wise for it." } },
       choices = {
         { text = "What were the plains like then?", next = "oldtimes" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -2100,7 +2100,7 @@ P:NPC {
         { id = "h_q", when = { questActive = TODO_QUEST("Moonwarden the Elder") }, text = "You have walked a long way to honour an old watcher. Take this coin, and may Elune guide your path home." },
       },
       again = {
-        { id = "h_again", text = "What else is on your mind beneath this moon?" },
+        { id = "h_again", text = "Is there more on your mind beneath this moon?" },
         { id = "h_again2", text = "The moon is patient, and so am I. Speak." },
       },
       choices = {
@@ -2119,7 +2119,7 @@ P:NPC {
     },
     mw_horde = {
       lines = {
-        { id = "mwh_default", narr = "The old spirit glances at the orc guards by the gate, who pointedly do not look back.", text = "Because I died on this road long before there was a Crossroads, or a Horde to build it. The ancestors rest where they fell, friend, not where the living draw their lines. The orcs grumble at me once a year. I grumble back." },
+        { id = "mwh_default", narr = "The old spirit glances at the orc guards by the gate, who pointedly do not look back.", text = "The ancestors rest where they fell, friend, not where the living draw their lines. I died on this road long before there was a Crossroads, or a Horde to build it. The orcs grumble at me once a year. I grumble back." },
       },
       choices = {
         { text = "Do the orcs leave you in peace?", next = "mw_ho_peace" },
@@ -2216,7 +2216,7 @@ P:NPC {
     yhere = {
       lines = {
         { id = "yyhere_v0", when = { race = "NightElf" }, text = "You know why, child of the Kaldorei. These plains were forest once, and our grandmothers walked them. I stand where their feet stood, and I remember." },
-        { id = "yyhere_d", text = "Because the dead are not bound by kingdoms. My grandmother walked these plains before there were Barrens, when the forest reached farther south. I stand where her feet stood, and I remember her." },
+        { id = "yyhere_d", text = "My grandmother walked these plains before there were Barrens, when the forest reached farther south. I stand where her feet stood, and I remember her. The dead are not bound by kingdoms." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2281,12 +2281,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "The wind is still blowing, so ask away." },
-        { id = "h_again2", text = "What else, little one? The wind and I have time." },
+        { id = "h_again2", text = "Sit a while, little one; the wind and I have time." },
       },
       choices = {
         { text = "What does the wind tell you, Grandmother?", next = "wt_wind" },
         { text = "What do the winds tell you?", next = "winds" },
-        { text = "Why does the festival matter to you?", next = "matters" },
+        { text = "What does this festival mean to you?", next = "matters" },
         { text = "You seem amused by all this.", next = "amused" },
         { text = "Our peoples are at war, yet you greet me kindly.", next = "war", when = { faction = "Alliance" } },
         { text = "Do you have grandchildren of your own?", next = "ykids" },
@@ -2375,7 +2375,7 @@ P:NPC {
       },
     },
     matters = {
-      lines = { { id = "m_default", text = "Because the dead deserve one night a year where we say their names aloud. My brother fell to the centaur long ago, and this is the night I tell everyone about him." } },
+      lines = { { id = "m_default", text = "My brother fell to the centaur long ago. This is the one night a year I may say his name aloud to everyone who passes, and the dead deserve that much." } },
       choices = {
         { text = "Tell me about your brother.", next = "brother" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -2670,7 +2670,7 @@ P:NPC {
     },
     xsoon = {
       lines = {
-        { id = "x_xsoon", text = "That's what I said, and Smythe said a gunner who shoots at tortoises will have no powder left when the orcs come. We argued till dawn about it." },
+        { id = "x_xsoon", text = "I said the same, and Smythe said a gunner who shoots at tortoises will have no powder left when the orcs come. We argued till dawn about it." },
       },
       choices = {
         { text = "Better too soon. Hesitation gets soldiers killed.", next = "BACK", reply = "Ha! I'll tell Smythe a stranger agrees with me.", fx = { align = { order = -1 } } },
@@ -2713,7 +2713,7 @@ P:NPC {
     },
     ymage = {
       lines = {
-        { id = "yymage_d", text = "Then you'll know Wizard's Crown isn't really a Dalaran game at all, won't you? Please don't tell Smythe, because I've been winning on the strength of its reputation for months." },
+        { id = "yymage_d", text = "Oh dear. You'll know Wizard's Crown isn't really a Dalaran game at all, won't you? Please don't tell Smythe, because I've been winning on the strength of its reputation for months." },
       },
       choices = {
         { text = "Your secret's safe.", next = "BACK", reply = "Thank you! I'll name my next tortoise after you.", fx = { affinity = 1 } },
@@ -2991,7 +2991,7 @@ P:NPC {
     xwhy = {
       narr = "He taps the dagger pinned through his map, twice, without looking at it.",
       lines = {
-        { id = "x_xwhy", text = "Because the King's men asked, and when Ironforge asks, a Bronzebeard dwarf says aye before he's thought about it. I thought about it on the boat, which was too late." },
+        { id = "x_xwhy", text = "Too late, that's when I did my thinkin': on the boat. The King's men asked, an' when Ironforge asks, a Bronzebeard says aye before he's thought about it." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -3241,7 +3241,7 @@ P:NPC {
       },
     },
     trouble = {
-      lines = { { id = "t_default", text = "More than I'd like and less than the officer claims. The tauren come at dusk, as a rule, so I sleep in the afternoons and pray to the forge that they keep to it." } },
+      lines = { { id = "t_default", text = "Oftener than I'd like and less than the officer claims. The tauren come at dusk, as a rule, so I sleep in the afternoons and pray to the forge that they keep to it." } },
       choices = { { text = "Stay sharp, then.", next = "BACK" } },
     },
     rifle = {
@@ -3284,7 +3284,7 @@ P:NPC {
     },
     xstay = {
       lines = {
-        { id = "x_xstay", text = "Because I swore an oath, and a dwarf who breaks his oath is worth less than the iron in his boots. The officer gives the orders, and I keep my oath." },
+        { id = "x_xstay", text = "Less than the iron in his boots, lad, that's what an oathbreaker's worth. I swore an oath. The officer gives the orders, an' I keep my oath." },
       },
       choices = {
         { text = "An oath is an oath. Keep it.", next = "BACK", reply = "Aye. That's all a rifleman's got, when it comes to it.", fx = { align = { honor = 1 } } },
@@ -3367,7 +3367,7 @@ P:NPC {
         { id = "h_default", text = "I be watchin' de north for Thrall, and for me own chief too. Dis post sees everyt'ing comin' out of Ashenvale before it reach de Crossroads." },
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear brother on de road! Sen'jin be smilin' on us both today, mon." },
       },
-      again = { { id = "h_again", text = "What else you be wantin', mon?" } },
+      again = { { id = "h_again", text = "You be wantin' somethin' more, mon?" } },
       choices = {
         { text = "Watching the north keeps the Horde safe.", next = "BACK", reply = "It do, mon.", fx = { align = { order = 1 } } },
         { text = "The Alliance won't come down here.", next = "BACK", reply = "Dey already do, mon.", fx = { align = { order = -1 } } },
@@ -3522,7 +3522,7 @@ P:NPC {
         { text = "The fallen deserve to be remembered.", next = "BACK", reply = "They do. Thank you.", fx = { align = { honor = 1 } } },
         { text = "The dead are gone. Let them rest.", next = "BACK", reply = "They do rest. Be still.", fx = { align = { honor = -1 } } },
         { text = "Who was the fallen warrior?", next = "warrior" },
-        { text = "Why do you stay here?", next = "stay" },
+        { text = "What keeps you at this shrine?", next = "stay" },
         { text = "Were you a warrior too, once?", next = "xonce" },
         { text = "Do other spirits visit you?", next = "xspirits" },
         { text = "The ancestors guide my totems. Do you know them?", next = "xshaman", when = { class = "SHAMAN" } },
@@ -3559,7 +3559,7 @@ P:NPC {
       choices = { { text = "I will.", next = "BACK", fx = { affinity = 1 } } },
     },
     stay = {
-      lines = { { id = "s_default", text = "Because someone must, and because I am not yet ready to leave. The winds of the Barrens are lonely, but they are kind to those who wait." } },
+      lines = { { id = "s_default", text = "I am not yet ready to leave, and someone must keep watch. The winds of the Barrens are lonely, but they are kind to those who wait." } },
       choices = { { text = "Thank you for keeping watch.", next = "BACK" } },
     },
     xonce = {
@@ -3628,7 +3628,7 @@ P:NPC {
         { id = "yyhonour_d", text = "You may, and gladly. Speak the warrior's name to the wind, though you do not know it, and the wind will carry it where it needs to go. The earth here is grateful for one who listens." },
       },
       choices = {
-        { text = "I will.", next = "BACK", reply = "Then you have done more than most who pass this way.", fx = { affinity = 1 } },
+        { text = "I will.", next = "BACK", reply = "That is more than most who pass this way have done.", fx = { affinity = 1 } },
       },
     },
   },
@@ -3748,10 +3748,10 @@ P:NPC {
     },
     ywhy = {
       lines = {
-        { id = "yywhy_d", text = "Because I sent her out when the sky said wait. The Cartel told me it wasn't my fault, the sea was the sea. I disagree. A shipmaster's signature is a promise, storm or no storm." },
+        { id = "yywhy_d", text = "A shipmaster's signature is a promise, storm or no storm, and I sent her out when the sky said wait. The Cartel told me it wasn't my fault, the sea is the sea. I disagree." },
       },
       choices = {
-        { text = "Owning the loss is the right thing.", next = "BACK", reply = "That's what I keep telling my accountant. He says I'm a fool.", fx = { align = { honor = 1 } } },
+        { text = "Owning the loss is the right thing.", next = "BACK", reply = "I keep telling my accountant the same. He says I'm a fool.", fx = { align = { honor = 1 } } },
         { text = "The sea was to blame. Stop paying.", next = "BACK", reply = "Easy for you to say, pal. You don't have a ledger with your name on it.", fx = { align = { honor = -1 } } },
       },
     },
@@ -3816,7 +3816,7 @@ P:NPC {
       },
       choices = {
         { text = "He's right about that.", next = "BACK", reply = "I know! So now I shout at everything. The guards are getting tired of it.", fx = { affinity = 1 } },
-        { text = "Next time, look twice first.", next = "BACK", reply = "That's what Mother said. She also said not to shout at the stables." },
+        { text = "Next time, look twice first.", next = "BACK", reply = "Mother said so too. She also said not to shout at the stables." },
       },
     },
     x4_scary = {

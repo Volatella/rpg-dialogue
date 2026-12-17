@@ -90,7 +90,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Starsong, an elder of my people, and each Lunar Festival I wait here for those who honour the ancestors. This temple was built for a blood god, but even here the old ways may be remembered." },
         { id = "h_nelf", when = { race = "NightElf" }, text = "A child of Elune, so far from Teldrassil. I am Starsong, elder of our people, and it warms me to see a kaldorei face beneath these drowned stones." },
       },
-      again = { { id = "h_again", text = "Ask, young one. The festival will not last forever." } },
+      again = { { id = "h_again", text = "The festival will not last forever, young one, so let us talk while it does." } },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
         { text = "Why wait in this cursed temple?", next = "why" },
@@ -120,7 +120,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because even the darkest places need a light, and because those who come here prove their courage. Hakkar's servants still stir in the depths, but they cannot touch an elder's spirit." } },
+      lines = { { id = "w_default", text = "Hakkar's servants still stir in the depths, but they cannot touch an elder's spirit. Even the darkest places need a light, and those who come here prove their courage." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     blessing = {
@@ -142,7 +142,7 @@ P:NPC {
       },
     },
     ysing = {
-      lines = { { id = "ys_default", text = "Because the green dragons who guard these halls are servants of Ysera, and I would remind them of the world they swore to protect. Some of them have begun to dream darkly. A song is a small thing, but they listen." } },
+      lines = { { id = "ys_default", text = "A song is a small thing, but they listen. The green dragons who guard these halls are servants of Ysera, and some of them have begun to dream darkly. I would remind them of the world they swore to protect." } },
       choices = { { text = "May they listen well. Something else.", next = "BACK" } },
     },
     yhakkar = {

@@ -165,7 +165,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? Ask, but mind Blanchy; she's been looking hungrily at your sleeve." },
-        { id = "h_again2", text = "Go on. Blanchy's not going anywhere, and neither am I." },
+        { id = "h_again2", text = "Blanchy's not going anywhere, and neither am I." },
       },
       choices = {
         { text = "You have been on this road a long while. Shall I find you forage?", next = "druid_talk", when = { class = "DRUID" } },
@@ -205,7 +205,7 @@ P:NPC {
       choices = {
         { text = "Where will you go now?", next = "elwynn" },
         { text = "Maybe your luck's turning.", next = "BACK", reply = "Oh, I'd like to think so, dear, and with you here, perhaps it is. Blanchy seems to think so too.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Luck like that doesn't turn. Get to Elwynn quickly.", next = "BACK", reply = "That's what Theodore says, and he's right, the stubborn old thing. We'll go as soon as the wheel's fixed.", fx = { align = { light = -1 } } },
+        { text = "Luck like that doesn't turn. Get to Elwynn quickly.", next = "BACK", reply = "Theodore says the same, and he's right, the stubborn old thing. We'll go as soon as the wheel's fixed.", fx = { align = { light = -1 } } },
       },
     },
     elwynn = {

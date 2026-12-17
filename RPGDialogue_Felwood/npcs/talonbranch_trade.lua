@@ -54,7 +54,7 @@ P:NPC {
       },
     },
     mn_wa_jar = {
-      lines = { { id = "mnwajar_default", text = "Because when I filled waterskins, people took more than they needed and poured the rest out on the ground, and I couldn't stand to watch it. A jar makes them think. The coin pays the potter in Astranaar who makes the jars, so it all comes out even." } },
+      lines = { { id = "mnwajar_default", text = "I used to fill waterskins, and people took more than they needed and poured the rest on the ground. I couldn't stand to watch it. A jar makes them think. The coin pays the potter in Astranaar who makes the jars, so it all comes out even." } },
       choices = {
         { text = "Clever, and a little stern.", next = "BACK", reply = "Felwood makes everyone a little stern, friend. I used to be the soft one in my family." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -82,7 +82,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else you need, friend?" },
-        { id = "h_again2", text = "Ask away. Customers are rare enough up here." },
+        { id = "h_again2", text = "Customers are rare enough up here." },
       },
       choices = {
         { text = "Where does Talonbranch get its clean water?", next = "mn_water" },
@@ -110,7 +110,7 @@ P:NPC {
     glade_why = {
       big = true,
       lines = {
-        { id = "gw_default", text = "Because if we left, the forest would forget it was ever ours, and so would we. Some in Darnassus say Felwood is lost and we should stop spending lives on it, and I understand them, but I don't agree." },
+        { id = "gw_default", text = "Some in Darnassus say Felwood is lost and we should stop spending lives on it. I understand them. I don't agree. Leave, and the forest forgets it was ever ours, and so do we." },
       },
       choices = {
         { text = "You're right to hold on. This land is worth it.", next = "BACK", reply = "Thank you, and I'll keep holding as long as there's breath in me. My grandmother sold honey in this glade when it was green.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -242,6 +242,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    mgl_glaive = {
+      lines = {
+        { id = "mgl_glaive_l", narr = "She laughs once, short and sharp, and sets down her whetstone.", text = "Never, and anyone who offers you one is selling a fake or a dead Sentinel's weapon. The Sentinels give the glaive to their own, and it is not mine to sell. I can sharpen one, if a Sentinel trusts me with it, and that is as close as a merchant ever gets." },
+      },
+      choices = {
+        { text = "Have you ever thrown one yourself?", next = "mgl_throw" },
+        { text = "What makes a glaive so special?", next = "mgl_special" },
+        { text = "Some weapons should belong to the Sentinels alone.", next = "mgl_keep", fx = { align = { order = 1 } } },
+        { text = "A good weapon should go to anyone who can use it.", next = "mgl_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask about something else, Mylini.", next = "BACK" },
+      },
+    },
+    mgl_throw = {
+      lines = { { id = "mgl_throw_l", text = "Once, years ago, on a dare from a Sentinel who should have known better. It came back to me exactly as it was meant to, and I was so pleased with myself that I forgot to catch it. I still have the scar on my forearm, and she has never stopped laughing about it." } },
+      choices = {
+        { text = "That sounds like a lesson well learned.", next = "BACK", reply = "Learned, and paid for in blood. The best kind of lesson, or so they tell me.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    mgl_special = {
+      lines = { { id = "mgl_special_l", text = "The balance, mostly. A glaive's blades must agree with one another, and if one is a hair heavier, it wobbles in the air and falls short. Our smiths spend longer weighing a glaive than forging it, and the finest are blessed under the moon before they are given." } },
+      choices = {
+        { text = "No wonder you won't sell them.", next = "BACK", reply = "I couldn't, even if I wanted to. And I don't want to.", fx = { affinity = 1 } },
+        { text = "Let's move on to something else.", next = "BACK" },
+      },
+    },
+    mgl_keep = {
+      lines = { { id = "mgl_keep_l", text = "Spoken like someone who has seen what happens when the wrong hands take a Sentinel's weapon. The satyrs here would like nothing better than to throw our own glaives back at us. Some things are not merchandise, however good the coin." } },
+      choices = {
+        { text = "Your people are wise to guard them.", next = "BACK", reply = "Wise, or proud. With my people it is often hard to tell the difference.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    mgl_free = {
+      lines = { { id = "mgl_free_l", text = "I've heard that from more than one outsider, usually while they were eyeing a Sentinel's belt. A blade is only as good as the training behind it, and a glaive thrown by an untrained hand is more danger to the thrower than to the foe. Ask my forearm." } },
+      choices = {
+        { text = "Point taken.", next = "BACK", reply = "Good. Now, may I interest you in something with a handle?", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm Mylini Frostmoon, and I sell swords, axes, maces and staves to whoever is brave or foolish enough to fight in this forest. I keep everything well oiled, because the damp in Felwood eats an edge in a week if you let it." },
@@ -250,9 +290,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, or shall I get back to my whetstone?" },
-        { id = "h_again2", text = "Ask, then. The blades aren't going anywhere." },
+        { id = "h_again2", text = "The blades aren't going anywhere." },
       },
       choices = {
+        { text = "Do you ever sell moonglaives?", next = "mgl_glaive" },
         { text = "A fighter should honor the blade that keeps them alive.", next = "BACK", reply = "Exactly. Neglect a weapon and it will fail you on the worst day of your life.", fx = { align = { honor = 1 } } },
         { text = "Blades break. I'll buy another when this one does.", next = "BACK", reply = "And it will break at the worst possible moment. Go on, then.", fx = { align = { honor = -1 } } },
         { text = "Why does Felwood ruin steel?", next = "steel" },
@@ -318,7 +359,7 @@ P:NPC {
         { id = "af_default", text = "The Deadwood fight like cornered bears, and they were people once, which some find hard. I tell my customers to strike fast and not think about it until afterwards, and some of them tell me I'm cold." },
       },
       choices = {
-        { text = "You're not cold. Mercy is a quick death.", next = "BACK", reply = "That's what I tell myself, and it helps on most days. A quick end is the kindest thing I can sell.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "You're not cold. Mercy is a quick death.", next = "BACK", reply = "I tell myself so, and it helps on most days. A quick end is the kindest thing I can sell.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Every life deserves a thought, even a mad one's.", next = "BACK", reply = "It does, and I give it one every time, afterwards. But a thought in the middle of a fight gets you killed.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

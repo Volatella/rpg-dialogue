@@ -34,7 +34,7 @@ P:NPC {
     dw_batol = {
       narr = "He turns his head east, toward the mountain, and does not turn it back for a moment.",
       lines = {
-        { id = "dw_batol_default", text = "More than I'd like and less than I need. It was the Wildhammers' city once, until the Dark Iron sorceress Modgud cursed the stone when they killed her, and the Wildhammers left it for the Hinterlands rather than live in a grave." },
+        { id = "dw_batol_default", text = "I know more than I'd like and less than I need. It was the Wildhammers' city once, until the Dark Iron sorceress Modgud cursed the stone when they killed her, and the Wildhammers left it for the Hinterlands rather than live in a grave." },
       },
       choices = {
         { text = "And who holds it now?", next = "dw_batol2" },
@@ -140,7 +140,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Watch the ruins from the high ground and tell me when the Dark Irons move. {pet} could sit on the ridge and smell them coming, and I'd sleep better for it, if I slept at all." },
       },
       choices = {
-        { text = "I'll watch and warn you, and hold my fire.", next = "BACK", reply = "That's what I need, a keen eye and a steady hand, not another sword in the mud. Warn me in time and I'll owe you more than I can say.", fx = { align = { order = 1 } } },
+        { text = "I'll watch and warn you, and hold my fire.", next = "BACK", reply = "A keen eye and a steady hand is exactly what I need, not another sword in the mud. Warn me in time and I'll owe you more than I can say.", fx = { align = { order = 1 } } },
         { text = "I'll pick off their scouts before they can gather.", next = "BACK", reply = "Thin their scouts and they'll come at us blind, which I'd not mind at all. Just don't get yourself spotted doing it, or they'll come at you instead.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -213,8 +213,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. The Dark Irons have their own fire-callers, an' they used them on us at Dun Modr. I'll judge ye by what ye do, but I'll be watchin'." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick; the walls have ears." },
-        { id = "h_again2", text = "Speak yer piece, then, and dinnae waste my breath or yers." },
+        { id = "h_again", text = "Make it quick; the walls have ears." },
+        { id = "h_again2", text = "Say yer piece, then, and dinnae waste my breath or yers." },
       },
       choices = {
         { text = "What do you know of Grim Batol?", next = "druid_q", when = { class = "DRUID" } },
@@ -262,7 +262,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK", fx = { learn = { "thandol_span" } } } },
     },
     grim = {
-      lines = { { id = "g_default", text = "Because I lost good dwarves on these walls, and I remember each one by name. I'll smile again when Dun Modr's ours." } },
+      lines = { { id = "g_default", text = "I'll smile again when Dun Modr's ours, an' no' a day before. I lost good dwarves on these walls, an' I remember each one by name." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     dwarf = {
@@ -316,7 +316,7 @@ P:NPC {
     },
     dw_feud = {
       lines = {
-        { id = "dw_feud_default", text = "Because we beat them, some two hundred and fifty years ago, in the War of the Three Hammers. Their king Thaurissan swore vengeance on Ironforge, and his people have kept that oath ever since, in fire and spite and blown-up bridges." },
+        { id = "dw_feud_default", text = "Thaurissan swore vengeance on Ironforge after we beat them in the War o' the Three Hammers, some two hundred an' fifty years ago, an' his people have kept that oath ever since, in fire an' spite an' blown-up bridges." },
       },
       choices = {
         { text = "Their king's fire nearly destroyed them too, didn't it?", next = "dw_feud2" },
@@ -426,7 +426,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else? I've a vengeance to plan." },
-        { id = "h_again2", text = "Speak yer mind, friend." },
+        { id = "h_again2", text = "What's on yer mind, friend?" },
       },
       choices = {
         { text = "Why did they blow up the Span?", next = "why" },
@@ -537,7 +537,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll drive them off, not wipe them out.", next = "BACK", reply = "Drive them off, then, if ye've the patience for it. I warn ye, they've come back angrier every time, an' I've the scars tae prove it.", fx = { align = { light = 1 } } },
-        { text = "Not one of them leaves the marsh alive.", next = "BACK", reply = "That's what I needed tae hear. Wipe out the lot, an' maybe my lads can work wi'out lookin' over their shoulders.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "Not one of them leaves the marsh alive.", next = "BACK", reply = "Exactly what I needed tae hear. Wipe out the lot, an' maybe my lads can work wi'out lookin' over their shoulders.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this another way, Ormer.", next = "BACK" },
       },
     },
@@ -590,7 +590,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because we've built camps on their nestin' ground, if ye want the honest answer, though I'll no' say it in front o' Whelgar. Knowin' why doesnae bring back the lads they took." } },
+      lines = { { id = "xdruid_default", text = "Honest answer? We've built camps on their nestin' ground, though I'll no' say it in front o' Whelgar. Knowin' why doesnae bring back the lads they took." } },
       choices = {
         { text = "Hold the ground and drive them off. The dig matters.", next = "BACK", reply = "Aye, that's the League's answer, an' Whelgar's. I'll hold it, but I'll no' pretend it sits easy wi' me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Move the camp off their nests and let them be.", next = "BACK", reply = "An' tell Whelgar tae move his precious dig? I'd like tae see ye try, though I'll admit ye might be right.", fx = { align = { order = -1 } } },
@@ -613,7 +613,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Keep yer eyes on the grass while ye ask." },
-        { id = "h_again2", text = "Go on, I'm listenin', but keep one ear on the trees for raptors while ye talk." },
+        { id = "h_again2", text = "Keep one ear on the trees for raptors while ye talk." },
       },
       choices = {
         { text = "You seem to have a special hatred for the raptors.", next = "raptors" },
@@ -799,7 +799,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "A skull bigger than a cart, wi' a ridge o' horn like no beast I know, an' scorch marks on it older than the stone round it. The diggers say it's a dragon, an' I say it's no' my place tae guess until I've cleaned it." } },
       choices = {
-        { text = "Study it properly. The past should be understood.", next = "BACK", reply = "That's what the League's for, an' what I'm for. It'll be studied right, an' ye can come see it in Ironforge someday.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Study it properly. The past should be understood.", next = "BACK", reply = "The League's for that, an' so am I. It'll be studied right, an' ye can come see it in Ironforge someday.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Rebury it. Some bones are better left in the mud.", next = "BACK", reply = "Rebury it? I've half a mind tae, some nights, but the League would have my beard. It goes tae Ironforge, an' that's the end o' it.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -819,7 +819,7 @@ P:NPC {
           text = "Ormer tells me you've been thinning the raptors around my dig with him. I can hear myself think now, which is a mixed blessing, since mostly I think about raptors." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a trench to check." },
+        { id = "h_again", text = "Spit it out, I've a trench to check." },
       },
       choices = {
         { text = "You must have found something worth all this digging.", next = "finds" },

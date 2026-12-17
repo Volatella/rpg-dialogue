@@ -149,7 +149,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "A warlock at my dig, is it? Keep yer wee beastie away from the tomb mouths, because I've a feelin' some o' what's buried out here would be glad o' the company." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman! I'd heard tell o' this, but I didnae believe it till now. Out here the sand's the enemy o' us all, so say yer piece an' mind the dig." },
       },
-      again = { { id = "h_again", text = "Anything more, {g:lad|lass}? Ask away, but mind ye don't kick sand in the trench." }, { id = "h_again2", text = "Go on, ask; the sand'll wait." } },
+      again = { { id = "h_again", text = "Anything more, {g:lad|lass}? Ask away, but mind ye don't kick sand in the trench." }, { id = "h_again2", text = "Take your time; the sand'll wait." } },
       choices = {
         { text = "What lies buried under these dunes?", next = "xdruid", when = { class = "DRUID", faction = "Alliance" } },
         { text = "The earth here is dry and old. Your digs must have disturbed plenty.", next = "xhsham", when = { class = "SHAMAN", faction = "Horde" } },
@@ -183,7 +183,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Because the goblins sell everything a digger needs and don't ask questions about where ye're going. Cost me a fortune, mind, but nothing's free in Tanaris." } },
+      lines = { { id = "b2_1_l", text = "Gadgetzan, o' course. Cost me a fortune, mind, but nothin's free in Tanaris, an' the goblins sell everything a digger needs an' don't ask questions about where ye're going." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -261,7 +261,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because Torta is Tooga's, and Tooga is Torta's, and that is how it has been for a very long time. Tooga only went for a little walk, and then the little walk became a big walk, and now Torta is far away and probably cross." } },
+      lines = { { id = "xapala_default", text = "Tooga only went for a little walk, and then the little walk became a big walk! Now Torta is far away and probably cross. Torta is Tooga's, and Tooga is Torta's, and that is how it has been for a very long time." } },
       choices = {
         { text = "Then I'll carry you to her myself if I must.", next = "BACK", reply = "Tooga is very heavy, and Tooga is very grateful, and Torta will be so surprised to see Tooga arrive on somebody's back.", fx = { align = { light = 1 } } },
         { text = "You wandered off, Tooga. You can walk yourself home.", next = "BACK", reply = "That is true, and it is a little bit sad, but Tooga will walk, and Tooga will think about wandering less on the way.", fx = { align = { light = -1 } } },
@@ -321,7 +321,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "Tooga sees your little friend with the horns, and Tooga is going to stay in Tooga's shell for a while, if that is all right with you." },
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "You smell like candles and quiet singing. Tooga thinks you must be a kind person, and Tooga hopes you are, because Tooga needs a kind person." },
       },
-      again = { { id = "h_again", text = "What else? Tooga listens slowly." }, { id = "h_again2", text = "Tooga is here." } },
+      again = { { id = "h_again", text = "Tooga listens slowly." }, { id = "h_again2", text = "Tooga is here." } },
       choices = {
         { text = "What do the sands feel like to an old turtle, Tooga?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "You look a long way from home, little turtle.", next = "b1_1" },
@@ -499,7 +499,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin! Oh, wonderful, do you know I've always wondered whether a basilisk's gaze works on someone who's glowing with the Light? Purely academic, of course." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "Oh, you startled me! You move like a sand scorpid, all quiet and sudden, and I mean that as a compliment, a scientific one." },
       },
-      again = { { id = "h_again", text = "What else, friend? Ask quickly, before I lose my place in these notes, which I've numbered but not, unfortunately, in order." }, { id = "h_again2", text = "More questions? Wonderful!" } },
+      again = { { id = "h_again", text = "Quickly, friend, before I lose my place in these notes, which I've numbered but not, unfortunately, in order." }, { id = "h_again2", text = "More questions? Wonderful!" } },
       choices = {
         { text = "Do the desert beasts feel the elements the way I do?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What creature in Tanaris fascinates you most, Curgle?", next = "druid_q", when = { class = "DRUID" } },
@@ -632,7 +632,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Booty Bay, mostly, and Ratchet when the boats are kind and the pirates are busy. Jabbey doesn't ask where Booty Bay gets them, and Booty Bay doesn't ask where Jabbey sends them, and that's how reagents get across the sea in one piece and at a profit." } },
       choices = {
-        { text = "Good trade keeps the world turning, whoever's on the other end.", next = "BACK", reply = "That's what Jabbey keeps sayin', and nobody listens till they need a reagent fast and Jabbey's the only stall with one.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good trade keeps the world turning, whoever's on the other end.", next = "BACK", reply = "Jabbey keeps sayin' so, and nobody listens till they need a reagent fast and Jabbey's the only stall with one.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "You should know who you're buying from.", next = "BACK", reply = "Knowing costs extra, friend, and Jabbey keeps his costs low, so the price stays friendly and the questions stay unasked.", fx = { align = { order = 1 } } },
         { text = "That'll do for reagents.", next = "BACK" },
       },
@@ -696,7 +696,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! I've got seeds, herbs, and something in a jar I'm told used to be a cactus, so you'll find something here, I promise." },
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin at Jabbey's stall! Jabbey sells honest goods to honest folk, mostly, and Jabbey would like you to remember the honest part." },
       },
-      again = { { id = "h_again", text = "What else? Jabbey's always open." }, { id = "h_again2", text = "More? Jabbey loves questions that end in sales." } },
+      again = { { id = "h_again", text = "Jabbey's always open." }, { id = "h_again2", text = "More? Jabbey loves questions that end in sales." } },
       choices = {
         { text = "Where do you get your herbs, Jabbey?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Travellers must tell strange tales of the desert spirits.", next = "xhsham", when = { class = "SHAMAN" } },
@@ -826,7 +826,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "Everybody cares, friend, whether they admit it or not, and a clean white robe in Gadgetzan says you've got water to spare for washing. Folks here trust a healer who looks like they've walked through the desert, though, so maybe dust is the right look for you after all." } },
       choices = {
         { text = "A priest's robe should be plain and kept clean. That's discipline.", next = "BACK", reply = "Plain and clean, I can do, dearie, and plain and clean is what I'll charge you for, which is less than fancy and dirty.", fx = { align = { order = 1 } } },
-        { text = "The Light doesn't care about hems, Vizzklick, and neither do I.", next = "BACK", reply = "Then you're the only one in town who doesn't, sweetie, but your secret's safe with me, and so is your hem until you ruin it.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "The Light doesn't care about hems, Vizzklick, and neither do I.", next = "BACK", reply = "You're the only one in town who doesn't, sweetie, but your secret's safe with me, and so is your hem until you ruin it.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -876,7 +876,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "A paladin, dearie, and baking inside all that plate! Let me line it with something cool, or at least something that doesn't chafe, because I can see you walking stiff from here." },
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "A rogue, dearie, in leathers that creak in this heat! Let me show you some dark cloth that doesn't make a sound, because you'll hear your own sleeves before you hear the guards." },
       },
-      again = { { id = "h_again", text = "What else, dearie?" }, { id = "h_again2", text = "Anything more? I've got a needle waiting." } },
+      again = { { id = "h_again", text = "Anything more, dearie?" }, { id = "h_again2", text = "Anything more? I've got a needle waiting." } },
       choices = {
         { text = "What happens to your robes when we take bear form?", next = "xdruid", when = { class = "DRUID" } },
         { text = "The wind here never rests. Cloth can't last long against it.", next = "xhsham", when = { class = "SHAMAN" } },

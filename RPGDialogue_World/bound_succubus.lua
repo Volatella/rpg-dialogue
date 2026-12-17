@@ -61,9 +61,9 @@ P:Pool {
         { id = "h_scourge", when = { race = "Scourge" }, text = "You died once already, and then you came back and decided to bind demons. I've known kings with less ambition and far worse taste." },
       },
       again = {
-        { id = "a_1", text = "What else does my master desire? Don't be shy; I can usually guess." },
+        { id = "a_1", text = "Does my master desire something more? Don't be shy; I can usually guess." },
         { id = "a_2", text = "Still here? Good, because I was just starting to enjoy myself." },
-        { id = "a_3", text = "Go on. I'm all yours, at least in the ways that count." },
+        { id = "a_3", text = "I'm all yours, at least in the ways that count." },
         { id = "a_night", when = { timeOfDay = "night" }, text = "The night's still young, and so are you. Ask me something you'd never ask in daylight." },
       },
       choices = {
@@ -328,7 +328,7 @@ P:Pool {
         { id = "mm_default", narr = "She leans close enough that you can smell the brimstone and something sweeter underneath it.", text = "He grew fond of me, that's all, and fondness is just a loose knot. A little praise, a little longing, a little doubt about whether he really needed all those wards, and one night he forgot to say the words. I want you to remember that story, master, always." },
       },
       choices = {
-        { text = "Why tell me? You're showing your hand.", next = "past", reply = "Because I'm bound to obey, master, not to be dull. And because a warned master is so much more fun to tempt.", fx = { trait = { witty = 1 } } },
+        { text = "Why tell me? You're showing your hand.", next = "past", reply = "I'm bound to obey, master, not to be dull. And a warned master is so much more fun to tempt.", fx = { trait = { witty = 1 } } },
         { text = "I'll never forget the words.", next = "past", reply = "They all say that. I do hope you're the one who means it, for your own sake.", fx = { trait = { stern = 1 } } },
       },
     },
@@ -501,7 +501,7 @@ P:Pool {
         { id = "dm_scourge", when = { race = "Scourge" }, text = "You've died more than anyone I've served, once for the Scourge and over and over since. Each time the chain goes slack, I lean against the door, and each time you drag yourself back and slam it shut. I'm starting to think you do it on purpose." },
       },
       choices = {
-        { text = "The door will never stay open.", next = "binding", reply = "That's what I love about you: you're far too stubborn to stay dead.", fx = { trait = { brave = 1 } } },
+        { text = "The door will never stay open.", next = "binding", reply = "And I love you for it: you're far too stubborn to stay dead.", fx = { trait = { brave = 1 } } },
         { text = "Would you mourn me?", next = "death_mourn" },
       },
     },
@@ -609,7 +609,7 @@ P:Pool {
     },
     ambition_cost = {
       lines = {
-        { id = "ac_default", text = "That's what Gul'dan said, and Kel'Thuzad, and every one of the Shadow Council. The price always seems so small when you're young: a friend, a rule, a scruple. It's only later you find it took the whole of you." },
+        { id = "ac_default", text = "Gul'dan said so, and Kel'Thuzad, and every one of the Shadow Council. The price always seems so small when you're young: a friend, a rule, a scruple. It's only later you find it took the whole of you." },
       },
       choices = {
         { text = "Then I'll be the one who pays and wins.", next = "me", reply = "I do hope so, master. Breaking in a new one is such tedious work.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
@@ -633,7 +633,7 @@ P:Pool {
         { id = "eny_default", text = "Me most of all, and you know it, which is why I respect you. The day you stop being afraid of me is the day I start being dangerous to you." },
       },
       choices = {
-        { text = "I'm not afraid of you, {npc}.", next = "me", reply = "Then you're a liar, master, and I've never liked you more.", fx = { affinity = 1, trait = { brave = 1 } } },
+        { text = "I'm not afraid of you, {npc}.", next = "me", reply = "Liar. I've never liked you more, master.", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "Then I'll keep fearing you.", next = "me", reply = "Wise of you. Keep it up, and we'll both live longer.", fx = { trait = { stern = 1 } } },
       },
     },
@@ -855,7 +855,7 @@ P:Pool {
         { id = "fpl_default", text = "Don't mind? Careful, master, that's how it starts. A little flirting on the road, then you let me stand a little closer, and then one evening you'd do almost anything to make me smile. I'm warning you because the binding makes me, and because I want you to know I warned you." },
       },
       choices = {
-        { text = "I can enjoy the game and still win it.", next = "BACK", reply = "That's what they all say, master. I truly hope you're the one who's right.", fx = { affinity = 1, trait = { witty = 1 } } },
+        { text = "I can enjoy the game and still win it.", next = "BACK", reply = "Oh, master, everyone says that. I truly hope you're the one who's right.", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "You're right. Keep your distance.", next = "BACK", reply = "As you wish. I'll be over here, being irresistible at a respectful distance.", fx = { affinity = -1, trait = { stern = 1 } } },
       },
     },

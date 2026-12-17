@@ -116,7 +116,7 @@ P:NPC {
           text = "The Boulderfist ogres aren't coming down to the walls as often, and I've a feeling that's because fewer of them are left to come. Whoever's thinning them is doing Stromgarde's work, and I'm told it's you." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, I've maps tae draw." },
+        { id = "h_again", text = "Make it quick, I've maps tae draw." },
         { id = "h_again2", text = "Still here? Go on, then; the Witherbark won't scout themselves." },
       },
       choices = {
@@ -178,7 +178,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { skeptical = 1 } } } },
     },
     prickly = {
-      lines = { { id = "p_default", text = "Because every human in this camp thinks a dwarf's only good for diggin', an' every one o' them asks if I've scouted the tower yet. I'll scout it when it's ready tae be scouted." } },
+      lines = { { id = "p_default", text = "Every human in this camp thinks a dwarf's only good for diggin', an' every one o' them asks if I've scouted the tower yet. I'll scout it when it's ready tae be scouted, an' not a minute before." } },
       choices = {
         { text = "Fair. Your scouting's been sound.", next = "BACK", fx = { affinity = 2 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -249,7 +249,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "The tower's defenses, mostly, for when I read Trelane's notes on them, the bindings sound almost like bargains. If Archmage Malin is right, they're tools, but if you're right, they're something that agreed to help, and I can't decide which frightens me more." } },
       choices = {
-        { text = "Malin's right. Bindings keep power in the proper hands.", next = "BACK", reply = "That's what he says, and I suppose I should agree. But the notes really do read like promises, don't they?", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Malin's right. Bindings keep power in the proper hands.", next = "BACK", reply = "He says so, and I suppose I should agree. But the notes really do read like promises, don't they?", fx = { affinity = 1, align = { order = 1 } } },
         { text = "They're bargains, Kryten. Keep yours, or the elements won't.", next = "BACK", reply = "That's exactly what I was afraid of! I'll put it in my notes, carefully, before Malin sees.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -278,7 +278,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "Is it true your magic draws nothing from the arcane at all? Archmage Malin says all power comes from somewhere, and I can't decide whether yours comes from the trees or from you." } },
       choices = {
-        { text = "Magic should be studied and governed, the way yours is.", next = "BACK", reply = "That's what Malin says, and he's very convincing about it. I'll keep studying, I think.", fx = { align = { order = 1 } } },
+        { text = "Magic should be studied and governed, the way yours is.", next = "BACK", reply = "Malin would like you. He's very convincing about it too. I'll keep studying, I think.", fx = { align = { order = 1 } } },
         { text = "Nature isn't something you study from a tower, Kryten.", next = "BACK", reply = "Perhaps not, but I'd still like to understand it. Could I at least take notes while you do it?", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -348,7 +348,7 @@ P:NPC {
       lines = { { id = "w_default", text = "Their witch doctors work with herbs and bones in ways no Kirin Tor text ever records. Most of it is crude, but some of it is remarkably clever, and I'd hate to see it lost just because we don't like the people who know it." } },
       choices = {
         { text = "What have you learned so far?", next = "witherbark_learned" },
-        { text = "Knowledge is knowledge, whoever happens to hold it.", next = "BACK", reply = "That's what I've been trying to tell Malin. He says crude is crude, but some of it works.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
+        { text = "Knowledge is knowledge, whoever happens to hold it.", next = "BACK", reply = "I've been trying to tell Malin exactly that! He says crude is crude, but some of it works.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
         { text = "Some knowledge ought to stay with the trolls.", next = "BACK", reply = "Perhaps you're right, and they'd certainly agree. I'll content myself with watching, then.", fx = { align = { light = 1 } } },
       },
     },
@@ -372,7 +372,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     mage = {
-      lines = { { id = "mg_default", text = "Then you've walked the Mage Quarter too! Malin keeps to his rooms mostly; if you've met him, you'll know he takes his tea strong and his apprentices seriously." } },
+      lines = { { id = "mg_default", text = "You've walked the Mage Quarter too! Malin keeps to his rooms mostly; if you've met him, you'll know he takes his tea strong and his apprentices seriously." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     priest = {

@@ -39,8 +39,8 @@ P:NPC {
         { id = "h_lore2", when = { questActive = TODO_QUEST("Test of Lore") }, text = "If you carry the book I named, remember to bring it to me only after you have studied it, for I will not ask my question until it is in my hands." },
       },
       again = {
-        { id = "h_again", text = "What else? There is time; there is always time for a question." },
-        { id = "h_again2", text = "Ask. Life is full of questions, and you will never answer them all." },
+        { id = "h_again", text = "There is time; there is always time for a question." },
+        { id = "h_again2", text = "Life is full of questions, and you will never answer them all." },
       },
       choices = {
         { text = "Why should a warrior bother with lore?", next = "br_lore" },
@@ -57,7 +57,7 @@ P:NPC {
     },
     br_lore = {
       lines = {
-        { id = "brl_default", narr = "He stirs the coals of his fire and watches the sparks drift up the canyon.", text = "Because a warrior who knows only the blade knows only half the fight. The other half is knowing why you fight, and who fought before you, and what they lost. A tauren who forgets the Long Walk will one day walk it again." },
+        { id = "brl_default", narr = "He stirs the coals of his fire and watches the sparks drift up the canyon.", text = "My grandmother said a tauren who forgets the Long Walk will one day walk it again. A warrior who knows only the blade knows half the fight. The other half is knowing why you fight, and who fought before you, and what they lost." },
       },
       choices = {
         { text = "What is the most important lesson of the past?", next = "br_lo_lesson" },
@@ -126,7 +126,7 @@ P:NPC {
       },
     },
     test_wrong = {
-      lines = { { id = "tw_default", text = "Then you will find yourself a long way from here, with a long walk back to think about it. Study what you read, and you will not need that lesson." } },
+      lines = { { id = "tw_default", text = "You will find yourself a long way from here, with a long walk back to think about it. Study what you read, and you will not need that lesson." } },
       choices = {
         { text = "I'll read every page.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you.", next = "BACK" },
@@ -144,7 +144,7 @@ P:NPC {
       lines = { { id = "de_default", text = "They will not, and they may try to stop you before you reach it. They guard their forests as if no one else had a claim to the land, and they forget that the Horde, too, must eat and build." } },
       choices = {
         { text = "Their forest is theirs. I'll go carefully.", next = "BACK", reply = "A gentle answer, and perhaps a wise one. Go carefully, then, and go quickly.", fx = { align = { order = 1 } } },
-        { text = "If they stand in my way, they'll fall.", next = "BACK", reply = "Then you will add to the pain I spoke of. I will not stop you, but I will remember it.", fx = { align = { order = -1 } } },
+        { text = "If they stand in my way, they'll fall.", next = "BACK", reply = "More pain, then, added to what I spoke of. I will not stop you, but I will remember it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -158,7 +158,7 @@ P:NPC {
       },
     },
     tunnel = {
-      lines = { { id = "tu_default", text = "Because those who walk between the forest and the mountains pass my fire, and they bring news from both. And because a shaman who lives too close to a city forgets to listen to anything but voices." } },
+      lines = { { id = "tu_default", text = "News passes my fire from both sides, carried by those who walk between the forest and the mountains. And a shaman who lives too close to a city forgets to listen to anything but voices." } },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -188,7 +188,7 @@ P:NPC {
     },
     tauren = {
       lines = {
-        { id = "tauren_d", text = "Then you know why I test those who come, and why I do not smile while I do it. A people who nearly vanished cannot afford braves who are strong in the arm and empty in the head." },
+        { id = "tauren_d", text = "So you know why I test those who come, and why I do not smile while I do it. A people who nearly vanished cannot afford braves who are strong in the arm and empty in the head." },
       },
       choices = {
         { text = "Test me as hard as you like.", next = "BACK", fx = { affinity = 1 } },
@@ -279,8 +279,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ya? Talk, mon, my hands know the work." },
-        { id = "h_again", text = "What else, mon? The knife doesn't wait." },
-        { id = "h_again2", text = "Ask, ask, mon. I keep cuttin' while you talk." },
+        { id = "h_again", text = "De knife don't wait, mon, so talk while I cut." },
+        { id = "h_again2", text = "I keep cuttin' while you talk, mon." },
       },
       choices = {
         { text = "Show me your meat.", next = "BUSINESS" },
@@ -359,7 +359,7 @@ P:NPC {
     },
     laugh = {
       lines = {
-        { id = "laugh_d", text = "What else you gonna do? De spiders don't go away if I cry, and the meat still needs cuttin'. My mother laughed through the whole crossin' from the Echo Isles, and she said the sea couldn't drown a troll who was busy." },
+        { id = "laugh_d", text = "Laughin's all I got, mon. De spiders don't go away if I cry, and the meat still needs cuttin'. My mother laughed through the whole crossin' from the Echo Isles, and she said the sea couldn't drown a troll who was busy." },
       },
       choices = {
         { text = "Your mother sounds formidable.", next = "laugh_mother" },
@@ -444,8 +444,8 @@ P:NPC {
         { id = "h_goblin", when = { race = "Goblin" }, text = "Veenix, Venture Company, and you're a fellow goblin, Steamwheedle by the look of ya. No offence, cousin, but the Cartel plays at business, and the Company does it." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I'm on the clock here." },
-        { id = "h_again2", text = "Ask, but make it quick, the foreman counts my minutes." },
+        { id = "h_again", text = "On the clock here, friend, so let's keep it moving." },
+        { id = "h_again2", text = "Quick, though, the foreman counts my minutes." },
         { id = "h_again3", text = "Yeah? Make it a short one. Foreman's got a sand-glass on me." },
       },
       choices = {
@@ -610,6 +610,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    nzc_pay = {
+      lines = {
+        { id = "nzc_pay_l", narr = "He laughs too loudly and checks over his shoulder before he leans closer.", text = "Pay? Pal, I'm on commission, which is Venture talk for 'not much.' I get a cut of every helm I sell, minus the rent on this platform, minus the fee for haulin' crates, minus the fine for the time I sneezed during inspection. Some months I owe them money just for showin' up." },
+      },
+      choices = {
+        { text = "Why not quit and work somewhere else?", next = "nzc_quit" },
+        { text = "Who checks up on you out here?", next = "nzc_boss" },
+        { text = "You signed the contract. Keep your word.", next = "nzc_word", fx = { align = { honor = 1 } } },
+        { text = "Skim a little off the top. They'd never notice.", next = "nzc_skim", fx = { align = { honor = -1 } } },
+        { text = "Let me ask about something else, Nizzik.", next = "BACK" },
+      },
+    },
+    nzc_quit = {
+      lines = { { id = "nzc_quit_l", text = "Quit? You don't quit Venture, pal, you get transferred, and the transfers go to places nobody comes back from smilin'. Besides, I signed for five years and I'm only on year two. The fine for walkin' out is everything I own, plus my boots." } },
+      choices = {
+        { text = "That's a rough deal.", next = "BACK", reply = "Tell me about it! Wanna buy a helm and make my week a little less rough?", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    nzc_boss = {
+      lines = { { id = "nzc_boss_l", text = "The foreman comes round every tenday with a ledger and a couple of big fellas who don't talk much. He counts the stock, he counts the coin, and he counts me, in case I've slipped off. I always make sure I'm standin' right here when he comes, believe me." } },
+      choices = {
+        { text = "Sounds like you'll be here a while.", next = "BACK", reply = "That's the plan, pal. Standin' right here, smilin' and sellin' armour.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    nzc_word = {
+      lines = { { id = "nzc_word_l", text = "Yeah, yeah, a goblin's word and all that. You're right, which is the annoying part. I signed, I sell, and when the five years are up I walk off this wheel with clean hands and a very loud ringin' in my ears." } },
+      choices = {
+        { text = "Clean hands are worth it.", next = "BACK", reply = "Tell that to my purse, pal. But yeah, maybe they are.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    nzc_skim = {
+      lines = { { id = "nzc_skim_l", text = "Shh! Not so loud, the wheel echoes! Look, a fella down at the camp tried that last year, and the foreman found it in the ledger before the coin was even spent. I don't know where that fella is now, and I don't wanna find out." } },
+      choices = {
+        { text = "Forget I said anything.", next = "BACK", reply = "Said what? I didn't hear nothin', and neither did you.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Nizzik, Venture armour sales, Cragpool branch! It's damp and it's loud and I can't feel my feet, but the stock's good, pal, and I'll sell to anybody who can hear me." },
@@ -617,11 +657,12 @@ P:NPC {
         { id = "h_alliance", when = { faction = "Alliance" }, text = "Nizzik, Venture armour sales! You're Alliance, sure, sure, and your coin spends the same. The elves up at the Peak hate us somethin' fierce, but they never said nothin' about buyin' a breastplate." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up, the wheel's loud!" },
-        { id = "h_again2", text = "Ask, friend, but keep an eye behind me, would ya?" },
+        { id = "h_again", text = "Shout it, friend, the wheel's loud!" },
+        { id = "h_again2", text = "Keep an eye behind me while we talk, would ya?" },
         { id = "h_again3", text = "Yeah? Louder, pal! That wheel's got lungs!" },
       },
       choices = {
+        { text = "What does the Venture Company pay you for this?", next = "nzc_pay" },
         { text = "Show me your armour.", next = "BUSINESS" },
         { text = "Why sell armour on a waterwheel?", next = "wheel" },
         { text = "You seem on edge, Nizzik.", next = "edge" },

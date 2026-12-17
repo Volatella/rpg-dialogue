@@ -47,8 +47,8 @@ P:NPC {
           text = "You'll remember being alive, or bits of it, and you'll wish you didn't. The cure for that is work, and I happen to have some." },
       },
       again = {
-        { id = "h_again", text = "What else? The road's quiet, so I can spare the breath I don't have." },
-        { id = "h_again2", text = "Go on, then. I'm only watching the hedges." },
+        { id = "h_again", text = "The road's quiet, so I can spare the breath I don't have." },
+        { id = "h_again2", text = "I'm only watching the hedges. Ask." },
       },
       choices = {
         { text = "What do the apothecaries want with pumpkins?", next = "si_pumpkin" },
@@ -144,7 +144,7 @@ P:NPC {
       },
     },
     sol_take = {
-      lines = { { id = "st_default", text = "Because Executor Zygand's got more Crusade than he's got Deathguard, and the farmhouse isn't worth what we'd lose taking it. Better to bleed them slowly, and steal their vegetables, and let them sit in their tower wondering who's next." } },
+      lines = { { id = "st_default", text = "Count them sometime: Executor Zygand's got more Crusade than he's got Deathguard, and the farmhouse isn't worth what we'd lose taking it. Better to bleed them slowly, steal their vegetables, and let them sit in their tower wondering who's next." } },
       choices = {
         { text = "Slow bleeding is a coward's war.", next = "sol_stance" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -168,7 +168,7 @@ P:NPC {
       },
     },
     patrols_caught = {
-      lines = { { id = "pc_default", text = "Then you'll come back to Deathknell the long way, and Undertaker Mordo will say welcome back, and you'll try again. Dying's less of a setback for us than it is for them, and that's the one advantage I'll ever brag about." } },
+      lines = { { id = "pc_default", text = "You come back to Deathknell the long way, and Undertaker Mordo says welcome back, and you try again. Dying's less of a setback for us than it is for them, and that's the one advantage I'll ever brag about." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
 
@@ -243,7 +243,7 @@ P:NPC {
   start = "hello",
   nodes = {
     listen = {
-      lines = { { id = "ls_default", text = "More than my eyes do, in this fog. A horror drags one foot and a ghoul runs on all fours, and the bleeding ones make a sound like a wet sack, so I usually know what's coming a good while before I see it." } },
+      lines = { { id = "ls_default", text = "Better than my eyes do, in this fog. A horror drags one foot and a ghoul runs on all fours, and the bleeding ones make a sound like a wet sack, so I usually know what's coming a good while before I see it." } },
       choices = {
         { text = "And the spirits? They make no sound at all.", next = "listen2" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -266,7 +266,7 @@ P:NPC {
     spirits = {
       lines = { { id = "sr_default", text = "I've wondered that myself. The horrors are only meat and want cutting down, but the spirits at Balnir were a family once, and they wail as if they still know it. If your prayers can quiet them for good, that's more than my sword has managed." } },
       choices = {
-        { text = "I'll say the words over them when I pass.", next = "BACK", reply = "Then you'll have done that farm the first kindness it's had since the plague. I'll listen for whether the wailing stops.", fx = { affinity = 1 } },
+        { text = "I'll say the words over them when I pass.", next = "BACK", reply = "That would be the first kindness that farm's had since the plague. I'll listen for whether the wailing stops.", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -290,8 +290,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask while the road's quiet." },
-        { id = "h_again2", text = "Go on, I'm still listening, to you and the road both." },
-        { id = "h_again3", text = "What else? Keep it low, and I'll keep one ear for you." },
+        { id = "h_again2", text = "I'm still listening, to you and the road both." },
+        { id = "h_again3", text = "Keep it low, and I'll keep one ear for you." },
       },
       choices = {
         { text = "What gets past the Bulwark?", next = "past" },
@@ -488,8 +488,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more do you want? I've nothing left to take." },
-        { id = "h_again2", text = "Ask, then. I've nowhere to go, and nobody else will speak to me." },
-        { id = "h_again3", text = "Speak, if you must. It passes the time between their visits." },
+        { id = "h_again2", text = "I've nowhere to go, and nobody else will speak to me." },
+        { id = "h_again3", text = "Talk, if you must. It passes the time between their visits." },
       },
       choices = {
         { text = "Why are you kept here?", next = "why" },
@@ -519,7 +519,7 @@ P:NPC {
       },
     },
     burn = {
-      lines = { { id = "b_default", text = "Because the plague took everything and left these things wearing our neighbours' faces. Fire is the only mercy left for them, and the Light commands mercy, so we burn them, and I would burn you." } },
+      lines = { { id = "b_default", text = "Mercy, heretic. The plague took everything and left these things wearing our neighbours' faces, and fire is the only mercy left for them. The Light commands mercy, so we burn them, and I would burn you." } },
       choices = {
         { text = "Some of us chose to be free of the Scourge.", next = "burn_free" },
         { text = "Let me ask you about something else.", next = "BACK" },

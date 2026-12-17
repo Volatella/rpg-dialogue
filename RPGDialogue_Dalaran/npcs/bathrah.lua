@@ -107,8 +107,8 @@ P:NPC {
           text = "You fall from de rocks, young one, I can see it in how you stand. De wind up here be wild, an' it push you off de edge for a joke if you don't listen to it." },
       },
       again = {
-        { id = "h_again", text = "What else, young one? De wind be in no hurry." },
-        { id = "h_again2", text = "Ask, ask. Old Bath'rah got time." },
+        { id = "h_again", text = "De wind be in no hurry, young one." },
+        { id = "h_again2", text = "Old Bath'rah got time." },
       },
       choices = {
         { text = "What are you watching for up here, Windwatcher?", next = "cyclonian" },
@@ -134,7 +134,7 @@ P:NPC {
     cyclonian_why = {
       big = true,
       lines = {
-        { id = "cw_default", text = "Because one day I might see de great Cyclonian fall, and his heart make a weapon worthy of a champion. Some say it be wrong to wake a sleepin' power for a blade, but a power dat sleeps does nobody any good." },
+        { id = "cw_default", text = "Picture it, friend: de great Cyclonian fallin', and his heart made into a weapon worthy of a champion. Some say it be wrong to wake a sleepin' power for a blade, but a power dat sleeps does nobody any good." },
       },
       choices = {
         { text = "Leave sleeping powers alone, Bath'rah.", next = "BACK", reply = "Maybe you be right, and de river spirits would thank you for it, but an old troll gets restless watchin' de same empty stones for so long.", fx = { align = { order = 1 } } },

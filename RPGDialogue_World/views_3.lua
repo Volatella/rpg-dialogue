@@ -129,7 +129,7 @@ P:Views { topic = "new_plague", views = {
     { id = "b", text = "Maybe, maybe not. The Forsaken hate the Scourge more than they hate us, but I'd not bet my village on it." },
   } },
   { id = "dangerous", text = "A plague is a plague, whoever brews it. It'll find the living.", fx = { opinion = { new_plague = "dangerous" }, trait = { cautious = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "That's what frightens me. The last plague came in grain carts, and nobody thought to be careful until it was too late.", fx = { affinity = 1 } },
+    { id = "a", text = "That's the part that frightens me. The last plague came in grain carts, and nobody thought to be careful until it was too late.", fx = { affinity = 1 } },
     { id = "b", text = "It will, sooner or later. Things that are bred to kill don't stop at the line somebody drew on a map." },
   } },
   { id = "necessary", text = "Fight a plague with a plague. Sometimes ugly is what works.", fx = { opinion = { new_plague = "necessary" }, trait = { practical = 1 }, align = { light = -1 } }, replies = {
@@ -237,7 +237,7 @@ P:Views { topic = "sisterhood_of_elune", views = {
     { id = "b", text = "Say it softly in Darnassus. Some of the Sisters would hear it as a compliment, and some as an insult." },
   } },
   { id = "honor", text = "The Moon's light heals as well as any. I honor the Sisterhood.", fx = { opinion = { sisterhood_of_elune = "respect" }, trait = { pious = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "Then you honor the oldest faith on Kalimdor. They kept Elune's temple long before the first human prayed to anything.", fx = { affinity = 1 } },
+    { id = "a", text = "The oldest faith on Kalimdor, that. They kept Elune's temple long before the first human prayed to anything.", fx = { affinity = 1 } },
     { id = "b", text = "Well said. Spend a night in the Temple of the Moon sometime, and you'll understand why they're so calm." },
   } },
   { id = "doubt", text = "Prayers to the moon won't stop a blade.", fx = { opinion = { sisterhood_of_elune = "doubt" }, trait = { skeptical = 1 }, align = { light = -1 } }, replies = {
@@ -306,7 +306,7 @@ P:Views { topic = "silithid", views = {
     { id = "b", text = "Somebody will have to, someday. Better you than me, though, because I've seen what they leave of a caravan." },
   } },
   { id = "curious", text = "Bugs don't plan like that. Something must be driving them.", fx = { align = { order = -1 }, opinion = { silithid = "curious" }, trait = { curious = 1 } }, replies = {
-    { id = "a", text = "That's what the scholars in Darnassus fear as well. Gracina Spiritmight there has been asking for samples from every hive anyone can reach." },
+    { id = "a", text = "The scholars in Darnassus fear the same. Gracina Spiritmight there has been asking for samples from every hive anyone can reach." },
     { id = "b", text = "A sharp thought, and an uncomfortable one. Bring back a few samples and let wiser heads puzzle it out." },
   } },
 } }
@@ -364,7 +364,7 @@ P:Views { topic = "plague_cauldrons", views = {
     { id = "b", text = "Better is a word I'd use carefully about plague. Still, I'll not argue with an expert." },
   } },
   { id = "smash", text = "Every cauldron I find, I'll smash, and every cultist with it.", fx = { opinion = { plague_cauldrons = "hate" }, trait = { brave = 1 }, align = { light = 1 } }, replies = {
-    { id = "a", text = "Then you'll have your work cut out, because the Cult of the Damned keeps building more. Start with the ones near Felstone Field.", fx = { affinity = 1 } },
+    { id = "a", text = "You'll have your work cut out, because the Cult of the Damned keeps building more. Start with the ones near Felstone Field.", fx = { affinity = 1 } },
     { id = "b", text = "Good. Watch the guardians, though; the Scourge don't leave their brews unattended, and they don't take it kindly." },
   } },
   { id = "fear", text = "Poisoning the very air of a country is the Scourge in one thought.", fx = { opinion = { plague_cauldrons = "fear" }, trait = { cautious = 1 } }, replies = {

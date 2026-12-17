@@ -99,8 +99,8 @@ P:NPC {
         { id = "h_sergra_heard", when = { heardLine = "sergra.h_default" }, text = "You've come from Sergra's Crossroads, I can tell by the dust. If she mentioned me, whatever she said, I said worse about her first." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got all day, which is the trouble with this post." },
-        { id = "h_again2", text = "Go on, then. The river isn't going anywhere." },
+        { id = "h_again", text = "I've got all day, which is the trouble with this post, so you may as well use it." },
+        { id = "h_again2", text = "Take your time. The river isn't going anywhere." },
       },
       choices = {
         { text = "What do you make of humans, Kargal?", next = "hu_view" },
@@ -287,8 +287,8 @@ P:NPC {
         { id = "h_seed_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("The Demon Seed"), days = 3 } }, text = "The stone is broken, and I felt the hills go quiet when it happened. The cultists will be scrambling for a week, and some of them will be angry enough to make mistakes." },
       },
       again = {
-        { id = "h_again", text = "Ask the rest. I'd rather talk about the Burning Blade than lie awake thinking of it." },
-        { id = "h_again2", text = "Ask quickly, because the fires on the peak are lit again tonight." },
+        { id = "h_again", text = "I'd rather talk about the Burning Blade than lie awake thinking of it, so keep asking." },
+        { id = "h_again2", text = "Be quick, because the fires on the peak are lit again tonight." },
       },
       choices = {
         { text = "What gives the cultists their power?", next = "seed" },
@@ -311,7 +311,7 @@ P:NPC {
       },
     },
     w5_heed2 = {
-      lines = { { id = "w5_heed2_l", text = "Because I have no orders, and an orc who acts without orders on Dreadmist Peak is exactly what the Blade wants. They want the Horde quarrelling, and raiding its own hills. So I watch, and I count, and I write it down, and I wait for someone with the authority to use it." } },
+      lines = { { id = "w5_heed2_l", text = "I have no orders, and an orc acting without orders on Dreadmist Peak is exactly what the Blade wants: the Horde quarrelling and raiding its own hills. So I watch, and I count, and I write it down, and I wait for someone with the authority to use it." } },
       choices = {
         { text = "Wait for orders. A lone strike only plays into their hands.", next = "BACK", reply = "Yes. Patience is harder than any fight, but it is the right weapon here.", fx = { align = { order = 1 } } },
         { text = "Strike now. Orders come too late to matter.", next = "BACK", reply = "You sound like a cultist, {class}. I mean that as a warning, not an insult.", fx = { align = { order = -1 } } },
@@ -329,12 +329,12 @@ P:NPC {
       lines = { { id = "c_default", text = "Small things for now, imps mostly, because they lack the strength for more. But the old Horde started small too, and I was there to see how quickly small became Mannoroth." } },
       choices = {
         { text = "Then it ends with that stone.", next = "BACK", reply = "Then make sure it does, because I'll not live through that again. Bring me that stone, and we'll cut off the next Mannoroth before he's even a whisper.", fx = { align = { light = 1 }, learn = { "burning_blade" } } },
-        { text = "Power is power. Let them draw it, and we'll take it.", next = "BACK", reply = "That's what we said in the Shadow Council days, word for word, and look where it got us. If you believe that, stay away from me and my fire.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
+        { text = "Power is power. Let them draw it, and we'll take it.", next = "BACK", reply = "We said those very words in the Shadow Council days, and look where it got us. If you believe that, stay away from me and my fire.", fx = { align = { light = -1 }, learn = { "burning_blade" } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "burning_blade" } } },
       },
     },
     know = {
-      lines = { { id = "k_default", text = "Because I was there when the clans drank, and I remember who taught the young ones to like the taste. Some of those teachers lived, and some of them wear the Burning Blade's mark now, and I have made it my business to know their names." } },
+      lines = { { id = "k_default", text = "I have made it my business to know their names. I was there when the clans drank, and I remember who taught the young ones to like the taste. Some of those teachers lived. Some of them wear the Burning Blade's mark now." } },
       choices = {
         { text = "Were you one of them?", next = "were" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -472,12 +472,12 @@ P:NPC {
         { id = "h_notwar", when = { ["not"] = { class = "WARRIOR" } }, text = "You're no warrior, by your step, and I've little for anyone else. But sit by the forge if you like, because the wind on this mountain bites." },
       },
       again = {
-        { id = "h_again", text = "What else? The coals are patient, and so am I." },
-        { id = "h_again2", text = "Ask on. I'll hammer while you talk, and listen with the other ear." },
+        { id = "h_again", text = "The coals are patient, and so am I. What is it?" },
+        { id = "h_again2", text = "Hammer in one hand, ears free; I'll listen while you talk." },
       },
       choices = {
         { text = "How do you forge without your eyes?", next = "blind" },
-        { text = "Why keep your forge up here, alone?", next = "alone" },
+        { text = "A lonely spot for a forge.", next = "alone" },
         { text = "What do you make for young warriors?", next = "make", when = { class = "WARRIOR" } },
         { text = "Tell me about the brutal armor.", next = "brutal", when = { class = "WARRIOR", minLevel = 20 } },
         { text = "What do you think of the Burning Blade?", next = "blade" },
@@ -514,13 +514,13 @@ P:NPC {
       big = true,
       lines = { { id = "b2_default", text = "Only when I remember what I used to forge. I made blades for the Horde when the warlocks ruled it, and I watched the fire in those blades turn green, and I didn't stop until I'd stared so long I couldn't see it any more. Some days I think the blindness was a mercy." } },
       choices = {
-        { text = "You've paid for it. Forge for the new Horde now.", next = "BACK", reply = "That's what I tell myself every morning when I light the coals. Some mornings it's even true.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "A smith forges what he's paid for. No shame in that.", next = "BACK", reply = "That's what I told myself then, and it's why I'm up here now. Be careful who pays you.", fx = { align = { light = -1 } } },
+        { text = "You've paid for it. Forge for the new Horde now.", next = "BACK", reply = "I tell myself so every morning when I light the coals. Some mornings it's even true.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A smith forges what he's paid for. No shame in that.", next = "BACK", reply = "Paid, aye, and look where it put me, up here alone. Be careful who pays you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     alone = {
-      lines = { { id = "a_default", text = "Because the wind up here feeds the coals better than any bellows, and because the Crossroads is too loud for an old orc who works by ear. The warriors who need me find the path, and the ones who can't climb it aren't ready for what I make." } },
+      lines = { { id = "a_default", text = "Feel that wind? It feeds the coals better than any bellows, and the Crossroads is too loud for an old orc who works by ear. The warriors who need me find the path. The ones who can't climb it aren't ready for what I make." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     make = {
@@ -534,7 +534,7 @@ P:NPC {
       },
     },
     make2 = {
-      lines = { { id = "mk2_default", text = "Because I forged blades first for my whole life and watched them carry our people into ruin. A shield never started a war, so I'd rather the young ones learn to love theirs before they learn to love the axe." } },
+      lines = { { id = "mk2_default", text = "No shield ever started a war. I forged blades my whole life and watched them carry our people into ruin, so I'd rather the young ones learn to love their shields before they learn to love the axe." } },
       choices = {
         { text = "A shield is worth more than any blade.", next = "BACK", reply = "Spoken like Uzzek's student. He'll be glad of you.", fx = { align = { honor = 1 } } },
         { text = "A shield never won a war either.", next = "BACK", reply = "No, but it brought a great many warriors home from them. Think on which matters more.", fx = { align = { honor = -1 } } },
@@ -552,7 +552,7 @@ P:NPC {
       },
     },
     brutal2 = {
-      lines = { { id = "br2_default", text = "Because each of them knows something I don't, and because a warrior who's walked to Sen'jin, Thunder Bluff and the Undercity has seen what the Horde is made of. You come back knowing whose armor you wear, and that's worth more than the steel." } },
+      lines = { { id = "br2_default", text = "Sen'jin, Thunder Bluff, the Undercity: walk to all three and you've seen what the Horde is made of. Each smith there knows something I don't. You come back knowing whose armor you wear, and that's worth more than the steel." } },
       choices = { { text = "I'll make the walk. Something else.", next = "BACK" } },
     },
     blade = {
@@ -617,8 +617,8 @@ P:NPC {
         { id = "h_path_done", tags = { "news" }, when = { questRecent = { TODO_QUEST("Path of Defense"), days = 3 } }, text = "You did it, and you came back standing. That's the lesson, if you were wondering: the one who stands longest wins." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, and stand like a warrior while you ask." },
-        { id = "h_again2", text = "Go on. My knees aren't getting younger." },
+        { id = "h_again", text = "Stand like a warrior and ask what you came to ask." },
+        { id = "h_again2", text = "My knees aren't getting younger, so let's hear it." },
       },
       choices = {
         { text = "What is the path of defense?", next = "path" },
@@ -671,7 +671,7 @@ P:NPC {
       lines = { { id = "f_default", text = "Against a farmer, maybe. Against a soldier who knows his business, you'll strike first and he'll strike last, and you'll learn the difference lying on your back." } },
       choices = {
         { text = "Then I'll learn patience.", next = "BACK", reply = "Good, because patience is the hardest thing a warrior learns and the last thing he forgets. Stand your ground, let them come, and break them when they've spent themselves.", fx = { align = { order = 1 } } },
-        { text = "I'll take my chances with speed.", next = "BACK", reply = "Then you'll find your back in the dirt soon enough, and I'll be standing over you. Come and see me when you're ready to learn the hard way.", fx = { align = { order = -1 } } },
+        { text = "I'll take my chances with speed.", next = "BACK", reply = "Speed, is it? You'll find your back in the dirt soon enough, and I'll be standing over you. Come and see me when you're ready to learn the hard way.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -709,7 +709,7 @@ P:NPC {
     },
     w_stance = {
       lines = {
-        { id = "ws_default", text = "Because every blow lands softer in it, and every hit you take makes you angrier instead of weaker. In the battle stance you're a weapon, and in the defensive stance you're a wall, and the Horde has more weapons than it has walls." },
+        { id = "ws_default", text = "The Horde has more weapons than it has walls. In battle stance you're a weapon; in defensive stance you're a wall. Every blow lands softer in it, and every hit you take makes you angrier instead of weaker." },
         { id = "ws_done", when = { questDone = TODO_QUEST("Path of Defense") }, text = "You know it now, so learn what goes with it: a taunt to pull the enemy off whoever's weaker, and a sunder to crack its armor while it's busy hating you. A wall that nobody attacks is only a pile of stones." },
       },
       choices = {
@@ -729,7 +729,7 @@ P:NPC {
       },
     },
     w_next2 = {
-      lines = { { id = "wn2_default", text = "Because a stance is nothing without the iron to stand behind, and Thun'grim's made shields for half the warriors in the Horde. He'll talk your ear off about steel, and you'll listen, because he's earned it." } },
+      lines = { { id = "wn2_default", text = "Listen to Thun'grim, even when he talks your ear off about steel. He's made shields for half the warriors in the Horde, and a stance is nothing without iron to stand behind. He's earned the talking." } },
       choices = { { text = "I'll listen. Something else.", next = "BACK" } },
     },
     line = {

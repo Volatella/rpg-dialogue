@@ -29,7 +29,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_isle = {
-      lines = { { id = "x7_isle_l", text = "Because from here we can see de smoke over Zul'Gurub, and because de sea is at our back, mon. If de Soulflayer rises before we are ready, de boats will take us home, and de jungle will not." } },
+      lines = { { id = "x7_isle_l", text = "Look dere, mon: de smoke over Zul'Gurub. We see it from here, and de sea is at our back. Should de Soulflayer rise before we are ready, de boats will take us home. De jungle would not." } },
       choices = {
         { text = "So you're ready to flee?", next = "x7_isle2" },
         { text = "A wise place for a watcher.", next = "x7_isle2" },
@@ -83,7 +83,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I am Al'tabim, and de Zandalar call me de All-Seeing because I see what is comin' before it comes. What I see now is de Soulflayer risin' in Zul'Gurub, and every tribe of de world drownin' in blood if he is not stopped." } },
-      again = { { id = "h_again", text = "Ask, mon, and I will tell you what de bones let me see." } },
+      again = { { id = "h_again", text = "De bones still be rattlin', mon, and I tell you what dey let me see." } },
       choices = {
         { text = "What exactly do you see coming?", next = "vision" },
         { text = "Why do the Zandalar need outsiders?", next = "outsiders" },
@@ -110,7 +110,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     outsiders = {
-      lines = { { id = "o_default", text = "Because de Zandalar are few and old, and de Gurubashi priests are many and mad with power. We will give gifts to any who fight de Soulflayer, Horde or Alliance, for Hakkar does not care which banner you carry." } },
+      lines = { { id = "o_default", text = "Hakkar does not care which banner you carry, so neither do we. De Zandalar are few and old, and de Gurubashi priests are many and mad with power. We give gifts to any who fight de Soulflayer, Horde or Alliance." } },
       choices = {
         { text = "Then the old feuds can wait. Hakkar comes first.", next = "BACK", reply = "Wise. Old grudges are a luxury for a world dat is not burnin'.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I fight for my own people, not for the Zandalar.", next = "BACK", reply = "Fight for whoever you like, so long as you fight. De Soulflayer will eat your people too.", fx = { align = { order = -1 } } },
@@ -230,7 +230,7 @@ P:NPC {
     },
     w8_buy2 = {
       lines = {
-        { id = "w8_buy2_a", text = "Because a priest's bijou holds a little of what he bargained with de loa, and without it he is only a troll with a knife and a bad dream. I am a little sorry, yes, because dey were my people's cousins once, before Hakkar ate deir hearts." },
+        { id = "w8_buy2_a", text = "A priest's bijou holds a little of what he bargained with de loa. Without it, he is only a troll with a knife and a bad dream. Sorry? A little, yes. Dey were my people's cousins once, before Hakkar ate deir hearts." },
         { id = "w8_buy2_tr", when = { race = "Troll" }, text = "Some were, before de Gurubashi broke and de tribes scattered, and my fingers know a Darkspear carving from a Gurubashi one. If one comes to me, I will put it aside for your Vol'jin, and dat is a promise from a blind old man." },
       },
       choices = {
@@ -241,7 +241,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I am Falthir, and I have no eyes, but my fingers know more about de old Gurubashi work than most scholars' eyes ever will. Bring me what you find in Zul'Gurub, and I will tell you what it is and what it is worth." } },
-      again = { { id = "h_again", text = "What else, stranger? Falthir is listenin'." } },
+      again = { { id = "h_again", text = "Falthir is listenin', stranger, even if he cannot see you." } },
       choices = {
         { text = "Relics should go to those who honour them, not the highest bidder.", next = "BACK", reply = "Dis is de old way, and de Zandalar still keep it. A Gurubashi charm in a goblin's shop is a sad thing, mon.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell Hakkar's trinkets to the goblins; gold is gold.", next = "BACK", reply = "Gold is gold, yes, until de trinket wakes up in some fool's pocket. Falthir has felt what sleeps in dat work, and he does not sell it.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -471,7 +471,7 @@ P:NPC {
     },
     xneed = {
       lines = {
-        { id = "xxneed_0", text = "Because de Gurubashi priests have bound demselves to loa we cannot fight alone. We are old and proud, but we are few here. Pride does not stop de Soulflayer." },
+        { id = "xxneed_0", text = "Pride does not stop de Soulflayer. We are old and proud, but we are few here, and de Gurubashi priests have bound demselves to loa we cannot fight alone." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -865,7 +865,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "Short John Mithril, at your service, purveyor of fine treasure to the brave and the foolish! Every few hours I drop a chest into the Gurubashi Arena, and whoever's left standing gets to keep what's inside." } },
-      again = { { id = "h_again", text = "What else, chum? The next drop won't wait forever." } },
+      again = { { id = "h_again", text = "The next drop won't wait forever, chum, so make it quick." } },
       choices = {
         { text = "Why give away treasure at all?", next = "why" },
         { text = "What's in the chest?", next = "chest" },
@@ -1317,8 +1317,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Starglade, and once I walked these lands before there were jungles or troll empires to fill them. Now, each year at the turning of the moon, my spirit returns to honour those who honour the old ways." } },
       again = {
-        { id = "h_again", text = "Ask what you will. The night is long, and I am in no hurry." },
-        { id = "h_again2", text = "Speak on, young one. Spirits have patience in plenty." },
+        { id = "h_again", text = "I am in no hurry, for the night is long." },
+        { id = "h_again2", text = "Spirits have patience in plenty, young one, and so do I." },
       },
       choices = {
         { text = "Why keep your vigil at the gates of Zul'Gurub?", next = "sg_gates" },
@@ -1334,7 +1334,7 @@ P:NPC {
     },
     sg_gates = {
       lines = {
-        { id = "sgg_default", narr = "The spirit gazes up at the great vine-choked walls of the troll city.", text = "Because something terrible stirs behind them, traveller. The Gurubashi priests call it Hakkar, and they mean to drag it into the world. An elder cannot fight, but an elder can watch, and remember, and warn those who pass. That is what I do." },
+        { id = "sgg_default", narr = "The spirit gazes up at the great vine-choked walls of the troll city.", text = "Hakkar, the Gurubashi priests call it, and they mean to drag it into the world. Something terrible stirs behind those gates, traveller. An elder cannot fight, but an elder can watch, and remember, and warn those who pass. That is what I do." },
       },
       choices = {
         { text = "What is Hakkar?", next = "sg_ga_hakkar" },
@@ -1381,7 +1381,7 @@ P:NPC {
       },
     },
     place = {
-      lines = { { id = "p_default", text = "Because the Gurubashi wake their blood god in there, and something old must watch the door. I cannot raise a hand against Hakkar, but I can remember, and remembering is a kind of guard." } },
+      lines = { { id = "p_default", text = "Something old must watch the door while the Gurubashi wake their blood god in there. I cannot raise a hand against Hakkar. But I can remember, and remembering is a kind of guard." } },
       choices = {
         { text = "Who is Hakkar?", next = "hakkar" },
         { text = "Then I'll remember with you. Something else.", next = "BACK" },
@@ -1512,8 +1512,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Winterhoof, an elder of my tribe in the days when my people still wandered. When the new year turns, the Earth Mother lets my spirit come back and look upon the world a little while." } },
       again = {
-        { id = "h_again", text = "What else, little one? The gulls and I have the whole roof to ourselves, so take your time." },
-        { id = "h_again2", text = "Ask away. The harbour will not mind us talking." },
+        { id = "h_again", text = "Take your time, little one; the gulls and I have the whole roof to ourselves." },
+        { id = "h_again2", text = "Let us talk on. The harbour will not mind us." },
       },
       choices = {
         { text = "How did a tauren elder end up on a goblin roof?", next = "wh_roof" },
@@ -1576,7 +1576,7 @@ P:NPC {
       },
     },
     roof = {
-      lines = { { id = "r_default", text = "Because from here I can see the sea and the jungle both, and the sea is a thing I never saw in life. The goblins below make a great deal of noise, but even they cannot spoil the sunrise." } },
+      lines = { { id = "r_default", text = "The sea, young one. I never saw it in life, and from here I can see it and the jungle both. The goblins below make a great deal of noise, but even they cannot spoil the sunrise." } },
       choices = {
         { text = "What do you think of the goblins?", next = "goblins" },
         { text = "It is a fine view. Something else.", next = "BACK" },
@@ -1695,8 +1695,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Se'Jib teaches the tribal way of leather, the way my fathers did it long before the Horde came to these shores. Hides, bone, feather and paint, and spirit in every stitch." } },
       again = {
-        { id = "h_again", text = "What else you want, mon? The hide is drying." },
-        { id = "h_again2", text = "Speak quick. Se'Jib's knife be getting bored." },
+        { id = "h_again", text = "While de hide be drying, mon, I got a moment for you." },
+        { id = "h_again2", text = "Se'Jib's knife be getting bored, mon, so no dawdlin'." },
       },
       choices = {
         { text = "What makes tribal leather different?", next = "craft" },
@@ -1811,7 +1811,7 @@ P:NPC {
       },
     },
     x7_fire2 = {
-      lines = { { id = "x7_fire2_l", text = "Because he's cheap, pal, and nobody else will do it! The Baron says a festival without a little fire ain't a festival, and the insurance on this town's already so high it can't get any higher, so it's basically free." } },
+      lines = { { id = "x7_fire2_l", text = "He's cheap, pal, and nobody else'll do it! The Baron says a festival without a little fire ain't a festival, and the insurance on this town's already so high it can't get any higher. So it's basically free." } },
       choices = {
         { text = "Goblin logic at its finest.", next = "BACK", reply = "Thanks, pal! I'm gonna tell the Baron you said that." },
         { text = "I had something else on my mind, then.", next = "BACK" },
@@ -2135,10 +2135,10 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "If it's unusual and someone wants it, I can find it, for a price. Fair prices, mind you, because Landro's reputation is worth more than any one deal." } },
-      again = { { id = "h_again", text = "What else can Landro do for you, friend? The boys are bored and my shelves are full." } },
+      again = { { id = "h_again", text = "Landro's shelves are full and the boys are bored, friend, so what can I do for you?" } },
       choices = {
         { text = "What sort of rare goods?", next = "goods" },
-        { text = "Why the bodyguards?", next = "guards" },
+        { text = "What's with the bodyguards?", next = "guards" },
         { text = "How did you build your reputation?", next = "xrep" },
         { text = "What's the strangest thing you've sold?", next = "xodd" },
         { text = "Do you trade with both Horde and Alliance?", next = "xsides" },
@@ -2164,7 +2164,7 @@ P:NPC {
       },
     },
     guards = {
-      lines = { { id = "gd_default", text = "Because the rare and remarkable attract the rude and the stabby. The boys keep conversations polite, and they've never lost me a customer yet." } },
+      lines = { { id = "gd_default", text = "Ever notice how the rare and remarkable attract the rude and the stabby? The boys keep conversations polite, and they've never lost me a customer yet." } },
       choices = { { text = "They do look polite. Something else.", next = "BACK" } },
     },
     xrep = {
@@ -2301,7 +2301,7 @@ P:NPC {
         { text = "Do you ever see Horde scouts here?", next = "BACK", when = { faction = "Horde" }, reply = "We see them, and they see us, and mostly we both decide the jungle's dangerous enough already. Don't make me regret that." },
         { text = "Do you ever think of going home?", next = "yhome" },
         { text = "Who leads the camp now?", next = "ylead" },
-        { text = "A soldier of Stormwind salutes you.", next = "BACK", when = { race = "Human" }, reply = "Then you're braver than most who'd salute a rebel. Thank you, friend. It matters more than you'd think." },
+        { text = "A soldier of Stormwind salutes you.", next = "BACK", when = { race = "Human" }, reply = "Braver than most who'd salute a rebel. Thank you, friend. It matters more than you'd think." },
         { text = "What's the hardest part of the night watch?", next = "w8_wt" },
         { text = "Stay sharp, soldier.", next = "END" },
       },
@@ -2316,7 +2316,7 @@ P:NPC {
     deserters = {
       lines = { { id = "d_default", text = "Some in Stormwind do, aye, and it stings. We never left our duty; we left a madman, and we've been fighting his men ever since." } },
       choices = {
-        { text = "Orders are orders. You broke your oath.", next = "BACK", reply = "Then you never had a commander like Kurzen. Pray you never do.", fx = { align = { order = 1 } } },
+        { text = "Orders are orders. You broke your oath.", next = "BACK", reply = "You never had a commander like Kurzen. Pray you never do.", fx = { align = { order = 1 } } },
         { text = "You did right to leave him.", next = "BACK", reply = "Thank you. We don't hear that often.", fx = { align = { order = -1 } } },
       },
     },
@@ -2355,7 +2355,7 @@ P:NPC {
       },
       choices = {
         { text = "You did right. No oath binds you to madness.", next = "BACK", reply = "Thank you. Some nights I need to hear that more than I'd like.", fx = { align = { order = -1 } } },
-        { text = "An oath is an oath. You should have stayed.", next = "BACK", reply = "Then you'd have watched us turn into what Kurzen's men are now.", fx = { align = { order = 1 } } },
+        { text = "An oath is an oath. You should have stayed.", next = "BACK", reply = "And watched us turn into what Kurzen's men are now?", fx = { align = { order = 1 } } },
       },
     },
   

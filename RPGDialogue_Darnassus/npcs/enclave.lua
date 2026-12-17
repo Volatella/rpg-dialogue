@@ -48,7 +48,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because I have vision, and patience, and I listen to people, mostly, when they aren't talking nonsense. The Sisterhood says faith begins with humility, which I have always considered a very convenient rule for the people already in charge." } },
+      lines = { { id = "xapriest_default", text = "I have vision, and patience, and I listen to people, mostly, when they aren't talking nonsense. The Sisterhood says faith begins with humility, which I've always thought a very convenient rule for the people already in charge." } },
       choices = {
         { text = "Humility is where faith begins, Jenal, and they're right.", next = "BACK", reply = "Faith begins in humility, yes, and greatness begins in vision, and I happen to have both in reasonable supply. The Sisterhood will come round to me eventually.", fx = { align = { light = 1 } } },
         { text = "You may have a point, for humility mostly serves the powerful.", next = "BACK", reply = "Now that is a thought worth digging into, priest, and I am delighted somebody finally said it. Keep your voice down near the Temple, though.", fx = { affinity = 1, align = { light = -1 } } },
@@ -60,7 +60,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "To guard the soil shipments, of course, and to impress visitors, and to make sure nobody overlooks a dreamer when the honors are handed out. You've done all that and more for your king, I expect, so you see the sense in it." } },
       choices = {
         { text = "A knight serves others, Jenal, not their own honors.", next = "BACK", reply = "Serving others, yes, of course, and I serve the trees every day of my life. I only think someone ought to notice it once in a while.", fx = { align = { honor = 1 } } },
-        { text = "Honors are worth chasing, and I'd want my share too.", next = "BACK", reply = "Then you and I understand one another perfectly, paladin, and there is no shame in wanting it. When they hand me mine, I will remember you were kind.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Honors are worth chasing, and I'd want my share too.", next = "BACK", reply = "We understand one another perfectly, paladin, and there is no shame in wanting it. When they hand me mine, I will remember you were kind.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -99,7 +99,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because they think the arcane is how our people lost the old lands to the sea, and they're not wrong, are they? Still, it'd be very nice to have a spell for shoveling, and I'd keep it a secret if you did." },
+        { id = "xmage_default", text = "Ask any of them and you'll hear how the arcane drowned our old lands, and they're not wrong, are they? Still, a spell for shoveling would be very nice, and I'd keep it a secret if you had one." },
       },
       choices = {
         { text = "Dig with your hands, Jenal. The druids are right.", next = "BACK", reply = "Yes, well, the druids are usually right, which is the most irritating thing about them. My hands and I will press on.", fx = { align = { order = 1 } } },
@@ -148,8 +148,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Please don't step in the dirt. I am a visionary, you know, held back by lesser minds for a good few centuries now, and I think your spirits would understand." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got all night, and more dirt than any one elf should have to sort." },
-        { id = "h_again2", text = "Go on, ask me something; nobody else ever does." },
+        { id = "h_again", text = "I've got all night, and more dirt than any one elf should have to sort." },
+        { id = "h_again2", text = "Nobody ever asks me anything, so I'll gladly take another question." },
       },
       choices = {
         { text = "What are you actually doing?", next = "dirt" },
@@ -158,7 +158,7 @@ P:NPC {
         { text = "The Circle seems very interested in Un'Goro soil.", next = "soil", when = { any = { { questActive = TODO_QUEST("Un'Goro Soil") }, { questDone = TODO_QUEST("Un'Goro Soil") } } } },
         { text = "Gnomes build machines that dig, you know.", next = "gnome_j", when = { race = "Gnome" } },
         { text = "Did you ever think about another line of work?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
-        { text = "Why would the druids object to a little magic?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
+        { text = "Surely the druids wouldn't object to a little magic?", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "Need someone to shift those piles faster, Jenal?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
         { text = "Has anything been digging through your piles at night?", next = "xhuntcl", when = { class = "HUNTER", faction = "Alliance" } },
         { text = "Why do you think you'd make a fine priest, Jenal?", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
@@ -297,7 +297,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "You go where the dying are and I go where the guilty are, and neither of us is welcome until we're needed. The difference is that you're thanked afterward, and I prefer not to be." } },
       choices = {
-        { text = "I'd rather heal than hunt, thanked or not.", next = "BACK", reply = "Then you are kinder than I could ever be, and the dying will be lucky to have you. Someone should be.", fx = { align = { light = 1 } } },
+        { text = "I'd rather heal than hunt, thanked or not.", next = "BACK", reply = "Kinder than I could ever be. The dying will be lucky to have you. Someone should be.", fx = { align = { light = 1 } } },
         { text = "Some of the guilty deserve whatever comes to them.", next = "BACK", reply = "Most of the ones I meet do. You will find that is less comfort than you expect when the job is done.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -306,7 +306,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I doubt anyone's justice once it has to be done quickly and quietly, because an open court is a luxury. If you ever learn to hold to your oaths when nobody is watching, come back and tell me, and I'll be impressed." } },
       choices = {
-        { text = "My oaths hold whether anyone is watching or not.", next = "BACK", reply = "Then you are a rarer thing than I thought, and I hope it lasts you. Most oaths bend in the dark.", fx = { align = { honor = 1 } } },
+        { text = "My oaths hold whether anyone is watching or not.", next = "BACK", reply = "A rarer thing than I thought. I hope it lasts you. Most oaths bend in the dark.", fx = { align = { honor = 1 } } },
         { text = "Sometimes justice has to be done quietly, and I know it.", next = "BACK", reply = "You surprise me, paladin. Keep that quiet, too, or your order may start wondering what else you know.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll leave you to your corner.", next = "BACK" },
       },
@@ -315,7 +315,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "That the loudest fighter is the easiest to find, and usually the first to die. The Gnarlpine went for the shouting camps first every time, so think on that before you bang your shield again." } },
       choices = {
-        { text = "A warrior stands in the open so others can hide.", next = "BACK", reply = "Then you are braver than most, and I mean that kindly for once. Just be sure the others actually hide.", fx = { align = { honor = 1 } } },
+        { text = "A warrior stands in the open so others can hide.", next = "BACK", reply = "Braver than most, and I mean that kindly for once. Just be sure the others actually hide.", fx = { align = { honor = 1 } } },
         { text = "Quiet works. I'll learn to use it.", next = "BACK", reply = "Good, because the Gnarlpine will still be listening for the shouting. Let them listen while you walk past.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, then.", next = "BACK" },
       },
@@ -436,7 +436,7 @@ P:NPC {
     },
     jannok2 = {
       lines = {
-        { id = "j2_default", text = "Because I won't talk to anyone who isn't a rogue, and he knows it, so he keeps sending you. Tell him I said that, if you like; he'll only paint another picture." },
+        { id = "j2_default", text = "He knows perfectly well I only talk to rogues, so he keeps sending you instead. Tell him I said so, if you like; he'll only paint another picture." },
       },
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
@@ -453,11 +453,11 @@ P:NPC {
     },
     forest2 = {
       lines = {
-        { id = "f2_default", text = "Because force failed and diplomacy failed, and his minions came for everyone who tried either. A satyr expects a sword or a speech; he never expects a quiet hand in his pack." },
+        { id = "f2_default", text = "Think about it. A satyr expects a sword or a speech, and both were tried, and his minions came for everyone who tried them. What he never expects is a quiet hand in his pack." },
       },
       choices = {
         { text = "Stealth has its place.", next = "BACK", reply = "It does, and against Sethir it is the only place left. Remember that when you go looking for him.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "I'd rather face an enemy openly.", next = "BACK", reply = "Then you will meet the same end his last visitors did. Openness is a fine virtue in a city and a poor one in his grove.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
+        { text = "I'd rather face an enemy openly.", next = "BACK", reply = "His last visitors felt the same, and they met the end you would. Openness is a fine virtue in a city and a poor one in his grove.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
       },
     },
     why = {
@@ -552,7 +552,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "A warrior can, though most don't try, because steel teaches you to strike first and ask nothing. Learn the beasts of Teldrassil before you cut them down, and you'll find that fewer of them need cutting." } },
       choices = {
-        { text = "I'll learn the forest before I draw a blade in it.", next = "BACK", reply = "Then you will be a warrior the forest can trust, and there are very few of those. Begin with the sabers.", fx = { align = { honor = 1 } } },
+        { text = "I'll learn the forest before I draw a blade in it.", next = "BACK", reply = "Very few warriors earn the forest's trust, and you may be one. Begin with the sabers.", fx = { align = { honor = 1 } } },
         { text = "A beast that charges me gets my blade. That's balance enough.", next = "BACK", reply = "It is a kind of balance, I suppose, but a crude one. Learn which beasts charge to kill and which charge only to warn.", fx = { align = { honor = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -563,7 +563,7 @@ P:NPC {
         { id = "xrogue_default", text = "A hunter hides to watch the balance, and strikes only when the balance asks it. A rogue hides for whatever reason pleases them, and that is the difference, so take care which of the two you become." },
       },
       choices = {
-        { text = "I'll strike only when there's need, as a hunter does.", next = "BACK", reply = "Then you have a hunter's heart under a rogue's cloak, and I will gladly teach it. Strike seldom, and strike true.", fx = { align = { light = 1 } } },
+        { text = "I'll strike only when there's need, as a hunter does.", next = "BACK", reply = "A hunter's heart under a rogue's cloak. I will gladly teach it. Strike seldom, and strike true.", fx = { align = { light = 1 } } },
         { text = "I hide for my own reasons, and they stay mine.", next = "BACK", reply = "As you wish, but the forest learns your reasons by watching you. Be sure they are reasons you would like it to know.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -582,7 +582,7 @@ P:NPC {
     },
     sabers = {
       lines = {
-        { id = "sb_default", text = "Then you learned the first lesson before you came to me: a saber carries you because it chooses to. Riders make patient hunters or impatient ones, so which are you?" },
+        { id = "sb_default", text = "You learned the first lesson before you came to me, I see: a saber carries you because it chooses to. Riders make patient hunters or impatient ones, so which are you?" },
       },
       choices = {
         { text = "Patient. A hunt is won in the waiting.", next = "BACK", reply = "Then the saber taught you well, and so will I. Sit with me by the moonwell one evening, and we will see which of us moves first.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -669,7 +669,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Balance is the oldest law of the wild, older than my people's memory, so tell me whether your spirits respect it or upset it." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak, and I'll listen as the forest listens, without hurry." },
+        { id = "h_again", text = "I'll listen as the forest listens, without hurry." },
         { id = "h_again2", text = "Another question? Good. Ask whatever you like, and I will tell you if it is a foolish one." },
       },
       choices = {
@@ -751,8 +751,8 @@ P:NPC {
         { id = "hr_far", when = { minLevel = 50 }, text = "You're near the end of what I can teach, and I'm glad of it. Ask what you will, and I'll tell you what little lies beyond." },
       },
       again = {
-        { id = "hr_again", text = "What else about the road? I have time, and so does the balance." },
-        { id = "hr_again2", text = "Ask on. Your companion seems to be listening too." },
+        { id = "hr_again", text = "More about the road? I have time, and so does the balance." },
+        { id = "hr_again2", text = "Your companion seems to be listening too. Continue when you're ready." },
       },
       choices = {
         { text = "What comes after the taming?", next = "hr_aspects" },
@@ -825,7 +825,7 @@ P:NPC {
     ne_why = {
       big = true,
       lines = {
-        { id = "nwy_default", text = "Because the beasts walked with us before there was any magic in our hands, and they kept walking with us after we threw the magic away. The druids became the forest's shapes, the priestesses the moon's servants, and we hunters stayed what our grandmothers were, which is the forest's friends." },
+        { id = "nwy_default", text = "The beasts walked with us before there was any magic in our hands, and they kept walking with us after we threw the magic away. The druids took the forest's shapes and the priestesses served the moon, while we hunters stayed what our grandmothers were: the forest's friends." },
       },
       choices = {
         { text = "That's worth keeping, whatever the druids say.", next = "BACK", reply = "It is, and the wiser druids agree, quietly, when the Archdruid is not listening.", fx = { align = { order = -1 } } },
@@ -944,7 +944,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Most of my students think a bear's claws make a warrior unnecessary, until the first time they're knocked out of the shape and find themselves on the ground. I tell them to watch how you stand, because a warrior knows how to take a blow, and that is a lesson for any guardian." } },
       choices = {
-        { text = "I'll stand in front, so your druids can heal.", next = "BACK", reply = "Then you will be the best friend a druid could ask for, and they will remember it. Every bear needs a wall in front of it.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand in front, so your druids can heal.", next = "BACK", reply = "Every bear needs a wall in front of it, and the druids will remember who stood there.", fx = { align = { honor = 1 } } },
         { text = "Your druids should learn to take their own blows.", next = "BACK", reply = "They do learn it, warrior, eventually, and usually the hard way. Your shield might spare them some of the lesson.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -997,7 +997,7 @@ P:NPC {
     },
     forms2 = {
       lines = {
-        { id = "fm2_default", text = "Then you'll not be the first, and that's why Mathrengyl tests the heart and not only the body. Come back to yourself every evening, even when it would be easier to stay four-footed, and you'll be fine." },
+        { id = "fm2_default", text = "You'll not be the first, and that's why Mathrengyl tests the heart and not only the body. Come back to yourself every evening, even when it would be easier to stay four-footed, and you'll be fine." },
       },
       choices = { { text = "I'll remember that. Something else.", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
@@ -1007,7 +1007,7 @@ P:NPC {
         { id = "xrogue_default", text = "Cenarius blesses all that lives in balance with the world, and a quiet step doesn't trouble that balance at all. What you do when you get where you're going is another matter, and I'll trust you to judge it as the wild would." },
       },
       choices = {
-        { text = "I'll strike only when I must.", next = "BACK", reply = "Then you walk closer to balance than most of your trade. Cenarius would not object to that.", fx = { align = { light = 1 } } },
+        { text = "I'll strike only when I must.", next = "BACK", reply = "Closer to balance than most of your trade. Cenarius would not object to that.", fx = { align = { light = 1 } } },
         { text = "The wild kills without a second thought, and so do I.", next = "BACK", reply = "The wild kills to eat, rogue, not for coin. There is a difference, and the forest knows it even if you do not.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -1033,8 +1033,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Cenarius bless you, even though your path is different from ours; the Enclave argues about such things, but I have lived too long to bother." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? The Enclave is slow, and so are its answers, but they come." },
-        { id = "h_again2", text = "Ask on, then, since questions are how roots find water." },
+        { id = "h_again", text = "The Enclave is slow, and so are its answers, but they come." },
+        { id = "h_again2", text = "Keep asking, then, since questions are how roots find water." },
       },
       choices = {
         { text = "Is Teldrassil a true world tree?", next = "op_ask" },
@@ -1063,7 +1063,7 @@ P:NPC {
     },
     d_mark = {
       big = true,
-      lines = { { id = "dr_mark", text = "Because it is a blessing, and I bless everyone, as you may have noticed. The Mark of the Wild is the forest saying that a creature belongs to it, and I have never met a creature the forest would turn away, not even a gnome." } },
+      lines = { { id = "dr_mark", text = "Oh, I bless everyone, as you may have noticed. The Mark of the Wild is the forest saying that a creature belongs to it, and I have never met a creature the forest would turn away, not even a gnome." } },
       choices = {
         { text = "Then I'll mark every traveller I pass.", next = "BACK", reply = "Cenarius bless you for it, and so will a great many confused travellers.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll keep it for those who've earned it.", next = "BACK", reply = "That is your choice to make, young druid, though the forest has never once asked me to earn the rain.", fx = { align = { light = -1 } } },
@@ -1087,7 +1087,7 @@ P:NPC {
       lines = { { id = "dr_bearback", text = "Then tell me honestly whether you were dazed afterwards. Every druid is, and the ones who say they weren't are lying to their teacher." } },
       choices = {
         { text = "I was. It took a day to remember my name.", next = "BACK", reply = "Good, then it took properly. Mine took three days, and Mathrengyl brought me soup.", fx = { affinity = 1 } },
-        { text = "Not at all. I knew the bear at once.", next = "BACK", reply = "Then you were either lucky or proud, and I'll find out which in a year or two.", fx = { trait = { proud = 1 } } },
+        { text = "Not at all. I knew the bear at once.", next = "BACK", reply = "Lucky or proud, one of the two, and I'll find out which in a year or two.", fx = { trait = { proud = 1 } } },
       },
     },
     d_sentinels = {
@@ -1104,9 +1104,9 @@ P:NPC {
     },
     d_bless = {
       lines = {
-        { id = "dr_bless", text = "Because rain falls on the warrior and the druid alike, and I've never seen why I should be stingier than rain. Besides, a blessing given freely is one you never have to explain." },
-        { id = "dr_bless_war", when = { class = "WARRIOR" }, text = "Because rain falls on the warrior and the druid alike, and I've never seen why I should be stingier than rain. You'll stand in front of some young druid one day, and I'd like the blessing to be there already when you do." },
-        { id = "dr_bless_mage", when = { class = "MAGE" }, text = "Because rain falls on the mage and the druid alike, and the forest never asked who drank from the Well. A blessing given freely is one you never have to explain, even to the Arch Druid." },
+        { id = "dr_bless", text = "Have you ever seen rain choose between the warrior and the druid? I've never seen why I should be stingier than rain. Besides, a blessing given freely is one you never have to explain." },
+        { id = "dr_bless_war", when = { class = "WARRIOR" }, text = "Rain falls on the warrior and the druid alike, and I've never seen why I should be stingier than rain. You'll stand in front of some young druid one day, and I'd like the blessing to be there already when you do." },
+        { id = "dr_bless_mage", when = { class = "MAGE" }, text = "Rain falls on the mage and the druid alike, and the forest never asked who drank from the Well. A blessing given freely is one you never have to explain, even to the Arch Druid." },
       },
       choices = { { text = "Then I'll take it gladly. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1135,7 +1135,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience isn't my strength.", next = "BACK", reply = "It is no one's, at first, and the bear will teach it to you whether you like it or not. Come back when you are ready to be humbled.", fx = { align = { order = -1 }, trait = { witty = 1 } } },
-        { text = "Discipline first, then. I understand.", next = "BACK", reply = "Then you are wiser than most of my students already. The bear will be kind to you.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Discipline first, then. I understand.", next = "BACK", reply = "Most of my students take years to say that. The bear will be kind to you.", fx = { align = { order = 1 }, affinity = 1 } },
       },
     },
     circle = {
@@ -1158,7 +1158,7 @@ P:NPC {
     },
     ne_barrow = {
       lines = {
-        { id = "nbr_default", text = "Because the Emerald Dream is the world as Cenarius dreamed it before we spoiled it, and someone must walk there and keep it whole. Malfurion taught the first of us to sleep for centuries and wake when the waking world needs us, and in the barrow dens beneath Moonglade and Hyjal they sleep still." },
+        { id = "nbr_default", text = "Someone must walk the Emerald Dream and keep it whole, for it is the world as Cenarius dreamed it, before we spoiled it. Malfurion taught the first of us to sleep for centuries and wake when the waking world has need, and in the barrow dens beneath Moonglade and Hyjal they sleep still." },
       },
       choices = {
         { text = "Would you take that sleep yourself?", next = "ne_barrow2" },

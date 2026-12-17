@@ -54,7 +54,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_militia_2 = {
-      lines = { { id = "op_militia_r2", text = "That's what the Defias think too, and they've been wrong about Gryan before. I'd not bet against a man who's too stubborn to die, and I owe him my neck to prove it." } },
+      lines = { { id = "op_militia_r2", text = "The Defias think so too, and they've been wrong about Gryan before. I'd not bet against a man who's too stubborn to die, and I owe him my neck to prove it." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     op_militia_3 = {
@@ -95,7 +95,7 @@ P:NPC {
       lines = { { id = "xma_default", text = "Pillagers, they call them, with more fire than sense and a habit of singeing their own boots. I could tell you which of them matter, but nothing I know comes free." } },
       choices = {
         { text = "Name your price. Information is information.", next = "BACK", reply = "Glad someone in this inn has sense. Sit down and keep your voice low, and we'll discuss what you can afford.", fx = { align = { honor = -1 } } },
-        { text = "I'll not trade favours with the Defias.", next = "BACK", reply = "Then you'll go in blind, mage, and you'll come back singed like they do. That's your choice, not mine.", fx = { align = { honor = 1 } } },
+        { text = "I'll not trade favours with the Defias.", next = "BACK", reply = "Blind, then, mage, and you'll come back singed like they do. That's your choice, not mine.", fx = { align = { honor = 1 } } },
         { text = "What favour do you want?", next = "favor" },
       },
     },
@@ -155,7 +155,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep your voice down, the floor's thin." },
-        { id = "h_again2", text = "Go on, quietly. Half this inn is ears, and the other half is Daniels." },
+        { id = "h_again2", text = "Quietly, now. Half this inn is ears, and the other half is Daniels." },
       },
       choices = {
         { text = "I could get you out of here unseen, as a cat.", next = "druid_talk", when = { class = "DRUID" } },
@@ -179,7 +179,7 @@ P:NPC {
 
     defias = {
       lines = {
-        { id = "d_default", text = "More than they'd like and less than I'd like. They're not thieves, because thieves don't drill and thieves don't keep a quartermaster." },
+        { id = "d_default", text = "Enough to worry me, and less than I'd like to know. They're not thieves, because thieves don't drill and thieves don't keep a quartermaster." },
       },
       choices = {
         { text = "And their leader?", next = "leader" },
@@ -265,7 +265,7 @@ P:NPC {
       },
     },
     farm = {
-      lines = { { id = "fa_default", text = "Then you know the Brotherhood better than anything I could tell you, and I'm sorry. I don't say that often, so take it while it's offered." } },
+      lines = { { id = "fa_default", text = "I'm sorry. You know the Brotherhood better than anything I could tell you, and I don't say sorry often, so take it while it's offered." } },
       choices = {
         { text = "Thank you, Wiley.", next = "BACK", fx = { affinity = 2 } },
         { text = "I don't want sorry. I want names.", next = "BACK", fx = { trait = { stern = 1 }, opinion = { defias = "hardline" } } },

@@ -63,8 +63,8 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Silva'las, the newest of the four who keep this house. Every lot that crosses my counter has come from somewhere I have never stood, and I confess that is half of why I took the post." } },
-      again = { { id = "h_again_x", text = "Ask on, friend. I have not yet run out of questions for you." },
-        { id = "h_again", text = "What else would you tell me, or ask?" },
+      again = { { id = "h_again_x", text = "I have not yet run out of questions for you, friend, nor answers." },
+        { id = "h_again", text = "Is there more you'd tell me, or ask?" },
         { id = "h_again2", text = "Please, go on. I collect every word from outlanders." },
       },
       choices = {
@@ -139,7 +139,7 @@ P:NPC {
     },
     x_dw = {
       lines = {
-        { id = "xd1", text = "Then you are one of the few dwarves who trust a lot to us rather than carry it back to the Great Forge. Tell me, is it true your city's auction house never closes?" },
+        { id = "xd1", text = "Few dwarves trust a lot to us rather than carry it back to the Great Forge. Tell me, is it true your city's auction house never closes?" },
       },
       choices = {
         { text = "It's true. Ironforge doesn't sleep.", next = "BACK", reply = "Remarkable. We keep the night hours, and it seems you keep all of them." },
@@ -243,15 +243,15 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Cyridan, and leather is my trade. Melea sells mail down the terrace for those who wish to be heard coming, and Vinasia sells cloth for those who do not expect to be struck, and I serve everybody in between." } },
-      again = { { id = "h_again_x", text = "Speak softly, and ask what you like." },
-        { id = "h_again", text = "Ask on, while I work this edge down. Leather listens better when it is handled." },
+      again = { { id = "h_again_x", text = "Talk softly, and I'll answer what I can." },
+        { id = "h_again", text = "Keep talking while I work this edge down. Leather listens better when it is handled." },
         { id = "h_again2", text = "Yes? Speak, and I will hear it." },
       },
       choices = {
         { text = "Leather should let you move silently.", next = "BACK", reply = "It must, or it is only hide with a buckle on it. A hunter heard is a hunter gone hungry.", fx = { align = { order = 1 } } },
-        { text = "Silence doesn't matter. Strength does.", next = "BACK", reply = "Then you will be heard, and found.", fx = { align = { order = -1 } } },
+        { text = "Silence doesn't matter. Strength does.", next = "BACK", reply = "The strong are heard, and found.", fx = { align = { order = -1 } } },
         { text = "Let me see your leathers.", next = "BUSINESS" },
-        { text = "Why does quiet matter so much to you?", next = "quiet" },
+        { text = "Quiet seems to matter a great deal to you.", next = "quiet" },
         { text = "Where do your hides come from?", next = "hides" },
         { text = "Who teaches you to move so quietly?", next = "x_tq" },
         { text = "Rogues should never be trusted with silence.", next = "x_st" },
@@ -264,7 +264,7 @@ P:NPC {
       },
     },
     quiet = {
-      lines = { { id = "q_default", text = "Because in the forest the loud thing is the thing that is eaten, or the thing that goes hungry. Our hunters and scouts have known that since before your grandsires' grandsires, and good leather is cut with it in mind." } },
+      lines = { { id = "q_default", text = "Listen to the forest at dusk, and you will notice it never shouts. The loud thing is the thing that gets eaten, or the thing that goes hungry. Our hunters and scouts have known it since before your grandsires' grandsires, and good leather is cut with it in mind." } },
       choices = {
         { text = "How do you cut leather for silence?", next = "cut" },
         { text = "I have another question for you.", next = "BACK" },
@@ -319,7 +319,7 @@ P:NPC {
     },
     x_lw = {
       lines = {
-        { id = "xl1", text = "Then you have worked leather yourself and know the trouble. Oil the seams with a little moonberry wax, and never let a cobbler stitch through the welt twice, because a double stitch is a creak waiting to happen." },
+        { id = "xl1", text = "You have worked leather yourself and know the trouble. Oil the seams with a little moonberry wax, and never let a cobbler stitch through the welt twice, because a double stitch is a creak waiting to happen." },
       },
       choices = {
         { text = "I'll remember that. Something else.", next = "BACK" },

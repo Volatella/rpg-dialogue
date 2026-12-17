@@ -44,7 +44,7 @@ P:NPC {
         { id = "x3_you_2", when = { class = "SHAMAN" }, text = "I am the same as they were, until they were bent, as you know better than most, shaman. Water does not choose to drown a sailor; it goes where it is pushed. So tell me, when you strike down a raging spirit, is it an enemy to you, or something sick?" },
       },
       choices = {
-        { text = "Something sick. I'd rather heal it than destroy it.", next = "BACK", reply = "Then you listen as the shaman listen, whether or not you carry their totems. The water will remember that of you.", fx = { align = { light = 1 } } },
+        { text = "Something sick. I'd rather heal it than destroy it.", next = "BACK", reply = "You listen as the shaman listen, whether or not you carry their totems. The water will remember that of you.", fx = { align = { light = 1 } } },
         { text = "An enemy. It strikes at me, so I strike back.", next = "BACK", reply = "That is honest, and the stone and the fire would agree with you. Water forgives more slowly, but it does forgive.", fx = { align = { light = -1 } } },
         { text = "What does it matter, if it's trying to kill me?", next = "x3_you2" },
       },
@@ -143,7 +143,7 @@ P:NPC {
     forsaken = {
       lines = { { id = "fo_default", text = "Some of them, and the gnolls and the Dalaran mages, and every careless hand that dumps its waste in a river. I do not judge them as you judge one another; I only know that the stream tasted of death." } },
       choices = {
-        { text = "Those who foul the water should answer for it.", next = "BACK", reply = "Then you speak with the voice of a flood, and floods do not forgive.", fx = { align = { order = 1 } } },
+        { text = "Those who foul the water should answer for it.", next = "BACK", reply = "*the water stills and darkens* That is the voice of a flood, and floods do not forgive.", fx = { align = { order = 1 } } },
         { text = "Nature heals itself in time.", next = "BACK", reply = "In time, yes, but time is long for a stream and short for a fish.", fx = { align = { order = -1 } } },
       },
     },
@@ -285,7 +285,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn the woods and smoke the worgen out.", next = "BACK", reply = "Tempting. We'd lose the Sepulcher's cover too, mind.", fx = { align = { order = -1 } } },
-        { text = "Hold the road, and let the worgen come to you.", next = "BACK", reply = "That's what Hadrec says, and Hadrec's usually right.", fx = { align = { order = 1 } } },
+        { text = "Hold the road, and let the worgen come to you.", next = "BACK", reply = "Hadrec says so, and Hadrec's usually right.", fx = { align = { order = 1 } } },
       },
     },
     xnew = {

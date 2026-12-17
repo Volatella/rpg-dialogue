@@ -56,8 +56,8 @@ P:NPC {
           text = "De whole tribe owes you, from Sen'jin Village to the Warchief's hall. Stand with me a while, mon, and let me tell you about the place we came from." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I got time, and stories to fill it." },
-        { id = "h_again2", text = "Go on, ask. De boats don't leave without me, ya know." },
+        { id = "h_again", text = "I got time, mon, and stories to fill it." },
+        { id = "h_again2", text = "De boats don't leave without me, ya know, so no rush." },
         { id = "h_again3", text = "Anything more? Talkin' about de old home be my favorite part of this job." },
       },
       choices = {
@@ -65,7 +65,7 @@ P:NPC {
         { text = "Who holds them now?", next = "theramore" },
         { text = "What's the fighting like there?", next = "ground" },
         { text = "What does Vol'jin say about all this?", next = "voljin" },
-        { text = "Why recruit here, of all places?", next = "city" },
+        { text = "What brings a Darkspear recruiter all the way here?", next = "city" },
         { text = "Why should a Darkspear go back there?", next = "k_troll", when = { race = "Troll" } },
         { text = "Our Warchief landed on those islands, didn't he?", next = "k_orc", when = { race = "Orc" } },
         { text = "The tauren have no quarrel with Theramore.", next = "k_tauren", when = { race = "Tauren" } },
@@ -108,7 +108,7 @@ P:NPC {
     },
     stayed = {
       lines = {
-        { id = "st_default", text = "Because not everybody left, mon. Some of our people stayed behind on the islands when the Horde sailed, and the Darkspear have graves there older than Orgrimmar's walls, and now there be strangers walking over all of it." },
+        { id = "st_default", text = "Go back? Some of us never left, mon. A few of our people stayed on the islands when the Horde sailed, and the Darkspear have graves there older than Orgrimmar's walls, and now there be strangers walking over all of it." },
       },
       choices = {
         { text = "What became of those who stayed?", next = "stayed_who" },
@@ -213,10 +213,10 @@ P:NPC {
     -- Why this city
     city = {
       lines = {
-        { id = "ci_default", text = "Because de Darkspear be few, and the Horde be many, and the Raiders can't hold the islands alone. So I stand in the capitals and talk to anybody who'll listen, and I tell them the old home of the trolls be worth their blood." },
-        { id = "ci_og", when = { zone = "Orgrimmar" }, text = "Because the Darkspear be few and the orcs be many, and the orcs owe us a little for the Warchief's welcome all those years ago. I don't say dat to their faces too loudly, mind, but I tink it." },
-        { id = "ci_uc", when = { zone = "Undercity" }, text = "Because the Forsaken don't tire, don't sleep and don't get the fever that the jungle gives everybody else. A troll can't ask for better company on de islands, even if dey do smell a little strange." },
-        { id = "ci_tb", when = { zone = "Thunder Bluff" }, text = "Because the tauren hold the line like a cliff holds the wind, and the tide on the islands breaks a lot of lines. Dey also feed me very well up here, mon, which I didn't expect and won't complain about." },
+        { id = "ci_default", text = "De Darkspear be few, mon, and de Horde be many, and de Raiders can't hold de islands alone. So I stand in de capitals and talk to anybody who'll listen, and I tell them the old home of the trolls be worth their blood." },
+        { id = "ci_og", when = { zone = "Orgrimmar" }, text = "Orcs be many and Darkspear be few, simple as dat, and the orcs owe us a little for the Warchief's welcome all those years ago. I don't say dat to their faces too loudly, mind, but I tink it." },
+        { id = "ci_uc", when = { zone = "Undercity" }, text = "You ever see a Forsaken catch jungle fever? Me neither. Dey don't tire, don't sleep and don't sicken like everybody else, and a troll can't ask for better company on de islands, even if dey do smell a little strange." },
+        { id = "ci_tb", when = { zone = "Thunder Bluff" }, text = "A cliff don't move for the wind, and neither do de tauren. Dat's what de islands need, mon, where the tide breaks a lot of lines. Dey also feed me very well up here, which I didn't expect and won't complain about." },
       },
       choices = {
         { text = "And has anyone listened?", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -228,7 +228,7 @@ P:NPC {
     k_troll = {
       big = true,
       lines = {
-        { id = "kt_default", text = "Because Sen'jin's bones be dere, and our grandparents' fires, and the first place the Darkspear were ever safe. Some trolls say leave the past in the sea, and others say a tribe without its old home be only half a tribe. What do you say, Darkspear?" },
+        { id = "kt_default", text = "Sen'jin's bones be dere, mon, and our grandparents' fires, and the first place the Darkspear were ever safe. Old roots hold the tree. Some trolls say leave the past in the sea, and others say a tribe without its old home be only half a tribe. What do you say, Darkspear?" },
       },
       choices = {
         { text = "We go back. The old home is part of us.", next = "BACK", reply = "Den the loa be smiling on you, cousin, because a troll who remembers where he come from be harder to drive off than any wall the Alliance can build.", fx = { align = { order = -1 }, affinity = 1 } },

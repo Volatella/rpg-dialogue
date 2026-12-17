@@ -58,7 +58,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The Trollplow's boiler won't fix itself." },
-        { id = "h_again2", text = "Go on, I can listen an' hammer at the same time." },
+        { id = "h_again2", text = "The hammer keeps goin' either way, so talk." },
       },
       choices = {
         { text = "What are you building here?", next = "engines" },
@@ -118,12 +118,12 @@ P:NPC {
       big = true,
       lines = { { id = "ewi_default", text = "Every time one comes back wi' a crack in the boiler, aye, for I'd like tae see what did it. But somebody has tae stay an' mend them, an' I'm better wi' a spanner than an axe. Would ye stay, or go?" } },
       choices = {
-        { text = "Stay. Somebody has to keep the machines running.", next = "BACK", reply = "That's what I tell myself, an' most days I believe it. The Depot needs a steady hand.", fx = { align = { order = 1 } } },
+        { text = "Stay. Somebody has to keep the machines running.", next = "BACK", reply = "I tell myself so, an' most days I believe it. The Depot needs a steady hand.", fx = { align = { order = 1 } } },
         { text = "Go. You'd build better if you'd seen the front.", next = "BACK", reply = "Ye might be right, an' that's what keeps me up at night. Maybe someday.", fx = { align = { order = -1 } } },
       },
     },
     tools = {
-      lines = { { id = "to_default", text = "More than any dwarf alive, an' poor Tharek Blackstone in Kharanos makes most o' them. He's the best toolsmith in the valley, an' I keep him so busy his wife has started sendin' me letters." } },
+      lines = { { id = "to_default", text = "Aye, more than any dwarf alive, an' poor Tharek Blackstone in Kharanos makes most o' them. He's the best toolsmith in the valley, an' I keep him so busy his wife has started sendin' me letters." } },
       choices = {
         { text = "Maybe give him a rest?", next = "tools_rest" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -241,8 +241,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye're still here, an' the iron's still hot. Ask, an' pass me those tongs while ye're at it." },
-        { id = "h_again", text = "What else? Talk while I file; I've no time tae stop." },
-        { id = "h_again2", text = "Go on, I'm half listenin'. The other half's waitin' for Steelgrill tae shout for me again." },
+        { id = "h_again", text = "Talk while I file; I've no time tae stop." },
+        { id = "h_again2", text = "I'm half listenin'. The other half's waitin' for Steelgrill tae shout for me again." },
       },
       choices = {
         { text = "Do you need a delivery made?", next = "delivery" },
@@ -372,9 +372,9 @@ P:NPC {
         { id = "h_gnome", when = { any = { { race = "Gnome" }, { reputation = { faction = "Gnomeregan", min = "exalted" } } } }, text = "Ah, a proper customer! Have a look, have a look, and if you want to test the gears, the green one's had its brakes seen to." },
       },
       again = {
-        { id = "h_again3", text = "Ask away! Just step to the left a little, because the yellow one kicks when it's being oiled." },
-        { id = "h_again", text = "What else? I've a gyroscope to calibrate, but I can talk while I do it." },
-        { id = "h_again2", text = "Go on, ask anything about striders." },
+        { id = "h_again3", text = "Step to the left a little, because the yellow one kicks when it's being oiled. Now, what is it?" },
+        { id = "h_again", text = "This gyroscope wants calibrating, but I can talk while I do it." },
+        { id = "h_again2", text = "Striders are my favourite subject, so don't be shy." },
       },
       choices = {
         { text = "A strider should be sold with every fault in its gears disclosed.", next = "BACK", reply = "Every fault, every rattle, and every slightly alarming hiss, which I list on a card for each buyer.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -413,14 +413,14 @@ P:NPC {
       },
     },
     d0_oil_cold = {
-      lines = { { id = "d0oc_default", text = "More than anything. The boilers lose heat, the joints stiffen and the gyroscopes drift, so I build every strider to Dun Morogh's standard, which is far harsher than Gnomeregan's ever was, and a strider that runs here will run anywhere." } },
+      lines = { { id = "d0oc_default", text = "Above all else. The boilers lose heat, the joints stiffen and the gyroscopes drift, so I build every strider to Dun Morogh's standard, which is far harsher than Gnomeregan's ever was, and a strider that runs here will run anywhere." } },
       choices = {
         { text = "Tested in Dun Morogh. That's a selling point.", next = "BACK" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     gnomes = {
-      lines = { { id = "gn_default", text = "Because they're the last thing Gnomeregan made before it fell, near enough, and every one carries a bit of home in it. I'll sell to anyone who's done right by my people, but not to just anyone off the road." } },
+      lines = { { id = "gn_default", text = "Every one carries a bit of home in it, you see; they're near enough the last thing Gnomeregan made before it fell. I'll sell to anyone who's done right by my people, but not to just anyone off the road." } },
       choices = {
         { text = "That seems unfair to other folk.", next = "gnomes_fair" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -511,9 +511,9 @@ P:NPC {
         { id = "h_old", when = { class = "WARRIOR", minLevel = 30 }, text = "Look at ye, all scars an' good iron! Ye learned tae swing in my back room, an' now ye swing like ye were born tae it, so come an' tell the young ones where ye've been." },
       },
       again = {
-        { id = "h_again3", text = "Ask on, but stand clear o' the swing, for I'm no' stoppin' the lesson for talk." },
-        { id = "h_again", text = "What else? Speak quick, for the distillery's busy an' the Thunderbrews want their back room." },
-        { id = "h_again2", text = "Go on, then, I'm all ears, an' most o' my beard besides." },
+        { id = "h_again3", text = "Stand clear o' the swing, for I'm no' stoppin' the lesson for talk." },
+        { id = "h_again", text = "Quick, now; the distillery's busy an' the Thunderbrews want their back room." },
+        { id = "h_again2", text = "I'm all ears, an' most o' my beard besides." },
       },
       choices = {
         { text = "A warrior should fight fair in the drill yard, win or lose.", next = "BACK", reply = "Aye, for the drill yard's where ye learn who ye are, an' a cheat learns nothin' worth knowin'.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -541,7 +541,7 @@ P:NPC {
       big = true,
       lines = { { id = "mt_default", text = "He'll send ye after somethin' dangerous, most likely a troll in the high snows. Some say it's cruel tae send youngsters out like that; what d'ye think?" } },
       choices = {
-        { text = "It's how warriors are made. It's right.", next = "BACK", reply = "That's what I believe too. Go on, then, when ye're ready.", fx = { align = { order = 1 } } },
+        { text = "It's how warriors are made. It's right.", next = "BACK", reply = "Aye, I believe it too. Go on, then, when ye're ready.", fx = { align = { order = 1 } } },
         { text = "It's cruel. Train them more first.", next = "BACK", reply = "Maybe, but a warrior who's never been tested is no warrior at all.", fx = { align = { order = -1 } } },
       },
     },
@@ -674,8 +674,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye've more questions than most recruits. That's no' a bad thing, so ask." },
-        { id = "h_again", text = "What else? Make it quick, I've recruits tae drill." },
-        { id = "h_again2", text = "Go on, then, an' I'll answer while the recruits catch their breath." },
+        { id = "h_again", text = "Make it quick, I've recruits tae drill." },
+        { id = "h_again2", text = "I'll answer while the recruits catch their breath." },
       },
       choices = {
         { text = "A warrior should stand by the recruit next to them, always.", next = "BACK", reply = "Aye, for the dwarf beside ye is the one who'll drag ye out when ye fall, an' ye'll owe him the same.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -833,8 +833,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye're still here? Speak slow, then, an' I'll dae the same fer ye." },
-        { id = "h_again", text = "Wot else, then?" },
-        { id = "h_again2", text = "Go on, speak up." },
+        { id = "h_again", text = "Wot's next, then?" },
+        { id = "h_again2", text = "Louder, if ye please." },
       },
       choices = {
         { text = "A hunter should leave the young beasts to grow, for next season.", next = "BACK", reply = "Aye, that's the auld way, an' it's kept the valley fu' o' game since afore my grandda's time.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -857,7 +857,7 @@ P:NPC {
         { id = "hp_default", text = "Kharanos, an' Grif Wildheart on the hill above it. When ye've ten seasons on ye, he'll hand ye a rod an' set ye tae tame a boar, a leopard an' a bear, an' after that ye'll never walk alone again, which is the best an' worst o' bein' a hunter." },
         { id = "hp_tamed", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "Ye've been tae Grif already an' come back wi' a beast, I see. Ye've done the first stretch o' the road, an' it's a long one yet, but ye've started it right." },
       },
-      again = { { id = "hp_again", text = "Wot else, then? Slow, mind." } },
+      again = { { id = "hp_again", text = "Slow, mind, an' tell me the rest." } },
       choices = {
         { text = "What should I learn before I see Grif?", next = "hp_first" },
         { text = "Why does a hunter need a beast at all?", next = "hp_why" },
@@ -872,7 +872,7 @@ P:NPC {
       },
     },
     hp_why = {
-      lines = { { id = "hpw_default", text = "Because a rifle cannae hold a trogg off ye while ye reload. A beast stands in front an' takes the blows, an' ye stand back an' shoot, an' between the two o' ye there's nothin' in Dun Morogh ye cannae take." } },
+      lines = { { id = "hpw_default", text = "Can a rifle hold a trogg off ye while ye reload? It cannae. A beast stands in front an' takes the blows, an' ye stand back an' shoot, an' between the two o' ye there's nothin' in Dun Morogh ye cannae take." } },
       choices = {
         { text = "So the beast suffers so I don't.", next = "BACK", reply = "Aye, an' ye owe it fer that, so feed it well an' mend it after.", fx = { align = { light = 1 } } },
         { text = "A hunter should stand alone, if need be.", next = "BACK", reply = "Ye can, an' ye'll be a lonely, bitten hunter. Grif will set ye straight.", fx = { align = { light = -1 } } },
@@ -901,7 +901,7 @@ P:NPC {
       },
     },
     field = {
-      lines = { { id = "fi_default", text = "Because a wolf doesnae read books, an' neither does a troll. Ye learn tae track by trackin', an' tae shoot by shootin', an' there's nae other way." } },
+      lines = { { id = "fi_default", text = "Ye learn tae track by trackin', an' tae shoot by shootin', an' there's nae other way. A wolf doesnae read books, an' neither does a troll." } },
       choices = {
         { text = "Some say books help.", next = "field_books" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1035,7 +1035,7 @@ P:NPC {
     },
     w2_short_why = {
       lines = {
-        { id = "w2_short_why_l0", text = "Because a recruit at Anvilmar isnae a soldier on a bridge yet. He needs tae hear why, an' who before him held, an' what it cost. Ye can say \"hold\" only tae those who already know the rest." },
+        { id = "w2_short_why_l0", text = "Ye can say \"hold\" only tae those who already know the rest. A recruit at Anvilmar isnae a soldier on a bridge yet. He needs tae hear why, an' who before him held, an' what it cost." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1047,8 +1047,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye've more tae ask, an' I've more tae say. That's the best sort o' conversation." },
-        { id = "h_again", text = "What else? The Light is patient, an' so am I." },
-        { id = "h_again2", text = "Go on, then, ask away, an' I'll try tae keep my answer shorter than a sermon." },
+        { id = "h_again", text = "Take yer time; the Light is patient, an' so am I." },
+        { id = "h_again2", text = "I'll try tae keep my answer shorter than a sermon this time." },
       },
       choices = {
         { text = "A paladin should never claim credit for another's deed.", next = "BACK", reply = "Aye, for the Light sees who truly did the work, an' it remembers better than any ballad.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1081,7 +1081,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because the Light doesnae care who ye are, only wot ye do. An' because the humans saved us in the Second War, an' we don't forget a debt." } },
+      lines = { { id = "wh_default", text = "A dwarf doesnae forget a debt, an' the humans saved us in the Second War. Besides, the Light doesnae care who ye are, only wot ye do." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     speech = {
@@ -1161,8 +1161,8 @@ P:NPC {
     },
     q4_cavern2 = {
       lines = {
-        { id = "q4_cavern2_l", text = "Because a list o' rogues is the most valuable thing a Dark Iron spy could steal, an' the easiest. What's no' written cannae be read. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know what ye mean." },
-        { id = "q4_cavern2_rg", when = { class = "ROGUE" }, text = "Because a list o' rogues is the most valuable thing a Dark Iron spy could steal. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know ye're one o' mine." },
+        { id = "q4_cavern2_l", text = "What's no' written cannae be read. A list o' rogues is the most valuable thing a Dark Iron spy could steal, an' the easiest. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know what ye mean." },
+        { id = "q4_cavern2_rg", when = { class = "ROGUE" }, text = "Paper gets stolen, an' a list o' rogues is the finest prize a Dark Iron spy could carry home. When ye go down tae the Cavern, tell Ormyr ye stood an hour in Anvilmar's shadows, an' he'll know ye're one o' mine." },
       },
       choices = {
         { text = "I'll remember the words.", next = "BACK", reply = "Remember them, an' forget where ye heard them." },
@@ -1180,7 +1180,7 @@ P:NPC {
     },
     q4_poison2 = {
       lines = {
-        { id = "q4_poison2_l", text = "Because a blade cuts one dwarf, an' a careless vial can kill a whole table. I've seen a young rogue lose his friends that way, an' himself after, an' I'll no' put that in anyone's hands before they're ready tae carry it." },
+        { id = "q4_poison2_l", text = "I've seen a young rogue lose his friends tae a careless vial, an' himself after. A blade cuts one dwarf, but poison can kill a whole table, an' I'll no' put that in anyone's hands before they're ready tae carry it." },
       },
       choices = {
         { text = "That's wise, Solm.", next = "BACK", reply = "It's no' wisdom, it's memory. They're often the same." },
@@ -1210,8 +1210,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Still askin'? Fine, but stand out o' the lamplight when ye do it." },
-        { id = "h_again", text = "What else? Speak quiet, for these walls have ears." },
-        { id = "h_again2", text = "Go on, then, but keep yer voice down." },
+        { id = "h_again", text = "Quiet, now, for these walls have ears." },
+        { id = "h_again2", text = "Keep yer voice down, then, an' ask." },
       },
       choices = {
         { text = "A rogue keeps a contract once the coin's been paid.", next = "BACK", reply = "Aye, for a rogue who breaks his word soon finds nobody willin' tae pay him again.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1244,7 +1244,7 @@ P:NPC {
       },
     },
     need = {
-      lines = { { id = "ne_default", text = "Because the Dark Irons have spies, an' the Horde has spies, an' even our friends in Stormwind have spies. Somebody has tae watch the watchers, an' it might as well be us." } },
+      lines = { { id = "ne_default", text = "Who watches the watchers, eh? The Dark Irons have spies, an' the Horde has spies, an' even our friends in Stormwind have spies, so somebody has tae, an' it might as well be us." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     anvilmar = {
@@ -1342,8 +1342,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Ineptitude + Chemicals = Fun") }, text = "Well, you're not in itty bitty pieces, so either you handled my NG-5 properly or you haven't used it yet. Which goblins got it, in the end?" },
       },
       again = {
-        { id = "h_again", text = "What else? Talk quietly, because loud noises upset the beakers and the beakers upset me." },
-        { id = "h_again2", text = "Go on, then, but keep your elbows in." },
+        { id = "h_again", text = "Talk quietly, because loud noises upset the beakers and the beakers upset me." },
+        { id = "h_again2", text = "Keep your elbows in, and then by all means continue." },
         { id = "h_again3", text = "Another question! You're persistent, and I haven't decided whether that's suspicious." },
       },
       choices = {
@@ -1365,7 +1365,7 @@ P:NPC {
       },
     },
     d0_ingr_soolie = {
-      lines = { { id = "d0is_default", text = "Because she has never once asked what I'm making. She rinses, she dries, she hands them over and wishes me a nice day, which is either genuine kindness or the most patient spying I've ever seen." } },
+      lines = { { id = "d0is_default", text = "Either it's genuine kindness or it's the most patient spying I've ever seen. She has never once asked what I'm making. She rinses, she dries, she hands them over and wishes me a nice day." } },
       choices = {
         { text = "It's kindness, Lomac.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1375,7 +1375,7 @@ P:NPC {
       lines = { { id = "d0st_default", text = "They have to be. A chemist with shaking hands has a short career, and I've watched three colleagues learn that the hard way, so I don't drink, I don't hurry, and I don't sneeze." } },
       choices = {
         { text = "You don't sneeze?", next = "d0_steady_sneeze" },
-        { text = "I've lost a beaker or two to shaky hands.", next = "BACK", when = { profession = { "Alchemy" } }, reply = "Then you're lucky it was only a beaker. Practise with water until your hands forget how to shake." },
+        { text = "I've lost a beaker or two to shaky hands.", next = "BACK", when = { profession = { "Alchemy" } }, reply = "Lucky it was only a beaker. Practise with water until your hands forget how to shake." },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1495,9 +1495,9 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Supplies to Tannok") }, text = "There's my courier! The inn's stocked, Tannok's stopped worrying, and I've another crate half packed if the pass stays this bad." },
       },
       again = {
-        { id = "h_again", text = "What else? I've nowhere to be, which is rather the problem." },
-        { id = "h_again2", text = "Ask away! Talking keeps my teeth from chattering." },
-        { id = "h_again3", text = "Go on, I'm listening, and so is the crate, probably." },
+        { id = "h_again", text = "I've nowhere to be, which is rather the problem." },
+        { id = "h_again2", text = "Talking keeps my teeth from chattering, so please do!" },
+        { id = "h_again3", text = "I'm listening, and so is the crate, probably." },
       },
       choices = {
         { text = "What's in the crate?", next = "crate" },
@@ -1555,7 +1555,7 @@ P:NPC {
     },
     crate_keep = {
       big = true,
-      lines = { { id = "ck_default", text = "Then you'd have a great many candles and a guilty conscience, and I'd have to tell Tannok I trusted the wrong traveller. You wouldn't really, would you?" } },
+      lines = { { id = "ck_default", text = "You'd have a great many candles and a guilty conscience, and I'd have to tell Tannok I trusted the wrong traveller. You wouldn't really, would you?" } },
       choices = {
         { text = "No. A delivery is a promise.", next = "BACK", reply = "That's exactly what I tell everyone, and hardly anyone listens! Thank you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Candles are candles. I'd think about it.", next = "BACK", reply = "Oh dear. Well, please think about it on the far side of Kharanos, after you've handed it over.", fx = { align = { honor = -1 } } },
@@ -1578,7 +1578,7 @@ P:NPC {
       choices = { { text = "A beard might suit you.", next = "BACK", fx = { trait = { witty = 1 } } }, { text = "I had something else on my mind.", next = "BACK" } },
     },
     anvilmar = {
-      lines = { { id = "an_default", text = "Then you know how it is in the valley. Everyone's kind and everyone's busy, and the only way out is a tunnel full of troggs, which does concentrate the mind on becoming useful." } },
+      lines = { { id = "an_default", text = "Oh, so you know how it is in the valley. Everyone's kind and everyone's busy, and the only way out is a tunnel full of troggs, which does concentrate the mind on becoming useful." } },
       choices = { { text = "It worked on me.", next = "BACK", fx = { affinity = 1 } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -1643,9 +1643,9 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Supplies to Tannok") }, text = "There's the one who brought the supplies from Hands! I was beginnin' tae worry, an' now I can worry about somethin' else for a change. Make yerself comfortable." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for ye? There's time, an' there's ale." },
-        { id = "h_again2", text = "Go on, friend, I'm only countin' candles." },
-        { id = "h_again3", text = "Ask away, an' pull yer chair nearer the fire while ye do." },
+        { id = "h_again", text = "There's time, an' there's ale. What can I do for ye?" },
+        { id = "h_again2", text = "I'm only countin' candles, friend." },
+        { id = "h_again3", text = "Pull yer chair nearer the fire while ye talk." },
       },
       choices = {
         { text = "What word have you had from Anvilmar?", next = "anvilmar" },
@@ -1828,8 +1828,8 @@ P:NPC {
         { id = "h_stout", when = { questDone = TODO_QUEST("Shimmer Stout") }, text = "So ye're the one who fetched Rejold his makings! Then ye've a share in every cask, as I see it, an' ye're welcome at this gate any day." },
       },
       again = {
-        { id = "h_again", text = "What else? The pass is quiet, an' I'm in nae hurry." },
-        { id = "h_again2", text = "Go on, ask. It's that or count snowflakes." },
+        { id = "h_again", text = "The pass is quiet, an' I'm in nae hurry." },
+        { id = "h_again2", text = "It's that or count snowflakes, so talk away." },
         { id = "h_again3", text = "Aye? I'm listenin', wi' one ear on the tunnel." },
       },
       choices = {
@@ -1893,7 +1893,7 @@ P:NPC {
       },
       choices = {
         { text = "Then someone should go and free those miners.", next = "BACK", reply = "Aye, an' braver dwarves than me have gone tae try it. If ye ever do, come back by this gate, for I'd like tae buy ye a stout.", fx = { align = { honor = 1 } } },
-        { text = "Better to hold the roads than lose more chasing them.", next = "BACK", reply = "That's what the captain says, an' it's sense, I'll grant. But it's cold sense, an' it doesnae sit well wi' me when the carts come back empty.", fx = { align = { honor = -1 } } },
+        { text = "Better to hold the roads than lose more chasing them.", next = "BACK", reply = "The captain says so, an' it's sense, I'll grant. But it's cold sense, an' it doesnae sit well wi' me when the carts come back empty.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Mountaineer?", next = "BACK" },
       },
     },
@@ -1959,8 +1959,8 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "Bruuk Barleybeard. Sit down, {g:lad|lass}, an' I'll pour ye somethin' brewed under this mountain an' no' carted in from a human vineyard." },
       },
       again = {
-        { id = "h_again", text = "What else? I've mugs tae wash, but I can hear ye over them." },
-        { id = "h_again2", text = "Go on. A bartender's ears are part o' the service." },
+        { id = "h_again", text = "I've mugs tae wash, but I can hear ye over them." },
+        { id = "h_again2", text = "A bartender's ears are part o' the service." },
         { id = "h_again3", text = "Aye? Speak yer mind, there's nae officers in tonight." },
       },
       choices = {
@@ -2034,7 +2034,7 @@ P:NPC {
       },
     },
     ward = {
-      lines = { { id = "wa_default", text = "Because a soldier wi' an hour's leave will no' walk tae the Commons an' back for a drink. I served my own years on the wall, an' I remember wishin' somebody would put a keg within reach o' the barracks, so I did." } },
+      lines = { { id = "wa_default", text = "I served my own years on the wall, an' I remember wishin' somebody would put a keg within reach o' the barracks, so I did. A soldier wi' an hour's leave will no' walk tae the Commons an' back for a drink." } },
       choices = { { text = "A sound piece of strategy.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     watch = {
@@ -2110,8 +2110,8 @@ P:NPC {
         { id = "h_warrior", when = { class = { "WARRIOR", "PALADIN" } }, text = "Dolman Steelfury. Now ye're a customer worth openin' the good rack for. Hold out yer arm an' let me see the reach on ye." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk or buy, I'm content wi' either." },
-        { id = "h_again2", text = "Go on, I've an axe tae oil, an' I can listen while I do it." },
+        { id = "h_again", text = "Talk or buy, I'm content wi' either." },
+        { id = "h_again2", text = "I've an axe tae oil, an' I can listen while I do it." },
         { id = "h_again3", text = "Aye? Ask, an' mind the rack behind ye." },
       },
       choices = {
@@ -2152,7 +2152,7 @@ P:NPC {
       },
     },
     d0_racks_why = {
-      lines = { { id = "d0rw_default", text = "Because the last time we hung them low, a gnome lad picked up four tae compare the balance an' juggled them for the crowd. He was very good, an' I still had tae apologise tae half the auction house queue." } },
+      lines = { { id = "d0rw_default", text = "Ha, ye should've seen it! The last time we hung them low, a gnome lad picked up four tae compare the balance an' juggled them for the crowd. He was very good, an' I still had tae apologise tae half the auction house queue." } },
       choices = {
         { text = "A juggling gnome. Only in Ironforge.", next = "BACK" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2262,8 +2262,8 @@ P:NPC {
         { id = "h_caster", when = { class = { "MAGE", "PRIEST", "WARLOCK", "PALADIN", "DRUID", "SHAMAN" } }, text = "Barim Jurgenstaad, an' I can see ye're one o' mine. Have a look, an' tell me if I'm short o' anythin', for the carts have been slow." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind yer sleeve on the jars." },
-        { id = "h_again2", text = "Go on, I'm only weighin' powder." },
+        { id = "h_again", text = "Mind yer sleeve on the jars while ye ask." },
+        { id = "h_again2", text = "I'm only weighin' powder." },
         { id = "h_again3", text = "Aye? Ask quietly, some o' this stock doesnae care for shoutin'." },
       },
       choices = {
@@ -2414,13 +2414,13 @@ P:NPC {
         { id = "h_cook", when = { profession = "Cooking" }, text = "Myra Tyrngaarde. Ye've a cook's eye, for ye looked at the crust before ye looked at the price. Go on, then, tell me what ye think o' the bake." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? Walk wi' me, for I've the whole Commons tae get round." },
-        { id = "h_again2", text = "Go on, ask, I can talk an' sell at once." },
+        { id = "h_again", text = "Walk wi' me, dear, for I've the whole Commons tae get round." },
+        { id = "h_again2", text = "I can talk an' sell at once, so ask." },
         { id = "h_again3", text = "Aye? Quick now, before these go cold." },
       },
       choices = {
         { text = "Yesterday's bread should be sold as yesterday's, and cheaper.", next = "BACK", reply = "Aye, an' I always say so, for an honest loaf is better than a fresh lie.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Warm it by the forge and call it fresh.", next = "BACK", reply = "That's what the Stormwind bakers do, an' it's why folk come tae me for my bread instead.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Warm it by the forge and call it fresh.", next = "BACK", reply = "The Stormwind bakers do just that, an' it's why folk come tae me for my bread instead.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll take some bread.", next = "BUSINESS" },
         { text = "You know everyone in the Commons, I'd guess.", next = "commons" },
         { text = "Why sell from a basket and not a shop?", next = "basket" },
@@ -2440,7 +2440,7 @@ P:NPC {
       },
     },
     d0_feast_wagner = {
-      lines = { { id = "d0fw_default", text = "Because my brother has a stool at it. He went tae the Second War wi' a loaf o' my mother's in his pack an' didnae come back, so every year I send the same loaf, an' Wagner sets it at his place." } },
+      lines = { { id = "d0fw_default", text = "Wagner keeps a stool at it for my brother. He went tae the Second War wi' a loaf o' my mother's in his pack an' didnae come back, so every year I send the same loaf, an' Wagner sets it at his place." } },
       choices = {
         { text = "He'd be glad of it.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else, Myra.", next = "BACK" },
@@ -2454,7 +2454,7 @@ P:NPC {
       },
     },
     d0_walk_tram = {
-      lines = { { id = "d0wt_default", text = "Because they've sat in the dark under the mountain all the way from Stormwind, wi' nothin' tae look at but the fish past the glass. A human steps off that car pale as a cheese an' buys two rolls before he's even asked the way." } },
+      lines = { { id = "d0wt_default", text = "Ye should see them step off that car, pale as a cheese! They've sat in the dark under the mountain all the way from Stormwind, wi' nothin' tae look at but the fish past the glass, an' a human will buy two rolls before he's even asked the way." } },
       choices = {
         { text = "I'll remember that next time I ride it.", next = "BACK" },
         { text = "I came up on the tram myself. You're right.", next = "BACK", when = { race = "Human" }, reply = "I ken, dear, I saw ye look at my basket like it was the first thing ye'd seen in hours." },
@@ -2549,7 +2549,7 @@ P:NPC {
     },
     w2_best_praise = {
       lines = {
-        { id = "w2_best_praise_l0", text = "That's what Groum said! He said his da only says \"not bad\" about two things in the whole world, and one of them is his mother's stew. I've been chasing that boar and apple ever since, but I can never get it the same." },
+        { id = "w2_best_praise_l0", text = "Groum said the same! He said his da only says \"not bad\" about two things in the whole world, and one of them is his mother's stew. I've been chasing that boar and apple ever since, but I can never get it the same." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -2563,7 +2563,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Is there something else? I don't mind, but I should keep moving, or the bottom ones go soft." },
         { id = "h_again2", text = "Yes? Oh, do ask, I like being asked things." },
-        { id = "h_again3", text = "Go on! I'll just shift the tray to my other arm." },
+        { id = "h_again3", text = "Oh, I'll just shift the tray to my other arm. Carry on!" },
       },
       choices = {
         { text = "A pie should be filled with what the seller says it is.", next = "BACK", reply = "Of course, which is why mine are always meat, and I'll tell you which meat, if you'd like to know.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -2621,7 +2621,7 @@ P:NPC {
       choices = { { text = "A discerning animal.", next = "BACK", fx = { trait = { witty = 1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     pies = {
-      lines = { { id = "pi_default", text = "Because a pie is a whole meal with its own plate, and a smith can eat it with one hand while the other holds the tongs. I worked that out by watching them try to eat stew at the anvil, which was distressing for everybody." } },
+      lines = { { id = "pi_default", text = "Have you ever watched a smith try to eat stew at the anvil? Distressing, for everybody. A pie is a whole meal with its own plate, and a smith can eat it with one hand while the other holds the tongs." } },
       choices = {
         { text = "That's good engineering.", next = "pies_eng" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -2716,8 +2716,8 @@ P:NPC {
         { id = "h_eng", when = { profession = { "Engineering", "Mining", "Herbalism" } }, text = "Pithwick, bag vendor, and you're a gatherer or a tinkerer, by the bulges in that pack. You people fill a bag faster than anyone, and you never sort it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a shelf to square up, but I can do both." },
-        { id = "h_again2", text = "Go on, ask! I've opinions on most forms of luggage." },
+        { id = "h_again", text = "This shelf wants squaring up, but I can do both." },
+        { id = "h_again2", text = "Luggage, is it? I've opinions on most forms of it." },
         { id = "h_again3", text = "Yes? Do mind the display, it's arranged by volume." },
       },
       choices = {
@@ -2867,8 +2867,8 @@ P:NPC {
         { id = "h_gnome", when = { race = "Gnome" }, text = "Fizzlebang Booms! You'll remember the displays over the main hall on festival nights, before everything. I'm trying to get the green right again, and I'm nearly there." },
       },
       again = {
-        { id = "h_again", text = "What else? Stand clear of the fuse rack while you think." },
-        { id = "h_again2", text = "Ask away! I can talk and pack powder, I've nearly always got away with it." },
+        { id = "h_again", text = "Stand clear of the fuse rack while you think." },
+        { id = "h_again2", text = "Fire away! I can talk and pack powder; I've nearly always got away with it." },
         { id = "h_again3", text = "Yes? Go on, nothing's lit at the moment." },
       },
       choices = {
@@ -2938,7 +2938,7 @@ P:NPC {
       lines = { { id = "wi_default", text = "Once, and it went the whole length of Tinker Town and out across the Great Forge before it burst. The smiths cheered! The guards did not. I've been told a thing that frightens people shouldn't be sold as a toy, and I've been thinking about whether that's right." } },
       choices = {
         { text = "The guards have a point. Keep them out of the city.", next = "BACK", reply = "I suppose so. I'll put a bigger notice on the rack, and read it to people, slowly.", fx = { align = { order = 1 } } },
-        { text = "A little fright is the price of wonder.", next = "BACK", reply = "That's what I think! Though perhaps don't say I agreed, if anyone in uniform asks.", fx = { align = { order = -1 } } },
+        { text = "A little fright is the price of wonder.", next = "BACK", reply = "Exactly! Though perhaps don't say I agreed, if anyone in uniform asks.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -3003,7 +3003,7 @@ P:NPC {
       choices = {
         { text = "Did he go anyway?", next = "w2_refuse_lad" },
         { text = "A customer should get what he asks for.", next = "BACK", reply = "Usually, aye. No' when what he's askin' for is a grave.", fx = { align = { honor = -1 } } },
-        { text = "A merchant's first duty is to the customer's safety.", next = "BACK", reply = "That's what I told Dolman, an' he laughed, an' then he nodded.", fx = { align = { honor = 1 } } },
+        { text = "A merchant's first duty is to the customer's safety.", next = "BACK", reply = "I told Dolman the same, an' he laughed, an' then he nodded.", fx = { align = { honor = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -3021,7 +3021,7 @@ P:NPC {
         { id = "h_rich", when = { money = { min = 1000000 } }, text = "Grenil Steelfury, an' I can hear a heavy purse when it walks in. Let me show ye the pieces Dolman keeps at the back for folk he approves of." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for ye? There's nae hurry, the steel will keep." },
+        { id = "h_again", text = "Nae hurry, the steel will keep. What can I do for ye?" },
         { id = "h_again2", text = "Aye, go on. I like a customer who talks, it gives me time tae think what tae sell them." },
       },
       choices = {
@@ -3105,7 +3105,7 @@ P:NPC {
       },
     },
     first_second = {
-      lines = { { id = "fs_default", text = "Because by then they ken what they are. The first one's bought on a dream, an' the second's bought by somebody who's been hit a few times an' has opinions about reach." } },
+      lines = { { id = "fs_default", text = "The first one's bought on a dream, lad. The second's bought by somebody who's been hit a few times an' has opinions about reach, an' by then they ken what they are." } },
       choices = { { text = "I remember buying my second.", next = "BACK", fx = { affinity = 1 } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
   },
@@ -3196,7 +3196,7 @@ P:NPC {
     d0_mages_own = {
       lines = { { id = "d0mo_default", text = "A clever one can, with patience and the right materials, but it's like baking your own bread with a baker next door. Most of them would rather spend the hour on a new spell, which keeps my shelves turning over." } },
       choices = {
-        { text = "I'd rather spend the hour on a spell myself.", next = "BACK", when = { class = "MAGE" }, reply = "Then you're my favourite sort of customer. The teleportation runes are on the top shelf." },
+        { text = "I'd rather spend the hour on a spell myself.", next = "BACK", when = { class = "MAGE" }, reply = "My favourite sort of customer! The teleportation runes are on the top shelf." },
         { text = "Sensible of them.", next = "BACK" },
         { text = "Let me take this another way, Ginny.", next = "BACK" },
       },
@@ -3216,14 +3216,14 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because some magic wants paying in advance. A rune holds the shape of a place so the mage doesn't have to, and a pinch of powder gives a spell something to burn besides the caster. I think of myself as selling shortcuts, and safe ones." } },
+      lines = { { id = "wy_default", text = "Shortcuts, and safe ones: that's how I think of what I sell. Some magic wants paying in advance. A rune holds the shape of a place so the mage doesn't have to, and a pinch of powder gives a spell something to burn besides the caster." } },
       choices = {
         { text = "And without the shortcut?", next = "why_without" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     why_without = {
-      lines = { { id = "ww_default", text = "Then you get half a portal, which I'm told is a great deal worse than none. Milstaff Stormeye over in the Hall keeps a list of students who tried it, and he reads it aloud to each new class." } },
+      lines = { { id = "ww_default", text = "You get half a portal, which I'm told is a great deal worse than none. Milstaff Stormeye over in the Hall keeps a list of students who tried it, and he reads it aloud to each new class." } },
       choices = { { text = "I'll keep my runes stocked.", next = "BACK", fx = { trait = { cautious = 1 } } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
     place = {
@@ -3245,7 +3245,7 @@ P:NPC {
       big = true,
       lines = { { id = "fa_default", text = "Runes of teleportation, by a long way, and I can tell you why: half the mages in this city hop to Stormwind for lunch. I've wondered whether I ought to sell a rune to someone who only wants it to skip a walk." } },
       choices = {
-        { text = "Magic isn't a toy. Make them walk.", next = "BACK", reply = "That's what High Priest Rohan would say, and he'd be pleased with you. My till would not.", fx = { align = { order = 1 } } },
+        { text = "Magic isn't a toy. Make them walk.", next = "BACK", reply = "High Priest Rohan would say so, and he'd be pleased with you. My till would not.", fx = { align = { order = 1 } } },
         { text = "It's their coin and their spell.", next = "BACK", reply = "That's my feeling too. A walk never taught anyone arcane theory.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -3315,7 +3315,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Hold the basket a moment if you like, my arm could do with the rest." },
-        { id = "h_again2", text = "Go on, I've got all day and only one circuit to walk." },
+        { id = "h_again2", text = "I've got all day and only one circuit to walk." },
       },
       choices = {
         { text = "Bruised fruit should be sold cheap, and called bruised.", next = "BACK", reply = "Of course, and I put them in the little basket on the end with a sign that says so.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -3388,7 +3388,7 @@ P:NPC {
       choices = { { text = "He's not entirely wrong about ale.", next = "BACK", fx = { trait = { witty = 1 } } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     walk = {
-      lines = { { id = "wa_default", text = "Because nobody goes looking for fruit, they only buy it when it walks up to them. Ginny has her shop and her labels, and I have my feet. Between us we see everybody in the ward twice a day." } },
+      lines = { { id = "wa_default", text = "Ginny has her shop and her labels, and I have my feet! Nobody goes looking for fruit; they only buy it when it walks up to them. Between us we see everybody in the ward twice a day." } },
       choices = { { text = "The ward is lucky to have you both.", next = "BACK", fx = { affinity = 1 } }, { text = "Can we turn to something else?", next = "BACK" } },
     },
     best = {
@@ -3455,7 +3455,7 @@ P:NPC {
         { id = "h_nohunter", when = { class = { "MAGE", "PRIEST", "WARLOCK", "PALADIN" } }, text = "Bretta Goldfury. Ye'll no' be shootin' one yerself, I can see that, but there's nae harm in admirin' good work, so look all ye like." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up a bit, I've spent thirty years next tae a test range." },
+        { id = "h_again", text = "Louder, if ye please; I've spent thirty years next tae a test range." },
         { id = "h_again2", text = "Aye, go on, I'm listenin' wi' my good ear. The other one belongs tae the range." },
       },
       choices = {
@@ -3503,7 +3503,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because a gun doesnae care how strong yer arm is or how long ye've practised. A dwarf, a gnome or a human recruit can pick one up an' put a hole in a trogg at sixty paces by the end o' the week. A bow takes years, an' the troggs willnae wait." } },
+      lines = { { id = "wy_default", text = "By the end o' the week, a dwarf, a gnome or a human recruit can pick up a gun an' put a hole in a trogg at sixty paces. It doesnae care how strong yer arm is or how long ye've practised. A bow takes years, an' the troggs willnae wait." } },
       choices = {
         { text = "And the noise?", next = "why_noise" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -3601,7 +3601,7 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" }, text = "Skolmin Goldfury. Ye'll have heard Bretta already, I expect, most o' the ward has. When ye're ready tae hunt somethin' without tellin' the whole valley, come an' see me." },
       },
       again = {
-        { id = "h_again", text = "What else would ye like tae ken? I'm in nae hurry." },
+        { id = "h_again", text = "Take what time ye need; I'm in nae hurry." },
         { id = "h_again2", text = "Aye, ask. I can string a bow an' listen at once." },
       },
       choices = {
@@ -3745,8 +3745,8 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "Brenwyn Wintersteel. Aye, a dwarf who sells swords, an' ye can save the joke, for Hegnar makes it every mornin' before his porridge." },
       },
       again = {
-        { id = "h_again", text = "What else? I've an edge tae finish, but I can talk over it." },
-        { id = "h_again2", text = "Go on, then, an' keep yer sleeve away from the rack." },
+        { id = "h_again", text = "This edge wants finishin', but I can talk over it." },
+        { id = "h_again2", text = "Yer sleeve, mind! Keep it away from the rack while ye talk." },
       },
       choices = {
         { text = "A blade should be sold with its true temper, not a pretty one.", next = "BACK", reply = "Aye, an' every blade at Timberline is tempered by the book, whatever it looks like.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -3793,7 +3793,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because an axe has one good answer an' a sword has a dozen. Ye can cut, thrust, parry an' turn another blade aside wi' it. I saw a Stormwind knight fence in the Hall o' Arms when I was a girl, an' I never looked at an axe the same way again." } },
+      lines = { { id = "wy_default", text = "I saw a Stormwind knight fence in the Hall o' Arms when I was a girl, an' I never looked at an axe the same way again. An axe has one good answer, an' a sword has a dozen: ye can cut, thrust, parry an' turn another blade aside wi' it." } },
       choices = {
         { text = "What did your family say?", next = "why_family" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -3891,7 +3891,7 @@ P:NPC {
         { id = "h_warrior", when = { class = "WARRIOR" }, text = "Hegnar Swiftaxe. A warrior, an' a proper one by the look. Come round the counter an' feel the weight o' this one before ye say a word." },
       },
       again = {
-        { id = "h_again", text = "What else? Stand back a pace, I talk wi' my hands." },
+        { id = "h_again", text = "Stand back a pace while ye ask, I talk wi' my hands." },
         { id = "h_again2", text = "Aye, ask away, I've nothin' but axes an' time." },
       },
       choices = {
@@ -3939,7 +3939,7 @@ P:NPC {
       },
     },
     love = {
-      lines = { { id = "lo_default", text = "Because it's honest! It fells a tree, splits yer firewood, opens a keg an' closes an argument, an' it never pretends tae be anythin' else. We cut this mountain's first timbers wi' axes before we'd a single forge lit." } },
+      lines = { { id = "lo_default", text = "Honest, that's what an axe is! It fells a tree, splits yer firewood, opens a keg an' closes an argument, an' it never pretends tae be anythin' else. We cut this mountain's first timbers wi' axes before we'd a single forge lit." } },
       choices = {
         { text = "And it suits a dwarf's build.", next = "love_build" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -4016,7 +4016,7 @@ P:NPC {
   nodes = {
     w2_quiet = {
       lines = {
-        { id = "w2_quiet_l0", text = "Because somebody in this shop ought tae, an' my customers come tae me tae be heard. A priest who's lost a friend doesnae want tae choose a mace over Hegnar splittin' logs. So I keep my voice down an' let them take their time." },
+        { id = "w2_quiet_l0", text = "A priest who's lost a friend doesnae want tae choose a mace over Hegnar splittin' logs. My customers come tae me tae be heard, an' somebody in this shop ought tae listen. So I keep my voice down an' let them take their time." },
       },
       choices = {
         { text = "Do they tell you why they come?", next = "w2_quiet_why" },
@@ -4183,7 +4183,7 @@ P:NPC {
         { id = "h_hunter", when = { class = "HUNTER" }, text = "Thalgus Thunderfist, an' ye're my best sort o' customer, for ye'll be back within the week. Tell me the bore or the draw, an' I'll have it counted before ye've found yer purse." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm in the middle of a count, but it'll keep." },
+        { id = "h_again", text = "I'm in the middle of a count, but it'll keep." },
         { id = "h_again2", text = "Aye? Go on, I've marked my place." },
       },
       choices = {
@@ -4475,7 +4475,7 @@ P:NPC {
         { id = "h_dwarf", when = { race = "Dwarf" }, text = "Edris Barleybeard. Ye'll want the dark ale, bein' a dwarf o' sense, an' I'll bring it before ye've got yer cloak off." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, I've a tray gettin' warm." },
+        { id = "h_again", text = "Be quick, I've a tray gettin' warm." },
         { id = "h_again2", text = "Aye, go on, I can listen an' carry, an' I'll spill nothin' o' either." },
       },
       choices = {
@@ -4550,7 +4550,7 @@ P:NPC {
       },
     },
     hear = {
-      lines = { { id = "he_default", text = "More than the Senate does, I'd wager. I ken which patrol's short o' boots an' which officer's no' trusted, an' I keep it between my ears. A barmaid who repeats what she hears is out o' work by Winter Veil." } },
+      lines = { { id = "he_default", text = "Mair than the Senate does, I'd wager. I ken which patrol's short o' boots an' which officer's no' trusted, an' I keep it between my ears. A barmaid who repeats what she hears is out o' work by Winter Veil." } },
       choices = { { text = "Then I'll not ask you to.", next = "BACK", reply = "Good. Ye'd be surprised how many try, an' wi' how little coin.", fx = { trait = { reserved = 1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     stonefire = {
@@ -4767,12 +4767,12 @@ P:NPC {
         { id = "h_cook", when = { profession = "Cooking" }, text = "Sognar Cliffbeard. Ye cook, I can tell by the way ye sniffed. Go on, then, guess what wood I smoke over, an' I'll tell ye if ye're close." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, it's goin' cold, an' smoked ram's nae good cold." },
+        { id = "h_again", text = "Talk fast, it's goin' cold, an' smoked ram's nae good cold." },
         { id = "h_again2", text = "Aye, ask, I can walk an' talk an' sell all at once." },
       },
       choices = {
         { text = "Meat should be sold fresh, or not sold at all.", next = "BACK", reply = "Aye, an' every bit o' mine was runnin' about Dun Morogh last week, as I always say.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Smoke the old meat and call it cured.", next = "BACK", reply = "That's what Kharanos butchers do, an' it's why folk come all the way tae Ironforge for mine.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Smoke the old meat and call it cured.", next = "BACK", reply = "Kharanos butchers do just that, an' it's why folk come all the way tae Ironforge for mine.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What's on the tray?", next = "BUSINESS" },
         { text = "Where does your meat come from?", next = "from" },
         { text = "You and Myra seem to be rivals.", next = "myra" },
@@ -4893,7 +4893,7 @@ P:NPC {
   nodes = {
     q4_coal = {
       lines = {
-        { id = "q4_coal_l", text = "Because iron's only iron till ye put coal in wi' it, an' then it's steel, an' steel's what every smith on the ring actually wants. A miner who smelts his own steel gets twice the price, an' flux for the smiths who want their bars clean, an' I've both by the sack." },
+        { id = "q4_coal_l", text = "Put coal in wi' yer iron an' ye've got steel, an' steel's what every smith on the ring actually wants. A miner who smelts his own steel gets twice the price, an' flux for the smiths who want their bars clean, an' I've both by the sack." },
       },
       choices = {
         { text = "So coal makes the steel.", next = "q4_coal2" },
@@ -4905,7 +4905,7 @@ P:NPC {
         { id = "q4_coal2_l", text = "A lump o' coal tae a bar o' iron, near enough, an' a hot forge tae marry them. Geofram'll tell ye there's an old way o' doin' it wi' charcoal an' patience, an' I'll tell ye my way's quicker, an' we'll both be right, which annoys him terribly." },
       },
       choices = {
-        { text = "Quicker sounds good.", next = "BACK", reply = "That's what I keep tellin' him. He keeps no' listenin'." },
+        { text = "Quicker sounds good.", next = "BACK", reply = "I keep tellin' him so. He keeps no' listenin'." },
         { text = "I'll ask Geofram about the old way.", next = "BACK", reply = "Bring a stool. It's a long answer." },
       },
     },
@@ -4950,7 +4950,7 @@ P:NPC {
         { id = "h_smith", when = { profession = "Blacksmithing" }, text = "I'm Golnir Bouldertoe, an' ye'll be a smith, I'd wager? Then it's flux an' coal ye're after, an' I've both by the sack, cheaper than Thurgrum, though dinnae tell him." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a crate o' pick heads tae sort, but they'll wait." },
+        { id = "h_again", text = "There's a crate o' pick heads tae sort, but they'll wait." },
         { id = "h_again2", text = "Aye, ask. Geofram's no' listenin', he never is, so ye can say what ye like about his teachin'." },
       },
       choices = {
@@ -4969,7 +4969,7 @@ P:NPC {
       },
     },
     geofram = {
-      lines = { { id = "ge_default", text = "Because it is! He has them tap an' listen for an hour before they swing. I say blast a wee hole, see what's behind it, an' save yer afternoon. The gnomes have powder for it now." } },
+      lines = { { id = "ge_default", text = "Tap an' listen for an hour before they swing, that's his way. I say blast a wee hole, see what's behind it, an' save yer afternoon. So I do, an' so it is! The gnomes have powder for it now." } },
       choices = {
         { text = "And what does he say to that?", next = "geofram_says" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -5073,7 +5073,7 @@ P:NPC {
         { id = "h_default", text = "Thurgrum Deepforge. Bengus teaches at the Great Anvil an' Tormus forges for the army, an' I keep the both o' them an' every other smith here in coal an' flux. It's the dull end o' the family trade, an' somebody must do it." },
       },
       again = {
-        { id = "h_again", text = "What else d'ye need? Flux, coal or a good grindstone, I've the lot." },
+        { id = "h_again", text = "Flux, coal or a good grindstone, I've the lot. What d'ye need?" },
         { id = "h_again2", text = "Aye, ask. The fire's loud, so speak up." },
       },
       choices = {
@@ -5220,7 +5220,7 @@ P:NPC {
         { id = "h_default", text = "Burbik Gearspanner, sole proprietor. I came out of Gnomeregan with a ledger and nothing else, and I thought, what does this mountain use up every single day? Then I rented the nearest door to where they use it." },
       },
       again = {
-        { id = "h_again", text = "What else can I get you? Or tell you, telling's free." },
+        { id = "h_again", text = "Can I get you anything? Or tell you something? Telling's free." },
         { id = "h_again2", text = "Yes, yes, go on! I'm restocking, but I've two ears." },
       },
       choices = {
@@ -5278,12 +5278,12 @@ P:NPC {
       lines = { { id = "cs_default", text = "A little. Thurgrum Deepforge has been decent, and he was here a century before me. I could take half his custom if I dropped my flux by two coppers, and I've done the sums more than once. We're guests in this city, though." } },
       choices = {
         { text = "Leave him be. A guest doesn't ruin his host.", next = "BACK", reply = "No. No, he doesn't. I'll put the sums back in the drawer.", fx = { align = { honor = 1 } } },
-        { text = "Trade is trade. Drop the price.", next = "BACK", reply = "That's what the chart says. I'll think about it over the weekend, with the door shut.", fx = { align = { honor = -1 } } },
+        { text = "Trade is trade. Drop the price.", next = "BACK", reply = "The chart says the same. I'll think about it over the weekend, with the door shut.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     forge = {
-      lines = { { id = "fo_default", text = "Because that's where things run out! A smith with hot iron on the anvil can't walk to the Commons for flux, the piece would be ruined. I measured it: from the Great Anvil to my counter is ninety-four paces, dwarf paces." } },
+      lines = { { id = "fo_default", text = "Ninety-four paces, dwarf paces: I measured it, from the Great Anvil to my counter! That's where things run out. A smith with hot iron on the anvil can't walk to the Commons for flux, the piece would be ruined." } },
       choices = {
         { text = "You measured in dwarf paces?", next = "forge_paces" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -5414,7 +5414,7 @@ P:NPC {
       },
     },
     clean = {
-      lines = { { id = "cl_default", text = "Because a potion is a very particular arrangement of things, and the dregs of the last one are a different arrangement. Put them together and you get a third thing nobody planned. Sometimes that's a headache, and once it was a small fire." } },
+      lines = { { id = "cl_default", text = "Once it was a small fire. A potion is a very particular arrangement of things, and the dregs of the last one are a different arrangement. Put them together and you get a third thing nobody planned, usually a headache." } },
       choices = {
         { text = "Whose small fire?", next = "clean_fire" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -5428,7 +5428,7 @@ P:NPC {
       big = true,
       lines = { { id = "si_default", text = "Tally says a potion is only a drink with a purpose. The dwarves come in for the second half of the sign, and she sells them something fizzy and harmless and lets them think it's ale. I've said we ought to tell them what's in it." } },
       choices = {
-        { text = "Tell them. A customer should know what they drink.", next = "BACK", reply = "That's what I said! I'll write a little card for each glass, with the ingredients.", fx = { align = { honor = 1 } } },
+        { text = "Tell them. A customer should know what they drink.", next = "BACK", reply = "I said so! I'll write a little card for each glass, with the ingredients.", fx = { align = { honor = 1 } } },
         { text = "It's harmless fun. Let Tally have her joke.", next = "BACK", reply = "I suppose nobody's turned green. Not permanently.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -5515,7 +5515,7 @@ P:NPC {
         { id = "h_default", text = "I'm Tilli Thistlefuzz. Gimble does the teaching and the worrying, and I sell the supplies and tell him nobody is following him. It takes about the same amount of time each." },
       },
       again = {
-        { id = "h_again", text = "What else can I help with? I'll ring it up before Gimble frets about the price." },
+        { id = "h_again", text = "Something more? I'll ring it up before Gimble frets about the price." },
         { id = "h_again2", text = "Yes? Go on, Gimble's busy checking the window." },
       },
       choices = {
@@ -5540,7 +5540,7 @@ P:NPC {
       },
     },
     d0_sell_glow = {
-      lines = { { id = "d0sg_default", text = "Because a glowing axe tells every Dark Iron in a tunnel exactly where you are, as a mountaineer once explained to me very patiently. The human customers do want the glow, though, so I keep both and let them choose." } },
+      lines = { { id = "d0sg_default", text = "A mountaineer once explained it to me, very patiently: a glowing axe tells every Dark Iron in a tunnel exactly where you are. The human customers do want the glow, though, so I keep both and let them choose." } },
       choices = {
         { text = "Sensible on both sides.", next = "BACK" },
         { text = "Let me ask you about something else, Tilli.", next = "BACK" },
@@ -5573,7 +5573,7 @@ P:NPC {
       lines = { { id = "ga_default", text = "No. I checked, quietly, with Thief Catcher Farmountain. I've never told Gimble, because being watched makes him feel important, and being ignored would break his heart. I do wonder if I ought to." } },
       choices = {
         { text = "Tell him. He deserves to stop being afraid.", next = "BACK", reply = "Perhaps. I'd have to pick a calm day, and I'm not certain he has those.", fx = { align = { honor = 1 } } },
-        { text = "Leave it. The fear is half his pride.", next = "BACK", reply = "That's what I've thought. He'd only find a new thing to fear, and the pigeon was hard on us all.", fx = { align = { honor = -1 } } },
+        { text = "Leave it. The fear is half his pride.", next = "BACK", reply = "I've thought the same. He'd only find a new thing to fear, and the pigeon was hard on us all.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -5593,7 +5593,7 @@ P:NPC {
       choices = { { text = "It's a good way to think of it.", next = "BACK", fx = { affinity = 1 } }, { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     beside = {
-      lines = { { id = "x1_default", text = "More than you'd think. Smiths make the thing, and we make the thing better. A dwarf will spend a month on a sword and then bring it here, pretending he only wants to look." } },
+      lines = { { id = "x1_default", text = "Plenty. Smiths make the thing, and we make the thing better. A dwarf will spend a month on a sword and then bring it here, pretending he only wants to look." } },
       choices = {
         { text = "Do the smiths approve?", next = "beside_smiths" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -5662,7 +5662,7 @@ P:NPC {
         { id = "h_default", text = "Fimble Finespindle, and this is the family shop. I teach, Bombus sells the supplies, Lissyphus fits the armour and Gretta takes the beginners. Balthus Stoneflayer has the corner for skinning, since leather has to start somewhere." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I'll keep stitching, if you don't mind." },
+        { id = "h_again", text = "Stitching doesn't stop for talk, if you don't mind, so carry on." },
         { id = "h_again2", text = "Yes? Ask away, I've only forty more holes to punch." },
       },
       choices = {
@@ -5807,9 +5807,9 @@ P:NPC {
         { id = "h_default", text = "Bombus Finespindle. I'm the Finespindle who can't sew, so they put me in charge of everything else. I buy the salt, sell the thread and make sure the shop still belongs to us at the end of each month." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a column to add, but it isn't going anywhere." },
+        { id = "h_again", text = "I've a column to add, but it isn't going anywhere." },
         { id = "h_again2", text = "Yes, yes, ask! I like a chat better than a ledger." },
-        { id = "h_again3", text = "Go on, ask! The sums can wait, they always add up the same." },
+        { id = "h_again3", text = "The sums can wait; they always add up the same." },
       },
       choices = {
         { text = "Dye should be sold exactly as the colour on the label.", next = "BACK", reply = "Exactly, which is why I paint a little swatch on every pot, so there's no confusion.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -5848,7 +5848,7 @@ P:NPC {
       },
     },
     d0_ink_why = {
-      lines = { { id = "d0iw_default", text = "Because it's the last of its colour, and nobody will dye it again until we're home. It hangs in the back, Fimble won't cut it, and I've entered it at full value with no intention of ever selling it." } },
+      lines = { { id = "d0iw_default", text = "Nobody will dye that colour again until we're home; it's the last of its kind. It hangs in the back, Fimble won't cut it, and I've entered it at full value with no intention of ever selling it." } },
       choices = {
         { text = "Some stock is worth more unsold.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -5856,10 +5856,10 @@ P:NPC {
     },
     sew = {
       lines = { { id = "se_default", text = "Not a stitch! Fimble tried to teach me for eleven years, and at the end of it I'd made one glove with six fingers. He keeps it on the wall, and he says it's to encourage the students." } },
-      choices = { { text = "Six fingers would suit somebody.", next = "BACK", reply = "That's what I said! Nobody's come in for it yet, but I'm hopeful.", fx = { trait = { witty = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "Six fingers would suit somebody.", next = "BACK", reply = "I said so! Nobody's come in for it yet, but I'm hopeful.", fx = { trait = { witty = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     salt = {
-      lines = { { id = "sa_default", text = "Because a raw hide rots in two days unless it's salted, and every hunter forgets that until the smell reminds them. I buy it by the barrel from the Menethil boats, and the price goes up whenever the Wetlands road is closed." } },
+      lines = { { id = "sa_default", text = "Smell that? That's what a raw hide does in two days without salt, and every hunter forgets until the smell reminds them. I buy it by the barrel from the Menethil boats, and the price goes up whenever the Wetlands road is closed." } },
       choices = {
         { text = "And when the price goes up?", next = "salt_price" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -5893,7 +5893,7 @@ P:NPC {
       },
     },
     odd_why = {
-      lines = { { id = "x2_default", text = "Because the day I strike it off is the day I've agreed it's gone. An accountant's allowed one sentimental entry, and that one's mine." } },
+      lines = { { id = "x2_default", text = "An accountant's allowed one sentimental entry, and that one's mine. The day I strike it off is the day I've agreed it's gone." } },
       choices = { { text = "Then leave it there until you go home.", next = "BACK", fx = { affinity = 1 } }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
   },
@@ -5962,7 +5962,7 @@ P:NPC {
     },
     q4_sell2 = {
       lines = {
-        { id = "q4_sell2_l", text = "Because a beast gave it. Wasting it's worse than leavin' the beast alive. Somebody, somewhere, wants that hide for boots, an' it's no' yer place tae decide they don't." },
+        { id = "q4_sell2_l", text = "Somebody, somewhere, wants that hide for boots, an' it's no' yer place tae decide they don't. Sell it, then. A beast gave it, an' wastin' it's worse than leavin' the beast alive." },
         { id = "q4_sell2_sk", when = { profession = "Skinning" }, text = "Then ye're half a trade. Fine. Salt them, sell them tae Fimble or the hall, an' let the leatherworkers do the rest. A beast gave it. Wastin' it's worse than leavin' the beast alive." },
       },
       choices = {
@@ -5993,7 +5993,7 @@ P:NPC {
         { id = "h_default", text = "Balthus Stoneflayer. I teach folk tae take a hide off clean, so the Finespindles have somethin' fit tae sew. It's simple work, an' simple isnae the same as easy." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it short." },
+        { id = "h_again", text = "Short questions, short answers." },
         { id = "h_again2", text = "Aye. Ask, then." },
       },
       choices = {
@@ -6264,8 +6264,8 @@ P:NPC {
         { id = "h_default", text = "Poranna Snowbraid, dear. Jormund teaches the sewin', an' I sell what ye sew wi'. My sister Maeva sells robes over in the Mystic Ward, so between the Snowbraids an' the Stonebrows we've the cloth trade fair stitched up." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? Hold that spool up tae the light while ye ask." },
-        { id = "h_again2", text = "Go on, I'm only windin' spools." },
+        { id = "h_again", text = "Hold that spool up tae the light while ye talk, dear." },
+        { id = "h_again2", text = "Spools dinnae wind themselves, but I can talk while I do it." },
       },
       choices = {
         { text = "A merchant should tell a customer when a colour doesn't suit them.", next = "BACK", reply = "Aye, dear, for I'd rather lose a sale than see ye walk about in mustard.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -6326,7 +6326,7 @@ P:NPC {
       lines = { { id = "dm_default", text = "No' a word, an' I've asked nicely. I've a wee sample put by, an' Soolie Berryfizz says she could work out what's in it in a week. It'd be worth a fortune tae the shop. It'd also be takin' what isnae mine." } },
       choices = {
         { text = "Leave it. A craftsman's secret is his own.", next = "BACK", reply = "Aye, dear, ye're right. I'd no' thank anybody for doin' it tae me.", fx = { align = { honor = 1 } } },
-        { text = "Find out. They're selling to you, after all.", next = "BACK", reply = "That's what the wicked half o' me says. I'll see how I feel on Monday.", fx = { align = { honor = -1 } } },
+        { text = "Find out. They're selling to you, after all.", next = "BACK", reply = "The wicked half o' me says the same. I'll see how I feel on Monday.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -6448,7 +6448,7 @@ P:NPC {
         { id = "h_default", text = "Reyna Stonebranch. I teach folk tae find herbs an' gather them wi'out killin' the plant, an' my sister Gwina sells the tools. Nissa Firestone has the bandages at the other table, so between us we're the nearest thing tae a physician the Forge has." },
       },
       again = {
-        { id = "h_again", text = "What else would ye like tae ken? Mind the trays, the seedlings bruise." },
+        { id = "h_again", text = "Mind the trays, the seedlings bruise. Now, what would ye like tae ken?" },
         { id = "h_again2", text = "Aye, ask. The seedlings are in nae hurry." },
       },
       choices = {
@@ -6483,7 +6483,7 @@ P:NPC {
       },
     },
     snow = {
-      lines = { { id = "sn_default", text = "More than ye'd think. Peacebloom an' silverleaf in the sheltered hollows, an' earthroot on the hillsides where the wind keeps the snow thin. Look near the roots o' the pines, for the needles keep the ground warm." } },
+      lines = { { id = "sn_default", text = "Plenty, if ye know where tae look. Peacebloom an' silverleaf in the sheltered hollows, an' earthroot on the hillsides where the wind keeps the snow thin. Look near the roots o' the pines, for the needles keep the ground warm." } },
       choices = { { text = "Near the pine roots. Thank you.", next = "BACK", fx = { trait = { curious = 1 } } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     gather = {
@@ -6569,7 +6569,7 @@ P:NPC {
         { id = "h_default", text = "Gwina Stonebranch. My sister can tell ye the name o' every flower in Khaz Modan an' cannae tell ye what day it is. I keep the shop open, the stock counted an' Reyna fed, an' I sell good tools at a fair price." },
       },
       again = {
-        { id = "h_again", text = "What else? I've vials tae count." },
+        { id = "h_again", text = "I've vials tae count, but ask." },
         { id = "h_again2", text = "Aye, go on, but speak while I count, for I'll no' stop." },
         { id = "h_again3", text = "Aye, be quick about it." },
       },
@@ -6784,7 +6784,7 @@ P:NPC {
       },
     },
     name = {
-      lines = { { id = "na_default", text = "Because there were nine Erics on my level of Gnomeregan, and one distinguishes oneself by trade. There was Welder Eric, Plumber Eric and a Sprocket Eric nobody cared for. I'm the only one I know made it out, so I keep the title for all of us." } },
+      lines = { { id = "na_default", text = "Nine Erics, there were, on my level of Gnomeregan! One distinguishes oneself by trade: Welder Eric, Plumber Eric and a Sprocket Eric nobody cared for. I'm the only one I know made it out, so I keep the title for all of us." } },
       choices = {
         { text = "I'm sorry about the other Erics.", next = "name_erics" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -6865,7 +6865,7 @@ P:NPC {
         { id = "h_ready", when = { profession = "Blacksmithing", minLevel = 40 }, text = "Grumnus Steelshaper. Ye've the level an' the hands for the armourer's path, if ye want it. It's a choice ye make once, so think before ye answer." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, for a breastplate left tae cool wrong will fail some poor soldier later." },
+        { id = "h_again", text = "Quick, if ye please, for a breastplate left tae cool wrong will fail some poor soldier later." },
         { id = "h_again2", text = "Aye. Ask, an' keep it plain, as I'd keep a breastplate." },
       },
       choices = {
@@ -6912,7 +6912,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because I made swords for the Second War, an' I never learned where one o' them ended up. Then a lad walked intae this Forge wi' an orc's axe mark across a breastplate o' mine an' nae mark on him. I've no' forged a blade since." } },
+      lines = { { id = "wy_default", text = "A lad walked intae this Forge once wi' an orc's axe mark across a breastplate o' mine an' nae mark on him. I'd made swords for the Second War, an' I never learned where one o' them ended up. I've no' forged a blade since." } },
       choices = {
         { text = "Do you remember the plate?", next = "why_plate" },
         { text = "I have another question for you.", next = "BACK" },
@@ -7001,7 +7001,7 @@ P:NPC {
     },
     w2_proud_melt = {
       lines = {
-        { id = "w2_proud_melt_l0", text = "Because they were good, and good was not enough. My master said I would know when it was right, and I believed he was being cruel. He was not. I knew the moment I struck the hundred and first." },
+        { id = "w2_proud_melt_l0", text = "Good was not enough, and they were only good. My master said I would know when it was right, and I believed he was being cruel. He was not. I knew the moment I struck the hundred and first." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -7013,8 +7013,8 @@ P:NPC {
         { id = "h_ready", when = { profession = "Blacksmithing", minLevel = 40 }, text = "I am Ironus Coldsteel. You are ready to choose a path, I think, and once chosen it is not lightly changed. There is no need to decide today." },
       },
       again = {
-        { id = "h_again", text = "Ask. The blade will wait while I answer, and it will be the better for the rest." },
-        { id = "h_again2", text = "Go on. The steel will wait, and so will I." },
+        { id = "h_again", text = "The blade will wait while I answer, and it will be the better for the rest." },
+        { id = "h_again2", text = "Steel waits well, and so do I." },
       },
       choices = {
         { text = "A weaponsmith should never sell a blade he wouldn't carry himself.", next = "BACK", reply = "That is the only rule I teach that matters, and you would do well to remember it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -7161,7 +7161,7 @@ P:NPC {
         { id = "h_default", text = "Beldruk Doombrow, o' the Silver Hand. Valgar Highforge leads our order here, Brandur Ironhammer trains the hammer arm, an' I look tae the other half o' a paladin, which is the part that kneels." },
       },
       again = {
-        { id = "h_again", text = "What else is on yer heart? Speak it gently, the Hall carries a voice." },
+        { id = "h_again", text = "Gently, now, for the Hall carries a voice. What's on yer heart?" },
         { id = "h_again2", text = "Aye, ask. I've time for ye." },
       },
       choices = {
@@ -7290,7 +7290,7 @@ P:NPC {
         { id = "h_default", text = "Olmin Burningbeard! Daera Brightspear teaches them tae track, Regnus teaches them tae work wi' a beast, an' I teach them tae hit what they're aimin' at, which the other two seem tae think happens by itself." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up, I've rifleman's ears." },
+        { id = "h_again", text = "Loud, now, I've rifleman's ears." },
         { id = "h_again2", text = "Aye, go on!" },
         { id = "h_again3", text = "Aye? Louder, friend!" },
       },
@@ -7314,7 +7314,7 @@ P:NPC {
         { id = "hp_default", text = "After the basics comes the shootin', which is the part that matters! Ye'll want the Aspect o' the Hawk up whenever ye're fightin', a sting on the target an' yer beast on its throat, an' then ye stand back an' put lead intae it till it stops movin'." },
         { id = "hp_low", when = { maxLevel = 9 }, text = "Ye've barely started, so learn tae stand still when ye shoot an' put a Serpent Sting on everythin' that moves. The Hawk comes at ten, an' it's the finest thing a trainer ever sold." },
       },
-      again = { { id = "hp_again", text = "What else? Ask loud, my ears are half powder." } },
+      again = { { id = "hp_again", text = "Shout it, mind; my ears are half powder." } },
       choices = {
         { text = "How close should I let them get?", next = "hp_range" },
         { text = "What about when the beast loses hold of it?", next = "hp_feign", when = { minLevel = 20 } },
@@ -7353,7 +7353,7 @@ P:NPC {
       },
     },
     hp_elf = {
-      lines = { { id = "hpe2_default", text = "Because the noise is half the point! A beast hears a bowstring an' wonders, but it hears a rifle an' knows it's lost, an' so does everythin' else for a mile. I'll grant yer people's bows are fine work, though, an' quieter than my temper." } },
+      lines = { { id = "hpe2_default", text = "Ha! The noise is half the point, friend. A beast hears a bowstring an' wonders, but it hears a rifle an' knows it's lost, an' so does everythin' else for a mile. I'll grant yer people's bows are fine work, though, an' quieter than my temper." } },
       choices = {
         { text = "Quiet keeps a hunter alive. Noise is for show.", next = "BACK", reply = "Maybe so, but I've never had a beast come back for a second look after the bang.", fx = { align = { order = 1 } } },
         { text = "Fine. Show me how the rifle feels.", next = "BACK", reply = "Ha! I'll have ye converted by the week's end, an' Darnassus will never forgive me.", fx = { align = { order = -1 } } },
@@ -7405,7 +7405,7 @@ P:NPC {
       },
     },
     piece_names = {
-      lines = { { id = "x2_default", text = "Because one's named for my mother an' the other for my wife, an' neither kens which is the loud one. I mean tae keep it that way." } },
+      lines = { { id = "x2_default", text = "Neither my mother nor my wife kens which is the loud one, an' I mean tae keep it that way. One rifle's named for each." } },
       choices = { { text = "A wise silence.", next = "BACK", fx = { affinity = 1 } }, { text = "I would rather hear about something else.", next = "BACK" } },
     },
   },
@@ -7450,7 +7450,7 @@ P:NPC {
         { id = "h_default", text = "Regnus Thundergranite. I teach hunters how tae fight alongside a beast, an' my cousin Belia teaches the beasts their half of it. Between us we turn out a pair that can read each other, which is the whole o' huntin'." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind what ye say, for the wolf's got better ears than I have." },
+        { id = "h_again", text = "Mind what ye say, for the wolf's got better ears than I have." },
         { id = "h_again2", text = "Aye, go on." },
       },
       choices = {
@@ -7473,7 +7473,7 @@ P:NPC {
         { id = "hp_default", text = "The pair o' ye walk it together, an' that's the first thing tae know. Ye tame yer beast at ten, ye feed it an' keep it alive till it trusts ye, an' then the two o' ye learn tae fight like one animal wi' eight legs an' a rifle." },
         { id = "hp_nopet", when = { minLevel = 10, ["not"] = { pet = { type = "Beast" } } }, text = "Ye've nae beast at yer side, an' at yer age ye should. Go an' see Grif Wildheart in Kharanos, or tame somethin' on yer own if ye've done that already, for ye're only half a hunter wi'out one." },
       },
-      again = { { id = "hp_again", text = "Go on, then. He's pretendin' tae sleep, but he's heard every word." } },
+      again = { { id = "hp_again", text = "He's pretendin' tae sleep, but he's heard every word, so ask." } },
       choices = {
         { text = "How do I make my beast trust me?", next = "hp_loyal" },
         { text = "What does my beast need to learn first?", next = "hp_growl", when = { minLevel = 10 } },
@@ -7487,7 +7487,7 @@ P:NPC {
         { id = "hpl_pet", when = { pet = { type = "Beast" } }, text = "Look at {pet} there, watchin' my wolf an' then watchin' you for what tae do about it. That's trust startin', so keep it fed an' dinnae let it die for ye where ye could have stepped in, an' it'll follow ye intae Blackrock." },
       },
       choices = {
-        { text = "A beast's trust is earned, never forced.", next = "BACK", reply = "That's what my wolf would say, if he talked, an' he'd say it louder than me.", fx = { align = { light = 1 } } },
+        { text = "A beast's trust is earned, never forced.", next = "BACK", reply = "My wolf would say the same, if he talked, an' he'd say it louder than me.", fx = { align = { light = 1 } } },
         { text = "A firm hand gets the same result faster.", next = "BACK", reply = "It gets ye a beast that obeys, aye, but no' one that'll stand over ye when ye're down.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -7602,7 +7602,7 @@ P:NPC {
   nodes = {
     w2_morning = {
       lines = {
-        { id = "w2_morning_l0", text = "Because nobody expects a rogue to, and people remember what they didn't expect. Everyone in this cavern knows my face, and none of them could tell you a single thing I've done. That's the trick." },
+        { id = "w2_morning_l0", text = "That's the trick, you see. Everyone in this cavern knows my face, and none of them could tell you a single thing I've done. Nobody expects a rogue to be cheerful, and people remember what they didn't expect." },
       },
       choices = {
         { text = "So the cheer is a disguise?", next = "w2_morning_disguise" },
@@ -7622,7 +7622,7 @@ P:NPC {
         { id = "h_default", text = "I'm Fenthwick. Hulfdan Blackbeard runs things, Ormyr Flinteye teaches the knife, and I teach the part where nobody ever knows you were there. I'm told I make it look like fun, and that's because it is." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quietly, we've a reputation." },
+        { id = "h_again", text = "Softly, please; we've a reputation." },
         { id = "h_again2", text = "Yes? Go on, nobody's listening that I haven't accounted for." },
       },
       choices = {
@@ -7780,7 +7780,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else, Instructor.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     ni_ai = {
-      lines = { { id = "nia_default", text = "Because it makes them cleverer for an hour and they can't manage it themselves, and nothing makes a person kinder to a mage than borrowed cleverness. Cast it on your friends before a fight and on strangers when you can spare it, and you'll find doors opening for you all over Ironforge." } },
+      lines = { { id = "nia_default", text = "Nothing makes a person kinder to a mage than borrowed cleverness! An hour of it is more than they can manage themselves. Cast it on your friends before a fight and on strangers when you can spare it, and you'll find doors opening for you all over Ironforge." } },
       choices = {
         { text = "I'll share it freely, then.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let's speak of something else, Instructor.", next = "BACK" },
@@ -7798,7 +7798,7 @@ P:NPC {
         { id = "h_default", text = "Nittlebur Sparkfizzle, senior instructor. Juli Stormkettle takes the frost students, Bink and Dink take the theory, Milstaff Stormeye does portals, and I oversee the lot and correct the diagrams." },
       },
       again = {
-        { id = "h_again", text = "What else? Briefly, I've a class in, oh, some number of minutes." },
+        { id = "h_again", text = "Briefly, I've a class in, oh, some number of minutes." },
         { id = "h_again2", text = "Yes? Have you seen my spectacles anywhere? Never mind, ask your question." },
       },
       choices = {
@@ -7952,7 +7952,7 @@ P:NPC {
         { id = "h_default", text = "Juli Stormkettle. I teach mages how to stay alive, which the Academy never bothered with, because nothing was supposed to get into the Academy. I was there when the troggs came up through the floor, and I've taught differently ever since." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it something useful, if you can." },
+        { id = "h_again", text = "Let it be something useful, if you can." },
         { id = "h_again2", text = "Yes? Go on, I'm listening, and make it something I can use." },
       },
       choices = {
@@ -7970,7 +7970,7 @@ P:NPC {
       },
     },
     frost = {
-      lines = { { id = "fr_default", text = "Because fire kills things and frost stops them, and a beginner needs the second far more. Freeze a trogg's feet to the floor and you've bought five seconds to remember what you were taught, because nobody remembers anything with teeth in their leg." } },
+      lines = { { id = "fr_default", text = "Nobody remembers anything with teeth in their leg. Freeze a trogg's feet to the floor and you've bought five seconds to remember what you were taught. Fire kills things and frost stops them, and a beginner needs the second far more." } },
       choices = { { text = "Five seconds can be a lifetime.", next = "BACK", fx = { trait = { cautious = 1 } } }, { text = "Let me take this in another direction.", next = "BACK" } },
     },
     fell = {
@@ -7984,7 +7984,7 @@ P:NPC {
       big = true,
       lines = { { id = "fn_default", text = "No. The order to seal the level came while people were still on the stairs below us, and I obeyed it. I've been told it was right, and it saved the four hundred. I'm not sure being right is the same as being forgiven." } },
       choices = {
-        { text = "You followed the order. Many live because of it.", next = "BACK", reply = "That's what the High Tinker says. I try to believe him on weekdays.", fx = { align = { order = 1 } } },
+        { text = "You followed the order. Many live because of it.", next = "BACK", reply = "The High Tinker says so. I try to believe him on weekdays.", fx = { align = { order = 1 } } },
         { text = "Some orders shouldn't be obeyed.", next = "BACK", reply = "I've thought that too. I'd have died on those stairs for it, and saved nobody.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -8093,7 +8093,7 @@ P:NPC {
         { id = "h_default", text = "I'm Dink, and that's my sister Bink, and yes, we've heard every joke, including the one you're thinking of. She teaches why a spell works, and I teach how to make it work the same way twice." },
       },
       again = {
-        { id = "h_again", text = "What else? Go ahead, I'm only calibrating." },
+        { id = "h_again", text = "Go ahead, I'm only calibrating." },
         { id = "h_again2", text = "Yes? Mind the wire by your foot." },
       },
       choices = {
@@ -8197,13 +8197,13 @@ P:NPC {
         { id = "h_default", text = "I'm Briarthorn, and I teach the binding of demons here, where the priests needn't look at it. Thistleheart takes the beginners and Alexander Calder takes the humans who find their way down, while I take whoever has stopped being frightened and started being careful." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it clearly, because I won't guess at what you meant." },
+        { id = "h_again", text = "Clearly, please, because I won't guess at what you meant." },
         { id = "h_again2", text = "Carry on, then, while the lamp has oil in it." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "You've another question, and I'd rather hear it from you than read it in your obituary." },
       },
       choices = {
         { text = "A warlock should be honest about what they summon and why.", next = "BACK", reply = "Honest, yes, and careful, because the guards here hang first and ask about circles afterwards.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Keep your demons secret. The less anyone knows, the better.", next = "BACK", reply = "Then you'll be the warlock everyone suspects, and in Ironforge that's a very short career.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Keep your demons secret. The less anyone knows, the better.", next = "BACK", reply = "You'll be the warlock everyone suspects, and in Ironforge that's a very short career.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS" },
         { text = "Teach me something the trainers' books leave out.", next = "shards", when = { class = "WARLOCK" } },
         { text = "How do I banish a demon that isn't mine?", next = "banish", when = { class = "WARLOCK", minLevel = 28 } },
@@ -8228,7 +8228,7 @@ P:NPC {
       choices = {
         { text = "They're right. No one holds a demon forever.", next = "BACK", reply = "Perhaps, but I've held mine for thirty years, so do tell me when your method has done better.", fx = { align = { light = 1 } } },
         { text = "It's worth it. Turn their own weapons on them.", next = "BACK", reply = "Exactly so, and you may have the makings of a competent practitioner after all.", fx = { align = { light = -1 } } },
-        { text = "I'd rather not take a side on that.", next = "BACK", reply = "Then you'll have to take one the day a demon asks you, which is a worse day to decide." },
+        { text = "I'd rather not take a side on that.", next = "BACK", reply = "One day a demon will ask you, and that's a worse day to decide." },
       },
     },
     permit = {
@@ -8248,7 +8248,7 @@ P:NPC {
       choices = { { text = "Maybe they've seen what it costs.", next = "BACK", reply = "Everyone has seen what it costs, but only some of us have done the arithmetic." }, { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     mistake = {
-      lines = { { id = "mi_default", text = "Because it is, and the commonest failure is the one engineers know best, which is growing fond of the machine. Mine has served me three decades and would eat my heart tomorrow, and I remind myself of that each morning before breakfast." } },
+      lines = { { id = "mi_default", text = "Engineering, yes, and the commonest failure is the one engineers know best: growing fond of the machine. Mine has served me three decades and would eat my heart tomorrow, and I remind myself of that each morning before breakfast." } },
       choices = {
         { text = "That's a cold way to live.", next = "BACK", reply = "It's a long one, and I've noticed the warm ones tend to be brief.", fx = { trait = { stern = 1 } } },
         { text = "What's the second commonest failure?", next = "mistake2" },
@@ -8266,7 +8266,7 @@ P:NPC {
       },
     },
     practise_why = {
-      lines = { { id = "x2_default", text = "Because the day it matters, you will be bleeding and afraid, and your hands must do it without you. I have seen what happens to the ones who needed to think first." } },
+      lines = { { id = "x2_default", text = "I have seen what happens to the ones who needed to think first. The day it matters, you will be bleeding and afraid, and your hands must do it without you." } },
       choices = { { text = "Then I'll practise the sending back.", next = "BACK", fx = { affinity = 1 } }, { text = "That's grim, but fair.", next = "BACK" } },
     },
     shards = {
@@ -8302,7 +8302,7 @@ P:NPC {
       },
     },
     doom = {
-      lines = { { id = "dm_default", text = "Then you'll learn to call down an infernal, a burning stone with a demon inside, and to work the Ritual of Doom with others of the craft. The infernal turns on you once its binding fades, and the doomguard demands a life before it serves, so neither is a toy, and both are exactly what the Legion threw at Hyjal." } },
+      lines = { { id = "dm_default", text = "Next you'll learn to call down an infernal, a burning stone with a demon inside, and to work the Ritual of Doom with others of the craft. The infernal turns on you once its binding fades, and the doomguard demands a life before it serves, so neither is a toy, and both are exactly what the Legion threw at Hyjal." } },
       choices = {
         { text = "A life? Whose?", next = "doom2" },
         { text = "Train me, then.", next = "BUSINESS" },
@@ -8361,13 +8361,13 @@ P:NPC {
         { id = "h_default", text = "I'm Thistleheart. I take the students who've only just found out what they are, and I get them through the first year without losing themselves, and after that Briarthorn teaches them the craft. My part is making sure there's still a person left to teach." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to ask? There's tea in the pot if you want it." },
-        { id = "h_again2", text = "Go on, there's no hurry down here." },
+        { id = "h_again", text = "Tea's in the pot if you want it. What would you like to ask?" },
+        { id = "h_again2", text = "There's no hurry down here." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "Is there more on your mind? Half of what I teach happens in the questions students nearly don't ask." },
       },
       choices = {
         { text = "A warlock should only take what a demon freely gives.", next = "BACK", reply = "That's the safest way, though demons rarely give anything freely, so it's mostly a very short list.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Bind the demon hard and take everything it has.", next = "BACK", reply = "That's what Gul'dan's lot did, and you'll notice they're not around any more to tell you how it went.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Bind the demon hard and take everything it has.", next = "BACK", reply = "Gul'dan's lot did just that, and you'll notice they're not around any more to tell you how it went.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Train me.", next = "BUSINESS" },
         { text = "Something whispers to me when I'm alone.", next = "whisper", when = { class = "WARLOCK" } },
         { text = "My voidwalker leaves me exhausted.", next = "void", when = { class = "WARLOCK", minLevel = 10 } },
@@ -8529,8 +8529,8 @@ P:NPC {
         { id = "h_vet", when = { class = "WARLOCK", minLevel = 60 }, text = "You've gone as far as the gnomes can take you, by the look of you, which leaves the sort of business I don't advertise. Sit down, and mind the candle." },
       },
       again = {
-        { id = "h_again", text = "What else? The imps won't train themselves, but they can wait a moment while I talk." },
-        { id = "h_again2", text = "Go on, then, before the imp gets bored and starts on the bookshelf." },
+        { id = "h_again", text = "The imps won't train themselves, but they can wait a moment while I talk." },
+        { id = "h_again2", text = "Out with it, before the imp gets bored and starts on the bookshelf." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "Something else on your mind? Ask it before your servant does, because theirs are never as polite." },
       },
       choices = {
@@ -8602,7 +8602,7 @@ P:NPC {
       choices = { { text = "Short orders, then. Thank you.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
     dread = {
-      lines = { { id = "dr_default", text = "Then you're past the Felsteed and you want a Dreadsteed, which isn't taught; it's taken. Go to the Burning Steppes and find Mor'zul Bloodbringer, a human warlock who camps west of the Altar of Storms and has spent years working out where such a creature might be had." } },
+      lines = { { id = "dr_default", text = "Past the Felsteed, are you? You want a Dreadsteed, which isn't taught; it's taken. Go to the Burning Steppes and find Mor'zul Bloodbringer, a human warlock who camps west of the Altar of Storms and has spent years working out where such a creature might be had." } },
       choices = {
         { text = "Taken from where?", next = "dread2" },
         { text = "Mor'zul Bloodbringer. I'll find him.", next = "BACK" },

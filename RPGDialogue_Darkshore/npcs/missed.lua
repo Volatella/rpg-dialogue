@@ -105,8 +105,8 @@ P:NPC {
         { id = "h_default", text = "I am Yalda, and Auberdine is my home, though I have no post or trade to give you. I watch the ships and the weather, and I try to remember the town as it was before the shore turned strange." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear of Auberdine?" },
-        { id = "h_again2", text = "Ask on. The next boat is a while off yet." },
+        { id = "h_again", text = "Would you hear more of Auberdine?" },
+        { id = "h_again2", text = "The next boat is a while off yet." },
       },
       choices = {
         { text = "How has the shore turned strange?", next = "strange" },
@@ -115,7 +115,7 @@ P:NPC {
         { text = "What do you do all day?", next = "y_watch" },
         { text = "What of the murlocs?", next = "y_murloc" },
         { text = "Should the dock stay open to outlanders?", next = "y_stance" },
-        { text = "I'm kaldorei too.", next = "BACK", when = { race = "NightElf" }, reply = "Then you know the grey of this place hides more than it shows. Welcome home, or near enough." },
+        { text = "I'm kaldorei too.", next = "BACK", when = { race = "NightElf" }, reply = "Ah. You know the grey of this place hides more than it shows. Welcome home, or near enough." },
         { text = "What did Auberdine look like before?", next = "w_before" },
         { text = "Ask me something, Yalda. You watch everyone.", next = "x5_ask" },
         { text = "The high elf on the pier sits with you.", next = "x5_fiora" },
@@ -138,7 +138,7 @@ P:NPC {
       choices = { { text = "We do bring noise. Something else.", next = "BACK" } },
     },
     stay = {
-      lines = { { id = "st_default", text = "Because it is grey in the way a moonstone is grey, if you wait for the light. Darnassus is fairer, and I visit, but I was born to the sound of this surf and I sleep badly without it." } },
+      lines = { { id = "st_default", text = "Wait for the light, and you'll see it is grey the way a moonstone is grey. Darnassus is fairer, and I visit, but I was born to the sound of this surf and I sleep badly without it." } },
       choices = { { text = "Then you are where you belong. Something else.", next = "BACK" } },
     },
     w_before = {
@@ -194,7 +194,7 @@ P:NPC {
   nodes = {
     x5_ask = {
       lines = {
-        { id = "x5_ask_default", text = "Because he's listening, always, even when he seems asleep. Have you ever stood beside something older than your whole people and felt small?" },
+        { id = "x5_ask_default", text = "Even asleep, or seeming so, he's listening. Have you ever stood beside something older than your whole people and felt small?" },
       },
       choices = {
         { text = "Yes. It's humbling.", next = "x5_ask2" },
@@ -203,7 +203,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you know, or you will, someday. Onu makes me feel like a seedling, and I've learned to like it, because a seedling has a great deal of growing still to do." },
+        { id = "x5_ask2_default", text = "You know, or you will, someday. Onu makes me feel like a seedling, and I've learned to like it, because a seedling has a great deal of growing still to do." },
       },
       choices = {
         { text = "That's a gentle way to see it.", next = "BACK" },
@@ -271,8 +271,8 @@ P:NPC {
         { id = "h_default", text = "I am Ullanna, and I sell trade supplies at the Grove of the Ancients, halfway down a coast with no other shop on it. Crafters bound for Ashenvale stop with me, and so does anyone who has torn a pack on the way from Auberdine." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice low, if you would." },
-        { id = "h_again2", text = "Ask on, quietly." },
+        { id = "h_again", text = "There is more? Then say it softly, if you would." },
+        { id = "h_again2", text = "Softly, please, and I'll answer." },
       },
       choices = {
         { text = "Show me your trade goods.", next = "BUSINESS" },
@@ -319,7 +319,7 @@ P:NPC {
     },
     w_weave2 = {
       lines = {
-        { id = "w_weave2_default", text = "Because a weaving that leaves out the sad parts is a lie, and Onu taught me that the grove remembers everything. If the fires go out one day, I shall weave that too, in the brightest green I have." },
+        { id = "w_weave2_default", text = "Onu taught me that the grove remembers everything, and a weaving that leaves out the sad parts is a lie. If the fires go out one day, I shall weave that too, in the brightest green I have." },
         { id = "w_weave2_w1", when = { profession = "Tailoring" }, text = "You work cloth yourself, so you will know: grey is the hardest colour to weave beautifully. I have been trying for years." },
       },
       choices = {

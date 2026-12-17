@@ -64,8 +64,8 @@ P:NPC {
           text = "Ye drowned, didn't ye? I can see it in yer eyes, that look of someone who's swallowed the sea and lost the argument. Every sailor does it once, an' the clever ones only once." },
       },
       again = {
-        { id = "h_again", text = "What else, matey? Make it quick; the naga come up with the tide, and the tide's turning." },
-        { id = "h_again2", text = "Speak up. The waves are loud and my ears are older than they look." },
+        { id = "h_again", text = "Make it quick, matey; the naga come up with the tide, and the tide's turning." },
+        { id = "h_again2", text = "Louder, matey. The waves are loud and my ears are older than they look." },
       },
       choices = {
         { text = "Your ships seem to have met with trouble.", next = "wreck" },
@@ -186,7 +186,7 @@ P:NPC {
       },
       again = {
         { id = "or_again", text = "More about the fleet? Gladly, it's the only thing I'm proud of right now." },
-        { id = "or_again2", text = "Ask on, matey. The naga aren't due till dusk." },
+        { id = "or_again2", text = "The naga aren't due till dusk, matey." },
       },
       choices = {
         { text = "Tell me about the Harbinger.", next = "ob_harbinger" },
@@ -213,7 +213,7 @@ P:NPC {
         { id = "op_default", text = "Put them ashore at Jaguero Isle with a barrel of water and a rowboat with one oar. Seahorn said I was soft, and Baron Revilgaz of Booty Bay said I'd wasted good ransom, and I still say the sea had enough bodies that day." },
       },
       choices = {
-        { text = "You showed mercy, Captain, and you did right.", next = "BACK", reply = "That's what I told myself, rowing back alone. Nice to hear it from someone who isn't me.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "You showed mercy, Captain, and you did right.", next = "BACK", reply = "Kind of you. I believed it too, mostly, rowing back alone, and it's nice to hear it from someone who isn't me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The Baron's right. Ransom them or sink them.", next = "BACK", reply = "The Baron's always right, if you ask the Baron. I'll stand by my one oar, thank you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -367,8 +367,8 @@ P:NPC {
           text = "If ye've come tae pray over me, save it for my boys. They're the ones still down there." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire's dyin', an' so's my patience." },
-        { id = "h_again2", text = "Go on, then, ask. I've nowhere tae be." },
+        { id = "h_again", text = "The fire's dyin', an' so's my patience. Out wi' it." },
+        { id = "h_again2", text = "I've nowhere tae be, so ask yer question." },
       },
       choices = {
         { text = "Tell me about the Maiden's Folly.", next = "ship" },
@@ -452,7 +452,7 @@ P:NPC {
       },
       again = {
         { id = "sr_again", text = "More? The fire's still warm, so go on." },
-        { id = "sr_again2", text = "Ask yer question. I'll answer it, if it's no' about the water." },
+        { id = "sr_again2", text = "I'll answer yer question, if it's no' about the water." },
       },
       choices = {
         { text = "Seahorn must be quite a master to serve.", next = "sg_seahorn" },

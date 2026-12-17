@@ -78,7 +78,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The day is long, and so am I." },
-        { id = "h_again2", text = "Ask, small one, before the sun moves." },
+        { id = "h_again2", text = "Quickly, small one, before the sun moves." },
       },
       choices = {
         { text = "What are you doing here?", next = "why" },

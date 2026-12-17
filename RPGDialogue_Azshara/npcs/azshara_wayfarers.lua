@@ -43,7 +43,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've notes to finish before the light goes." },
-        { id = "h_again2", text = "Go on, then. Rayan won't argue with me, so you may as well." },
+        { id = "h_again2", text = "Rayan won't argue with me, so you may as well." },
       },
       choices = {
         { text = "The Highborne ruins should be studied before the naga destroy them.", next = "BACK", reply = "Yes! Finally, someone who understands what's at stake here.", fx = { align = { order = 1 } } },
@@ -200,7 +200,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I can talk and copy at the same time." },
-        { id = "h_again2", text = "Go on. I've only just refilled the ink." },
+        { id = "h_again2", text = "I've only just refilled the ink, so take your time." },
       },
       choices = {
         { text = "Copying them is the only way to keep them safe.", next = "BACK", reply = "That is my belief too. Stone breaks, but a careful copy can outlive us all.", fx = { align = { order = 1 } } },
@@ -238,7 +238,7 @@ P:NPC {
       lines = { { id = "da_default", text = "Very. The Spitelash on the coast, the satyrs in the old courts, and the blue dragon in the south, though he mostly ignores us. Joy wants to go deeper into Eldarath next month, and I want to go home with what we have." } },
       choices = {
         { text = "Go home. Your copies are worth more than a risk.", next = "BACK", reply = "They are, and I've told her the same a dozen times. Perhaps she'll listen if it comes from someone else.", fx = { align = { order = 1 } } },
-        { text = "Go deeper. You came all this way.", next = "BACK", reply = "That's what Joy says, and she'll be delighted to hear it from you. I'll be the one packing the bandages.", fx = { align = { order = -1 } } },
+        { text = "Go deeper. You came all this way.", next = "BACK", reply = "Joy says the same, and she'll be delighted to hear it from you. I'll be the one packing the bandages.", fx = { align = { order = -1 } } },
         { text = "A blue dragon ignores you?", next = "dragon" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -288,7 +288,7 @@ P:NPC {
     },
     w_moved2 = {
       lines = {
-        { id = "w_moved2_default", text = "Because I kept getting the last letter wrong, and because I couldn't stop thinking that she must have been punished for it. Joy says I'm sentimental. She's right, but the Highborne were people once, before they were a warning." },
+        { id = "w_moved2_default", text = "Joy says I'm sentimental, and she's right. I kept getting the last letter wrong, and I couldn't stop thinking that she must have been punished for it; the Highborne were people once, before they were a warning." },
         { id = "w_moved2_w1", when = { race = "NightElf" }, text = "You'll have your own feelings about the Highborne, I imagine, and better reasons for them than mine. I hope you'll forgive me for pitying one of their children." },
       },
       choices = {
@@ -343,8 +343,8 @@ P:NPC {
           text = "You smell of leaves and of Moonglade, little shapechanger. Rageroar is gatekeeper of this tunnel, and he lets druids come closer than most, because the Timbermaw remember who taught them to listen to the trees." },
       },
       again = {
-        { id = "h_again", text = "What else? Rageroar is listening, and watching." },
-        { id = "h_again2", text = "Speak. The gate is quiet, so Rageroar has time." },
+        { id = "h_again", text = "Rageroar is listening, and watching. Speak." },
+        { id = "h_again2", text = "The gate is quiet, so Rageroar has time." },
       },
       choices = {
         { text = "The gate must be guarded, always.", next = "BACK", reply = "Yes. Rageroar has guarded it many winters, and will guard it many more.", fx = { align = { order = 1 } } },
@@ -360,7 +360,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because the satyrs of Azshara would walk into the hold if Rageroar let them, and the Deadwood would walk out. A tunnel is a road, and a road goes both ways, so Rageroar stands in the middle of it." } },
+      lines = { { id = "wh_default", text = "Satyrs on one side, Deadwood on the other, and Rageroar in the middle. If Rageroar let them, the satyrs of Azshara would walk into the hold and the Deadwood would walk out, because a tunnel is a road, and a road goes both ways." } },
       choices = {
         { text = "Have the satyrs ever tried?", next = "why_satyrs" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -411,7 +411,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "timbermaw" } } } },
     },
     name = {
-      lines = { { id = "na_default", text = "Because a name is a thing you carry, and Rageroar carries his where everyone can see it. When strangers hear it, they think about it before they do something foolish, and the thinking is half of the guarding." } },
+      lines = { { id = "na_default", text = "Strangers hear the name Rageroar and think about it before they do something foolish. A name is a thing you carry, and Rageroar carries his where everyone can see it, and the thinking is half of the guarding." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     deadwood = {
@@ -429,7 +429,7 @@ P:NPC {
     },
     w_quiet2 = {
       lines = {
-        { id = "w_quiet2_default", text = "Because a gatekeeper must be fearsome, or the satyrs would not stay away. But the young ones must not be afraid of the gate, or they would never learn to guard it. So Rageroar is fearsome and also leaves toys. Both are true." },
+        { id = "w_quiet2_default", text = "Both are true, little one: Rageroar is fearsome, and Rageroar also leaves toys. The satyrs must fear the gate or they would not stay away, but the young ones must not, or they would never learn to guard it." },
         { id = "w_quiet2_w1", when = { class = "DRUID" }, text = "You walk as the bear walks, outsider. You understand, then, that the fiercest one in the den is often the gentlest with the cubs." },
       },
       choices = {

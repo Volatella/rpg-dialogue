@@ -53,7 +53,7 @@ P:NPC {
     },
     x8_feel2 = {
       lines = {
-        { id = "x8_feel2_1", text = "Because knowing what was lost is a weight, and I would not put it on anyone who has not earned it. But you came, and you asked, and so I will tell you this: it was beautiful, and we did not deserve it, and that is the whole of it." },
+        { id = "x8_feel2_1", text = "It was beautiful, and we did not deserve it, and that is the whole of it. Knowing what was lost is a weight, and I would not put it on anyone who has not earned it. But you came, and you asked, and so I have told you." },
       },
       choices = {
         { text = "Thank you for telling me.", next = "BACK" },
@@ -67,8 +67,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Remorseful Highborne") }, text = "The others are quieter since the crystal left. I think, perhaps, some of them have finally begun to rest." },
       },
       again = {
-        { id = "h_again", text = "What else would you know of the dead?" },
-        { id = "h_again2", text = "Ask, mortal. Time means little to me now." },
+        { id = "h_again", text = "Would you know more of the dead?" },
+        { id = "h_again2", text = "Time means little to me now, mortal." },
       },
       choices = {
         { text = "What happened here at Kel'Theril?", next = "kel" },
@@ -126,7 +126,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     remain = {
-      lines = { { id = "re_default", text = "Because our guilt holds us, and the others here are not as sorry as I am. They rage, and they would harm you if they could. Be careful by the water." } },
+      lines = { { id = "re_default", text = "Guilt. It holds us here like a chain. The others are not as sorry as I am; they rage, and they would harm you if they could. Be careful by the water." } },
       choices = { { text = "I'll be careful. Something else.", next = "BACK" } },
     },
     hate = {
@@ -227,7 +227,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Grum Redbeard's the name. I came north to poke at the old elven ruins, same as Jaron Stoneshaper, and I've been hidin' in this barrow den from the snow ever since." },
       },
       again = {
-        { id = "h_again", text = "What else, eh? Sit by the fire while ye ask." },
+        { id = "h_again", text = "Sit by the fire while ye ask, eh?" },
         { id = "h_again2", text = "Aye? Out with it, an' pass me that bottle while ye're at it." },
       },
       choices = {
@@ -263,7 +263,7 @@ P:NPC {
       },
     },
     jaron = {
-      lines = { { id = "ja_default", text = "Because Jaron likes the cold more than any sane dwarf ought to, and because the ruins are full of angry ghosts. I'll dig a nice warm tunnel any day, but I'll not argue with a banshee." } },
+      lines = { { id = "ja_default", text = "Angry ghosts, lad, the ruins are full o' them! I'll dig a nice warm tunnel any day, but I'll no' argue wi' a banshee. Besides, Jaron likes the cold more than any sane dwarf ought tae." } },
       choices = {
         { text = "Somebody has to face those ghosts.", next = "BACK", reply = "Aye, and that somebody can be you, {g:lad|lass}.", fx = { align = { honor = 1 } } },
         { text = "Staying warm is the smarter choice.", next = "BACK", reply = "Ha! A soul after my own heart.", fx = { align = { honor = -1 } } },
@@ -359,7 +359,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Umaron Stragarelm, at your service, though I don't actually provide any services. I'm here for the Cartel, keepin' an eye on who buys what and who's selling it cheap." },
       },
       again = {
-        { id = "h_again", text = "What else you wanna know, pal?" },
+        { id = "h_again", text = "Wanna know somethin' more, pal?" },
         { id = "h_again2", text = "Still here? Good. Talk's cheap, so let's have some." },
       },
       choices = {
@@ -485,7 +485,7 @@ P:NPC {
     },
     x8_hb2 = {
       lines = {
-        { id = "x8_hb2_1", text = "Because she has done what I could not: she has remembered every day for ten thousand years. I come once a year and go away again, and she has never once left, and that is a kind of penance even an old Sentinel must respect." },
+        { id = "x8_hb2_1", text = "Ten thousand years she has remembered, every day, which is more than I could do. I come once a year and go away again, and she has never once left, and that is a kind of penance even an old Sentinel must respect." },
       },
       choices = {
         { text = "Then perhaps that's forgiveness.", next = "BACK", reply = "Perhaps it is. I have not yet decided to call it that." },
@@ -497,7 +497,7 @@ P:NPC {
         { id = "x8_guard_1", text = "That is a question every Sentinel asks herself on her first watch, child, and her answer decides what kind of guard she will be. Tell me, what would you stand guard over until the end?" },
       },
       choices = {
-        { text = "My people, and those who can't defend themselves.", next = "BACK", reply = "Then you would have been welcome on my wall. Guard them well.", fx = { align = { honor = 1 } } },
+        { text = "My people, and those who can't defend themselves.", next = "BACK", reply = "You would have been welcome on my wall. Guard them well.", fx = { align = { honor = 1 } } },
         { text = "Myself, first. Nobody else will.", next = "BACK", reply = "An honest answer, and a lonely one. I hope you find others worth guarding.", fx = { align = { honor = -1 } } },
         { text = "What did you guard, Elder?", next = "x8_guard2" },
       },
@@ -513,7 +513,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I am Brightspear, an elder of the Kaldorei. I come to Kel'Theril each year at the festival, to remember what was lost here." } },
-      again = { { id = "h_again", text = "Ask what you wish, child. The snow muffles the old voices, and I am glad of a living one." } },
+      again = { { id = "h_again", text = "The snow muffles the old voices, child, and I am glad of a living one." } },
       choices = {
         { text = "What happened at Kel'Theril?", next = "ruins" },
         { text = "What is the Lunar Festival?", next = "festival" },
@@ -530,7 +530,7 @@ P:NPC {
     },
 
     w9_spear = {
-      lines = { { id = "w9_spear_d", text = "Because I carried one for nine hundred years in life, and the hand does not forget its habits easily. I was a hunter of the moonwell guard at Kel'Theril, before it fell, and the spear is the only thing of mine the elders let me keep." } },
+      lines = { { id = "w9_spear_d", text = "Would you have me stand here empty-handed? I carried one for nine hundred years in life, and the hand does not forget its habits easily. I was a hunter of the moonwell guard at Kel'Theril before it fell, and the spear is the only thing of mine the elders let me keep." } },
       choices = {
         { text = "You guarded this very place?", next = "w9_spear2" },
         { text = "What did you guard against?", next = "w9_spear2" },
@@ -660,12 +660,53 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
+    pev_everlook = {
+      lines = {
+        { id = "pev_everlook_l", narr = "She draws her cloak closer, and something between patience and weariness crosses her face.", text = "They are loud, and they sell frostsaber pelts to anyone who will pay, and they light their fires on stones that were holy before their grandfathers were born. And yet, when a sister of mine came down from the shrines with frostbite, it was a goblin innkeeper who wrapped her feet and asked for nothing. Elune asks me to hold both of those things at once." },
+      },
+      choices = {
+        { text = "Who was the goblin who helped her?", next = "pev_inn" },
+        { text = "Do the goblins ever come to the shrines?", next = "pev_shrines" },
+        { text = "Even goblins deserve Elune's mercy, priestess.", next = "pev_mercy", fx = { align = { light = 1 } } },
+        { text = "Goblins defile these shrines for coin. Drive them out.", next = "pev_drive", fx = { align = { light = -1 } } },
+        { text = "Let us speak of something else.", next = "BACK" },
+      },
+    },
+    pev_inn = {
+      lines = { { id = "pev_inn_l", text = "Vizzie, who keeps the inn and talks faster than any creature I have ever met. She charged my sister nothing for the bed, then charged me double for the soup, and I believe she thought that made it even. I leave a blessing on her door each time I pass, though I doubt she knows what it is." } },
+      choices = {
+        { text = "She'd probably charge you for it.", next = "BACK", reply = "She would, if she knew. That is why I do it quietly.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    pev_shrines = {
+      lines = { { id = "pev_shrines_l", text = "Once, a pair of them came digging in the snow beside the old moonwell, looking for anything of ours they could sell. I did not drive them off. I knelt and prayed aloud for a very long time, and they grew so uncomfortable that they left without their shovels." } },
+      choices = {
+        { text = "A gentle way to win.", next = "BACK", reply = "Elune's way is often gentle. It is seldom quick.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    pev_mercy = {
+      lines = { { id = "pev_mercy_l", text = "Even goblins, yes, though I confess that some nights the word sticks in my throat. Elune's light falls on Everlook as surely as it falls on Darnassus. If I cannot see her in a goblin's kindness, I have no business tending her shrines." } },
+      choices = {
+        { text = "That is a hard faith to keep.", next = "BACK", reply = "It is, here especially. The cold makes every heart a little smaller.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    pev_drive = {
+      lines = { { id = "pev_drive_l", text = "With what army, traveller? The Sentinels are needed in Ashenvale and Felwood, and Everlook trades with Horde and Alliance alike. Better that I teach them slowly what the old stones are than make enemies of the only people who would find me if I fell in the snow." } },
+      choices = {
+        { text = "I suppose that is wise.", next = "BACK", reply = "It is practical. Sometimes Elune lets those be the same thing.", fx = { affinity = 1 } },
+        { text = "Let's turn to something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I came to Winterspring to tend the old shrines our people built when this land was green. The snow has buried most of them, but Elune remembers where they are." },
       },
-      again = { { id = "h_again", text = "Ask, if you wish. The cold makes for short conversations, but not short memories." } },
+      again = { { id = "h_again", text = "The cold makes for short conversations, but not short memories." } },
       choices = {
+        { text = "What do you make of the goblins at Everlook?", next = "pev_everlook" },
         { text = "Which shrines do you tend?", next = "xshrines" },
         { text = "How do you endure the cold?", next = "xcold" },
         { text = "Tell me about the frostsabers.", next = "xsaber" },

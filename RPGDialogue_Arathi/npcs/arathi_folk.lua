@@ -69,7 +69,7 @@ P:NPC {
     dd_rep = {
       lines = { { id = "dd_rep_default", text = "Every name, living or fallen, goes in the League's rolls, and the rolls go back to Stromgarde when the day's done. Arathor was the first kingdom of men, {class}, and we mean to remember who helped it stand up again." } },
       choices = {
-        { text = "I fight for Arathor's memory, Field Marshal, not for the rolls.", next = "BACK", reply = "Then you're the sort the rolls were made for. Keep fighting, and keep your head down at the stables.", fx = { align = { honor = 1 } } },
+        { text = "I fight for Arathor's memory, Field Marshal, not for the rolls.", next = "BACK", reply = "Arathor's memory is what the rolls were made for, soldier. Keep fighting, and keep your head down at the stables.", fx = { align = { honor = 1 } } },
         { text = "I fight for the League's gear. The memory is a bonus.", next = "BACK", reply = "Honest, at least, and the quartermaster won't argue. Just make sure you earn it in the Basin.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Field Marshal.", next = "BACK" },
       },
@@ -93,8 +93,8 @@ P:NPC {
           text = "The League has a long memory for those who fight in the Basin, and your name is written high in it. Stromgarde's old banners fly over the farms again, and you helped raise them." },
       },
       again = {
-        { id = "h_again", text = "What else, soldier? The map's not going anywhere, more's the pity." },
-        { id = "h_again2", text = "Speak. I've a report to write for the Marshal, and any excuse to put it off is a welcome one." },
+        { id = "h_again", text = "The map's not going anywhere, soldier, more's the pity." },
+        { id = "h_again2", text = "I've a report to write for the Marshal, and any excuse to put it off is a welcome one." },
       },
       choices = {
         { text = "What is the League of Arathor?", next = "league" },
@@ -172,7 +172,7 @@ P:NPC {
     },
 
     kin = {
-      lines = { { id = "ki_default", text = "Then you're fighting for his field as much as for the Alliance. I hope you'll see it ploughed again, and I hope I'll be there to see it with you." } },
+      lines = { { id = "ki_default", text = "So it's his field you're fighting for as much as the Alliance. I hope you'll see it ploughed again, and I hope I'll be there to see it with you." } },
       choices = { { text = "So do I, Marshal.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
@@ -265,7 +265,7 @@ P:NPC {
           text = "The Defilers know your name well by now, and the living in the Basin have begun to learn it. That's the right order of things." },
       },
       again = {
-        { id = "h_again", text = "What else? The dead are patient, but I am not." },
+        { id = "h_again", text = "The dead are patient, but I am not. Speak." },
       },
       choices = {
         { text = "Why do the Forsaken want the Basin so badly?", next = "dw_basin" },
@@ -282,7 +282,7 @@ P:NPC {
 
     dw_basin = {
       lines = {
-        { id = "dwb_default", narr = "He stares down the valley toward the distant farms, his voice flat and cold.", text = "Because many of us farmed it, before. These were human lands, and we were human. The League of Arathor calls us monsters for walking back onto our own fields. I call it coming home with a sharper scythe." },
+        { id = "dwb_default", narr = "He stares down the valley toward the distant farms, his voice flat and cold.", text = "Many of us farmed it, before. These were human lands, and we were human. The League of Arathor calls us monsters for walking back onto our own fields. I call it coming home with a sharper scythe." },
       },
       choices = {
         { text = "Did you farm here yourself?", next = "dw_ba_farm" },
@@ -493,7 +493,7 @@ P:NPC {
           text = "A tauren, and your people are gentle with the sick, which I appreciate. Gentleness is wasted on a man bleeding out, however, so I'll teach you to be quick." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak while I sterilise these tools." },
+        { id = "h_again", text = "Talk while I sterilise these tools." },
       },
       choices = {
         { text = "Would you treat a wounded soldier of the League?", next = "dv_enemy" },
@@ -573,7 +573,7 @@ P:NPC {
     },
 
     need = {
-      lines = { { id = "ne_default", text = "Because the Horde fights in Arathi, in Ashenvale, in Alterac, and its shamans can't be everywhere. A grunt with a clean bandage lives long enough for a healer to find him, and that is what I teach." } },
+      lines = { { id = "ne_default", text = "Count the fronts: Arathi, Ashenvale, Alterac. The shamans can't be everywhere. A grunt with a clean bandage lives long enough for a healer to find him, and that is what I teach." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
@@ -704,7 +704,7 @@ P:NPC {
           text = "A hunter! If ye've any boar or raptor in yer bags, I'll no' say no tae a trade, but I'll still sell ye supper." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a carcass waitin' on me, so quick now." },
+        { id = "h_again", text = "I've a carcass waitin' on me, so quick now." },
       },
       choices = {
         { text = "That cleaver looks older than you, Narj.", next = "nj_cleaver" },
@@ -783,7 +783,7 @@ P:NPC {
       lines = { { id = "so_default", text = "Not as well as they should. The League pays me late, an' the soldiers eat on credit, an' I've stopped keepin' count o' who owes me what." } },
       choices = {
         { text = "Keep counting. A debt's a debt, whoever owes it.", next = "BACK", reply = "I'd like tae, but every time I tally it up I end up feelin' worse. I'll keep a rough count in chalk on the block, at least.", fx = { align = { honor = -1 } } },
-        { text = "Good. Men holding the line shouldn't owe for their supper.", next = "BACK", reply = "That's what I keep sayin' tae the League, an' they keep payin' late. Well, I'll keep feedin' them.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Good. Men holding the line shouldn't owe for their supper.", next = "BACK", reply = "Aye, I keep sayin' as much tae the League, an' they keep payin' late. Well, I'll keep feedin' them.", fx = { affinity = 1, align = { honor = 1 } } },
       },
     },
   },
@@ -1105,7 +1105,7 @@ P:NPC {
           text = "I'm Keena, and I sell what crafters need: thread, dye, flux and salt, all of it shipped from Orgrimmar and carried over the hills. It costs what it costs, so don't haggle." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, the line's growing, and every one of them owes me money." },
+        { id = "h_again", text = "The line's growing, and every one of them owes me money, so be quick." },
       },
       choices = {
         { text = "Was there a trader in your family before you?", next = "kg_gran" },

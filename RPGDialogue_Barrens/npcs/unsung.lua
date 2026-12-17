@@ -45,7 +45,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "The riders come down with arrows in them more often than I'd like, because the harpies over the Dry Hills aren't shy. I'd rather have a priest at the roost than a goblin's ointment, and so would my wind riders." } },
       choices = {
-        { text = "I'll tend your riders whenever I pass through, Devrak.", next = "BACK", reply = "Then you'll be welcome here every time, and the riders will learn your smell. A wind rider never forgets who pulled the arrow out.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll tend your riders whenever I pass through, Devrak.", next = "BACK", reply = "Every time you pass, there'll be a welcome here, and the riders will learn your smell. A wind rider never forgets who pulled the arrow out.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm here to fly, not to nurse beasts.", next = "BACK", reply = "Then fly, and I'll find a goblin with ointment. Just don't be surprised if your beast takes the long way round over the harpies.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Devrak.", next = "BACK" },
       },
@@ -94,7 +94,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because teleporting only takes you to the big cities, and my wind riders go wherever the Horde has a roost. Besides, I've never seen a mage enjoy the view over the Barrens on the way, and the view is the best reason to fly." },
+        { id = "xmage_default", text = "My wind riders go wherever the Horde has a roost, and your teleport only takes you to the big cities. I've also never once seen a mage enjoy the view over the Barrens on the way, which is the best reason to fly." },
       },
       choices = {
         { text = "Fair point. A wind rider's flight it is.", next = "BACK", reply = "Good choice, and you'll thank me when you see the sunset over the Barrens. I've flown that route a hundred times, and I still look down.", fx = { align = { order = 1 } } },
@@ -106,7 +106,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "They won't, not since the druids went down into that place, because the air above it smells wrong to them and they veer off every time. I route every flight around it now, and not one wind rider has ever told me I was wrong to." } },
       choices = {
-        { text = "Trust the beasts. Keep every flight well clear of it.", next = "BACK", reply = "That's what I do, and they've never steered me wrong. The beasts bank away from that place without my asking, and I've learned not to argue with them.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Trust the beasts. Keep every flight well clear of it.", next = "BACK", reply = "I already do, and they've never steered me wrong. The beasts bank away from that place without my asking, and I've learned not to argue with them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Avoiding the place won't heal it. Someone should go and look.", next = "BACK", reply = "Someone should, but not with my riders. Go down on your own feet if you must, and may the spirits watch over you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
         { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They fear anything that smells of the Twisting Nether, and you've brought it right up to their perches, so look how they're pulling at their tethers. Send your demon away before you climb up, and they'll carry you anywhere, from Ratchet to Orgrimmar." },
       },
       choices = {
-        { text = "I'll dismiss it before I fly. They've earned that.", next = "BACK", reply = "Then you'll find them gentle as lambs, and they'll carry you anywhere you like. Thank you for that.", fx = { align = { light = 1 } } },
+        { text = "I'll dismiss it before I fly. They've earned that.", next = "BACK", reply = "Thank you for that. You'll find them gentle as lambs, and they'll carry you anywhere you like.", fx = { align = { light = 1 } } },
         { text = "They'll learn to carry whatever I bring.", next = "BACK", reply = "They won't, and they'll throw you in the grass to prove it. Send the thing away, or walk.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -207,7 +207,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Bandages, oil for that armour, and a good reason to be here. The orcs who came out of the camps remember the Silver Hand's paladins, so you'll want friends at the Crossroads. Buy from me, and I'll be one." } },
       choices = {
-        { text = "I'll buy honestly, Barg, and be glad of a friend.", next = "BACK", reply = "Then you've got a friend at the Crossroads, and that's worth more than oil. Come by whenever you need bandages.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll buy honestly, Barg, and be glad of a friend.", next = "BACK", reply = "Done. You've got a friend at the Crossroads, and that's worth more than oil. Come by whenever you need bandages.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll buy what I need. Friends aren't my concern.", next = "BACK", reply = "Then buy what you need and be on your way. The orcs will remember either way, so suit yourself.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -274,11 +274,11 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because conjured water only keeps off thirst, and the Barrens takes more than water out of you. You'll want bread, thread and a pack that won't split, and you'll want to share that water with the grunts on the road, because they can't make their own." },
+        { id = "xmage_default", text = "Water's only the start of what the Barrens takes out of you. Conjured water keeps off thirst, but you'll want bread, thread and a pack that won't split. And share that water with the grunts on the road; they can't make their own." },
       },
       choices = {
-        { text = "I'll share my water with anyone who needs it.", next = "BACK", reply = "Then you'll have friends on every road out of here, and nobody will leave you lying by a dry well.", fx = { align = { light = 1 } } },
-        { text = "My water's for me. The grunts can buy their own.", next = "BACK", reply = "Then you'll drink alone, and maybe die alone. The grunts remember who shared and who didn't.", fx = { align = { light = -1 } } },
+        { text = "I'll share my water with anyone who needs it.", next = "BACK", reply = "Spoken like a Crossroads hand. Share it, and nobody will leave you lying by a dry well.", fx = { align = { light = 1 } } },
+        { text = "My water's for me. The grunts can buy their own.", next = "BACK", reply = "Drink alone, then, and maybe die alone. The grunts remember who shared and who didn't.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -524,7 +524,7 @@ P:NPC {
         { text = "You're in a fine mood today, Hula'mahi.", next = "fl", when = { flirt = true, ["not"] = { npcFlagBefore = "hula_fl_rebuff" } } },
         { text = "Not today.", next = "END" },
       },
-      again = { { id = "h_again", text = "What else you want to know, mon? Ask while the shop be quiet." } },
+      again = { { id = "h_again", text = "De shop be quiet, mon, so tell me what you want." } },
     },
     herbs = {
       lines = { { id = "h2_default", text = "From all over the Barrens, mon, mostly around the oases and the hills. Some come up the road from Ratchet on goblin carts, and those cost more, because goblins be goblins." } },
@@ -577,7 +577,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because the humans' paladins always charged in close, and my people killed plenty of them from a distance in the Second War. You're Horde now, so learn from us, and don't charge across open ground at anything you could shoot instead." } },
+      lines = { { id = "xfpala_default", text = "Learn from us, now that you're Horde. In the Second War my people killed plenty of human paladins from a distance, for they always charged in close. Don't charge across open ground at anything you could shoot instead." } },
       choices = {
         { text = "I'll charge in close. That's the paladin's way.", next = "BACK", reply = "Charge, then, and see how far you get before the Kolkar spears find you. I'll sell you a gun for when you learn.", fx = { align = { honor = 1 } } },
         { text = "Fair point. Better to kill from range.", next = "BACK", reply = "Now you're learning, paladin. A dead centaur at a hundred paces can't hit back.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -619,7 +619,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "A bullet, every time, because I can count on it. Lightning hits harder when it lands, I'll give you that, but I've watched a shaman's bolt crackle off a Kolkar stormseer like rain off a roof, and the Kolkar didn't wait for a second try." } },
       choices = {
         { text = "I'll trust the spirits over a goblin's gunpowder.", next = "BACK", reply = "The spirits are fine, but they don't always answer, and powder always does. Trust what you like, but I'll trust my gun.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Trust whatever kills fastest. Nothing else matters.", next = "BACK", reply = "That's what I keep telling people, and nobody listens. Buy the gun, and you'll see I'm right.", fx = { align = { order = -1 } } },
+        { text = "Trust whatever kills fastest. Nothing else matters.", next = "BACK", reply = "Finally, someone with sense! Buy the gun, and you'll see I'm right.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -650,7 +650,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll fight beside the grunts, not off on my own.", next = "BACK", reply = "Good, because the grunts need cover, and you need someone to hold the raptors off. Stay close, and you'll both live longer.", fx = { align = { order = 1 } } },
-        { text = "I fight alone, and I like it that way.", next = "BACK", reply = "Then you'll be the one the raptors pick first. Fight alone if you like, but keep the frost close.", fx = { align = { order = -1 } } },
+        { text = "I fight alone, and I like it that way.", next = "BACK", reply = "Alone, eh? The raptors pick that one first. Fight alone if you like, but keep the frost close.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -767,7 +767,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhpriest_default", text = "The dwarves dig at Bael Modan to the south, and the quilboar of the Razorfen grow bolder every season, so the camp's healers are seldom idle. If you stay, the Earth Mother will not mind whom you pray to, and neither will I." } },
       choices = {
-        { text = "I'll stay a while and help your healers, Omusa.", next = "BACK", reply = "Then you're welcome here as long as you stay. The healers will be glad of the help, and so will I.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll stay a while and help your healers, Omusa.", next = "BACK", reply = "Stay as long as you like. The healers will be glad of the help, and so will I.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Taurajo has its own healers. I've roads to fly.", next = "BACK", reply = "Then fly, and the winds go with you. The healers will manage, as they always have.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else, Omusa.", next = "BACK" },
       },
@@ -784,7 +784,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because the quilboar and the dwarves have driven off the zhevra, and the lions must eat something. A hunter who thins them carefully keeps the camp safe, but a hunter who takes too many leaves the plains to the quilboar, and that is worse." },
+        { id = "xhuntcl_default", text = "The quilboar and the dwarves have driven off the zhevra, and the lions must eat something. A hunter who thins them carefully keeps the camp safe. A hunter who takes too many leaves the plains to the quilboar, and that is worse." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "The quilboar and the dwarves have driven off the zhevra, so the lions have little to eat, and your {pet} should stay close to you out there. My wind riders spot a hungry lion long before you would." },
       },
       choices = {
@@ -947,8 +947,8 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "There's crocolisk in the shallows, and your {pet} looks like it wants the gulls on the docks too. Let it, if you like; the goblins hate those gulls more than anything." },
       },
       choices = {
-        { text = "I'll hunt only what keeps Ratchet's roads safe.", next = "BACK", reply = "Then you're a better hunter than most who come through here. Ratchet's roads could use you.", fx = { align = { honor = 1 } } },
-        { text = "I'll hunt whatever the goblins pay for.", next = "BACK", reply = "Then you'll do well here, because the goblins pay for everything. Just don't let them haggle you down.", fx = { align = { honor = -1 } } },
+        { text = "I'll hunt only what keeps Ratchet's roads safe.", next = "BACK", reply = "Few hunters who come through here say as much. Ratchet's roads could use you.", fx = { align = { honor = 1 } } },
+        { text = "I'll hunt whatever the goblins pay for.", next = "BACK", reply = "Plenty of work, then, because the goblins pay for everything. Just don't let them haggle you down.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -972,7 +972,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because the Horde needs a roost by the sea, and the goblins want our coin more than they want us gone. I don't like their prices or their smoke, but I like the wind riders, and they like the sea air." } },
+      lines = { { id = "xdruid_default", text = "I like the wind riders, and they like the sea air. The Horde needs a roost by the sea, and the goblins want our coin more than they want us gone. I don't like their prices or their smoke." } },
       choices = {
         { text = "The Horde's needs come first. Your duty is here.", next = "BACK", reply = "That's how I see it, and that's why I'm still here. The smoke is a small price for the sea air.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "No roost is worth breathing goblin smoke. Move it.", next = "BACK", reply = "Move it where, the middle of the ocean? The Horde needs a roost here, and I'll stay until it doesn't.", fx = { align = { order = -1 } } },
@@ -985,15 +985,15 @@ P:NPC {
         { id = "xrogue_default", text = "I trust my wind riders, and the goblins as far as their prices let me, which isn't far. The Southsea pirates on the coast steal from the goblins, and a rogue who watches them closely might learn where all that stolen cargo ends up." },
       },
       choices = {
-        { text = "Thieves are thieves, whoever they rob. I'll stop them.", next = "BACK", reply = "Then you'll be busy, because Ratchet's full of thieves of every stripe. Start with the pirates, and work your way down.", fx = { align = { honor = 1 } } },
-        { text = "I'd rather learn where it goes and take a share.", next = "BACK", reply = "Then you'd be a pirate yourself, and the bruisers would treat you like one. Mind yourself in this town.", fx = { align = { honor = -1 } } },
+        { text = "Thieves are thieves, whoever they rob. I'll stop them.", next = "BACK", reply = "Ratchet's full of thieves of every stripe, so you'll be busy. Start with the pirates, and work your way down.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather learn where it goes and take a share.", next = "BACK", reply = "That's a pirate's trade, and the bruisers would treat you like one. Mind yourself in this town.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because a teleport takes you home and nowhere else, and my wind riders go wherever the Horde keeps a perch. You'll see the Barrens from above, too, and that view's cheaper than anything the goblins sell in this town." },
+        { id = "xmage_default", text = "Home, and nowhere else: that's where a teleport takes you. My wind riders go wherever the Horde keeps a perch. You'll see the Barrens from above, too, and that view's cheaper than anything the goblins sell in this town." },
       },
       choices = {
         { text = "Then I'll fly the Horde's way, and mind the droppings.", next = "BACK", reply = "Good, and you'll thank me when you see the view. The droppings are part of the ride, I'm afraid.", fx = { align = { order = 1 } } },
@@ -1004,8 +1004,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because they've got more sense than most orcs had back when the Horde drank what the Legion poured for it. Keep the thing dismissed while you fly, and I'll not ask what you do with it on the ground." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because they've got more sense than most orcs had when the Horde drank what the Legion poured for it, and that thing beside you is the reminder. I see the shame of it every time it looks at me, so dismiss it before you fly, and I'll not ask what you do with it on the ground." },
+        { id = "xwarlock_default", text = "Smart beasts, wind riders. They've got more sense than most orcs had back when the Horde drank what the Legion poured. Keep the thing dismissed while you fly, and I'll not ask what you do with it on the ground." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "They've more sense than most orcs had when the Horde drank what the Legion poured for it, and that thing beside you is the reminder. I see the shame of it every time it looks at me. Dismiss it before you fly, and I'll not ask what you do with it on the ground." },
       },
       choices = {
         { text = "I'll dismiss it. The beasts deserve that much.", next = "BACK", reply = "Good, and they'll carry you for it. That's all I ask of anyone.", fx = { align = { light = 1 } } },
@@ -1050,7 +1050,7 @@ P:NPC {
       choices = { { text = "Why stay, then?", next = "ratchet_why" } },
     },
     ratchet_why = {
-      lines = { { id = "rw_default", text = "Because the Barrens need a roost by the sea, and somebody has to keep it. The goblins pay on time, I'll give them that, which is more than some orcs do." } },
+      lines = { { id = "rw_default", text = "Somebody has to keep a roost by the sea, and it may as well be me. The goblins pay on time, I'll give them that. More than some orcs do." } },
       choices = {
         { text = "Goblins keep their deals. That counts for something.", next = "BACK", reply = "It does, more than I like to admit. They pay on time, and that's more than most.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I wouldn't trust a goblin's deal.", next = "BACK", reply = "Neither would I, at first, but they've kept every one with me. Still, keep your eyes open, because they're goblins.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1166,7 +1166,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because claws don't come with a story, pal, and this staff here went through three Kolkar raids before it reached my rack. Whether every word of that is true is between me and the staff, but it's more of a story than any claw can tell." } },
+      lines = { { id = "xdruid_default", text = "See this staff, pal? It went through three Kolkar raids before it reached my rack. Whether every word of that is true is between me and the staff, but it's more story than any claw can tell." } },
       choices = {
         { text = "I'd rather hear the honest story, even if it's duller.", next = "BACK", reply = "Duller? Pal, honest stories don't sell, and you're asking me to go broke. But I'll tell you the true one, for a price.", fx = { align = { honor = 1 } } },
         { text = "A good story sells. I'd tell it too, true or not.", next = "BACK", reply = "Ha! A druid after my own heart, pal. You'd make a fine merchant, if you ever tire of being a bear.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -1176,8 +1176,8 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because demons get sent home at the worst moment, friend, and your spells take a breath to cast that a raptor won't give you. This dagger here came off a ship from Booty Bay, and every warlock who bought one before you is still alive and still a customer, as far as I know." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because demons get sent home at the worst moment, friend, and yours looks like it'd enjoy watching you find out. This dagger came off a ship from Booty Bay, and every warlock who bought one is still alive and still a customer, with or without {g:his|her} demon." },
+        { id = "xwarlock_default", text = "Ask any raptor whether it'll wait while you cast, friend. Demons get sent home at the worst moment, too. This dagger came off a ship from Booty Bay, and every warlock who bought one before you is still alive and still a customer, far as I know." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Demons get sent home at the worst moment, friend, and yours looks like it'd enjoy watching you find out. This dagger came off a ship from Booty Bay. Every warlock who bought one is still alive and still a customer, with or without {g:his|her} demon." },
       },
       choices = {
         { text = "Fair price, fair blade. I'll pay what it's worth.", next = "BACK", reply = "A fair customer, pal, and I'll remember you for it. That dagger'll serve you well.", fx = { align = { honor = 1 } } },

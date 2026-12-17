@@ -87,7 +87,7 @@ P:NPC {
     },
     howto_wait = {
       lines = {
-        { id = "hw_default", text = "Then you wait some more. Fish are like people, I guess; some of 'em are hungry right now and some of 'em need talking into it." },
+        { id = "hw_default", text = "You wait some more. Fish are like people, I guess; some of 'em are hungry right now and some of 'em need talking into it." },
       },
       choices = {
         { text = "That's good advice, Gubber.", next = "howto_wise" },
@@ -100,7 +100,7 @@ P:NPC {
         { id = "hwi_default", text = "Thank you. Ma used to say a Blump who can't sit still ain't a Blump, and I sat still a whole lot, so I guess I'm a real good Blump." },
       },
       choices = {
-        { text = "Patience beats strength most days.", next = "BACK", reply = "That's what Ma always said, and Ma was right about most things except the weather. I'll tell her you said it, if she ever asks.", fx = { align = { order = 1 } } },
+        { text = "Patience beats strength most days.", next = "BACK", reply = "Ma always said so, and Ma was right about most things except the weather. I'll tell her you said it, if she ever asks.", fx = { align = { order = 1 } } },
         { text = "I'd rather go and find the fish myself.", next = "BACK", reply = "You can, I guess, but the fish don't like being found, they like coming to you. You'll see, after you've chased them a while.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

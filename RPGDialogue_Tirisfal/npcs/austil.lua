@@ -56,7 +56,7 @@ P:NPC {
       },
       choices = {
         { text = "Sword and shield. Hold the line, then cut.", next = "BACK", when = { class = { "WARRIOR", "PALADIN" } }, reply = "Good. That's how Lordaeron's footmen were taught, and the ones who listened lived long enough to forget it.", fx = { trait = { stern = 1 } } },
-        { text = "Something heavy, swung with both hands.", next = "BACK", reply = "Then you'll win every fight that's short and lose every one that's long, so see that you make them short.", fx = { trait = { brave = 1 } } },
+        { text = "Something heavy, swung with both hands.", next = "BACK", reply = "You'll win every fight that's short and lose every one that's long, so see that you make them short.", fx = { trait = { brave = 1 } } },
         { text = "A spell, drillmaster. I don't need a blade.", next = "BACK", when = { class = { "MAGE", "WARLOCK", "PRIEST" } }, reply = "Carry a dagger anyway, because the spells run out a good while before the Scarlets do." },
         { text = "I'd rather not need one. Is that foolish?", next = "x3_weapon2" },
       },
@@ -108,11 +108,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Make it quick; I've a corpse out back who thinks a shield is a hat, and he's lost two fingers proving it." },
-        { id = "h_again2", text = "Go on, then. Ask, and keep your guard up while you do." },
+        { id = "h_again2", text = "Keep your guard up while we talk." },
       },
       choices = {
         { text = "A warrior earns his scars in the front rank, not behind it.", next = "BACK", reply = "That's right, and the front rank is where I'll teach you to stand. Dead knees or not, you hold it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Let the fools hold the line. I'll strike from behind it.", next = "BACK", reply = "Then you'll be the first one the Crusade flanks, because they know that trick. Get to the front.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Let the fools hold the line. I'll strike from behind it.", next = "BACK", reply = "The Crusade knows that trick, and you'll be the first one they flank. Get to the front.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What makes a good warrior, in your eyes?", next = "good" },
         { text = "Your recruits look freshly risen.", next = "recruits" },
         { text = "What's this task Dillinger has for me?", next = "dillinger", when = { class = "WARRIOR", heardLine = "austil.h_ready" } },
@@ -135,7 +135,7 @@ P:NPC {
     },
     good_line = {
       big = true,
-      lines = { { id = "gl_default", text = "Then you make a new one with whoever's left. Lordaeron's lines all broke, and here we are anyway, still arguing over who holds the left flank." } },
+      lines = { { id = "gl_default", text = "You make a new one with whoever's left. Lordaeron's lines all broke, and here we are anyway, still arguing over who holds the left flank." } },
       choices = {
         { text = "Then I'll hold the line, whatever's left of it.", next = "BACK", reply = "That's the right answer, and I've heard it from fewer recruits than you'd hope. Hold it until there's nobody left to hold it with, and then hold it a little longer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Or you survive by running first. That works too.", next = "BACK", reply = "It works until the day there's nowhere left to run, and in Lordaeron that day came quicker than anyone expected. I'd rather you learned that here than in the Plaguelands.", fx = { align = { honor = -1 } } },

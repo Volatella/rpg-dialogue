@@ -62,7 +62,7 @@ P:NPC {
         { id = "h_default", text = "Courier Hammerfall, in the King's service. The Alliance is stretched thin from the Plaguelands to Kalimdor, and my task is to find folk in Ironforge who'll go where the regiments cannae." },
       },
       again = {
-        { id = "h_again", text = "What else would ye hear? Keep pace, now." },
+        { id = "h_again", text = "Keep pace, now, an' tell me what more ye'd hear." },
         { id = "h_again2", text = "Aye, ask, but I'll nae stop walkin'." },
       },
       choices = {
@@ -91,7 +91,7 @@ P:NPC {
     },
     ch_ba_stay = {
       lines = {
-        { id = "chbs_default", text = "Because a letter cannae hold anybody's hand. My own da's letter came from Grim Batol, an' the courier left it on the step an' walked on. I swore I'd never be that courier." },
+        { id = "chbs_default", text = "My own da's letter came from Grim Batol, an' the courier left it on the step an' walked on. A letter cannae hold anybody's hand. I swore I'd never be that courier." },
       },
       choices = {
         { text = "That's a good oath.", next = "BACK", reply = "Aye. The hardest one I keep, an' the one I'm proudest of.", fx = { affinity = 1 } },
@@ -169,7 +169,7 @@ P:NPC {
       big = true,
       lines = { { id = "l_default", text = "Nae losin', but nae winnin' either, and that's a dangerous place to sit. Every post I carry word from is holdin' by its fingernails, and Ironforge is warm and far away from all of them." } },
       choices = {
-        { text = "Then every post deserves an answer.", next = "BACK", reply = "That's what I tell myself each mornin', and it's good to hear it from another mouth. Light speed ye, wherever ye choose to go.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Then every post deserves an answer.", next = "BACK", reply = "I tell myself so each mornin', and it's good to hear it from another mouth. Light speed ye, wherever ye choose to go.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Let the far posts fend for themselves.", next = "BACK", reply = "They are fendin' for themselves, and that's the trouble. I'll keep walkin', and I'll find someone with more heart.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -271,7 +271,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Out wi' it. That recruit by the dummy's about tae drop his axe, an' I'll want tae see it." },
-        { id = "h_again2", text = "Go on, I can watch and listen both, and that lad's stance is wrong again." },
+        { id = "h_again2", text = "I can watch and listen both, and that lad's stance is wrong again." },
       },
       choices = {
         { text = "A fair fight in the Hall teaches more than a dirty win.", next = "BACK", reply = "It does, and the masters would tell ye the same, though they'd shout it louder.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -433,7 +433,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? I've a column to close." },
-        { id = "h_again2", text = "Go on, briefly. Every minute I'm talkin', a ledger is waitin'." },
+        { id = "h_again2", text = "Briefly, please. Every minute I'm talkin', a ledger is waitin'." },
       },
       choices = {
         { text = "The High Explorer sent me with a note.", next = "note", when = { questActive = TODO_QUEST("The Platinum Discs") } },
@@ -554,7 +554,7 @@ P:NPC {
     },
     q4_wire2 = {
       lines = {
-        { id = "q4_wire2_l", text = "Because a wire drawn too fast goes brittle, an' a brittle ring fails, an' I'll no' trust that tae an apprentice in a hurry. Olthran offered once, an' his wire came out like a plate smith's, thick an' proud an' good for nothin' but fence." },
+        { id = "q4_wire2_l", text = "Olthran offered once, an' his wire came out like a plate smith's, thick an' proud an' good for nothin' but fence. Draw it too fast an' it goes brittle, an' a brittle ring fails, so I'll no' trust that tae an apprentice in a hurry." },
       },
       choices = {
         { text = "Patience is the whole craft, then.", next = "BACK", reply = "Patience an' a good thumb, aye." },
@@ -633,7 +633,7 @@ P:NPC {
       choices = { { text = "A useful trick. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     plate = {
-      lines = { { id = "p_default", text = "Because ye can sleep in mail, swim in it at a pinch, and mend it by a campfire with a pair of pliers. Plate turns a harder blow, I'll nae deny it, but a mountaineer on patrol for a week wants a shirt he can live in." } },
+      lines = { { id = "p_default", text = "What does a mountaineer on patrol for a week want, eh? A shirt he can live in. Ye can sleep in mail, swim in it at a pinch, and mend it by a campfire with a pair of pliers. Plate turns a harder blow, I'll nae deny it." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     olthran = {
@@ -769,7 +769,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' else? Keep it low." },
-        { id = "h_again2", text = "Go on, but mind who's behind ye." },
+        { id = "h_again2", text = "Mind who's behind ye before ye say it." },
       },
       choices = {
         { text = "What is the Hidden Circle?", next = "circle" },
@@ -930,7 +930,7 @@ P:NPC {
         { id = "h_default", text = "Garel Redrock, and this quiet fellow beside me is Ransin Donner. We keep an eye out for travellers from far-off gatherin's, and between times I talk to anyone who'll hear me about the creatures of the world." },
       },
       again = {
-        { id = "h_again", text = "Ask on, friend. My wee visitors are late today, so I've the time." },
+        { id = "h_again", text = "My wee visitors are late today, friend, so I've the time." },
         { id = "h_again2", text = "Aye, go on, I've time enough." },
       },
       choices = {
@@ -961,7 +961,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     here = {
-      lines = { { id = "he_default", text = "Because it's damp, and there's a pool, and nobody minds what a body keeps in a bucket. Up in the Commons they'd have the guards on me before the first gurgle." } },
+      lines = { { id = "he_default", text = "Up in the Commons they'd have the guards on me before the first gurgle. Down here it's damp, and there's a pool, and nobody minds what a body keeps in a bucket." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     xa_wait = {

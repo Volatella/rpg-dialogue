@@ -89,7 +89,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because there's someone on the Stonefield side who'd like to hear from me, and Pa reads every letter that leaves the house. I know it isn't proper, but proper hasn't done much for me so far." } },
+      lines = { { id = "xmage_default", text = "Pa reads every letter that leaves the house, and there's someone on the Stonefield side who'd like to hear from me. I know it isn't proper, but proper hasn't done much for me so far." } },
       choices = {
         { text = "Tell your Pa the truth, Maybell. Secrets only fester.", next = "BACK", reply = "It would, if Pa weren't Pa. I'll tell him one day, I promise, when he's in a better mood.", fx = { align = { order = 1 } } },
         { text = "Proper be hanged. Love finds its own way across rivers.", next = "BACK", reply = "That's just what I keep telling myself, and it's lovely to hear somebody else say it. Thank you.", fx = { align = { order = -1 } } },
@@ -143,7 +143,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! You talk to spirits? Could you, perhaps, tell me whether a certain boy is thinking of me?" },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, though; Billy's somewhere about, and Billy hears everything." },
+        { id = "h_again", text = "Be quick, though; Billy's somewhere about, and Billy hears everything." },
         { id = "h_again2", text = "Yes? Only keep your voice down, please." },
         { id = "h_again3", when = { questDone = TODO_QUEST("The Escape") }, text = "Ask me anything you like. I'm in a very good mood, which I know is suspicious." },
       },
@@ -271,7 +271,7 @@ P:NPC {
       choices = {
         { text = "That's honest.", next = "BACK", fx = { affinity = 1 } },
         { text = "Guilt means you should tell them.", next = "truth", fx = { align = { order = 1 } } },
-        { text = "Some secrets are worth keeping, if they keep you happy.", next = "BACK", reply = "That's what I tell myself at supper, and it helps, mostly. Thank you for understanding.", fx = { align = { order = -1 } } },
+        { text = "Some secrets are worth keeping, if they keep you happy.", next = "BACK", reply = "I tell myself so at supper, and it helps, mostly. Thank you for understanding.", fx = { align = { order = -1 } } },
       },
     },
 

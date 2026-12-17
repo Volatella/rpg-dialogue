@@ -52,7 +52,7 @@ P:NPC {
     },
     x3_dust = {
       lines = {
-        { id = "x3_dust_1", text = "Because I read them, which is the only thing that keeps dust off a book, and because the Apothecarium lends me a boy who sweeps on the condition that he never opens anything. He has swept for a year without once asking what's on the shelves, which is the most valuable quality I have ever found in an assistant." },
+        { id = "x3_dust_1", text = "I read them. Reading is the only thing that keeps dust off a book. The Apothecarium also lends me a boy who sweeps on the condition that he never opens anything, and in a year he has not once asked what's on the shelves, which is the most valuable quality I have ever found in an assistant." },
       },
       choices = {
         { text = "What would you do if he opened one?", next = "x3_dust2" },
@@ -101,7 +101,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Ask; I don't promise to answer, and I seldom do." },
-        { id = "h_again2", text = "Go on. Questions are the cheapest form of knowledge, so I don't begrudge them." },
+        { id = "h_again2", text = "Questions are the cheapest form of knowledge, so I don't begrudge them." },
       },
       choices = {
         { text = "Who was Ur?", next = "ur" },

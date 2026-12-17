@@ -51,8 +51,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Be brief." },
-        { id = "h_again2", text = "Go on. I'm listening, for the moment." },
-        { id = "h_again_b1", text = "What else? I have a watch to inspect." },
+        { id = "h_again2", text = "I'm listening, for the moment." },
+        { id = "h_again_b1", text = "I have a watch to inspect, so be quick." },
       },
       choices = {
         { text = "What sort of man is Private Hendel?", next = "hendel" },
@@ -135,7 +135,7 @@ P:NPC {
     },
     towers_pull = {
       lines = {
-        { id = "b_towers_pull_default", text = "Because then the first I'd know of an attack would be the sound of it at the gate. Those towers buy me an hour of warning, and I have spent soldiers' lives on worse bargains." },
+        { id = "b_towers_pull_default", text = "And be deaf until the enemy knocks? Those towers buy me an hour of warning before anything reaches the gate, and I have spent soldiers' lives on worse bargains." },
       },
       choices = {
         { text = "An hour can save a city.", next = "towers_hour" },
@@ -233,8 +233,8 @@ P:NPC {
           text = "A fellow engineer! Sit down, sit down, I'll show you the schematics I'm not supposed to show anyone, and then I'll teach you whatever you've come for." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time; I've far too much time." },
-        { id = "h_again2", text = "Ask away! Questions are the second-best cure for boredom." },
+        { id = "h_again", text = "I've time; I've far too much time. Ask!" },
+        { id = "h_again2", text = "Questions are the second-best cure for boredom!" },
         { id = "h_again_b1", text = "Still here? Wonderful! Nobody stays this long unless something of theirs is broken." },
       },
       choices = {
@@ -274,7 +274,7 @@ P:NPC {
     },
     engines_why = {
       big = true,
-      lines = { { id = "ew_default", text = "Because she's trying to keep a peace, and nothing says peace like a catapult pointed at Brackenwall. The captain says it's prudence; the archmage says it's an invitation." } },
+      lines = { { id = "ew_default", text = "Picture it: a lovely new catapult, pointed straight at Brackenwall, in a town that's trying very hard to keep a peace! The captain says it's prudence; the archmage says it's an invitation." } },
       choices = {
         { text = "The captain's right. Be ready for war.", next = "BACK", reply = "Prudence, aye, and I'll keep building them, because that's what I'm paid for. If they never get fired, I'll call it the best work I ever did.", fx = { align = { light = -1 } } },
         { text = "The archmage is right. Weapons invite war.", next = "BACK", reply = "The archmage is a smart man, I'll give him that, and smarter than me about orcs. Still, the captain signs my orders, so I keep tightening bolts.", fx = { align = { light = 1 } } },
@@ -398,7 +398,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "Torq Ironblast, gunsmith to the Theramore Guard an' anyone else wi' coin. Best guns this side o' the sea, an' I'll fight any gnome who says different." },
       },
-      again = { { id = "h_again", text = "What else, then? Out wi' it; I've a barrel half-bored an' it'll warp if I let it cool too long." } },
+      again = { { id = "h_again", text = "Out wi' it, then; I've a barrel half-bored an' it'll warp if I let it cool too long." } },
       choices = {
         { text = "A gun takes skill to master.", next = "BACK", reply = "Aye, it does! Ye know your craft.", fx = { align = { honor = 1 } } },
         { text = "A gun's just a loud stick.", next = "BACK", reply = "Then go buy a stick.", fx = { align = { honor = -1 } } },
@@ -501,7 +501,7 @@ P:NPC {
       lines = { { id = "wp_default", text = "She does, an' I sell guns to the men who keep her peace, which is a funny sort o' joke when ye think on it. Some nights I think she's right, an' some nights I hear them drums again." } },
       choices = {
         { text = "She's right. The war has to end somewhere.", next = "BACK", reply = "Aye, it does, an' I'd like tae see it end afore I'm grey all the way through. Maybe she's the one tae do it, if anyone can.", fx = { align = { light = 1 } } },
-        { text = "Keep your powder dry. Orcs don't change.", next = "BACK", reply = "That's what the drums tell me, friend, an' I keep my powder dry anyway. Still, it'd be a fine thing tae be wrong for once.", fx = { align = { light = -1 } } },
+        { text = "Keep your powder dry. Orcs don't change.", next = "BACK", reply = "The drums tell me the same, friend, an' I keep my powder dry anyway. Still, it'd be a fine thing tae be wrong for once.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

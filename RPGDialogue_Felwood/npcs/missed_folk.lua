@@ -75,9 +75,9 @@ P:NPC {
         { id = "hello_3", when = { questActive = TODO_QUEST("To Winterspring!") }, text = "Follow the road north to its end, and pass through the Timbermaw tunnels if the furbolgs will allow it. Starfall stands on a hill east of the frozen lake." },
       },
       again = {
-        { id = "hello_again1", text = "What else would you ask? I can spare the time." },
-        { id = "hello_again2", text = "Ask, friend. Hope grows better when it is talked about." },
-        { id = "hello_again3", text = "Go on. The seedlings can wait a little." },
+        { id = "hello_again1", text = "I can spare the time." },
+        { id = "hello_again2", text = "Hope grows better when it is talked about, friend." },
+        { id = "hello_again3", text = "Seedlings can wait a little." },
       },
       choices = {
         { text = "What does the Emerald Circle do here?", next = "circle" },
@@ -267,8 +267,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "What more? I can talk and watch at once." },
-        { id = "hello_again2", text = "Ask. The road through Felwood is empty for the moment, and I would rather talk than listen to it." },
-        { id = "hello_again3", text = "Go on. The Circle's ear is open, even here among the dead trees." },
+        { id = "hello_again2", text = "The road through Felwood is empty for the moment, and I would rather talk than listen to it." },
+        { id = "hello_again3", text = "Even here among the dead trees, the Circle's ear is open." },
       },
       choices = {
         { text = "The road must be watched, whatever it costs.", next = "BACK", reply = "It must. Someone has to stand here while the rest of the world forgets.", fx = { align = { order = 1 } } },
@@ -427,9 +427,9 @@ P:NPC {
         { id = "hello_2", when = { class = "HUNTER", faction = "Alliance" }, text = "A hunter. Then your beast comes first and you second, as is proper. Bring it here, and let us see what it has learned and what it has suffered." },
       },
       again = {
-        { id = "hello_again1", text = "What else would you ask? The owl is settled, so I may listen." },
-        { id = "hello_again2", text = "Speak softly, and ask what you will." },
-        { id = "hello_again3", text = "Go on. The beasts do not mind your voice." },
+        { id = "hello_again1", text = "My owl is settled, so I may listen." },
+        { id = "hello_again2", text = "Softly, if you would, and I will answer what I can." },
+        { id = "hello_again3", text = "Beasts do not mind your voice." },
       },
       choices = {
         { text = "A companion is owed the same care as a friend.", next = "BACK", reply = "It is. Most hunters know it, but few say it so plainly.", fx = { align = { light = 1 } } },

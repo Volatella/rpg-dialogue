@@ -53,7 +53,7 @@ P:NPC {
     },
     x3_cheer = {
       lines = {
-        { id = "x3_cheer_1", text = "What else is there to be, lying up here with nothing to look at but rafters? Tell me something from outside, will you, because Rane only brings reports and the reports are all about worgen." },
+        { id = "x3_cheer_1", text = "There's nothing else to be, lying up here with nothing to look at but rafters. Tell me something from outside, will you, because Rane only brings reports and the reports are all about worgen." },
       },
       choices = {
         { text = "Renee at the Gallows' End still serves ale nobody can taste.", next = "BACK", reply = "Ha! Renee would sell ale to a gravestone if it paid, and I miss that common room more than I miss my leg.", fx = { affinity = 1 } },
@@ -105,7 +105,7 @@ P:NPC {
           text = "Rane says you got Erland back to the Sepulcher in one piece, which is more than anyone managed for me. If you're collecting deathstalkers who need rescuing, you'll find I'm still available." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not going anywhere, which you'll have gathered." },
+        { id = "h_again", text = "I'm not going anywhere, which you'll have gathered." },
         { id = "h_again2", text = "Please, go on. Talking is the only exercise I'm allowed, and I'm getting very good at it." },
       },
       choices = {

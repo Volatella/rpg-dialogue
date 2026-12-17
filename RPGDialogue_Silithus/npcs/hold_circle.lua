@@ -36,7 +36,7 @@ P:NPC {
   nodes = {
     xpt_bor_wildmane = {
       big = true,
-      lines = { { id = "xpt_bor_wildmane_default", text = "Because we listen to the land, and the land here is screaming about what's buried under it. The crazies want that thing awake, and every druid in the Hold is one more voice telling the world to let it sleep." } },
+      lines = { { id = "xpt_bor_wildmane_default", text = "Put your ear to this ground and you'll hear it screaming about what lies beneath. The crazies want that thing awake, and every druid in the Hold is one more voice telling the world to let it sleep." } },
       choices = {
         { text = "Some cultists might be saved. Not all of them chose this.", next = "BACK", reply = "Huum says the same, and he's wiser than me, so if you find one who wants to come home, bring them to the Hold and we'll see.", fx = { align = { light = 1 } } },
         { text = "Every cultist we find dies. That's all there is to it.", next = "BACK", reply = "You sound like me before my brother sat me down and talked at me for a whole night, but I won't pretend I'll miss many of them.", fx = { affinity = 1, align = { light = -1 } } },
@@ -47,7 +47,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Ha, I'd show you, but the scholars took them off to study, and I only kept the ones with the funniest drawings! There's pages on the wind stones and something called the Abyssal Council, and I'd much rather you burned their camps than read their scribbles." } },
       choices = {
-        { text = "Their writing could reveal their plans. It must be studied.", next = "BACK", reply = "That's what the scholars say too, and they get very cross when I bring them a page with soup on it, so I'll be more careful.", fx = { align = { order = 1 } } },
+        { text = "Their writing could reveal their plans. It must be studied.", next = "BACK", reply = "The scholars say so too, and they get very cross when I bring them a page with soup on it, so I'll be more careful.", fx = { align = { order = 1 } } },
         { text = "Burn the camps, then. Knowledge like that should die with them.", next = "BACK", reply = "Ha, I like the way you think, friend, but Huum would never let me hear the end of it if I burned something the scholars wanted.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -107,7 +107,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Not demons, I think, though your servant is staring at the sand as if it hears something beneath it. Things from the earth and the sky that should not be awake, my brother says, and the land weeps when they are called, so perhaps your creature knows more of it than we do." },
       },
       choices = {
-        { text = "Then we'll stop them before they wake anything else.", next = "BACK", reply = "That's what I like to hear, friend, so go on, and come back with their papers and your hide in one piece.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then we'll stop them before they wake anything else.", next = "BACK", reply = "Music to my ears, friend, so go on, and come back with their papers and your hide in one piece.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'd like to see what they call up.", next = "BACK", reply = "You'd like it less than you think, friend, because the sand shakes for days afterward, and my brother doesn't sleep at all.", fx = { align = { light = -1 } } },
         { text = "That's grim.", next = "BACK" },
       },
@@ -150,8 +150,8 @@ P:NPC {
         { id = "h_dd_geolords", tags = { "news" }, when = { questDone = TODO_QUEST("Twilight Geolords") }, text = "Huum says you struck down the geolords in the western camps, and for once my brother sounded almost cheerful about a killing. The crazies will be a while finding new ones to stand on those rocks and chant." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Huum's busy being serious with the Earth Mother, so I've got time." },
-        { id = "h_again2", text = "Ask away! I like talking more than my brother does." },
+        { id = "h_again", text = "Huum's busy being serious with the Earth Mother, friend, so I've got time." },
+        { id = "h_again2", text = "Talking suits me better than it suits my brother!" },
       },
       choices = {
         { text = "What are the Twilight's Hammer doing to the elements out west?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -186,7 +186,7 @@ P:NPC {
 
     crazies = {
       lines = { { id = "c_default", fx = { learn = { "twilights_hammer" } },
-        text = "Because a cult that wants the world to end is camped next door to the biggest bug nest in Kalimdor, and I don't like those odds. They chant, they build camps around their stones, and they're up to something with the crystals, and nobody else here has the time to find out what." } },
+        text = "A cult that wants the world to end is camped next door to the biggest bug nest in Kalimdor, and I don't like those odds. They chant, they build camps around their stones, and they're up to something with the crystals, and nobody else here has the time to find out what." } },
       choices = {
         { text = "What do you think they're planning?", next = "crazies_plan" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -307,7 +307,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because the spirits of this land are frightened, and they remember a war of light and fire long ago. The cult dances among their bones, and they cannot tell one bright thing from another, so strike the cult hard, but do not burn what you do not need to." } },
+      lines = { { id = "xapala_default", text = "Strike the cult hard, but do not burn what you need not. The spirits of this land are frightened; they remember a war of light and fire long ago, and the cult dances among their bones. They cannot tell one bright thing from another." } },
       choices = {
         { text = "I'll strike only the cult, and leave the land in peace.", next = "BACK", reply = "Then the spirits will know you, and they will not mistake you for the cult when you walk among their bones.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "War leaves scars. I'll not hold back for the land's comfort.", next = "BACK", reply = "War leaves scars, yes, but the land carries them long after the warriors are gone, so think on whose wound it will be.", fx = { align = { light = -1 } } },
@@ -339,7 +339,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "The cult's summonings, which tear at the elements and leave the earth raw, and the swarm, which hollows it out from below. A shaman can soothe the spirits, but a priest can pray for the living who must stand upon such wounded ground." } },
       choices = {
-        { text = "Then I'll pray for them, Huum, and fight beside them.", next = "BACK", reply = "Then you will be a friend to the living and the land both, and I have met very few of those in this desert.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll pray for them, Huum, and fight beside them.", next = "BACK", reply = "A friend to the living and the land both. I have met very few of those in this desert.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wounded ground is fertile ground for shadow. I'd make use of it.", next = "BACK", reply = "I hear the shadow in your voice, priest, and I would ask you to look elsewhere, because this land has suffered enough.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -401,8 +401,8 @@ P:NPC {
         { id = "h_dd_texts", when = { questDone = TODO_QUEST("Secret Communication") }, text = "My brother tells me you have been bringing him the cult's papers by the armful, and he reads them aloud to me at night in a terrible voice. The spirits grow uneasy at the words, but Bor says every page brings us closer to their masters." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, {name}; the spirits have waited this long, and they can wait a little longer." },
-        { id = "h_again2", text = "Go on, {name}. There is time, though less than there was, as the old bulls of the herd always said." },
+        { id = "h_again", text = "The spirits have waited this long, {name}, and they can wait a little longer." },
+        { id = "h_again2", text = "There is time, {name}, though less than there was, as the old bulls of the herd always said." },
       },
       choices = {
         { text = "Can Silithus ever be healed, Huum?", next = "xdruid", when = { class = "DRUID" } },
@@ -530,7 +530,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I hope not, or my work is wasted. Still, a shaman who listens to stone might know whether the stone I'm working wants to be a lie, and I'd value that." } },
       choices = {
         { text = "A lie is a lie, even one told to the cult.", next = "BACK", reply = "You're a hard judge, and perhaps right, but I'd rather tell a lie to a cult than tell the truth at a funeral.", fx = { align = { honor = 1 } } },
-        { text = "A disguise that stops the cult is no sin.", next = "BACK", reply = "That's what I tell myself while I work, and it helps to hear a dwarf say it, since dwarves are honest to a fault.", fx = { align = { honor = -1 } } },
+        { text = "A disguise that stops the cult is no sin.", next = "BACK", reply = "I tell myself so while I work, and it helps to hear a dwarf say it, since dwarves are honest to a fault.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -627,8 +627,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman of the Alliance. The druids say shamans hear the earth as they do, in a rougher dialect, and I'd like to hear that dialect for myself." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk and work at once; I have had a few centuries to practise." },
-        { id = "h_again2", text = "Ask on. My hands don't need my mouth." },
+        { id = "h_again", text = "I can talk and work at once; I have had a few centuries to practise." },
+        { id = "h_again2", text = "My hands don't need my mouth, so talk on." },
       },
       choices = {
         { text = "What do druids want from a smith?", next = "xdruid", when = { class = "DRUID" } },
@@ -683,12 +683,12 @@ P:NPC {
       },
     },
     rogue = {
-      lines = { { id = "r_default", text = "Then you know folk notice the walk long before they notice the coat. Wear my medallion like you've worn it for years, and the stones will never know." } },
+      lines = { { id = "r_default", text = "You know folk notice the walk long before they notice the coat. Wear my medallion like you've worn it for years, and the stones will never know." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     x_mage = {
       lines = {
-        { id = "xm_default", text = "Because the Council's servants can smell a spell the way you'd smell smoke, and a mage hidden behind an illusion might as well carry a lantern on their head. Good cloth, the right medallion and a steady face hide a person better than any magic I know." },
+        { id = "xm_default", text = "Ever smelled smoke from across a camp? That's how the Council's servants smell a spell, and a mage hidden behind an illusion might as well carry a lantern on their head. Good cloth, the right medallion and a steady face hide a person better than any magic I know." },
       },
       choices = {
         { text = "Craft over spellwork, then. This once.", next = "BACK", fx = { affinity = 1 } },
@@ -758,7 +758,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The sands, the hive, and the wall the kaldorei raised to hold back what lies behind it. I was told to remain as long as I must, and so I watch for the day the sands shift again, and I would rather the eyes that watch beside me were patient ones." } },
       choices = {
-        { text = "I'll be patient, then, and watch with you.", next = "BACK", reply = "Then you will watch with me, mortal. It is not idleness, whatever the young ones at the Hold think; it is only waiting with open eyes.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll be patient, then, and watch with you.", next = "BACK", reply = "Watch, then, mortal. It is not idleness, whatever the young ones at the Hold think; it is only waiting with open eyes.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Watching gets nothing done. I'd rather act.", next = "BACK", reply = "Action has its place, mortal, but those who acted too soon a thousand years ago filled the graves at Valor's Rest.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -767,8 +767,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "I have seen it carried into many battles, mortal, and I have seen it carried out again by fewer hands. Time does not care for faith, but it remembers those who keep their promises, and I made one here a thousand years ago that I keep still." } },
       choices = {
-        { text = "Then I'll keep my oaths as you keep yours.", next = "BACK", reply = "Then you and I understand each other. The Brood has kept its oath here for a thousand years, and it has never once been easy.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Promises bind only those foolish enough to make them.", next = "BACK", reply = "Then you have never kept one, mortal, and I would not wish on you the weight of discovering why it matters.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll keep my oaths as you keep yours.", next = "BACK", reply = "We understand each other. The Brood has kept its oath here for a thousand years, and it has never once been easy.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Promises bind only those foolish enough to make them.", next = "BACK", reply = "Spoken like one who has never kept one, mortal. I would not wish on you the weight of discovering why it matters.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -797,7 +797,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Little alone, and much together, as those who stood at the wall learned a thousand years ago. Heal those who hold the line, mortal, and do not let the whispers from beneath the sand persuade you that the dark is kinder." } },
       choices = {
-        { text = "I'll heal those on the line, and close my ears to whispers.", next = "BACK", reply = "Then you will do more good than you know. A heart busy with bandages has no room left for whispers.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll heal those on the line, and close my ears to whispers.", next = "BACK", reply = "More good than you know. A heart busy with bandages has no room left for whispers.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Whispers can be heard without being obeyed. I'll listen.", next = "BACK", reply = "So say all who are eventually persuaded, mortal, and I would rather you did not test that wisdom on my watch.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -815,7 +815,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They see the threads of time that every spell disturbs, as a stone disturbs a pond. You shape the world a little each time you cast, mortal, and the Brood watches every ripple." } },
       choices = {
-        { text = "Then I'll cast carefully, and respect time.", next = "BACK", reply = "Then you are wiser than most mages who come through here. Most of them want to know what the hourglass does when they touch it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll cast carefully, and respect time.", next = "BACK", reply = "Most mages who come through here only want to know what the hourglass does when they touch it. You are not like them.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Time can bend to my will.", next = "BACK", reply = "Time bends to no one's will, mortal, and those who try it learn very quickly how far it bends back.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "That's unsettling.", next = "BACK" },
       },
@@ -827,7 +827,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Something older than your demons, and hungrier, and I see that the one beside you has gone very still at the mention of it. I made my promise a thousand years ago, and I keep it still, and I will not speak more of it to one who bargains with fire, nor to the fire itself." },
       },
       choices = {
-        { text = "I respect your promise, Watcher. I won't pry.", next = "BACK", reply = "Then you have my thanks, and perhaps one day I will tell you what I cannot tell you now.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I respect your promise, Watcher. I won't pry.", next = "BACK", reply = "You have my thanks, and perhaps one day I will tell you what I cannot tell you now.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your secrets won't stay secret forever.", next = "BACK", reply = "They will not, mortal, because a promise held for a thousand years is not one I will let slip to you.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll leave you to your watch.", next = "BACK" },
       },
@@ -855,8 +855,8 @@ P:NPC {
           text = "A hunter. You read the tracks of beasts, mortal, but can you read the tracks of the hive, which move beneath the sand and remember?" },
       },
       again = {
-        { id = "h_again", text = "Ask, then. I have waited a thousand years; I can wait a little longer." },
-        { id = "h_again2", text = "Speak. The hive will not stop for us, but I will." },
+        { id = "h_again", text = "I have waited a thousand years; I can wait a little longer." },
+        { id = "h_again2", text = "This hive will not stop for us, but I will." },
       },
       choices = {
         { text = "What does the land fear behind the Scarab Wall?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -908,7 +908,7 @@ P:NPC {
     },
     hive = {
       lines = { { id = "h_default2", fx = { learn = { "silithid_hives", "ahn_qiraj" } },
-        text = "Because the hives are the city's breath, and they are breathing faster. Behind the wall at Ahn'Qiraj, the Qiraji plan for war, and the silithid are only the first of their servants to stir." } },
+        text = "The hives are the city's breath, and they are breathing faster. Behind the wall at Ahn'Qiraj, the Qiraji plan for war, and the silithid are only the first of their servants to stir." } },
       choices = {
         { text = "The Qiraji?", next = "hive_qiraji" },
         { text = "I have another question for you.", next = "BACK" },

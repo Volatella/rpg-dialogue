@@ -60,7 +60,7 @@ P:NPC {
     q7_still2 = {
       lines = { { id = "q7_still2_l", text = "From dusk until the fishing boats go out, if the horns are worth it. Last week a Blackrock scout stood beside me for a quarter of an hour, counting the boats, and never knew I was there. Could you do as much?" } },
       choices = {
-        { text = "I've done it in the shadows of Stormwind.", next = "BACK", when = { class = "ROGUE" }, reply = "Then you'll do. Come and stand a night with me when you tire of locks." },
+        { text = "I've done it in the shadows of Stormwind.", next = "BACK", when = { class = "ROGUE" }, reply = "Good. Come and stand a night with me when you tire of locks." },
         { text = "Elune gave us the stillness. I could.", next = "BACK", when = { race = "NightElf" }, reply = "She did, sister or brother, and most of our kin have forgotten how to use it." },
         { text = "Not for a quarter of an hour, no.", next = "BACK", reply = "Few can. That is why so few last in my trade." },
       },
@@ -76,7 +76,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Keep it brief." },
-        { id = "h_again2", text = "Ask, then. The orcs aren't going anywhere tonight." },
+        { id = "h_again2", text = "The orcs aren't going anywhere tonight." },
       },
       choices = {
         { text = "What are the Horns of Nez'ra?", next = "horns" },
@@ -146,7 +146,7 @@ P:NPC {
       },
     },
     he_more = {
-      lines = { { id = "hem_default", text = "Then you'll get very good at it, and Lakeshire will thank you for every one. The Manor rewards those who serve it, and it remembers names." } },
+      lines = { { id = "hem_default", text = "You'll get very good at it, and Lakeshire will thank you for every one. The Manor rewards those who serve it, and it remembers names." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "blackrock" } } } },
     },
 
@@ -229,7 +229,7 @@ P:NPC {
           text = "You have such a big beard! Is it heavy? Can you hide things in it? Shawn says dwarves keep their lunch in their beards." },
       },
       again = {
-        { id = "h_again", text = "What else? Effsee is listening, she's very smart." },
+        { id = "h_again", text = "Effsee is listening too, she's very smart." },
         { id = "h_again2", text = "Do you want to know more stuff? I know lots of stuff." },
       },
       choices = {
@@ -386,11 +386,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Softly, now." },
-        { id = "h_again2", text = "Ask away, the fish aren't listening anyway." },
+        { id = "h_again2", text = "Fish aren't listening anyway, so talk freely." },
       },
       choices = {
         { text = "Have you ever caught anything?", next = "caught" },
-        { text = "Why fish here, of all places?", next = "why" },
+        { text = "Fishing, with orcs across the lake?", next = "why" },
         { text = "What bait are you using?", next = "bait" },
         { text = "Does all that hammering on the bridge bother the fish?", next = "bridge" },
         { text = "Try a lure from Vernon Hale. It works for me.", next = "lure", when = { profession = "Fishing" } },
@@ -410,7 +410,7 @@ P:NPC {
 
     why = {
       big = true,
-      lines = { { id = "wh_default", text = "Because it's quiet, and the lake doesn't care about orcs or gnolls or broken bridges. The marshal says every man should be on the wall, but I say somebody's got to keep the fish honest." } },
+      lines = { { id = "wh_default", text = "Somebody's got to keep the fish honest. The lake doesn't care about orcs or gnolls or broken bridges, and it's quiet out there. The marshal says every man should be on the wall." } },
       choices = {
         { text = "The marshal's right. Lakeshire needs every man.", next = "wh_more", fx = { align = { order = 1 } } },
         { text = "A man's time is his own. Fish on.", next = "wh_more", fx = { align = { order = -1 } } },
@@ -486,7 +486,7 @@ P:NPC {
     },
     e3_trout2 = {
       lines = {
-        { id = "e3_trout2_l0", text = "That's what keeps me coming down here, every morning, when the Marshal says I ought to be carrying planks. One day that thumbprint's going to get hungry at the wrong moment, and then all of Lakeshire will hear about it." },
+        { id = "e3_trout2_l0", text = "It keeps me coming down here, every morning, when the Marshal says I ought to be carrying planks. One day that thumbprint's going to get hungry at the wrong moment, and then all of Lakeshire will hear about it." },
       },
       choices = {
         { text = "I hope I'm there to see it. Something else.", next = "BACK" },

@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.34.0 (2026-12-17): Small Hours
+- Many NPCs answer in their own voice instead of the same "Because..." cadence.
+
 ## 1.33.0 (2026-12-17): Tales by the Fire
 - New branches for quieter NPCs.
 

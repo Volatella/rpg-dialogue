@@ -161,7 +161,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've bundles to count and deadlines to meet. Talk quickly, and keep your spirits away from the timber." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it; daylight's money." },
+        { id = "h_again", text = "Be quick about it; daylight's money." },
         { id = "h_again2", text = "If you're still here, you'd better make it count." },
       },
       choices = {

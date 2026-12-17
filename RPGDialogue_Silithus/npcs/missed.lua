@@ -44,7 +44,7 @@ P:NPC {
         { id = "x8_nest2_1", text = "Measure it, first, so that Nestor doesn't sulk, and then calculate exactly how much powder it would take to topple it, purely as an academic exercise. The answer is more powder than exists in Kalimdor, which I find tremendously comforting." },
       },
       choices = {
-        { text = "Comforting? Why?", next = "BACK", reply = "Because it means nobody else could topple it either, and I like knowing where the limits are." },
+        { text = "Comforting? Why?", next = "BACK", reply = "It means nobody else could topple it either, and I like knowing where the limits are." },
       },
     },
     x8_after = {
@@ -81,7 +81,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes, what else? I can talk and measure powder, as long as I don't do it near a candle." },
-        { id = "h_again2", text = "Go on, I'm listening with at least one ear." },
+        { id = "h_again2", text = "I'm listening with at least one ear." },
       },
       choices = {
         { text = "How do you collapse a hive tunnel?", next = "collapse" },
@@ -225,7 +225,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Scout Azenel, of the Cenarion Circle. Commander Mar'alith wants to know what Hive'Zora is breeding, and somebody had to come inside to count, so here I am among the eggs." } },
       again = {
         { id = "h_again", text = "More? Then whisper it, and keep one eye on the tunnel behind you." },
-        { id = "h_again2", text = "Ask, but softly." },
+        { id = "h_again2", text = "Keep your voice soft." },
       },
       choices = {
         { text = "What have you seen in here?", next = "seen" },
@@ -374,7 +374,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Scout Landion, of the Cenarion Circle. Hive'Regal is the largest of the three hives and the nearest to the Scarab Wall, and the Commander wished to know why, so I was sent to stand in the dark and find out." } },
       again = {
         { id = "h_again", text = "Something else? Quietly." },
-        { id = "h_again2", text = "Ask, between patrols." },
+        { id = "h_again2", text = "Between patrols, I have a moment." },
       },
       choices = {
         { text = "What makes Hive'Regal different?", next = "different" },

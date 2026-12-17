@@ -56,7 +56,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind, High Executor.", next = "BACK" } },
     },
     op_argent_dawn_r3 = {
-      lines = { { id = "opad_r3", text = "Then you'll like them, and I'll not argue with you. Healing the land is slow work, though, and the Bulwark needs fast work this season." } },
+      lines = { { id = "opad_r3", text = "You'll like them, and I'll not argue with you. Healing the land is slow work, though, and the Bulwark needs fast work this season." } },
       choices = { { text = "Let's speak of something else, High Executor.", next = "BACK" } },
     },
     xpt_forsaken = {
@@ -70,7 +70,7 @@ P:NPC {
     },
     xcl_strat = {
       big = true,
-      lines = { { id = "xcl_strat_default", text = "Then you've done what the Dark Lady's armies couldn't, and Undercity will be calling it policy by supper. Baron Rivendare served Kel'Thuzad in life before he ever served him in death, and I knew men who sat at his table, so I'll not pretend there's anything personal in it, except that there is." } },
+      lines = { { id = "xcl_strat_default", text = "You've done what the Dark Lady's armies couldn't, and Undercity will be calling it policy by supper. Baron Rivendare served Kel'Thuzad in life before he ever served him in death, and I knew men who sat at his table, so I'll not pretend there's anything personal in it, except that there is." } },
       choices = {
         { text = "The Dark Lady should hear it first. It was her war.", next = "BACK", reply = "It was, and she'll hear it, though I'll make sure the Bulwark's name comes up in the telling.", fx = { align = { order = 1 } } },
         { text = "Let Undercity squabble over the credit. The Bulwark knows the truth.", next = "BACK", reply = "The Bulwark does, and the Bulwark doesn't need a parade. Good work, {class}.", fx = { affinity = 1, align = { order = -1 } } },
@@ -183,7 +183,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Make it useful, and make it quick." },
-        { id = "h_again2", text = "Go on, the wall can spare me for another minute." },
+        { id = "h_again2", text = "The wall can spare me for another minute." },
       },
       choices = {
         { text = "Northridge burned. Was it worth it?", next = "dd_termites", when = { questDone = TODO_QUEST("A Plague Upon Thee") } },
@@ -218,7 +218,7 @@ P:NPC {
     play = {
       big = true,
       lines = {
-        { id = "p_default", text = "Because I have one wall and not nearly enough soldiers for two wars. The Crusade would kill every Forsaken and the Scourge would kill everything, so while they're busy killing each other, they aren't killing us." },
+        { id = "p_default", text = "With arithmetic, and not very well. I have one wall and not nearly enough soldiers for two wars. The Crusade would kill every Forsaken and the Scourge would kill everything, so while they're busy killing each other, they aren't killing us." },
       },
       choices = {
         { text = "Clever.", next = "BACK", reply = "It is, and it keeps my soldiers on the wall instead of in the ground.", fx = { affinity = 2, align = { honor = -1 } } },
@@ -485,7 +485,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because it turned from me first, and from every soul in Lordaeron when the plague came. You went back to it, and I find that either very brave or very foolish, and I haven't decided which, though I'll grant it takes nerve." } },
+      lines = { { id = "xfpala_default", text = "It turned from me first, and from every soul in Lordaeron when the plague came. You went back to it, and I find that either very brave or very foolish. I haven't decided which, though I'll grant it takes nerve." } },
       choices = {
         { text = "It didn't turn from us. We have to reach for it.", next = "BACK", reply = "Reach, then, and tell me what you find. I reached once and came back empty.", fx = { align = { light = 1 } } },
         { text = "Perhaps you're right, and I'm only stubborn.", next = "BACK", reply = "Stubborn's no sin, {class}, not out here. It's kept me on this wall longer than faith ever did.", fx = { align = { light = -1 } } },
@@ -526,7 +526,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Not directly, or the Cult would have been washed out of Andorhal long ago. But the water spirits run under every field in the west, and Apothecary Dithers thinks the counter agent spreads further if it's poured where they still move. If you can find such a place, tell me, and I'll send the next sample there." } },
       choices = {
-        { text = "I'll find where the water still runs clean.", next = "BACK", reply = "Then you'll be doing more than Dithers can, and I'll make sure he knows it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll find where the water still runs clean.", next = "BACK", reply = "Dithers can't manage that much, and I'll make sure he knows you did.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Pour it anywhere. The spirits can sort it out.", next = "BACK", reply = "The spirits might not, and the Dawn would hear of it. Mind where you pour, {class}.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, priestess.", next = "BACK" },
       },
@@ -597,7 +597,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I would rather you fetched them at all; most volunteers come back with excuses. The cauldron guardians watch the front of each pot, so a careful thief who comes in from behind and fills a vial will spare the Bulwark a long week of burying." } },
       choices = {
         { text = "No glory in sneaking, but it works.", next = "BACK", reply = "It does, and the Society won't ask how you got the vials. Neither will I.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'd rather cut the guardians down in the open.", next = "BACK", reply = "Then you'll fight them all at once, and I'll have to send someone to collect you. Suit yourself.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather cut the guardians down in the open.", next = "BACK", reply = "All at once, then, and I'll have to send someone to collect you. Suit yourself.", fx = { align = { honor = 1 } } },
         { text = "Understood. Let's talk of something else.", next = "BACK" },
       },
     },
@@ -606,7 +606,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Fire would scatter the plague on the wind, and the Bulwark would breathe it by morning. No, we need the samples and the apothecaries' patience, and then we turn the brew back on the Scourge and let it choke on what it made." } },
       choices = {
         { text = "Then fire waits. Patience kills more cleanly.", next = "BACK", reply = "Good. Derrington says the agent's three days off, and I'd rather wait three days than breathe that smoke for a month.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Burn them anyway. I won't wait on apothecaries.", next = "BACK", reply = "Then you'll answer to Derrington when the wind turns. Burn far from the wall, at least.", fx = { align = { order = -1 } } },
+        { text = "Burn them anyway. I won't wait on apothecaries.", next = "BACK", reply = "Derrington will hear of it when the wind turns. Burn far from the wall, at least.", fx = { align = { order = -1 } } },
         { text = "Very well. Something else.", next = "BACK" },
       },
     },
@@ -752,7 +752,7 @@ P:NPC {
       choices = { { text = "I have another question for you, Apothecary.", next = "BACK" } },
     },
     op_peace_r3 = {
-      lines = { { id = "oppc_r3", text = "Because one day one of them might say yes, and I'd like to be there to see the look on Arbington's face." } },
+      lines = { { id = "oppc_r3", text = "I would very much like to be standing there to see the look on Arbington's face, the day one of them finally says yes." } },
       choices = { { text = "Let me take this another way, Apothecary.", next = "BACK" } },
     },
     xcl_scholo = {
@@ -938,7 +938,7 @@ P:NPC {
     },
     agent_quick = {
       lines = {
-        { id = "aq_default", text = "Because anything strong enough to quicken a reaction is strong enough to quicken itself right out of usefulness. It's like the living, really, burning bright and going off in no time at all." },
+        { id = "aq_default", text = "Rather like the living, really: burning bright and going off in no time at all. Anything strong enough to quicken a reaction is strong enough to quicken itself right out of usefulness." },
       },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
@@ -1066,7 +1066,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Weldon took lessons from the finest fencing master in Lordaeron and spent them admiring his reflection in the blade. Find my deeds, and you'll have done more with a sword in a week than he has in his whole life." } },
       choices = {
-        { text = "I won't draw steel on a man over an inheritance.", next = "BACK", reply = "Then you'll never be rich, which is a pity. Find the deeds and leave the swords to Weldon.", fx = { align = { honor = 1 } } },
+        { text = "I won't draw steel on a man over an inheritance.", next = "BACK", reply = "A pity. Men like that never get rich. Find the deeds and leave the swords to Weldon.", fx = { align = { honor = 1 } } },
         { text = "A sword's worth what it's paid. Name your price, Barov.", next = "BACK", reply = "A mercenary! How very sensible. I'll pay well, and I'll pay on time, which is more than my father did.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Barov?", next = "BACK" },
       },
@@ -1248,7 +1248,7 @@ P:NPC {
       },
       choices = {
         { text = "Deeds first, then. Your coin, your order.", next = "BACK", reply = "Exactly so. Deeds first, and I'll want to watch his face.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I don't kill on command, Barov.", next = "BACK", reply = "Then you'll never get rich in Lordaeron. Find the deeds and leave the killing to me.", fx = { affinity = -1, align = { honor = 1 } } },
+        { text = "I don't kill on command, Barov.", next = "BACK", reply = "Nobody gets rich in Lordaeron that way. Find the deeds and leave the killing to me.", fx = { affinity = -1, align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1327,7 +1327,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "I miss knowing every face in the line, but I don't miss what the old Horde fought for. Here a human, a dwarf and an orc hold the same ground against the same dead, and I've never felt cleaner in battle." } },
       choices = {
-        { text = "Holding the line side by side is all the honour I need.", next = "BACK", reply = "Then you're as much an orc as any I knew. Hold it with me.", fx = { align = { order = 1 } } },
+        { text = "Holding the line side by side is all the honour I need.", next = "BACK", reply = "As much an orc as any I knew. Hold it with me.", fx = { align = { order = 1 } } },
         { text = "Lines are for soldiers. I fight best alone, and fast.", next = "BACK", reply = "Fast and alone, like I used to fight, and I've the scars to show what it cost. Watch yourself, {class}.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Garush.", next = "BACK" },
       },
@@ -1406,7 +1406,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken, at the Bulwark. I fought the Light's knights in the Second War, and now one of the dead carries it beside me against the Scourge, and the world has turned stranger than any shaman foretold." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Ask it plain, and I'll answer plain, the way orcs always have." },
+        { id = "h_again", text = "Put it plain, {class}, and I'll answer plain, the way orcs always have." },
         { id = "h_again2", text = "Something more? Ask it, I'm here at the wall until the sun goes down." },
       },
       choices = {
@@ -1431,7 +1431,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than for a loud one, for cauldron guards and Scarlet scouts alike die easier when they don't see it coming. I was a loud blade all my life, and I've buried friends who'd still be breathing if we'd learned your way sooner." } },
+      lines = { { id = "xrogue_default", text = "Better than a loud one, for cauldron guards and Scarlet scouts alike die easier when they don't see it coming. I was a loud blade all my life, and I've buried friends who'd still be breathing if we'd learned your way sooner." } },
       choices = {
         { text = "I still fight with honor, even unseen.", next = "BACK", reply = "Good. Honour doesn't need an audience, only a clean blade.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honor is for the living. The dead get no warning.", next = "BACK", reply = "Maybe not, and maybe that's right out here. I've buried enough honourable friends to stop arguing.", fx = { align = { honor = -1 } } },
@@ -1450,8 +1450,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the Dawn looks at the enemy and not the weapon, and I'm trying to learn that lesson late in life. Turn that power of yours on the Scourge and I'll stand beside you, but if it turns on the living, I'll be the first to stop you." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the Dawn looks at the enemy and not the weapon, though it's harder when the weapon stands at your heel and stinks of the blood my people drank. Turn that thing on the Scourge and I'll stand beside you, but if it turns on the living, I'll be the first to stop it." },
+        { id = "xlock_default", text = "I'm trying to learn the Dawn's lesson late in life: look at the enemy, not the weapon. Turn that power of yours on the Scourge and I'll stand beside you. Turn it on the living, and I'll be the first to stop you." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Dawn looks at the enemy, not the weapon. It is harder when the weapon stands at your heel and stinks of the blood my people drank. Turn that thing on the Scourge and I'll stand beside you, but if it turns on the living, I'll be the first to stop it." },
       },
       choices = {
         { text = "Fair. If I ever fall to it, stop me.", next = "BACK", reply = "I will, and I'll do it cleanly. Fair is fair.", fx = { affinity = 1, align = { light = 1 } } },

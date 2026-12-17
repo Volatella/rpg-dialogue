@@ -44,7 +44,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Something chose you, I think. The Light chooses some and others are chosen differently, and I pray for all of them." } },
       choices = {
         { text = "A paladin's strength comes from his oath, faithfully kept.", next = "BACK", reply = "It does. Break the oath, and you'll find the Light grows quiet around you.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "An oath is only words; strength is what matters.", next = "BACK", reply = "Then you've not yet stood in the Light when words were all you had.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "An oath is only words; strength is what matters.", next = "BACK", reply = "Strength fails too, child. You've not yet stood in the Light when words were all you had.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then pray for me too, Brother. I'll gladly take it.", next = "BACK", reply = "Gladly, and every morning, by name. Whatever chose you, I hope it chose well.", fx = { align = { light = 1 } } },
         { text = "I chose myself, Brother. No one chose me.", next = "BACK", reply = "Perhaps you did, and that takes its own kind of courage. I'll pray for you all the same, if you'll allow it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -54,7 +54,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "It favours those who protect, and a warrior who holds the line for others is doing the Light's work, whether they pray or not. I've seen the sword do more good in Northshire than a dozen sermons." } },
       choices = {
-        { text = "Then I'll fight for those who can't.", next = "BACK", reply = "Then you're closer to the Light than you know, and I'll be proud to stand beside you.", fx = { align = { light = 1 } } },
+        { text = "Then I'll fight for those who can't.", next = "BACK", reply = "You're closer to the Light than you know, and I'll be proud to stand beside you.", fx = { align = { light = 1 } } },
         { text = "I fight for myself. The Light can watch.", next = "BACK", reply = "It does watch, child, and it's patient with you. So am I, and I'll be here on the day you find you're fighting for more than yourself.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Brother.", next = "BACK" },
       },
@@ -66,7 +66,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I believe the Light cares for all that lives, and a hunter who takes life with care honours it. Your {pet} is a living thing in your keeping, child, so remember that you answer for it." },
       },
       choices = {
-        { text = "I take only what I need, Brother.", next = "BACK", reply = "Then you honour it, and I'm glad to hear it. Walk gently in the woods.", fx = { align = { light = 1 } } },
+        { text = "I take only what I need, Brother.", next = "BACK", reply = "Then the Light walks with you. A hunter who takes only what's needed honours it. Walk gently in the woods.", fx = { align = { light = 1 } } },
         { text = "The woods are full. Taking more won't harm them.", next = "BACK", reply = "They're full until they aren't, and then the farms go hungry. Take a little less, for the Light's sake and theirs.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -92,8 +92,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because the Light never stops reaching for anyone, and I'd be a poor priest if I stopped reaching with it. Drusilla La Salle calls me a fool for it, but I've seen her students come back to the Light more than once." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because the Light never stops reaching for anyone, and I'd be a poor priest if I stopped reaching with it, even with that creature staring at me while I pray. Drusilla La Salle calls me a fool for it, but I've seen her students come back to the Light more than once." },
+        { id = "xlock_default", text = "I'd be a poor priest if I stopped reaching, when the Light never stops reaching for anyone. Drusilla La Salle calls me a fool for it, but I've seen her students come back to the Light more than once." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The Light never stops reaching for anyone, even with that creature staring at me while I pray, and I'd be a poor priest if I stopped reaching with it. Drusilla La Salle calls me a fool for it, but I've seen her students come back to the Light more than once." },
       },
       choices = {
         { text = "Keep praying, Brother. I may need it one day.", next = "BACK", reply = "I'll be here when that day comes, and I'll not ask what brought you. The chapel door is never barred, not even at night.", fx = { align = { light = 1 } } },
@@ -144,8 +144,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I sense no curse on you, only the spirits you walk with. The Light chose me, and something chose you, I think." },
       },
       again = {
-        { id = "h_again", text = "What else weighs on you? Speak it, and we'll see whether the Light has an answer." },
-        { id = "h_again2", text = "Go on; the practice swords can wait a while." },
+        { id = "h_again", text = "Something still weighs on you? Speak it, and we'll see whether the Light has an answer." },
+        { id = "h_again2", text = "The practice swords can wait a while." },
       },
       choices = {
         { text = "Do you think the Light and nature are the same?", next = "druid_q", when = { class = "DRUID" } },
@@ -178,7 +178,7 @@ P:NPC {
       choices = {
         { text = "That's a lot to ask of anyone.", next = "light_ask", fx = { trait = { skeptical = 1 } } },
         { text = "I can do that.", next = "BACK", reply = "Then you're already on the road, and I'll be glad to walk a little of it with you.", fx = { align = { light = 2 }, trait = { pious = 1 }, affinity = 1 } },
-        { text = "Mercy that costs me is a price I won't pay.", next = "BACK", reply = "Then you've a long way to go, and I'll not judge you for it yet. I wasn't born merciful either.", fx = { align = { light = -2 } } },
+        { text = "Mercy that costs me is a price I won't pay.", next = "BACK", reply = "A long way to go, then, and I'll not judge you for it yet. I wasn't born merciful either.", fx = { align = { light = -2 } } },
       },
     },
     light_ask = {
@@ -241,7 +241,7 @@ P:NPC {
         { id = "ah_default", text = "It broke in the north, with Lordaeron, but not here. Oaths outlast orders if you keep them, and I keep mine every morning on this floor." },
       },
       choices = {
-        { text = "Then I'll keep my oath the same way.", next = "BACK", reply = "Then you'll be in good company on this floor, and I'll be glad of it. Every morning, mind.", fx = { learn = { "northshire_abbey" }, align = { order = 1 } } },
+        { text = "Then I'll keep my oath the same way.", next = "BACK", reply = "You'll be in good company on this floor, and I'll be glad of it. Every morning, mind.", fx = { learn = { "northshire_abbey" }, align = { order = 1 } } },
         { text = "An oath to a broken order seems a waste to me.", next = "BACK", reply = "An oath isn't kept for the order, it's kept for the people the order swore to protect. They're still here, and so am I.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -269,7 +269,7 @@ P:NPC {
     },
     lordaeron = {
       lines = {
-        { id = "lo_default", text = "Then you've seen what the Silver Hand couldn't save. I pray for the north every morning. I'll add your name, if you'll let me." },
+        { id = "lo_default", text = "Lordaeron. You've seen what the Silver Hand couldn't save. I pray for the north every morning. I'll add your name, if you'll let me." },
       },
       choices = {
         { text = "Please do.", next = "BACK", reply = "I will, every morning, alongside the rest. The north hasn't been forgotten here.", fx = { affinity = 2, align = { light = 1 } } },

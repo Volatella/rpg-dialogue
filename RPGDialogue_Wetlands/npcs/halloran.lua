@@ -108,8 +108,8 @@ P:NPC {
           text = "A hunter! If you've skins to sell, you've come to the right man, and if your beast's hungry, the scraps are behind the shed." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've hides soaking and they don't like waiting." },
-        { id = "h_again2", text = "Ask away. Tanning's slow work, so I've time to talk." },
+        { id = "h_again", text = "I've hides soaking, friend, and they don't like waiting." },
+        { id = "h_again2", text = "Tanning's slow work, so there's time to talk." },
       },
       choices = {
         { text = "What makes Wetlands crocolisk so prized?", next = "crocs" },
@@ -149,7 +149,7 @@ P:NPC {
       },
       choices = {
         { text = "A keen boy shouldn't be sent after crocs alone.", next = "BACK", reply = "Don't you think I've told myself that every night since? I sent him because I'd done it at his age, and I forgot how lucky I was.", fx = { align = { light = 1 } } },
-        { text = "Hard trade, hard lessons. He'll be better for it.", next = "BACK", reply = "That's what my old master told me, and he was right, though I'd rather the lesson hadn't come with quite so many teeth in it.", fx = { align = { light = -1 } } },
+        { text = "Hard trade, hard lessons. He'll be better for it.", next = "BACK", reply = "My old master told me the same, and he was right, though I'd rather the lesson hadn't come with quite so many teeth in it.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

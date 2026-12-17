@@ -124,8 +124,8 @@ P:Pool {
   },
   choices = {
     { text = "Show me.", next = "BUSINESS" },
-    { text = "Hoard your windstones. Prices will only rise.", next = "END", reply = "That's what the smart money says. I hate that the smart money is right.", fx = { align = { order = -1 } } },
-    { text = "Sell them fairly. The isle needs them circulating.", next = "END", reply = "That's what the Council says, and my conscience agrees, more's the pity.", fx = { align = { order = 1 } } },
+    { text = "Hoard your windstones. Prices will only rise.", next = "END", reply = "The smart money says so. I hate that the smart money is right.", fx = { align = { order = -1 } } },
+    { text = "Sell them fairly. The isle needs them circulating.", next = "END", reply = "Fairly it is, then; the Council agrees, and so does my conscience, more's the pity.", fx = { align = { order = 1 } } },
   },
   topics = {
     luminarian = { { id = "t_xlumin", text = "The great magesmith. Half the patterns I sell still carry his marks, whether the smith knows it or not." } },

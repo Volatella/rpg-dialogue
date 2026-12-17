@@ -60,7 +60,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? I'll be here sorting bolts until the moon is up." },
-        { id = "h_again2", text = "Go on. The cloth isn't going anywhere, more's the pity." },
+        { id = "h_again2", text = "The cloth isn't going anywhere, more's the pity." },
       },
       choices = {
         { text = "Why does Darnassus need so much cloth?", next = "shortage" },
@@ -128,7 +128,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "wy_default", text = "Because you'll earn the gratitude of night elves everywhere, friend, and gratitude is a currency here, whatever the goblins think. And because someone in Ashenvale is cold tonight." },
+        { id = "wy_default", text = "Someone in Ashenvale is cold tonight, friend. And you'll earn the gratitude of night elves everywhere, which is a currency here, whatever the goblins think." },
       },
       choices = {
         { text = "That's reason enough for me.", next = "BACK", reply = "Then Elune keep you, and keep whoever ends up wrapped in the cloth you bring. Ashenvale will be a little warmer for it.", fx = { align = { light = 1 } } },

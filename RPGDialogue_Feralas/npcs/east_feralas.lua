@@ -52,9 +52,9 @@ P:NPC {
           text = "News from Stonetalon? Keeper Albagorm's work in the Charred Vale is close to my heart, because a burned forest is a wound to all of us." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask, traveller? Speak plainly; Thalanaar has no time for riddles while the Woodpaw sharpen their spears." },
-        { id = "h_again2", text = "Speak, then. The road can wait a little while." },
-        { id = "h_again_b1", text = "Ask, friend. A quiet post gives a sentry a great deal of time for talk." },
+        { id = "h_again", text = "Plainly, traveller; Thalanaar has no time for riddles while the Woodpaw sharpen their spears." },
+        { id = "h_again2", text = "The road can wait a little while." },
+        { id = "h_again_b1", text = "A quiet post gives a sentry a great deal of time for talk, friend." },
       },
       choices = {
         { text = "Who were Heralath and Lonebrow?", next = "lonebrow" },
@@ -179,7 +179,7 @@ P:NPC {
           reply = "No, it doesn't, and I won't pretend the bargain is even. But it's one more brave soul than the Sentinels were counting on, and I've learned to be grateful for those.",
           fx = { align = { light = -1 }, opinion = { alliance = "distrust" } } },
         { text = "Lonebrow's sacrifice is what an alliance means.", next = "BACK",
-          reply = "That's what I tell them, and it's why his journal stays on my shelf instead of going to Darnassus. Thank you for understanding it.",
+          reply = "I tell them so, and it's why his journal stays on my shelf instead of going to Darnassus. Thank you for understanding it.",
           fx = { affinity = 1, align = { light = 1 }, opinion = { alliance = "trust" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -284,7 +284,7 @@ P:NPC {
           text = "The sprite darters you brought out are flying again over the lake. Kindal cried, though she'll tell you it was the smoke." },
       },
       again = {
-        { id = "h_again", text = "What else? Lower than that; the wind runs downhill to their camp, and it carries every word." },
+        { id = "h_again", text = "Lower than that; the wind runs downhill to their camp, and it carries every word." },
         { id = "h_again2", text = "Quickly, then." },
         { id = "h_again_b1", text = "Still here? Then ask, and watch the ridge while you do." },
       },
@@ -341,7 +341,7 @@ P:NPC {
       big = true,
       lines = { { id = "cw_default", text = "Power, Kindal thinks, or spite against the forest that won't bow to them. I don't care why anymore. Some of my sisters say we should try to reason with their elders; I say an arrow is the only reason they'll hear." } },
       choices = {
-        { text = "Then let arrows do the talking.", next = "BACK", reply = "Then you and I agree, and Kindal can keep her patience while we keep our bows strung.", fx = { align = { light = -1 } } },
+        { text = "Then let arrows do the talking.", next = "BACK", reply = "We agree, you and I, and Kindal can keep her patience while we keep our bows strung.", fx = { align = { light = -1 } } },
         { text = "Try reasoning first. Not all of them choose this.", next = "BACK", reply = "Kindal would like you, and perhaps she is right, but I have seen the cages, and I have run out of reasons to talk.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

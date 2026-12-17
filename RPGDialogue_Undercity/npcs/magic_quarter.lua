@@ -55,7 +55,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Be quick, because the candles burn down and the wards with them." },
-        { id = "h_again2", text = "Go on. I'm listening, though half my mind is on the circle behind you." },
+        { id = "h_again2", text = "I'm listening, though half my mind is on the circle behind you." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "What else? You've a voice like a student who's about to ask something useful for once." },
       },
       choices = {
@@ -76,7 +76,7 @@ P:NPC {
 
     summons = {
       lines = {
-        { id = "su_default", text = "Because you're ready for a voidwalker, and the others are content to let a student find that out by accident. A creature of the void, summoned and not mastered, will tear you apart, so I'd rather you learn it from the man who knows the method." },
+        { id = "su_default", text = "Voidwalkers. You're ready for one, and the others are content to let a student find that out by accident. A creature of the void, summoned and not mastered, will tear you apart, and I'd rather you learn the method from the man who knows it." },
         { id = "su_done", when = { questDone = TODO_QUEST("Creature of the Void") }, text = "To teach you the voidwalker, which you've now learned, or nearly. You've done what I asked so far, and that alone sets you apart from most of the pupils Ageron sends up the road." },
       },
       choices = {
@@ -119,7 +119,7 @@ P:NPC {
 
     binding = {
       lines = {
-        { id = "bi_default", text = "Then you know the shape of it: the runes, the circle of summoning below us, and the moment the thing first realises who holds the leash. Don't hesitate at that moment, because it will notice." },
+        { id = "bi_default", text = "You know the shape of it, then: the runes, the circle of summoning below us, and the moment the thing first realises who holds the leash. Don't hesitate at that moment, because it will notice." },
         { id = "bi_active", when = { questActive = TODO_QUEST("The Binding") }, text = "Take the runes to the circle, draw the thing out, and when it rises, beat it down with steel and spell until it understands. When it's subdued it is indentured to you, and I'll show you how to call it again." },
       },
       choices = {
@@ -186,7 +186,7 @@ P:NPC {
     },
 
     allow = {
-      lines = { { id = "al_default", text = "Because the Scourge doesn't fight fair, and neither does the Scarlet Crusade, and the Dark Lady has no patience for scruples she can't afford. A demon that dies for us is one less Forsaken who has to." } },
+      lines = { { id = "al_default", text = "Ask any Deathguard who's faced the Scarlet Crusade whether fairness wins fights. The Scourge doesn't fight fair either, and the Dark Lady has no patience for scruples she can't afford. A demon that dies for us is one less Forsaken who has to." } },
       choices = {
         { text = "Do the apothecaries approve of you?", next = "allow_apoth" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -266,7 +266,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Good, because questions are cheaper than mistakes." },
-        { id = "h_again2", text = "Go on, I'm still here, and I'm always still here." },
+        { id = "h_again2", text = "I'm still here, and I'm always still here. Ask." },
       },
       choices = {
         { text = "A pact with a demon should be honoured to the letter.", next = "BACK", reply = "To the letter, yes, and read twice, because they certainly will.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -287,7 +287,7 @@ P:NPC {
     },
 
     careful = {
-      lines = { { id = "ca_default", text = "Because every spell we cast is a contract, and the other party reads the small print far more closely than we do. I've seen a warlock lose his voice for a year over one misplaced syllable." } },
+      lines = { { id = "ca_default", text = "I once saw a warlock lose his voice for a year over a single misplaced syllable. Every spell we cast is a contract, you see, and the other party reads the small print far more closely than we do." } },
       choices = {
         { text = "Then the rules are worth keeping exactly.", next = "BACK", reply = "They are, and I'll make a warlock of you yet. Read every syllable twice.", fx = { align = { order = 1 } } },
         { text = "Rules are for those without the will to bend them.", next = "BACK", reply = "Then I'll remember your name when you lose your voice, and I'll write it on my list of cautionary tales.", fx = { align = { order = -1 } } },
@@ -297,7 +297,7 @@ P:NPC {
 
     curses = {
       lines = {
-        { id = "cu_default", text = "Then you're saying them like threats, and a curse isn't a threat, it's a statement of fact about the future. Say it as calmly as you'd tell a man the time, and the Nether will do the rest." },
+        { id = "cu_default", text = "You're saying them like threats, and a curse isn't a threat, it's a statement of fact about the future. Say it as calmly as you'd tell a man the time, and the Nether will do the rest." },
         { id = "cu_orc", when = { race = "Orc" }, text = "Then you're shouting them, which is how your people were taught, and the Nether hears a shout as an invitation. Say it as calmly as you'd tell a man the time, and it will take hold without bringing anything else along." },
       },
       choices = {
@@ -314,10 +314,10 @@ P:NPC {
     },
     curses3 = {
       big = true,
-      lines = { { id = "cu3_default", text = "Because students listen at doors, and a curse half-learned through a keyhole is worse than none at all. Some of my colleagues think the doors should be open and the students should be braver. What do you think?" } },
+      lines = { { id = "cu3_default", text = "Have you never listened at a door yourself? Students do, and a curse half-learned through a keyhole is worse than none at all. Some of my colleagues think the doors should be open and the students braver. What do you think?" } },
       choices = {
         { text = "Keep the door shut. Some things must be earned.", next = "BACK", reply = "Thank you. I'll tell Pickman a student agreed with me, and he'll be unbearable about it.", fx = { align = { order = 1 } } },
-        { text = "Open it. Let the brave ones listen.", next = "BACK", reply = "Then you've a little of Kaal in you, and I hope you've his luck as well.", fx = { align = { order = -1 } } },
+        { text = "Open it. Let the brave ones listen.", next = "BACK", reply = "Spoken like Kaal. I hope you've his luck as well.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
       lines = { { id = "bm_default", text = "I try not to wonder where they are, because the answer is either the Plaguelands or somewhere I'll never be welcome again. Neither is a thought worth keeping, so I keep chalk instead." } },
       choices = {
         { text = "Remembering them is worth the ache.", next = "BACK", reply = "Perhaps it is, for some. For me it's an ache I can't afford, so I keep the chalk.", fx = { align = { light = 1 } } },
-        { text = "Best to bury it, Kerwin.", next = "BACK", reply = "That's what I keep telling myself, and the chalk agrees. Thank you for not making it harder.", fx = { align = { light = -1 } } },
+        { text = "Best to bury it, Kerwin.", next = "BACK", reply = "I keep telling myself so, and the chalk agrees. Thank you for not making it harder.", fx = { align = { light = -1 } } },
       },
     },
 
@@ -372,7 +372,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Kerwin?", next = "BACK" } },
     },
     imp_trouble = {
-      lines = { { id = "it_default", text = "Then you've left it room, and it's found it. Write the binding again tonight, plainly and with no flourishes, and read it to the imp twice, and it will sulk, which is how you'll know you've won." } },
+      lines = { { id = "it_default", text = "Ah, you've left it room, and it's found it. Write the binding again tonight, plainly and with no flourishes, and read it to the imp twice, and it will sulk, which is how you'll know you've won." } },
       choices = {
         { text = "I'll write it again, and leave it no room to breathe.", next = "BACK", fx = { affinity = 1, trait = { careful = 1 } } },
         { text = "Or I could burn it until it stops arguing.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -456,8 +456,8 @@ P:NPC {
         { id = "h_mage", when = { class = "MAGE" }, text = "A mage, slumming among the warlocks. Hartwell's students always come to look at us sooner or later, the way children look at a fire." },
       },
       again = {
-        { id = "h_again", text = "Speak again, if you must. The dark is patient, and so, tonight, am I." },
-        { id = "h_again2", text = "What else is in that head of yours, seeker?" },
+        { id = "h_again", text = "Again, if you must. The dark is patient, and so, tonight, am I." },
+        { id = "h_again2", text = "There's more in that head of yours, seeker. Let it out." },
       },
       choices = {
         { text = "A warlock binds demons. He doesn't let them bind him.", next = "BACK", reply = "Yes. I have seen what happens when orcs forget that, and so have you.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -477,7 +477,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because Thrall does not love my trade, and he has reason not to, and the Cleft of Shadow in Orgrimmar is full of whispers I don't care to share a cave with. The Forsaken have looked at worse than demons, so here I can teach without a grunt standing at my back." } },
+      lines = { { id = "wh_default", text = "The Cleft of Shadow in Orgrimmar is full of whispers I don't care to share a cave with, and Thrall does not love my trade, with good reason. The Forsaken have looked at worse than demons. Here I can teach without a grunt standing at my back." } },
       choices = {
         { text = "What whispers in the Cleft?", next = "cleft" },
         { text = "Let's talk about something else.", next = "BACK" },
@@ -520,7 +520,7 @@ P:NPC {
       big = true,
       lines = { { id = "bl2_default", text = "Then someone like Grom will have to put me down, and I hope they do it quickly. Grom freed us with his own death, young one, and I will not spit on that by kneeling to the Legion a second time. Will you?" } },
       choices = {
-        { text = "Never. I command. I don't kneel.", next = "BACK", reply = "Then you'll do. Say it with less pride and more care, and you'll do well.", fx = { align = { order = 1 } } },
+        { text = "Never. I command. I don't kneel.", next = "BACK", reply = "Good, you'll do. Say it with less pride and more care, and you'll do well.", fx = { align = { order = 1 } } },
         { text = "I'll take what I need and answer to no one.", next = "BACK", reply = "That's how it started last time, young one. I'll be watching you.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
@@ -653,7 +653,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Be brief; brevity is the soul of spellcraft." },
-        { id = "h_again2", text = "Go on." },
+        { id = "h_again2", text = "I have a moment yet." },
       },
       choices = {
         { text = "Why Hatebringer?", next = "hate" },
@@ -678,7 +678,7 @@ P:NPC {
       },
       again = {
         { id = "mr_again", text = "Another stretch of road? Quickly, then." },
-        { id = "mr_again2", text = "Go on. The candle's lasting better than I expected." },
+        { id = "mr_again2", text = "The candle's lasting better than I expected." },
       },
       choices = {
         { text = "Polymorph. Is it beneath a Forsaken mage?", next = "m_poly", when = { minLevel = 8 } },
@@ -700,7 +700,7 @@ P:NPC {
       },
     },
     m_conjure = {
-      lines = { { id = "mc_default", text = "Because our allies are inconveniently alive, and they get thirsty. A Forsaken mage who keeps the orcs fed is one the orcs don't mutter about, and in this alliance that's worth more than any fireball." } },
+      lines = { { id = "mc_default", text = "Ask any orc on a long march what he thinks of conjured water. Our allies are inconveniently alive, and a Forsaken mage who keeps them fed is one they don't mutter about. In this alliance, that's worth more than any fireball." } },
       choices = {
         { text = "The alliance matters. I'll keep them fed.", next = "m_road", reply = "Sensible. Resent it privately, the way I do, and keep conjuring.", fx = { align = { order = 1 } } },
         { text = "Let the living fend for themselves.", next = "m_road", reply = "They will, and they'll remember who didn't help. Choose your contempt more carefully than that.", fx = { align = { order = -1 } } },
@@ -754,13 +754,13 @@ P:NPC {
     m_others = {
       lines = { { id = "mot_default", text = "A great deal, if you stand in front. A warrior who holds the door lets me finish a spell, and I've told you what I think of mages who don't finish their spells." } },
       choices = {
-        { text = "I'll hold the door, then.", next = "BACK", reply = "Then you'll be the only thing between me and the Scarlets that I don't despise.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll hold the door, then.", next = "BACK", reply = "Hold it, and you'll be the only thing between me and the Scarlets that I don't despise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Hold your own doors, mage.", next = "BACK", reply = "I will, and I'll freeze whoever comes through them, you included if you're slow.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     hate = {
-      lines = { { id = "ha_default", text = "Because the Kirin Tor sealed their gates while the plague came down the roads, and then walled off their city with us outside it, rotting. They called it caution, and I call it a debt I intend to collect." } },
+      lines = { { id = "ha_default", text = "A debt, {class}, is what the name means. The Kirin Tor sealed their gates while the plague came down the roads, and walled off their city with us outside it, rotting. They called it caution, and I intend to collect." } },
       choices = {
         { text = "Is revenge enough to live on?", next = "hate_enough" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -875,7 +875,7 @@ P:NPC {
         { id = "h_again2", text = "Another question? Splendid, I'd nearly run out of things to think about." },
       },
       choices = {
-        { text = "Knowledge should be shared freely with anyone who seeks it.", next = "BACK", reply = "That's what libraries were for, once. I miss them dreadfully.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Knowledge should be shared freely with anyone who seeks it.", next = "BACK", reply = "Libraries were for exactly that, once. I miss them dreadfully.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Guard your spells closely. A rival will steal anything you share.", next = "BACK", reply = "Oh dear. I suppose that's true, but it's such a lonely way to study.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Your school must have closed long ago.", next = "school" },
         { text = "Do the dead learn magic differently?", next = "dead" },
@@ -898,7 +898,7 @@ P:NPC {
       lines = { { id = "mr_default", text = "Oh, the road! I used to draw it on the slate for my pupils, a long line with little marks along it, and they always wanted to skip to the end. Pick a mark, and I'll tell you what I used to tell them." } },
       again = {
         { id = "mr_again", text = "Another mark on the slate? Splendid, I'd nearly forgotten where we were." },
-        { id = "mr_again2", text = "Go on, go on. I'm enjoying this more than the ley lines." },
+        { id = "mr_again2", text = "Oh, please continue. I'm enjoying this more than the ley lines." },
       },
       choices = {
         { text = "Conjured water. Does it taste of anything?", next = "m_water" },
@@ -940,7 +940,7 @@ P:NPC {
       },
     },
     m_evoc = {
-      lines = { { id = "me_default", text = "Because you're drawing the mana back out of the world, and the world doesn't like to be hurried. I used to tell pupils to think of sitting very still at a well; you can't pull the water up faster than the rope allows." } },
+      lines = { { id = "me_default", text = "Picture a man sitting very still at a well; he can't pull the water up faster than the rope allows. Evocation draws the mana back out of the world, and the world doesn't like to be hurried. I told my pupils that for years." } },
       choices = { { text = "Back to the slate.", next = "m_road" } },
     },
     m_tabetha = {
@@ -978,7 +978,7 @@ P:NPC {
     m_tauren = {
       lines = { { id = "mta_default", text = "Odd? Wonderful! Your people listen to the wind and the earth, and the arcane is a sort of wind if you hold it right, so you may understand it better than any of us. Do tell me what your elders said." } },
       choices = {
-        { text = "They said the Earth Mother would understand.", next = "BACK", reply = "Then your Earth Mother is a better teacher than half the Kirin Tor. I'd like to have met her.", fx = { affinity = 1 } },
+        { text = "They said the Earth Mother would understand.", next = "BACK", reply = "Your Earth Mother is a better teacher than half the Kirin Tor, then. I'd like to have met her.", fx = { affinity = 1 } },
         { text = "They said nothing. They just looked sad.", next = "BACK", reply = "Ah. My father looked like that when I went to Dalaran. Write to them, if you can; it helps." },
       },
     },
@@ -1239,7 +1239,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     see_price = {
-      lines = { { id = "sp_default", text = "Then you've the soul of a goblin, and I'll thank you to keep it on your side of the table. Some things are worth more than they fetch, though I don't expect you to believe me." } },
+      lines = { { id = "sp_default", text = "Spoken like a goblin, and I'll thank you to keep that soul on your side of the table. Some things are worth more than they fetch, though I don't expect you to believe me." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -1352,7 +1352,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, dear? I've a queue of warlocks behind you, and they never say please." },
-        { id = "h_again2", text = "Go on, love, ask away. Just don't whistle while you do it; it's bad luck indoors." },
+        { id = "h_again2", text = "Just don't whistle while you talk, love; it's bad luck indoors." },
       },
       choices = {
         { text = "Weigh the reagents fairly, even for strangers.", next = "BACK", reply = "My granny weighed fair, and she lived to ninety. Well, until the plague.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1402,7 +1402,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     charm_no = {
-      lines = { { id = "cn_default", text = "That's what my husband said, love, and he was the first in our street to go. I'm not saying the two are connected, but I'm not saying they aren't, either." } },
+      lines = { { id = "cn_default", text = "My husband said the same, love, and he was the first in our street to go. I'm not saying the two are connected, but I'm not saying they aren't, either." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     charm_you = {

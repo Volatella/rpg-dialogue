@@ -37,7 +37,7 @@ P:NPC {
         { id = "dw_kin2_default", text = "A dwarf's word, then. Here's a crumb. I made a fine axe once for Gath'Ilzogg of the Blackrock, and I don't regret the axe, only the arm I made it for. Neither the Blackrock nor the Warchief's Horde will have me now." },
       },
       choices = {
-        { text = "A smith can't answer for every hand that holds his work.", next = "BACK", reply = "That's what I tell myself on the long nights. It sounds better coming from a dwarf, strangely enough.", fx = { align = { order = -1 } } },
+        { text = "A smith can't answer for every hand that holds his work.", next = "BACK", reply = "I tell myself so on the long nights. It sounds better coming from a dwarf, strangely enough.", fx = { align = { order = -1 } } },
         { text = "You knew whose axe it was. You own that.", next = "BACK", reply = "I own it every day I wake up out here. Maybe you're right, and maybe that's why I'm here and you're not.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Martek.", next = "BACK" },
       },
@@ -82,7 +82,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because the Badlands ask nothing of me except that I survive them, and the Blackrock asked for my name, my clan and my whole life. You of all people should understand wanting a place that doesn't care who you were." } },
+      lines = { { id = "dq_default", text = "The Blackrock wanted my name, my clan and my whole life. The Badlands want only that I survive them, and that's a bargain I can keep. You of all people should understand wanting a place that doesn't care who you were." } },
       choices = {
         { text = "An orc belongs with his own clan, Martek.", next = "BACK", reply = "My clan chose a dragon and a mountain of fire, and I'll not crawl back to them. They can keep their Spire.", fx = { align = { order = 1 } } },
         { text = "I understand. Some of us need the wild.", next = "BACK", reply = "You would, wouldn't you? I knew a druid would understand. The wild doesn't ask questions.", fx = { align = { order = -1 } } },
@@ -94,7 +94,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Old stone that wakes when you touch the wrong thing, and old seals the dwarves keep breaking because they can't leave a door shut. Whatever the titans locked away down there, they locked it for a reason, and your magic would only be one more key in the wrong hand." } },
       choices = {
         { text = "Doors like that should stay shut, Martek. I'll respect the seals.", next = "BACK", reply = "Good, that's more sense than the whole Explorers' League has. I've seen what crawls out of Uldaman when a door gets opened.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Old seals are made to be broken. I'll take what's inside.", next = "BACK", reply = "Then you'll find out why they were sealed, and I'll not be there to dig you out. Mind yourself.", fx = { align = { order = -1 } } },
+        { text = "Old seals are made to be broken. I'll take what's inside.", next = "BACK", reply = "You'll find out why they were sealed, and I'll not be there to dig you out. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -162,11 +162,11 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, and one of the Forsaken at that. I've seen many things forged in strange fires, but I never thought to see the Light hammered into a dead one's bones." },
       },
       again = {
-        { id = "h_again", text = "What else? The forge is coolin'." },
-        { id = "h_again2", text = "Ask, then. I've had no company in weeks." },
+        { id = "h_again", text = "The forge is coolin', so say yer piece." },
+        { id = "h_again2", text = "I've had no company in weeks, so talk." },
       },
       choices = {
-        { text = "Why live alone in a land this harsh, Martek?", next = "druid_q", when = { class = "DRUID" } },
+        { text = "Doesn't living alone out here wear on you, Martek?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Does the earth speak to you when you work its metal, Martek?", next = "xhsham", when = { class = "SHAMAN" } },
         { text = "What lies under Uldaman that a spellcaster ought to know about?", next = "xhcast", when = { class = { "PRIEST", "WARLOCK" }, race = { "Orc", "Troll", "Scourge" } } },
         { text = "They say your own people sent you out here, Martek.", next = "exile" },
@@ -360,7 +360,7 @@ P:NPC {
           text = "A hunter! You must know where the fattest buzzards roost, and if you tell me, I'll owe you a favour forever, or at least till the end of the month, when favours get audited." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for you, pal? Talk while I turn these, because time is money, friend, and wings burn." },
+        { id = "h_again", text = "Talk while I turn these, pal, because time is money, friend, and wings burn." },
         { id = "h_again2", text = "Yeah, yeah, what is it, chum? The grill's hot and the customers aren't gettin' any less hungry." },
         { id = "h_again3", text = "Still here, pal? Then you're either buyin' or bargainin', and I'm good at both." },
       },

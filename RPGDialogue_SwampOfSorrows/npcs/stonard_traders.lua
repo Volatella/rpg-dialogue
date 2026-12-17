@@ -102,7 +102,7 @@ P:NPC {
           text = "Truth is, the man cooks better than I do, and I'll deny I ever said so. Tell him I said his stew's fit for a kodo, and watch his face." },
       },
       choices = {
-        { text = "Food in a swamp outpost should be sold at a fair price.", next = "BACK", reply = "That's what I say! The grunts can't fight hungry, and I'll not rob them for it.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Food in a swamp outpost should be sold at a fair price.", next = "BACK", reply = "Exactly so! The grunts can't fight hungry, and I'll not rob them for it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Hungry grunts will pay anything, so charge them double.", next = "BACK", reply = "And then the hungry grunts come for me with axes. I like my prices and my skull as they are.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll tell him. This feud is too much fun.", next = "BACK", fx = { align = { order = -1 } } },
         { text = "You two should make peace before one of you dies.", next = "BACK", fx = { align = { order = 1 } } },
@@ -122,7 +122,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, or just the food?" },
-        { id = "h_again2", text = "Go on, I'm not going anywhere till the stock's sold." },
+        { id = "h_again2", text = "I'm not going anywhere till the stock's sold." },
       },
       choices = {
         { text = "Tok'Kar did mention you, actually.", next = "dd_surplus", when = { questDone = TODO_QUEST("Lack of Surplus") } },
@@ -159,7 +159,7 @@ P:NPC {
 
     drink = {
       lines = {
-        { id = "dk_default", text = "Because I sell it and his soldiers buy it, and he'd rather blame me than the swamp. Katar says he needs soldiers who don't drink, and I say show me a soldier on that beach who wouldn't, after a week of murlocs." },
+        { id = "dk_default", text = "Easier than blaming the swamp. I sell it and his soldiers buy it, and Katar says he needs soldiers who don't drink. Show me a soldier on that beach who wouldn't, after a week of murlocs." },
       },
       choices = {
         { text = "Should you stop selling to his soldiers?", next = "drink_stop" },
@@ -233,7 +233,7 @@ P:NPC {
     },
     w8_care2 = {
       lines = {
-        { id = "w8_care2_a", text = "Because he gets excited, and an excited orc has no idea where his elbows are. I keep a separate shelf for him, low down and well padded, and he thinks it's a mark of respect." },
+        { id = "w8_care2_a", text = "Ever seen an excited orc find his elbows? He doesn't. I keep a separate shelf for him, low down and well padded, and he thinks it's a mark of respect." },
         { id = "w8_care2_alc", when = { profession = "Alchemy" }, text = "Finally, someone who understands. Dry your hands on the cloth by the door before you touch anything, and I'll sell you the good glass, the kind I don't let Rogvar's students near." },
       },
       choices = {
@@ -297,7 +297,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Mind the shelves." },
-        { id = "h_again2", text = "Go on, but keep your hands where I can see them." },
+        { id = "h_again2", text = "Keep your hands where I can see them." },
       },
       choices = {
         { text = "Honest weights matter, especially for reagents.", next = "BACK", reply = "They do. A pinch too much of the wrong powder, and someone's tent goes up in flames.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -458,7 +458,7 @@ P:NPC {
 
     har_axe1 = {
       lines = {
-        { id = "har_axe1_1", text = "More than most grunts will see in a year, which is why it's still on the rack. I forged it for a Dreadmaul ogre's neck, and every warrior who walks past touches the haft and sighs, and then buys a falchion instead." },
+        { id = "har_axe1_1", text = "A year's pay for most grunts, which is why it's still on the rack. I forged it for a Dreadmaul ogre's neck, and every warrior who walks past touches the haft and sighs, and then buys a falchion instead." },
       },
       choices = {
         { text = "Has anyone ever lifted it?", next = "har_axe2" },
@@ -514,7 +514,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The rack's not getting any drier." },
-        { id = "h_again2", text = "Go on, ask, and pick something up while you do." },
+        { id = "h_again2", text = "Pick something up while you talk." },
       },
       choices = {
         { text = "A blade should be sold oiled, sharp and honest.", next = "BACK", reply = "Every one on my rack is, and I'll stand behind each of them.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -640,7 +640,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask while I've the shop to myself." },
-        { id = "h_again2", text = "Ask away, while I polish." },
+        { id = "h_again2", text = "I'll polish while you talk." },
       },
       choices = {
         { text = "You think more plate would keep me alive?", next = "dd_deaths", when = { deaths = { min = 10 } } },
@@ -819,7 +819,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm not in a hurry, unlike my customers." },
-        { id = "h_again2", text = "Go on, ask, and ignore whatever Grimnal's shouting." },
+        { id = "h_again2", text = "Pay no mind to whatever Grimnal's shouting, and ask." },
       },
       choices = {
         { text = "Armor should be sold for what it is, not what it's called.", next = "BACK", reply = "Exactly so, and that's why I never tell anyone leather will stop an axe. Grimnal might.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -838,7 +838,7 @@ P:NPC {
 
     leather = {
       lines = {
-        { id = "le_default", text = "Because it dries, and plate rusts, and because a soldier who can run through the reeds lives longer than one who can't. I cure my leather with crocolisk oil so the water rolls off it, and the smell fades within a month or two." },
+        { id = "le_default", text = "Leather dries. Plate rusts. A soldier who can run through the reeds lives longer than one who can't. I cure mine with crocolisk oil so the water rolls off it, and the smell fades within a month or two." },
       },
       choices = {
         { text = "A month or two?", next = "leather_smell" },
@@ -877,7 +877,7 @@ P:NPC {
 
     barrens = {
       lines = {
-        { id = "ba_default", text = "Because Dispatch Commander Ruag sent word that Stonard's soldiers were rotting in their boots, and a tanner goes where the leather's needed. The Barrens were dry and dusty and I miss them every day, but nobody in the Crossroads was ever going to die for want of a good jerkin." } },
+        { id = "ba_default", text = "A tanner goes where the leather's needed, and Dispatch Commander Ruag sent word that Stonard's soldiers were rotting in their boots. I miss the dry Barrens every day, but nobody at the Crossroads was ever going to die for want of a good jerkin." } },
       choices = {
         { text = "What were the Barrens like?", next = "ba_like" },
         { text = "Let me ask you about something else.", next = "BACK" },

@@ -78,7 +78,7 @@ P:NPC {
     },
     xpt_company = {
       big = true,
-      lines = { { id = "xpt_company_default", text = "Because the road from Stormwind runs through the Swamp of Sorrows and past the orcs at Stonard, and every driver who's made the trip twice asks for double pay the third time. The Blasted Lands are the edge of the world, friend, and nobody hurries to the edge." } },
+      lines = { { id = "xpt_company_default", text = "Have you seen the road from Stormwind? It runs through the Swamp of Sorrows and past the orcs at Stonard, and every driver who's made the trip twice asks for double pay the third time. The Blasted Lands are the edge of the world, friend, and nobody hurries to the edge." } },
       choices = {
         { text = "Nethergarde deserves better. Stormwind should send more.", next = "BACK", reply = "Tell that to the King's treasurers, friend, and I'll buy you a drink if they listen. Until then I count every sack twice.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "A garrison out here should learn to fend for itself.", next = "BACK", reply = "We're learning, the hard way, and the seed corn's my latest lesson. Fending for ourselves in this dust is easier said than planted.", fx = { align = { order = -1 } } },
@@ -89,7 +89,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If you can tell me when the next caravan from Darkshire's in trouble, you'd be the most useful soul in the keep. The fel out there sours everything, though, and I'd wager it sours your spirits too." } },
       choices = {
-        { text = "I'll serve the keep however it needs me, ledger and all.", next = "BACK", reply = "Then you're the sort the keep needs, and I'll put you in my ledger gladly. Spirits and sacks both, if you can manage it.", fx = { align = { order = 1 } } },
+        { text = "I'll serve the keep however it needs me, ledger and all.", next = "BACK", reply = "The keep needs your sort, and I'll put you in my ledger gladly. Spirits and sacks both, if you can manage it.", fx = { align = { order = 1 } } },
         { text = "Spirits don't fit in ledgers. I'll go where they lead.", next = "BACK", reply = "They don't, and that's what worries me about them. Go where they lead, but if they lead you past a stranded wagon, give it a push.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -147,8 +147,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman of Ironforge! I'll write you in the ledger as a soldier, because I haven't got a column for people who talk to the elements, and I'm not about to make one." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, if you would; there's a wagon due and I'd like to count it before the ogres do." },
-        { id = "h_again2", text = "Go on, then. The ledgers will wait a minute, which is more than the mages ever do." },
+        { id = "h_again", text = "Quickly, if you would; there's a wagon due and I'd like to count it before the ogres do." },
+        { id = "h_again2", text = "The ledgers will wait a minute, which is more than the mages ever do." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away. Nothing comes up the road after dark, so I've nothing better to do than talk." },
       },
       choices = {
@@ -322,7 +322,7 @@ P:NPC {
       lines = { { id = "wl_default", text = "Do you, now. Keep it on its leash inside these walls, then, because the soldiers here have spent years killing things that look exactly like it, and they don't stop to ask whose it is." } },
       choices = {
         { text = "It'll behave. You have my word.", next = "BACK", reply = "Your word's good enough for me, if not for the soldiers. Keep it close and keep it quiet, and we'll get on fine.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If your soldiers touch it, that's their own mistake.", next = "BACK", reply = "Then you'll have more trouble than that creature can handle, friend. These men remember the Second War, and they've long memories for that stink.", fx = { affinity = -2, align = { honor = -1 } } },
+        { text = "If your soldiers touch it, that's their own mistake.", next = "BACK", reply = "You'll have more trouble than that creature can handle, friend. These men remember the Second War, and they've long memories for that stink.", fx = { affinity = -2, align = { honor = -1 } } },
       },
     },
     powerstones = {
@@ -564,7 +564,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Hold the stair, I should think, the way the Alliance's soldiers held the ground here at the end of the Second War while Khadgar did his work. We measure and we ward, but if anything comes through that gate again, it'll be steel at the bottom of the steps that buys us time to finish." } },
       choices = {
-        { text = "Then I'd hold it, and trust the Watchers to finish their work.", next = "BACK", reply = "Then you'd be a soldier worth having on the stair. Hold the line, and let us finish the reading.", fx = { align = { order = 1 } } },
+        { text = "Then I'd hold it, and trust the Watchers to finish their work.", next = "BACK", reply = "A soldier worth having on the stair, then. Hold the line, and let us finish the reading.", fx = { align = { order = 1 } } },
         { text = "Steel shouldn't wait on wards. Strike first, measure afterward.", next = "BACK", reply = "Strike first, and you might strike something we'd rather have left asleep. Measure first, friend, and live.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -644,7 +644,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Ask; I'd much rather talk than calculate, though don't tell the others." },
-        { id = "h_again2", text = "What else would you like to know? I warn you, I can talk about the Portal until the candle gutters." },
+        { id = "h_again2", text = "I warn you, I can talk about the Portal until the candle gutters." },
       },
       choices = {
         { text = "What did Kazzak mean to the Watchers?", next = "dd_kazzak", when = { killed = { name = "Kazzak" } } },
@@ -719,8 +719,8 @@ P:NPC {
         { text = "You don't sound like you've mourned him.", tag = "Persuade", next = "khadgar_hope",
           check = { pass = { any = { { disposition = { min = 65 } }, { questDone = TODO_QUEST("Mazen's Behest") }, { class = "MAGE" } } } },
           fail = { next = "khadgar_shelf", fx = { affinity = -1 } } },
-        { text = "They're gone. Best to honour them and move on.", next = "BACK", reply = "That's what most people say, and maybe they're right. But I keep a candle lit on the sill facing south, all the same.", fx = { align = { order = 1 } } },
-        { text = "Nobody's dead until someone finds the body.", next = "BACK", reply = "That's what I tell myself on the long nights. They sealed it from the far side, and the far side's very large.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "They're gone. Best to honour them and move on.", next = "BACK", reply = "Most people say so, and maybe they're right. But I keep a candle lit on the sill facing south, all the same.", fx = { align = { order = 1 } } },
+        { text = "Nobody's dead until someone finds the body.", next = "BACK", reply = "I tell myself the same on the long nights. They sealed it from the far side, and the far side's very large.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1101,7 +1101,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? What else, then? The circle's no' goin' anywhere, an' neither am I." },
-        { id = "h_again2", text = "Ask. I've answers for most things, an' prices for the rest." },
+        { id = "h_again2", text = "I've answers for most things, an' prices for the rest." },
       },
       choices = {
         { text = "What killed the land here?", next = "druid_talk", when = { class = "DRUID" } },
@@ -1126,7 +1126,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "w_default", text = "Because the Hinterlands taught me everythin' about wind an' feather an' nothin' about what lies under them. I wanted tae know what the shamans wouldnae tell me, an' Nethergarde's the only place in the world wi' a library an' a Dark Portal on the doorstep." },
+        { id = "w_default", text = "Curiosity, lad, the dwarven curse. The Hinterlands taught me everythin' about wind an' feather an' nothin' about what lies under them, an' Nethergarde's the only place in the world wi' a library an' a Dark Portal on the doorstep." },
       },
       choices = {
         { text = "You must miss the aeries, Thadius.", next = "why_aerie" },
@@ -1176,7 +1176,7 @@ P:NPC {
     medallion_truth = {
       big = true,
       lines = {
-        { id = "mt_default", text = "Because I'm older than the young mages downstairs think, an' I've learned maybe a tenth o' what I came here for. A dwarf lives long, but no' long enough tae read every book, an' I'd hate tae die halfway through the good one." },
+        { id = "mt_default", text = "I'm older than the young mages downstairs think, lad, an' I've learned maybe a tenth o' what I came here for. A dwarf lives long, but no' long enough tae read every book, an' I'd hate tae die halfway through the good one." },
       },
       choices = {
         { text = "Then read faster, old friend.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
@@ -1240,7 +1240,7 @@ P:NPC {
       choices = {
         { text = "The spirits deserve respect, Thadius. Go home.", next = "BACK", reply = "Go home? I've thought about it, an' mebbe one day. But no' while there's work here.", fx = { align = { light = 1 }, affinity = -1 } },
         { text = "Results matter. The spirits will get over it.", next = "BACK", reply = "They'll get over it, aye, or they won't, an' I'll pay the price either way. I've paid worse for less, out here.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "Why did you leave the Hinterlands?", next = "why" },
+        { text = "What drew you out of the Hinterlands?", next = "why" },
       },
     },
     k_hunter = {
@@ -1466,7 +1466,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The servants of the Burning Legion, which is a far older enemy than any orc. The Alliance spends good swords on Horde patrols in Ashenvale while the Shadowsworn bleed onto altars a few miles from this keep, and I find that very difficult to watch politely." } },
       choices = {
         { text = "You're right. Demon-worshippers first, old grudges after.", next = "BACK", reply = "Exactly, and I'm glad you see it. The orcs at Stonard are a day's ride away and asleep; the cultists in the Scar are a morning's walk and very much awake.", fx = { align = { light = 1 } } },
-        { text = "The Horde earned my blade. I won't forget that for you.", next = "BACK", reply = "Then you'll fight the Horde, and the Legion will thank you for it. I only ask you to remember who the real enemy is.", fx = { align = { light = -1 } } },
+        { text = "The Horde earned my blade. I won't forget that for you.", next = "BACK", reply = "Fight the Horde, then, and the Legion will thank you for it. I only ask you to remember who the real enemy is.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1512,7 +1512,7 @@ P:NPC {
     dd_honor = {
       lines = {
         { id = "dd_honor_1",
-          text = "Because every orc you kill in Alterac or Warsong is one fewer orc standing between this world and what lies behind that Portal. The Legion made the orcs into a weapon once, and it would be glad to see us break that weapon for it." },
+          text = "Every orc you kill in Alterac or Warsong is one fewer orc standing between this world and what lies behind that Portal. The Legion made the orcs into a weapon once. It would be delighted to watch us break that weapon on its behalf." },
         { id = "dd_honor_2",
           text = "I know how it sounds, coming from an elf in a dwarven keep. I only ask you to remember who is truly watching when the two sides spend their blood on each other." },
       },
@@ -1547,7 +1547,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm in no hurry; nobody here wants to talk to me anyway." },
-        { id = "h_again2", text = "Go on, ask. A diplomat's only weapon is a long conversation, and I've had very few lately." },
+        { id = "h_again2", text = "A diplomat's only weapon is a long conversation, and I've had very few lately." },
       },
       choices = {
         { text = "Why would you lecture me about the Horde?", next = "dd_honor", when = { faction = "Alliance", honorKills = { min = 100 } } },
@@ -1597,7 +1597,7 @@ P:NPC {
       choices = {
         { text = "Who should I talk to?", next = "enemy_hero" },
         { text = "The Horde burned Stormwind once. I won't fight beside them.", next = "BACK", reply = "They did, and I'll not pretend otherwise, for my own people bled in those fires. But the hand that lit them is still out there, and it isn't green.", fx = { align = { honor = -1 }, opinion = { horde = "never" } } },
-        { text = "If the demons are the threat, I'll stand with anyone.", next = "BACK", reply = "Then you've understood what took me a lifetime and a burned city to learn. Stand with anyone, and watch the shadows together.", fx = { align = { honor = 1 }, affinity = 2, opinion = { horde = "common_cause" } } },
+        { text = "If the demons are the threat, I'll stand with anyone.", next = "BACK", reply = "You've understood what took me a lifetime and a burned city to learn. Stand with anyone, and watch the shadows together.", fx = { align = { honor = 1 }, affinity = 2, opinion = { horde = "common_cause" } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1658,7 +1658,7 @@ P:NPC {
     },
 
     priest = {
-      lines = { { id = "pr_default", text = "Then you're the first in this keep to say so aloud. If the Light has no quarrel with an orc who fights demons, perhaps the Alliance could stop having one for a season." } },
+      lines = { { id = "pr_default", text = "You're the first in this keep to say so aloud. If the Light has no quarrel with an orc who fights demons, perhaps the Alliance could stop having one for a season." } },
       choices = {
         { text = "The Light shelters anyone who stands against the dark.", next = "BACK", reply = "It does, and I'm glad to hear a priest say it in this keep. The soldiers will need time to hear it too.", fx = { align = { light = 1, honor = 1 }, affinity = 2 } },
         { text = "The Light also remembers who burned Lordaeron's villages.", next = "BACK", reply = "It remembers, and so do I, for I watched some of those villages burn. But the hand that drove the orcs remembers us all.", fx = { align = { honor = -1 } } },
@@ -1678,7 +1678,7 @@ P:NPC {
       },
       choices = {
         { text = "A weapon. Point me south.", next = "BACK", reply = "A weapon who points {g:himself|herself}, then. Go south, and come back with the cult's names.", fx = { align = { light = -1 }, affinity = 1 } },
-        { text = "A warning. I know what it costs.", next = "BACK", reply = "Then you understand the price better than most, and I'll trust you more for it. A warning carried wisely is worth an army.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "A warning. I know what it costs.", next = "BACK", reply = "A warning, aye. You understand the price better than most, and I'll trust you more for it. A warning carried wisely is worth an army.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Which enemy do you mean?", next = "legion" },
       },
     },
@@ -1927,8 +1927,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because they're watchin' the very door those horrors came through, an' ye're standin' there wi' somethin' at yer heel that smells o' the same place. Me, I judge a body by what they drink an' how they pay, so pull up a crate, an' keep the wee beastie off my mug." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because they're watchin' the very door the demons came through, an' ye've brought one up tae the bar wi' ye. Me, I judge a body by what they drink an' how they pay, so pull up a crate, but that thing's been sniffin' at my mug, an' it can sniff somethin' else." },
+        { id = "xlock_default", text = "Can ye blame them? They're watchin' the very door those horrors came through, an' ye're standin' there wi' somethin' at yer heel that smells o' the same place. Me, I judge a body by what they drink an' how they pay, so pull up a crate, an' keep the wee beastie off my mug." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They're watchin' the very door the demons came through, an' ye've brought one up tae the bar wi' ye! Me, I judge a body by what they drink an' how they pay, so pull up a crate. But that thing's been sniffin' at my mug, an' it can sniff somethin' else." },
       },
       choices = {
         { text = "What came through that door is a weapon. Nethergarde should use it.", next = "BACK", reply = "A weapon, is it? Ach, I'll leave that tae the captain, but I'll no' be drinkin' wi' yer wee beastie.", fx = { align = { light = -1 } } },
@@ -1965,7 +1965,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, an' a dwarf! My da' would've choked on his ale, an' I think I like ye already for it." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? My mug's half full, so I've got time." },
+        { id = "h_again", text = "My mug's half full, friend, so I've got time." },
         { id = "h_again2", text = "Out wi' it, then, an' I'll listen, mostly, between sips." },
       },
       choices = {
@@ -1977,7 +1977,7 @@ P:NPC {
         { text = "I've had a few myself, mind.", next = "drunk", when = { drunk = true } },
         { text = "If anything of yours was stolen, I could steal it back.", next = "k_rogue", when = { class = "ROGUE" } },
         { text = "A frost for your mug, if you'll tell me about home.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
-        { text = "Why does everyone in this keep watch me so closely?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
+        { text = "Everyone in this keep watches me like a hawk.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
         { text = "The soldiers here don't look like they pray much.", next = "xapriest", when = { class = "PRIEST", faction = "Alliance" } },
         { text = "Does a dwarf on duty need a mug in hand, Enohar?", next = "xapala", when = { class = "PALADIN" } },
         { text = "A mug before battle steadies a warrior, I'd say.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -2019,7 +2019,7 @@ P:NPC {
     },
     ale_darkiron = {
       lines = { { id = "ad_default", fx = { learn = { "blackrock_depths" } },
-        text = "Because they've wanted a Thunderbrew recipe for as long as there've been Thunderbrews, an' because they've nothin' fit tae drink down in those Depths o' theirs. They'd steal the foam off yer mug if ye looked away." } },
+        text = "Ha! They've wanted a Thunderbrew recipe for as long as there've been Thunderbrews, an' they've nothin' fit tae drink down in those Depths o' theirs. They'd steal the foam off yer mug if ye looked away." } },
       choices = {
         { text = "Then I'll get it back.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -2177,8 +2177,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because this whole land smells of them, and the birds have flown over it all their lives, and they know what that smell means even if they've never seen the thing. I'd take a nervous bird over a brave one out here, any day." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because this whole land smells of them, and the birds have flown over it all their lives, and now one's standing at the foot of their roost. You can hear them shifting from here, so send it away before I bring one down, and I'd take a nervous bird over a brave one, but not a frantic one." },
+        { id = "xlock_default", text = "This whole land smells of them. The birds have flown over it all their lives, and they know what that smell means even if they've never seen the thing. I'd take a nervous bird over a brave one out here, any day." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "This whole land smells of them, and now one's standing at the foot of their roost. You can hear them shifting from here. Send it away before I bring one down; I'd take a nervous bird over a brave one, but not a frantic one." },
       },
       choices = {
         { text = "Wise birds. What I keep can wait outside.", next = "BACK", reply = "Thank you. The young male bolted clean over the wall the last time someone walked in with a little horned thing at their heel, and it took me two days to coax him down.", fx = { affinity = 1, align = { light = 1 } } },
@@ -2391,7 +2391,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Every new recruit tries, and gives up the moment the seeds come up black and twisted. One lad ate one of the blackened turnips on a dare, and the healers said he'd live, though he never talked about it again." } },
       choices = {
-        { text = "Then plant again, carefully. The land has to be coaxed back.", next = "BACK", reply = "That's what I keep telling them, and some listen. Carefully, aye, and slowly.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then plant again, carefully. The land has to be coaxed back.", next = "BACK", reply = "I keep telling them so, and some listen. Carefully, aye, and slowly.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn whatever comes up black. Nothing from this ground is safe.", next = "BACK", reply = "They do, mostly, and I'll not argue. But I keep hoping one'll come up green.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -2404,7 +2404,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep my head down and earn their trust.", next = "BACK", reply = "That's the way of it, and they'll come round, given time. Keep your head down and that companion of yours quieter.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let them stare. I don't need their trust.", next = "BACK", reply = "Then you'll be lonely here, and it's a lonely place already. Think on it.", fx = { align = { order = -1 } } },
+        { text = "Let them stare. I don't need their trust.", next = "BACK", reply = "You'll be lonely here, and it's a lonely place already. Think on it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -2481,7 +2481,7 @@ P:NPC {
       },
     },
     gossip_elf = {
-      lines = { { id = "ge_default", text = "Because he keeps telling them to make friends with orcs, and half of them lost fathers to the Horde. I give him an extra roll; he's not a bad sort, just a tiring one." } },
+      lines = { { id = "ge_default", text = "Half of them lost fathers to the Horde, and he keeps telling them to make friends with orcs. I give him an extra roll. He's not a bad sort, just a tiring one." } },
       choices = { { text = "That's kind of you.", next = "BACK", fx = { trait = { kind = 1 } } } },
     },
   },
@@ -2574,7 +2574,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "More than ye'd think, because yer kind fights in the shape of beasts and comes back with leather torn in places no tailor would expect. The leather's no problem; it's the moss growin' in the seams I can't abide." } },
+      lines = { { id = "xdruid_default", text = "Every week, near enough, because yer kind fights in the shape of beasts and comes back with leather torn in places no tailor would expect. The leather's no problem; it's the moss growin' in the seams I can't abide." } },
       choices = {
         { text = "Leave the moss, Strumner. It means the armour's still alive.", next = "BACK", reply = "Alive? Ha! I'll leave it, then, an' tell the next soldier it's a feature.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Scrape it out. A druid's armour should be as tidy as anyone's.", next = "BACK", reply = "Tidy, aye, an' I'll scrape it, though it'll grow back by the next fight. Druid armour's a whole trade unto itself.", fx = { align = { order = 1 } } },

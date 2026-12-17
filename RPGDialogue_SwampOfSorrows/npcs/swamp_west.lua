@@ -57,9 +57,9 @@ P:NPC {
           text = "The shipment reached Nethergarde because of you, and that means the lads didn't die for nothing. I'll be on the road myself once this wagon's whole, if the swamp lets me go." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've nowhere to be until this wagon rolls." },
-        { id = "h_again2", text = "Ask away. Talking keeps me awake, and awake keeps me alive." },
-        { id = "h_again3", text = "Go on. The frogs are poor conversation." },
+        { id = "h_again", text = "I've nowhere to be until this wagon rolls, friend." },
+        { id = "h_again2", text = "Talking keeps me awake, and awake keeps me alive." },
+        { id = "h_again3", text = "The frogs are poor conversation." },
       },
       choices = {
         { text = "What happened to your caravan?", next = "ambush" },
@@ -91,7 +91,7 @@ P:NPC {
       },
       choices = {
         { text = "They're mad, not wicked. They deserve pity.", next = "BACK", reply = "Pity, aye, I suppose they do, and I'd give it if I could stop seeing my lads' faces. Maybe you're a better {g:man|woman} than me.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "They killed your men. Pity can wait.", next = "BACK", reply = "That's what I keep telling myself, but it doesn't sit as easy as it should. They talk, you see, and that's the hard part.", fx = { align = { light = -1 } } },
+        { text = "They killed your men. Pity can wait.", next = "BACK", reply = "I keep telling myself so, but it doesn't sit as easy as it should. They talk, you see, and that's the hard part.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -180,7 +180,7 @@ P:NPC {
 
     stay = {
       lines = {
-        { id = "st_default", text = "Because I swore to protect what the caravan carried, and the lads who died swore the same. If I walk away from it now, then they died guarding something I left in the mud, and I won't have that." },
+        { id = "st_default", text = "And leave the lads' deaths guarding something I abandoned in the mud? I swore to protect what the caravan carried, and they swore the same. I won't have that." },
       },
       choices = {
         { text = "An oath is an oath. You're right to keep it.", next = "BACK", reply = "Thank you. I'd begun to think I was the only one who still cared about the oath.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -349,7 +349,7 @@ P:NPC {
           text = "We have our crystals again, and that is a thing I did not think I would see. We are still few, and the swamp still presses on us, but we are not lost, and that is your doing." },
       },
       again = {
-        { id = "h_again", text = "Ask what you wish. We have time, if little else." },
+        { id = "h_again", text = "We have time, if little else." },
         { id = "h_again2", text = "There is more you would know? Speak." },
       },
       choices = {
@@ -526,7 +526,7 @@ P:NPC {
     },
     w8_fine2 = {
       lines = {
-        { id = "w8_fine2_a", text = "Because it is the one thing I have made that I remember making, every stitch. The patterns of the old home are going from me, but this one I will keep, until I forget even that." },
+        { id = "w8_fine2_a", text = "Every stitch of it, I remember making. The patterns of the old home are going from me, but this one I will keep, until I forget even that." },
         { id = "w8_fine2_lw", when = { profession = "Leatherworking" }, text = "Look, then, but gently, and see how the scales overlap from the bottom, like a roof. My teacher taught me that, the one whose name I have lost, and I think she would be glad someone else has seen it." },
       },
       choices = {
@@ -590,7 +590,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more? The hides do not cure themselves." },
-        { id = "h_again2", text = "Ask. I can talk and stitch at once." },
+        { id = "h_again2", text = "I can talk and stitch at once." },
       },
       choices = {
         { text = "Fine work deserves a price that honours the hands that made it.", next = "BACK", reply = "Thank you. Few who come through the swamp think about the hands at all.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -617,7 +617,7 @@ P:NPC {
     },
     scales_why = {
       lines = {
-        { id = "sw_default", text = "Because they guard that place on purpose, I think, and whoever set them to guard it may not like seeing their whelps turned into breastplates. I sell the patterns anyway, because my people must eat, but I do not sleep easier for it." },
+        { id = "sw_default", text = "Someone set those beasts to guard that place, I think, and may not like seeing their whelps turned into breastplates. I sell the patterns anyway, for my people must eat, but I do not sleep easier for it." },
       },
       choices = {
         { text = "Then take only from the dead. Respect the guardians.", next = "BACK", reply = "From the dead, yes, that is my way also. The guardians will thank you, I think, in their fashion.", fx = { align = { light = 1 }, affinity = 1 } },

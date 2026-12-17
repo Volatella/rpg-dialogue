@@ -100,7 +100,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else, stranger?" },
-        { id = "h_again2", text = "Go on and ask. I'm not going anywhere till Vorrel comes up that road, one way or another." },
+        { id = "h_again2", text = "I'm not going anywhere till Vorrel comes up that road, one way or another." },
       },
       choices = {
         { text = "Tell me about Vorrel.", next = "vorrel" },
@@ -242,7 +242,7 @@ P:NPC {
       },
     },
     tm_ap_need = {
-      lines = { { id = "tm_ap_need_d", text = "That's what the Deathguard say, and they may well be right. The living had their chance to be kind to us and they chose fire instead. I'd only ask that the apothecaries keep their work well away from my stalls." } },
+      lines = { { id = "tm_ap_need_d", text = "The Deathguard say so, and they may well be right. The living had their chance to be kind to us and they chose fire instead. I'd only ask that the apothecaries keep their work well away from my stalls." } },
       choices = {
         { text = "That's reasonable enough.", next = "BACK", reply = "I'm a reasonable man, whatever the Forsaken think of my manners.", fx = { affinity = 1 } },
         { text = "Can we turn to another matter?", next = "BACK" },
@@ -454,7 +454,7 @@ P:NPC {
     },
     w3_axe = {
       lines = {
-        { id = "w3_axe_1", text = "Because a chain that becomes an axe is the whole story of the Horde in one piece of iron. When a young orc asks me why we fight for Thrall, I put it in his hands and let him feel the links still in the steel." },
+        { id = "w3_axe_1", text = "This axe was a chain once, and the chain was on an orc in a human camp. The whole story of the Horde is in that iron. When a young one asks me why we fight for Thrall, I put it in his hands and let him feel the links still in the steel." },
       },
       choices = {
         { text = "A good answer. Something else.", next = "BACK" },
@@ -726,7 +726,7 @@ P:NPC {
     },
     d2_dwarf = {
       lines = {
-        { id = "d2_dwarf_1", text = "Then you'll know not to kick, and not to pull at the feathers, and to lean into the turns. I can always tell a dwarf who's flown before, because they climb on without being asked and start talking to the bird straight away." },
+        { id = "d2_dwarf_1", text = "Wonderful, so no kicking, no pulling at the feathers, and lean into the turns. I can always tell a dwarf who's flown before, because they climb on without being asked and start talking to the bird straight away." },
       },
       choices = {
         { text = "The bird likes to hear its name.", next = "BACK", reply = "So they do. This one's Stormcloud, if you want to start." },
@@ -817,7 +817,7 @@ P:NPC {
     x7_gryphon2 = {
       lines = { { id = "x7_gryphon2_l", text = "I sing to them, very badly, so they're more worried about me than the gryphons. And yes, I'm frightened of the gryphons, a bit, though I'd never say so to their master; she already thinks I'm a boy who jumps at shadows, and she's right." } },
       choices = {
-        { text = "Jumping at shadows keeps you alive out here.", next = "BACK", reply = "That's what I keep telling myself! It's nice to hear somebody else say it." },
+        { text = "Jumping at shadows keeps you alive out here.", next = "BACK", reply = "Exactly! It's nice to hear somebody else say it." },
         { text = "I have another question for you, Wesley.", next = "BACK" },
       },
     },
@@ -869,7 +869,7 @@ P:NPC {
     },
     d2_feed2 = {
       lines = {
-        { id = "d2_feed2_1", text = "That's what everyone says, but nobody says it loudly, because then they'd have to do something about it. I give the horses a bit less and tell them it's for their figures, and I don't think they believe me." },
+        { id = "d2_feed2_1", text = "Everyone says so, but nobody says it loudly, because then they'd have to do something about it. I give the horses a bit less and tell them it's for their figures, and I don't think they believe me." },
       },
       choices = {
         { text = "Horses are smarter than they look.", next = "BACK", reply = "They are! Smarter than me, some days, and they know it too." },
@@ -925,7 +925,7 @@ P:NPC {
       },
       choices = {
         { text = "I'd like to stable a pet.", next = "BUSINESS" },
-        { text = "Why so jumpy, Wesley?", next = "jumpy" },
+        { text = "You seem awfully jumpy, Wesley.", next = "jumpy" },
         { text = "How long have you kept the stables?", next = "job" },
         { text = "What do you feed the horses?", next = "d2_feed" },
         { text = "Has anyone ever tried to steal from you?", next = "d2_thief" },
@@ -937,7 +937,7 @@ P:NPC {
       },
     },
     jumpy = {
-      lines = { { id = "ju_default", text = "Because Tarren Mill's just up the road, and it's full of dead people who used to live there. My aunt lived there, and I don't know if she still does, if you see what I mean." } },
+      lines = { { id = "ju_default", text = "My aunt lived in Tarren Mill, just up the road. It's full of dead people who used to live there now, and I don't know if she still does, if you see what I mean." } },
       choices = {
         { text = "Do you want to know?", next = "jumpy_aunt" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1135,7 +1135,7 @@ P:NPC {
       big = true,
       lines = { { id = "gb_default", text = "Nobody knows, love, and the Marshal won't say. Some want him to march on the Mill tonight, and the rest want to wait and see, and they argue about it over my tables until closing." } },
       choices = {
-        { text = "Wait and see. A march could start a war.", next = "BACK", reply = "That's what I keep telling them, and they never listen to a barmaid. One wrong step and we'll all be burying sons again.", fx = { align = { order = 1 } } },
+        { text = "Wait and see. A march could start a war.", next = "BACK", reply = "Try telling them, because they never listen to a barmaid. One wrong step and we'll all be burying sons again.", fx = { align = { order = 1 } } },
         { text = "March tonight. Waiting is how towns die.", next = "BACK", reply = "You'll get half my tables cheering and the other half shouting, love, so mind you don't say it too loud in here.", fx = { align = { order = -1 } } },
       },
     },
@@ -1229,7 +1229,7 @@ P:NPC {
       },
     },
     tarren = {
-      lines = { { id = "ta_default", text = "Because Tarren Mill is just up the road, and the things that live there now were once our neighbours. Their Deathguards watch us as closely as we watch them, and I don't doubt they've a list of names with mine near the top." } },
+      lines = { { id = "ta_default", text = "The things that live in Tarren Mill now were once our neighbours, and it's only just up the road. Their Deathguards watch us as closely as we watch them, and I don't doubt they've a list of names with mine near the top." } },
       choices = {
         { text = "They want you dead?", next = "target" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -1292,7 +1292,7 @@ P:NPC {
     hw_de_dead = {
       lines = { { id = "hw_de_dead_d", text = "It goes to the town until a kinsman claims it, and I mark it in red. There's more red in this book than I ever thought I'd need, and most of it has never been claimed. The magistrate lets the neighbours farm those fields, so at least the apples don't rot on the branch." } },
       choices = {
-        { text = "Better the apples feed someone.", next = "BACK", reply = "That's what the magistrate said, nearly word for word. I wrote it down, naturally.", fx = { affinity = 1 } },
+        { text = "Better the apples feed someone.", next = "BACK", reply = "The magistrate said so, nearly word for word. I wrote it down, naturally.", fx = { affinity = 1 } },
         { text = "Let's turn to another subject.", next = "BACK" },
       },
     },

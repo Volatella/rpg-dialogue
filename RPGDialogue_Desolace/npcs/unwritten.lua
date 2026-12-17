@@ -30,7 +30,7 @@ P:NPC {
   nodes = {
     x8_kodo = {
       lines = {
-        { id = "x8_kodo_1", text = "Then you walked among the oldest dead in this land, and I hope you walked softly. The great kodos go there to lie down when they are ready, and they have done it for longer than anyone remembers, even in the years when the land was green." },
+        { id = "x8_kodo_1", text = "You walked among the oldest dead in this land, and I hope you walked softly. The great kodos go there to lie down when they are ready, and they have done it for longer than anyone remembers, even in the years when the land was green." },
         { id = "x8_kodo_2", when = { race = "Tauren" }, text = "Then you walked among your herds' grandmothers, and I think you felt it more than most. The great kodos go there to lie down when they are ready, and they have done so since long before the land turned grey." },
       },
       choices = {
@@ -68,7 +68,7 @@ P:NPC {
     },
     x8_see2 = {
       lines = {
-        { id = "x8_see2_1", text = "Because leaving would mean deciding the land is finished, and I am not ready to decide that. My brother counts the wounds, and I count the three plants that live, and between the two of us someone in Desolace is still keeping score for the living." },
+        { id = "x8_see2_1", text = "I am not ready to decide the land is finished, and leaving would mean deciding it. My brother counts the wounds, and I count the three plants that live, and between the two of us someone in Desolace is still keeping score for the living." },
       },
       choices = {
         { text = "Then I hope your count grows.", next = "BACK" },

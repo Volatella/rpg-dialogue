@@ -43,7 +43,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More? Ask, but I can feel the edges of me fraying." },
-        { id = "h_again2", text = "Go on. I'll answer as long as I'm here to." },
+        { id = "h_again2", text = "I'll answer as long as I'm here to." },
       },
       choices = {
         { text = "They did something terrible to you, I can see that.", next = "torture" },
@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "Strike them one at a time, quiet and quick.", next = "BACK", reply = "A wise choice, and the one I'd have made in life. Shadow fights shadow best, but strike true, because they won't give you a second chance.", fx = { align = { honor = -1 } } },
-        { text = "I'll face each of them openly, as a soldier would.", next = "BACK", reply = "Then you have a soldier's heart, and I honour it. Go openly, but go with friends at your back, as I wish I had.", fx = { align = { honor = 1 } } },
+        { text = "I'll face each of them openly, as a soldier would.", next = "BACK", reply = "A soldier's heart, and I honour it. Go openly, but go with friends at your back, as I wish I had.", fx = { align = { honor = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -153,7 +153,7 @@ P:NPC {
       },
     },
     alliance = {
-      lines = { { id = "al_default", text = "Because you're the one standing here, and the Legion doesn't care what banner we fought under before it found us. My captain sent you, and he's no fool, so if he trusts you then I'll do the same, for the little time I have left." } },
+      lines = { { id = "al_default", text = "You're the one standing here, and the Legion doesn't care what banner we fought under before it found us. My captain sent you, and he's no fool. If he trusts you, I'll do the same, for the little time I have left." } },
       choices = {
         { text = "Then let's finish what your captain started.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

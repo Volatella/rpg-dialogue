@@ -67,8 +67,8 @@ P:NPC {
           text = "A dwarf! Then you know there's no shame in a beard full of soot. Sit by the forge, cousin, and let Galvan tell you about mithril." },
       },
       again = {
-        { id = "h_again", text = "What else? Galvan's hammer is listening!" },
-        { id = "h_again2", text = "Ask away. The iron's not hot yet." },
+        { id = "h_again", text = "Galvan's hammer is listening! Galvan is too, between blows!" },
+        { id = "h_again2", text = "The iron's not hot yet, so there's time for talk." },
       },
       choices = {
         { text = "Why do you call truesilver a liar?", next = "silver" },
@@ -84,7 +84,7 @@ P:NPC {
 
     silver = {
       lines = {
-        { id = "si_default", text = "Because they say truesilver is stronger and more durable than mithril, and Galvan doesn't disagree, but contrary to its name, truesilver is not true! Mithril is a far nobler mineral, HAH, and Galvan will die saying so." },
+        { id = "si_default", text = "HAH! Truesilver is not true, whatever its name says! They say it's stronger and more durable than mithril, and Galvan doesn't disagree, but mithril is a far nobler mineral, and Galvan will die saying so." },
       },
       choices = {
         { text = "What did truesilver do to you?", next = "silver_alterac" },
@@ -132,7 +132,7 @@ P:NPC {
 
     camp = {
       lines = {
-        { id = "ca_default", text = "Because the jungle hills are full of good ore, and nobody bothers Galvan out here, except the trolls, and Galvan has a very large hammer. Booty Bay was too noisy, all those goblins haggling over every nail." },
+        { id = "ca_default", text = "Booty Bay was too noisy, all those goblins haggling over every nail! The jungle hills are full of good ore, and nobody bothers Galvan out here. Except the trolls, and Galvan has a very large hammer." },
       },
       choices = {
         { text = "Aren't you worried about Zul'Gurub?", next = "camp_zg" },

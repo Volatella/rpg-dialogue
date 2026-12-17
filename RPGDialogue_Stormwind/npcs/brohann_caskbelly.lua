@@ -88,8 +88,8 @@ P:NPC {
           text = "Ye've the League's mark about ye, {g:lad|lass}, the squint o' someone who's read too many maps by candlelight. Sit; we're kin twice over." },
       },
       again = {
-        { id = "h_again", text = "What else? I've stories enough fer a week." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}. Old dwarves love a question." },
+        { id = "h_again", text = "Pull up a stool; I've stories enough fer a week." },
+        { id = "h_again2", text = "Ah, another one, {g:lad|lass}? Old dwarves love a question." },
         { id = "h_again3", text = "Where was I? Ach, never mind where I was; ask me somethin' new an' I'll start fresh." },
       },
       choices = {
@@ -147,7 +147,7 @@ P:NPC {
       },
     },
     temple_why = {
-      lines = { { id = "tw_default", text = "Because nobody's ever seen inside it an' come back tae write it down, an' that's the whole point o' the League. Knowledge, {g:lad|lass}, an' a wee bit o' glory on the side." },
+      lines = { { id = "tw_default", text = "Ha! Ye might as well ask why the sun comes up. Nobody's ever been inside it an' come back tae write it down, {g:lad|lass}, an' that's the whole point o' the League: knowledge, an' a wee bit o' glory on the side." },
       },
       choices = {
         { text = "Some places should stay buried.", next = "temple_buried" },
@@ -184,7 +184,7 @@ P:NPC {
     },
     retire_stormwind = {
       big = true,
-      lines = { { id = "rs_default", text = "Because the tram brings me home in an hour whenever I'm homesick, an' because the League's southern digs all report through here. An' I'll be honest wi' ye: Ironforge is full o' dwarves who remember me young, an' I'd rather they kept rememberin' it that way." },
+      lines = { { id = "rs_default", text = "I'll be honest wi' ye: Ironforge is full o' dwarves who remember me young, an' I'd rather they kept rememberin' it that way. Besides, the tram brings me home in an hour whenever I'm homesick, an' the League's southern digs all report through here." },
       },
       choices = {
         { text = "Pride's a poor reason to stay away from home.", next = "BACK", reply = "Ach, that one stings, because it's true. I'll think on it over my next ale, an' likely the one after.", fx = { align = { honor = 1 } } },

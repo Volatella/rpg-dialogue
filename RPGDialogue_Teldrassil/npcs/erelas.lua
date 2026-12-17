@@ -62,7 +62,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you must, or you must again, because there's nothing like seeing Teldrassil from above. The tree looks small from the air, which I find very comforting, though I couldn't tell you why." },
+        { id = "x5_ask2_default", text = "Oh, you must, or you must again, because there's nothing like seeing Teldrassil from above. The tree looks small from the air, which I find very comforting, though I couldn't tell you why." },
       },
       choices = {
         { text = "I'll take a flight when I can.", next = "BACK" },
@@ -91,8 +91,8 @@ P:NPC {
           text = "A druid of the Circle! Then you'll understand why I'd rather raise hippogryphs than argue in the Enclave." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I can talk and clean nests at the same time, for the hippogryphs have kept me humble these many centuries." },
-        { id = "h_again2", text = "Go on. The chicks like the sound of voices, I think." },
+        { id = "h_again", text = "I can talk and clean nests at the same time, friend, for the hippogryphs have kept me humble these many centuries." },
+        { id = "h_again2", text = "The chicks like the sound of voices, I think." },
       },
       choices = {
         { text = "Where do the hippogryph eggs come from?", next = "eggs" },
@@ -140,7 +140,7 @@ P:NPC {
     wildkin = {
       big = true,
       lines = {
-        { id = "wi_default", text = "Because they're rumoured to have been made by Elune, and nobody seems to have checked. Ferocious monsters or misguided pets, the hunters say, but I'd like to know the truth before we decide." },
+        { id = "wi_default", text = "Nobody seems to have checked, and they're rumoured to have been made by Elune! Ferocious monsters or misguided pets, the hunters say, but I'd like to know the truth before we decide." },
       },
       choices = {
         { text = "Some questions are better left to the priestesses.", next = "BACK", reply = "Perhaps, though the priestesses have had ten thousand years to answer it and haven't. I'm not inclined to wait another ten thousand.", fx = { align = { order = 1 } } },
@@ -191,7 +191,7 @@ P:NPC {
     },
     druid_e = {
       lines = {
-        { id = "de_default", text = "That's what I keep asking the druids who wear it! The Circle teaches the shape, but nobody can tell me whether it's borrowed from the wildkin or the other way about." },
+        { id = "de_default", text = "I keep asking the druids who wear it! The Circle teaches the shape, but nobody can tell me whether it's borrowed from the wildkin or the other way about." },
       },
       choices = {
         { text = "Perhaps both come from the same place.", next = "BACK", fx = { trait = { curious = 1 } } },

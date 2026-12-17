@@ -67,7 +67,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? These chains don't reach past the post, so I'm all ears, friend." },
-        { id = "h_again2", text = "Go on, ask. Talking is the only thing they haven't taken from me." },
+        { id = "h_again2", text = "Talking is the only thing they haven't taken from me." },
       },
       choices = {
         { text = "Who are you, really?", next = "who" },

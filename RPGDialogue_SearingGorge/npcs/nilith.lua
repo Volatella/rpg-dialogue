@@ -48,7 +48,7 @@ P:NPC {
           text = "Another tailor, and one who's come a long way to find me, by the look of your boots. Shadow silk is worth the walk, though the gorge will tell you otherwise." },
       },
       again = {
-        { id = "h_again", text = "What else? Be brief; the light is good for close work just now." },
+        { id = "h_again", text = "Be brief; the light is good for close work just now." },
         { id = "h_again2", text = "Something more? Raze is listening as well, and he's never liked a long-winded guest." },
       },
       choices = {
@@ -91,7 +91,7 @@ P:NPC {
     },
     silk_poach = {
       lines = {
-        { id = "sp_default", text = "Because dead spiders spin nothing, and the poachers kill whole nests for one season's thread. I harvest carefully so there's silk next year, and I'm not sentimental about it, I simply prefer to have a supply." },
+        { id = "sp_default", text = "Dead spiders spin nothing. The poachers kill whole nests for one season's thread, and I harvest carefully so there's silk next year. I'm not sentimental about it; I simply prefer to have a supply." },
       },
       choices = {
         { text = "So you had the poachers killed for profit.", next = "silk_judge" },
@@ -120,7 +120,7 @@ P:NPC {
     },
     market_why = {
       lines = {
-        { id = "mw_default", text = "Because they undercut every honest merchant from here to Gadgetzan, and because they buy from the poachers, and because anyone who does business with the Dark Iron is helping them arm. Vizzklick in Gadgetzan has hated Kovic for years, and he'll be glad to hear he's dead." },
+        { id = "mw_default", text = "They undercut every honest merchant from here to Gadgetzan, they buy from the poachers, and anyone who does business with the Dark Iron is helping them arm. Vizzklick in Gadgetzan has hated Kovic for years, and he'll be glad to hear he's dead." },
         { id = "mw_done", when = { questDone = TODO_QUEST("The Undermarket") },
           text = "They undercut honest merchants, they bought from my poachers, and they armed the Dark Iron. You struck them a decisive blow, and their leaders will think twice before sending more cronies to this gorge." },
       },
@@ -149,7 +149,7 @@ P:NPC {
 
     camp = {
       lines = {
-        { id = "ca_default", text = "Because the best spiders nest in the hottest rock, and the hottest rock is here, near the mountain's door. The Dark Iron leave me alone, mostly, because Raze is bigger than they are and they've learned to count." },
+        { id = "ca_default", text = "Feel the rock under your boots. The best spiders nest in the hottest stone, and the hottest is here, near the mountain's door. The Dark Iron leave me alone, mostly, since Raze is bigger than they are and they've learned to count." },
       },
       choices = {
         { text = "Don't you fear what's inside the mountain?", next = "camp_fear" },

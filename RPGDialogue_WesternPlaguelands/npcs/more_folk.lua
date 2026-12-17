@@ -46,9 +46,9 @@ P:NPC {
           text = "You found it, and you brought it to him. Perhaps this was the thing that kept me here, and perhaps I'll be free of it soon." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have nothing but time, and a great deal of it is memory." },
-        { id = "h_again2", text = "Go on. It's good to be asked something." },
-        { id = "h_again3", text = "Ask it. So few of the living come here that I've begun to ration my own stories." },
+        { id = "h_again", text = "I have nothing but time, and a great deal of it is memory." },
+        { id = "h_again2", text = "It's good to be asked something." },
+        { id = "h_again3", text = "So few of the living come here that I've begun to ration my own stories." },
       },
       choices = {
         { text = "What happened to Caer Darrow?", next = "darrow" },
@@ -115,7 +115,7 @@ P:NPC {
     },
     portrait_hide = {
       lines = {
-        { id = "ph_default", text = "Because Tirion was stripped of his title and sent away for sparing an orc, and his name became something people spat. I wouldn't let them burn his family's faces for it." },
+        { id = "ph_default", text = "They spat his name, once. Tirion was stripped of his title and sent away for sparing an orc, and I wasn't going to let them burn his family's faces for it." },
       },
       choices = {
         { text = "That was loyal of you.", next = "BACK", fx = { affinity = 1 } },
@@ -181,7 +181,7 @@ P:NPC {
       },
     },
     bastion = {
-      lines = { { id = "ba_default", text = "Then you've walked my corridor, and I envy you even that. Tell me, do the Scarlets keep the paintings on the walls, or have they burned them for vanity? I painted forty knights for that hall." } },
+      lines = { { id = "ba_default", text = "You've walked my corridor, and I envy you even that. Tell me, do the Scarlets keep the paintings on the walls, or have they burned them for vanity? I painted forty knights for that hall." } },
       choices = {
         { text = "Some still hang. They're dark with smoke.", next = "BACK", reply = "Smoke can be cleaned, by a patient hand. Thank you. I can see them a little better for knowing.", fx = { affinity = 1 } },
         { text = "I didn't stop to look at the walls.", next = "BACK", reply = "No, I don't suppose one does, in that place now. It was a foolish thing to ask." },
@@ -189,7 +189,7 @@ P:NPC {
       },
     },
     light = {
-      lines = { { id = "li_default", text = "Then you'll understand why I loved to paint him. Most knights stood for me as if they were on parade. Tirion sat on a rock with his boots off and let his son climb on him, and the Light was in that more than in any armour." } },
+      lines = { { id = "li_default", text = "You'll understand why I loved to paint him. Most knights stood for me as if they were on parade. Tirion sat on a rock with his boots off and let his son climb on him, and the Light was in that more than in any armour." } },
       choices = {
         { text = "That's the Light I was taught, too.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -240,7 +240,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Still here? Then ask, and mind you don't frighten what's left of the fish." },
-        { id = "h_again2", text = "What else?" },
+        { id = "h_again2", text = "Anything more?" },
         { id = "h_again3", text = "Say it, then. The line's not going anywhere." },
       },
       choices = {
@@ -289,7 +289,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll see it cleansed, Rory.", next = "BACK", reply = "Cleansed. Aye, that'd do. Go on, then, and good luck.", fx = { align = { light = 1 } } },
-        { text = "I'll take what I need from it. That's all.", next = "BACK", reply = "Then you're no better than the ones who brought it here. Leave me to my sorrows.", fx = { align = { light = -1 } } },
+        { text = "I'll take what I need from it. That's all.", next = "BACK", reply = "No better than the ones who brought it here. Leave me to my sorrows.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -340,7 +340,7 @@ P:NPC {
       },
     },
     inside = {
-      lines = { { id = "in_default", text = "Then you've seen what they did with us. Tell me one thing, and tell it straight. The ones they took below, do any of them still know their own names?" } },
+      lines = { { id = "in_default", text = "You've seen what they did with us. Tell me one thing, and tell it straight. The ones they took below, do any of them still know their own names?" } },
       choices = {
         { text = "No. Whatever they were is gone.", next = "BACK", reply = "Good. That's the first kind thing I've heard in years. Then there's nobody down there to be sorry for, only things to be put down.", fx = { affinity = 1, trait = { honest = 1 } } },
         { text = "I couldn't tell. I didn't stop to ask.", next = "BACK", reply = "No. I'd not have stopped either. Leave it, then." },
@@ -401,9 +401,9 @@ P:NPC {
         { id = "h_met", when = { metBefore = true }, text = "Joseph Dirte, Waste Management Specialist, and you got the title right last time, so we're friends. There's been another load out of the Barov cellars since you were by, and it's heavier than the last." },
       },
       again = {
-        { id = "h_again", text = "What else? These bins won't empty themselves." },
-        { id = "h_again2", text = "Speak up, friend, I'm half deaf from the rattle of these cart wheels!" },
-        { id = "h_again3", text = "Go on, then, I can talk and tip a bin." },
+        { id = "h_again", text = "These bins won't empty themselves, so ask." },
+        { id = "h_again2", text = "Shout it, friend, I'm half deaf from the rattle of these cart wheels!" },
+        { id = "h_again3", text = "I can talk and tip a bin." },
       },
       choices = {
         { text = "Refuse from the Barovs?", next = "refuse" },
@@ -587,7 +587,7 @@ P:NPC {
       },
     },
     bm_la_duty = {
-      lines = { { id = "bm_la_duty_l", text = "That's what my father would have said, and he'd have marched round to the farm with a switch. But a lad who's poorly is poorly, and an apprentice's indenture doesn't cover fevers. He'll come back to his post when he's well, and not a day before." } },
+      lines = { { id = "bm_la_duty_l", text = "My father would have said the same, and he'd have marched round to the farm with a switch. But a lad who's poorly is poorly, and an apprentice's indenture doesn't cover fevers. He'll come back to his post when he's well, and not a day before." } },
       choices = {
         { text = "Fair enough. Duty can wait on a fever.", next = "BACK", reply = "It can, and the dough can wait on him. I'll knead for two until then." },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -607,8 +607,8 @@ P:NPC {
         { id = "h_met", when = { metBefore = true }, text = "Masterson's the name, and you've had my bread before, I never forget a customer. Now, was it the seed loaf or the plain? I'll have another batch out before the ferry bell." },
       },
       again = {
-        { id = "h_again", text = "What else, dear? The loaves are rising." },
-        { id = "h_again2", text = "Go on, dear, I'm listening, though I'll keep on kneading while you talk." },
+        { id = "h_again", text = "The loaves are rising, dear." },
+        { id = "h_again2", text = "I'm listening, dear, though I'll keep on kneading while you talk." },
         { id = "h_again3", text = "Yes, dear? Mind the peel, it's hot." },
       },
       choices = {
@@ -717,7 +717,7 @@ P:NPC {
       },
     },
     baker2 = {
-      lines = { { id = "bk2_default", text = "Then your oven's not hot enough when it goes in, and that's all it is. Get the stones roaring, put a pan of water on the floor of it, and don't open the door to look. Bread's like children, dear, it does best when you trust it." } },
+      lines = { { id = "bk2_default", text = "Your oven's not hot enough when it goes in, and that's all it is. Get the stones roaring, put a pan of water on the floor of it, and don't open the door to look. Bread's like children, dear, it does best when you trust it." } },
       choices = {
         { text = "Thank you. I'll remember that.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -770,8 +770,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("The Lich, Ras Frostwhisper") }, text = "Ras Frostwhisper died a man, in the place where he chose to stop being one. The sentence is carried out, and the court of Caer Darrow thanks you, though the court is one old ghost." },
       },
       again = {
-        { id = "h_again", text = "Ask. I have nothing but time, and a great deal of evidence." },
-        { id = "h_again2", text = "Go on. I shall answer as exactly as I am able." },
+        { id = "h_again", text = "Time I have in abundance, and a great deal of evidence." },
+        { id = "h_again2", text = "Put your question, and I shall answer as exactly as I am able." },
         { id = "h_again3", text = "Yes? Speak plainly, as before a bench." },
       },
       choices = {
@@ -966,8 +966,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? What else are ye after?" },
-        { id = "h_again2", text = "Go on, I've nae other custom to mind." },
-        { id = "h_again3", text = "Speak up, the bellows are loud. Or they were." },
+        { id = "h_again2", text = "I've nae other custom to mind, so ask." },
+        { id = "h_again3", text = "Mind the bellows, they're loud. Or they were." },
       },
       choices = {
         { text = "A smith's plans should work as well as he says they do.", next = "BACK", reply = "Aye, that's the forge's own law, an' I've never sold a plan I wouldnae hammer myself.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1121,7 +1121,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What? Hurry up, we're about to go again." },
-        { id = "h_again2", text = "Ask me quick. Sammy's getting a head start, I can tell." },
+        { id = "h_again2", text = "Quick, Sammy's getting a head start, I can tell." },
         { id = "h_again3", text = "Yes? I'm listening. I'm also watching Sammy." },
       },
       choices = {
@@ -1166,7 +1166,7 @@ P:NPC {
       big = true,
       lines = { { id = "w2_default", text = "Well, he pushes at the corner, so it's even. Anyway, we're friends again after. We're always friends again after. Father says that's the main thing about racing, but I think the main thing is winning." } },
       choices = {
-        { text = "Your father's right. Friends come first.", next = "BACK", reply = "That's what grown-ups always say. I'll let Sammy win one. Maybe.", fx = { align = { honor = 1 } } },
+        { text = "Your father's right. Friends come first.", next = "BACK", reply = "Grown-ups always say that. I'll let Sammy win one. Maybe.", fx = { align = { honor = 1 } } },
         { text = "You're right. Win if you can.", next = "BACK", reply = "See! I'm telling Sammy a grown-up said so.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1301,7 +1301,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What is it? I've got to watch her or she'll start." },
-        { id = "h_again2", text = "Go on. She's tying her shoe, so we've got a minute." },
+        { id = "h_again2", text = "She's tying her shoe, so we've got a minute." },
         { id = "h_again3", text = "Yes? Be quick, before Melia says go without me again." },
       },
       choices = {
@@ -1344,9 +1344,9 @@ P:NPC {
     },
     cheat2 = {
       big = true,
-      lines = { { id = "c2_default", text = "Because if we stop, there's nothing to do but go home. And it's quiet at home. I'd rather lose. Is that silly?" } },
+      lines = { { id = "c2_default", text = "Is that silly? I'd rather lose. If I won, there'd be nothing to do but go home, and it's quiet at home." } },
       choices = {
-        { text = "No. Stay with your friend. That matters more.", next = "BACK", reply = "That's what I thought. I'll tell her I don't mind losing. She won't believe me.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "No. Stay with your friend. That matters more.", next = "BACK", reply = "I thought so. I'll tell her I don't mind losing. She won't believe me.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "A bit. Rules matter, even between friends.", next = "BACK", reply = "I know. I'll say it to her again. She'll say guh isn't the same as go.", fx = { align = { honor = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

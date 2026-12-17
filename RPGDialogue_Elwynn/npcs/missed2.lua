@@ -29,8 +29,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Eric. I'm going to be a logger when I'm big, and I already know how to tell which way a tree's going to fall, mostly." } },
       again = {
-        { id = "h_again", text = "What else? I know loads about the camp." },
-        { id = "h_again2", text = "Ask me another one!" },
+        { id = "h_again", text = "I know loads about the camp, so ask me anything!" },
+        { id = "h_again2", text = "One more! I like this game." },
       },
       choices = {
         { text = "How do you tell which way it falls?", next = "fall" },
@@ -75,7 +75,7 @@ P:NPC {
       narr = "He scuffs a wood chip with his boot and doesn't look up.",
       lines = { { id = "ywd_default", text = "He won't say, but he sharpens his axe twice now, once for trees and once for something else. Some of the men want to burn back the woods so the wolves have nowhere to hide. Dad says the forest was here first. Who's right?" } },
       choices = {
-        { text = "Burn it back. The camp must be safe.", next = "BACK", reply = "That's what Mister Fenwick says. He's very loud about it.", fx = { align = { light = -1 } } },
+        { text = "Burn it back. The camp must be safe.", next = "BACK", reply = "Mister Fenwick says so too. He's very loud about it.", fx = { align = { light = -1 } } },
         { text = "Your dad. Don't burn the forest.", next = "BACK", reply = "I'll tell him you said so. He'll like that.", fx = { align = { light = 1 } } },
       },
     },
@@ -121,7 +121,7 @@ P:NPC {
       },
       choices = {
         { text = "What do the men think happened?", next = "q7_wagon2" },
-        { text = "Cleaning axes in rivers is a fine habit.", next = "BACK", reply = "That's what Ormin said, and nobody believed him, but they were nice about it." },
+        { text = "Cleaning axes in rivers is a fine habit.", next = "BACK", reply = "Ormin said the same, and nobody believed him, but they were nice about it." },
       },
     },
     q7_wagon2 = {
@@ -209,7 +209,7 @@ P:NPC {
       },
     },
     herself = {
-      lines = { { id = "hs_default", text = "That's what I think as well. I'm going to buy her when I'm grown, if nobody else has, and I count the people who come to look at her and hope they all choose the pinto." } },
+      lines = { { id = "hs_default", text = "I think so as well. I'm going to buy her when I'm grown, if nobody else has, and I count the people who come to look at her and hope they all choose the pinto." } },
       choices = { { text = "I'll choose the pinto, then. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     help = {
@@ -236,7 +236,7 @@ P:NPC {
       lines = { { id = "ywo_default", text = "That the wolves will get one of the horses one night. Katie says if they do, the guards will go out and kill every wolf in the woods, mothers and cubs and all. Is that right, do you think, or just angry?" } },
       choices = {
         { text = "Protect the horses. The wolves must go.", next = "yworry2", reply = "I suppose so. I just wish they'd stay in the hills.", fx = { align = { light = -1 } } },
-        { text = "Just angry. Take only the ones that hunt.", next = "yworry2", reply = "That's what I'd do too, if I was a guard.", fx = { align = { light = 1 } } },
+        { text = "Just angry. Take only the ones that hunt.", next = "yworry2", reply = "I'd do the same, if I was a guard.", fx = { align = { light = 1 } } },
       },
     },
     yworry2 = {
@@ -261,7 +261,7 @@ P:NPC {
     },
     e3_horseshoe2 = {
       lines = {
-        { id = "e3_horseshoe2_l0", text = "That's what Randal said too. Eric says luck's only for people who can't tell which way a tree falls, but I think the wolves have stayed away from my side of the camp, so it might be working." },
+        { id = "e3_horseshoe2_l0", text = "Randal said so too. Eric says luck's only for people who can't tell which way a tree falls, but I think the wolves have stayed away from my side of the camp, so it might be working." },
       },
       choices = {
         { text = "Keep it up there. Something else.", next = "BACK" },
@@ -338,8 +338,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Kevin, and that's Kyle. We have to stay in the house till the wolves stop coming up to the camp, and it's been days and days, and I've counted every board in this floor." } },
       again = {
-        { id = "h_again", text = "What else? I've got all day, and so has Kyle." },
-        { id = "h_again2", text = "Ask me something, anything, it's so dull in here." },
+        { id = "h_again", text = "I've got all day, and so has Kyle. Ask away." },
+        { id = "h_again2", text = "Something, anything, please; it's so dull in here." },
       },
       choices = {
         { text = "How many boards are there?", next = "boards" },
@@ -381,7 +381,7 @@ P:NPC {
       },
     },
     yblade = {
-      lines = { { id = "ybl_default", text = "Because it took two fingers off a man called Old Wendel, years ago, before I was born. He shows them to us, or the gap where they were, and Kyle goes white every single time, which is half the fun." } },
+      lines = { { id = "ybl_default", text = "Old Wendel, that's why. It took two fingers off him years ago, before I was born. He shows them to us, or the gap where they were, and Kyle goes white every single time, which is half the fun." } },
       choices = { { text = "Listen to Old Wendel. Something else.", next = "BACK" } },
     },
     yparents = {
@@ -395,7 +395,7 @@ P:NPC {
     ygo = {
       lines = { { id = "yg_default", text = "No! Stormwind's all stone and nobody would know us. Father says you don't leave your home for a few wolves. Mother says you leave it for your children. What would you do?" } },
       choices = {
-        { text = "Stay and hold your home.", next = "BACK", reply = "That's what Father says! I'm on his side.", fx = { align = { order = 1 } } },
+        { text = "Stay and hold your home.", next = "BACK", reply = "Father says so too! I'm on his side.", fx = { align = { order = 1 } } },
         { text = "Go somewhere safe. Homes can be rebuilt.", next = "BACK", reply = "I suppose Mother is right sometimes. Don't tell Father.", fx = { align = { order = -1 } } },
       },
     },
@@ -495,7 +495,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Kyle. I walk round and round the house, since there's nowhere else to walk, and I make sure Kevin doesn't climb out of anything while I'm at it." } },
       again = {
         { id = "h_again", text = "Did you want to know something else? I'll keep walking, if you don't mind." },
-        { id = "h_again2", text = "Go on, then, and I'll keep walking my circle; it's eleven times round the table to a mile, I've worked it out." },
+        { id = "h_again2", text = "I'll keep walking my circle while you ask; it's eleven times round the table to a mile, I've worked it out." },
       },
       choices = {
         { text = "Don't you mind being shut in?", next = "mind" },
@@ -545,7 +545,7 @@ P:NPC {
       lines = { { id = "yc_default", text = "His mother is my aunt, and they lived on a farm near the Brackwell pumpkin patch till the Defias burned the barn. They came here with only one cart. Kevin doesn't remember much, and nobody tells him, and I'm not sure if I should." } },
       choices = {
         { text = "Tell him. He deserves the truth.", next = "ycousin2", reply = "Maybe when he's older. When he stops climbing things.", fx = { align = { honor = 1 } } },
-        { text = "Let him be. Some truths can wait.", next = "ycousin2", reply = "That's what Aunt says. I'll keep it, then.", fx = { align = { honor = -1 } } },
+        { text = "Let him be. Some truths can wait.", next = "ycousin2", reply = "Aunt says the same. I'll keep it, then.", fx = { align = { honor = -1 } } },
       },
     },
     ycousin2 = {
@@ -571,7 +571,7 @@ P:NPC {
     },
     e3_words2 = {
       lines = {
-        { id = "e3_words2_l0", text = "That's what Mother says, that a kind word's the first bandage. I'm going to ask the brother next time if I can come to Northshire and learn the rest, and I'll take Kevin, because he'll need somebody to cough for him." },
+        { id = "e3_words2_l0", text = "A kind word's the first bandage, Mother says. I'm going to ask the brother next time if I can come to Northshire and learn the rest, and I'll take Kevin, because he'll need somebody to cough for him." },
       },
       choices = {
         { text = "That's very wise. Something else.", next = "BACK" },
@@ -602,7 +602,7 @@ P:NPC {
       },
       choices = {
         { text = "I carry it in my hands, Kyle.", next = "q7_light2", when = { class = { "PRIEST", "PALADIN" } }, fx = { trait = { pious = 1 } }, reply = "You do? Then I wasn't imagining it, and Kevin owes me an apology." },
-        { text = "I believe it is.", next = "q7_light2", fx = { trait = { pious = 1 } }, reply = "That's what Mother says, and she's mostly right about things." },
+        { text = "I believe it is.", next = "q7_light2", fx = { trait = { pious = 1 } }, reply = "Mother thinks so too, and she's mostly right about things." },
         { text = "I'm not sure, honestly.", next = "q7_light2", fx = { trait = { skeptical = 1 } }, reply = "That's all right, I wasn't sure either until I saw it." },
         { text = "My people trust Elune and the moon.", next = "q7_light2", when = { race = "NightElf" }, reply = "Is the moon like the Light? I'll ask the brother, he knows everything." },
       },
@@ -650,7 +650,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Solomon, and I keep watch here. Nobody asked me to, but the guards are stretched thin and somebody has to mind the little ones." } },
       again = {
         { id = "h_again", text = "Is there anything else? I'm on watch, but I can spare a moment." },
-        { id = "h_again2", text = "Go on, I'm listening, and watching the tree line too." },
+        { id = "h_again2", text = "I'm listening, and watching the tree line too." },
       },
       choices = {
         { text = "What does your watch cover?", next = "watch" },
@@ -685,7 +685,7 @@ P:NPC {
       choices = { { text = "They'd be wise to take you. Something else.", next = "BACK" } },
     },
     ywhy = {
-      lines = { { id = "ywy_default", text = "Because the guards here are all needed at the far cutting, where the wolves are thickest, and the camp's left with three men and a dog. I asked the Marshal if I could help, and he said I could look, so I look, very hard." } },
+      lines = { { id = "ywy_default", text = "Three men and a dog, that's all the camp's left with, since the guards are needed at the far cutting where the wolves are thickest. I asked the Marshal if I could help, and he said I could look, so I look, very hard." } },
       choices = {
         { text = "Is three men really enough?", next = "yenough" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -696,7 +696,7 @@ P:NPC {
       lines = { { id = "yen_default", text = "No, and everybody knows it. Stormwind sends its soldiers to the borders, and Elwynn gets whatever's left. Some say the King's regent should bring them home, and some say the borders matter more. I don't know which is right." } },
       choices = {
         { text = "The kingdom's borders must come first.", next = "BACK", reply = "I suppose that's why I'm out here with a stick.", fx = { align = { order = 1 } } },
-        { text = "Protect the people at home first.", next = "BACK", reply = "That's what the loggers say, every night, loudly.", fx = { align = { order = -1 } } },
+        { text = "Protect the people at home first.", next = "BACK", reply = "The loggers say so, every night, loudly.", fx = { align = { order = -1 } } },
       },
     },
     ybeyond = {
@@ -712,7 +712,7 @@ P:NPC {
     },
     yarmy = {
       lines = {
-        { id = "yar_default", text = "Then you've done the thing I want to do. Is it true the drill sergeants in Stormwind make you march the whole length of the canals in full mail? I've been carrying the woodpile logs to practise." },
+        { id = "yar_default", text = "You've done the thing I want to do! Is it true the drill sergeants in Stormwind make you march the whole length of the canals in full mail? I've been carrying the woodpile logs to practise." },
         { id = "yar_dwarf", when = { race = "Dwarf" }, text = "A dwarf soldier! Is it true Ironforge's guards drill in the Great Forge, in all that heat? I've been carrying logs from the woodpile to practise, but that sounds worse." },
       },
       choices = { { text = "Keep carrying logs. Something else.", next = "BACK" } },
@@ -856,7 +856,7 @@ P:NPC {
       },
     },
     yleave = {
-      lines = { { id = "ylv_default", text = "Because Theocritus offered a steady wage and silence, and the city offered neither. Some of my old guild think it a waste, a master clothier hemming robes in the woods. I think honest quiet work beats flattering lords. What say you?" } },
+      lines = { { id = "ylv_default", text = "A steady wage and silence, which the city offered neither of. Some of my old guild think it a waste, a master clothier hemming robes in the woods. I think honest quiet work beats flattering lords. What say you?" } },
       choices = {
         { text = "Quiet honest work. You chose well.", next = "BACK", reply = "Thank you. I'll tell my guild a stranger approves.", fx = { align = { honor = 1 } } },
         { text = "A master should go where the money is.", next = "BACK", reply = "Spoken like my old master, and he died rich and miserable.", fx = { align = { honor = -1 } } },

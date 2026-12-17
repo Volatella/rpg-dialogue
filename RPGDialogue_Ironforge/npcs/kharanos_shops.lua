@@ -33,9 +33,9 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "More than the old folk like, an' fewer than the young ones claim. Every year there's a lad or lass who's been listenin' at the rocks since they were wee, an' now Teo Hammerstorm, the shaman trainer, is tellin' them it isnae daft after all. It's their grandparents who come in here complainin'." } },
+      lines = { { id = "xdsham_default", text = "Mair than the old folk like, an' fewer than the young ones claim. Every year there's a lad or lass who's been listenin' at the rocks since they were wee, an' now Teo Hammerstorm, the shaman trainer, is tellin' them it isnae daft after all. It's their grandparents who come in here complainin'." } },
       choices = {
-        { text = "A traveller who finds a lost pack should bring it back here.", next = "BACK", reply = "That's what a good neighbour does, an' I keep a shelf behind the counter for just that.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A traveller who finds a lost pack should bring it back here.", next = "BACK", reply = "Spoken like a good neighbour, an' I keep a shelf behind the counter for just that.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A pack left in the snow belongs to whoever digs it out.", next = "BACK", reply = "Aye, that's what the troggs think as well, an' ye'll forgive me for no' admirin' it.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "The grandparents deserve patience. Change is hard on old dwarves.", next = "BACK", reply = "Aye, that's my thinkin' too, for my own granddad still calls the shamans rock-whisperers, an' he'll no' change his mind for a few more winters yet.", fx = { align = { light = 1 } } },
         { text = "The grandparents had their turn. The young can choose now.", next = "BACK", reply = "Maybe they can, but the grandparents built this town, an' I'd want the young ones tae ask their blessin' before they go talkin' tae the stones.", fx = { align = { light = -1 } } },
@@ -56,7 +56,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "A spare waterskin an' a good blanket, for the Frostmane don't kill half as many recruits as the cold does. Ye'll laugh now, but come back an' tell me that after a night in the snow above Brewnall." } },
       choices = {
         { text = "I'll buy the blanket and take your advice.", next = "BACK", reply = "Sensible, an' ye'll thank me the first night it snows sideways, which in Dun Morogh is most nights from now until spring.", fx = { align = { order = 1 } } },
-        { text = "The cold's never killed me yet. I'll chance it.", next = "BACK", reply = "That's what they all say until the first frost, an' then they come back wi' blue fingers askin' for the blanket at twice the urgency.", fx = { align = { order = -1 } } },
+        { text = "The cold's never killed me yet. I'll chance it.", next = "BACK", reply = "They all say so until the first frost, an' then they come back wi' blue fingers askin' for the blanket at twice the urgency.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -84,8 +84,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because most o' yer sort stay in the city, where the trainin' is, an' the rest go straight on tae Stormwind. Out here we've troll raids an' troggs, an' folk havenae much patience for anythin' that might make it worse." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because most o' them stay in the city, where the trainin' is, an' the ones that come out here dinnae usually bring their demons intae my shop. Out here we've troll raids an' troggs, an' folk havenae much patience for anythin' that might make it worse, an' that thing sniffin' at my lamp oil is makin' me think it might." },
+        { id = "xlock_default", text = "Troll raids an' troggs, that's what we've got out here, an' folk havenae much patience for anythin' that might make it worse. Most o' yer sort stay in the city, where the trainin' is, or go straight on tae Stormwind." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Most o' them stay in the city, where the trainin' is, an' the ones that come out here dinnae usually bring their demons intae my shop. Out here we've troll raids an' troggs, an' folk havenae much patience for anythin' that might make it worse, an' that thing sniffin' at my lamp oil is makin' me think it might." },
       },
       choices = {
         { text = "Then I'll show them I make things better, not worse.", next = "BACK", reply = "That's all anybody can ask, an' if ye manage it, ye'll find Kharanos warms tae ye quicker than ye'd think, once the smell wears off.", fx = { align = { light = 1 } } },
@@ -142,7 +142,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? I've a crate tae unpack." },
-        { id = "h_again2", text = "Go on, then." },
+        { id = "h_again2", text = "Aye, ask." },
       },
       choices = {
         { text = "Let me see what you have.", next = "BUSINESS" },
@@ -238,7 +238,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "A mace or an axe, somethin' honest wi' weight behind it, for a dwarf doesnae walk about wavin' a stick when he could carry a hammer. I'll take back any that breaks in an honest fight, same as always, though I'll want tae know if the lightnin' broke it." } },
       choices = {
-        { text = "An honest hammer, Grawn. I'll fight fair with it.", next = "BACK", reply = "That's what I like tae hear, an' I'll put a proper edge on it, so it hits honest an' hard, the way a dwarf's weapon should.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "An honest hammer, Grawn. I'll fight fair with it.", next = "BACK", reply = "Honest an' hard, then. I'll put a proper edge on it, the way a dwarf's weapon should hit.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Whatever kills quickest. Fairness is a luxury.", next = "BACK", reply = "Fairness is the whole o' the trade in my shop, an' if ye want somethin' tae fight dirty wi', ye can buy it in Stormwind.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -339,8 +339,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've a mace or two that would carry a lightnin' strike well, if ye don't mind it scorchin' the grip." },
       },
       again = {
-        { id = "h_again", text = "What else? I've steel coolin'." },
-        { id = "h_again2", text = "Ask away." },
+        { id = "h_again", text = "I've steel coolin', so be quick." },
+        { id = "h_again2", text = "Whatever ye need tae know, I'll tell ye straight." },
       },
       choices = {
         { text = "Let me see your weapons.", next = "BUSINESS" },
@@ -388,7 +388,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because the recruits come through here first, an' they need weapons before they reach the city. An' because I'd rather be a big name in Kharanos than a small one in the Great Forge, an' I'll no' apologize for that." },
+        { id = "wh_default", text = "The recruits come through here first, an' they need weapons before they reach the city. An' I'll say it plain: I'd rather be a big name in Kharanos than a small one in the Great Forge, an' I'll no' apologize for that." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -473,7 +473,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because ye need tae move yer hands freely, an' my mail would weigh ye down like an anvil. Stick tae cloth, an' let the warriors stand in front o' ye, for that's what they're there for." } },
+      lines = { { id = "xmage_default", text = "Try swingin' yer arms in a hauberk sometime, an' ye'll see. My mail would weigh ye down like an anvil, an' ye need yer hands free. Stick tae cloth, an' let the warriors stand in front o' ye, for that's what they're there for." } },
       choices = {
         { text = "I'll trust the warriors to stand in front of me.", next = "BACK", reply = "They'll be glad tae have ye behind them. A warrior wi' a mage at his back is a warrior who comes home.", fx = { align = { order = 1 } } },
         { text = "I'd sooner stand alone than rely on anyone else.", next = "BACK", reply = "That's a lonely way tae fight, an' a short one, so I'll sell ye a good cloak, because ye'll need it when the warriors are gone.", fx = { align = { order = -1 } } },
@@ -513,7 +513,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Because sooner or later somebody sees ye comin', an' then all the sneakin' in the world willnae stop a Frostmane spear. Get the best leather ye can afford, an' if ye ever change yer mind about mail, ye know where my counter is." },
+        { id = "xrogue_default", text = "All the sneakin' in the world willnae stop a Frostmane spear once somebody sees ye comin', an' sooner or later somebody will. Get the best leather ye can afford, an' if ye ever change yer mind about mail, ye know where my counter is." },
       },
       choices = {
         { text = "Good leather it is. Thanks, Boran.", next = "BACK", reply = "Ye're welcome, an' come back when ye've worn it through, an' tell me which spear it stopped, for I like tae hear those stories.", fx = { align = { order = 1 } } },
@@ -539,8 +539,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Ye'll want mail, then, for I hear the elements dinnae care much whose side ye're on when they get goin'." },
       },
       again = {
-        { id = "h_again", text = "What else, friend?" },
-        { id = "h_again2", text = "Go on, ask." },
+        { id = "h_again", text = "Anythin' more, friend? Mail, advice, the weather?" },
+        { id = "h_again2", text = "I'm in nae rush, so take yer time." },
       },
       choices = {
         { text = "Let me see your armor.", next = "BUSINESS" },
@@ -632,7 +632,7 @@ P:NPC {
   nodes = {
     w2_thanks = {
       lines = {
-        { id = "w2_thanks_l0", text = "More than ye'd think. A Mountaineer stopped in last week wi' the very jerkin I sold him eight years ago, patched an' faded an' still on his back. He said it had kept him warm through two winters on the North Gate." },
+        { id = "w2_thanks_l0", text = "Oftener than ye'd think. A Mountaineer stopped in last week wi' the very jerkin I sold him eight years ago, patched an' faded an' still on his back. He said it had kept him warm through two winters on the North Gate." },
       },
       choices = {
         { text = "That must have been a fine moment.", next = "w2_thanks_fine" },
@@ -652,7 +652,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I've never asked them, an' it's a strange question tae hear in my own shop. The trappers say they thank the beast before they skin it, an' I always took that for an old mountain habit. Ye'd tell me it's more than habit, would ye no'?" } },
       choices = {
         { text = "A trapper should only take what the valley can spare.", next = "BACK", reply = "That's how my da worked the snows, an' there's still wolves out there because of it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Take every pelt you can. The valley will always breed more.", next = "BACK", reply = "That's what folk said about the boars by Shimmer Ridge, an' it's a sorry sight up there now.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Take every pelt you can. The valley will always breed more.", next = "BACK", reply = "Folk said the same about the boars by Shimmer Ridge, an' it's a sorry sight up there now.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "It's more than habit. Thank the beast, always.", next = "BACK", reply = "I'll do it, then, an' I'll tell the trappers ye said so, for they'll be glad somebody understands why they bother.", fx = { align = { honor = 1 } } },
         { text = "A hide's a hide. Thanks don't keep anyone warm.", next = "BACK", reply = "Maybe no', but the trappers say otherwise, an' I've never seen a bad pelt come from a trapper who thanked the beast.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -669,7 +669,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because mail's cold an' it chafes, an' a recruit wi' raw shoulders swings slow. Every warrior who's come back from the troggs tellin' me his paddin' saved him has made my day, an' I'd like ye tae be one o' them." } },
+      lines = { { id = "xwarcl_default", text = "Ever watched a recruit wi' raw shoulders swing? Slow, lad, slow. Mail's cold an' it chafes, an' every warrior who's come back from the troggs tellin' me his paddin' saved him has made my day, so I'd like ye tae be one o' them." } },
       choices = {
         { text = "I'll wear the padding and come back to tell you.", next = "BACK", reply = "Please do, for every one o' those stories makes my day, an' I'd love tae add yours tae the pile.", fx = { align = { order = 1 } } },
         { text = "I'll go without. A little chafing never hurt anyone.", next = "BACK", reply = "Raw shoulders slow yer swing, an' a slow swing gets ye killed, so think on that, an' come back when ye've changed yer mind.", fx = { align = { order = -1 } } },
@@ -731,7 +731,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else I can help ye with, recruit?" },
-        { id = "h_again2", text = "Go on, ask, an' come stand by the stove while ye do." },
+        { id = "h_again2", text = "Come stand by the stove while ye talk, an' warm yer hands." },
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },

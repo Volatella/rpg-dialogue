@@ -100,7 +100,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Commander Amaren, of the Stromic army. Refuge Pointe is the last hill in Arathi that still flies Stromgarde's banner without question, and I mean to keep it that way." } },
-      again = { { id = "h_again", text = "What else? The map won't change while I stand here talking, more's the pity." }, { id = "h_again2", text = "Go on, but be quick about it." } },
+      again = { { id = "h_again", text = "The map won't change while I stand here talking, more's the pity. What is it?" }, { id = "h_again2", text = "There's more? Be quick about it, then." } },
       choices = {
         { text = "Who are Quae and Kinelory?", next = "quae" },
         { text = "Who threatens Refuge Pointe?", next = "threats" },
@@ -210,14 +210,14 @@ P:NPC {
         { id = "w2_orcs2_l", text = "One grunt tried to pay me in ogre teeth once. Drum Fel heard about it and made him pay twice, in coin, and the grunt's been my best customer ever since. Respect's a funny thing with orcs." },
       },
       choices = {
-        { text = "Good. A commander should keep his grunts honest.", next = "BACK", reply = "That's what I said! Rules are good for business, as long as somebody else enforces 'em.", fx = { align = { order = 1 } } },
+        { text = "Good. A commander should keep his grunts honest.", next = "BACK", reply = "Ha! I said the same! Rules are good for business, as long as somebody else enforces 'em.", fx = { align = { order = 1 } } },
         { text = "You should've taken the teeth and kept the grunt sweet.", next = "BACK", reply = "Sweet doesn't pay the wind riders, pal. Teeth are teeth, and coin is coin.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
     hello = {
       lines = { { id = "h_default", text = "Kosco Copperpinch, Smokywood Pastures, Hammerfall branch, which is a very small branch with very big customers. Orcs eat more than any race I've ever sold to, which is great for business and terrible for my inventory." } },
-      again = { { id = "h_again", text = "What else, buddy? Quick, before the next grunt starts shoutin' about the price of jerky." }, { id = "h_again2", text = "Go on, the meter's not runnin'." } },
+      again = { { id = "h_again", text = "Quick, buddy, before the next grunt starts shoutin' about the price of jerky." }, { id = "h_again2", text = "The meter's not runnin', buddy, so ask away." } },
       choices = {
         { text = "A good trader sells to both sides at the same fair price.", next = "BACK", reply = "Smart, pal! Neutral and fair, that's how a Smokywood branch stays alive.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Charge the orcs double. They eat too much to notice.", next = "BACK", reply = "They notice everything, pal, especially when it's their gold, and they've got big axes.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -273,7 +273,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "why_default", text = "Because nobody else would, pal, which means no competition and a captive market. The supply wagons come up from Tarren Mill once a week, if the Stromgarde patrols don't get 'em first." } },
+      lines = { { id = "why_default", text = "Nobody else would, pal! No competition and a captive market. The supply wagons come up from Tarren Mill once a week, if the Stromgarde patrols don't get 'em first." } },
       choices = {
         { text = "Do the patrols often get them?", next = "patrols" },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -398,7 +398,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Targot Jinglepocket, Smokywood Pastures, Refuge Pointe branch, which has been burned down twice this year. The soldiers here pay on time, though, which is more than I can say for the ogres." } },
-      again = { { id = "h_again", text = "What else, friend? I've got a stall that's still standing, and I'd like to sell from it while it is." }, { id = "h_again2", text = "Talk fast, I gotta restock before the next raid." } },
+      again = { { id = "h_again", text = "I've got a stall that's still standing, friend, and I'd like to sell from it while it is." }, { id = "h_again2", text = "Talk fast, I gotta restock before the next raid." } },
       choices = {
         { text = "A trader in a war zone should keep prices fair.", next = "BACK", reply = "Sure, pal, fair prices keep the soldiers paying on time, and that's worth more than a quick profit.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Raise prices after every raid. They need the supplies.", next = "BACK", reply = "That's a short-term play, pal, and short-term plays get ya burned down a third time.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -422,7 +422,7 @@ P:NPC {
     transfer = {
       lines = { { id = "transfer_default", text = "Asked three times, and three times the company said the Refuge Pointe branch is 'strategically valuable.' That's goblin for 'nobody else would take it,' so here I stay." } },
       choices = {
-        { text = "Loyalty to the company will pay off.", next = "BACK", reply = "That's what they keep tellin' me, pal.", fx = { align = { order = 1 } } },
+        { text = "Loyalty to the company will pay off.", next = "BACK", reply = "Yeah, they keep tellin' me that too, pal.", fx = { align = { order = 1 } } },
         { text = "You should quit and set up on your own.", next = "BACK", reply = "Ha! Don't think I haven't thought about it.", fx = { align = { order = -1 } } },
         { text = "Back to what we were saying.", next = "BACK" },
       },
@@ -444,7 +444,7 @@ P:NPC {
     },
     xwhy = {
       lines = {
-        { id = "xw1", text = "Because soldiers get hungry and a hungry soldier's got coin and nowhere else to spend it. Refuge Pointe's a terrible place to live, but it's a beautiful place to run a monopoly." },
+        { id = "xw1", text = "It's a beautiful place to run a monopoly, pal, whatever it's like to live in. Soldiers get hungry, and a hungry soldier's got coin and nowhere else to spend it." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -537,10 +537,10 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I guard Hammerfall, where Orgrim Doomhammer once held the human prisons and the orcs broke free. We hold this place now, and no human will take it from us again." } },
-      again = { { id = "h_again", text = "Speak." }, { id = "h_again2", text = "What else? Ask it, then let me watch the hills." } },
+      again = { { id = "h_again", text = "Speak." }, { id = "h_again2", text = "Be brief, then let me watch the hills." } },
       choices = {
         { text = "Hammerfall stands because every orc keeps to his orders.", next = "BACK", reply = "Yes. Discipline broke the human camps, and discipline holds them now.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "An orc should follow his own blood, not any chieftain's orders.", next = "BACK", reply = "Then you know nothing of the Horde, and nothing of the camps that bred that kind of thinking.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "An orc should follow his own blood, not any chieftain's orders.", next = "BACK", reply = "You know nothing of the Horde, and nothing of the camps that bred that kind of thinking.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Did you live in the camps yourself?", next = "xcamp" },
         { text = "What do you think of the humans now?", next = "xhumans" },
         { text = "I'm a human. Am I welcome here?", next = "xhuman", when = { race = "Human" } },
@@ -708,7 +708,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I guard Refuge Pointe for Stromgarde, and for the people who still call this land home. There aren't many of us left, but we hold the hill." } },
-      again = { { id = "h_again", text = "What else? I'm here until the next watch, so I've nowhere to run to." }, { id = "h_again2", text = "Ask away, friend." } },
+      again = { { id = "h_again", text = "I'm here until the next watch, so I've nowhere to run to." }, { id = "h_again2", text = "Happy to help, friend." } },
       choices = {
         { text = "How long have you served Stromgarde?", next = "xserve" },
         { text = "What are the orcs at Hammerfall like?", next = "xorcs" },
@@ -884,7 +884,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Brumn Winterhoof, of the Winterhoof tribe. I teach leatherworkers to bind the elements, fire and earth and wind and water, into the hides they shape." } },
-      again = { { id = "h_again", text = "What else, friend?" }, { id = "h_again2", text = "Speak, friend. The hides are drying and the wind is slow, so I have time for your words." } },
+      again = { { id = "h_again", text = "More, friend? The hides can spare me." }, { id = "h_again2", text = "The hides are drying and the wind is slow, friend, so I have time for your words." } },
       choices = {
         { text = "What is elemental leatherworking?", next = "elemental" },
         { text = "Why camp so far from Hammerfall?", next = "camp" },
@@ -916,7 +916,7 @@ P:NPC {
       lines = { { id = "listen_default", text = "With your hands, and with your heart, the way a hunter listens to the grass. The hide was once a living thing, and it remembers, if you are gentle." } },
       choices = {
         { text = "Every craft should honor the living.", next = "BACK", reply = "You understand, friend. The Earth Mother walks with you.", fx = { align = { light = 1 } } },
-        { text = "A hide is just a hide.", next = "BACK", reply = "Then you will never master this art.", fx = { align = { light = -1 } } },
+        { text = "A hide is just a hide.", next = "BACK", reply = "Then this art is not for you. Go.", fx = { align = { light = -1 } } },
         { text = "One more thing, then.", next = "BACK" },
       },
     },
@@ -1028,7 +1028,7 @@ P:NPC {
       },
     },
     militia = {
-      lines = { { id = "m_default", text = "Because the Syndicate rides out of Stromgarde's ruins, the trolls come down from the hills, and the Horde sits at Hammerfall licking its lips. Stromgarde can't guard every field, so we guard our own." } },
+      lines = { { id = "m_default", text = "Stromgarde can't guard every field, so we guard our own. The Syndicate rides out of its ruins, the trolls come down from the hills, and the Horde sits at Hammerfall licking its lips." } },
       choices = {
         { text = "Good on you for standing your ground.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Private armies make me nervous.", next = "BACK", fx = { align = { order = -1 } } },
@@ -1076,7 +1076,7 @@ P:NPC {
         { id = "xr1", text = "Refuge Pointe can barely protect itself. Their soldiers ride past now and then, wave, and ride on, and once they helped themselves to a sack of our grain on the way." },
       },
       choices = {
-        { text = "A farm needs its own sword. Good on you.", next = "BACK", reply = "That's what I keep telling the militia, between their naps.", fx = { align = { order = -1 } } },
+        { text = "A farm needs its own sword. Good on you.", next = "BACK", reply = "I keep telling the militia that, between their naps.", fx = { align = { order = -1 } } },
         { text = "You should stand with Stromgarde, together.", next = "BACK", reply = "Maybe, if Stromgarde ever stands still long enough to be stood with.", fx = { align = { order = 1 } } },
       },
     },
@@ -1152,7 +1152,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I'm Marcel, the elder brother, though Fardel would tell you otherwise. Mother runs the farm, I run the fields, and Fardel runs his mouth." } },
-      again = { { id = "h_again", text = "What else? Speak up, I've fences to mend, and the posts won't set themselves." } },
+      again = { { id = "h_again", text = "Make it quick. I've fences to mend, and the posts won't set themselves." } },
       choices = {
         { text = "Your brother says you're the lump.", next = "xlump" },
         { text = "What do you grow out here?", next = "xgrow" },
@@ -1173,7 +1173,7 @@ P:NPC {
       },
     },
     leave = {
-      lines = { { id = "l_default", text = "Because my father's buried under that oak, and I'll not leave him to the trolls. Besides, there's no farm in Stormwind going cheap for a family like ours." } },
+      lines = { { id = "l_default", text = "My father's buried under that oak, and I'll not leave him to the trolls. Besides, there's no farm in Stormwind going cheap for a family like ours." } },
       choices = {
         { text = "Family ties are worth fighting for.", next = "BACK", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1285,7 +1285,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell her. She deserves the truth.", next = "BACK", reply = "Aye, you're right. I'll write tonight, and pray she reads it sitting down.", fx = { align = { honor = 1 } } },
-        { text = "Spare her. Some truths only hurt.", next = "BACK", reply = "That's what I've been telling myself. I'll keep it, a while longer.", fx = { align = { honor = -1 } } },
+        { text = "Spare her. Some truths only hurt.", next = "BACK", reply = "I've been telling myself the same. I'll keep it, a while longer.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1419,7 +1419,7 @@ P:NPC {
       },
       choices = {
         { text = "There's honour in peace, even with old enemies.", next = "BACK", reply = "Maybe. But I've not met a Witherbark who'd stop to listen.", fx = { align = { honor = 1 } } },
-        { text = "Burn them. They'll never stop.", next = "BACK", reply = "That's what my father said. I think he was right.", fx = { align = { honor = -1 } } },
+        { text = "Burn them. They'll never stop.", next = "BACK", reply = "My father would have shaken your hand for that. I think he was right, too.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -1434,7 +1434,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "We hunt the trolls in Stromgarde's ruins, so that one day the keep might be whole again. It's slow work, and the Syndicate doesn't make it easier." } },
-      again = { { id = "h_again", text = "What else? Quick, now. The trolls don't nap long, and I want to be back before they wake." } },
+      again = { { id = "h_again", text = "Quick, now. The trolls don't nap long, and I want to be back before they wake." } },
       choices = {
         { text = "How many trolls are in the ruins?", next = "xmany" },
         { text = "Who leads you?", next = "xlead" },
@@ -1588,7 +1588,7 @@ P:NPC {
       },
     },
     far = {
-      lines = { { id = "f_default", text = "Because there's nobody out here to steal the crops, nor trample them, nor tax them. The trolls and orcs stay to the west, and I'm happy to let them." } },
+      lines = { { id = "f_default", text = "Peace an' quiet, that's what. Out here there's nobody tae steal the crops, nor trample them, nor tax them, an' the trolls an' orcs stay tae the west, an' I'm happy tae let them." } },
       choices = {
         { text = "Don't you get lonely?", next = "lonely" },
         { text = "Let me ask you about something else.", next = "BACK" },

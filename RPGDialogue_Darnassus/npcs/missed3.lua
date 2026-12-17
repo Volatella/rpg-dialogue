@@ -42,7 +42,7 @@ P:NPC {
         { id = "x5_path2_default", text = "It tires my legs and rests my heart, and that seems a fair trade. The priestesses who stand at the moonwell all night are more tired than I am, and they never complain, so I do not either." },
       },
       choices = {
-        { text = "Walking as prayer. I understand that.", next = "BACK", reply = "Then you will find the Temple a kind place.", fx = { align = { light = 1 } } },
+        { text = "Walking as prayer. I understand that.", next = "BACK", reply = "Ah, good. The Temple will be a kind place to you.", fx = { align = { light = 1 } } },
         { text = "I'd sooner pray sitting down.", next = "BACK", reply = "Many do, and Elune hears them too. My feet are only my own way.", fx = { align = { light = -1 } } },
         { text = "Let me ask after something else.", next = "BACK" },
       },
@@ -69,7 +69,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Alaindia. I sell the small things that prayers and spells consume, and I walk while I do it, because a priestess who finds herself short of a candle should not have to cross the whole city for one." } },
       again = { { id = "h_again_x", text = "I am still walking, but I am listening." },
-        { id = "h_again", text = "What else, before the path takes me on?" },
+        { id = "h_again", text = "Something more, before the path takes me on?" },
         { id = "h_again2", text = "Yes? Walk with me a little, if you like." },
       },
       choices = {
@@ -141,7 +141,7 @@ P:NPC {
     },
     x_pr = {
       lines = {
-        { id = "xp1", text = "Then you will want candles, and you will want to go in quietly. The high priestess is often at the moonwell in the evening, and the Sisters do not like to be hurried while she is there." },
+        { id = "xp1", text = "Candles, in that case, and go in quietly. The high priestess is often at the moonwell in the evening, and the Sisters do not like to be hurried while she is there." },
       },
       choices = {
         { text = "I'll go gently. Something else.", next = "BACK" },
@@ -244,7 +244,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "My name is Corand. I track, which means only that I pay attention to what everybody else steps over, and the Enclave is a good place to practise, since so many who pass through it have four feet for half the day." } },
       again = { { id = "h_again_x", text = "I am still watching the ground. Ask away." },
-        { id = "h_again", text = "Ask what you will." },
+        { id = "h_again", text = "I'm in no hurry, so take your time." },
         { id = "h_again2", text = "Yes? I am listening, and looking." },
       },
       choices = {
@@ -422,8 +422,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Crildor. I walk from the Enclave to the gardens and back again, and when my legs have had enough I sit by the water and watch people go past, which is a finer occupation than it sounds." } },
       again = { { id = "h_again_x", text = "Sit a while if you like, and ask." },
-        { id = "h_again", text = "What else shall we talk of?" },
-        { id = "h_again2", text = "Go on, friend. I have the time." },
+        { id = "h_again", text = "Shall we talk of something else?" },
+        { id = "h_again2", text = "Rest a moment, friend. I have the time." },
       },
       choices = {
         { text = "There is wisdom in never hurrying.", next = "BACK", reply = "There is. Few understand.", fx = { align = { light = 1 } } },
@@ -457,7 +457,7 @@ P:NPC {
     },
     x_lake = {
       lines = {
-        { id = "xl1", text = "Because it stays still while everything else in this city is forever being tended, pruned or argued over. I like to watch the moon on it and think of nothing at all." },
+        { id = "xl1", text = "Nothing else in this city ever stays still; everything is forever being tended, pruned or argued over. This does. I like to watch the moon on it and think of nothing at all." },
       },
       choices = {
         { text = "Do you ever think of the old forests?", next = "x_lake2" },
@@ -493,7 +493,7 @@ P:NPC {
     },
     x_hm = {
       lines = {
-        { id = "xh1", text = "Then you have walked further than most of my people would, and I honour it. Sit down for a moment, because the walkways here are kind to elven legs and cruel to everyone else's." },
+        { id = "xh1", text = "You have walked further than most of my people would, and I honour it. Sit down for a moment, because the walkways here are kind to elven legs and cruel to everyone else's." },
       },
       choices = {
         { text = "Thank you, I will. Something else.", next = "BACK" },
@@ -501,7 +501,7 @@ P:NPC {
     },
     x_ne = {
       lines = {
-        { id = "xn1", text = "Then you will learn to love the slow paths, given a few centuries. The young always hurry about Darnassus as though the tree might fall, and it will not, whatever the old ones whisper." },
+        { id = "xn1", text = "Ah, young yet. Give it a few centuries and you will learn to love the slow paths. The young always hurry about Darnassus as though the tree might fall, and it will not, whatever the old ones whisper." },
       },
       choices = {
         { text = "I'll try to slow down. Something else.", next = "BACK" },
@@ -518,7 +518,7 @@ P:NPC {
     },
     w_others2 = {
       lines = {
-        { id = "w_others2_default", text = "Because we are both content, and I do not want to find out that she walks for some sad reason. If she stopped coming, I should miss her terribly, and I would ask the Temple her name. Until then, the nod is enough for both of us." },
+        { id = "w_others2_default", text = "Why spoil it? I'd rather not find out that she walks for some sad reason. If she stopped coming, I should miss her terribly, and I would ask the Temple her name. Until then, the nod is enough for both of us." },
       },
       choices = {
         { text = "Some things are better unspoken.", next = "BACK", fx = { align = { order = 1 } }, reply = "I think so, and I am old enough to know it. The young always want to know everything." },
@@ -594,9 +594,9 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Faelyssa. I have no stall and no students, only an interest in the things people fasten shut and what they believe that fastening is worth." } },
-      again = { { id = "h_again_x", text = "Ask, and keep your pack closed." },
+      again = { { id = "h_again_x", text = "Keep your pack closed, and I'll hear you out." },
         { id = "h_again", text = "Something else? I am not going anywhere." },
-        { id = "h_again2", text = "Ask, and I may even answer." },
+        { id = "h_again2", text = "Try me, and I may even answer." },
       },
       choices = {
         { text = "A clever mind is a gift.", next = "BACK", reply = "It is. You have one too.", fx = { align = { honor = 1 } } },
@@ -694,7 +694,7 @@ P:NPC {
     },
     w_hard2 = {
       lines = {
-        { id = "w_hard2_default", text = "Because I asked the dwarf who made it, over a drink, and he was so pleased that someone appreciated his work that he drew it for me on a napkin. I still have the napkin. Golothas would be mortified, and I keep meaning to tell him." },
+        { id = "w_hard2_default", text = "I asked the dwarf who made it, over a drink. He was so pleased that someone appreciated his work that he drew it for me on a napkin, and I still have the napkin. Golothas would be mortified, and I keep meaning to tell him." },
         { id = "w_hard2_w1", when = { class = "ROGUE" }, text = "You know our trade, so you understand that admiring a lock and opening it are entirely different pleasures. I prefer the first, mostly." },
       },
       choices = {
@@ -766,14 +766,14 @@ P:NPC {
       },
       choices = {
         { text = "A warrior needs a hot meal. The druids are right to allow it.", next = "BACK", reply = "So I tell them every time they sniff.", fx = { align = { order = -1 } } },
-        { text = "I'd keep fire out of the tree altogether.", next = "BACK", reply = "Then you would feed my warriors cold food, and they would thank you very little.", fx = { align = { order = 1 } } },
+        { text = "I'd keep fire out of the tree altogether.", next = "BACK", reply = "And feed my warriors cold food? They would thank you very little.", fx = { align = { order = 1 } } },
         { text = "Good to know. Something else.", next = "BACK" },
       },
     },
     hello = {
       lines = { { id = "h_default", text = "I am Fyrenna. The warriors train here from moonrise until they drop, and I see to it that they drop onto a full stomach, because nobody ever swung a blade well on an empty one." } },
-      again = { { id = "h_again_x", text = "Ask, and then eat something." },
-        { id = "h_again", text = "What else, then? Speak, and eat while you do." },
+      again = { { id = "h_again_x", text = "Eat something first, and then we'll talk." },
+        { id = "h_again", text = "Talk while you eat; I'll not have you leaving hungry." },
         { id = "h_again2", text = "Tell me while I ladle, if you like. My hands work best when somebody is talking." },
       },
       choices = {
@@ -912,13 +912,13 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "Huntress Ravenoak, of the Sentinels. I ride the walkways of the city from the Warrior's Terrace to the Temple and back, and Huntress Skymane rides them the other way." } },
-      again = { { id = "h_again_x", text = "Ask quickly. The walkway is long." },
+      again = { { id = "h_again_x", text = "Be quick. The walkway is long." },
         { id = "h_again", text = "Anything more? Quickly, now." },
-        { id = "h_again2", text = "Speak. I am still riding." },
+        { id = "h_again2", text = "I am still riding, so keep pace." },
       },
       choices = {
         { text = "The patrol keeps Darnassus safe.", next = "BACK", reply = "It does. We ride day and night.", fx = { align = { order = 1 } } },
-        { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "Then you've never seen the furbolgs.", fx = { align = { order = -1 } } },
+        { text = "Darnassus doesn't need patrols.", next = "BACK", reply = "Spoken like someone who has never seen the furbolgs.", fx = { align = { order = -1 } } },
         { text = "What do you watch for, inside the city?", next = "watch" },
         { text = "Darnassus seems peaceful enough.", next = "peace" },
         { text = "Your saber trusts you completely. How?", next = "hunt_saber", when = { class = "HUNTER" } },
@@ -1014,7 +1014,7 @@ P:NPC {
     },
     w_round2 = {
       lines = {
-        { id = "w_round2_default", text = "Because the guards saw the cloak and not the walk. Since then I look at how people move, not what they wear, and you will forgive me for looking at you that way now. You walk like someone who has been in a fight recently." },
+        { id = "w_round2_default", text = "Cloak, not walk; that was the guards' mistake. Since then I look at how people move, not what they wear, and you will forgive me for looking at you that way now. You walk like someone who has been in a fight recently." },
         { id = "w_round2_w1", when = { class = "ROGUE" }, text = "And you walk like someone trying not to look as if you have, which is worse. I will remember your face, rogue." },
       },
       choices = {
@@ -1055,9 +1055,9 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Huntress Skymane, of the Sentinels. Ravenoak and I ride the city's paths in turn, so that no stretch of walkway goes long without eyes upon it." } },
-      again = { { id = "h_again_x", text = "Ask what you like. She is listening too." },
+      again = { { id = "h_again_x", text = "She's listening too, so mind your manners." },
         { id = "h_again", text = "Something more? Say it plainly, for my saber grows restless when I stand still." },
-        { id = "h_again2", text = "Go on, {class}." },
+        { id = "h_again2", text = "Is there more, {class}? The trees are listening, and so am I." },
       },
       choices = {
         { text = "The Sentinels guard Teldrassil well.", next = "BACK", reply = "We try, and my saber tries harder than I do.", fx = { align = { order = 1 } } },
@@ -1239,13 +1239,13 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Jareth Wildwoods, and I know what you are thinking, which is that the name suits somebody who lives in a forest and not in a city. I think so as well, and I remind my family of it often." } },
-      again = { { id = "h_again_x", text = "Go on. You've seen more of the world than I have." },
-        { id = "h_again", text = "What else can I ask you? I mean, what else can you ask me?" },
-        { id = "h_again2", text = "Go on, I like talking with travellers." },
+      again = { { id = "h_again_x", text = "You've seen more of the world than I have, so tell me more." },
+        { id = "h_again", text = "Can I ask you something else? I mean, is there something else you want to ask me?" },
+        { id = "h_again2", text = "Stay a while, I like talking with travellers." },
       },
       choices = {
         { text = "Exploring the world is a fine calling.", next = "BACK", reply = "It is! I'd go myself, if I could.", fx = { align = { light = 1 } } },
-        { text = "Darnassus is all anyone needs.", next = "BACK", reply = "Then you've not seen much.", fx = { align = { light = -1 } } },
+        { text = "Darnassus is all anyone needs.", next = "BACK", reply = "Spoken like someone who hasn't left it much.", fx = { align = { light = -1 } } },
         { text = "Why not leave for the forest, then?", next = "leave" },
         { text = "Darnassus is in a tree. Isn't that enough?", next = "tree" },
         { text = "Who keeps you here?", next = "x_who" },
@@ -1408,7 +1408,7 @@ P:NPC {
     },
     x5_night2 = {
       lines = {
-        { id = "x5_night2_default", text = "Because it points toward Ashenvale, and in the old days a scout lost in the forest could find her way home by it. Few remember the name now, but I think it is a good one to keep." },
+        { id = "x5_night2_default", text = "Find it over the eastern boughs, and you are facing Ashenvale. In the old days a scout lost in the forest could find her way home by it. Few remember the name now, but I think it is a good one to keep." },
       },
       choices = {
         { text = "Old names are worth saving.", next = "BACK", reply = "I have always thought so, though the young find it dull.", fx = { align = { order = 1 } } },
@@ -1419,7 +1419,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Sarin, of the Starlight family. I keep the old habit of watching the heavens, which my people did long before we had a tree to stand in, and I dress for the occasion, as you see." } },
       again = { { id = "h_again_x", text = "The sky is still there. Ask what you will." },
-        { id = "h_again", text = "What else would you speak of?" },
+        { id = "h_again", text = "Is there something more on your mind?" },
         { id = "h_again2", text = "Please, continue. The stars are patient." },
       },
       choices = {
@@ -1606,7 +1606,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask, {class}?" },
-        { id = "h_again2", text = "Speak. My post allows for a few words." },
+        { id = "h_again2", text = "My post allows for a few words more." },
         { id = "h_again3", when = { questActive = TODO_QUEST("Eyes of the Sentinels") }, text = "Go on, and then be about the task." },
       },
       choices = {

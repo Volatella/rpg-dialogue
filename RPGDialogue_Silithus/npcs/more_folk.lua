@@ -32,6 +32,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    tg_rifle = {
+      lines = {
+        { id = "tg_rifle_d", narr = "He lifts the rifle and blows down the barrel out of long habit.", text = "Badly, like everything else here. The sand gets in the lock, and the powder cakes in the heat, and a dwarf who fires a fouled rifle at a silithid is a dwarf who learns to fight with the stock. I strip her down every night, whether she needs it or no, and she's never once thanked me for it." },
+      },
+      choices = {
+        { text = "Has it ever failed you out there?", next = "tg_jam" },
+        { text = "Does the Brigade keep a gunsmith in camp?", next = "tg_smith" },
+        { text = "Clean it every night by the book. Discipline keeps you alive.", next = "tg_drill", fx = { align = { order = 1 } } },
+        { text = "Clean it when it jams. Sleep's worth more in this heat.", next = "tg_sleep", fx = { align = { order = -1 } } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
+    tg_jam = {
+      lines = { { id = "tg_jam_d", text = "Once, out by Hive'Zora, with a silithid the size of a cart coming at me and nothing but a click when I pulled. I hit it with the butt until a lad from Stormwind put a sword through it, and I've stripped her every night since, and I bought that lad an ale every night for a month." } },
+      choices = {
+        { text = "The lad earned every one of those ales.", next = "BACK", reply = "Aye, and he drank 'em all, the greedy wee hero.", fx = { affinity = 1 } },
+        { text = "Tell me about something else.", next = "BACK" },
+      },
+    },
+    tg_smith = {
+      lines = { { id = "tg_smith_d", text = "Janela keeps the blades, and she'll look at a rifle if ye bring her an ale, but she's an axe-dwarf at heart and holds a gun like it might bite her. So the riflemen mend their own, and we trade springs and screws round the fire like old wives trading recipes." } },
+      choices = {
+        { text = "Recipes with more gunpowder, I hope.", next = "BACK", reply = "Ha! Every one of 'em, and most with a pinch too much." },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    tg_drill = {
+      lines = { { id = "tg_drill_d", text = "My old sergeant in Ironforge drilled that very thing into me, and he'd be proud to hear ye say it. Strip, brush, oil and put her back together, in the same order every night, so yer hands can do it in the dark with a bug screaming at ye. Ye'd make a fine rifleman, I think." } },
+      choices = {
+        { text = "Coming from you, that's high praise.", next = "BACK", reply = "It is. Don't let it go to yer head; the sun's already in there.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    tg_sleep = {
+      lines = { { id = "tg_sleep_d", text = "Spoken like someone who's never heard a rifle click when it should have roared. Sleep's precious, I'll grant ye, and I'd trade a week's pay for a cool night of it, but I'd sooner be tired and alive. Clean yer weapon, recruit, and sleep when the war's done." } },
+      choices = {
+        { text = "Maybe a short nap in between.", next = "BACK", reply = "In the shade, aye, if Bloodfist leaves me any." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Rifleman Torrig, Ironforge Brigade. I stand here in the shade, such as it is, and send good soldiers out into the desert to die, and aren't ye excited to join them?" },
@@ -41,12 +81,13 @@ P:NPC {
           text = "Horde. This is the Circle's ground, so I'll keep my rifle on my shoulder, but I'll not pretend I'm pleased to see ye." },
       },
       again = {
-        { id = "h_again", text = "What else? I've recruits to count, when they come." },
-        { id = "h_again2", text = "Ask, then, but quick. The shade's moving." },
+        { id = "h_again", text = "I've recruits to count, when they come." },
+        { id = "h_again2", text = "Be quick about it; the shade's moving." },
       },
       choices = {
         { text = "Where do I find Marshal Bluewall?", next = "camp", when = { faction = "Alliance" } },
         { text = "Why is the Brigade in Silithus at all?", next = "why" },
+        { text = "How do you keep the sand out of that rifle?", next = "tg_rifle" },
         { text = "How many recruits actually come back?", next = "back" },
         { text = "You make the desert sound like a grave.", next = "grave" },
         { text = "How do ye bear the heat, rifleman?", next = "heat" },
@@ -107,7 +148,7 @@ P:NPC {
       },
     },
     frighten = {
-      lines = { { id = "fr_default", text = "Because a frightened recruit carries water, and a brave one doesn't. I'd rather they think me a grim old fool and come home than think me cheerful and die of thirst on the road." } },
+      lines = { { id = "fr_default", text = "Call me a grim old fool; I'd rather that than bury a cheerful recruit who died of thirst on the road. A frightened recruit carries water, and a brave one doesn't." } },
       choices = {
         { text = "That's kinder than it sounds.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -180,6 +221,46 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    bw_water = {
+      lines = {
+        { id = "bw_water_d", narr = "He taps the two waterskins at his hip.", text = "Cenarion Hold has a well, and the druids guard it like gold. Out on the sands there is nothing, so I carry two skins and drink from one, and the second is for the day the first runs dry. I have found dwarves on the dunes who did not carry a second." },
+      },
+      choices = {
+        { text = "Are there springs out there that only scouts know?", next = "bw_spring" },
+        { text = "How do you make one skin last?", next = "bw_ration" },
+        { text = "Water for a dying soldier, whatever his banner.", next = "bw_give", fx = { align = { light = 1 } } },
+        { text = "Your water is for the Horde, not for dwarves.", next = "bw_keep", fx = { align = { light = -1 } } },
+        { text = "Let me ask about something else, scout.", next = "BACK" },
+      },
+    },
+    bw_spring = {
+      lines = { { id = "bw_spring_d", text = "One, under the rocks at the edge of the Crystal Vale, where the water comes up slow and bitter. I will not tell you more, because if every grunt knows, the bugs will learn it from the noise. A scout's secret is the only thing in Silithus that stays cool." } },
+      choices = {
+        { text = "Then I won't ask where.", next = "BACK", reply = "Good. You learn faster than most.", fx = { affinity = 1 } },
+        { text = "I have another question.", next = "BACK" },
+      },
+    },
+    bw_ration = {
+      lines = { { id = "bw_ration_d", text = "You drink at dawn and at dusk, a mouthful each, and never in the sun, because the sun steals it back through your skin. Durotar taught me that before Silithus did, in the first dry year after we came across the sea." } },
+      choices = {
+        { text = "A mouthful at dawn and one at dusk. I'll remember.", next = "BACK", reply = "Remember it before you need it, not after." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    bw_give = {
+      lines = { { id = "bw_give_d", text = "So I did, once, for a dwarf with a split lip and a broken leg on the road to Hive'Zora. He took it, and he cursed me while he drank, and he lived. Torrig does not know it was me, and you will not tell him, because I do not want a dwarf's thanks." } },
+      choices = {
+        { text = "Your secret is safe with me.", next = "BACK", reply = "It had better be. Lok'tar.", fx = { affinity = 1 } },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    bw_keep = {
+      lines = { { id = "bw_keep_d", text = "Some in the Legion say the same, and in a hard season I would not blame them. But a dead dwarf on the sand draws the bugs, and bugs that feed come back hungrier, so even a cold heart finds a reason to share a mouthful. Still, the Horde drinks first." } },
+      choices = {
+        { text = "The Horde drinks first. Agreed.", next = "BACK", reply = "Then we understand each other." },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "Scout Bloodfist, Orgrimmar Legion. I scout the sands for the general and send her what fighters come through the Hold, and lately the fighters are fewer than the sand." },
@@ -189,12 +270,13 @@ P:NPC {
           text = "Alliance. This is the Circle's ground, and I will honour that, but do not mistake my patience for friendship." },
       },
       again = {
-        { id = "h_again", text = "Speak. I am listening, and watching the dunes." },
+        { id = "h_again", text = "My ears are on you, and my eyes are on the dunes." },
         { id = "h_again2", text = "What more, grunt? Say it fast, because the dunes shift while we talk." },
       },
       choices = {
         { text = "Where is General Kirika's camp?", next = "camp", when = { faction = "Horde" } },
         { text = "What does the Legion want in this desert?", next = "why" },
+        { text = "Where do you find water in this desert?", next = "bw_water" },
         { text = "What have you seen out on the sands?", next = "seen" },
         { text = "The Alliance is gathering too, now.", next = "rivals" },
         { text = "How do you scout in open sand with no cover?", next = "scout" },
@@ -328,9 +410,9 @@ P:NPC {
           text = "A child of the Earth Mother. Your people did not walk this land when the swarm came, but the land remembers, and so do I." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. I have nothing but time." },
-        { id = "h_again2", text = "Speak. The sand listens, and so do I." },
-        { id = "h_again_b1", text = "Ask again, if you wish. I have answered the wind for a thousand years, and it asks less well than you." },
+        { id = "h_again", text = "Time is all I have, mortal." },
+        { id = "h_again2", text = "The sand listens, and so do I." },
+        { id = "h_again_b1", text = "Once more, if you wish. I have answered the wind for a thousand years, and it asks less well than you." },
       },
       choices = {
         { text = "Chained? How do you know?", next = "chained" },
@@ -531,9 +613,9 @@ P:NPC {
         { id = "hello_2", when = { faction = "Horde" }, text = "The Circle says that I serve all comers, and I've no quarrel with that. Your coin's as good as anyone's, and the bugs don't care which banner you were born under." },
       },
       again = {
-        { id = "hello_again1", text = "What else can I do for you? Trade's slow until the patrol comes in." },
-        { id = "hello_again2", text = "Go on, friend. I'm glad of the company." },
-        { id = "hello_again3", text = "Ask away. It keeps my mind off the heat." },
+        { id = "hello_again1", text = "Trade's slow until the patrol comes in. Can I do something more for you?" },
+        { id = "hello_again2", text = "Stay and talk, friend. I'm glad of the company." },
+        { id = "hello_again3", text = "It keeps my mind off the heat, so talk away." },
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -561,7 +643,7 @@ P:NPC {
     w9_cult2 = {
       lines = { { id = "w9_cult2_d", text = "I did, friend, because I didn't know what he was until he'd gone, and then I told the Circle and they went quiet in a way I didn't care for. I've thought since about whether I'd sell to him again, and I still haven't settled it." } },
       choices = {
-        { text = "A merchant sells to all. That's the Circle's rule too.", next = "BACK", fx = { align = { order = 1 } }, reply = "That's what I tell myself, and it's even true. It only sits badly at night." },
+        { text = "A merchant sells to all. That's the Circle's rule too.", next = "BACK", fx = { align = { order = 1 } }, reply = "I tell myself so, and it's even true. It only sits badly at night." },
         { text = "Turn them away. Coin from cultists is poison.", next = "BACK", fx = { align = { order = -1 } }, reply = "Aye, I think you're right, though I'll have to learn to spot them first." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -685,8 +767,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Someting more? De wounded can wait a breath." },
-        { id = "hello_again2", text = "Ask, mon. De spirits be quiet for now." },
-        { id = "hello_again3", text = "Speak. I be listenin' with both ears, and with de other ting." },
+        { id = "hello_again2", text = "De spirits be quiet for now, mon." },
+        { id = "hello_again3", text = "I be listenin' with both ears, and with de other ting." },
       },
       choices = {
         { text = "What does a shadow priestess do in a war camp?", next = "work" },

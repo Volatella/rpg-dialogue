@@ -105,7 +105,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "I'd like tae think not, because they were peaceable enough before the firewater came, an' a sober furbolg's no' a bad neighbour. But some o' them have drunk so long they've forgotten what they were, an' I don't know if prayer or medicine reaches that far." } },
       choices = {
-        { text = "Then we try. Whoever was turned can be turned back.", next = "BACK", reply = "That's what I've been tellin' myself every night out here, an' it's good tae hear it from someone wi' the Light about them. Mebbe between us we'll prove it.", fx = { align = { light = 1 } } },
+        { text = "Then we try. Whoever was turned can be turned back.", next = "BACK", reply = "I've been tellin' myself that every night out here, an' it's good tae hear it from someone wi' the Light about them. Mebbe between us we'll prove it.", fx = { align = { light = 1 } } },
         { text = "Then stop the brewing, and the drinkers with it, quickly.", next = "BACK", reply = "Quick an' hard, aye, I understand it, but I cannae hear ye say the drinkers too without it stickin' in my throat. They didnae ask tae be poisoned.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -220,7 +220,7 @@ P:NPC {
       },
     },
     springs = {
-      lines = { { id = "s_default", text = "Because they're warm in a place that isnae, an' life gathers round warm things. Ye learn a land by where it chooses tae live." } },
+      lines = { { id = "s_default", text = "They're warm in a place that isnae, an' life gathers round warm things. Ye learn a land by where it chooses tae live, {g:lad|lass}, an' that's the whole o' my science." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     who = {
@@ -321,7 +321,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a beast dat dies afraid gives you only fear, mon, and fear be useless juju. A beast dat dies quick and proud gives its strength, so a rogue who strikes clean makes de best E'ko of all, and Mau'ari pay attention to such things." } },
+      lines = { { id = "xrogue_default", text = "Fear be useless juju, mon. A beast dat dies afraid gives you only fear, but a beast dat dies quick and proud gives its strength, so a rogue who strikes clean makes de best E'ko of all. Mau'ari pay attention to such things." } },
       choices = {
         { text = "I'll make it quick and clean, then. They deserve that.", next = "BACK", reply = "Good, mon, dat be de way, and de spirits will remember your blade kindly. Bring me what be left after, and I make sure de E'ko go somewhere good.", fx = { align = { honor = 1 } } },
         { text = "I'll make it however I like, so long as you pay.", next = "BACK", reply = "Ha, a hard one you are, mon, and Mau'ari pay all de same. But de E'ko of a frightened beast be thin stuff, so don't be surprised when your charm come out weak.", fx = { align = { honor = -1 } } },

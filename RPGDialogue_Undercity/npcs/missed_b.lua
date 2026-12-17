@@ -75,7 +75,7 @@ P:NPC {
     },
     w3_why = {
       lines = {
-        { id = "w3_why_1", text = "Because I spent one life doing as a husband said and another doing as the Lich King said, and I should like, just once, to be the one giving the orders. I know what that makes me, {class}, and I've decided I can live with it, or whatever this is." },
+        { id = "w3_why_1", text = "Just once, I should like to be the one giving the orders. I spent one life doing as a husband said and another doing as the Lich King said. I know what that makes me, {class}, and I've decided I can live with it, or whatever this is." },
       },
       choices = {
         { text = "That's an honest answer, at least. Something else.", next = "BACK" },
@@ -88,7 +88,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more? Leona will only start again without me, and she'll win." },
-        { id = "h_again2", text = "Go on, then, and I'll answer what I can." },
+        { id = "h_again2", text = "I'll answer what I can." },
       },
       choices = {
         { text = "Who is Theresa?", next = "theresa" },
@@ -204,10 +204,10 @@ P:NPC {
     },
     x3_ask = {
       lines = {
-        { id = "x3_ask_1", text = "Because hiding it made it worse, and because someone ought to say it aloud for the ones who can't. May I ask you something in turn: have you ever been made to act against your own will, and watched yourself do it?" },
+        { id = "x3_ask_1", text = "Silence only made it worse. Someone ought to say it aloud for the ones who can't. May I ask you something in turn: have you ever been made to act against your own will, and watched yourself do it?" },
       },
       choices = {
-        { text = "Yes. I know that feeling, and I hate it.", next = "BACK", when = { race = "Scourge" }, reply = "Then you know why I watch Theresa. We're the ones who remember what the back of the mind feels like." },
+        { text = "Yes. I know that feeling, and I hate it.", next = "BACK", when = { race = "Scourge" }, reply = "You know why I watch Theresa, then. We're the ones who remember what the back of the mind feels like." },
         { text = "Never. I can't imagine it.", next = "BACK", reply = "Good. I hope you never have to, and I hope you remember it happens to people who never imagined it either.", fx = { trait = { honest = 1 } } },
         { text = "Once, in a way, under orders I hated.", next = "BACK", reply = "That's a smaller thing, but it's the same shape. You'll know the small part at the back, then, that keeps watching.", fx = { trait = { reserved = 1 } } },
         { text = "Why does it matter how I answer?", next = "x3_ask2" },
@@ -215,7 +215,7 @@ P:NPC {
     },
     x3_ask2 = {
       lines = {
-        { id = "x3_ask2_1", text = "Because the people who've never felt it are the ones who say Theresa doesn't mind. I'm not asking you to agree with me, only to know which sort you are when you walk past her on the bridge." },
+        { id = "x3_ask2_1", text = "\"Theresa doesn't mind,\" they say, and it's always the ones who've never felt it saying so. I'm not asking you to agree with me, only to know which sort you are when you walk past her on the bridge." },
       },
       choices = {
         { text = "Fair. I'll think on it. Something else.", next = "BACK" },
@@ -246,7 +246,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Leona Tharpe. Joanna says I think too much about Gerard's servant, and Gerard says a tool is a tool, but I was a tool myself for a season, and I remember rather more of it than I'd like." },
       },
       again = {
-        { id = "h_again", text = "Ask me something else, before she comes round again and I lose my thread." },
+        { id = "h_again", text = "Another question, before she comes round again and I lose my thread." },
         { id = "h_again2", text = "Yes? I'm listening, mostly, and watching the bridge." },
       },
       choices = {
@@ -304,7 +304,7 @@ P:NPC {
       lines = { { id = "lt_st_default", text = "Gerard would say I'd interfered with his property, and the law of this city would probably agree with him. I'm not brave, you understand. I only keep wondering what the right thing would be." } },
       choices = {
         { text = "Ask her anyway. Some things matter more than the law.", next = "BACK", reply = "You make it sound simple. Perhaps it is, from the outside.", fx = { align = { order = -1 } } },
-        { text = "Leave it be. The city's laws keep the peace down here.", next = "BACK", reply = "That's what Joanna says, more or less. I suppose you're both right.", fx = { align = { order = 1 } } },
+        { text = "Leave it be. The city's laws keep the peace down here.", next = "BACK", reply = "I suppose you're right. Joanna would agree with you, which makes two against me.", fx = { align = { order = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -362,7 +362,7 @@ P:NPC {
       },
       choices = {
         { text = "Nothing worth your time, Lucian.", next = "BACK", reply = "Which is exactly what someone with something worth my time would say. I like you better for it.", fx = { trait = { discreet = 1 } } },
-        { text = "Mostly rations and regret, honestly.", next = "BACK", reply = "Then you're like every adventurer who's ever passed through this quarter, and your buckle is the least of your troubles.", fx = { trait = { witty = 1 } } },
+        { text = "Mostly rations and regret, honestly.", next = "BACK", reply = "Like every adventurer who's ever passed through this quarter, then, and your buckle is the least of your troubles.", fx = { trait = { witty = 1 } } },
         { text = "How should I secure it, then?", next = "x3_buckle2" },
       },
     },
@@ -401,7 +401,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything further? I've a wall to lean on, and it's a comfortable wall." },
-        { id = "h_again2", text = "Ask away, quietly if you can." },
+        { id = "h_again2", text = "Quietly, if you've more to say." },
       },
       choices = {
         { text = "You were a locksmith?", next = "locks" },
@@ -557,7 +557,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Hurry, hurry, love, Malach's muttering again and I'll not miss the bit where it bites somebody!" },
-        { id = "h_again2", text = "Go on, I can listen and shout at the same time, I've had years of practice." },
+        { id = "h_again2", text = "I can listen and shout at the same time; I've had years of practice." },
       },
       choices = {
         { text = "What are they fighting down there?", next = "fight" },
@@ -614,7 +614,7 @@ P:NPC {
     mf_stance = {
       lines = { { id = "mf_s_default", text = "Malach says the humans in the pit were Scarlets who'd have burned us on sight, and I've no cause to doubt him. Still, one of them called for his mother last week, and the crowd went quiet for a moment." } },
       choices = {
-        { text = "They're our enemies. The pit is fair enough.", next = "BACK", reply = "That's what I told myself, and I went on cheering after a while.", fx = { align = { light = -1 } } },
+        { text = "They're our enemies. The pit is fair enough.", next = "BACK", reply = "It was easy to believe, at first, and I went on cheering after a while.", fx = { align = { light = -1 } } },
         { text = "Killing prisoners for sport isn't fighting. It's cruelty.", next = "BACK", reply = "Maybe so. Don't say it too loud near Malach, mind.", fx = { align = { light = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -676,7 +676,7 @@ P:NPC {
         { text = "Orgrimmar. I could walk the Drag in my sleep.", next = "BACK", when = { race = { "Orc", "Troll" } }, reply = "The Drag! Edrick's heard of it from the zeppelin folk and says it sounds like a mine shaft with stalls. Is it all red rock, truly?" },
         { text = "Thunder Bluff, and the bridges between the rises.", next = "BACK", when = { race = "Tauren" }, reply = "Bridges in the sky? I'd never dare. Edrick would love it, mind, because he'd want to know what holds them up." },
         { text = "This city. I learned it the way you did.", next = "BACK", when = { race = "Scourge" }, reply = "Then we're neighbours on the same stones, and I'll nod to you on the ring from now on." },
-        { text = "None. I never stay anywhere long enough.", next = "BACK", reply = "Then you've a long way to walk yet, and I hope you find a place worth wearing your boots down for.", fx = { trait = { curious = 1 } } },
+        { text = "None. I never stay anywhere long enough.", next = "BACK", reply = "A long way to walk yet, then. I hope you find a place worth wearing your boots down for.", fx = { trait = { curious = 1 } } },
         { text = "How long did it take you to learn the ring?", next = "x3_feet2" },
       },
     },
@@ -695,7 +695,7 @@ P:NPC {
       },
       choices = {
         { text = "Do you ever go up to see it?", next = "w3_up" },
-        { text = "An imagined ache is still a kind of memory.", next = "BACK", reply = "That's what I tell Edrick, though he says a memory shouldn't give a person bad knees." },
+        { text = "An imagined ache is still a kind of memory.", next = "BACK", reply = "I tell Edrick as much, though he says a memory shouldn't give a person bad knees." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -713,8 +713,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Mattie Alred, and that's Edrick Killian setting the pace. We walk the inner ring and through the War Quarter and back again, and if there's something worth knowing in between, we've usually heard it." },
       },
       again = {
-        { id = "h_again", text = "What else, then? Keep up, we're nearly at the bridge." },
-        { id = "h_again2", text = "Go on, I can talk and walk, though Edrick's a step ahead again." },
+        { id = "h_again", text = "Keep up, we're nearly at the bridge." },
+        { id = "h_again2", text = "Walk and talk with me, though Edrick's a step ahead again." },
       },
       choices = {
         { text = "Why do you walk the ring all day?", next = "why" },
@@ -728,7 +728,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the dead don't tire and don't sleep, and a body that sits still down here starts to feel like it belongs in one of the wall niches. Edrick took it up first, and I found I thought more clearly at his pace." } },
+      lines = { { id = "w_default", text = "Sit still down here long enough and you start to feel you belong in one of the wall niches. The dead don't tire and don't sleep, after all. Edrick took the walking up first, and I found I thought more clearly at his pace." } },
       choices = {
         { text = "What is Edrick like?", next = "edrick" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -757,7 +757,7 @@ P:NPC {
       lines = { { id = "ma_o_default", text = "Southshore, a little, before I married inland. I can still feel the planks of the jetty if I close my eyes, but I don't go back, because the Alliance holds it and they'd not know me for the girl who sold mussels there." } },
       choices = {
         { text = "Would you go back, if you could?", next = "ma_back" },
-        { text = "I've walked Southshore recently, as it happens.", next = "BACK", when = { race = "Human" }, reply = "Then you've seen more of it than I'll ever see again. Don't tell me if the jetty's gone." },
+        { text = "I've walked Southshore recently, as it happens.", next = "BACK", when = { race = "Human" }, reply = "You've seen more of it than I'll ever see again. Don't tell me if the jetty's gone." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

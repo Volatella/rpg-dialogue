@@ -37,7 +37,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They have, and I count them now the way I count the boats. If your spirits can tell me why they've come up out of the Everstill, I'd write that down too." } },
       choices = {
-        { text = "Keep counting, Baren. Somebody has to know who's out on the water.", next = "BACK", reply = "That's what my father told me when he handed me the book, and the lake hasn't proved him wrong yet. Mind the third plank as you go.", fx = { align = { order = 1 } } },
+        { text = "Keep counting, Baren. Somebody has to know who's out on the water.", next = "BACK", reply = "My father told me the same when he handed me the book, and the lake hasn't proved him wrong yet. Mind the third plank as you go.", fx = { align = { order = 1 } } },
         { text = "Forget the counting. Drive the murlocs off and be done with it.", next = "BACK", reply = "Easy said from the dry end of the dock. Drive them off by all means, and I'll still count them, because they always come back.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -130,7 +130,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'd say the tide's out, but it's a lake, so nothing's ever out. Ask away." },
-        { id = "h_again2", text = "Go on, then; the boats can count themselves for a minute." },
+        { id = "h_again2", text = "The boats can count themselves for a minute. What is it?" },
       },
       choices = {
         { text = "Something is wrong with the fish in your lake.", next = "druid_talk", when = { class = "DRUID" } },
@@ -166,7 +166,7 @@ P:NPC {
     },
     inland = {
       big = true,
-      lines = { { id = "in_default", text = "That's what keeps me up. Murlocs belong on a coast. Either they walked a long way to eat my fish, or something drove them here." } },
+      lines = { { id = "in_default", text = "It keeps me up nights. Murlocs belong on a coast. Either they walked a long way to eat my fish, or something drove them here." } },
       choices = {
         { text = "What could drive off a murloc?", next = "chase" },
         { text = "Let's speak of something else for a moment.", next = "BACK", fx = { trait = { curious = 1 } } },

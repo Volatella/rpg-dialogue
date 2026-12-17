@@ -89,8 +89,8 @@ P:NPC {
         { id = "h_default", text = "Myolor Sunderfury, keeper o' the Great Forge. I see that the channels run clear an' the heat holds even, an' I see that those who work the ring are worthy o' it, which is the harder half o' the task." },
       },
       again = {
-        { id = "h_again", text = "What else would ye ask? The fire's patient, an' so am I." },
-        { id = "h_again2", text = "Speak, then, but dinnae lean over the rim." },
+        { id = "h_again", text = "The fire's patient, an' so am I." },
+        { id = "h_again2", text = "Dinnae lean over the rim while ye talk, mind." },
       },
       choices = {
         { text = "What does a keeper of the Forge do?", next = "keeper" },
@@ -238,7 +238,7 @@ P:NPC {
         { id = "h_default", text = "Olthran Craghelm, an' the plate's mine, while Dolkin sees tae the chain. Our name's been over this door since the orcs first came through the Portal, an' there are dwarves alive today because o' what we sold their fathers." },
       },
       again = {
-        { id = "h_again", text = "What else? Knock on this breastplate if ye doubt me; it's Craghelm steel all the way through." },
+        { id = "h_again", text = "Knock on this breastplate if ye doubt me; it's Craghelm steel all the way through." },
         { id = "h_again2", text = "Aye, go on, an' if ye doubt my plate, I'll let ye try it." },
         { id = "h_again_x0", when = { class = { "WARRIOR", "PALADIN" } }, text = "Back again! Show me the dents, {class}, an' I'll tell ye what they mean." },
       },
@@ -396,7 +396,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm in no hurry, as you can see." },
-        { id = "h_again2", text = "Go on, I'm only counting the spins." },
+        { id = "h_again2", text = "I'm only counting the spins." },
         { id = "h_again_x0", when = { class = "ROGUE" }, text = "You again. I heard you on the second step this time. You're getting better." },
       },
       choices = {
@@ -554,8 +554,8 @@ P:NPC {
         { id = "h_default", text = "Ransin Donner, an' this is Murky. I keep small beasts, the odder the better, an' I'll tell ye there's nae odder nor better creature under this mountain than a baby murloc who's taken a likin' tae ye." },
       },
       again = {
-        { id = "h_again", text = "What else? Murky's listenin' too, mind, an' he gurgles at the questions he likes." },
-        { id = "h_again2", text = "Go on, we've all day." },
+        { id = "h_again", text = "Murky's listenin' too, mind, an' he gurgles at the questions he likes." },
+        { id = "h_again2", text = "We've all day, him an' me." },
         { id = "h_again_x0", when = { class = "HUNTER" }, text = "Back again, {class}? Has yer beast asked after Murky?" },
       },
       choices = {
@@ -708,8 +708,8 @@ P:NPC {
         { id = "h_default", text = "Rotgath Stonebeard, apprentice blacksmith, an' aye, ye heard me right. My son Groum's an apprentice on this very ring too, a few years ahead o' me, an' I'm learnin' the trade at three times his age, which he finds funnier than I do." },
       },
       again = {
-        { id = "h_again", text = "What else? The iron needs tae heat anyway." },
-        { id = "h_again2", text = "Go on, I'm glad o' the rest." },
+        { id = "h_again", text = "The iron needs tae heat anyway, so ask." },
+        { id = "h_again2", text = "I'm glad o' the rest." },
         { id = "h_again_x0", when = { profession = "Blacksmithing" }, text = "Back again? Come an' look at this nail, an' tell me honestly if it's straight." },
       },
       choices = {

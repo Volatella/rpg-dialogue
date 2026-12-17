@@ -218,7 +218,7 @@ P:Pool {
           text = "I keep turning over what you said about the dead. I have not found the flaw yet, though I am looking, and I am also, a little, hoping I never do." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. Time moves differently here, and there is enough of it." },
+        { id = "h_again", text = "Time moves differently here, and there is enough of it." },
         { id = "h_again2", text = "Something else troubles you. Speak; the gray will wait." },
         { id = "h_again3", text = "Still here? Good. Most people are halfway down the hill by now, and I rarely get to finish a thought." },
       },
@@ -313,7 +313,7 @@ P:Pool {
           text = "It was one of yours, and they set the whole hill alight. The file was fine; they were not, and then they were, and then they apologized." },
       },
       choices = {
-        { text = "Why not let them be forgotten?", next = "forgotten" },
+        { text = "Wouldn't it be kinder to let them be forgotten?", next = "forgotten" },
         { text = "Back to the matter at hand.", next = "hello" },
       },
     },
@@ -321,7 +321,7 @@ P:Pool {
       big = true,
       lines = {
         { id = "fg_default", key = true,
-          text = "Because being forgotten is the only death I cannot undo. Everything else, I can work with." },
+          text = "Being forgotten is the only death I cannot undo. Everything else, I can work with." },
       },
       choices = {
         { text = "Then don't forget me.", next = "parting", fx = { align = { light = 1 }, affinity = 1, trait = { kind = 1 } } },
@@ -422,7 +422,7 @@ P:Pool {
     price = {
       lines = {
         { id = "prc_default", key = true,
-          text = "Because you are taking the short road, and the short road takes a toll. Your armor comes back worn, as if it walked the whole way without you, and your body wakes weak for a while, because it is ashamed of having been left behind, and it sulks." },
+          text = "You are taking the short road, and the short road takes a toll. Your armor comes back worn, as if it walked the whole way without you. And your body wakes weak for a while; it is ashamed of having been left behind, and it sulks." },
         { id = "pr_young", priority = 10, when = { maxLevel = 9 },
           text = "For you it costs very little yet, because your body is young and forgives quickly. That will change, so do not grow used to my kindness." },
         { id = "pr_sick", priority = 15, when = { resSick = true },
@@ -764,10 +764,10 @@ P:Pool {
     why = {
       big = true,
       lines = {
-        { id = "w_default", text = "Because you are not finished, and none of you ever are." },
-        { id = "w_default2", text = "Because someone has to stand between you and the quiet, and I am the one standing." },
+        { id = "w_default", text = "None of you are ever finished, and you are not finished either." },
+        { id = "w_default2", text = "I am the one standing between you and the quiet. Someone has to." },
         { id = "w_shadow", when = { alignment = { axis = "light", max = -40 } },
-          text = "Because I am asked to, not because you deserve it. Forgive the honesty; this place makes it easy." },
+          text = "I am asked to. Not because you deserve it; forgive the honesty, this place makes it easy." },
       },
       choices = {
         { text = "Who decides when I'm finished?", next = "finished" },
@@ -790,14 +790,14 @@ P:Pool {
     },
     settle = {
       lines = {
-        { id = "se_default", text = "Then you will walk past this hill without stopping, and I will not be the one who meets you. Someone else will, so be kind to them, because they will be nervous." },
+        { id = "se_default", text = "You will walk past this hill without stopping, and I will not be the one who meets you. Someone else will, so be kind to them, because they will be nervous." },
         { id = "se_default2", text = "Then I will close your file, gently, as I have closed a great many. It is the one thing I am sure I am good at." },
       },
       choices = { { text = "Return me to life.", next = "BUSINESS" }, { text = "Back to my questions.", next = "ask" } },
     },
     never = {
       lines = {
-        { id = "nv_default", text = "Then you are like most of the living, and every one of the dead I send back. It is not a flaw; it is what keeps the world turning." },
+        { id = "nv_default", text = "Like most of the living, and every one of the dead I send back. It is not a flaw; it is what keeps the world turning." },
       },
       choices = { { text = "Return me to life.", next = "parting" }, { text = "Back to my questions.", next = "ask" } },
     },
@@ -977,7 +977,7 @@ P:Pool {
     },
     door2 = {
       lines = {
-        { id = "d2_default", text = "Because the moment I do, there is no one here to say \"not yet\". And there is always someone coming up the hill." },
+        { id = "d2_default", text = "There is always someone coming up the hill. The moment I stop, there is no one here to say \"not yet\"." },
       },
       choices = { { text = "Return me to life.", next = "parting" }, { text = "Back to my questions.", next = "ask" } },
     },
@@ -1103,7 +1103,7 @@ P:Pool {
     lantern_why = {
       big = true,
       lines = {
-        { id = "lw_default", text = "Because a choice I take away is not a mercy; it is only me, deciding, and I have enough of that already." },
+        { id = "lw_default", text = "It would be no mercy to take your choice away. It would only be me, deciding, and I have enough of that already." },
       },
       choices = { { text = "Even if it's hurting them?", next = "lantern_hurt" }, { text = "Back to my questions.", next = "ask" } },
     },
@@ -1450,7 +1450,7 @@ P:Pool {
       },
     },
     c_mage3a = {
-      lines = { { id = "c_mage_3a", text = "Then you have learned the lesson he paid for, and you learned it free. Keep it close; Dalaran forgets that lesson every few centuries." } },
+      lines = { { id = "c_mage_3a", text = "He paid for that lesson, and you learned it free. Keep it close; Dalaran forgets that lesson every few centuries." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },
@@ -1520,7 +1520,7 @@ P:Pool {
       },
     },
     c_hunter3a = {
-      lines = { { id = "c_hunter_3a", text = "Then you are well matched, and the beasts' hill will know your name before you ever see it. That is no small thing." } },
+      lines = { { id = "c_hunter_3a", text = "Well matched, the two of you, and the beasts' hill will know your name before you ever see it. That is no small thing." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },
@@ -1555,7 +1555,7 @@ P:Pool {
       },
     },
     c_druid3a = {
-      lines = { { id = "c_druid_3a", text = "Then you are the kind of druid the forest trusts, and there are fewer of those than the Circle likes to admit." } },
+      lines = { { id = "c_druid_3a", text = "The forest trusts that kind of druid, and there are fewer of them than the Circle likes to admit." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },
@@ -1660,7 +1660,7 @@ P:Pool {
       },
     },
     r_orc3a = {
-      lines = { { id = "r_orc_3a", text = "Then you carry it better than they did. Answering for a thing is heavier than denying it, and far rarer on this hill." } },
+      lines = { { id = "r_orc_3a", text = "You carry it better than they did. Answering for a thing is heavier than denying it, and far rarer on this hill." } },
       choices = {
         { text = "Let's talk about something else.", next = "talk" },
         { text = "Return me to life.", next = "BUSINESS" },
@@ -1711,7 +1711,7 @@ P:Pool {
     r_forsaken = {
       lines = {
         { id = "fk_default",
-          text = "Because you came up the hill, the same as everyone else. I do not ask what you are made of, or who made you; the climb is the only question I am permitted, and you answered it." },
+          text = "You came up the hill, the same as everyone else. I do not ask what you are made of, or who made you. The climb is the only question I am permitted, and you answered it." },
       },
       choices = {
         { text = "Some would say I don't deserve it.", next = "r_forsaken2" },
@@ -2046,9 +2046,9 @@ P:Pool {
     tale_why = {
       lines = {
         { id = "tw_default", key = true,
-          text = "Because a story told is a person kept. Not all of them, but enough of them to say that they were here, and they were not nothing." },
+          text = "A story told is a person kept. Not all of them, but enough to say that they were here, and they were not nothing." },
         { id = "tw_default2",
-          text = "Because if I stop, they are only names in a file. Told, they are people again, for as long as the telling lasts. I tell them to myself, mostly." },
+          text = "Left untold, they are only names in a file. Told, they are people again, for as long as the telling lasts. I tell them to myself, mostly." },
       },
       choices = {
         { text = "Will you tell my story, one day?", next = "tale_mine" },
@@ -2413,7 +2413,7 @@ P:Pool {
     ---------------------------------------------------------------------------
     parting = {
       lines = {
-        { id = "pa_default", text = "Go on, then. The world is louder than you remember, so let it be loud." },
+        { id = "pa_default", text = "Off with you, then. The world is louder than you remember, so let it be loud." },
         { id = "pa_default2", text = "Walk carefully, and if you cannot walk carefully, walk anyway." },
         { id = "pa_light", when = { alignment = { axis = "light", min = 40 } }, text = "Go, and do more of whatever it is you have been doing, because they notice, out there." },
         { id = "pa_shadow", when = { alignment = { axis = "light", max = -40 } }, text = "Go, and this time, perhaps, give me something kinder to write." },

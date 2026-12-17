@@ -129,8 +129,8 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK", faction = "Alliance" }, text = "I'll sell ye a mace if ye want one, {g:lad|lass}, though by those cold hands I've a feelin' ye'll rarely swing it, an' I'll ask ye to keep whatever creeps after ye off me anvil." },
       },
       again = {
-        { id = "h_again", text = "What else d'ye want to know about the Pointe?" },
-        { id = "h_again2", text = "Go on, friend; I'll keep the forge hot while ye talk." },
+        { id = "h_again", text = "Is there more ye'd know about the Pointe?" },
+        { id = "h_again2", text = "I'll keep the forge hot while ye talk, friend." },
       },
       choices = {
         { text = "Show me your maces.", next = "BUSINESS" },
@@ -161,7 +161,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because enchanters want gold, an' Stromgarde's down tae tents an' promises, an' I'll no take a soldier's last silver for a glowin' head on a stick. A good dwarven mace swung hard does the job well enough, an' it doesnae need a spell tae remember how." } },
+      lines = { { id = "xmage_default", text = "I'll no take a soldier's last silver for a glowin' head on a stick, an' enchanters want gold while Stromgarde's down tae tents an' promises. A good dwarven mace swung hard does the job well enough, an' it doesnae need a spell tae remember how." } },
       choices = {
         { text = "Simple steel is honest. I respect that.", next = "BACK", reply = "It is, an' I'm proud of it. Steel doesnae lie tae ye, an' it doesnae need a spell renewed every fortnight either.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Without magic, Stromgarde will never retake its keep.", next = "BACK", reply = "Maybe no', but it'll keep its soldiers alive long enough tae try. That's all I can give 'em.", fx = { align = { order = -1 } } },
@@ -204,7 +204,7 @@ P:NPC {
     },
     dwarf = {
       lines = {
-        { id = "d_default", text = "Because Stromgarde's soldiers fought beside Ironforge in the Second War, and a dwarf doesn't forget a debt like that. When the keep fell, there were some of us who thought we owed them more than a letter of sympathy." },
+        { id = "d_default", text = "A dwarf doesn't forget a debt, lad. Stromgarde's soldiers fought beside Ironforge in the Second War, an' when the keep fell, some of us thought we owed them more than a letter of sympathy." },
         { id = "d_dwarf", when = { race = "Dwarf" },
           text = "Ye'll know already, kinsman: Stromgarde's men stood with Ironforge when the Horde came over the mountains. When the keep fell, some of us thought we owed them more than a letter of sympathy." },
       },

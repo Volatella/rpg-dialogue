@@ -34,7 +34,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Not favour, exactly, but the Circle notices who comes to mend and who comes to take. Shamans usually come to mend, and I'll be interested to see whether a dwarf does the same." } },
       choices = {
-        { text = "I've come to mend, Lorelae.", next = "BACK", reply = "Then you'll find the Circle's door open wider each time you come back to it. A dwarf who mends would be a fine thing to see.", fx = { align = { honor = 1 } } },
+        { text = "I've come to mend, Lorelae.", next = "BACK", reply = "The Circle's door will open wider each time you come back to it. A dwarf who mends would be a fine thing to see.", fx = { align = { honor = 1 } } },
         { text = "I've come for what the Circle can offer me.", next = "BACK", reply = "Many come for that, and the Circle gives what it can to those who've given first. Bring us some mending, and the rest will follow.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -52,7 +52,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The same way anyone does, by helping the land rather than taking from it. The Timbermaw tunnels, the furbolgs of Felwood, the corruption in the woods, all of it needs mending, and a paladin who spends a season on that work will find my shelves much more generous." } },
       choices = {
-        { text = "I'll earn it the right way, through good work.", next = "BACK", reply = "Then you'll find the Circle grateful, and slow to forget it. Start with the Timbermaw, who keep score more closely than I do.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll earn it the right way, through good work.", next = "BACK", reply = "Good work is the only kind the Circle remembers. Start with the Timbermaw, who keep score more closely than I do.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Trust ought to be given, not traded for chores.", next = "BACK", reply = "Perhaps among friends it should be, but the Circle has been betrayed before by those who asked for trust and gave nothing. Mending is how we learn who you are.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -62,7 +62,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "By fighting the things the Circle cannot heal, mostly, the corrupted beasts of Felwood and the cultists who trouble Cenarion Hold in Silithus. The druids would rather mend than kill, but some things are past mending, and the Circle remembers who stood beside it then." } },
       choices = {
         { text = "Then I'll fight where the Circle needs me, and earn it slowly.", next = "BACK", reply = "Slowly is the only way the Circle ever trusts anyone, warrior. I'll be glad to see your name come up in the reports.", fx = { align = { honor = 1 } } },
-        { text = "I'll fight for the Circle when it pays. Friendship is a trade.", next = "BACK", reply = "Then you'll be paid in what the Circle can offer, and no more. I keep no shelf here for sellswords, warrior.", fx = { align = { honor = -1 } } },
+        { text = "I'll fight for the Circle when it pays. Friendship is a trade.", next = "BACK", reply = "Paid in what the Circle can offer, and no more. I keep no shelf here for sellswords, warrior.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Lorelae.", next = "BACK" },
       },
     },
@@ -73,7 +73,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A little more, perhaps, and {pet} speaks well for you, because it's plainly well cared for. The Circle notices such things, and so do I." },
       },
       choices = {
-        { text = "I take only what I need. The land deserves that.", next = "BACK", reply = "Then you're the kind of hunter the Circle welcomes. Bring me a clean hide from Winterspring one day, and I'll show you what the druids make of it.", fx = { align = { light = 1 } } },
+        { text = "I take only what I need. The land deserves that.", next = "BACK", reply = "That's the kind of hunter the Circle welcomes. Bring me a clean hide from Winterspring one day, and I'll show you what the druids make of it.", fx = { align = { light = 1 } } },
         { text = "The wild has plenty. A little extra won't hurt it.", next = "BACK", reply = "A little extra, taken by everyone, is how Felwood began to starve. I'd ask you to think on that.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -98,7 +98,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the arcane borrows from the world and seldom pays it back, and the Circle has watched that debt come due before. A druid's work leaves the land as whole as it found it, and that's the only kind of craft I'm trusted to sell." } },
+      lines = { { id = "xmage_default", text = "The arcane borrows from the world and seldom pays it back, and the Circle has watched that debt come due before. A druid's work leaves the land as whole as it found it. That's the only kind of craft I'm trusted to sell." } },
       choices = {
         { text = "There's wisdom in leaving the world whole.", next = "BACK", reply = "There is, and it's the Circle's whole teaching in one sentence. I'm glad to hear a mage say it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Borrowing is how anything great gets built.", next = "BACK", reply = "And how anything great gets broken, too, as the Highborne learned. I hope your debts are smaller than theirs.", fx = { align = { order = -1 } } },

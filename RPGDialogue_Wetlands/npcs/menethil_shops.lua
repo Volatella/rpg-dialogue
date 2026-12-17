@@ -57,7 +57,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "They can, though they'll complain the whole way to Thelsamar, and so would you if you had to fly in this damp. Sit still, lean forward over the mountains, and don't swing anything near their wings." } },
       choices = {
         { text = "I'll sit still and give the bird no trouble.", next = "BACK", reply = "Good, that's all a gryphon wants of a rider, and you'd be amazed how few manage it. Lean into the climb and you'll be in Thelsamar by supper.", fx = { align = { order = 1 } } },
-        { text = "I'll fly the way I fight, hard and fast.", next = "BACK", reply = "Then you'll fly once and walk the rest of your life, because no bird of mine will take you twice. They're gryphons, not battering rams.", fx = { align = { order = -1 } } },
+        { text = "I'll fly the way I fight, hard and fast.", next = "BACK", reply = "You'll fly once and walk the rest of your life, because no bird of mine will take you twice. They're gryphons, not battering rams.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -78,7 +78,7 @@ P:NPC {
         { id = "xro_default", text = "They would, and that's exactly why I keep a ledger of every rider. If the watch comes asking who flew out of Menethil in a hurry, I'll tell them true, so I'd rather you didn't give me cause." },
       },
       choices = {
-        { text = "No cause from me, Shellei.", next = "BACK", reply = "Then you and I will get along fine, and your name will sit in my ledger as dull as any farmer's. That's how I like it.", fx = { align = { honor = 1 } } },
+        { text = "No cause from me, Shellei.", next = "BACK", reply = "Good. Your name will sit in my ledger as dull as any farmer's, and that's how I like it.", fx = { align = { honor = 1 } } },
         { text = "Then I'll make sure the ledger's wrong.", next = "BACK", reply = "Try it, and you'll find I keep two ledgers, and the second one's under my pillow. My birds remember faces even when my pages don't.", fx = { align = { honor = -1 } } },
         { text = "What's the danger on the way?", next = "danger" },
       },
@@ -106,8 +106,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Safe enough, since the orcs can't reach us that high, though they'll throw things on the way up. It's the dragons over Grim Batol I watch for, and so far they've kept to their own skies." } },
       choices = {
-        { text = "If the birds are threatened, I'll set down and fight.", next = "BACK", reply = "Then you'd lose your bird and your fare both, though I'll grant the thought is a brave one. Leave the orcs to the garrison and trust the gryphon.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Then I'll fly high and leave the orcs alone.", next = "BACK", reply = "That's what the birds do on their own, and they're wiser than most riders. They know exactly how far a Dragonmaw spear can fly.", fx = { align = { honor = -1 } } },
+        { text = "If the birds are threatened, I'll set down and fight.", next = "BACK", reply = "You'd lose your bird and your fare both, though I'll grant the thought is a brave one. Leave the orcs to the garrison and trust the gryphon.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll fly high and leave the orcs alone.", next = "BACK", reply = "The birds do that on their own, and they're wiser than most riders. They know exactly how far a Dragonmaw spear can fly.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Shellei.", next = "BACK" },
       },
     },
@@ -136,7 +136,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The birds are waiting, and they don't wait patiently in the rain." },
-        { id = "h_again2", text = "Go on, I'm listening, though half my mind is on the gryphon in the third roost that won't eat." },
+        { id = "h_again2", text = "I'm listening, though half my mind is on the gryphon in the third roost that won't eat." },
       },
       choices = {
         { text = "Show me where I can fly.", next = "BUSINESS" },
@@ -288,7 +288,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than it has need o' guns, by my beard, for the lads come back from Algaz wi' holes in them, an' a rifle cannae mend a hole. Brother Glorin does what he can, but he's one dwarf, an' a grumpy one." } },
+      lines = { { id = "xapriest_default", text = "It's more in need o' priests than guns, by my beard, for the lads come back from Algaz wi' holes in them, an' a rifle cannae mend a hole. Brother Glorin does what he can, but he's one dwarf, an' a grumpy one." } },
       choices = {
         { text = "Then I'll go up and help Brother Glorin.", next = "BACK", reply = "Bless ye, for he's run off his feet, an' the lads need more than one priest. Tell him Murndan sent ye.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better guns would mean fewer holes, Murndan.", next = "BACK", reply = "Better guns, aye, an' better sense, an' maybe better luck. But a hole's a hole, an' even my best rifle cannae stitch one.", fx = { align = { light = -1 } } },
@@ -328,8 +328,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Ye wouldnae be able tae tell the water tae stay out o' my rifles, would ye? I've tried shoutin', an' it doesnae listen." },
       },
       again = {
-        { id = "h_again", text = "What else, friend?" },
-        { id = "h_again2", text = "Go on, I've a barrel tae clean." },
+        { id = "h_again", text = "Need anything more, friend?" },
+        { id = "h_again2", text = "Talk while I clean this barrel, then." },
       },
       choices = {
         { text = "Let me see your guns.", next = "BUSINESS" },
@@ -358,7 +358,7 @@ P:NPC {
 
     stay = {
       lines = {
-        { id = "st_default", text = "Because the garrison needs guns, wi' the Dragonmaw so close an' the Dark Irons on the Thandol Span. A dwarf goes where he's needed, even when it means wet socks for the rest o' his life." },
+        { id = "st_default", text = "A dwarf goes where he's needed, lad, even when it means wet socks for the rest o' his life. Wi' the Dragonmaw so close an' the Dark Irons on the Thandol Span, the garrison needs guns, an' guns need a gunsmith." },
       },
       choices = {
         { text = "That's real duty, and I respect it.", next = "BACK", reply = "Thank ye, that means more than ye'd think. I've stood this counter through three floods an' one fire, an' I'd stand it through three more.", fx = { align = { honor = 1 }, affinity = 1, learn = { "dragonmaw", "thandol_span" } } },
@@ -473,7 +473,7 @@ P:NPC {
       },
       choices = {
         { text = "Ironforge has what I need. I'll go properly.", next = "BACK", reply = "That's the safe way, and I'd do the same in your boots. Ironforge isn't far by gryphon, if you've the coin.", fx = { align = { order = 1 } } },
-        { text = "I'll get by on my own wits, like they do.", next = "BACK", reply = "That's what the gnomes did, and they're still standing, so maybe there's something in it. Good luck to you.", fx = { align = { order = -1 } } },
+        { text = "I'll get by on my own wits, like they do.", next = "BACK", reply = "The gnomes did, and they're still standing, so maybe there's something in it. Good luck to you.", fx = { align = { order = -1 } } },
         { text = "Why sell here, of all places?", next = "why" },
       },
     },
@@ -491,7 +491,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "When there's a road, which there isn't most weeks, with the Span gone and the Dark Irons on the bridges. I sent a cart of rope and rations north a month ago, and I've not heard whether it got there." } },
       choices = {
         { text = "I'll carry the next cart north myself.", next = "BACK", reply = "Would you? Then you'd be braver than any carter I know, and I'd see you got the best oxen I can find.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Send nothing north until the road is safe.", next = "BACK", reply = "That's what I've been doing, and the shelves are full while the dwarves go without. It's not right, but neither is losing another cart.", fx = { align = { honor = -1 } } },
+        { text = "Send nothing north until the road is safe.", next = "BACK", reply = "I've been doing just that, and the shelves are full while the dwarves go without. It's not right, but neither is losing another cart.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else, Neal.", next = "BACK" },
       },
     },
@@ -520,7 +520,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else you need? Blasting powder, copper tubing and twine, I've a crate of each, so ask." },
-        { id = "h_again2", text = "Go on, I've got time." },
+        { id = "h_again2", text = "I've got time, if you've got more questions." },
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -542,7 +542,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because everyone who comes off a ship needs something, and gnomes come through on the way to Ironforge needing parts. I started with rope and bread, added powder when the gnomes asked, and now I've the oddest shop in the harbor." },
+        { id = "wh_default", text = "Rope and bread, to start with, and then powder when the gnomes asked for it. Everyone who comes off a ship needs something, and the gnomes pass through on the way to Ironforge needing parts, so now I've the oddest shop in the harbor." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
@@ -622,7 +622,7 @@ P:NPC {
       },
       choices = {
         { text = "Then our business stays quiet, Samor.", next = "BACK", reply = "Quiet is my favourite kind of business, friend. Come up the stairs whenever you like, and leave your company at the bottom.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "I don't share a trade with poisoners, Samor.", next = "BACK", reply = "Then you'll be lonely, for half your sort in Menethil buy my wares. Go on, then, and judge me from the bottom of the stairs.", fx = { align = { order = 1 } } },
+        { text = "I don't share a trade with poisoners, Samor.", next = "BACK", reply = "You'll be lonely, for half your sort in Menethil buy my wares. Go on, then, and judge me from the bottom of the stairs.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else, Samor.", next = "BACK" },
       },
     },
@@ -630,7 +630,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Very little, I'd hope, for your kind can kill a man from across a room without staining your hands. Still, there are folk in Theramore and Stormwind who'd pay well to know what's in a cup before they drink it, and a mage who knew poisons could earn a fine living warding against them." } },
       choices = {
-        { text = "I'd learn your trade only to stop it.", next = "BACK", reply = "Then you'd learn it well, I'm sure, and still never stop it. Every lord in Lordaeron kept a taster, and every one of them had a reason.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'd learn your trade only to stop it.", next = "BACK", reply = "You'd learn it well, I'm sure, and still never stop it. Every lord in Lordaeron kept a taster, and every one of them had a reason.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Fire or poison, a death is a death.", next = "BACK", reply = "My thoughts exactly, though most of your kind aren't honest enough to say it. You and I should talk more often.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind, Samor.", next = "BACK" },
       },
@@ -651,7 +651,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They ask whether my goods would work on an arrowhead, and I tell them I couldn't possibly say. Keep {pet} away from the jars, though, for some of them smell like supper and none of them are." },
       },
       choices = {
-        { text = "I'll keep my arrows clean, thank you.", next = "BACK", reply = "Then you're a better hunter than most of my customers, and I'll not try to sway you. Your arrows, your conscience.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep my arrows clean, thank you.", next = "BACK", reply = "A better hunter than most of my customers, then, and I'll not try to sway you. Your arrows, your conscience.", fx = { align = { honor = 1 } } },
         { text = "A tipped arrow brings a raptor down quicker.", next = "BACK", reply = "I couldn't possibly confirm that, friend, though I won't deny it either. Browse as you like.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -667,7 +667,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because the garrison's own scouts buy from me, and they're the ones who keep the Dragonmaw guessing. Report me if you like, but Menethil would be a good deal blinder without me." } },
+      lines = { { id = "xapala_default", text = "Report me if you like, but Menethil would be a good deal blinder without me. The garrison's own scouts buy from me, and they're the ones keeping the Dragonmaw guessing." } },
       choices = {
         { text = "The law is the law. I'll tell Captain Stoutfist.", next = "BACK", reply = "Do, and I'll wave to you from the window when the scouts come up to buy again. The Captain knows exactly what I sell.", fx = { align = { order = 1 } } },
         { text = "Menethil needs its shadows. I'll keep quiet.", next = "BACK", reply = "You've a wiser head than most of your order, I'll say that. The harbour sleeps better than it knows because of what goes on up these stairs.", fx = { affinity = 1, align = { order = -1 } } },
@@ -721,7 +721,7 @@ P:NPC {
 
     shady = {
       lines = {
-        { id = "sh_default", text = "Because it's honest, and honesty is rare in my line of work, so I make a point of it. Everyone in Menethil knows what I sell, and nobody can say I lied to them about it." },
+        { id = "sh_default", text = "Nobody in Menethil can say I lied to them about what I sell; everyone knows. Honesty is rare in my line of work, so I make a point of it." },
       },
       choices = {
         { text = "An honest poisoner? That's almost admirable.", next = "BACK", reply = "Almost, yes, and I'll take that as high praise from a stranger. Come back up the stairs when you need something honest and deadly.", fx = { align = { honor = 1 }, affinity = 1 } },

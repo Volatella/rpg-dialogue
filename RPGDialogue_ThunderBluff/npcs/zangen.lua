@@ -45,8 +45,8 @@ P:NPC {
         { id = "h_dusk", when = { timeOfDay = "dusk" }, text = "You've come at the right hour, {class}. Stand with me while I light it; the words are short, and the fire likes witnesses." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire keeps talking, and the ancestors listen, so I might as well join in." },
-        { id = "h_again2", text = "Ask what you will. The evening is long, and the fire is in no hurry." },
+        { id = "h_again", text = "The fire keeps talking, and the ancestors listen, so I might as well join in." },
+        { id = "h_again2", text = "The evening is long, and the fire is in no hurry." },
       },
       choices = {
         { text = "Why light the fire every night?", next = "fire" },
@@ -112,7 +112,7 @@ P:NPC {
       },
     },
     city = {
-      lines = { { id = "c_default", text = "Because in a city, the herds are far away and the land is under stone. A tauren can go a whole day in Thunder Bluff without touching the earth, and that is how we start to forget." } },
+      lines = { { id = "c_default", text = "A whole day, sometimes, without touching the earth. That is what a city does to a tauren: the herds are far away, the land is under stone, and that is how we start to forget." } },
       choices = {
         { text = "Then cities are a danger to your people.", next = "city_end" },
         { text = "Every people needs its cities.", next = "city_end" },

@@ -75,8 +75,8 @@ P:NPC {
         { id = "h_dd_shield", tags = { "news" }, when = { questDone = TODO_QUEST("The Black Shield") }, text = "Mosarn tells me you carried one of his own shields back from Dustwallow, and that the black dragonflight's servants had it. He's been grumbling about it at the forge ever since, so if you hear a hammer ringing late, that's him working off his temper." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, {class}. Asking costs nothing. A helm costs a great deal more." },
-        { id = "h_again2", text = "Speak. The forge can wait a moment." },
+        { id = "h_again", text = "Questions cost nothing, {class}. A helm costs a great deal more." },
+        { id = "h_again2", text = "The forge can wait a moment." },
       },
       choices = {
         { text = "What must I do to earn a helm?", next = "helm" },
@@ -99,10 +99,10 @@ P:NPC {
       },
     },
     w5_last2 = {
-      lines = { { id = "w5_last2_l", text = "Because anyone can kill. Holding is harder. A helm is for someone who will stand when it would be easier to swing, and she stood on a broken leg. I made her helm with a crest of eagle feathers, so that every time she wears it, the wind reminds her." } },
+      lines = { { id = "w5_last2_l", text = "She stood on a broken leg. Anyone can kill; holding is harder, and a helm is for someone who stands when swinging would be easier. I crested her helm with eagle feathers, so the wind reminds her every time she wears it." } },
       choices = {
         { text = "Holding the line is greater than any kill.", next = "BACK", reply = "Yes. You might earn a helm one day, if you mean that.", fx = { align = { honor = 1 } } },
-        { text = "A warrior's worth is in what they defeat.", next = "BACK", reply = "Then you will wait a long time for a helm from me, {class}.", fx = { align = { honor = -1 } } },
+        { text = "A warrior's worth is in what they defeat.", next = "BACK", reply = "You will wait a long time for a helm from me, {class}.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -115,9 +115,9 @@ P:NPC {
     },
     horn = {
       big = true,
-      lines = { { id = "ho_default", text = "Because the one who wears the helm should know that strength sometimes means ending pain, not causing it. The matriarch suffers every day the Vale burns, and killing her is the kindest thing anyone will do for her." } },
+      lines = { { id = "ho_default", text = "Mercy has a sharp end sometimes. The matriarch suffers every day the Vale burns, and killing her is the kindest thing anyone will do for her. Whoever wears the helm should know that strength can end pain as well as cause it." } },
       choices = {
-        { text = "Then I'll end it cleanly, as a mercy.", next = "BACK", reply = "Then you understand what the helm is for, and it will sit well on you. Go quickly, and let her rest under the Earth Mother at last.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Then I'll end it cleanly, as a mercy.", next = "BACK", reply = "A mercy is what the helm is for, and it will sit well on you. Go quickly, and let her rest under the Earth Mother at last.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A kill is a kill. I'll do it for the helm.", next = "BACK", reply = "A kill is never only a kill, young one, and the helm will remember it even if you don't. Bring me the horn, but think on what I said while you ride.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -138,12 +138,12 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     totem = {
-      lines = { { id = "to_default", text = "Because the water cools the iron and the totem reminds me why I shape it. My father worked here, and his mother before him, when the bluffs were only a camp and the lifts were rope and willow." } },
+      lines = { { id = "to_default", text = "My father worked on this very spot, and his mother before him, when the bluffs were only a camp and the lifts were rope and willow. The water cools the iron; the totem reminds me why I shape it." } },
       choices = { { text = "I had something else on my mind, Orm.", next = "BACK" } },
     },
     smith = {
       lines = {
-        { id = "smith_d", text = "Then you know the worth of a helm that has been shaped rather than merely hammered. Work the edge of the forge with Karn for a season, and when you can raise a bowl from one piece without a seam, come and show me." },
+        { id = "smith_d", text = "Shaped, not merely hammered; I see you know the worth of such a helm. Work the edge of the forge with Karn for a season, and when you can raise a bowl from one piece without a seam, come and show me." },
       },
       choices = {
         { text = "One piece, no seam. I'll remember.", next = "BACK", fx = { affinity = 1 } },
@@ -226,7 +226,7 @@ P:NPC {
         { id = "h_smith", when = { profession = "Blacksmithing" },
           text = "Back for another lesson? Good, the iron is warm, and so is my patience today." },
       },
-      again = { { id = "h_again", text = "What else? Ask before you learn a bad habit, not after." } },
+      again = { { id = "h_again", text = "Better to ask before you learn a bad habit than after." } },
       choices = {
         { text = "I'm ready to learn.", next = "BUSINESS", when = { profession = "Blacksmithing" } },
         { text = "How did tauren come to the forge?", next = "forge" },
@@ -245,7 +245,7 @@ P:NPC {
       lines = { { id = "w5_thumb_l", text = "Nothing, for a moment. Then I hand him the hammer back. Every smith on this bluff has hit their own thumb, Orm included, though he will tell you otherwise. The ones who give the hammer back to me are the ones I stop teaching." } },
       choices = {
         { text = "And the ones who keep the hammer?", next = "w5_thumb2" },
-        { text = "I've hit my own thumb more times than I can count.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "Then you are a smith. The rest is only practice." },
+        { text = "I've hit my own thumb more times than I can count.", next = "BACK", when = { profession = "Blacksmithing" }, reply = "Ha! You are a smith. The rest is only practice." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -357,7 +357,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? I can stitch and talk." },
-        { id = "h_again2", text = "Ask away. The hides are patient." },
+        { id = "h_again2", text = "Hides are patient, and so am I." },
       },
       choices = {
         { text = "Where do your hides come from?", next = "hides" },
@@ -396,7 +396,7 @@ P:NPC {
       big = true,
       lines = { { id = "hu_default", text = "Not any longer, my knees won't allow it, so I buy from the hunters and I thank each beast as I cut. Some say a tauren should only wear what he has hunted himself, but I think the hide doesn't care whose hands it passes through." } },
       choices = {
-        { text = "The old way is better. Hunt what you wear.", next = "BACK", reply = "Then you can tell the hunters to bring me more, and I'll stitch whatever they carry in. My knees and I will stay here and thank the beasts from a stool.", fx = { align = { order = 1 } } },
+        { text = "The old way is better. Hunt what you wear.", next = "BACK", reply = "Tell the hunters to bring me more, and I'll stitch whatever they carry in. My knees and I will stay here and thank the beasts from a stool.", fx = { align = { order = 1 } } },
         { text = "Trade lets everyone do what they do best.", next = "BACK", reply = "That's how I see it too, and it keeps my old knees off the plains. The hunter hunts, I cut and stitch, and the beast is thanked twice over.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -424,7 +424,7 @@ P:NPC {
       choices = { { text = "Thank you, Ahanu.", next = "BACK" } },
     },
     tauren_mother = {
-      lines = { { id = "tm_default", text = "Then you'll know the smell of the tanning pits in your sleep, as I do. Give her my greetings, and tell her an old leatherworker on the bluff says she raised you well." } },
+      lines = { { id = "tm_default", text = "You'll know the smell of the tanning pits in your sleep, as I do. Give her my greetings, and tell her an old leatherworker on the bluff says she raised you well." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     druid = {
@@ -513,7 +513,7 @@ P:NPC {
       lines = {
         { id = "h_default", key = true, text = "I am Bulrug, and I keep the stables on the Lower Rise, so if you have a companion who needs rest, I have room. Every beast here is fed before I am, and that has always been my rule." },
       },
-      again = { { id = "h_again", text = "What else, friend? The beasts don't mind me talking." } },
+      again = { { id = "h_again", text = "Beasts don't mind me talking, friend, so carry on." } },
       choices = {
         { text = "I'd like to stable my companion.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "How do you keep the beasts calm up here?", next = "calm" },

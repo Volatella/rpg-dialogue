@@ -1,8 +1,8 @@
 ## Interface: 16001, 16002
-## Title: RPG Dialogue: Ironforge |cff8a8a8a1.49.0|r
+## Title: RPG Dialogue: Ironforge |cff8a8a8a1.50.0|r
 ## Notes: The High Seat, the Hall of Mysteries, the Commons and the gates.
 ## Author: RPG Dialogue
-## Version: 1.49.0
+## Version: 1.50.0
 ## Dependencies: RPGDialogue
 ## LoadOnDemand: 1
 ## X-RPGD-Pack: rpgd.ironforge

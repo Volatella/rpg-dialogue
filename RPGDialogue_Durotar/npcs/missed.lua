@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Magga. I welcome the ones who come up from the Valley of Trials, since the grunts are too busy to do it and Gar'Thok only knows how to give orders." } },
       again = {
         { id = "h_again", text = "Something more, {class}? Ask away; I've a kettle on, and nobody else to pour for until the next patrol." },
-        { id = "h_again2", text = "Ask away. Welcoming people is the whole of my day." },
+        { id = "h_again2", text = "Welcoming people is the whole of my day." },
       },
       choices = {
         { text = "Welcoming the recruits is good work.", next = "BACK", reply = "It is! They need a kind face after the valley.", fx = { align = { light = 1 } } },
@@ -229,12 +229,12 @@ P:NPC {
         { id = "h_default", text = "Grunt Kor'ja, Razor Hill. This is my stretch of road, and a few holes in me don't change whose it is." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it short, because I'm watching the road." },
+        { id = "h_again", text = "I'm watching the road, so make it short." },
         { id = "h_again2", text = "Speak, {class}." },
       },
       choices = {
         { text = "A grunt's wounds are a mark of honor.", next = "BACK", reply = "They are. I wear mine proudly.", fx = { align = { honor = 1 } } },
-        { text = "Getting hurt is just carelessness.", next = "BACK", reply = "Then you've never stood in a real fight.", fx = { align = { honor = -1 } } },
+        { text = "Getting hurt is just carelessness.", next = "BACK", reply = "Spoken like someone who's never stood in a real fight.", fx = { align = { honor = -1 } } },
         { text = "Who gave you those wounds, Kor'ja?", next = "who" },
         { text = "You should be in the barracks, not on the road.", next = "barracks" },
         { text = "How many marines did you face?", next = "ymany" },
@@ -255,7 +255,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wy_default", text = "Because they've no ship to leave on and no orders to stop. I almost respect it, {class}, since I'd do the same in their place, but respect has never yet stopped me from killing a man." } },
+      lines = { { id = "wy_default", text = "I almost respect it, {class}. They've no ship to leave on and no orders to stop, and I'd do the same in their place. But respect has never yet stopped me from killing a man." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     barracks = {
@@ -280,7 +280,7 @@ P:NPC {
     },
     yrest = {
       lines = {
-        { id = "yyrest_d", text = "Because if I rest, the humans win another day. A grunt doesn't rest while her blood is still warm. My father fought in the old Horde, and he never rested." },
+        { id = "yyrest_d", text = "My father fought in the old Horde, and he never rested. A grunt doesn't rest while her blood is still warm, and rest is how the humans win another day." },
       },
       choices = {
         { text = "Then rest, and come back stronger.", next = "BACK", reply = "Maybe. But I'll only rest an hour.", fx = { align = { honor = -1 } } },

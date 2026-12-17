@@ -34,7 +34,7 @@ P:NPC {
   nodes = {
     xpt_therum = {
       big = true,
-      lines = { { id = "xpt_therum_default", text = "Because we've had tae, {g:lad|lass}, ever since the Second War, when Lothar's men an' Ironforge's hammers held the same line. Humans are quick an' we're stubborn, an' between quick an' stubborn there's no' much an orc could ever find tae break." } },
+      lines = { { id = "xpt_therum_default", text = "Had tae, {g:lad|lass}! Ever since the Second War, when Lothar's men an' Ironforge's hammers held the same line. Humans are quick an' we're stubborn, an' between quick an' stubborn there's no' much an orc could ever find tae break." } },
       choices = {
         { text = "The bond of hammer and sword should never be broken.", next = "BACK", reply = "Aye, that's the way o' it, an' I'll drink tae it at the Pig wi' anyone who'll stand me a round.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Alliances last as long as they're useful, and no longer.", next = "BACK", reply = "Ye sound like a goblin, {g:lad|lass}, an' I'll thank ye no' tae say it near my anvil. Some bonds are forged, no' bought.", fx = { align = { honor = -1 } } },
@@ -143,7 +143,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Be quick, the forge willnae wait." },
-        { id = "h_again2", text = "Go on. The iron's no' hot yet." },
+        { id = "h_again2", text = "The iron's no' hot yet, so ye've a minute." },
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { profession = "Blacksmithing" } },
@@ -253,7 +253,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll tell them, Kaita, and remind them to pay.", next = "BACK", reply = "Would ye? Then I'll throw in a bit o' extra coal fer yer trouble. Well, maybe.", fx = { align = { honor = 1 } } },
-        { text = "Late payment's the Quarter's privilege, Kaita.", next = "BACK", reply = "That's what they think, an' that's why I charge 'em interest. Quietly.", fx = { align = { honor = -1 } } },
+        { text = "Late payment's the Quarter's privilege, Kaita.", next = "BACK", reply = "Aye, they think so, an' that's why I charge 'em interest. Quietly.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Kaita.", next = "BACK" },
       },
     },
@@ -346,7 +346,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, an' a dwarf! Ye'll find proper goods here, straight from Ironforge on the tram an' no' Trade District rubbish, an' yer spirits will know good iron." },
       },
       again = {
-        { id = "h_again", text = "What else, {g:lad|lass}? Ask me, an' no' some Trade District peddler wi' his thumb on the scales." },
+        { id = "h_again", text = "Better ye ask me, {g:lad|lass}, than some Trade District peddler wi' his thumb on the scales." },
       },
       choices = {
         { text = "Let me see your wares.", next = "BUSINESS" },
@@ -452,7 +452,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise, Lilliam. Keep that one on paper.", next = "BACK", reply = "Wise, yes, and probably the reason I still have both eyebrows. It's on paper, firmly.", fx = { align = { order = 1 } } },
-        { text = "Bind it properly and it'll do as it's told.", next = "BACK", reply = "That's what the last gnome said, and her workshop's now a crater with very good acoustics. I'll pass.", fx = { align = { order = -1 } } },
+        { text = "Bind it properly and it'll do as it's told.", next = "BACK", reply = "The last gnome said the same, and her workshop's now a crater with very good acoustics. I'll pass.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Lilliam.", next = "BACK" },
       },
     },
@@ -693,14 +693,14 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "The miner I knew went lookin' in the Lamb's cellar for what the stone wouldnae give him, an' when he came back he had a thing at his heel that looked at me the way yers is lookin' now. He doesnae speak tae any o' us, an' I'd no' call what he's doin' livin'." },
       },
       choices = {
-        { text = "Power that costs you your friends isn't worth having.", next = "BACK", reply = "That's what I'd say too, an' I said it tae him. He didnae listen.", fx = { align = { light = 1 } } },
+        { text = "Power that costs you your friends isn't worth having.", next = "BACK", reply = "I'd say the same, an' I said it tae him. He didnae listen.", fx = { align = { light = 1 } } },
         { text = "Maybe he found what the stone could never give him.", next = "BACK", reply = "Maybe he did, an' maybe it'll kill him. I'll no' be the one tae find out.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "More than ye'd think, for both are about knowin' where tae strike an' how hard. A good miner reads the seam like a good warrior reads a foe, an' I've two crooked fingers from the day I swung wild at a copper seam in Dun Morogh." } },
+      lines = { { id = "xwarcl_default", text = "Aye, an' more than ye'd think, for both are about knowin' where tae strike an' how hard. A good miner reads the seam like a good warrior reads a foe, an' I've two crooked fingers from the day I swung wild at a copper seam in Dun Morogh." } },
       choices = {
         { text = "Patience and a well-placed blow. That's the secret of both.", next = "BACK", reply = "Aye, that's it exactly. Ye'll make a fine miner if ye ever tire o' fightin'.", fx = { align = { order = 1 } } },
         { text = "Swinging hard solves most problems, stone or foe.", next = "BACK", reply = "Most problems, aye, an' then the ceilin' comes down. Swing smart, no' just hard.", fx = { align = { order = -1 } } },
@@ -730,7 +730,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because the orcs flattened it an' the humans hadnae enough masons left who knew stone. Then the House o' Nobles stopped payin' the ones they had, an' now it's dwarves fixin' what humans broke, an' I'd like tae go home." } },
+      lines = { { id = "xapala_default", text = "Ask the orcs! They flattened it, an' the humans hadnae enough masons left who knew stone. Then the House o' Nobles stopped payin' the ones they had, an' now it's dwarves fixin' what humans broke, an' I'd like tae go home." } },
       choices = {
         { text = "Ironforge has kept faith with Stormwind. That debt should be honoured.", next = "BACK", reply = "Aye, an' I'll thank ye for sayin' it. Few humans remember.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Ironforge was paid for its help. The debt's settled, Gelman.", next = "BACK", reply = "Paid, was it? Tell that tae the masons in Westfall, an' see how settled they think it is.", fx = { align = { honor = -1 } } },
@@ -765,7 +765,7 @@ P:NPC {
       },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { profession = "Mining" } },
-        { text = "Why do you want to go home?", next = "home" },
+        { text = "You sound homesick.", next = "home" },
         { text = "There must be a trick to mining.", next = "trick" },
         { text = "Does anyone ever steal ore from you, Gelman?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "Mining seems a lot like fighting, Gelman.", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -801,7 +801,7 @@ P:NPC {
     },
     home = {
       big = true,
-      lines = { { id = "ho_default", text = "Because Stormwind's sky is too blasted big, an' its ale is too thin, an' I miss the sound o' the Great Forge through the walls. I came tae help, an' I've helped; it's time somebody else carried the pick." } },
+      lines = { { id = "ho_default", text = "Truth be told, I'm homesick. Stormwind's sky is too blasted big, its ale's too thin, an' I miss the sound o' the Great Forge through the walls. I came tae help, an' I've helped, so it's time somebody else carried the pick." } },
       choices = {
         { text = "You've earned your rest.", next = "home_more", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "You'd be leaving the city half taught.", next = "home_more", fx = { affinity = -1, align = { honor = -1 } } },

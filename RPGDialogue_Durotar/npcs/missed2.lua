@@ -62,7 +62,7 @@ P:NPC {
         { id = "x4_ears2_1", text = "The right, and you put your weight on the outside of it, like someone who has been running more than walking. A rogue would walk that way if he had been taught badly, and a hunter if he had been taught well." },
       },
       choices = {
-        { text = "I'm a rogue, and I was taught well enough.", when = { class = "ROGUE" }, next = "BACK", reply = "Then your teacher was in a hurry. Walk softer, and listen more." },
+        { text = "I'm a rogue, and I was taught well enough.", when = { class = "ROGUE" }, next = "BACK", reply = "Your teacher was in a hurry. Walk softer, and listen more." },
         { text = "I'll take that as a compliment.", next = "BACK", reply = "Take it as advice. Compliments are for the young." },
         { text = "You frighten me a little, old one.", next = "BACK", reply = "Good. Then you'll remember it." },
       },
@@ -85,8 +85,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Rokar Bladeshadow, and these days I'm a farmer, whatever the name suggests. I grow what this red ground will give me, and Harroc does the digging that my back won't do anymore." } },
       again = {
-        { id = "h_again", text = "Ask, then, but mind where you stand while you think of it. That row's onions, and they've had a hard enough year." },
-        { id = "h_again2", text = "Go on, {class}. The weeds will wait, though not for long." },
+        { id = "h_again", text = "Mind where you stand while you think of it. That row's onions, and they've had a hard enough year." },
+        { id = "h_again2", text = "The weeds will wait, {class}, though not for long." },
       },
       choices = {
         { text = "Farming this dirt takes real strength.", next = "BACK", reply = "It does. More than any battle I fought.", fx = { align = { honor = 1 } } },
@@ -131,7 +131,7 @@ P:NPC {
     },
     ywhy = {
       lines = {
-        { id = "yywhy_d", text = "Because I had used it too long and too well, and the blood drank me as I drank it. When Thrall freed us, I made a promise to the ancestors. I grow things now. It is penance and peace both." },
+        { id = "yywhy_d", text = "The blood drank me as I drank it, {class}; I had used it too long and too well. When Thrall freed us, I made a promise to the ancestors. I grow things now. It is penance and peace both." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -240,8 +240,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Harroc, and I dig for Rokar Bladeshadow. He says what goes where and I put it there, and between us we've grown more green in this patch than you'll see between here and the river." } },
       again = {
-        { id = "h_again", text = "What else? I can dig and listen at once." },
-        { id = "h_again2", text = "Go on, ask! Talking keeps my mind off how many rows are left, and Rokar never says a word while he hoes." },
+        { id = "h_again", text = "I can dig and listen at once, so ask away." },
+        { id = "h_again2", text = "Talking keeps my mind off how many rows are left, and Rokar never says a word while he hoes. Ask!" },
       },
       choices = {
         { text = "Digging the fields is honest work.", next = "BACK", reply = "It is, though I'd rather fight sometimes.", fx = { align = { honor = 1 } } },
@@ -439,8 +439,8 @@ P:NPC {
         { id = "h_default", text = "I am Javnir Nashak. For these few days we feast on what the year has given us, and we remember the heroes whose blood bought us a land to harvest in. Help yourself to the tables, and I've fireworks as well, for those who like their thanks loud." },
       },
       again = {
-        { id = "h_again", text = "What else would you know, {class}? The feast will keep." },
-        { id = "h_again2", text = "Ask, and eat while you ask." },
+        { id = "h_again", text = "The feast will keep, {class}, so what more would you know?" },
+        { id = "h_again2", text = "Eat while you talk; there's plenty." },
       },
       choices = {
         { text = "Who else do you remember at the feast, besides Grom?", next = "jr_others" },
@@ -486,7 +486,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     stood = {
-      lines = { { id = "st_default", text = "Then you've felt how still it is there, even with the demons' leavings in the rocks around it. I'm told the stillness is his, and that the canyon has never dared to be loud since." } },
+      lines = { { id = "st_default", text = "You've felt how still it is there, even with the demons' leavings in the rocks around it. I'm told the stillness is his, and that the canyon has never dared to be loud since." } },
       choices = { { text = "It was still. Something else.", next = "BACK" } },
     },
   },

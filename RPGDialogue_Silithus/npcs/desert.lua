@@ -76,7 +76,7 @@ P:NPC {
     },
     op_undeath_r4 = {
       lines = {
-        { id = "op_undeath_r4", text = "Then you have it here, at least. Valor's Rest has room for every kind of grief." },
+        { id = "op_undeath_r4", text = "Here, at least, you have it. Valor's Rest has room for every kind of grief." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -123,7 +123,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because they fell fighting in this desert's wars, old and new, and the sand still thrums with that old fighting, like a shield after the blow. I think they feel the hives stirring as surely as I do, and they cannot rest while the living stand guard without them." } },
+      lines = { { id = "xhsham_default", text = "Put your palm to the sand and you will feel it thrum, like a shield after the blow. They fell fighting in this desert's wars, old and new. I think they feel the hives stirring as surely as I do, and they cannot rest while the living stand guard without them." } },
       choices = {
         { text = "The dead deserve peace. Help them rest.", next = "BACK", reply = "I will try, and I am glad of your help, because it is a heavy thing to sing a thousand souls to sleep alone.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let them stay restless. The living may need them yet.", next = "BACK", reply = "You speak as the Twilight's Hammer would, and I hope you only meant it as a soldier would, because I would not have them used so.", fx = { align = { honor = -1 } } },
@@ -177,8 +177,8 @@ P:NPC {
         { id = "h_dd_rep", when = { reputation = { faction = "Cenarion Circle", min = "revered" } }, text = "The Circle speaks your name with respect now, {name}, from the Hold to Moonglade, and I've heard Rabine Saturna say it himself. The dead of Southwind would be glad to know someone still fights for this land." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The graves are patient, and Elune watches them with me." },
-        { id = "h_again2", text = "Go on. I don't get many visitors who want to talk." },
+        { id = "h_again", text = "The graves are patient, and Elune watches them with me. What would you ask?" },
+        { id = "h_again2", text = "I don't get many visitors who want to talk." },
       },
       choices = {
         { text = "Why do the dead of Valor's Rest not sleep?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -258,7 +258,7 @@ P:NPC {
     watch = {
       big = true,
       lines = { { id = "w_default", key = true, fx = { learn = { "ahn_qiraj", "silithid" } },
-        text = "Because few know that our ancestors fought a war here, against something alien and malign, and sealed it away behind the Scarab Wall. Now the hives are swelling and something is stirring them, and the Circle means to end a threat that should have died generations ago." } },
+        text = "Few remember that our ancestors fought a war here, against something alien and malign, and sealed it away behind the Scarab Wall. Now the hives are swelling and something is stirring them, and the Circle means to end a threat that should have died generations ago." } },
       choices = {
         { text = "Were you here for that war?", next = "watch_young" },
         { text = "Some things should stay buried, sealed or not.", next = "BACK", reply = "That was the hope of those who sealed it, and for a thousand years it held, but the hives do not seem to share our hope.", fx = { align = { order = 1 } } },
@@ -533,8 +533,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because I left boot prints all the way from the Twilight camp to this cave, didn't I, and I only thought to brush them over halfway. If a hunter like you can find me, then so can they, and their trackers don't bring biscuits." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because I left boot prints all the way from the Twilight camp to this cave, and if a hunter can find me, so can their trackers. And that {pet} is sniffing at me, which I don't care for, because the last beast that sniffed at me belonged to a cultist." },
+        { id = "xhuntcl_default", text = "Boot prints! All the way from the Twilight camp to this cave, and I only thought to brush them over halfway. A hunter like you found me, so they can too, and their trackers don't bring biscuits." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "I left boot prints all the way from the Twilight camp to this cave, and a hunter's found me, so their trackers can too. And that {pet} is sniffing at me, which I don't care for; the last beast that sniffed at me belonged to a cultist." },
       },
       choices = {
         { text = "I'll cover your trail. A man trying to change deserves help.", next = "BACK", reply = "Would you really? Bless you, I'd do it myself, but I keep making new prints walking back to fix the old ones.", fx = { align = { light = 1 } } },
@@ -602,14 +602,14 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, eh? My brothers in the Hammer used to say your kind would be the first to go when the earth was remade, so you'll forgive me for being glad to see you breathing." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, before someone sees your shadow at the door." },
-        { id = "h_again2", text = "Go on, go on. I've had nobody to talk to for months but my own echo." },
+        { id = "h_again", text = "Quickly, before someone sees your shadow at the door." },
+        { id = "h_again2", text = "Talk, talk. I've had nobody to talk to for months but my own echo." },
       },
       choices = {
         { text = "What are those strange stones the cultists gather around?", next = "or_stones" },
         { text = "What did the Hammer want with the land here?", next = "xdruid", when = { class = "DRUID" } },
         { text = "Larksbane sent me. I mean you no harm.", next = "peace", when = { questActive = TODO_QUEST("The Deserter") } },
-        { text = "Why does the cult hunt you?", next = "hunted" },
+        { text = "What does the cult want with you?", next = "hunted" },
         { text = "What is the Twilight's Hammer, really?", next = "cult" },
         { text = "How does their code work?", next = "code", when = { any = { { questActive = TODO_QUEST("The Twilight Lexicon") }, { questDone = TODO_QUEST("The Twilight Lexicon") } } } },
         { text = "What's in this True Believer of theirs?", next = "bulletin", when = { any = { { questActive = TODO_QUEST("True Believers") }, { questDone = TODO_QUEST("True Believers") } } } },
@@ -681,7 +681,7 @@ P:NPC {
 
     hunted = {
       big = true,
-      lines = { { id = "hu_default", text = "Because the Twilight's Hammer doesn't let anyone leave. They've hunted me from camp to camp like a beast, and I'd be dead by now if I weren't cleverer than the whole lot put together." } },
+      lines = { { id = "hu_default", text = "Camp to camp, like a beast, that's how they've hunted me. Nobody leaves the Twilight's Hammer. Nobody! I'd be dead by now if I weren't cleverer than the whole lot put together." } },
       choices = {
         { text = "You've done well to stay hidden this long.", next = "hunted_westfall" },
         { text = "Why did you join them in the first place?", tag = "Intimidate", next = "ort_why",
@@ -994,7 +994,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The diggers, the finds and the beer, in reverse order, and ye'd be surprised what wanders up from the hives at night to look at all three. Ironforge won't send an army for a hunch, so I'll take one good warrior who doesn't ask daft questions." } },
       choices = {
-        { text = "You'll get discipline from me. I'll hold your camp steady.", next = "BACK", reply = "That's what I need, an' ye'll find the beer's cold enough and the diggers grateful enough tae make it worth your while.", fx = { align = { order = 1 } } },
+        { text = "You'll get discipline from me. I'll hold your camp steady.", next = "BACK", reply = "Discipline is what I need, an' ye'll find the beer's cold enough and the diggers grateful enough tae make it worth your while.", fx = { align = { order = 1 } } },
         { text = "I'll go after whatever comes in the night, not wait for it.", next = "BACK", reply = "Aye, and I'll not stop ye, but whatever comes up out of the sand at night isnae always alone, so bring a torch and a friend.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1104,7 +1104,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Brann'd want tae write ye up, an' I want tae know if the stone round here's said anythin' tae ye about what's under it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got rubbings to sort, {g:lad|lass}, and they'll no' sort themselves." },
+        { id = "h_again", text = "I've got rubbings to sort, {g:lad|lass}, and they'll no' sort themselves, so what is it?" },
         { id = "h_again2", text = "Spit it out, then, before my beard grows another inch." },
       },
       choices = {
@@ -1162,7 +1162,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     ironforge = {
-      lines = { { id = "i_default", text = "Because we're stretched too thin protecting the realm, or some such nonsense, according to the last three letters. A camp of explorers in a desert full of bugs isn't anybody's idea of a front line, until it is." } },
+      lines = { { id = "i_default", text = "Three letters now, and every one says we're stretched too thin protecting the realm, or some such nonsense. A camp of explorers in a desert full of bugs isn't anybody's idea of a front line, until it is." } },
       choices = {
         { text = "What do you think of the Explorers' League?", next = "op_explorers" },
         { text = "Ironforge has wars of its own. Be patient.", next = "BACK", reply = "Patience is a fine thing in a stone, but I'm a dwarf with a camp full of bugs, so mine's wearing thin.", fx = { align = { order = 1 } } },
@@ -1312,8 +1312,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because they've not come near Silithus in a thousand years, not since the wall went up, an' now they're circlin' like vultures. Somethin's drawin' them here, an' I'd like tae know what before it draws them down on our heads." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because they've not come near Silithus in a thousand years, an' now they're circlin' like vultures, an' ye'll notice yer demon's been watchin' the sky as long as I have. Somethin's drawin' them here, an' if that thing o' yours can smell what it is, I'd like tae know before it draws them down on our heads." },
+        { id = "xlock_default", text = "Circlin' like vultures, they are, an' they've not come near Silithus in a thousand years, not since the wall went up. Somethin's drawin' them here, an' I'd like tae know what before it draws them down on our heads." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They've not come near Silithus in a thousand years, an' now they're circlin' like vultures, an' ye'll notice yer demon's been watchin' the sky as long as I have. Somethin's drawin' them here, an' if that thing o' yours can smell what it is, I'd like tae know before it draws them down on our heads." },
       },
       choices = {
         { text = "The dragons should be watched. You're right to worry.", next = "BACK", reply = "Glad somebody agrees, because Rutgar only laughs an' tells me tae dig, an' I'm tired o' being laughed at.", fx = { affinity = 1, align = { order = 1 } } },
@@ -1323,7 +1323,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because something here is worth watching, friend, and dragons don't waste their time on nothing. I've seen bronze scales catch the sun over the Scarab Wall, and I'd give a year's pay to know what they're guarding." } },
+      lines = { { id = "xdruid_default", text = "Dragons dinnae waste their time on nothin', friend, so somethin' here is worth watchin'. I've seen bronze scales catch the sun over the Scarab Wall, an' I'd give a year's pay tae know what they're guardin'." } },
       choices = {
         { text = "Then we stand watch with them. Kalimdor is ours to defend.", next = "BACK", reply = "Aye, that's the spirit, though I'd ask the dragons first, because they look like they've been watching longer.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let the dragons worry about their own wall.", next = "BACK", reply = "Maybe so, friend, but if the wall falls, it won't just be their trouble, it'll be everybody's.", fx = { align = { honor = -1 } } },
@@ -1353,8 +1353,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid! You've a feel for the land, so tell me, does it feel to you like something's waking under this desert? Because it feels that way to me." },
       },
       again = {
-        { id = "h_again", text = "What else? The sky's not going anywhere, and neither am I till my ale runs dry." },
-        { id = "h_again2", text = "Go on, then, I do like an audience." },
+        { id = "h_again", text = "The sky's not going anywhere, and neither am I till my ale runs dry." },
+        { id = "h_again2", text = "Nothing pleases me like an audience, so carry on." },
       },
       choices = {
         { text = "Why would dragons watch over Silithus now?", next = "xdruid", when = { class = "DRUID" } },
@@ -1419,7 +1419,7 @@ P:NPC {
       lines = { { id = "p_default", text = "Ye do? The scream, the words in the head, the way she healed herself every time we hurt her? Then you tell me, since nobody else can: is that something a priestess learns, or something that gets into her?" } },
       choices = {
         { text = "It can be learned. Shadow isn't madness on its own.", next = "BACK", reply = "Maybe it can, an' maybe ye're right, but I've never heard a learned thing scream like she did.", fx = { align = { light = -1 }, trait = { curious = 1 } } },
-        { text = "Something got into her. No priestess of the Light does that.", next = "BACK", reply = "That's what I think too, an' I'll not sleep easy till somebody tells me what it was that got into her.", fx = { align = { light = 1 } } },
+        { text = "Something got into her. No priestess of the Light does that.", next = "BACK", reply = "Aye, I think so too, an' I'll not sleep easy till somebody tells me what it was that got into her.", fx = { align = { light = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

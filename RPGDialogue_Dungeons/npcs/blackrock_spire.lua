@@ -43,7 +43,7 @@ P:NPC {
     },
     x6_trust2 = {
       lines = {
-        { id = "x6_trust2_l0", text = "Then you will die here, as many have, and I will wait for the next pair of hands, as I have waited before. I do not say it to be cruel. I have learned patience in a way you would not wish to learn it." },
+        { id = "x6_trust2_l0", text = "You will die here, as many have, and I will wait for the next pair of hands, as I have waited before. I do not say it to be cruel. I have learned patience in a way you would not wish to learn it." },
       },
       choices = {
         { text = "Then I'll try not to fail.", next = "BACK" },
@@ -89,8 +89,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am called Vaelan, and that is all my name will tell you. The black dragonflight rules this mountain through orcs and trolls and ogres, and I would see its hold broken." },
       },
       again = {
-        { id = "h_again", text = "What else, mortal? The Spire does not sleep." },
-        { id = "h_again2", text = "Ask, but do not ask who I am." },
+        { id = "h_again", text = "The Spire does not sleep, mortal, so be swift." },
+        { id = "h_again2", text = "Do not ask who I am, and I will answer the rest." },
       },
       choices = {
         { text = "Who rules the upper Spire?", next = "drakkisath" },
@@ -270,8 +270,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Finkle Einhorn, at your service, and I do mean at your service after what you've done for me. I came up here to skin the Beast and the Beast swallowed me whole instead, which is a hazard of the trade nobody warns you about." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for my hero?" },
-        { id = "h_again2", text = "Ask away, I'm in a generous mood today." },
+        { id = "h_again", text = "Now, how can I help my hero?" },
+        { id = "h_again2", text = "I'm in a generous mood today, so try me." },
       },
       choices = {
         { text = "What were you doing in Blackrock Spire, anyway?", next = "fk_why" },
@@ -328,7 +328,7 @@ P:NPC {
     },
     fk_wh_curious = {
       lines = {
-        { id = "fkwc_default", text = "That's what I always say! Well, said. Before. I'm reconsidering a few of my sayings. But not that one, not really. A gnome who stops being curious is just a short person." },
+        { id = "fkwc_default", text = "I always say that! Well, said. Before. I'm reconsidering a few of my sayings. But not that one, not really. A gnome who stops being curious is just a short person." },
       },
       choices = {
         { text = "Wise words.", next = "BACK", fx = { affinity = 1 } },
@@ -365,7 +365,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because a hide like that only comes along once in a lifetime, and I meant to be the one who took it. The dragons breed things up here that no skinner has ever touched." } },
+      lines = { { id = "w_default", text = "Have you seen what the dragons breed up here? Things no skinner has ever touched. A hide like that comes along once in a lifetime, and I meant to be the one who took it." } },
       choices = {
         { text = "Greed nearly got you killed.", next = "greed" },
         { text = "Let me ask you about something else.", next = "BACK" },

@@ -124,7 +124,7 @@ P:NPC {
     },
     dwarf_hy = {
       lines = {
-        { id = "dhy_default", text = "Then you know who woke the Firelord, mortal, and you know what they've become in his service. The Dark Iron dwarves called him into this world, and every flame beneath Blackrock Mountain is their debt; I would see it paid." },
+        { id = "dhy_default", text = "So, you know who woke the Firelord, mortal, and what they have become in his service. The Dark Iron dwarves called him into this world, and every flame beneath Blackrock Mountain is their debt; I would see it paid." },
       },
       choices = {
         { text = "So would I. Point me at them.", next = "BACK", fx = { affinity = 2, trait = { brave = 1 }, learn = { "blackrock_depths" } } },
@@ -143,8 +143,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because your demons burn as the Firelord's servants burn, and they foul any water they touch. The Waterlords have no quarrel with you so long as your fire serves my war against Ragnaros and not your own appetite." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because your demons burn as the Firelord's servants burn, and that one fouls the very spray around it as it stands there. The Waterlords have no quarrel with you, warlock, so long as your fire serves my war against Ragnaros, so point it at the Firelord's minions and keep it out of my waters." },
+        { id = "xlock_default", text = "Your demons burn as the Firelord's servants burn, and they foul any water they touch. The Waterlords have no quarrel with you so long as your fire serves my war against Ragnaros, and not your own appetite." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Your demons burn as the Firelord's servants burn, and that one fouls the very spray around it as it stands there. The Waterlords have no quarrel with you, warlock, so long as your fire serves my war against Ragnaros. Point it at the Firelord's minions, and keep it out of my waters." },
       },
       choices = {
         { text = "I'll turn my fire against the Firelord, then.", next = "BACK", reply = "Good. Then we have no quarrel, and the sea will tolerate you.", fx = { affinity = 1, align = { order = 1 } } },
@@ -157,7 +157,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "The servants of fire and earth are strong but they are not watchful, and a quiet blade can reach the lieutenants who order them. Strike where they do not look, and the pure waters will remember the service, though I will not pretend to love the method." } },
       choices = {
         { text = "A quiet blade wins wars. I'll strike where they don't look.", next = "BACK", reply = "Good. The tide rises where no one is looking, and so should you.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'd rather face them openly.", next = "BACK", reply = "Then you will be burned, mortal, as they burn all who face them openly. But I will honour you for it.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather face them openly.", next = "BACK", reply = "Fire burns all who face it openly, mortal, and it will burn you. But I will honour you for it.", fx = { align = { honor = 1 } } },
         { text = "The tide and I will see.", next = "BACK" },
       },
     },
@@ -201,7 +201,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more? The tide waits for no one, but it will wait a little for an ally." },
-        { id = "h_again2", text = "Ask. I have time; I have had ten thousand years of it." },
+        { id = "h_again2", text = "I have time; I have had ten thousand years of it." },
         { id = "h_again3", when = { disposition = { min = 70 } }, text = "Speak freely. You have earned that much." },
       },
       choices = {
@@ -317,13 +317,13 @@ P:NPC {
       },
       choices = {
         { text = "Should the Dark Iron be forgiven for waking him?", next = "op_darkiron" },
-        { text = "Then I'll fight fire for you.", next = "BACK", reply = "Then you are a better tool than most, mortal, for courage is rarer than greed on these shores. Ragnaros has burned unchecked for too long, and the deep remembers those who stood against him.", fx = { affinity = 1, trait = { brave = 1 }, align = { honor = 1 } } },
+        { text = "Then I'll fight fire for you.", next = "BACK", reply = "Courage is rarer than greed on these shores, mortal, and a better tool. Ragnaros has burned unchecked for too long, and the deep remembers those who stood against him.", fx = { affinity = 1, trait = { brave = 1 }, align = { honor = 1 } } },
         { text = "I'll fight fire when it pays, Duke.", next = "BACK", reply = "Pay it shall, mortal, for the Waterlords reward their tools generously. Bring me ashes, and you will have your due.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
     war_others = {
-      lines = { { id = "wo_default", text = "Because they would do the same to us, given the chance. In the deserts of Silithus, air and earth stand together guarding things from your kind, and I do not know why, and anything I do not know, I mistrust." } },
+      lines = { { id = "wo_default", text = "Anything I do not know, I mistrust. In the deserts of Silithus, air and earth stand together guarding things from your kind, and I do not know why. They would do the same to us, given the chance." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
@@ -342,7 +342,7 @@ P:NPC {
     why_mortals = {
       big = true,
       lines = {
-        { id = "wm_default", text = "Because water cannot go where fire is strongest and remain itself. My soldiers would boil away in the Firelord's halls before they reached him, and I will not spend them on a death that gains nothing. You can walk where we cannot, and Neptulon expects results, not excuses." },
+        { id = "wm_default", text = "Pour water on a forge and see what remains of it. My soldiers would boil away in the Firelord's halls before they reached him, and I will not spend them on a death that gains nothing. You can walk where we cannot, and Neptulon expects results, not excuses." },
       },
       choices = {
         { text = "Then we need each other.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
@@ -361,7 +361,7 @@ P:NPC {
       choices = { { text = "As you say.", next = "BACK" } },
     },
     mortals_fail = {
-      lines = { { id = "mf_default", text = "Then you will be forgotten, as most rain is. The Waterlords have no use for cowards, but neither do we waste anger on them." } },
+      lines = { { id = "mf_default", text = "Most rain is forgotten, and so will you be. The Waterlords have no use for cowards, but neither do we waste anger on them." } },
       choices = { { text = "I won't be forgotten.", next = "BACK", fx = { trait = { brave = 1 } } } },
     },
 
@@ -394,7 +394,7 @@ P:NPC {
       },
     },
     skyborne = {
-      lines = { { id = "sk_default", text = "Then you owe a debt to the wind, and the wind is no friend of mine. I will deal with you fairly, elf, for your deeds and not your debts, but do not expect me to forget whose breath carried you here." } },
+      lines = { { id = "sk_default", text = "A debt to the wind, then, and the wind is no friend of mine. I will deal with you fairly, elf, for your deeds and not your debts, but do not expect me to forget whose breath carried you here." } },
       choices = {
         { text = "My deeds will speak for me.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -576,7 +576,7 @@ P:NPC {
     },
     op_dem_wrong = {
       lines = {
-        { id = "opdw_default", text = "Then you sound like the priestesses, and they at least had the courage to say it to my face. Keep your clean hands, mortal, while there are still people like me to dirty theirs for you." },
+        { id = "opdw_default", text = "You sound like the priestesses, and they at least had the courage to say it to my face. Keep your clean hands, mortal, while there are still people like me to dirty theirs for you." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -617,8 +617,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "He trusts someone who can see, and he swings where he's told, and he doesn't argue. My hounds smell the Legion's servants long before your eyes would find them, and the felbane steel that Galvan the Ancient forges will put an edge on yours that demons feel." } },
       choices = {
-        { text = "Then I'll trust your eyes and strike where you tell me.", next = "BACK", reply = "Then you'll live, warrior, and the Legion's servants won't. That is all I ask.", fx = { align = { order = 1 } } },
-        { text = "I'll trust my own blade. I don't take orders from anyone.", next = "BACK", reply = "Then your blade will swing at shadows while the real thing stands behind you. Your choice.", fx = { align = { order = -1 } } },
+        { text = "Then I'll trust your eyes and strike where you tell me.", next = "BACK", reply = "Trust me and you'll live, warrior, and the Legion's servants won't. That is all I ask.", fx = { align = { order = 1 } } },
+        { text = "I'll trust my own blade. I don't take orders from anyone.", next = "BACK", reply = "Your blade will swing at shadows while the real thing stands behind you. Your choice.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else, Loramus.", next = "BACK" },
       },
     },
@@ -637,7 +637,7 @@ P:NPC {
         { id = "slo_default", text = "Tortheldrin, yes; I know the name, and the crystals, and what they drank from. Your rebels left before the worst of it, which was wise, but don't imagine the Nether forgot the city because your people stopped looking at it." },
       },
       choices = {
-        { text = "We remember what it cost. We won't touch it.", next = "BACK", reply = "Then you'll live longer than the Shen'dralar will, I think. The Nether forgets nothing.", fx = { align = { light = 1 } } },
+        { text = "We remember what it cost. We won't touch it.", next = "BACK", reply = "Wise. You'll live longer than the Shen'dralar will, I think. The Nether forgets nothing.", fx = { align = { light = 1 } } },
         { text = "Power like that could be turned against demons.", next = "BACK", reply = "It could, for a while, and then it would turn. I have seen it turn many times.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -719,8 +719,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. You hear the forest well enough, druid, but you're as blind to the demons hiding in it as any other mortal." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick; the tide is turning, and what it brings in does not wait." },
-        { id = "h_again2", text = "Ask, mortal. My hounds are patient, and so, today, am I." },
+        { id = "h_again", text = "Be quick; the tide is turning, and what it brings in does not wait." },
+        { id = "h_again2", text = "My hounds are patient, mortal, and so, today, am I." },
       },
       choices = {
         { text = "What has the Legion left in Azshara's earth?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -755,13 +755,13 @@ P:NPC {
         { text = "What did it cost you to see them?", tag = "Persuade", next = "price",
           check = { pass = { any = { { disposition = { min = 65 } }, { race = "NightElf" }, { questDone = TODO_QUEST("Azsharite") } } } },
           fail = { next = "price_fail", fx = { affinity = -1 } } },
-        { text = "Why live alone?", next = "who_alone" },
+        { text = "You live out here alone?", next = "who_alone" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     price = {
       big = true,
-      lines = { { id = "pr2_default", text = "More than you have, mortal, and I will not name it. Only this: it cannot be given back, and if it were offered to me again today, knowing all I know, I would pay it again without a moment's thought." } },
+      lines = { { id = "pr2_default", text = "Everything you have, mortal, and more, and I will not name it. Only this: it cannot be given back, and if it were offered to me again today, knowing all I know, I would pay it again without a moment's thought." } },
       choices = {
         { text = "That's a terrible devotion.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } },
         { text = "I hope it was worth it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -772,7 +772,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     who_alone = {
-      lines = { { id = "wa_default", text = "Because my own people look at me as if I were the thing I hunt, and other peoples look at me as if I were mad. My hounds look at me as if I were their master, which is restful, and almost true." } },
+      lines = { { id = "wa_default", text = "Ask my hounds. They look at me as if I were their master, which is restful, and almost true, while my own people look at me as if I were the thing I hunt, and other peoples as if I were mad." } },
       choices = {
         { text = "Was it worth it, using the enemy's power against him?", next = "op_demons" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -793,7 +793,7 @@ P:NPC {
       lines = { { id = "sh_default", text = "No. It is not a lesson; it is a wound, and I would not give it to you even if you begged. Be content to be blind, mortal, and let those of us who are not do the seeing." } },
       choices = {
         { text = "Then I'll trust your eyes.", next = "BACK", reply = "Good. Stay at my shoulder, then, and strike only when I say.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd rather see for myself, whatever it costs.", next = "BACK", reply = "Then you are a fool, and I've known many. Few of them lived long enough to regret it.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
+        { text = "I'd rather see for myself, whatever it costs.", next = "BACK", reply = "A fool's wish. I've known many who made it, and few of them lived long enough to regret it.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
       },
     },
 
@@ -831,7 +831,7 @@ P:NPC {
       },
     },
     razelikh_why = {
-      lines = { { id = "rw_default", text = "Because I watch more than one door, and if I leave this one, something will come through it. So I teach, and arm, and send others, and I count the ones who come back." } },
+      lines = { { id = "rw_default", text = "Doors, {class}. I watch more than one, and the moment I leave this one, something will come through it. So I teach, and arm, and send others, and I count the ones who come back." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
 
@@ -847,7 +847,7 @@ P:NPC {
     priest = {
       lines = { { id = "pri_default", text = "It can, priest, if the one who carries it does not flinch. Most do; the Light is bright, and what it shows you in the dark is not always what you wished to see. Keep your lamp, and keep it high, and do not be surprised by what it reveals." } },
       choices = {
-        { text = "My faith will not flinch.", next = "BACK", reply = "Then you'll see what you must, priest, and that is rarer than you know. Keep it steady.", fx = { affinity = 1, align = { light = 2 } } },
+        { text = "My faith will not flinch.", next = "BACK", reply = "Hold to that, and you'll see what you must, priest, and that is rarer than you know. Keep it steady.", fx = { affinity = 1, align = { light = 2 } } },
         { text = "Faith alone won't win this. I'll learn your ways too.", next = "BACK", reply = "A wise answer, and I'll teach what can be taught. The rest you must learn by bleeding.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Have you ever prayed, Loramus?", next = "priest_pray" },
       },
@@ -1024,7 +1024,7 @@ P:NPC {
   nodes = {
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the hydra that slew the one's sons was quiet too, until it was not. A small thing that strikes from the dark could strike the hydra where it sleeps, and the one would not care how it died, only that it did." } },
+      lines = { { id = "xrogue_default", text = "The hydra that slew the one's sons was quiet too, until it was not. A small thing that strikes from the dark could strike the hydra where it sleeps. The one would not care how it died, only that it did." } },
       choices = {
         { text = "I'll strike it in its sleep, and gladly.", next = "BACK", reply = "Then the one will remember you, small thing, and sing your name in the deep. Strike it where it sleeps.", fx = { align = { honor = -1 } } },
         { text = "I'll face it awake. Your sons deserve an honest vengeance.", next = "BACK", reply = "Honest, and brave, and foolish, and the one's sons were all three. The one will mourn you if you fall.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -1084,19 +1084,19 @@ P:NPC {
       lines = { { id = "xmage_default", text = "They sing of the night the waters closed over Zin-Azshari, and the one has heard that song more times than there are shells on this shore. The makrura say the drowned city still lies beneath the waves, and the one would not have mortals with magic in their hands disturbing what sleeps there." } },
       choices = {
         { text = "Then I'll leave the drowned city in peace.", next = "BACK", reply = "Then the one is glad, small thing, and the drowned dead are too. Some songs should not be answered.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Its secrets should be found, not left to rot.", next = "BACK", reply = "Then you will drown, small thing, as the ones who left it did. The one will sing of you, too.", fx = { affinity = -1, align = { order = -1 } } },
+        { text = "Its secrets should be found, not left to rot.", next = "BACK", reply = "The ones who left it said the same, small thing, and they drowned. The one will sing of you, too.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I'll keep my spells away from the sea.", next = "BACK" },
       },
     },
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "They poisoned the land above, and the rivers carried their poison down into the one's waters, and the deep folk sickened for it. Bring no demon to this temple, small one, or the one's grief for his sons will find a new target." },
+        { id = "xlock_default", text = "Bring no demon to this temple, small one. Its masters poisoned the land above, the rivers carried their poison down into the one's waters, and the deep folk sickened for it, and the one's grief for his sons would find a new target." },
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "They poisoned the land above, and the rivers carried their poison down into the one's waters, and the deep folk sickened for it. You were told to bring no demon to this temple, small one, and yet here it stands, so take it out before the one's grief for his sons finds a new target." },
       },
       choices = {
         { text = "I'll bring no demon here. You've suffered enough.", next = "BACK", reply = "Then the one thanks you, small thing. The deep folk remember who spared them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "My demons go where I choose, god or no god.", next = "BACK", reply = "Then you will not come to this temple, small thing. The one does not argue twice.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "My demons go where I choose, god or no god.", next = "BACK", reply = "No god, and no temple either, small thing. The one does not argue twice.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I'll keep it away.", next = "BACK" },
       },
     },
@@ -1141,8 +1141,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A shape-changer comes to the temple of Arkkoroc. The one has seen your kind take the shape of the seal and the shark, and the one is not impressed, but the one is curious." },
       },
       again = {
-        { id = "h_again", text = "What else does the small thing want of the one?" },
-        { id = "h_again2", text = "Speak, small thing. The tide is slow; the one is patient, for now." },
+        { id = "h_again", text = "Does the small thing want more of the one?" },
+        { id = "h_again2", text = "The tide is slow, small thing; the one is patient, for now." },
       },
       choices = {
         { text = "Do the waters of this bay obey you, great one?", next = "xhsham", when = { class = "SHAMAN" } },

@@ -242,8 +242,8 @@ P:NPC {
         { id = "h_default", text = "I'm Mikey. We have to go and look at the Cathedral and the Keep and the statues, and then we have to write about them, which is the worst part." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not supposed to stop for long." },
-        { id = "h_again2", text = "Ask me something quick, before Miss Danna looks round." },
+        { id = "h_again", text = "I'm not supposed to stop for long, so be quick." },
+        { id = "h_again2", text = "Quick, before Miss Danna looks round!" },
       },
       choices = {
         { text = "Why does Twain keep poking you?", next = "poke" },
@@ -260,7 +260,7 @@ P:NPC {
       },
     },
     poke = {
-      lines = { { id = "p_default", text = "Because I walk in front of him, and he's got a stick he found by the canal. I told Miss Danna, and she said \"Twain, hands to yourself,\" and a stick isn't hands, so he didn't stop." } },
+      lines = { { id = "p_default", text = "Twain found a stick by the canal, and I'm always in front of him in the line. I told Miss Danna, and she said \"Twain, hands to yourself,\" and a stick isn't hands, so he didn't stop." } },
       choices = {
         { text = "Have you tried walking behind him?", next = "behind" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -288,7 +288,7 @@ P:NPC {
       },
       choices = {
         { text = "Stand up to him, Mikey. Bullies back down.", next = "BACK", reply = "All right, but if he pokes me again I'm telling you.", fx = { align = { honor = 1 } } },
-        { text = "Just stay out of his way.", next = "BACK", reply = "That's what I've been doing, and it isn't working.", fx = { align = { honor = -1 } } },
+        { text = "Just stay out of his way.", next = "BACK", reply = "I've been doing that, and it isn't working.", fx = { align = { honor = -1 } } },
       },
     },
     e3_candle = {
@@ -315,7 +315,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the best pie you've ever had?", next = "q7_food2" },
-        { text = "Hard bread is good for your teeth, Mikey.", next = "BACK", reply = "That's what the brothers say, and their teeth don't look that good." },
+        { text = "Hard bread is good for your teeth, Mikey.", next = "BACK", reply = "The brothers say so, and their teeth don't look that good." },
       },
     },
     q7_food2 = {
@@ -402,7 +402,7 @@ P:NPC {
     },
     d6_grow2 = {
       lines = {
-        { id = "d6_grow2_a", text = "That's what everybody says, and it's either true or they're all copying each other. When I'm a priest I'll write it down properly, so the next girl who asks gets a real answer." },
+        { id = "d6_grow2_a", text = "Everybody says so, and it's either true or they're all copying each other. When I'm a priest I'll write it down properly, so the next girl who asks gets a real answer." },
         { id = "d6_grow2_pal", when = { class = "PALADIN" }, text = "Really? Is it warm, or bright, or is it like when you know the answer before the teacher finishes asking? Say it slowly so I can remember it for my report, because a real paladin's worth more than three statues." },
       },
       choices = {
@@ -411,15 +411,56 @@ P:NPC {
       },
     },
 
+    pst_stockade = {
+      lines = {
+        { id = "pst_stockade_l", narr = "Her eyes go round, and she glances back to make sure Miss Danna isn't listening.", text = "Only from the bridge! Miss Danna won't take us any closer, because there was a riot in there and the guards still haven't got all of it back. My cousin says the prisoners are led by a man called Bazil Thredd, and he's got a hundred knives hidden in his beard. I don't think that's true, but I'd still like to see." },
+      },
+      choices = {
+        { text = "Why do you want to see a prisoner?", next = "pst_see" },
+        { text = "What do you think the prisoners did?", next = "pst_did" },
+        { text = "Prisoners belong behind bars, Pat. That keeps everyone safe.", next = "pst_bars", fx = { align = { order = 1 } } },
+        { text = "Some of those prisoners are just poor folk, Pat.", next = "pst_poor", fx = { align = { order = -1 } } },
+        { text = "Let's talk about something else, Pat.", next = "BACK" },
+      },
+    },
+    pst_see = {
+      lines = { { id = "pst_see_l", text = "Everybody says prisoners are monsters, and I want to know if they look like monsters or just like people. Miss Danna says a good report needs a first-hand source. I think a prisoner would be a very first-hand source." } },
+      choices = {
+        { text = "That's a very good point.", next = "BACK", reply = "I know! I'm going to ask Miss Danna again tomorrow, but politely this time.", fx = { affinity = 1 } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    pst_did = {
+      lines = { { id = "pst_did_l", text = "Stealing, mostly, and fighting in taverns, and some of them were Defias. My mum says the Defias used to build things for the city, and then they didn't get paid, and then they got angry. I asked if that meant the city did something wrong first, and she told me to eat my supper." } },
+      choices = {
+        { text = "That was a fair question to ask.", next = "BACK", reply = "I thought so too! Grown-ups never like the fair questions.", fx = { affinity = 1 } },
+        { text = "Let's talk about something different.", next = "BACK" },
+      },
+    },
+    pst_bars = {
+      lines = { { id = "pst_bars_l", text = "The guard on the bridge said that too, and he had a very big sword, so I suppose he knows. I'm still glad they get bread, though. Miss Danna says even prisoners get bread, and I think that's right." } },
+      choices = {
+        { text = "Bread is only fair.", next = "BACK", reply = "See? You're nice. I'm putting you in my report, probably.", fx = { affinity = 1 } },
+        { text = "Something else, then.", next = "BACK" },
+      },
+    },
+    pst_poor = {
+      lines = { { id = "pst_poor_l", text = "That's nearly what my mum says! But then why are they in the Stockade and not in a house? If they're only poor, the city could give them a house instead, couldn't it? I'm going to put that in my report and see what Miss Danna does." } },
+      choices = {
+        { text = "I'd love to see her face.", next = "BACK", reply = "Me too! I'll tell you if she goes red.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", text = "I'm Pat, and I'm in Miss Danna's class. We're seeing the whole city today, and I've got to give a report on one of the heroes in the Valley, and I haven't decided which one." },
       },
       again = {
         { id = "h_again", text = "Can I ask you something now, or do you want another turn?" },
-        { id = "h_again2", text = "What else? I'll trade you a question for a question, that's fair." },
+        { id = "h_again2", text = "I'll trade you a question for a question, that's fair." },
       },
       choices = {
+        { text = "Have you ever seen the Stockade, Pat?", next = "pst_stockade" },
         { text = "Which heroes are you choosing between?", next = "heroes" },
         { text = "What have you liked best so far?", next = "best" },
         { text = "You ask a lot of questions, Pat.", next = "questions" },
@@ -467,7 +508,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Miss Danna says they're worth more, because they stopped the Horde from coming back. Twain says they're just lost." },
       },
       choices = {
-        { text = "They gave everything. Write about them.", next = "BACK", reply = "That's what I'm going to do!", fx = { align = { honor = 1 } } },
+        { text = "They gave everything. Write about them.", next = "BACK", reply = "I'm going to! Every one of them, in my best letters.", fx = { align = { honor = 1 } } },
         { text = "Choose someone who won and came home.", next = "BACK", reply = "Like who? Oh, I'll have to think.", fx = { align = { honor = -1 } } },
       },
     },
@@ -561,7 +602,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Do you know anything else about the tower?" },
-        { id = "h_again2", text = "What else? Is it about the tower? Please let it be about the tower." },
+        { id = "h_again2", text = "Is it about the tower? Please let it be about the tower." },
       },
       choices = {
         { text = "Why the Mage Tower?", next = "tower" },
@@ -578,7 +619,7 @@ P:NPC {
       },
     },
     tower = {
-      lines = { { id = "t_default", text = "Because it glows at the top, and there's a green garden all round it, and you go up a ramp that winds and winds. My cousin says there's a door at the top that goes somewhere else completely, and I want to know where." } },
+      lines = { { id = "t_default", text = "It glows at the top! And there's a green garden all round it, and you go up a ramp that winds and winds. My cousin says there's a door at the top that goes somewhere else completely, and I want to know where." } },
       choices = {
         { text = "Do you want to be a mage?", next = "mage" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -625,7 +666,7 @@ P:NPC {
     },
     e3_spell2 = {
       lines = {
-        { id = "e3_spell2_l0", text = "That's what my cousin Jerod says, and he says the first year in the tower is all reading and no fire at all. I don't mind reading, so long as there's fire at the end of it." },
+        { id = "e3_spell2_l0", text = "My cousin Jerod says so, and he says the first year in the tower is all reading and no fire at all. I don't mind reading, so long as there's fire at the end of it." },
       },
       choices = {
         { text = "That's the right attitude. Something else.", next = "BACK" },
@@ -736,10 +777,10 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What? I wasn't doing anything." },
-        { id = "h_again2", text = "Go on, ask me something, it's better than the lesson." },
+        { id = "h_again2", text = "Please ask me something, it's better than the lesson." },
       },
       choices = {
-        { text = "Why do you keep poking Mikey?", next = "poke" },
+        { text = "Leave Mikey alone. What's he done to you?", next = "poke" },
         { text = "So why do you think you have to learn it?", next = "learn" },
         { text = "No, you can't hold it.", next = "hold" },
         { text = "What do you want to be, really?", next = "x_be" },
@@ -753,14 +794,14 @@ P:NPC {
       },
     },
     poke = {
-      lines = { { id = "p_default", text = "Because he squeaks, and it's funny, and it's a very long walk. I only do it with the stick, so it doesn't count as hands, and Miss Danna only said hands." } },
+      lines = { { id = "p_default", text = "He squeaks. It's funny, and it's a very long walk. I only do it with the stick, so it doesn't count as hands, and Miss Danna only said hands." } },
       choices = {
         { text = "That's a clever excuse and a poor reason.", next = "excuse" },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     excuse = {
-      lines = { { id = "e_default", text = "That's what my dad says, nearly exactly. He says I'll end up a lawyer or in the Stockade, and I said I'd rather the Stockade, and he didn't laugh." } },
+      lines = { { id = "e_default", text = "My dad says that, nearly exactly. He says I'll end up a lawyer or in the Stockade, and I said I'd rather the Stockade, and he didn't laugh." } },
       choices = { { text = "I can see why. Something else.", next = "BACK" } },
     },
     learn = {
@@ -785,7 +826,7 @@ P:NPC {
       },
       choices = {
         { text = "Being bigger doesn't make it right. Stop it.", next = "BACK", reply = "Fine. I'll stop for now, but only because you said.", fx = { align = { light = 1 } } },
-        { text = "Better him than you, I suppose.", next = "BACK", reply = "That's what I said! See, the {class} gets it.", fx = { align = { light = -1 } } },
+        { text = "Better him than you, I suppose.", next = "BACK", reply = "Exactly! See, the {class} gets it.", fx = { align = { light = -1 } } },
       },
     },
     e3_stick = {
@@ -879,7 +920,7 @@ P:NPC {
         { id = "h_default", text = "I'm Roman, and that's Justin and that's Brandon. We're fishing, only Justin keeps telling stories and Brandon keeps moving the line, so mostly we're just sitting." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice down, though." },
+        { id = "h_again", text = "Keep your voice down, though." },
         { id = "h_again2", text = "Did you see something move just then? Never mind, what is it?" },
       },
       choices = {
@@ -914,7 +955,7 @@ P:NPC {
       choices = { { text = "Fewer than a hundred. Something else.", next = "BACK", reply = "I knew it! I'm telling Justin." } },
     },
     crocs = {
-      lines = { { id = "cr_default", text = "That's what Justin says! I said why would there be crocolisks in a canal, and he said somebody's pet got too big and they tipped it in. I don't believe him, but I'm not putting my feet in." } },
+      lines = { { id = "cr_default", text = "Justin says so too! I said why would there be crocolisks in a canal, and he said somebody's pet got too big and they tipped it in. I don't believe him, but I'm not putting my feet in." } },
       choices = { { text = "That seems wise either way. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     x_big = {
@@ -993,9 +1034,9 @@ P:NPC {
         { id = "q7_you_l0", text = "You can, if you're quiet. Do you fish yourself, or do you only watch like everybody else does?" },
       },
       choices = {
-        { text = "I do. Patience is the whole trick.", next = "q7_you2", when = { profession = "Fishing" }, fx = { trait = { patient = 1 } }, reply = "That's what my grandad says, and he catches loads." },
+        { text = "I do. Patience is the whole trick.", next = "q7_you2", when = { profession = "Fishing" }, fx = { trait = { patient = 1 } }, reply = "My grandad says that, and he catches loads." },
         { text = "Never. I haven't the patience.", next = "q7_you2", reply = "Me neither, really, I just like sitting." },
-        { text = "Only when I'm hungry.", next = "q7_you2", fx = { trait = { practical = 1 } }, reply = "Then you'd starve here, because the canal fish are very clever." },
+        { text = "Only when I'm hungry.", next = "q7_you2", fx = { trait = { practical = 1 } }, reply = "You'd starve here, because the canal fish are very clever." },
       },
     },
     q7_you2 = {
@@ -1059,7 +1100,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quick, what? She's getting closer, I can hear her." },
-        { id = "h_again2", text = "Ask fast, I've got to go!" },
+        { id = "h_again2", text = "Hurry up, I've got to go!" },
       },
       choices = {
         { text = "Why did you take her doll?", next = "why" },
@@ -1077,7 +1118,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because she said I couldn't run as fast as her, and I said I could, and she said prove it. So I took Betsy, which is the doll, and now she has to chase me, and that proves it." } },
+      lines = { { id = "w_default", text = "She said I couldn't run as fast as her, and I said I could, and she said prove it. So I took Betsy, which is the doll, and now she has to chase me, and that proves it." } },
       choices = {
         { text = "And when you get tired?", next = "tired" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1112,7 +1153,7 @@ P:NPC {
       },
       choices = {
         { text = "Give it back now and say sorry.", next = "BACK", reply = "Oh, fine, but she has to say I'm fast first.", fx = { align = { honor = 1 } } },
-        { text = "Make her work for it. It's a fair race.", next = "BACK", reply = "That's what I think! Got to go!", fx = { align = { honor = -1 } } },
+        { text = "Make her work for it. It's a fair race.", next = "BACK", reply = "Right! Got to go!", fx = { align = { honor = -1 } } },
       },
     },
     e3_corners = {
@@ -1208,7 +1249,7 @@ P:NPC {
         { id = "h_default", text = "Morgg Stormshot, smith. King Magni sent a good many of us south tae help the humans arm themselves, an' I've been hammerin' in this district ever since, wi' the tram tae bring me decent coal." },
       },
       again = {
-        { id = "h_again", text = "What else, then? The iron's still got a minute in it." },
+        { id = "h_again", text = "The iron's still got a minute in it, so ye've time." },
         { id = "h_again2", text = "Aye, go on, I can hammer an' listen." },
       },
       choices = {
@@ -1257,7 +1298,7 @@ P:NPC {
     },
     x_who2 = {
       lines = {
-        { id = "x_who2_l0", text = "More than I can bore, wi' Redridge burnin' an' the Westfall roads full o' masks. I've an apprentice comin' down from Kharanos next month, an' he'd better have strong arms." },
+        { id = "x_who2_l0", text = "Aye, an' I cannae bore them fast enough, wi' Redridge burnin' an' the Westfall roads full o' masks. I've an apprentice comin' down from Kharanos next month, an' he'd better have strong arms." },
       },
       choices = {
         { text = "Will Ironforge send more smiths?", next = "x_who3" },

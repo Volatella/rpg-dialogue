@@ -53,7 +53,7 @@ P:Pool {
       again = {
         { id = "bi_a_1", text = "Anything else? I've got a lot of glaring to do, and it won't do itself." },
         { id = "bi_a_2", text = "Still talking? Fine, I'm listening, mostly." },
-        { id = "bi_a_3", text = "Go on, then, what else? I live to serve, apparently, though nobody ever asked me." },
+        { id = "bi_a_3", text = "More? Out with it, then. I live to serve, apparently, though nobody ever asked me." },
       },
       choices = {
         { text = "Report, imp. What have you been doing?", next = "report" },
@@ -342,7 +342,7 @@ P:Pool {
         { id = "bi_pbff_1", text = "The usual, master. They grew strong, they got themselves a voidwalker and a succubus, and they never called the imp again, and then one day they reached for something too big and it reached back. I do keep a list, you know, and you're on it, at the bottom, for now." },
       },
       choices = {
-        { text = "I won't forget you, imp.", next = "BACK", reply = "That's what they all said. Still, it's nice to hear it, every time.", fx = { affinity = 1 } },
+        { text = "I won't forget you, imp.", next = "BACK", reply = "They all said that. Still, it's nice to hear it, every time.", fx = { affinity = 1 } },
         { text = "Then you'd best stay useful.", next = "BACK", reply = "I'm always useful, master. It's just that nobody ever notices until I'm gone." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -596,7 +596,7 @@ P:Pool {
         { id = "bi_rd_night", when = { timeOfDay = "night" }, text = "A long road at night, master, with nothing but owls and wolves and whatever's watching us out of the trees. Talk, then, and keep it cheerful." },
       },
       again = {
-        { id = "bi_rda_1", text = "What else? We've still got miles to go, and my feet already hurt." },
+        { id = "bi_rda_1", text = "We've still got miles to go, master, and my feet already hurt." },
         { id = "bi_rda_2", text = "Keep talking, master, it stops me counting my steps." },
       },
       choices = {
@@ -604,7 +604,7 @@ P:Pool {
         { text = "Do you dream, imp?", next = "road_dream" },
         { text = "What do you think of the Light?", next = "light" },
         { text = "What do you make of my enemies?", next = "enemies" },
-        { text = "Why do you love fire so much?", next = "road_fire" },
+        { text = "You really do love fire, don't you?", next = "road_fire" },
         { text = "Enough chatter for now.", next = "hello" },
       },
     },
@@ -638,7 +638,7 @@ P:Pool {
     },
     road_fire = {
       lines = {
-        { id = "bi_rfi_1", text = "Because it's the best thing there is, master, that's why! It doesn't care if you're a king or a kobold, it just crackles and eats and turns everything warm and orange, and it never once tells me I'm too small." },
+        { id = "bi_rfi_1", text = "It's the best thing there is, master, that's why! Kings, kobolds, it doesn't care. It just crackles and eats and turns everything warm and orange, and it has never once told me I'm too small." },
       },
       choices = {
         { text = "Fire is a tool, and you're to use it only when I say.", next = "BACK", reply = "Only when you say, yes, master. Though you could say it a bit more often, couldn't you?", fx = { align = { order = 1 } } },
@@ -884,7 +884,7 @@ P:Pool {
     xhuman_why = {
       big = true,
       lines = {
-        { id = "bi_xhw_1", text = "Because you're clever, master, and the clever ones always want to know what's behind the locked door. Also because the priests were never going to let you near any real power, and I gave you some on the very first day, and that's a powerful thing to a human." },
+        { id = "bi_xhw_1", text = "You're clever, master, and the clever ones always want to know what's behind the locked door. Also, the priests were never going to let you near real power, and I handed you some on the very first day. That's a powerful thing to a human. Heh." },
       },
       choices = {
         { text = "Knowledge shouldn't be forbidden. I'll learn what I please.", next = "BACK", reply = "That's the spirit that made Dalaran ban you, master, and I couldn't be happier about it.", fx = { align = { order = -1 } } },

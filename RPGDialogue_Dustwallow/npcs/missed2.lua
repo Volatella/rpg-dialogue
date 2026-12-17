@@ -36,7 +36,7 @@ P:NPC {
       },
       choices = {
         { text = "Good footwork wins more fights than strength.", next = "BACK", reply = "Yes! Finally, someone who listens.", fx = { align = { order = 1 } } },
-        { text = "Strength beats footwork every time.", next = "BACK", reply = "Then you'll fall on your face. Feet apart!", fx = { align = { order = -1 } } },
+        { text = "Strength beats footwork every time.", next = "BACK", reply = "Every time, until you fall on your face. Feet apart!", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -81,8 +81,8 @@ P:NPC {
         { id = "h_default", text = "Combat Master Criton. They send me farm boys and sailors, and in a season I send the captains back something that can hold a line. The dummies don't complain, which is more than I can say for the recruits." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, they slack off when I turn my back." },
-        { id = "h_again2", text = "Speak up, over the hammering, and stand where I can see both you and those slackers by the dummies." },
+        { id = "h_again", text = "Be quick; they slack off when I turn my back." },
+        { id = "h_again2", text = "Raise your voice over the hammering, and stand where I can see both you and those slackers by the dummies." },
       },
       choices = {
         { text = "What do you teach them first?", next = "first" },
@@ -226,7 +226,7 @@ P:NPC {
         { id = "h_default", text = "I am Szigeti. Criton teaches them to stand in a line, and I teach them what to do when the line has broken and it's one man against another. I hope they never need my half, though they usually do." },
       },
       again = {
-        { id = "h_again", text = "Ask, and I'll answer between bouts." },
+        { id = "h_again", text = "I'll answer between bouts." },
         { id = "h_again2", text = "Yes, what else would you ask? Quietly, please; I listen better than I shout, which surprises Criton daily." },
       },
       choices = {
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "A bit of competition keeps the soldiers sharp.", next = "BACK", reply = "It does! The Reds are ahead, too.", fx = { align = { order = 1 } } },
-        { text = "Training games are a waste of time.", next = "BACK", reply = "Then you've never seen a real fight.", fx = { align = { order = -1 } } },
+        { text = "Training games are a waste of time.", next = "BACK", reply = "Spoken like someone who's never seen a real fight.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -372,8 +372,8 @@ P:NPC {
         { id = "h_default", text = "Captain Andrews, Red Team. Jarad, Lana and Tark are mine, and we train against Thomas and his Blues until both sides can fight in their sleep. A guard who's only ever hit straw is no use to the Lady." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep an eye on the bout while you ask." },
-        { id = "h_again2", text = "Go on, quickly now, before Thomas chalks another point while I'm not looking." },
+        { id = "h_again", text = "Keep an eye on the bout while you ask." },
+        { id = "h_again2", text = "Quickly now, before Thomas chalks another point while I'm not looking." },
       },
       choices = {
         { text = "Who's winning, Red or Blue?", next = "winning" },
@@ -497,7 +497,7 @@ P:NPC {
     },
     ylist = {
       lines = {
-        { id = "ycaptainthomas3", text = "Because someone ought to remember them, deserters included. Some of the lads say a deserter's name should be struck from every record. I'm not sure I agree." },
+        { id = "ycaptainthomas3", text = "Memory is a soldier's duty too, deserters included. Some of the lads say a deserter's name should be struck from every record. I'm not sure I agree." },
       },
       choices = {
         { text = "Strike them. A traitor's name shames the Guard.", next = "BACK", reply = "That's the regulation, and you'll find Vimes agrees. I'll keep my list private, then.", fx = { align = { order = 1 } } },
@@ -518,8 +518,8 @@ P:NPC {
         { id = "h_default", text = "Captain Thomas, Blue Team. Edward, Kahil and Narrisha train under me, and we meet Andrews' Reds in the yard most days. He believes in spirit and I believe in drill, and the slate will show you which wins more often." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? Precisely, please; I'll need to note the time of any question that interrupts the tally." },
-        { id = "h_again2", text = "Go on. I can count and listen." },
+        { id = "h_again", text = "Precisely, please; I'll need to note the time of any question that interrupts the tally." },
+        { id = "h_again2", text = "Counting and listening I can do at once." },
       },
       choices = {
         { text = "What does the slate say?", next = "slate" },
@@ -641,7 +641,7 @@ P:NPC {
       },
       choices = {
         { text = "Strength is fine, but trust your comrades more.", next = "BACK", reply = "I'm learning. Slowly. Don't tell Lana she was right.", fx = { align = { order = 1 } } },
-        { text = "A strong arm settles most things. You did fine.", next = "BACK", reply = "That's what I keep saying! Nobody in this yard listens.", fx = { align = { order = -1 } } },
+        { text = "A strong arm settles most things. You did fine.", next = "BACK", reply = "Finally, someone with sense! Nobody in this yard listens.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, then.", next = "BACK" },
       },
     },
@@ -650,11 +650,11 @@ P:NPC {
         { id = "h_default", text = "Guard Jarad, Red Team, under Captain Andrews. I'm the strongest arm in this yard, and when I land a blow the other fellow knows the bout's over." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a Blue to flatten." },
-        { id = "h_again2", text = "Go on, be quick about it; my arms are warmed up, and they'll cool if you make me stand here thinking." },
+        { id = "h_again", text = "I've a Blue to flatten, so make it quick." },
+        { id = "h_again2", text = "Be quick about it; my arms are warmed up, and they'll cool if you make me stand here thinking." },
       },
       choices = {
-        { text = "Strength is what wins fights.", next = "BACK", reply = "That's what I keep telling everyone!", fx = { align = { honor = 1 } } },
+        { text = "Strength is what wins fights.", next = "BACK", reply = "Ha! I keep telling everyone that!", fx = { align = { honor = 1 } } },
         { text = "Strength is nothing without patience.", next = "BACK", reply = "Patience is for the Blues. Watch this.", fx = { align = { honor = -1 } } },
         { text = "Who gives you the hardest bout?", next = "hardest" },
         { text = "Has anyone told you strength isn't everything?", next = "strength" },
@@ -708,7 +708,7 @@ P:NPC {
       choices = { { text = "Listen to Lana. Something else.", next = "BACK" } },
     },
     strength = {
-      lines = { { id = "s_default", text = "That's what the Captain says, and what Szigeti says, and what Lana says twice a day. I'll allow there might be something in it, but I notice none of them wants to stand in front of my swing." } },
+      lines = { { id = "s_default", text = "The Captain says so too, and Szigeti, and Lana twice a day. I'll allow there might be something in it, but I notice none of them wants to stand in front of my swing." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     xblue = {
@@ -732,7 +732,7 @@ P:NPC {
       },
     },
     xnot = {
-      lines = { { id = "xxnot_d", text = "That's what Tark says, and Lana, and the Captain, and every Blue I've ever knocked down. Go on, what wins a fight, then?" } },
+      lines = { { id = "xxnot_d", text = "Tark would agree with you, and Lana, and the Captain, and every Blue I've ever knocked down. Go on, what wins a fight, then?" } },
       choices = {
         { text = "Discipline. Strength without discipline breaks in a long fight.", next = "BACK", reply = "Hmph. You sound like Captain Andrews. Maybe I'll listen this time.", fx = { align = { order = 1 } } },
         { text = "Hit first and hit hardest. That's all there is.", next = "BACK", reply = "Ha! There, finally someone who talks sense in this yard.", fx = { align = { order = -1 } } },
@@ -800,14 +800,14 @@ P:NPC {
       },
     },
     x7_team2 = {
-      lines = { { id = "x7_team2_l", text = "Then you're Red, and you'd be either Jarad or Tark, and Light help me if I had to keep three of them in line. Captain Andrews would take you tomorrow, mind." } },
+      lines = { { id = "x7_team2_l", text = "Push forward? You're Red, and you'd be either Jarad or Tark, and Light help me if I had to keep three of them in line. Captain Andrews would take you tomorrow, mind." } },
       choices = {
         { text = "Red it is, then.", next = "BACK", reply = "Good. I'll warn the Blues.", fx = { affinity = 1 } },
         { text = "Let me ask something else.", next = "BACK" },
       },
     },
     x7_team3 = {
-      lines = { { id = "x7_team3_l", text = "Then you're a Blue, I'm sorry to say, and you'd stand beside Edward and never move an inch. Narrisha would like you, which is how I know I'd never beat you." } },
+      lines = { { id = "x7_team3_l", text = "Hold where you stand? A Blue, I'm sorry to say, and you'd stand beside Edward and never move an inch. Narrisha would like you, which is how I know I'd never beat you." } },
       choices = {
         { text = "I'd go easy on you, Lana.", next = "BACK", reply = "Don't you dare. I'd never forgive it." },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -819,7 +819,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm next up." },
-        { id = "h_again2", text = "Go on, quickly; I'm next in the ring, and if Jarad does something foolish while I'm talking, I'll want to have seen it." },
+        { id = "h_again2", text = "Quickly; I'm next in the ring, and if Jarad does something foolish while I'm talking, I'll want to have seen it." },
       },
       choices = {
         { text = "A level head is worth more than a strong arm.", next = "BACK", reply = "It is. Jarad doesn't think so.", fx = { align = { order = 1 } } },
@@ -954,8 +954,8 @@ P:NPC {
     },
     x7_book2 = {
       lines = {
-        { id = "x7_book2_l", text = "Because the day the Blues have it is the day Red Team stops winning, and I like winning. There's a page started for you, as it happens, though so far it only says that you ask a lot of questions." },
-        { id = "x7_book2_r", when = { class = "ROGUE" }, text = "Because the day the Blues have it is the day Red Team stops winning. There's a page started for you, as it happens, and so far it only says that you keep looking at my boot, which I'll take as a warning." },
+        { id = "x7_book2_l", text = "Sell it to the Blues? Never. The day they get their hands on it is the day Red Team stops winning, and I like winning. There's a page started for you, as it happens, though so far it only says that you ask a lot of questions." },
+        { id = "x7_book2_r", when = { class = "ROGUE" }, text = "The day the Blues get their hands on it is the day Red Team stops winning. There's a page started for you, as it happens, and so far it only says that you keep looking at my boot, which I'll take as a warning." },
       },
       choices = {
         { text = "Add that I'm hard to read.", next = "BACK", reply = "I'll add that you said so, which is not the same thing." },
@@ -1011,7 +1011,7 @@ P:NPC {
       },
       choices = {
         { text = "You serve your family's wishes. That's honor.", next = "BACK", reply = "Maybe. She was proud the day I took the oath, and that counts for something.", fx = { align = { honor = 1 } } },
-        { text = "Choose for yourself. Your life is yours.", next = "BACK", reply = "That's what Lana says too. Perhaps I'll go back to the yards one day.", fx = { align = { honor = -1 } } },
+        { text = "Choose for yourself. Your life is yours.", next = "BACK", reply = "Maybe it is. Perhaps I'll go back to the yards one day.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1020,8 +1020,8 @@ P:NPC {
         { id = "h_default", text = "I'm with Captain Andrews' Red Team. Jarad wins by hitting things and Lana wins by being sensible, and I try to win by knowing what the other fellow will do before he does." },
       },
       again = {
-        { id = "h_again", text = "What else? I can think and talk." },
-        { id = "h_again2", text = "Go on, I'm listening, and I'm guessing what you'll ask next, so don't take offence if I answer early." },
+        { id = "h_again", text = "I can think and talk, so ask." },
+        { id = "h_again2", text = "I'm listening, and I'm guessing what you'll ask next, so don't take offence if I answer early." },
       },
       choices = {
         { text = "Does it work?", next = "work" },
@@ -1185,7 +1185,7 @@ P:NPC {
         { id = "yguardedward2", text = "Most nights. Some nights I wonder if he'd have wanted me to go home to Kul Tiras instead, where he came from. My aunt writes that there's a place for me on her boat." },
       },
       choices = {
-        { text = "Stay. Your father gave his life to this place.", next = "BACK", reply = "That's what I keep telling myself. It's good to hear someone else say it.", fx = { align = { honor = 1 } } },
+        { text = "Stay. Your father gave his life to this place.", next = "BACK", reply = "I keep telling myself the same. It's good to hear someone else say it.", fx = { align = { honor = 1 } } },
         { text = "Go. Your father's people are your people too.", next = "BACK", reply = "Maybe one day. Not while Captain Thomas still needs a middle.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1196,7 +1196,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something else? Take your time; I'm not going anywhere, and standing still is what I'm best at." },
-        { id = "h_again2", text = "Go on, I've a moment before the next bout." },
+        { id = "h_again2", text = "I've a moment before the next bout." },
       },
       choices = {
         { text = "What's it like facing Jarad?", next = "jarad" },
@@ -1302,8 +1302,8 @@ P:NPC {
         { id = "h_default", text = "I'm one of Captain Thomas' Blues. Edward stands, Narrisha plans, and I run rings around whoever's in front of me until they're too tired to lift a sword." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep it lively, or I'll start bouncing again, and Captain Thomas says I wear out the boards." },
-        { id = "h_again2", text = "Go on, I'm listening, I'm only bouncing." },
+        { id = "h_again", text = "Keep it lively, or I'll start bouncing again, and Captain Thomas says I wear out the boards." },
+        { id = "h_again2", text = "I'm listening; I'm only bouncing." },
       },
       choices = {
         { text = "Quick feet win more than heavy arms.", next = "BACK", reply = "They do! That's why I'm on the Blues.", fx = { align = { order = 1 } } },
@@ -1385,7 +1385,7 @@ P:NPC {
     xmiss = {
       lines = { { id = "xxmiss_d", text = "A little, but I eat better now and nobody chases me. Was the Captain right to take a thief in, or should he have handed me to the watch?" } },
       choices = {
-        { text = "He was right. Everyone deserves a second chance.", next = "BACK", reply = "That's what I tell myself every morning! Glad you agree.", fx = { align = { light = 1 } } },
+        { text = "He was right. Everyone deserves a second chance.", next = "BACK", reply = "Every morning I tell myself that! Glad you agree.", fx = { align = { light = 1 } } },
         { text = "A thief's a thief. You got lucky.", next = "BACK", reply = "Lucky, maybe, but lucky's still winning, isn't it?", fx = { align = { light = -1 } } },
       },
     },
@@ -1396,7 +1396,7 @@ P:NPC {
       },
     },
     xrogue = {
-      lines = { { id = "xxrogue_d", text = "Then you know! Footwork wins every fight that matters. If you're ever around for a bout, I'd like to see how you move." } },
+      lines = { { id = "xxrogue_d", text = "You know, then! Footwork wins every fight that matters. If you're ever around for a bout, I'd like to see how you move." } },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -1496,7 +1496,7 @@ P:NPC {
         { id = "yguardnarrisha3", text = "She's my closest friend, and I'd die for her, and I'd still beat her in the yard if I could. That's the trouble: Andrews wants me to transfer to the Reds so we're on the same side." },
       },
       choices = {
-        { text = "Stay with the Blues. Loyalty to your team matters.", next = "BACK", reply = "That's what Thomas would say, and I think he's right. Lana will understand, eventually.", fx = { align = { honor = 1 } } },
+        { text = "Stay with the Blues. Loyalty to your team matters.", next = "BACK", reply = "Thomas would clap you on the back for that. I think he's right, and Lana will understand, eventually.", fx = { align = { honor = 1 } } },
         { text = "Go to Lana. Friendship comes before any team.", next = "BACK", reply = "I'd like to. I just wish it didn't feel like leaving Edward and Kahil behind.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -1507,7 +1507,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more you wanted?" },
-        { id = "h_again2", text = "Go on. I'm listening, and I'm already deciding how this conversation will end." },
+        { id = "h_again2", text = "I'm listening, and I'm already deciding how this conversation will end." },
       },
       choices = {
         { text = "Tark says he can't read you.", next = "tark" },
@@ -1677,7 +1677,7 @@ P:NPC {
       },
       choices = {
         { text = "Take the tower post. The Lady needs her best shots close.", next = "BACK", reply = "That's the sensible answer. I'll think on it, though the wall will miss me.", fx = { align = { order = 1 } } },
-        { text = "Stay on the wall. You belong where you're needed.", next = "BACK", reply = "That's what my gut says too. I'll tell the mages no, politely.", fx = { align = { order = -1 } } },
+        { text = "Stay on the wall. You belong where you're needed.", next = "BACK", reply = "My gut agrees with you. I'll tell the mages no, politely.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1686,8 +1686,8 @@ P:NPC {
         { id = "h_default", text = "Guard Lasiter. The others spar and I shoot, from first light until Farran runs out of arrows to sell me. If something ever comes over that wall, I want it to have an arrow in it before it lands." },
       },
       again = {
-        { id = "h_again", text = "Ask away, I can talk between shots." },
-        { id = "h_again2", text = "Go on, I'm only nocking. Talk at a steady pace, please; it helps me find my rhythm between shots." },
+        { id = "h_again", text = "Talking between shots is no trouble." },
+        { id = "h_again2", text = "I'm only nocking. Talk at a steady pace, please; it helps me find my rhythm between shots." },
       },
       choices = {
         { text = "Don't you ever rest?", next = "rest" },
@@ -1862,7 +1862,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Ask, if you must. Briefly; the Lady's stair has many steps, and I like to hear every one of them." },
-        { id = "h_again2", text = "Speak. I am listening, and watching." },
+        { id = "h_again2", text = "You have my ear, and my eye." },
       },
       choices = {
         { text = "That's an unusual name.", next = "name" },
@@ -1911,7 +1911,7 @@ P:NPC {
       choices = { { text = "Understood. Something else.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because she stood with my people at Hyjal when it would have been easier to sail away. Few of the young races have earned a debt from the kaldorei, and she has, and I am how a part of it is paid." } },
+      lines = { { id = "w_default", text = "At Hyjal, when it would have been easier to sail away, she stood with my people. Few of the young races have earned a debt from the kaldorei. She has, and I am how a part of it is paid." } },
       choices = {
         { text = "Do you find humans strange to live among?", next = "humans" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -2034,8 +2034,8 @@ P:NPC {
         { id = "h_default", text = "Captain Wymor, Sentry Point. Everything that comes to Theramore by land comes past this tower, and my orders are to know about it before the town does. Most days that's traders and raptors, and I can tell them apart at a mile." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your voice down, it carries over the water." },
-        { id = "h_again2", text = "Go on, I've one eye on the road and one on you, and the road's more likely to surprise me." },
+        { id = "h_again", text = "Keep your voice down; it carries over the water." },
+        { id = "h_again2", text = "I've one eye on the road and one on you, and the road's more likely to surprise me." },
       },
       choices = {
         { text = "What's the road north like?", next = "road" },

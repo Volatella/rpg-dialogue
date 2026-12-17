@@ -117,8 +117,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, walking the roads like me. Sit by the fire. Do your spirits like a good long rest as much as I do?" },
       },
       again = {
-        { id = "h_again", text = "What else? There's tea, if you're staying a while." },
-        { id = "h_again2", text = "Go on, the kettle won't boil any faster for you leaving." },
+        { id = "h_again", text = "There's tea, if you're staying a while, and talk to go with it." },
+        { id = "h_again2", text = "The kettle won't boil any faster for you leaving, so you may as well ask." },
       },
       choices = {
         { text = "Odd to camp with an inn right there.", next = "why" },
@@ -179,7 +179,7 @@ P:NPC {
     },
     camp_rest = {
       lines = {
-        { id = "cr_default", text = "Then you sit, properly sit. A few minutes by the fire and you'll feel it settle in you: rested, sharper and ready for the road." },
+        { id = "cr_default", text = "Sit, properly sit. A few minutes by the fire and you'll feel it settle in you: rested, sharper and ready for the road." },
       },
       choices = {
         { text = "Why not in town?", next = "camp_town" },
@@ -227,7 +227,7 @@ P:NPC {
     },
     far = {
       lines = {
-        { id = "f_default", text = "Then you should be teaching me! Sit down and tell me the strangest thing you ever cooked over a fire, and I'll tell you mine after." },
+        { id = "f_default", text = "You should be teaching me! Sit down and tell me the strangest thing you ever cooked over a fire, and I'll tell you mine after." },
       },
       choices = {
         { text = "Raptor, once, and I don't recommend it.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },

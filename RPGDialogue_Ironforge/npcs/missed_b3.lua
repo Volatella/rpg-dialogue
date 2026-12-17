@@ -89,7 +89,7 @@ P:NPC {
         { id = "h_default", text = "Vosur Brakthel, apprentice tae Mistress Tally Berryfizz. I measure what she tells me tae measure an' I wash a great many bottles, an' one day I'll make a healin' draught that doesnae taste o' boots." },
       },
       again = {
-        { id = "h_again", text = "What else? This has tae steep a while yet." },
+        { id = "h_again", text = "This has tae steep a while yet, so ask." },
         { id = "h_again2", text = "Mind the flask, I've both hands on it. Go on, though, I can listen an' pour." },
         { id = "h_again_x0", when = { profession = "Alchemy" }, text = "Back again? Come an' smell this, an' tell me if it's ready." },
       },
@@ -98,7 +98,7 @@ P:NPC {
         { text = "That bench is too small for you.", next = "bench" },
         { text = "Is your brother well now?", next = "brother" },
         { text = "What's Mistress Tally like to work for?", next = "tally" },
-        { text = "Swiftthistle goes in after the boil.", next = "BACK", when = { profession = "Alchemy" }, reply = "That's what my nose said! I'll tell Mistress Tally a fellow alchemist agrees wi' me, an' then I'll duck.", fx = { affinity = 1 } },
+        { text = "Swiftthistle goes in after the boil.", next = "BACK", when = { profession = "Alchemy" }, reply = "My nose said the same! I'll tell Mistress Tally a fellow alchemist agrees wi' me, an' then I'll duck.", fx = { affinity = 1 } },
         { text = "Do the gnomes treat you well?", next = "gnomes", when = { race = "Dwarf" } },
         { text = "What's the most dangerous thing on these shelves?", next = "w2_danger" },
         { text = "What herbs are you grinding there?", next = "q4_herbs" },
@@ -298,7 +298,7 @@ P:NPC {
       lines = { { id = "xlock_default", text = "The guard captain says the same, every time I bring him in. Lock him up an' he learns from worse thieves, or find him a trade an' maybe he stops. What would ye do?" } },
       choices = {
         { text = "Find him a trade. A cell only teaches worse.", next = "BACK", reply = "Aye, that's my thinkin', an' I've a smith in mind who needs an apprentice. I'll see what I can do.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Lock him up. Four chances is enough.", next = "BACK", reply = "That's what the captain says, an' I cannae say he's wrong. Next time, maybe, I'll let him have his way.", fx = { align = { light = -1 } } },
+        { text = "Lock him up. Four chances is enough.", next = "BACK", reply = "The captain says so, an' I cannae say he's wrong. Next time, maybe, I'll let him have his way.", fx = { align = { light = -1 } } },
       },
     },
     catch = {
@@ -364,7 +364,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "If there's somethin' more, say it softly." },
-        { id = "h_again2", text = "Go on, I'm watchin' the bridge while ye talk." },
+        { id = "h_again2", text = "I'm watchin' the bridge while ye talk, so talk." },
         { id = "h_again_x0", when = { class = "ROGUE" }, text = "Ye again. I saw ye coming two halls back, so dinnae try it." },
       },
       choices = {
@@ -495,7 +495,7 @@ P:NPC {
     },
     q4_tally2 = {
       lines = {
-        { id = "q4_tally2_l", text = "Because I count the ones he spots an' I catch, which he hasnae worked out yet. As for the pints, I'm savin' them for the day he finally wins, an' then I'll buy him a whole Thunderbrew cask, straight from my cousins, at family price." },
+        { id = "q4_tally2_l", text = "He hasnae worked it out yet, but I count the ones he spots an' I catch. As for the pints, I'm savin' them for the day he finally wins, an' then I'll buy him a whole Thunderbrew cask, straight from my cousins, at family price." },
       },
       choices = {
         { text = "That's a bit underhanded.", next = "BACK", reply = "Underhanded? I'm a thief catcher, friend. I learned from the best." },
@@ -542,8 +542,8 @@ P:NPC {
         { id = "h_default", text = "Thief Catcher Thunderbrew, at yer service. I walk the wards an' keep the light-fingered honest, an' I do it wi' a smile, for a thief relaxes round a smilin' dwarf an' that's when I have him." },
       },
       again = {
-        { id = "h_again", text = "What else? I've the Mystic Ward still tae walk." },
-        { id = "h_again2", text = "Go on, but walk wi' me, an' whistle if ye like; it puts the shopkeepers at ease." },
+        { id = "h_again", text = "I've the Mystic Ward still tae walk, so make it brisk." },
+        { id = "h_again2", text = "Walk wi' me while ye ask, an' whistle if ye like; it puts the shopkeepers at ease." },
         { id = "h_again_x0", when = { race = "Dwarf" }, text = "Back again? Still nae barrel, before ye ask." },
       },
       choices = {
@@ -659,7 +659,7 @@ P:NPC {
         { id = "h_default", text = "Thonys Pillarstone, apprentice enchanter. I came tae Master Gimble because I wanted tae know why a runed blade bites deeper, an' I've learned that the answer is long an' mostly in gnomish." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm only grindin' dust." },
+        { id = "h_again", text = "I'm only grindin' dust, so ask away." },
         { id = "h_again2", text = "Aye, go on, an' if my beard starts glowin' again, tell me quick." },
         { id = "h_again_x0", when = { profession = "Enchanting" }, text = "Back again? Come an' see what I've broken down today." },
       },
@@ -669,7 +669,7 @@ P:NPC {
         { text = "Your grandfather cut runes into stone?", next = "grandpa" },
         { text = "What's Thistlefuzz Arcanery like?", next = "arcanery" },
         { text = "I wince every time I break down a good axe.", next = "BACK", when = { profession = "Enchanting" }, reply = "Aye, so do I, an' I'm glad tae hear it's no' only me. Master Gimble says we'll grow out o' it.", fx = { affinity = 1 } },
-        { text = "Enchanting is just arcane bookkeeping.", next = "BACK", when = { class = "MAGE" }, reply = "That's what Master Gimble says, more or less. I'd only add that the books keep tryin' tae set my beard on fire." },
+        { text = "Enchanting is just arcane bookkeeping.", next = "BACK", when = { class = "MAGE" }, reply = "Master Gimble says much the same. I'd only add that the books keep tryin' tae set my beard on fire." },
         { text = "What do you break down most often?", next = "d0_break" },
         { text = "Tilli Thistlefuzz speaks well of you.", next = "d0_tilli" },
         { text = "What do you hope to enchant one day?", next = "w2_hope" },
@@ -736,7 +736,7 @@ P:NPC {
       },
     },
     right = {
-      lines = { { id = "xright_default", text = "That's what keeps me up at night. My grandfather would say the old rune-lore is enough, an' Master Gimble says the gnomish way is the future. What do ye think?" } },
+      lines = { { id = "xright_default", text = "It's that which keeps me up at night. My grandfather would say the old rune-lore is enough, an' Master Gimble says the gnomish way is the future. What do ye think?" } },
       choices = {
         { text = "Your grandfather's lore has held for centuries. Trust it.", next = "BACK", reply = "Aye, it has, an' I'll no' forget it. But I'll keep learnin' the gnomish way, just in case.", fx = { align = { order = 1 } } },
         { text = "Learn the new way. Old lore can't explain everything.", next = "BACK", reply = "Master Gimble would hug ye, if he wasnae so shy. I'll tell him ye said it.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -840,8 +840,8 @@ P:NPC {
         { id = "h_default", text = "Tisa Martine. I came up from Stormwind on the tram meaning to stay a week, and that was some while ago. The ale is better here, the beds are shorter, and nobody in Bruuk's has ever once asked me about the House of Nobles." },
       },
       again = {
-        { id = "h_again", text = "What else? My mug's still half full." },
-        { id = "h_again2", text = "Go on, I'm in no hurry tonight." },
+        { id = "h_again", text = "My mug's still half full, so ask away." },
+        { id = "h_again2", text = "I'm in no hurry tonight. What is it?" },
         { id = "h_again_x0", when = { race = "Human" }, text = "Back again? Stand by me, and let's be tall together." },
       },
       choices = {
@@ -895,8 +895,8 @@ P:NPC {
     soften = {
       lines = { { id = "xsoften_default", text = "I had to write to a widow last winter, and the sergeant wanted me to say her husband died quick and brave. I didn't know if he had. Should I have written it anyway?" } },
       choices = {
-        { text = "Write it plain. The truth is kinder in the end.", next = "BACK", reply = "That's what I did, more or less, and she wrote back to thank me. I think you're right, though it didn't feel right at the time.", fx = { align = { honor = 1 } } },
-        { text = "Soften it. Let her keep some comfort.", next = "BACK", reply = "That's what the sergeant wanted, and maybe he was right. I still think about it.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "Write it plain. The truth is kinder in the end.", next = "BACK", reply = "I did, more or less, and she wrote back to thank me. I think you're right, though it didn't feel right at the time.", fx = { align = { honor = 1 } } },
+        { text = "Soften it. Let her keep some comfort.", next = "BACK", reply = "The sergeant wanted that, and maybe he was right. I still think about it.", fx = { align = { honor = -1 }, affinity = 1 } },
       },
     },
     news = {
@@ -964,8 +964,8 @@ P:NPC {
           text = "A tailor's the one who keeps a camp dry, for somebody has tae stitch the canvas an' patch the bedrolls. Show me ye can sew a seam that holds, an' I'll show ye what tae make for yer fire." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm glad o' the rest, honestly." },
-        { id = "h_again2", text = "Go on, I can listen an' pin." },
+        { id = "h_again", text = "I'm glad o' the rest, honestly, so ask." },
+        { id = "h_again2", text = "I can pin and listen both, so don't let me stop ye." },
       },
       choices = {
         { text = "What's Jormund like as a master?", next = "master" },

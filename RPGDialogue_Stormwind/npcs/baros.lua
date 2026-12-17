@@ -98,7 +98,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "The Park, and precious little else, because the nobles wanted halls and the masons gave them halls. I grew up on a Westfall farm, and some nights I think I built a city that has forgotten where its bread comes from." } },
       choices = {
-        { text = "Stone and law keep people safe. The fields can look after themselves.", next = "BACK", reply = "That's what the House told me when they cut the gardens from my drawings. I suppose I lost that argument too.", fx = { align = { order = 1 } } },
+        { text = "Stone and law keep people safe. The fields can look after themselves.", next = "BACK", reply = "The House told me the same when they cut the gardens from my drawings. I suppose I lost that argument too.", fx = { align = { order = 1 } } },
         { text = "Then tear up a street or two and let the land back in.", next = "BACK", reply = "Ha! I'd love to, and the nobles would hang me from my own scaffolding before the first cobble came up.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -137,7 +137,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Room is the one thing I never have enough of, friend. I'd sooner the beasts had the hills than the alleys, but {pet} looks better kept than most of my masons. Mind it doesn't chew the scaffolding; the masons have enough to complain about without that." },
       },
       choices = {
-        { text = "A city should make room for the ones who keep its roads safe.", next = "BACK", reply = "That's what I keep telling the House, and they keep telling me wolves stain the cobbles. I'll keep trying, for what it's worth.", fx = { align = { order = 1 } } },
+        { text = "A city should make room for the ones who keep its roads safe.", next = "BACK", reply = "I keep telling the House so, and they keep telling me wolves stain the cobbles. I'll keep trying, for what it's worth.", fx = { align = { order = 1 } } },
         { text = "Beasts belong outside the walls. Mine waits by the gate.", next = "BACK", reply = "You'd make my life a great deal easier if every hunter in this city thought the same. The stable master would thank you too.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -183,7 +183,7 @@ P:NPC {
           reply = "I do respect it, in the way I respect a cliff I can't build on. It's a very fine cliff, I'll give it that.",
           fx = { align = { honor = 1 }, opinion = { night_elves = "respect" } } },
         { text = "Allies who won't trade aren't much of allies.", next = "BACK",
-          reply = "That's what the House of Nobles says, only louder and with worse grammar. I'll admit I've said it myself, after a long day.",
+          reply = "Much like the House of Nobles, only they say it louder and with worse grammar. I'll admit I've said it myself, after a long day.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "distrust" } } },
         { text = "Can we turn to something else, Architect?", next = "BACK" },
       },
@@ -340,8 +340,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf who talks to stone, they tell me. I've spent my life telling stone where to go, and it has never once answered back." },
       },
       again = {
-        { id = "h_again", text = "What else? I've drains to redraw." },
-        { id = "h_again2", text = "Go on; the plans will keep, as they always do." },
+        { id = "h_again", text = "Make it quick; I've drains to redraw." },
+        { id = "h_again2", text = "The plans will keep, as they always do, so let's talk." },
       },
       choices = {
         { text = "Did you know Edwin VanCleef well, Baros?", next = "edwin", when = { any = { { deed = "dungeon:The Deadmines" }, { questActive = TODO_QUEST("The Unsent Letter") }, { heardLine = "gryan.l_known" } } } },
@@ -440,7 +440,7 @@ P:NPC {
     },
 
     noble = {
-      lines = { { id = "n_default", text = "Then your family's House voted not to pay mine. Don't apologise; you weren't there. Just remember it, next time they vote." } },
+      lines = { { id = "n_default", text = "Your family's House voted not to pay mine. Don't apologise; you weren't there. Just remember it, next time they vote." } },
       choices = {
         { text = "I'll remember.", next = "BACK", reply = "Thank you. That's all I ask of anyone, and more than most will give.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My family's votes are their business, not my debt.", next = "BACK", reply = "Maybe so. But a House that never feels its debts is how we got Westfall, and I'd hoped for better from you.", fx = { align = { honor = -1 } } },

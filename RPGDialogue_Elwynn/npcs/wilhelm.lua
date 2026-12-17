@@ -164,7 +164,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've time. The forge doesn't, but I do." },
-        { id = "h_again2", text = "Go on. Ask what's on your mind, not what you think I want to hear." },
+        { id = "h_again2", text = "Tell me what's on your mind, not what you think I want to hear." },
       },
       choices = {
         { text = "Even a warlock can find his way back to the Light.", next = "BACK", reply = "The Light may welcome him home. I am only a man, and slower to forgive.", fx = { align = { light = 1 } } }, -- dp_stance
@@ -172,7 +172,7 @@ P:NPC {
         { text = "Train me.", next = "BUSINESS", when = { class = "PALADIN" } },
         { text = "What is the Tome of Divinity?", next = "tome", when = { class = "PALADIN" } },
         { text = "What's the hardest part of the oath?", next = "oath" },
-        { text = "Why teach behind a smithy?", next = "smithy" },
+        { text = "A smithy yard is an odd place to teach.", next = "smithy" },
         { text = "What do paladins learn that priests don't?", next = "priest", when = { class = "PRIEST" } },
         { text = "I squired for the Silver Hand, before it broke.", next = "squire", when = { origin = "human_paladin_squire" } },
         { text = "What should I be practising, Brother?", next = "practise", when = { class = "PALADIN" } },
@@ -217,7 +217,7 @@ P:NPC {
           text = "You squired for the Silver Hand, so you've seen good knights forget mercy. Don't think it can't happen to you, because that's how it always happens." },
       },
       choices = {
-        { text = "Then I'll practise mercy.", next = "BACK", reply = "Then you'll be a better paladin than most, and a better one than me some days. It's hard work.", fx = { align = { light = 2 }, trait = { kind = 1 }, affinity = 1 } },
+        { text = "Then I'll practise mercy.", next = "BACK", reply = "Mercy's the hard road. Walk it and you'll be a better paladin than most, and a better one than me some days.", fx = { align = { light = 2 }, trait = { kind = 1 }, affinity = 1 } },
         { text = "Mercy gets good knights killed.", next = "BACK", reply = "It does, sometimes, and I've buried a few who were merciful. But I'll not trade it for anything.", fx = { align = { light = -2 } } },
         { text = "Some people don't deserve it.", next = "deserve", fx = { trait = { stern = 1 } } },
       },
@@ -234,7 +234,7 @@ P:NPC {
     },
     smithy = {
       lines = {
-        { id = "s_default", text = "Because Smith Argus keeps a fire going, and the yard behind it is flat. Lyria Du Lac, who trains the warriors, shares it with me, and her lot and mine bruise each other on alternate mornings." },
+        { id = "s_default", text = "The yard behind Smith Argus's forge is flat, and that is all a paladin's training asks. Lyria Du Lac, who trains the warriors, shares it with me, and her lot and mine bruise each other on alternate mornings." },
       },
       choices = {
         { text = "Who gets the yard at noon?", next = "smithy_noon" },
@@ -269,10 +269,10 @@ P:NPC {
     squire = {
       big = true,
       lines = {
-        { id = "sq_default", text = "Then you've seen the Order at its best and watched it come apart, and I'm sorry. Keep the oath anyway; the Order was only ever the people who kept it." },
+        { id = "sq_default", text = "So you've seen the Order at its best and watched it come apart, and I'm sorry. Keep the oath anyway; the Order was only ever the people who kept it." },
       },
       choices = {
-        { text = "That's what I'm trying to do.", next = "BACK", reply = "Then you're keeping the Order alive, whether you know it or not. Light keep you.", fx = { affinity = 3, align = { light = 2 } } },
+        { text = "That's what I'm trying to do.", next = "BACK", reply = "You're keeping the Order alive, whether you know it or not. Light keep you.", fx = { affinity = 3, align = { light = 2 } } },
         { text = "The oath died with the Order, and I've let it go.", next = "BACK", reply = "I'm sorry to hear it, and I'll not argue with you. But I still keep mine, every morning.", fx = { align = { light = -2 } } },
         { text = "Some days it feels pointless.", next = "squire_point" },
       },

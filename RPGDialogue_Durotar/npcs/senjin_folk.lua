@@ -65,8 +65,8 @@ P:NPC {
           text = "An orc, come down from Razor Hill to the troll shore. Thrall's people keep their word to us, so Vornal keep his manners for you." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Speak up, the surf be loud and my ears be nearly as old as my eyes." },
-        { id = "h_again2", text = "Ask, ask. Vornal have more time than he have students." },
+        { id = "h_again", text = "Talk loud, mon; de surf be loud and my ears be nearly as old as my eyes." },
+        { id = "h_again2", text = "Vornal have more time dan he have students." },
       },
       choices = {
         { text = "You knew Zalazane before the madness, didn't you?", next = "dd_zalazane", when = { questDone = TODO_QUEST("Zalazane") } },
@@ -82,7 +82,7 @@ P:NPC {
 
     apprentice = {
       big = true,
-      lines = { { id = "ap_default", text = "Because no troll or orc worthy enough ever come forward, mon. They come for the potions and leave when the stirrin' get boring, and the stirrin' be the whole of it. Patience be the first ingredient, and nobody bring it." } },
+      lines = { { id = "ap_default", text = "Patience be the first ingredient, mon, and nobody ever bring it. They come for the potions and leave when the stirrin' get boring, and the stirrin' be the whole of it, so no troll or orc worthy enough ever come forward." } },
       choices = {
         { text = "Then you'll die with everything you know.", next = "ap_die" },
         { text = "A master should teach whoever comes. That's the duty.", next = "ap_die", fx = { align = { order = 1 } } },
@@ -254,7 +254,7 @@ P:NPC {
       },
       choices = {
         { text = "Better boars on the road than raptors at the gate.", next = "BACK", reply = "True enough, mon, a boar never take a child off the beach. I just say it so you know the land keeps its own books.", fx = { align = { order = -1 } } },
-        { text = "I'll take only what Sen'jin needs, then.", next = "BACK", reply = "Then you hunt the way my father taught me, and the spirits of the beasts will not hold it against you. Go well.", fx = { align = { order = 1 } } },
+        { text = "I'll take only what Sen'jin needs, then.", next = "BACK", reply = "My father taught me to hunt that way, and the spirits of the beasts will not hold it against you. Go well.", fx = { align = { order = 1 } } },
         { text = "I have another question for you, Vel'rin.", next = "BACK" },
       },
     },
@@ -274,8 +274,8 @@ P:NPC {
           text = "A hunter come to see the hide-man. You and me, we take from the land, so we know it be a debt and not a gift." },
       },
       again = {
-        { id = "h_again", text = "What else? De racks can wait a moment." },
-        { id = "h_again2", text = "Ask, mon. My hands be busy, my mouth be free." },
+        { id = "h_again", text = "De racks can wait a moment, mon. What you need?" },
+        { id = "h_again2", text = "My hands be busy, mon, but my mouth be free." },
       },
       choices = {
         { text = "The Bloodtalon raptors on the road are thinning out.", next = "dd_raptors", when = { killed = { name = "Bloodtalon", min = 20 } } },
@@ -290,7 +290,7 @@ P:NPC {
     },
 
     prey = {
-      lines = { { id = "pr_default", text = "Because the village grow, mon, and our needs grow faster than our stocks. Blankets, armor, tents, they all start as a tiger on the islands south of here, and right now there be more tigers than blankets." } },
+      lines = { { id = "pr_default", text = "More tigers than blankets right now, mon, that be the trouble. The village grow and our needs grow faster than our stocks, and blankets, armor, tents, they all start as a tiger on the islands south of here." } },
       choices = {
         { text = "Which islands?", next = "prey_isles" },
         { text = "I'll bring you furs.", next = "BACK", fx = { standing = { senjin = 1 } } },
@@ -436,8 +436,8 @@ P:NPC {
           text = "A tauren, with hands like anvils already. I would need twice the iron for your gauntlets, and the spirits tell me you would be worth it." },
       },
       again = {
-        { id = "h_again", text = "What else? The iron be listenin', and so be I." },
-        { id = "h_again2", text = "Speak, mon. The forge be patient today." },
+        { id = "h_again", text = "The iron be listenin', and so be I." },
+        { id = "h_again2", text = "De forge be patient today, mon." },
       },
       choices = {
         { text = "What makes your gauntlets brutal?", next = "gauntlets" },

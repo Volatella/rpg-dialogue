@@ -94,8 +94,8 @@ P:NPC {
           text = "The runecloth you brought went to the healers at the Valley of Honor this morning. They said it was the best weave they'd seen this season, and I didn't tell them it was yours, but I was proud of it." },
       },
       again = {
-        { id = "h_again", text = "What else? I've got counting to do." },
-        { id = "h_again2", text = "Go on, I'm listening while I fold." },
+        { id = "h_again", text = "I've got counting to do, so if there's more, say it." },
+        { id = "h_again2", text = "I can listen while I fold, so don't mind my hands." },
       },
       choices = {
         { text = "Who gets the cloth you collect?", next = "who" },
@@ -133,13 +133,13 @@ P:NPC {
       },
     },
     goblins = {
-      lines = { { id = "g_default", text = "Because the goblins sell it at goblin prices, {class}, and the Horde's purse isn't bottomless. Every bolt you donate is a bolt the quartermasters don't have to haggle for." } },
+      lines = { { id = "g_default", text = "Have you seen goblin prices, {class}? The Horde's purse isn't bottomless. Every bolt you donate is a bolt the quartermasters don't have to haggle for." } },
       choices = { { text = "Goblin prices. Say no more. Something else.", next = "BACK", fx = { learn = { "steamwheedle" } } } },
     },
     donors = {
       lines = { { id = "d_default", text = "Recognition, mostly, and I make sure the city knows whose cloth it was. Orgrimmar remembers the ones who gave, and it remembers the ones who could have and didn't." } },
       choices = {
-        { text = "I'd give without anyone knowing.", next = "BACK", reply = "Then you've a better heart than most who come to my door. I'll keep your name to myself, if that's what you want.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'd give without anyone knowing.", next = "BACK", reply = "A better heart than most who come to my door, that is. I'll keep your name to myself, if that's what you want.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "If I give, I want it known.", next = "BACK", reply = "Then give, and I'll see that Orgrimmar knows it. Pride's a fine reason to clothe a cold orc.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

@@ -63,13 +63,13 @@ P:NPC {
           text = "A Darkspear! You come a long way from the Echo Isles, cousin, and you come to see old Unbagwa. Sit, sit, the spirits like a troll's company." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? The spirits be listening, and so be Unbagwa." },
-        { id = "h_again2", text = "Ask Unbagwa more, mon, he don't mind." },
+        { id = "h_again", text = "De spirits be listening, mon, and so be Unbagwa." },
+        { id = "h_again2", text = "Unbagwa don't mind more questions, mon, he got plenty of answers." },
       },
       choices = {
         { text = "Who's the biggest gorilla in these parts?", next = "mokk" },
         { text = "How do you call the gorillas?", next = "calling" },
-        { text = "Why live out here alone?", next = "alone" },
+        { text = "Doesn't it get lonely out here?", next = "alone" },
         { text = "Do the apes ever hurt you?", next = "danger" },
         { text = "The spirits must tell you many things, Unbagwa.", next = "xshaman", when = { class = { "SHAMAN", "PRIEST" }, race = { "Troll", "Orc", "Tauren" } } },
         { text = "Let my beast stand guard.", next = "xhunter", when = { class = "HUNTER" } },
@@ -128,7 +128,7 @@ P:NPC {
 
     alone = {
       lines = {
-        { id = "al_default", text = "Because the spirits be loud here, and the people be quiet, and that be the best way round. The Skullsplitters and the Bloodscalps don't come in the valley, because the apes don't like them neither." },
+        { id = "al_default", text = "Lonely? No, mon. De spirits be loud here and de people be quiet, and dat be de best way round. De Skullsplitters and de Bloodscalps don't come in de valley. De apes don't like dem neither." },
       },
       choices = {
         { text = "The other tribes don't bother you?", next = "alone_tribes" },

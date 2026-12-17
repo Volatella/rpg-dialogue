@@ -58,7 +58,7 @@ P:NPC {
           text = "I've got a whole shelf of bottles now, hidden under the hay. Some of them are red and some are orange and one of them is a colour I don't have a name for yet." },
       },
       again = {
-        { id = "h_again", text = "What else? You can ask me anything, except where Daddy is." },
+        { id = "h_again", text = "You can ask me anything, except where Daddy is." },
         { id = "h_again2", text = "Do you want to talk more? Nobody ever wants to talk more." },
       },
       choices = {
@@ -171,14 +171,14 @@ P:NPC {
       },
       choices = {
         { text = "He's right. Wait until you're older.", next = "BACK", reply = "That's just what grown-ups always say, and then they never say when older is. I'm already taller than I was last summer, so it must be soon.", fx = { align = { light = 1 } } },
-        { text = "Don't wait for anyone. Learn it yourself.", next = "BACK", reply = "That's what I think too! I'll be the best alchemist in all of Westfall, and when Daddy sees, he'll be so surprised he'll drop his spoon.", fx = { align = { light = -1 } } },
+        { text = "Don't wait for anyone. Learn it yourself.", next = "BACK", reply = "I think so too! I'll be the best alchemist in all of Westfall, and when Daddy sees, he'll be so surprised he'll drop his spoon.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
 
     alchemy = {
       lines = {
-        { id = "al_default", text = "Because you put boring things in a bottle and they turn into something new! Flowers become medicine, and water turns red, and sometimes things fizz, and you never know what'll happen until you try." },
+        { id = "al_default", text = "Sometimes things fizz! You put boring things in a bottle and they turn into something new. Flowers become medicine, and water turns red, and you never know what'll happen until you try." },
         { id = "al_alch", when = { profession = "Alchemy" }, text = "You know, because you're one! Isn't it the best feeling when it changes colour? I nearly fell off the hay the first time." },
       },
       choices = {
@@ -198,7 +198,7 @@ P:NPC {
     },
     eyes = {
       lines = {
-        { id = "ey_default", text = "Because Daddy uses other ingredients, and murlocs are the strangest thing I've ever seen on the beach. I don't know what they'll do, so let's try the first thing that comes to mind, that's how you discover things!" },
+        { id = "ey_default", text = "Daddy uses all the ordinary ingredients, and murlocs are the strangest thing I've ever seen on the beach! I don't know what their eyes will do, so let's try the first thing that comes to mind. That's how you discover things!" },
       },
       choices = {
         { text = "That's how real alchemists work.", next = "BACK", fx = { affinity = 1 } },
@@ -240,7 +240,7 @@ P:NPC {
       },
       choices = {
         { text = "The nobles didn't take everything. The bandits did.", next = "BACK", reply = "Daddy says that too, sometimes, when he's cross about the bandits. I hide when they go past the barn, and I'm very good at hiding.", fx = { align = { order = 1 } } },
-        { text = "Your daddy's right. The nobles failed Westfall.", next = "BACK", reply = "That's what I said, wasn't it? When I'm a famous alchemist, I'll make a potion that makes nobles nice, and then everybody can come back.", fx = { align = { order = -1 } } },
+        { text = "Your daddy's right. The nobles failed Westfall.", next = "BACK", reply = "See? I said so! When I'm a famous alchemist, I'll make a potion that makes nobles nice, and then everybody can come back.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },

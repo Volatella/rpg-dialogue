@@ -42,7 +42,7 @@ P:NPC {
       },
     },
     rv_ashe2 = {
-      lines = { { id = "rva2_1", text = "Because they believe the voice can find them through it, and a man who loses his charm thinks he's been abandoned. Take one away and the prisoner either weeps or talks, and I've learned to wait and see which." } },
+      lines = { { id = "rva2_1", text = "Take one away and the prisoner either weeps or talks; I've learned to wait and see which. They believe the voice can find them through it, and a man who loses his charm thinks he's been abandoned." } },
       choices = {
         { text = "So the charm is your best tool.", next = "BACK", reply = "One of them. Silence is still the best, but the charm helps it along." },
         { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "twilights_hammer" } } },
@@ -76,7 +76,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask carefully; I'll remember how you asked." },
-        { id = "h_again2", text = "Go on. I've time, if you have answers." },
+        { id = "h_again2", text = "I've time, if you have answers." },
       },
       choices = {
         { text = "Even a cultist deserves fair treatment once he's captured.", next = "BACK", reply = "Fair, yes, and patient. Frightened men lie, and a man who's been treated fairly tells me more.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -128,7 +128,7 @@ P:NPC {
       lines = { { id = "ck_default", text = "I turned one, once, for a week or so, until the voice he'd been hearing came back and he stopped speaking to me at all. I don't try as hard now, and I'm not proud of that." } },
       choices = {
         { text = "Keep trying. Every one saved matters.", next = "BACK", reply = "I will, though it costs me more each time one slips back to the voice. You're kinder than most who stand in this room.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Don't. Get what you need and be done with them.", next = "BACK", reply = "That's what my superiors say, and some nights I'm tempted. But a confession is worth less than a man who stops listening to that voice.", fx = { align = { light = -1 } } },
+        { text = "Don't. Get what you need and be done with them.", next = "BACK", reply = "My superiors say the same, and some nights I'm tempted. But a confession is worth less than a man who stops listening to that voice.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
     },
 
     whisper = {
-      lines = { { id = "wh_default", text = "Then you'll understand why I don't like the sound of it. The prisoners won't name what speaks to them, and when I press them, they laugh, and that's the only time any of them laugh." } },
+      lines = { { id = "wh_default", text = "You'll understand why I don't like the sound of it. The prisoners won't name what speaks to them, and when I press them, they laugh, and that's the only time any of them laugh." } },
       choices = {
         { text = "Whatever it is, it isn't the Light.", next = "BACK", fx = { trait = { pious = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },

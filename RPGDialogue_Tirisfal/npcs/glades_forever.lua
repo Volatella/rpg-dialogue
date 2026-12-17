@@ -56,8 +56,8 @@ P:NPC {
           text = "You met Leonid, then. He'll have told you what that keep means to him, and I'll only say that he doesn't tell everyone." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak quietly, mind." },
-        { id = "h_again2", text = "Ask, then, and keep an eye on the treeline while you do." },
+        { id = "h_again", text = "Something more? Speak quietly, mind." },
+        { id = "h_again2", text = "Keep an eye on the treeline while you talk." },
       },
       choices = {
         { text = "Why is the Argent Dawn in Tirisfal?", next = "why" },
@@ -157,7 +157,7 @@ P:NPC {
     },
     willing = {
       lines = {
-        { id = "wi_default", text = "Because Kel'Thuzad promised them they'd never die, and the plague showed them what dying looked like. I was there when the grain went bad in the north, {class}, and I've no sympathy left for anyone who saw that and decided they'd like to be on the winning side." },
+        { id = "wi_default", text = "I was there when the grain went bad in the north, {class}. Kel'Thuzad promised them they'd never die, the plague showed them what dying looked like, and I've no sympathy left for anyone who saw that and decided they'd like to be on the winning side." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -256,8 +256,8 @@ P:NPC {
           text = "The ruins have been quiet since Rath'mael fell, too quiet for my liking. I keep wondering who he was taking his orders from." },
       },
       again = {
-        { id = "h_again", text = "What else? The road won't watch itself." },
-        { id = "h_again2", text = "Ask, then, and quickly." },
+        { id = "h_again", text = "The road won't watch itself, so make it brief." },
+        { id = "h_again2", text = "Make it quick." },
       },
       choices = {
         { text = "What did your report say?", next = "report" },
@@ -308,7 +308,7 @@ P:NPC {
         { id = "d_default", text = "Dillinger says a great many things, most of them in writing and all of them demanding reinforcements. He's not a fool, but he sees a corpse on the road and assumes it walked in through the front door. Which of us do you believe?" },
       },
       choices = {
-        { text = "Dillinger. Trust the walls' reports, not hunches.", next = "BACK", reply = "Then you're in good company, because the Bulwark thinks the same. I'll keep my hunches to myself until I can put a name to one of them.", fx = { align = { order = 1 } } },
+        { text = "Dillinger. Trust the walls' reports, not hunches.", next = "BACK", reply = "The Bulwark thinks the same, so you're in good company. I'll keep my hunches to myself until I can put a name to one of them.", fx = { align = { order = 1 } } },
         { text = "You. Something here is working against us.", next = "BACK", reply = "Thank you, and keep your voice down when you say it. Whoever it is, I'd rather they didn't know we're both watching.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -460,7 +460,7 @@ P:NPC {
       },
       choices = {
         { text = "A guard who gives directions keeps the road orderly. I respect that.", next = "BACK", reply = "Thank you. Most people treat me like a signpost with a complaint, and they're half right.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Roads are for following your own nose, not some guard's directions.", next = "BACK", reply = "Then your nose will lead you into a Scarlet camp, and I'll not be the one to fetch you out.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Roads are for following your own nose, not some guard's directions.", next = "BACK", reply = "Your nose will lead you into a Scarlet camp, and I'll not be the one to fetch you out.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What comes down the road that shouldn't?", next = "road2" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -494,7 +494,7 @@ P:NPC {
     },
     inside = {
       lines = {
-        { id = "in_default", text = "Then you know more of it than I do, and I'd sooner not hear the details. I knew that house by sight when it had lamps in the windows, and I'd like to keep it that way in my head while I stand here looking at it." },
+        { id = "in_default", text = "You know more of it than I do, and I'd sooner not hear the details. I knew that house by sight when it had lamps in the windows, and I'd like to keep it that way in my head while I stand here looking at it." },
       },
       choices = {
         { text = "I'll say only that it's quieter now.", next = "BACK", reply = "Quieter will do. Thank you for that, and for not saying more.", fx = { affinity = 1 } },
@@ -512,8 +512,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm on duty, so be quick about it." },
-        { id = "h_again2", text = "Go on, then. The bridge isn't going anywhere, and neither am I." },
-        { id = "h_again3", text = "What else? Ask it plainly and I'll answer it plainly." },
+        { id = "h_again2", text = "The bridge isn't going anywhere, and neither am I." },
+        { id = "h_again3", text = "Put it plainly and I'll answer it plainly." },
       },
       choices = {
         { text = "Why guard a bridge out here?", next = "post" },
@@ -530,7 +530,7 @@ P:NPC {
     },
     post = {
       lines = {
-        { id = "p_default", text = "Because whatever comes out of that manor has to cross somewhere, and better here than in Brill's square. It's a dull posting, which is exactly how I like it, and the day it stops being dull you'll hear me shouting from the town hall." },
+        { id = "p_default", text = "Dull, and I like it that way. Whatever comes out of that manor has to cross somewhere, better here than in Brill's square, and the day it stops being dull you'll hear me shouting from the town hall." },
       },
       choices = {
         { text = "I'll listen for you.", next = "BACK", fx = { affinity = 1 } },
@@ -673,7 +673,7 @@ P:NPC {
           text = "Their friars and zealots carry satchels with their deployment orders. Bring a copy to Deathguard Billmuth at Bandarion Keep, and he'll take it from there, so we can warn the Deathguard and set an ambush of our own." },
       },
       again = {
-        { id = "h_again", text = "Go on, but quietly. Sound carries in the Glades, and so do the things that hear it." },
+        { id = "h_again", text = "Quietly, if you've more. Sound carries in the Glades, and so do the things that hear it." },
       },
       choices = {
         { text = "What happened to you here?", next = "what" },
@@ -721,7 +721,7 @@ P:NPC {
         { id = "s_default", text = "Somebody had to slow them down, and Billmuth is a better runner than a fighter, bless him. I'd do it again, though I'd prefer to pick a spot with fewer spiders. Would you have stayed?" },
       },
       choices = {
-        { text = "Yes. You don't leave a friend behind.", next = "BACK", reply = "Then you'd have been good company out there, spiders and all. Billmuth would say the same, if he ever stopped apologising long enough.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Yes. You don't leave a friend behind.", next = "BACK", reply = "You'd have been good company out there, spiders and all. Billmuth would say the same, if he ever stopped apologising long enough.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "No. One dead scout is better than two.", next = "BACK", reply = "That's the sensible answer, and I'd likely tell a recruit the same. But sensible doesn't keep you warm at night, even when you're dead.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -884,8 +884,8 @@ P:NPC {
           text = "I hear the Scarlets meant to set this tower alight to draw off Brill's guards. I'd have seen them coming, of course, but I'm glad somebody read their orders first." },
       },
       again = {
-        { id = "h_again", text = "What else? I've nothing but time until the next ship." },
-        { id = "h_again2", text = "Go on. If the ship comes in while you're asking, I'll only be surprised." },
+        { id = "h_again", text = "I've nothing but time until the next ship." },
+        { id = "h_again2", text = "If the ship comes in while you're asking, I'll only be surprised." },
         { id = "h_again3", text = "Was there more? I can talk and watch the sky at once; it's most of what I do." },
       },
       choices = {
@@ -903,7 +903,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "w_default", text = "Because everything that comes into Tirisfal that isn't dead or Scarlet comes through this tower now. Orcs, trolls, goblins, crates of who knows what, and the odd tauren looking green about the horns, and I like to see the world arrive, since I don't much fancy going out to meet it." },
+        { id = "w_default", text = "Orcs, trolls, goblins, crates of who knows what, and the odd tauren looking green about the horns! Everything that comes into Tirisfal that isn't dead or Scarlet comes through this tower now, and I like to see the world arrive, since I don't much fancy going out to meet it." },
       },
       choices = {
         { text = "I can see the appeal. Something else.", next = "BACK" },
@@ -1044,7 +1044,7 @@ P:NPC {
     },
     ring = {
       lines = {
-        { id = "rg_default", text = "Then you can tell me something I've always wondered. All of Tirisfal is sick, the trees and the beasts and the soil, and yet that one ring of mushrooms is as bright as a spring morning. Is it the faerie dragons who keep it so?" },
+        { id = "rg_default", text = "Oh, good, perhaps you can tell me something I've always wondered. All of Tirisfal is sick, the trees and the beasts and the soil, and yet that one ring of mushrooms is as bright as a spring morning. Is it the faerie dragons who keep it so?" },
       },
       choices = {
         { text = "They may. Such creatures carry a little of the Dream.", next = "BACK", reply = "A little of the Dream, here, in Tirisfal. Do you hear that, Max? I knew it was more than mushrooms.", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -1059,9 +1059,9 @@ P:NPC {
           text = "A druid, in the Whispering Forest! You'll have heard the faerie dragons singing by the mushroom ring, I hope, because I've never been able to explain it to anyone who hasn't." },
       },
       again = {
-        { id = "h_again", text = "What else? Max is patient, and so am I." },
-        { id = "h_again2", text = "Go on, we've nowhere to be until Max decides it's time for his walk." },
-        { id = "h_again3", text = "Ask anything you like. It's a treat to have a visitor who isn't a deer." },
+        { id = "h_again", text = "Max is patient, and so am I, so take your time." },
+        { id = "h_again2", text = "We've nowhere to be until Max decides it's time for his walk." },
+        { id = "h_again3", text = "It's a treat to have a visitor who isn't a deer." },
       },
       choices = {
         { text = "A living dog, with a Forsaken?", next = "max" },
@@ -1196,7 +1196,7 @@ P:NPC {
       },
       choices = {
         { text = "A soldier tells his comrade the truth, even when it stings.", next = "BACK", reply = "I tell Rickard the truth every day, and it stings him every day. It's how we've lasted.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Tell your comrades what they want to hear. Morale matters more than truth.", next = "BACK", reply = "Then you've never stood a wall with Rickard, because he'd see through you in a heartbeat, one eye or not.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Tell your comrades what they want to hear. Morale matters more than truth.", next = "BACK", reply = "Try that on Rickard and he'll see through you in a heartbeat, one eye or not.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "So which is it, pity or blessing?", next = "dawn2" },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1245,9 +1245,9 @@ P:NPC {
           text = "One of the living, out at the Bulwark. Keep a cloth over your mouth when the wind blows from the east; whatever's over there doesn't need to breathe, and you do." },
       },
       again = {
-        { id = "h_again", text = "What else? Rickard's watching the road, so I've time." },
-        { id = "h_again2", text = "Go on. If anything moves out there, Rickard will say so before I do." },
-        { id = "h_again3", text = "Ask, then. It's a long watch and I've said everything to Rickard twice." },
+        { id = "h_again", text = "Rickard's watching the road, so I've time." },
+        { id = "h_again2", text = "Rickard will shout if anything moves out there, so carry on." },
+        { id = "h_again3", text = "This is a long watch, and I've said everything to Rickard twice." },
       },
       choices = {
         { text = "What's the Bulwark like?", next = "wall" },
@@ -1421,8 +1421,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Stay on my good side." },
-        { id = "h_again2", text = "Go on. I can listen with both ears, at least." },
-        { id = "h_again3", text = "What else? Keep your voice down a little, I'm watching that ridge." },
+        { id = "h_again2", text = "I can listen with both ears, at least." },
+        { id = "h_again3", text = "Keep your voice down a little; I'm watching that ridge." },
       },
       choices = {
         { text = "What happened to your eye?", next = "eye" },
@@ -1480,7 +1480,7 @@ P:NPC {
       },
       choices = {
         { text = "Honest ones. I say what I mean.", next = "BACK", reply = "A rare thing in Brill, and Adelbert would call you a fool for it. I'll take a friend who tells me the truth, though I'd not say no to a few insults besides.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The other kind. Honesty's overrated, if you ask me.", next = "BACK", reply = "Then you and Adelbert will get on splendidly, and I'll be the one stuck listening to the pair of you. Mind the old goat doesn't steal your boots.", fx = { align = { honor = -1 } } },
+        { text = "The other kind. Honesty's overrated, if you ask me.", next = "BACK", reply = "Oh, you and Adelbert will get on splendidly, and I'll be the one stuck listening to the pair of you. Mind the old goat doesn't steal your boots.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1573,7 +1573,7 @@ P:NPC {
       },
     },
     goblins = {
-      lines = { { id = "g1_default", text = "Because they'll sell a seat to anyone with gold, and I'd rather not find out the hard way who bought one. They've been honest enough with us so far, and I intend to keep it that way by watching." } },
+      lines = { { id = "g1_default", text = "Gold buys a seat on a goblin zeppelin, and I'd rather not find out the hard way who bought one. They've been honest enough with us so far, and I intend to keep it that way by watching." } },
       choices = {
         { text = "A goblin's loyalty is only as good as the pay.", next = "BACK", reply = "Exactly so, and the Dark Lady pays well, which is the only reason I sleep at all.", fx = { align = { order = 1 } } },
         { text = "They've earned some trust by now, surely.", next = "BACK", reply = "Trust is for the living, friend, and I'm not one of those any more.", fx = { align = { order = -1 } } },
@@ -1661,7 +1661,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? Time weighs little on me, so ask what you will." },
-        { id = "h_again2", text = "Speak, then. The ring is quiet, and I would welcome a voice." },
+        { id = "h_again2", text = "The ring is quiet, and I would welcome a voice." },
       },
       choices = {
         { text = "What oath binds you here?", next = "oath" },
@@ -1687,7 +1687,7 @@ P:NPC {
       big = true,
       lines = { { id = "r_default", text = "Only the one I swore to, I think, or the Light itself, and neither has come. Tell me truly, traveller, would you keep an oath to the dead?" } },
       choices = {
-        { text = "An oath is an oath, whoever made it and whoever's left.", next = "BACK", reply = "Then you understand me, and I am glad of it, though I would not wish my vigil on you.", fx = { align = { honor = 1 } } },
+        { text = "An oath is an oath, whoever made it and whoever's left.", next = "BACK", reply = "You understand me, and I am glad of it, though I would not wish my vigil on you.", fx = { align = { honor = 1 } } },
         { text = "No. The dead can't hold you to anything.", next = "BACK", reply = "Perhaps not, but I cannot unswear it, and so here I remain.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

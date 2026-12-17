@@ -44,8 +44,8 @@ P:NPC {
           text = "I fought orcs once, in the Second War, and I thought I'd never want one standing in my town. Yet here you are, and the Scourge is the enemy we share, so I've no quarrel left in me." },
       },
       again = {
-        { id = "h_again", text = "Ask what you like. I've had nobody to talk to for years but the dead, and they're poor company." },
-        { id = "h_again2", text = "Go on, friend. Pamela's busy with her doll, so I've a little time." },
+        { id = "h_again", text = "I've had nobody to talk to for years but the dead, and they're poor company." },
+        { id = "h_again2", text = "Pamela's busy with her doll, friend, so I've a little time." },
       },
       choices = {
         { text = "Pamela's been waiting for you.", next = "pamela" },
@@ -183,14 +183,14 @@ P:NPC {
     },
 
     risen = {
-      lines = { { id = "ri_default", text = "Then you know there's no word for it, being a passenger in your own bones. How did you get yourself back, if you don't mind my asking?" } },
+      lines = { { id = "ri_default", text = "You know, then. There's no word for it, being a passenger in your own bones. How did you get yourself back, if you don't mind my asking?" } },
       choices = {
         { text = "The Banshee Queen broke the Lich King's hold.", next = "risen_queen" },
         { text = "I clawed my way back. Nobody gave it to me.", next = "risen_queen", fx = { trait = { proud = 1 } } },
       },
     },
     risen_queen = {
-      lines = { { id = "rq_default", text = "Then you were luckier than me, though I suppose I'm lucky now too, in my way. Be gentle with yourself, friend, because nobody else out here will be." } },
+      lines = { { id = "rq_default", text = "Luckier than me, though I suppose I'm lucky now too, in my way. Be gentle with yourself, friend, because nobody else out here will be." } },
       choices = {
         { text = "And you, Joseph.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

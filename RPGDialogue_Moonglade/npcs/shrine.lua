@@ -60,8 +60,8 @@ P:NPC {
           text = "The halves join, and the pendant is whole. Go to Dendrite with it; he'll teach you the shape, and you'll never fear deep water again." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, and keep your voice low." },
-        { id = "h_again2", text = "Go on. The shrine can bear a few more questions." },
+        { id = "h_again", text = "Keep your voice low, if there is more." },
+        { id = "h_again2", text = "The shrine can bear a few more questions." },
       },
       choices = {
         { text = "Whose shrine is this?", next = "shrine" },
@@ -85,7 +85,7 @@ P:NPC {
     },
     peace = {
       lines = {
-        { id = "p_default", text = "Because the Circle wills it, and because the wardens make sure of it. Horde and Alliance both come here, and whatever they do to each other in Ashenvale, here they lay it down or the wardens lay them down." },
+        { id = "p_default", text = "What the Circle wills, the wardens make certain of. Horde and Alliance both come here, and whatever they do to each other in Ashenvale, here they lay it down, or the wardens lay them down." },
       },
       choices = {
         { text = "Does that peace ever break?", next = "peace_break" },

@@ -86,8 +86,8 @@ P:NPC {
         { id = "h_gnome", when = { race = "Gnome" }, text = "Auctioneer Buckler, at yer service! I'll lean down so ye needn't shout, friend gnome, for Lympkin tells me the counter's a wee bit high for yer folk." },
       },
       again = {
-        { id = "h_again", text = "What else can I call for ye?" },
-        { id = "h_again2", text = "Go on, then, the hall's nae quiet but I can hear ye, an' I'll answer louder than ye asked." },
+        { id = "h_again", text = "Another lot for the calling? Let's hear it!" },
+        { id = "h_again2", text = "The hall's nae quiet but I can hear ye, an' I'll answer louder than ye asked." },
         { id = "h_again_x0", when = { profession = "Mining" }, text = "Back with more bars, miner? Bring them here, and let the hall decide what they're worth." },
       },
       choices = {
@@ -139,7 +139,7 @@ P:NPC {
       },
     },
     ashamed = {
-      lines = { { id = "xashamed_default", text = "Because I could have called it closed sooner and let the lad keep his coin. Redmuse says a bidder's pride is his own lookout, and I say an auctioneer ought to cool a hot head now and then. Who's right?" } },
+      lines = { { id = "xashamed_default", text = "Who's right, do you think? Redmuse says a bidder's pride is his own lookout, and I say an auctioneer ought to cool a hot head now and then. I could have called it closed sooner and let the lad keep his coin." } },
       choices = {
         { text = "Cool them down. A fair hall protects its bidders.", next = "BACK", reply = "Aye, that's my conscience talking too. I'll mind it next time, though it'll cost me a grand afternoon.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "A bidder's pride is his own business.", next = "BACK", reply = "That's Redmuse's view, and she's kept this hall afloat longer than I have. Still, I'll not sleep easier for it.", fx = { align = { honor = -1 } } },
@@ -345,7 +345,7 @@ P:NPC {
   nodes = {
     q4_twice = {
       lines = {
-        { id = "q4_twice_l", text = "Because the first count tells ye what's there, an' the second tells ye whether ye were payin' attention the first time. In forty years they've never disagreed, which means the second count has never been needed, an' I'll never stop doin' it." },
+        { id = "q4_twice_l", text = "Forty years, an' the two counts have never once disagreed, which means the second has never been needed, an' I'll never stop doin' it. The first count tells ye what's there, an' the second tells ye whether ye were payin' attention the first time." },
       },
       choices = {
         { text = "That seems a waste of time.", next = "q4_twice2" },
@@ -405,7 +405,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there somethin' further? State it plain, an' I'll write it down." },
-        { id = "h_again2", text = "Go on, and I'll mark my place in the ledger." },
+        { id = "h_again2", text = "I'll mark my place in the ledger. Now, your question?" },
       },
       choices = {
         { text = "Never a single coin lost?", next = "lost" },
@@ -575,8 +575,8 @@ P:NPC {
         { id = "h_default", text = "Barrus is the name, and fishin' is the game. The goblins of Booty Bay are holdin' a grand contest along the Stranglethorn coast, and I'm here to see that Ironforge sends its best poles south." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell ye? I've fliers enough for the whole Commons." },
-        { id = "h_again2", text = "Go on, ask, for I could talk fish all day." },
+        { id = "h_again", text = "Fliers enough for the whole Commons, an' fish talk enough for the whole city!" },
+        { id = "h_again2", text = "Don't be shy, for I could talk fish all day." },
       },
       choices = {
         { text = "Could I get a fishing flier?", next = "flier" },
@@ -683,7 +683,7 @@ P:NPC {
     },
     q4_measure2 = {
       lines = {
-        { id = "q4_measure2_l", text = "Then you want a staff about two hands taller than you, with the weight a little lower than the grand ones, so you can swing it when the spell runs dry. I'd put the balance point eight fingers below your grip, which I've written down, and I'll remember it." },
+        { id = "q4_measure2_l", text = "You want a staff about two hands taller than you, with the weight a little lower than the grand ones, so you can swing it when the spell runs dry. I'd put the balance point eight fingers below your grip, which I've written down, and I'll remember it." },
       },
       choices = {
         { text = "Eight fingers below. I'll look for that.", next = "BACK", reply = "Bring it to me first and I'll check it. Most of them are lying." },
@@ -730,7 +730,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because spells run out, and troggs, in my experience, do not. I watched some very fine arcanists in Gnomeregan discover that at the worst possible moment, so now I sell the remedy." } },
+      lines = { { id = "w_default", text = "I watched some very fine arcanists in Gnomeregan discover this at the worst possible moment: spells run out, and troggs, in my experience, do not. So now I sell the remedy." } },
       choices = { { text = "A hard way to learn it. Something else.", next = "BACK" } },
     },
     staff = {
@@ -830,7 +830,7 @@ P:NPC {
       },
       choices = {
         { text = "Wise not to look.", next = "BACK", reply = "That's the cavern's whole philosophy, really. I fit right in." },
-        { text = "I'd want to know what it's for.", next = "BACK", reply = "Then you'd never sell anything down here!" },
+        { text = "I'd want to know what it's for.", next = "BACK", reply = "Ha! You'd never sell anything down here!" },
       },
     },
     q4_own = {
@@ -873,8 +873,8 @@ P:NPC {
         { id = "h_default", text = "I'm Binny Springblade, and no, I didn't choose the name to suit the shop, though I admit it's a happy coincidence. Hjoldir forges and sells the blades, and I keep thinking of ways to improve them, which he bears very patiently." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I've plenty of opinions left." },
-        { id = "h_again2", text = "Go on, I can talk and fiddle at once." },
+        { id = "h_again", text = "Plenty of opinions left in me, so pick a topic." },
+        { id = "h_again2", text = "I can talk and fiddle at once, so ask." },
       },
       choices = {
         { text = "How would you improve a dagger?", next = "improve" },
@@ -1202,7 +1202,7 @@ P:NPC {
         { id = "h_default", text = "Bromiir Ormsen, heavy armour. A dwarf who goes to war without good steel on his back comes home on a shield, so I sell the steel and I sleep well at night." },
       },
       again = {
-        { id = "h_again", text = "What else? Stand up straight while ye ask, an' I'll tell ye what plate ye're fit for." },
+        { id = "h_again", text = "Stand up straight while ye ask, an' I'll tell ye what plate ye're fit for." },
         { id = "h_again2", text = "Aye, go on, {class}, an' straighten yer shoulders while ye ask." },
       },
       choices = {

@@ -91,8 +91,8 @@ P:NPC {
           text = "You're a bit new to be out here, aren't you? The Crag's full of goblins with axes, so come back when you're a little more explosion-proof." },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk and calibrate at the same time, mostly, with about a seven percent margin for error." },
-        { id = "h_again2", text = "Go on, go on! Questions are good for the brain, and the brain is good for detonators." },
+        { id = "h_again", text = "I can talk and calibrate at the same time, mostly, with about a seven percent margin for error." },
+        { id = "h_again2", text = "Questions are good for the brain, and the brain is good for detonators! Ask!" },
       },
       choices = {
         { text = "What is the Enlightened Assembly?", next = "eaaaes" },
@@ -185,7 +185,7 @@ P:NPC {
     },
     lomac_why = {
       lines = {
-        { id = "lw_default", text = "Because I owe him money, a little, and a workbench, a slightly larger amount. Don't mention the workbench, actually." },
+        { id = "lw_default", text = "Money, mostly. I owe him a little, plus a workbench, which is a slightly larger amount. Don't mention the workbench, actually." },
       },
       choices = {
         { text = "My lips are sealed.", next = "BACK", fx = { affinity = 1, trait = { discreet = 1 } } },
@@ -271,8 +271,8 @@ P:NPC {
           text = "This should be more than enough for Gaxim to learn how the treants were corrupted. I'll take it to him now, and pray the answer is something we can mend." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? The valley's quiet for now, though the smoke still hangs where the old trees stood." },
-        { id = "h_again2", text = "Go on. I'll keep one eye on the Crag while we talk." },
+        { id = "h_again", text = "The valley's quiet for now, {class}, though the smoke still hangs where the old trees stood." },
+        { id = "h_again2", text = "I'll keep one eye on the Crag while we talk." },
       },
       choices = {
         { text = "What happened to the Charred Vale?", next = "vale" },
@@ -327,7 +327,7 @@ P:NPC {
       },
       choices = {
         { text = "Then hunt the goblins too. They earned it.", next = "BACK", reply = "They earned it, and I've been tempted more nights than I'd admit. But the Sentinels need me with the trees, not chasing torches.", fx = { align = { light = -1 } } },
-        { text = "Mend the land first. Vengeance can wait.", next = "BACK", reply = "That's what I tell myself every morning, and I'm glad to hear it from someone else. The goblins will still be there when the saplings are standing.", fx = { align = { light = 1 } } },
+        { text = "Mend the land first. Vengeance can wait.", next = "BACK", reply = "I tell myself so every morning, and I'm glad to hear it from someone else. The goblins will still be there when the saplings are standing.", fx = { align = { light = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -363,7 +363,7 @@ P:NPC {
     },
     thenysil = {
       lines = {
-        { id = "th_default", text = "Then you know she worries too much and laughs too little, and that she's the best friend I have. Tell her I'm well, and that the gnome hasn't blown me up yet." },
+        { id = "th_default", text = "You know she worries too much and laughs too little, and that she's the best friend I have. Tell her I'm well, and that the gnome hasn't blown me up yet." },
       },
       choices = {
         { text = "I'll tell her.", next = "BACK", fx = { affinity = 2 } },

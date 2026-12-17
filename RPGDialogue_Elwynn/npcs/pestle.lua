@@ -57,7 +57,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Willow bark and a little peacebloom, steeped strong, though it tastes like a boot. Most warriors would sooner limp than drink it, and that's warriors for you." } },
       choices = {
-        { text = "I'll drink it, taste and all.", next = "BACK", reply = "Then you're braver than most warriors I've met. Hold your nose and swallow fast.", fx = { align = { order = 1 } } },
+        { text = "I'll drink it, taste and all.", next = "BACK", reply = "Braver than most warriors I've met, you are. Hold your nose and swallow fast.", fx = { align = { order = 1 } } },
         { text = "I'll limp, thank you.", next = "BACK", reply = "Most do, and I'll not take it personally. The bottle will be here when the limp gets worse.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -79,14 +79,14 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Tinctures for sleeping and salves for climbing, mostly, which is all I'll admit to with the Guard so thin on the ground. I sell them to anyone who asks, but I'd like to think they're used on Defias rather than farmers." } },
       choices = {
         { text = "They'll only be used on the Defias, Pestle.", next = "BACK", reply = "I'll hold you to that, and I'll sleep better for it. Use them well.", fx = { align = { honor = 1 } } },
-        { text = "Use is the buyer's business, not the seller's.", next = "BACK", reply = "That's what the Defias say, I expect, and I'd rather not be in their company. I'll keep asking anyway.", fx = { align = { honor = -1 } } },
+        { text = "Use is the buyer's business, not the seller's.", next = "BACK", reply = "The Defias say the same, I expect, and I'd rather not be in their company. I'll keep asking anyway.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
       lines = { { id = "dq_default", text = "Peacebloom and silverleaf, mostly, though I've heard of a kaldorei herb that only grows under moonlight. I'd give a month's takings for a single leaf." } },
       choices = {
-        { text = "The forest gives freely if you ask well.", next = "BACK", reply = "That's what I've always heard, and I'll try asking more nicely. Thank you.", fx = { align = { honor = 1 } } },
+        { text = "The forest gives freely if you ask well.", next = "BACK", reply = "So I've always heard, and I'll try asking more nicely. Thank you.", fx = { align = { honor = 1 } } },
         { text = "Pick what you can. The forest won't miss it.", next = "BACK", reply = "It'll miss it in a few years, if everybody thinks that way. I'll pick carefully, at least.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

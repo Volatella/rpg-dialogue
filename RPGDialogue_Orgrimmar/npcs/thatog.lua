@@ -59,8 +59,8 @@ P:NPC {
           text = "The boy's put on weight, you know, and his arms are getting thick. He'll be stronger than me one day, and he'll owe some of that to Borstan's sandwiches and to you." },
       },
       again = {
-        { id = "h_again", text = "What else? The work keeps, for a little while." },
-        { id = "h_again2", text = "Go on, ask. I'm only counting buckles." },
+        { id = "h_again", text = "The work keeps, for a little while. What else did you want?" },
+        { id = "h_again2", text = "I'm only counting buckles. What is it?" },
         { id = "h_again3", text = "Anything more? I'll keep one eye on the window while we talk." },
       },
       choices = {
@@ -109,7 +109,7 @@ P:NPC {
     discipline = {
       big = true,
       lines = {
-        { id = "dc_default", text = "Because a Horde child grows up into a Horde warrior, and warriors who don't listen get killed. But he's free, which I never was at his age, and when I see him run I can't bring myself to call him back. What would you do with him?" },
+        { id = "dc_default", text = "He's free, which I never was at his age. When I see him run I can't bring myself to call him back. But a Horde child grows up into a Horde warrior, and warriors who don't listen get killed. What would you do with him?" },
       },
       choices = {
         { text = "Teach him to obey now, and the world won't have to.", next = "BACK", reply = "Maybe you're right, and it's what my own trainers would have said. I'll try, though it'll break something in me to do it.", fx = { align = { order = 1 } } },
@@ -184,7 +184,7 @@ P:NPC {
         { id = "wh_default", text = "Some of the young ones on the Drag say an orc who doesn't fight is half an orc, and they say it loudly near my window. I think they've never seen what the fighting cost. Which of us is right, do you think?" },
       },
       choices = {
-        { text = "You've served. Let the loud ones earn their scars first.", next = "BACK", reply = "That's what I tell myself, and it's good to hear it from someone else. Let them earn their scars, and then we'll talk.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "You've served. Let the loud ones earn their scars first.", next = "BACK", reply = "It's good to hear it from someone else, for I've said it to myself often enough. Let them earn their scars, and then we'll talk.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "They're right. An orc should be ready to fight.", next = "BACK", reply = "Maybe they are, and I'll be ready if the Horde calls. But I'll pray it calls them first, and not my boy.", fx = { align = { honor = -1 } } },
         { text = "I'd rather not take sides on that.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
@@ -240,7 +240,7 @@ P:NPC {
     -- Who the player is
     x_camps = {
       lines = {
-        { id = "xc_default", text = "Then you know why I fuss. You'll remember the thin soup and the guards who laughed, and you'll know why I can't bear an empty plate even when the plate belongs to a boy who's simply having too much fun." },
+        { id = "xc_default", text = "You know why I fuss. You'll remember the thin soup and the guards who laughed, and you'll know why I can't bear an empty plate even when the plate belongs to a boy who's simply having too much fun." },
       },
       choices = {
         { text = "I remember. Let him have his fun, Thatog.", next = "BACK", fx = { affinity = 2 } },
@@ -258,7 +258,7 @@ P:NPC {
     },
     x_tauren = {
       lines = {
-        { id = "xt_default", text = "Go on, then. Your people have raised children on the plains for longer than mine have had a home, so I'll listen, as long as the thought isn't that I should shout less." },
+        { id = "xt_default", text = "Your people have raised children on the plains for longer than mine have had a home, so I'll listen, as long as the thought isn't that I should shout less." },
       },
       choices = {
         { text = "Our young eat with the herd. Make the meal a gathering.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },

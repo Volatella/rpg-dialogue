@@ -97,7 +97,7 @@ P:Pool {
   },
   choices = {
     { text = "The Kirin Tor know best. Trust their rebuilding.", next = "END", reply = "I hope you're right. They've rebuilt the walls, at least, and walls are a start.", fx = { align = { order = 1 } } },
-    { text = "Don't wait on the magi. Rebuild your own street.", next = "END", reply = "That's what my husband says. He's been laying cobbles on our corner every night.", fx = { align = { order = -1 } } },
+    { text = "Don't wait on the magi. Rebuild your own street.", next = "END", reply = "Bless you. My husband's been laying cobbles on our corner every night, and nobody asked him to.", fx = { align = { order = -1 } } },
     { text = "Take care.", next = "END" },
     { text = "The Light keep you and yours.", next = "END", when = { class = "PRIEST" }, fx = { trait = { kind = 1 } } },
   },
@@ -183,7 +183,7 @@ P:Pool {
   },
   choices = {
     { text = "Some knowledge should stay locked away.", next = "END", reply = "My master would agree with you. I'm not sure I do, but I'll keep the forbidden shelf shut.", fx = { align = { light = 1 } } },
-    { text = "Knowledge is for everyone. Read it all.", next = "END", reply = "That's what I think too! Don't tell my master I said so.", fx = { align = { light = -1 } } },
+    { text = "Knowledge is for everyone. Read it all.", next = "END", reply = "I think so too! Don't tell my master I said so.", fx = { align = { light = -1 } } },
     { text = "Good luck with your studies.", next = "END" } },
   topics = {
     violet_citadel = { { id = "tp_yviolet_citadel", when = { any = { { zone = "Dalaran" }, { subzone = { "Dalaran", "Violet Citadel", "Sky Enclave", "Path of Renewal", "Dalaran Charter", "Eclipse with Shears", "Magical Menagerie" } } } }, text = "The heart of the city. The archmagi meet there, and apprentices aren't allowed past the second floor." } },

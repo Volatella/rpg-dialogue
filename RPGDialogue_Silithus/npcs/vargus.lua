@@ -41,7 +41,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The iron won't wait long, though I will." },
-        { id = "h_again2", text = "Go on. I can listen and hammer." },
+        { id = "h_again2", text = "I can listen and hammer." },
       },
       choices = {
         { text = "What does the sand do to armor?", next = "sand" },

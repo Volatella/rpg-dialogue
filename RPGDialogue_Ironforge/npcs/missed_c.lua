@@ -47,7 +47,7 @@ P:NPC {
       },
     },
     ej_druid = {
-      lines = { { id = "ejd_default", text = "Then you know Nighthaven, and you know how slow the Circle's councils are to move. In Silithus they cannot afford to be slow, and a druid who can fight would be worth ten who can only listen." } },
+      lines = { { id = "ejd_default", text = "Nighthaven, then, and the Circle's councils, which you'll know are slow to move. In Silithus they cannot afford to be slow, and a druid who can fight would be worth ten who can only listen." } },
       choices = { { text = "Then I'll go south. Something else.", next = "BACK" } },
     },
     ej_elf = {
@@ -63,8 +63,8 @@ P:NPC {
         { id = "h_default", text = "I am Jademoon, and I speak in Ironforge for the Cenarion Circle. We are druids, night elf and tauren together, and we tend the land where it is wounded, which of late means the desert of Silithus." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. The Circle sent me here to answer, as much as to listen." },
-        { id = "h_again2", text = "Ask it, {class}. I have learned patience from older things than this mountain, though the hammers test it." },
+        { id = "h_again", text = "The Circle sent me here to answer as much as to listen, so let us keep talking." },
+        { id = "h_again2", text = "I have learned patience from older things than this mountain, {class}, though the hammers test it." },
       },
       choices = {
         { text = "What is happening in Silithus?", next = "silithus" },
@@ -101,7 +101,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     elsewhere = {
-      lines = { { id = "e_default", text = "Then you have travelled widely, for they have dug into Tanaris, Feralas and the Thousand Needles as well. A single hive is a wound, but many hives so far apart are a sickness in the land, and that is why the Circle will wait no longer." } },
+      lines = { { id = "e_default", text = "You have travelled widely, for they have dug into Tanaris, Feralas and the Thousand Needles as well. A single hive is a wound, but many hives so far apart are a sickness in the land, and that is why the Circle will wait no longer." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     together = {
@@ -124,8 +124,8 @@ P:NPC {
     },
     dwarves = {
       lines = {
-        { id = "d_dwarf", when = { race = "Dwarf" }, text = "Because your people know better than any what it is to find something unwelcome when one digs. The silithid are tunnellers, and I had hoped a mountain of miners would understand that danger without my explaining it." },
-        { id = "d_default", text = "Because the dwarves are stubborn, well armed and not easily frightened by what lives underground. I would sooner ask for their help while the trouble is still in the desert than beg for it when it has reached greener country." },
+        { id = "d_dwarf", when = { race = "Dwarf" }, text = "Your people know better than any what it is to find something unwelcome when one digs. The silithid are tunnellers, and I had hoped a mountain of miners would understand that danger without my explaining it." },
+        { id = "d_default", text = "Better to ask for help while the trouble is still in the desert than to beg for it when it has reached greener country. The dwarves are stubborn, well armed and not easily frightened by what lives underground." },
       },
       choices = { { text = "Let me ask you about something else, Emissary.", next = "BACK" } },
     },

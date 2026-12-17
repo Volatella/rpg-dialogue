@@ -36,8 +36,8 @@ P:NPC {
         { id = "h_troll", when = { race = "Troll" }, text = "A Darkspear cousin! Don't look at me like that, mon, a troll has to eat, and the spirits don't mind a little showmanship, I asked them." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? The mystic is listening." },
-        { id = "h_again2", text = "Ask, ask! The spirits are patient, and so is my purse." },
+        { id = "h_again", text = "The mystic is listening, mon." },
+        { id = "h_again2", text = "Spirits are patient, and so is my purse!" },
       },
       choices = {
         { text = "Are you really a mystic?", next = "mystic" },
@@ -105,7 +105,7 @@ P:NPC {
     },
     paper = {
       lines = {
-        { id = "p_default", text = "Because everybody who comes up this road is going somewhere far away, mon, and they all have somebody waiting at the other end. A gift wrapped nice means you thought of them, even if you bought it from a troll at the side of the road." },
+        { id = "p_default", text = "Who you got waitin' at the other end, mon? Everybody who comes up this road is going somewhere far away, and they all got somebody. A gift wrapped nice means you thought of them, even if you bought it from a troll at the side of the road." },
       },
       choices = {
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -232,8 +232,8 @@ P:NPC {
         { id = "h_horde", when = { faction = "Horde" }, text = "Horde, huh? Great, love the Horde, love their coin. Tuu'li's one of yours, so you're practically family, and family pays full price." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money, and I'm charging." },
-        { id = "h_again2", text = "Go on, go on, I'm all ears. Big ears, for listening to customers." },
+        { id = "h_again", text = "Time's money, pal, and I'm charging." },
+        { id = "h_again2", text = "I'm all ears, pal. Big ears, for listening to customers." },
       },
       choices = {
         { text = "Why sell mining picks out here?", next = "picks" },
@@ -257,14 +257,14 @@ P:NPC {
     w5_deal2 = {
       lines = { { id = "w5_deal2_l", text = "Mind? Pal, I'm a Booty Bay goblin. The day I start picking sides is the day I stop eating. Tuu'li says I got no conscience. I say I got a very flexible one, and it does yoga." } },
       choices = {
-        { text = "Somebody has to sell in the middle. It's honest trade.", next = "BACK", reply = "That's what I keep tellin' Tuu'li! Finally, a customer with sense.", fx = { align = { honor = 1 } } },
+        { text = "Somebody has to sell in the middle. It's honest trade.", next = "BACK", reply = "I keep tellin' Tuu'li! Finally, a customer with sense.", fx = { align = { honor = 1 } } },
         { text = "Arming both sides makes you part of the killing.", next = "BACK", reply = "Hey, I sell picks and bandages, pal. The killing they bring themselves.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     picks = {
       lines = {
-        { id = "p_default", text = "Because these mountains are full of ore, pal, and every miner who comes up here finds out their pick was garbage about halfway up. And who's waiting on the way down, with a brand new pick and a very reasonable markup? This guy." },
+        { id = "p_default", text = "Picture this, pal: you're halfway up a mountain full of ore, and your pick snaps, because it was garbage all along. And who's waiting on the way down, with a brand new pick and a very reasonable markup? This guy." },
       },
       choices = {
         { text = "That's opportunistic.", next = "opportunistic" },

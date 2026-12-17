@@ -95,7 +95,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? I've a crate o' candles that wants movin'." },
-        { id = "h_again2", text = "Go on, then. I'm only countin' nails, an' I've lost my place already." },
+        { id = "h_again2", text = "I'm only countin' nails, an' I've lost my place already, so ye may as well ask." },
       },
       choices = {
         { text = "I'd always tell you if you'd given me too much change.", next = "BACK", reply = "I know ye would, an' that's why ye're always welcome at this counter.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -171,7 +171,7 @@ P:NPC {
         { id = "gr_default", text = "Climbin', I'd guess, round the troggs on the north ridge, or somethin' worse. Chief Engineer Hinderweir's lot at the dam have been twitchy about Dark Irons up there, an' twitchy engineers buy rope." },
       },
       choices = {
-        { text = "Better to be ready than sorry.", next = "BACK", reply = "That's what I tell maself, an' it's why I sell so much rope. Ye'd be surprised how many dwarves come back for a second coil after the first one snapped.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
+        { text = "Better to be ready than sorry.", next = "BACK", reply = "I tell maself the same, an' it's why I sell so much rope. Ye'd be surprised how many dwarves come back for a second coil after the first one snapped.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
         { text = "Twitchy folk see spies in every shadow.", next = "BACK", reply = "Aye, they do, an' I sell them lanterns for every shadow. Still, there's somethin' up there, I'll grant them that.", fx = { align = { order = -1 }, learn = { "stonewrought_dam" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -303,8 +303,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Still here? Then buy somethin' or ask somethin', for I'll no' have ye just standin' on my clean floor." },
-        { id = "h_again", text = "What else? I've flux tae count an' vials tae wrap, an' they'll no' do it themselves." },
-        { id = "h_again2", text = "Ask, then, but be quick about it, for there's a crate o' vials on the step that wants bringin' in before it rains." },
+        { id = "h_again", text = "I've flux tae count an' vials tae wrap, an' they'll no' do it themselves. Quickly, then." },
+        { id = "h_again2", text = "Be quick about it, for there's a crate o' vials on the step that wants bringin' in before it rains." },
       },
       choices = {
         { text = "A crafter's only as good as the honest goods they're sold.", next = "BACK", reply = "Aye, so dinnae let anyone tell ye otherwise. Rotten flux makes rotten work.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -504,8 +504,8 @@ P:NPC {
           text = "A kaldorei! Yer folk favour the bow, I know, but ye've never heard a blunderbuss in a canyon, an' I'd dearly like tae change that." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a barrel cleanin' that won't clean itself." },
-        { id = "h_again2", text = "Go on, ask, an' mind ye stand clear o' the bench while ye do, for it's loaded an' so am I wi' answers." },
+        { id = "h_again", text = "I've a barrel cleanin' that won't clean itself. What's next?" },
+        { id = "h_again2", text = "Mind ye stand clear o' the bench while ye ask, for it's loaded, an' so am I wi' answers." },
       },
       choices = {
         { text = "Every gun should be sold with a fair warning about its kick.", next = "BACK", reply = "Aye, an' that's why my customers have all their teeth, mostly.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -594,13 +594,13 @@ P:NPC {
         { id = "cu_default", text = "The mountaineers, by a long way, for Mountaineer Kadrell's lot fire more shot at the troggs than I'd have thought there were troggs. After them, the dam engineers, who buy powder an' then look guilty about it." },
       },
       choices = {
-        { text = "Why guilty?", next = "customers_dam" },
+        { text = "Guilty of what?", next = "customers_dam" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     customers_dam = {
       lines = {
-        { id = "cd_default", text = "Because Chief Engineer Hinderweir's told them no' tae go blastin' near the dam, an' they go blastin' near the dam. I sell the powder an' keep my nose out, for a gunsmith wi' opinions doesnae stay in business." },
+        { id = "cd_default", text = "Blastin' near the dam, when Chief Engineer Hinderweir's told them no' tae. I sell the powder an' keep my nose out, for a gunsmith wi' opinions doesnae stay in business." },
       },
       choices = {
         { text = "You should tell Hinderweir.", next = "BACK", reply = "Tell Hinderweir? He'd have me shut down by mornin'. I'll keep my nose out an' my powder dry.", fx = { align = { order = 1 }, learn = { "stonewrought_dam" } } },
@@ -675,9 +675,9 @@ P:NPC {
           text = "A robe-wearer, an' ye'll be wantin' to mend it yerself one day, for robes tear in the oddest places. Come an' look at the silk thread." },
       },
       again = {
-        { id = "h_again3", text = "Ask what ye like. A question's easier tae untangle than a skein, most days." },
-        { id = "h_again", text = "What else? Take yer time, for there's no hurry in thread." },
-        { id = "h_again2", text = "Go on. I'll keep spinnin' while ye think, an' I'll pretend no' tae look at yer hem." },
+        { id = "h_again3", text = "A question's easier tae untangle than a skein, most days." },
+        { id = "h_again", text = "Take yer time, for there's no hurry in thread." },
+        { id = "h_again2", text = "I'll keep spinnin' while ye think, an' I'll pretend no' tae look at yer hem." },
       },
       choices = {
         { text = "A tailor should never pass off another's pattern as their own.", next = "BACK", reply = "Aye, that's right. Every pattern I sell has the maker's name stitched in the corner.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -750,7 +750,7 @@ P:NPC {
     },
     who = {
       lines = {
-        { id = "wh_default", text = "More than ye'd think. Miners tear their sleeves every day, the mountaineers need cloaks for the hills, an' the League folk come back from their digs wi' their trousers in ribbons." },
+        { id = "wh_default", text = "Somebody has tae! Miners tear their sleeves every day, the mountaineers need cloaks for the hills, an' the League folk come back from their digs wi' their trousers in ribbons." },
       },
       choices = {
         { text = "And do they mend them themselves?", next = "who_mend" },

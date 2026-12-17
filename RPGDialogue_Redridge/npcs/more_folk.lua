@@ -53,9 +53,9 @@ P:NPC {
       },
     },
     q7_howe2 = {
-      lines = { { id = "q7_howe2_l", text = "More than I'd tell him. The night the Blackrock came over the north wall, he held the lane alone till the rest of us got there, and he's never once mentioned it. Someday I'll have a story like that, and I'll not mention it either." } },
+      lines = { { id = "q7_howe2_l", text = "Oh, a good deal more than I'd tell him. The night the Blackrock came over the north wall, he held the lane alone till the rest of us got there, and he's never once mentioned it. Someday I'll have a story like that, and I'll not mention it either." } },
       choices = {
-        { text = "You'll have one sooner than you think.", next = "BACK", reply = "That's what worries me, {class}. Still, I'll be ready for it." },
+        { text = "You'll have one sooner than you think.", next = "BACK", reply = "That worries me, {class}. Still, I'll be ready for it." },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -64,9 +64,9 @@ P:NPC {
         { id = "h_default", text = "Guard Adams, Lakeshire watch. I walk the inn and the road around it, and I'd sooner be up at the barricades, but somebody has to keep the fishermen from drowning each other in ale." },
       },
       again = {
-        { id = "h_x_again1", text = "What else? I've the back of the inn to walk yet." },
+        { id = "h_x_again1", text = "I've the back of the inn to walk yet, so be quick." },
         { id = "h_again", text = "Anything else? I've another round to walk." },
-        { id = "h_again2", text = "Go on, but quickly, mind." },
+        { id = "h_again2", text = "Quickly, mind; I'm on my rounds." },
       },
       choices = {
         { text = "The inn's rules keep the peace, so they should be followed.", next = "BACK", reply = "Good, then you'll be the only one in there tonight following them.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -103,7 +103,7 @@ P:NPC {
       lines = { { id = "gn_default", text = "Bad enough that the farms on the north road are empty, and worse every month. Redridge gnolls used to be a nuisance, and now they come in packs with orcs behind them.", fx = { learn = { "redridge_gnolls" } } } },
       choices = {
         { text = "Then the watch should push them back into the hills.", next = "BACK", reply = "With what men? Talk to the Marshal; he'll tell you how many we've got.", fx = { align = { order = -1 } } },
-        { text = "Hold the town. The town's what matters.", next = "BACK", reply = "That's what the Magistrate says, and I'll do it. But the farms will be gone by spring.", fx = { align = { order = 1 } } },
+        { text = "Hold the town. The town's what matters.", next = "BACK", reply = "The Magistrate says the same, and I'll do it. But the farms will be gone by spring.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -118,7 +118,7 @@ P:NPC {
     },
     wiley = {
       lines = {
-        { id = "wiley_1", text = "Because the Marshal says he's useful, and that what he's useful for isn't my business. He's polite to me on the stairs, and I count the spoons after he's passed, and so far we've both been satisfied." },
+        { id = "wiley_1", text = "I count the spoons after he's passed, and he's polite to me on the stairs. The Marshal says he's useful, and that what he's useful for isn't my business. So far we've both been satisfied." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -230,13 +230,13 @@ P:NPC {
         { id = "h_default", text = "Guard Clarke. I walk the streets of Lakeshire, and I make sure everyone who's supposed to be here is here, and everyone who isn't, isn't. It's a smaller town than it was, and that makes it easier and harder at once." },
       },
       again = {
-        { id = "h_x_again1", text = "What else, {class}? I've the east lane still to walk." },
+        { id = "h_x_again1", text = "I've the east lane still to walk, {class}, but I can spare a moment." },
         { id = "h_again", text = "Anything else, {class}? I've counted every chimney in this town twice today, so I can spare you a minute." },
-        { id = "h_again2", text = "Go on. The streets aren't going anywhere." },
+        { id = "h_again2", text = "The streets aren't going anywhere." },
       },
       choices = {
         { text = "The Marshal's orders hold this town together; they should be obeyed.", next = "BACK", reply = "They should, and they are, mostly. He's all that stands between us and the Blackrock.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Lakeshire would do better without the Marshal's orders.", next = "BACK", reply = "Then you've not seen what's over the ridge. His orders are why Lakeshire's still here.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Lakeshire would do better without the Marshal's orders.", next = "BACK", reply = "Have you seen what's over the ridge? His orders are why Lakeshire's still here.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Smaller than it was?", next = "smaller" },
         { text = "Who should I speak to about work?", next = "work" },
         { text = "The town looks well enough to me.", next = "well" },
@@ -269,7 +269,7 @@ P:NPC {
       lines = { { id = "wl_default", text = "It looks well because we work to keep it that way, {class}. Every day a guard walks these streets, and every night we wonder if it'll be the night the orcs come down." } },
       choices = {
         { text = "Then thank you for walking them.", next = "BACK", reply = "You're welcome, {class}. It's good to hear that, now and again.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "A town that can't defend itself should be abandoned.", next = "BACK", reply = "Then you'll not be welcome here long. Good day to you.", fx = { align = { light = -1 } } },
+        { text = "A town that can't defend itself should be abandoned.", next = "BACK", reply = "Not here you won't say that, not for long. Good day to you.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -427,7 +427,7 @@ P:NPC {
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     travellers = {
-      lines = { { id = "t_default", text = "More than you'd think, with the bridge half built. Soldiers coming to fight the orcs, refugees going the other way, and adventurers who never seem to stop moving." } },
+      lines = { { id = "t_default", text = "Busy, with the bridge half built. Soldiers coming to fight the orcs, refugees going the other way, and adventurers who never seem to stop moving." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hills = {
@@ -563,9 +563,9 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("The Lost Tools") }, text = "You found the toolbox, didn't you? Oslow's been smiling all week, and that's not like him." },
       },
       again = {
-        { id = "h_x_again1", text = "What else? This block's not getting lighter." },
-        { id = "h_again", text = "What else? Ask while I set this block, and don't stand under it." },
-        { id = "h_again2", text = "Go on." },
+        { id = "h_x_again1", text = "This block's not getting lighter, so talk fast." },
+        { id = "h_again", text = "Talk while I set this block, and don't stand under it." },
+        { id = "h_again2", text = "I'm listening." },
       },
       choices = {
         { text = "How's the bridge coming along?", next = "bridge" },
@@ -695,7 +695,7 @@ P:NPC {
   start = "hello",
   nodes = {
     q7_red = {
-      lines = { { id = "q7_red_l", text = "Because half the time it's sunset, and the other half it's the Blackrock burning something. The night the old bridge went, the sky over Stonewatch was red as a forge, and every fool in town said it'd be fine weather tomorrow." } },
+      lines = { { id = "q7_red_l", text = "The night the old bridge went, the sky over Stonewatch was red as a forge, and every fool in town said it'd be fine weather tomorrow. Half the time it's sunset. The other half it's the Blackrock burning something." } },
       choices = {
         { text = "You were there when it burned?", next = "q7_red2" },
         { text = "A grim omen. Something else.", next = "BACK" },
@@ -730,7 +730,7 @@ P:NPC {
       again = {
         { id = "h_x_again1", text = "What is it? I've a batch going off behind me." },
         { id = "h_again", text = "Anything else? The mortar won't mix itself." },
-        { id = "h_again2", text = "Go on, then. I'm stirring." },
+        { id = "h_again2", text = "I'm stirring, but I can hear you fine." },
       },
       choices = {
         { text = "When's the rain coming?", next = "rain" },
@@ -899,7 +899,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Anything else? I'm due at the far end." },
-        { id = "hello_again2", text = "Go on. Walk with me, if you like." },
+        { id = "hello_again2", text = "Walk with me, if you like." },
         { id = "hello_again3", text = "Yes, {class}?" },
       },
       choices = {
@@ -963,7 +963,7 @@ P:NPC {
     },
     keeshan = {
       lines = {
-        { id = "keeshan_1", text = "Then you're going up toward Render's Camp, and I'm sorry for it. Keeshan crossed this bridge with his company in the spring, and I've watched the road for him every day since." },
+        { id = "keeshan_1", text = "Render's Camp, is it? I'm sorry for it. Keeshan crossed this bridge with his company in the spring, and I've watched the road for him every day since." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1074,8 +1074,8 @@ P:NPC {
         { id = "hello_2", when = { profession = { "Tailoring", "Leatherworking", "Blacksmithing", "Engineering", "Alchemy", "Cooking", "Enchanting" } }, text = "Amy Davenport, and you're a craftsman, so I shan't have to explain what a spool of good thread is worth out here. Everything's come in by gryphon, mind, and the price shows it." },
       },
       again = {
-        { id = "hello_again1", text = "What else? It's likely under something, so describe it and I'll dig." },
-        { id = "hello_again2", text = "Go on, I'm only tidying." },
+        { id = "hello_again1", text = "It's likely under something, so describe it and I'll dig." },
+        { id = "hello_again2", text = "I'm only tidying, so ask away." },
         { id = "hello_again3", text = "Yes? Ask, and if I've not got it, I'll tell you which gryphon it's coming on." },
       },
       choices = {
@@ -1132,7 +1132,7 @@ P:NPC {
     },
     work = {
       lines = {
-        { id = "work_1", text = "More than there are hands for. The guard needs cloaks and the soldiers need straps mended, and everyone's boots are a year past saving. Ask Dorin Songblade what the armoury's short of, and bring a long list." },
+        { id = "work_1", text = "There's more than there are hands for. The guard needs cloaks and the soldiers need straps mended, and everyone's boots are a year past saving. Ask Dorin Songblade what the armoury's short of, and bring a long list." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },
@@ -1166,7 +1166,7 @@ P:NPC {
     },
     e3_gryphon2 = {
       lines = {
-        { id = "e3_gryphon2_l0", text = "Because Kimberly's arrows are what stand between this stall and the gnolls on the north road, and I'd rather she had blue fletching than none. Some sums you work out with your heart, friend, and then you hope the rest adds up." },
+        { id = "e3_gryphon2_l0", text = "Some sums you work out with your heart, friend, and then you hope the rest adds up. Kimberly's arrows are what stand between this stall and the gnolls on the north road, and I'd rather she had blue fletching than none." },
       },
       choices = {
         { text = "That's good reckoning. Something else.", next = "BACK" },
@@ -1251,7 +1251,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else? I've a hem to finish, but it'll wait." },
-        { id = "hello_again2", text = "Go on, do. I can sew and listen." },
+        { id = "hello_again2", text = "I can sew and listen, so do ask." },
         { id = "hello_again3", text = "Yes, friend?" },
       },
       choices = {
@@ -1272,7 +1272,7 @@ P:NPC {
     },
     inn = {
       lines = {
-        { id = "inn_1", text = "Because a shop waits for customers, and an inn collects them. Brianna takes a little rent and a mended tablecloth now and then, and Gloria Femmel has the table across from me, so a traveller can be fed and clothed without leaving the fire." },
+        { id = "inn_1", text = "A shop waits for customers. An inn collects them. Brianna takes a little rent and a mended tablecloth now and then, and Gloria Femmel has the table across from me, so a traveller can be fed and clothed without leaving the fire." },
       },
       choices = {
         { text = "How do you and Gloria get on?", next = "gloria" },
@@ -1324,7 +1324,7 @@ P:NPC {
     },
     overhear = {
       lines = {
-        { id = "overhear_1", text = "More than I'd choose to. Soldiers talk about the orcs at Stonewatch, the bridge crew talk about iron, and a gentleman upstairs named Wiley talks to nobody at all and hears more than I do." },
+        { id = "overhear_1", text = "All of it, more than I'd choose to. Soldiers talk about the orcs at Stonewatch, the bridge crew talk about iron, and a gentleman upstairs named Wiley talks to nobody at all and hears more than I do." },
         { id = "overhear_2", when = { questActive = TODO_QUEST("Missing In Action") }, text = "More than I'd choose to, and this week it's all Corporal Keeshan. The soldiers say he'd not have been taken without leaving a great many orcs behind him, and they say it into their cups." },
       },
       choices = {
@@ -1426,8 +1426,8 @@ P:NPC {
         { id = "hello_2", when = { profession = "Cooking" }, text = "Gloria Femmel, and it's a pleasure to meet somebody who cooks. I've the salt, the spice and the flour, and if you're after recipes you'll want Crystal Boughman, who teaches them down the lane." },
       },
       again = {
-        { id = "hello_again1", text = "What else, dear? Ask while I weigh this flour, and then go and eat something." },
-        { id = "hello_again2", text = "Go on, I'm only weighing flour." },
+        { id = "hello_again1", text = "Let me weigh this flour while you ask, dear, and then go and eat something." },
+        { id = "hello_again2", text = "I'm only weighing flour; ask what you like." },
         { id = "hello_again3", text = "Yes? Speak up over the taproom." },
       },
       choices = {
@@ -1478,7 +1478,7 @@ P:NPC {
       },
       choices = {
         { text = "A good meal is worth a day's rest to a soldier.", next = "BACK", reply = "There, now. I knew you had sense under that armour.", fx = { align = { light = 1 }, affinity = 1 } },
-        { text = "Comforts make soldiers soft. Let them eat biscuit.", next = "BACK", reply = "Then you can have the biscuit, and I'll keep my pepper for those who've earned it.", fx = { align = { light = -1 } } },
+        { text = "Comforts make soldiers soft. Let them eat biscuit.", next = "BACK", reply = "Biscuit for you, then, and I'll keep my pepper for those who've earned it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1509,7 +1509,7 @@ P:NPC {
     },
     e3_thin = {
       lines = {
-        { id = "e3_thin_l0", text = "Because you do, dear, and so does everyone who comes in off the hill roads, and I can't abide it. A body living on jerky and lake water goes grey round the eyes, and I've seen enough grey faces in this inn to last me." },
+        { id = "e3_thin_l0", text = "Look in a mirror, dear, and tell me otherwise. Everyone who comes in off the hill roads looks too thin; a body living on jerky and lake water goes grey round the eyes, and I've seen enough grey faces in this inn to last me." },
       },
       choices = {
         { text = "What would you feed me, then?", next = "e3_thin2" },
@@ -1572,7 +1572,7 @@ P:NPC {
     },
     d6_dye2 = {
       lines = {
-        { id = "d6_dye2_a", text = "Because it hides the stains, mostly, and soldiers want boots that look clean even when they aren't. The guard buys it by the jar, and Dorin Songblade wants it for the straps on his plate, so it never sits on the shelf long." },
+        { id = "d6_dye2_a", text = "Soldiers want boots that look clean even when they aren't, and this hides the stains. The guard buys it by the jar, and Dorin Songblade wants it for the straps on his plate, so it never sits on the shelf long." },
         { id = "d6_dye2_hunter", when = { class = "HUNTER" }, text = "It is, and it's a handsome beast, and I'll ask you kindly to keep it off my drying racks. The last hunter's cat ate half a boar hide before Wilma chased it out, and she's not forgiven the cat or the hunter." },
       },
       choices = {
@@ -1602,8 +1602,8 @@ P:NPC {
         { id = "hello_2", when = { profession = "Leatherworking" }, text = "Clyde Ranthal. You'll know the trade, so I'll only say that my curing salt is dry, my thread is waxed, and the black dye is the same the Stormwind guild uses." },
       },
       again = {
-        { id = "hello_again1", text = "What else? Stand by the window if you like; the smell's gentler there." },
-        { id = "hello_again2", text = "Go on. Leather's in no hurry." },
+        { id = "hello_again1", text = "Stand by the window if you like; the smell's gentler there." },
+        { id = "hello_again2", text = "Leather's in no hurry." },
         { id = "hello_again3", text = "Yes, I'm listening." },
       },
       choices = {
@@ -1653,7 +1653,7 @@ P:NPC {
         { id = "grim_1", text = "I suppose it looks that way. But the boar was killed for somebody's supper either way, and I'd call it grimmer to eat the meat and leave the rest to rot on the hill." },
       },
       choices = {
-        { text = "Using the whole animal is a kind of respect.", next = "BACK", reply = "That's what Wilma says, in nearly those words. You'd get on with her.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Using the whole animal is a kind of respect.", next = "BACK", reply = "Wilma says the same, in nearly those words. You'd get on with her.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "It's still a trade built on killing.", next = "BACK", reply = "So is a butcher's, friend, and a soldier's. I only make the boots.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

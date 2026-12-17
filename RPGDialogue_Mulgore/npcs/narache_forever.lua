@@ -34,8 +34,8 @@ P:NPC {
         { id = "h_nontauren", when = { ["not"] = { race = "Tauren" } }, text = "A guest on Red Cloud Mesa, and far from home. The Earth Mother's gifts are the same here as anywhere, so let me tell you which of our teachers can show you how to use them." },
       },
       again = {
-        { id = "h_again", text = "What else would you know, little one?" },
-        { id = "h_again2", text = "Ask. There is no hurry on the mesa." },
+        { id = "h_again", text = "You have more on your mind, little one?" },
+        { id = "h_again2", text = "There is no hurry on the mesa." },
       },
       choices = {
         { text = "What are professions?", next = "what" },
@@ -210,8 +210,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes, friend? Mind the seedlings by your hoof." },
-        { id = "h_again", text = "What else, friend? Speak gently; the silverleaf by the tent pole has only just decided to bloom." },
-        { id = "h_again2", text = "Ask what you like. The plants are patient, and so am I." },
+        { id = "h_again", text = "Gently, friend; the silverleaf by the tent pole has only just decided to bloom." },
+        { id = "h_again2", text = "The plants are patient, and so am I." },
       },
       choices = {
         { text = "What grows on the mesa?", next = "herbs" },
@@ -248,7 +248,7 @@ P:NPC {
     },
     w7_rare3 = {
       lines = {
-        { id = "w7_rare3_l1", text = "Because a gatherer who is told where everything grows learns nothing about the land. One who searches learns its every fold, and is never lost on it." },
+        { id = "w7_rare3_l1", text = "The land teaches those who search it. A gatherer who is told where everything grows learns nothing of it, but one who searches learns its every fold, and is never lost on it." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -293,7 +293,7 @@ P:NPC {
     thanks = {
       big = true,
       lines = {
-        { id = "th_default", text = "Because the land gives, and if you take too much it stops giving. My grandmother took only one in three, and left the rest to seed, so that there would be more the next spring." },
+        { id = "th_default", text = "The land gives, and when you take too much, it stops giving. My grandmother took only one in three and left the rest to seed, and every spring there was more." },
       },
       choices = {
         { text = "Take only what you need, and the land provides.", next = "BACK", reply = "My grandmother would have liked you. Leave the rest to seed, and you will be gathering here when you are as old as she was.", fx = { align = { order = 1 } } },
@@ -340,7 +340,7 @@ P:NPC {
     },
     brew = {
       lines = {
-        { id = "brew_d", text = "Then you are the one I gather for, in a way. Tell the alchemists on the bluff that Bena Winterhoof still owes me a visit, and that the silverleaf she likes is at its best after rain." },
+        { id = "brew_d", text = "In a way, I gather for you, then. Tell the alchemists on the bluff that Bena Winterhoof still owes me a visit, and that the silverleaf she likes is at its best after rain." },
       },
       choices = {
         { text = "I'll tell her.", next = "BACK", fx = { affinity = 1 } },
@@ -398,9 +398,9 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "An orc on the mesa. Your people are good hunters, I'm told, but wasteful, and here we waste nothing, so mind that while you learn." },
       },
       again = {
-        { id = "h_again3", text = "Speak while I scrape, because I can do both." },
-        { id = "h_again", text = "What else? Quickly, the hides are drying." },
-        { id = "h_again2", text = "Ask, I'm listening, though my eyes stay on this hide; a scraper that wanders makes a hole." },
+        { id = "h_again3", text = "I can scrape and talk at once, so carry on." },
+        { id = "h_again", text = "Quickly, the hides are drying." },
+        { id = "h_again2", text = "My eyes stay on this hide, but I'm listening; a scraper that wanders makes a hole." },
       },
       choices = {
         { text = "What should I skin around here?", next = "beasts" },
@@ -585,8 +585,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Yes? Speak up over the pick; I have a stubborn vein of copper here and it does not like conversation." },
-        { id = "h_again", text = "What else would you know? Ask slowly, the way stone answers, and I will give you a slow, true answer." },
-        { id = "h_again2", text = "Ask. The stone will wait." },
+        { id = "h_again", text = "Put it slowly, the way stone answers, and I will give you a slow, true answer." },
+        { id = "h_again2", text = "Stone waits, and so will I." },
       },
       choices = {
         { text = "Where is the ore near Narache?", next = "ore" },
@@ -648,7 +648,7 @@ P:NPC {
     },
     deep = {
       lines = {
-        { id = "d_default", text = "Because the Earth Mother keeps her own counsel down there, and we are her guests. The dwarves dig until they find things they wish they had not found, and I would rather not." },
+        { id = "d_default", text = "We are her guests down there, and the Earth Mother keeps her own counsel. The dwarves dig until they find things they wish they had not found. I am content not to." },
       },
       choices = {
         { text = "Are there dwarves digging in Mulgore?", next = "baeldun" },
@@ -657,7 +657,7 @@ P:NPC {
     },
     suit = {
       lines = {
-        { id = "su_default", text = "Because it asks for strength and patience, and a tauren has plenty of both. The stone does not care how quick you are, only how long you keep swinging." },
+        { id = "su_default", text = "The stone does not care how quick you are, only how long you keep swinging. It asks for strength and patience, and a tauren has plenty of both." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -697,7 +697,7 @@ P:NPC {
         { id = "venture_done_d", text = "The braves of Bloodhoof are already doing it, with axes. I would only ask that when the goblins are gone, someone goes back and closes what they opened, because the earth should not be left gaping." },
       },
       choices = {
-        { text = "I'd close it. The land should be made whole.", next = "BACK", reply = "Then you think as I do. I will remember that you said so.", fx = { align = { light = 1 } } },
+        { text = "I'd close it. The land should be made whole.", next = "BACK", reply = "We think alike. I will remember that you said so.", fx = { align = { light = 1 } } },
         { text = "Leave it open. The ore's still good, whoever dug it.", next = "BACK", reply = "The ore is good, yes. I had hoped you would think of more than the ore.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -721,7 +721,7 @@ P:NPC {
     },
     veins = {
       lines = {
-        { id = "veins_d", text = "Then you have seen more stone than I have. Tell me, is it true that there are veins of silver and gold in the Barrens that simply lie in the open?" },
+        { id = "veins_d", text = "You have seen more stone than I have. Tell me, is it true that there are veins of silver and gold in the Barrens that simply lie in the open?" },
       },
       choices = {
         { text = "It's true, though the quilboar guard some.", next = "BACK", reply = "Then I will stay on my mesa with my copper. It is quieter.", fx = { affinity = 1 } },
@@ -767,7 +767,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I can talk and watch at once." },
-        { id = "h_again2", text = "Ask on. The wolves are quiet today." },
+        { id = "h_again2", text = "Wolves are quiet today, so I have time." },
       },
       choices = {
         { text = "Is the mesa dangerous?", next = "danger" },
@@ -851,7 +851,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     mine = {
-      lines = { { id = "m_default", text = "Then you know what it is to walk down from here and feel the whole world open in front of you. Come back up when you are old, and stand where I stand, and you'll understand the other half of it." } },
+      lines = { { id = "m_default", text = "You know what it is to walk down from here and feel the whole world open in front of you. Come back up when you are old, and stand where I stand, and you'll understand the other half of it." } },
       choices = { { text = "I will. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },

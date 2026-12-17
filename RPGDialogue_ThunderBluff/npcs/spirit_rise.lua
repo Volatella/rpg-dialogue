@@ -64,14 +64,14 @@ P:NPC {
       },
     },
     ask_refuse = {
-      lines = { { id = "ar_default", text = "Then you go without, and you ask yourself what you did to earn the silence. Most often it's nothing against you at all, only that the land is tired or grieving, as the Charred Vale in Stonetalon has grieved for years now." } },
+      lines = { { id = "ar_default", text = "You go without, and you ask yourself what you did to earn the silence. Most often it's nothing against you at all, only that the land is tired or grieving, as the Charred Vale in Stonetalon has grieved for years now." } },
       choices = {
         { text = "I'll remember that, elder.", next = "BACK" },
         { text = "Farewell, Tigor.", next = "END" },
       },
     },
     command = {
-      lines = { { id = "c_default", text = "Then you are a warlock, or worse, and the elements will wait for the moment you falter. The orc warlocks once commanded the land of their homeworld, and the orcs themselves will tell you how that ended." } },
+      lines = { { id = "c_default", text = "That is a warlock's way, or worse, and the elements will wait for the moment you falter. The orc warlocks once commanded the land of their homeworld, and the orcs themselves will tell you how that ended." } },
       choices = {
         { text = "Surely a shaman must compel the spirits sometimes.", next = "command_end" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -194,9 +194,9 @@ P:NPC {
       },
     },
     x7_earn2 = {
-      lines = { { id = "x7_earn2_l", text = "Because fire is the element that wants to be used, and a shaman who enjoys using it too much is a danger to everyone near him. The trial teaches you to call it and to put it down again, and the second half is the hard part." } },
+      lines = { { id = "x7_earn2_l", text = "Putting it down again is the hard part. Fire wants to be used more than any other element, and a shaman who enjoys using it too much endangers everyone near him. The trial teaches you to call it and then to set it aside." } },
       choices = {
-        { text = "Putting it down is the real strength.", next = "BACK", reply = "That's what I tell them. They nod, and then they set the grass on fire anyway, the first time.", fx = { affinity = 1 } },
+        { text = "Putting it down is the real strength.", next = "BACK", reply = "Most students agree with you. They nod, and then they set the grass on fire anyway, the first time.", fx = { affinity = 1 } },
         { text = "Enough of trials. Something else.", next = "BACK" },
       },
     },
@@ -333,7 +333,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Siln Skychaser, and I teach young shaman with Tigor and Beram, though they'd tell you I'm still learning myself. They're not wrong, but I don't think a shaman ever stops." },
         { id = "h_notsham", when = { ["not"] = { class = "SHAMAN" } }, text = "You're not a shaman, but that's fine, I like talking to people who aren't. They ask better questions." },
       },
-      again = { { id = "h_again", text = "What else? I've time, the wind's settled, and the earth spirits are dozing." } },
+      again = { { id = "h_again", text = "I've time, the wind's settled, and the earth spirits are dozing." } },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "SHAMAN" } },
         { text = "Do you ever visit the Forsaken below?", next = "below" },
@@ -555,7 +555,7 @@ P:NPC {
       },
     },
     here = {
-      lines = { { id = "h2_default", text = "Because the High Chieftain offered us a place when few others would, and the caves are quiet, and the tauren leave us alone. One could do worse, and in the Undercity one often does." } },
+      lines = { { id = "h2_default", text = "Hospitality, of a rare sort. The High Chieftain offered us a place when few others would, the caves are quiet, and the tauren leave us be. One could do worse. In the Undercity, one often does." } },
       choices = {
         { text = "You don't care for the Undercity?", next = "here_uc" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -714,7 +714,7 @@ P:NPC {
       },
       again = {
         { id = "mr_again", text = "Another page? I've plenty, and they're all in order." },
-        { id = "mr_again2", text = "Go on. I'd much rather read to someone than to the walls." },
+        { id = "mr_again2", text = "I'd much rather read to someone than to the walls." },
       },
       choices = {
         { text = "Why should I go to Tabetha?", next = "m_tabetha", when = { minLevel = 24 } },
@@ -727,7 +727,7 @@ P:NPC {
     },
     m_tabetha = {
       lines = {
-        { id = "mtb_default", text = "Because she knows the marsh's mana better than any of us, and she's the nearest thing to a proper Kirin Tor tutor the Horde can send you to without starting a war. She left the towers long before the plague, I'm told, and she judges students on their spells and nothing else." },
+        { id = "mtb_default", text = "You'll find no better tutor this side of the sea. She knows the marsh's mana better than any of us, and she's the nearest thing to a proper Kirin Tor teacher the Horde can send you to without starting a war. She left the towers long before the plague, I'm told, and she judges students on their spells and nothing else." },
         { id = "mtb_done", when = { questDone = TODO_QUEST("Journey to the Marsh") }, text = "You've been to her hut, then, and come back with all your fingers. She sends word of every student I send her, and she wrote that you would do, which from Tabetha is high praise indeed." },
       },
       choices = {
@@ -745,7 +745,7 @@ P:NPC {
       },
     },
     m_tele = {
-      lines = { { id = "mt_default", text = "Because the bluff is high and the winds never stop worrying at its anchor, so the spell takes more holding than the Undercity's or Orgrimmar's. You'll learn those two first and Thunder Bluff some seasons after, and by then you'll understand why we were so slow to teach it." } },
+      lines = { { id = "mt_default", text = "Blame the winds. The bluff is high and they never stop worrying at its anchor, so the spell takes more holding than the Undercity's or Orgrimmar's. You'll learn those two first and Thunder Bluff some seasons after, and by then you'll understand why we were so slow to teach it." } },
       choices = { { text = "Back to the list.", next = "m_road" } },
     },
     m_counter = {
@@ -761,7 +761,7 @@ P:NPC {
       lines = { { id = "mg_default", text = "Very much, though Shymm calls them a crutch. A gem is mana set aside for the bad moment, the way a farmer sets aside grain, and I've never yet met a mage who regretted saving." } },
       choices = {
         { text = "Save for the bad moment. Always.", next = "m_road", reply = "Spoken like a student of Dalaran. They taught us to keep everything, and it was the one lesson that kept me alive.", fx = { align = { order = 1 } } },
-        { text = "I'd rather spend it all and win now.", next = "m_road", reply = "Then you'll win most fights quickly and lose the last one slowly. Conjure a gem anyway.", fx = { align = { order = -1 } } },
+        { text = "I'd rather spend it all and win now.", next = "m_road", reply = "Most fights quickly, and the last one slowly. Conjure a gem anyway.", fx = { align = { order = -1 } } },
         { text = "Back to the list.", next = "m_road" },
       },
     },
@@ -775,9 +775,9 @@ P:NPC {
     },
     m_tauren = {
       big = true,
-      lines = { { id = "mta_default", text = "Then you're one of very few, and I'm honoured you came to us rather than leaving the Bluff for Orgrimmar. Shymm will be rude to you and Thurston will be too kind, so let me simply ask: what did your elders say?" } },
+      lines = { { id = "mta_default", text = "Very few of your people walk this path, and I'm honoured you came to us rather than leaving the Bluff for Orgrimmar. Shymm will be rude to you and Thurston will be too kind, so let me simply ask: what did your elders say?" } },
       choices = {
-        { text = "I'll show them the arcane can honor the land.", next = "BACK", reply = "Then you'll be teaching them something none of us could. I'd like to watch.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll show them the arcane can honor the land.", next = "BACK", reply = "None of us could teach them that. I'd like to watch.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I don't need their blessing to cast.", next = "BACK", reply = "No, but you'll miss it, I think. I missed my father's when I went to Dalaran.", fx = { align = { light = -1 } } },
         { text = "They said the Earth Mother would understand.", next = "BACK", reply = "Then she's wiser than the Kirin Tor, which I'd always suspected of someone.", fx = { affinity = 1 } },
       },
@@ -849,11 +849,11 @@ P:NPC {
         { id = "h_default", key = true, text = "Thurston Xane, at your service, mage trainer and resident optimist of the Pools of Vision. Shymm thinks I'm too cheerful for a dead man, but I've noticed it doesn't make me any less dead to be gloomy about it." },
         { id = "h_notmage", when = { ["not"] = { class = "MAGE" } }, text = "Not a mage? Never mind, sit anyway. I don't get many visitors who aren't here to learn fireball." },
       },
-      again = { { id = "h_again", text = "What else? I'm in no hurry. I'm in no hurry about anything anymore." } },
+      again = { { id = "h_again", text = "I'm in no hurry. I'm in no hurry about anything anymore." } },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "MAGE" } },
         { text = "How do the tauren treat you?", next = "tauren" },
-        { text = "Why are you so cheerful?", next = "cheer" },
+        { text = "You seem awfully cheerful for a Forsaken.", next = "cheer" },
         { text = "What does Shymm make of you?", next = "shymm" },
         { text = "What do you teach first?", next = "lesson" },
         { text = "My elders are wary of your kind.", next = "tauren_wary", when = { race = "Tauren" } },
@@ -868,8 +868,8 @@ P:NPC {
       hub = true,
       lines = { { id = "mr_default", text = "The road! It's a lovely road, mostly downhill once you've got the hang of it. Pick a bit and I'll tell you the cheerful version, and Shymm can tell you the other one afterwards." } },
       again = {
-        { id = "mr_again", text = "What else? I've got all the time in the world, and then some." },
-        { id = "mr_again2", text = "Go on, go on! This is the most fun I've had since the flowers." },
+        { id = "mr_again", text = "I've got all the time in the world, and then some." },
+        { id = "mr_again2", text = "Another, another! This is the most fun I've had since the flowers." },
       },
       choices = {
         { text = "My conjured bread tastes of nothing.", next = "m_food" },
@@ -881,7 +881,7 @@ P:NPC {
       },
     },
     m_food = {
-      lines = { { id = "mfo_default", text = "Because you're thinking about the spell and not the bread! Think of the best loaf you ever ate, the crust and the steam of it, and it comes out a little better. Mine still taste of nothing to me, but the tauren tell me they're very good." } },
+      lines = { { id = "mfo_default", text = "Bread, my friend, think of the bread! Your mind is on the spell. Picture the best loaf you ever ate, the crust and the steam of it, and it comes out a little better. Mine still taste of nothing to me, but the tauren tell me they're very good." } },
       choices = {
         { text = "I'll think of my mother's bread, then.", next = "m_road", reply = "Perfect. That's the whole secret, and Shymm will tell you it's nonsense.", fx = { affinity = 1 } },
         { text = "Back to the road.", next = "m_road" },
@@ -890,7 +890,7 @@ P:NPC {
     m_poly = {
       lines = { { id = "mp_default", text = "I've often wondered, and I've decided they don't, because I asked one afterwards and he only shouted at me, which is what he'd been doing beforehand. A sheep hasn't a worry in the world for a whole minute, and I rather envy it." } },
       choices = {
-        { text = "A minute of peace. That's a kindness.", next = "m_road", reply = "That's what I think! Shymm says I'm sentimental, but Shymm says that about everything.", fx = { align = { light = 1 } } },
+        { text = "A minute of peace. That's a kindness.", next = "m_road", reply = "Exactly! Shymm says I'm sentimental, but Shymm says that about everything.", fx = { align = { light = 1 } } },
         { text = "It's a trick, Thurston, not a kindness.", next = "m_road", reply = "Can't it be both? Most of the best things are.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "m_road" },
       },
@@ -978,7 +978,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     cheer = {
-      lines = { { id = "c_default", text = "Because I woke up in a grave, my friend, and then I didn't stay in it. Everything since has been a pleasant surprise, even the smell." } },
+      lines = { { id = "c_default", text = "Consider where I started: a grave. I climbed out of it, my friend, and everything since has been a pleasant surprise. Even the smell." } },
       choices = {
         { text = "Something about it must trouble you.", next = "cheer_end" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1217,7 +1217,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Malakai Cross, and I teach priests here because the Dark Lady wished the Forsaken to have a presence among our allies. The tauren tolerate us, and that is enough." },
         { id = "h_notpriest", when = { ["not"] = { class = "PRIEST" } }, text = "You're no priest. Then you've no business here, unless you're lost, and I'm not a guide." },
       },
-      again = { { id = "h_again_x", text = "Ask, then, if you have more to ask." }, { id = "h_again", text = "Well? What else? The Dark Lady's work doesn't wait on the curious." } },
+      again = { { id = "h_again_x", text = "If there is more, let's have it." }, { id = "h_again", text = "Well? What else? The Dark Lady's work doesn't wait on the curious." } },
       choices = {
         { text = "Teach me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "Why does the Dark Lady want you here?", next = "why" },
@@ -1229,7 +1229,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because allies need watching as much as enemies, and the tauren are generous hosts. We teach, we listen, and we report what we hear, as any loyal citizen of the Undercity would." } },
+      lines = { { id = "w_default", text = "Watching, mostly. Allies need it as much as enemies do, and the tauren are generous hosts. We teach, we listen, and we report what we hear, as any loyal citizen of the Undercity would." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     light = {
@@ -1284,7 +1284,7 @@ P:NPC {
     },
     x_pr = {
       lines = {
-        { id = "xp1", text = "Then you have chosen the Light, and I have chosen the shadow, and we will both heal a wounded Horde soldier just as well. I will not argue with your faith unless you start preaching it." },
+        { id = "xp1", text = "You have chosen the Light, and I have chosen the shadow, and we will both heal a wounded Horde soldier just as well. I will not argue with your faith unless you start preaching it." },
       },
       choices = {
         { text = "A fair truce. Something else.", next = "BACK" },
@@ -1375,7 +1375,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Father Cobb, and I keep the priests' lessons here with Miles and Malakai. I had a little parish in Lordaeron once, before the plague came through, and I suppose I still think of my students as a congregation." },
         { id = "h_notpriest", when = { ["not"] = { class = "PRIEST" } }, text = "You're not a priest, but that's no matter. Everyone needs a quiet word now and then, and I've plenty to spare." },
       },
-      again = { { id = "h_again_x", text = "Go on, child. I'm listening, as well as I'm able." }, { id = "h_again", text = "Anything more, child? I've nowhere else to be, and no one left in Lordaeron waiting for me." } },
+      again = { { id = "h_again_x", text = "I'm listening, child, as well as I'm able." }, { id = "h_again", text = "Anything more, child? I've nowhere else to be, and no one left in Lordaeron waiting for me." } },
       choices = {
         { text = "Teach me.", next = "BUSINESS", when = { class = "PRIEST" } },
         { text = "Tell me about your parish.", next = "parish" },
@@ -1444,7 +1444,7 @@ P:NPC {
     },
     x_tt = {
       lines = {
-        { id = "xtt", text = "More than I deserve, child. Your people's Earth Mother has been gentle with a dead man from far away, and I pray she knows I'm grateful, though I don't know what prayers she hears." },
+        { id = "xtt", text = "Better than I deserve, child. Your people's Earth Mother has been gentle with a dead man from far away, and I pray she knows I'm grateful, though I don't know what prayers she hears." },
       },
       choices = {
         { text = "She hears them, Father. Something else.", next = "BACK" },
@@ -1500,8 +1500,8 @@ P:NPC {
         { id = "h_scourge", when = { race = "Scourge" }, text = "One of our own. Most of the Forsaken who come down here are looking for the mages, and they walk past me as if I were a ghost, which, I suppose, I nearly am." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I have time; that is the one thing the grave gave me plenty of." },
-        { id = "h_again2", text = "Ask, friend. The Light has never minded questions, only the lack of them." },
+        { id = "h_again", text = "Time is the one thing the grave gave me plenty of. What would you know?" },
+        { id = "h_again2", text = "The Light has never minded questions, friend, only the lack of them." },
       },
       choices = {
         { text = "How does one of the Forsaken still wield the Light?", next = "light" },
@@ -1535,7 +1535,7 @@ P:NPC {
       },
     },
     hope = {
-      lines = { { id = "ho_default", text = "Because I am the only one in the Pools of Vision who still expects things to get better, I think, and the others found it amusing. I kept the name because it is the best thing anyone has called me since I died." } },
+      lines = { { id = "ho_default", text = "The others laughed when they gave it to me. I am the only one in the Pools of Vision who still expects things to get better, I think. I kept the name anyway; it is the best thing anyone has called me since I died." } },
       choices = {
         { text = "Hope seems a strange thing for the Forsaken.", next = "hope2" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1569,7 +1569,7 @@ P:NPC {
         { id = "p_scourge", when = { race = "Scourge" }, text = "It does, and if you walk this path it will hurt you too. I won't pretend otherwise, but I will tell you the pain grows quieter as the will grows louder." },
       },
       choices = {
-        { text = "Then why not stop?", next = "BACK", reply = "Because I stopped once already, in a cold grave in Lordaeron, and I did not care for who I was then." },
+        { text = "Then why not stop?", next = "BACK", reply = "I stopped once already, in a cold grave in Lordaeron, and I did not care for who I was then." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1700,7 +1700,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? The wind is in no hurry, so neither am I." },
-        { id = "h_again2", text = "Ask what you like. The rise is good for slow questions." },
+        { id = "h_again2", text = "Slow questions suit this rise." },
       },
       choices = {
         { text = "What do you hear in the wind?", next = "wind" },
@@ -1724,7 +1724,7 @@ P:NPC {
       },
     },
     w5_today2 = {
-      lines = { { id = "w5_today2_l", text = "Because they talk to the spirits all day, and then they come down and talk to each other like anyone. It reminds me that the spirits are not far off, or grand, or frightening. They are the same as the wind on this rise. I find that a comfort, waiting as I do." } },
+      lines = { { id = "w5_today2_l", text = "Watch them come down from the Pools sometime. All day they talk to the spirits, and then they talk to each other like anyone. It reminds me the spirits are not far off, or grand, or frightening; they are the same as the wind on this rise. Waiting as I do, I find that a comfort." } },
       choices = {
         { text = "The spirits are close. That is a comfort.", next = "BACK", reply = "It is. Stand with me a while, and you will feel it too." },
         { text = "Can we turn to something else?", next = "BACK" },

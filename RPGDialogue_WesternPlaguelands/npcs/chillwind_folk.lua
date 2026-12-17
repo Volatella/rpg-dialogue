@@ -66,8 +66,8 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because every scout in the Plaguelands shoots at shadows, and the shadows here are usually worth shooting. The fletchers are working day and night, but good feathers are hard to come by when half the birds are plagued." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because every scout in the Plaguelands shoots at shadows, and the shadows here are usually worth shooting. The fletchers are working day and night, but good feathers are hard to come by when half the birds are plagued. And I'll thank you to keep {pet} off the sacks of meal, {class}." },
+        { id = "xhuntcl_default", text = "Half the birds are plagued, so good feathers are hard to come by, and every scout in the Plaguelands shoots at shadows. The shadows here are usually worth shooting. The fletchers are working day and night." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every scout in the Plaguelands shoots at shadows, and here the shadows are usually worth it. The fletchers work day and night, but good feathers are scarce when half the birds are plagued. And I'll thank you to keep {pet} off the sacks of meal, {class}." },
       },
       choices = {
         { text = "I'll gather my arrows and keep an honest count of what I take.", next = "BACK", reply = "An honest count is all I ask, and you'd be astonished how rarely I get one. Thank you.", fx = { align = { honor = 1 } } },
@@ -150,7 +150,7 @@ P:NPC {
         { id = "h_lockcl", when = { class = "WARLOCK" }, text = "The Dawn will trade with you if you've earned it, {name}. I'll tell you plainly, though, that a few of the knights at Light's Hope have asked me what you keep in that satchel." },
       },
       again = {
-        { id = "h_again", text = "What else can the Dawn's quartermaster do for you today? I've the whole inventory memorised, all four hundred and twelve lines of it." },
+        { id = "h_again", text = "How else can the Dawn's quartermaster help you today? I've the whole inventory memorised, all four hundred and twelve lines of it." },
         { id = "h_again2", text = "Anything more? I've a crate of holy water to count before the light goes." },
       },
       choices = {
@@ -256,11 +256,11 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because I've been working hides for twenty years and never gave it a second thought, until the wolves around here started getting up again after they'd died. If a shaman can tell the clean ones from the tainted, I'd sleep better, and so would my customers." } },
+      lines = { { id = "xdsham_default", text = "The wolves around here started getting up again after they'd died, and that's when I started giving it a second thought, after twenty years of working hides. If a shaman can tell the clean ones from the tainted, I'd sleep better, and so would my customers." } },
       choices = {
         { text = "A plagued hide should be burned, whatever it would fetch.", next = "BACK", reply = "Good. Then you and I will get along, because I burn three a day and sleep the better for it.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Sell plagued hides far away, where no one knows the source.", next = "BACK", reply = "And let some Westfall farmer's children wear the plague? Get away from my bench.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Every beast deserves thanks for its hide, Porter.", next = "BACK", reply = "That's what my old master used to say, and I'd forgotten it until now. Thank you, {class}.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Every beast deserves thanks for its hide, Porter.", next = "BACK", reply = "My old master used to say so, and I'd forgotten it until now. Thank you, {class}.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A hide's a hide. Skin it and sell it.", next = "BACK", reply = "It was, before Andorhal. Now I want to know what it was first, and whether it'll stay dead.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -349,12 +349,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've hides soaking, and they won't wait long." },
-        { id = "h_again2", text = "Go on, then. I'm listening, and I'm still working." },
+        { id = "h_again2", text = "I'm listening, and I'm still working." },
       },
       choices = {
         { text = "I put down the sick wolves for Mulgris.", next = "dd_wildlife", when = { questDone = TODO_QUEST("The Wildlife Suffers Too") } },
         { text = "Let me see your supplies.", next = "BUSINESS" },
-        { text = "Why check every hide so closely?", next = "plague" },
+        { text = "You check every hide very closely.", next = "plague" },
         { text = "There can't be much worth skinning around here.", next = "hides" },
         { text = "Does a druid's fur bother you?", next = "druid", when = { class = "DRUID" } },
         { text = "Why are you so sure I'd ask?", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -380,8 +380,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because someone always does, usually a soldier who's been out too long. I'll tan anything that walked on this earth, but not a thing that came through a crack in the sky, and I'll thank whatever you keep at heel to remember it." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because someone always does, and with that thing standing at your heel I half expect it to ask on your behalf. I'll tan anything that walked on this earth, but not a thing that came through a crack in the sky, so tell your demon to stop eyeing my hides." },
+        { id = "xlock_default", text = "Usually it's a soldier who's been out too long. I'll tan anything that walked on this earth, but not a thing that came through a crack in the sky, and I'll thank whatever you keep at heel to remember it." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "With that thing standing at your heel, I half expected it to ask on your behalf. I'll tan anything that walked on this earth, but not a thing that came through a crack in the sky, so tell your demon to stop eyeing my hides." },
       },
       choices = {
         { text = "Fair rule. Nothing from beyond belongs on your racks.", next = "BACK", reply = "Thank you. My racks have enough trouble as it is.", fx = { affinity = 1, align = { light = 1 } } },
@@ -390,7 +390,7 @@ P:NPC {
       },
     },
     plague = {
-      lines = { { id = "p_default", text = "Because the plague lives in flesh, and I won't be the man who stitches it into a soldier's collar. Anything that came off a Scourge beast gets burned, and I don't care how pretty the fur is." } },
+      lines = { { id = "p_default", text = "Anything that came off a Scourge beast gets burned, and I don't care how pretty the fur is. The plague lives in flesh, and I won't be the man who stitches it into a soldier's collar." } },
       choices = {
         { text = "I'd not have thought plague could pass through leather.", next = "plague_how" },
         { text = "I had something else on my mind.", next = "BACK" },

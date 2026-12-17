@@ -63,7 +63,7 @@ P:NPC {
     southshore = {
       lines = { { id = "s_default", text = "So it is, and some of my old neighbours live there now, behind the walls with the Alliance. They'd shoot me on sight, and I can't decide whether that makes me sad or only tired." } },
       choices = {
-        { text = "They're your enemies now. Forget them.", next = "BACK", reply = "That's what the Executor says, and she says it more kindly than you.", fx = { align = { honor = -1 } } },
+        { text = "They're your enemies now. Forget them.", next = "BACK", reply = "The Executor says the same, and she says it more kindly than you.", fx = { align = { honor = -1 } } },
         { text = "Maybe one day there'll be peace between you.", next = "BACK", reply = "Maybe, {class}. I'll sit on these steps and wait for it.", fx = { align = { honor = 1 } } },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
         { id = "xt1", text = "It ought to, I suppose. I carried water for a baker once, and now I carry it for plague. But the living tried to burn me twice, and it's hard to weep for them." },
       },
       choices = {
-        { text = "The living brought this on themselves.", next = "BACK", reply = "That's what Lydon says, between hums.", fx = { align = { light = -1 } } },
+        { text = "The living brought this on themselves.", next = "BACK", reply = "Lydon says so, between hums.", fx = { align = { light = -1 } } },
         { text = "Plague is a coward's weapon, whoever uses it.", next = "BACK", reply = "Maybe so. Don't let the apothecaries hear you say it.", fx = { align = { light = 1 } } },
       },
     },
@@ -441,7 +441,7 @@ P:NPC {
     },
     xrogue = {
       lines = {
-        { id = "xr1", text = "Then you know the trick: stand still, breathe slow, and wait until the dog stops looking. Of course, I don't need to breathe, which makes it a good deal easier." },
+        { id = "xr1", text = "Ah, so you know the trick: stand still, breathe slow, and wait until the dog stops looking. Of course, I don't need to breathe, which makes it a good deal easier." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -492,7 +492,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Sergeant Hartman, of the Southshore garrison. Every Hallow's End the undead raise a great burning figure outside their city, and every year I send someone to spoil it." } },
-      again = { { id = "h_again", text = "Anything else you need, soldier, or are you just admiring my mud?" }, { id = "h_again2", text = "Go on, then." } },
+      again = { { id = "h_again", text = "Anything else you need, soldier, or are you just admiring my mud?" }, { id = "h_again2", text = "Out with it, soldier, I haven't got all day." } },
       choices = {
         { text = { normal = "What are the Forsaken celebrating?", polite = "What is it the Forsaken celebrate, Sergeant?", blunt = "What do the Forsaken celebrate?" }, next = "celebrate" },
         { text = "How do I spoil it?", next = "spoil" },
@@ -545,7 +545,7 @@ P:NPC {
       },
     },
     refugee = {
-      lines = { { id = "re_default", text = "Then you know what it is to watch home burn and still find yourself setting a table for the people you lost. Hallow's End was ours before it was theirs, and I'll keep it that way while I've breath." } },
+      lines = { { id = "re_default", text = "Hard, isn't it, to watch home burn and still find yourself setting a table for the people you lost? Hallow's End was ours before it was theirs, and I'll keep it that way while I've breath." } },
       choices = { { text = "Then I'll douse their fire for you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     ylong = {
@@ -642,7 +642,7 @@ P:NPC {
       },
     },
     eye = {
-      lines = { { id = "e_default", text = "Because in Lordaeron the dead don't always stay put. The plague is cured here, I'm told, but I've seen what walks out of Tarren Mill, and I'll not have it walking out of my yard." } },
+      lines = { { id = "e_default", text = "I've seen what walks out of Tarren Mill. In Lordaeron the dead don't always stay put, and the plague's cured here, I'm told, but I'll not have them walking out of my yard." } },
       choices = {
         { text = "Burn the bodies, then.", next = "BACK", reply = "Burn them? These are Southshore's fathers and mothers, {class}. I'll not burn them.", fx = { align = { light = -1 } } },
         { text = "The Light will keep them in their graves.", next = "BACK", reply = "I pray you're right. I bless each one as I bury it.", fx = { align = { light = 1 } } },
@@ -830,7 +830,7 @@ P:NPC {
       },
       choices = {
         { text = "Then Maleb had no right to turn them away.", next = "BACK", reply = "I'd agree, if anyone asked a crier, and nobody does.", fx = { align = { order = -1 } } },
-        { text = "He can't save everyone. The gates must hold.", next = "BACK", reply = "That's what the guards said, too, and they're probably right, Light help us.", fx = { align = { order = 1 } } },
+        { text = "He can't save everyone. The gates must hold.", next = "BACK", reply = "The guards said so too, and they're probably right, Light help us.", fx = { align = { order = 1 } } },
       },
     },
     xnoise = {
@@ -928,7 +928,7 @@ P:NPC {
       },
     },
     move = {
-      lines = { { id = "m_default", text = "Because my grandmother sewed in this barn, and her mother before her. If the dead want it, they'll have to take it from me needle by needle." } },
+      lines = { { id = "m_default", text = "Needle by needle, that's how the dead will have to take it from me. My grandmother sewed in this barn, and her mother before her." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     buyers = {
@@ -1345,7 +1345,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Voggah Deathgrip of the Frostwolf clan. Drek'Thar sent me to stand at the gate and gather those willing to fight for our home." } },
-      again = { { id = "h_again", text = "What else, warrior? The gate does not keep itself." }, { id = "h_again2", text = "Speak plainly." } },
+      again = { { id = "h_again", text = "The gate does not keep itself, warrior." }, { id = "h_again2", text = "Speak plainly." } },
       choices = {
         { text = { normal = "Why do the Frostwolves need help?", polite = "How may I help the Frostwolves, elder?", blunt = "What's the trouble?" }, next = "help" },
         { text = "Tell me about Drek'Thar.", next = "drekthar" },
@@ -1475,10 +1475,10 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I guard the road to the manor. Lord Ravenholdt receives only those he chooses, and I decide whether he's chosen you." } },
-      again = { { id = "h_again", text = "Speak quickly; the ravens are restless." } },
+      again = { { id = "h_again", text = "Quickly; the ravens are restless." } },
       choices = {
         { text = "A guild without rules is just a band of cutthroats.", next = "BACK", reply = "Exactly. Ravenholdt endures because its rules are kept, every one of them, in silence.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "A true rogue answers to no guild, only to his own blade.", next = "BACK", reply = "Then you'll find the road down from Ravenholdt shorter than you think. Mind your step.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "A true rogue answers to no guild, only to his own blade.", next = "BACK", reply = "The road down from Ravenholdt is shorter than you think. Mind your step.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "Who is Lord Ravenholdt?", next = "xlord" },
         { text = "Why do you hunt the Syndicate?", next = "xsyndicate" },
         { text = "I'm a rogue. Does that earn me anything?", next = "xrogue", when = { class = "ROGUE" } },
@@ -1744,7 +1744,7 @@ P:NPC {
     },
     w3_ball = {
       lines = {
-        { id = "w3_ball_1", text = "Because the shaman said taking it out would do more harm, and because it reminds me. The dwarf who fired it is buried at Iceblood, and I put him there, and every time the shoulder aches I remember that he was a fine shot." },
+        { id = "w3_ball_1", text = "A good shot deserves remembering. The dwarf who fired it is buried at Iceblood, and I put him there. The shaman said taking it out would do more harm, and every time the shoulder aches I remember that he was a fine shot." },
       },
       choices = {
         { text = "A warrior's memory. Something else.", next = "BACK" },
@@ -1779,7 +1779,7 @@ P:NPC {
     },
     xwhy = {
       lines = {
-        { id = "xw1", text = "Because it is our home, {class}. When Gul'dan's madness tore through the clans, Durotan led the Frostwolves here in exile, and these mountains took us in when no one else would. Now the dwarves come with their picks and their banners, and they call it a claim. We call it a theft." },
+        { id = "xw1", text = "These mountains took us in when no one else would, {class}. When Gul'dan's madness tore through the clans, Durotan led the Frostwolves here in exile. Now the dwarves come with their picks and their banners, and they call it a claim. We call it a theft." },
       },
       choices = {
         { text = "The dwarves say they were here first.", next = "xfirst" },
@@ -2234,7 +2234,7 @@ P:NPC {
     },
     xstay = {
       lines = {
-        { id = "xs1", text = "Because Southshore needs copper for arrowheads and tin for bronze, and nobody else is fool enough to dig it out. Somebody pays for the ore, and that somebody pays my men. And where would we go? Half of Lordaeron already went south, and Stormwind doesn't want more refugees cluttering its gates." },
+        { id = "xs1", text = "Where would we go? Half of Lordaeron already went south, and Stormwind doesn't want more refugees cluttering its gates. Besides, Southshore needs copper for arrowheads and tin for bronze, nobody else is fool enough to dig it out, and whoever pays for the ore pays my men." },
       },
       choices = {
         { text = "You sound bitter about Stormwind.", next = "xstorm" },

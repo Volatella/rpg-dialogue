@@ -37,7 +37,7 @@ P:NPC {
         { text = "A bowyer should only sell a bow he'd shoot himself.", next = "BACK", reply = "That's how I make them. Each one goes through my own hands at full draw.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Any wood will do, if the buyer can't tell yew from willow.", next = "BACK", reply = "The buyer can tell the first time it splits in his hands. I'd rather not.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Then honour the tree, Rallic, and the bow will honour you.", next = "BACK", reply = "I always do, and the good bows know it. You'd make a fair bowyer yourself, I think.", fx = { align = { honor = 1 } } },
-        { text = "Wood's just wood. Any bow is only as good as its maker.", next = "BACK", reply = "Then you've never felt a willing stave bend in your hands, friend. I'll not argue it further.", fx = { align = { honor = -1 } } },
+        { text = "Wood's just wood. Any bow is only as good as its maker.", next = "BACK", reply = "You've never felt a willing stave bend in your hands, friend, that's plain. I'll not argue it further.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -85,13 +85,13 @@ P:NPC {
       lines = { { id = "xmage_default", text = "The grain tells me, because a straight piece wants to be a bow and a twisted one wants to be something else, and I don't fight it. The Tower of Azora sends me a request for a staff now and then, and I make it when the right piece comes up from the mill." } },
       choices = {
         { text = "Then I'll wait for the right piece. Good work takes time.", next = "BACK", reply = "That's the way of it, and the tower knows it too. I'll send word when the right piece comes.", fx = { align = { order = 1 } } },
-        { text = "Wood's wood. Carve it to the order and be done.", next = "BACK", reply = "Then you'll get a stick that fights you every time you use it. I'll not do it.", fx = { align = { order = -1 } } },
+        { text = "Wood's wood. Carve it to the order and be done.", next = "BACK", reply = "And get a stick that fights you every time you use it? I'll not do it.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than they'll admit, because the bears up north have been bolder since spring, and a logger would rather bleed than walk to the Abbey. If you've any linen or prayers to spare, Raelen's crews could use both, and they'll pretend they didn't." } },
+      lines = { { id = "xapriest_default", text = "Plenty, though they'll not admit it, because the bears up north have been bolder since spring, and a logger would rather bleed than walk to the Abbey. If you've any linen or prayers to spare, Raelen's crews could use both, and they'll pretend they didn't." } },
       choices = {
         { text = "Then I'll walk out to the crews myself. They needn't ask.", next = "BACK", reply = "That's kind, and they'll grumble and thank you after. The crews are up past the ridge.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A man too proud to ask for help can bleed, then.", next = "BACK", reply = "They might, and some have, and I'd rather they didn't. Pride's a poor bandage.", fx = { align = { light = -1 } } },
@@ -125,8 +125,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, eh? Wood has a spirit, if you ask me, and you can feel it in a good stave." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm only rubbing oil into this stave, so I can listen while I work." },
-        { id = "h_again2", text = "Go on, ask. Bowyers are patient folk, or they'd never finish a bow." },
+        { id = "h_again", text = "I'm only rubbing oil into this stave, so I can listen while I work." },
+        { id = "h_again2", text = "Bowyers are patient folk, or they'd never finish a bow." },
       },
       choices = {
         { text = "Let me see your bows.", next = "BUSINESS" },
@@ -255,7 +255,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Food and linen, every time. They buy a sharpening stone and think that's them ready, and then they're out by the bears with an empty pack and a sharp sword they can't eat." } },
       choices = {
         { text = "I'll buy the linen and the bread, then.", next = "BACK", reply = "That's the most sense a warrior's spoken in my shop all spring. Take a loaf extra.", fx = { align = { order = 1 } } },
-        { text = "I'll buy the stone and take my chances.", next = "BACK", reply = "Then you'll come back hungry, and I'll sell you bread at the same price. I always do.", fx = { align = { order = -1 } } },
+        { text = "I'll buy the stone and take my chances.", next = "BACK", reply = "You'll come back hungry, and I'll sell you bread at the same price. I always do.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -273,7 +273,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a man who overcharges a mage gets a reputation, and a man with a reputation for honesty sells everything else in the house. I'd rather lose your reagents than lose your trust." } },
+      lines = { { id = "xmage_default", text = "My father sold timber forty years and never once cheated a customer, and he died owning half this yard. A man who overcharges a mage gets a reputation, and a man known for honesty sells everything else in the house, so I'd rather lose your reagents than lose your trust." } },
       choices = {
         { text = "That's a fair way to keep a shop, Drake.", next = "BACK", reply = "I like to think so, and it's kept me in business twenty years. Come back any time.", fx = { align = { honor = 1 } } },
         { text = "You'd sell more if you just kept quiet about the tower.", next = "BACK", reply = "I would, for a month, and then I'd sell nothing at all. Honesty's a long game, friend.", fx = { align = { honor = -1 } } },
@@ -328,7 +328,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a cart to unload before dark." },
-        { id = "h_again2", text = "Ask away. Talk costs nothing, which makes it the one thing in here I can't sell." },
+        { id = "h_again2", text = "Talk costs nothing, which makes it the one thing in here I can't sell." },
       },
       choices = {
         { text = "Show me what you have.", next = "BUSINESS" },
@@ -360,13 +360,13 @@ P:NPC {
     road = {
       lines = { { id = "r_default", text = "Better since the marshals started paying adventurers to clear the hills, but a cart still goes missing now and then. Kobolds take the candles, of all things, and the Defias take whatever's left." } },
       choices = {
-        { text = "Why don't you hire guards?", next = "road_guards" },
+        { text = "Have you thought of hiring guards?", next = "road_guards" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     road_guards = {
       big = true,
-      lines = { { id = "rg_default", text = "Because a guard costs more than the cart's worth, and the Stormwind Guard is stretched thin enough already. Marshal Dughan says the crown will put more men on the roads, but I've heard that promise every spring." } },
+      lines = { { id = "rg_default", text = "Priced a guard lately? One costs more than the cart's worth, and the Stormwind Guard is stretched thin enough already. Marshal Dughan says the crown will put more men on the roads, but I've heard that promise every spring." } },
       choices = {
         { text = "The crown will keep its word. Give it time.", next = "BACK", reply = "I hope you're right, and I'll keep waiting. It's the only thing I'm good at.", fx = { align = { order = 1 } } },
         { text = "Then the camp should arm its own carts.", next = "BACK", reply = "We might have to, and I've half a mind to start. Raelen won't pay for it, though.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -439,10 +439,10 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "More than I like to count, because Stormwind's always building something and Raelen's always promising it beams by Tuesday. Last spring I counted the rings on one old oak and stopped at two hundred, and I didn't feel much like joking for the rest of the day." } },
+      lines = { { id = "xdruid_default", text = "Too often to count, because Stormwind's always building something and Raelen's always promising it beams by Tuesday. Last spring I counted the rings on one old oak and stopped at two hundred, and I didn't feel much like joking for the rest of the day." } },
       choices = {
         { text = "Plant an acorn for every oak you fell, Terry.", next = "BACK", reply = "I might, at that, and I think my ma would like it. I'll start this spring.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "The city needs beams. Old oaks can't stand forever anyway.", next = "BACK", reply = "That's what Raelen says too, and I can't argue with the beams. Still, two hundred rings.", fx = { align = { honor = -1 } } },
+        { text = "The city needs beams. Old oaks can't stand forever anyway.", next = "BACK", reply = "Raelen says so too, and I can't argue with the beams. Still, two hundred rings.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -462,7 +462,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Bold enough that the lads won't go past the ridge without three of them together. That {pet} of yours looks like it could take a bear by itself, so could you lend it to me for a day?" },
       },
       choices = {
-        { text = "I'll clear the bears so your lads can work.", next = "BACK", reply = "That's what I need, and the lads will be grateful. They're up past the ridge.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the bears so your lads can work.", next = "BACK", reply = "The lads will be grateful. They're up past the ridge.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt the bears for their hides, not your lads.", next = "BACK", reply = "Fair enough, and the lads won't mind why so long as the bears are gone. Off you go.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -472,15 +472,15 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Around these loggers, yes, because they've been jumpy since the Defias started cutting our timber at night and selling it in Westfall. A man with an axe and a fright is the most dangerous thing in this camp." } },
       choices = {
         { text = "Then I'll announce myself next time. Your safety matters.", next = "BACK", reply = "Thank you, and the lads will thank you too. Just whistle, or something.", fx = { align = { order = 1 } } },
-        { text = "I'll go where I like as quietly as I like.", next = "BACK", reply = "Then you'll get an axe in your back one dark night, and I'll be sorry to hear it. Mind yourself.", fx = { align = { order = -1 } } },
+        { text = "I'll go where I like as quietly as I like.", next = "BACK", reply = "You'll get an axe in your back one dark night, and I'll be sorry to hear it. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because Supervisor Raelen counts every beam, and if anything strange happens near the saw, it's my back she takes it out of. I've nothing against you personally, but my back has suffered enough." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because Supervisor Raelen counts every beam, and that {pet} of yours is standing right beside the saw, looking at it. I've nothing against you personally, but if a blade goes wrong with your servant this close, it's my back she takes it out of." },
+        { id = "xlock_default", text = "My back, friend, that's the trouble. Supervisor Raelen counts every beam, and when anything strange happens near the saw, it's my back she takes it out of. I've nothing against you personally, mind, but it has suffered enough." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "That {pet} of yours is standing right beside the saw, looking at it, and Supervisor Raelen counts every beam. I've nothing against you personally, but if a blade goes wrong with your servant this close, it's my back she takes it out of." },
       },
       choices = {
         { text = "Then I'll stand well clear of the saw, for your back's sake.", next = "BACK", reply = "Thank you, and my back thanks you too. Raelen's a hard one.", fx = { align = { light = 1 } } },
@@ -524,8 +524,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Can your spirits make the supervisor smile? Because nothing else has worked." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm meant to be stacking, so ask quickly." },
-        { id = "h_again2", text = "Go on, I've a minute before Raelen counts the pile again." },
+        { id = "h_again", text = "I'm meant to be stacking, so ask quickly." },
+        { id = "h_again2", text = "I've a minute before Raelen counts the pile again, so make it count." },
       },
       choices = {
         { text = "What's Supervisor Raelen like?", next = "raelen" },
@@ -555,7 +555,7 @@ P:NPC {
       lines = { { id = "re_default", text = "Once a year, at harvest, she lets us finish an hour early. The rest of the time she says the city's waiting on us, and the trouble is, she's right." } },
       choices = {
         { text = "A firm hand keeps the camp fed.", next = "BACK", reply = "It does, and I'll grant that, though my back doesn't. The city's waiting, as Raelen says.", fx = { align = { order = 1 } } },
-        { text = "Nobody should be worked that hard.", next = "BACK", reply = "That's what I keep telling myself, but the beams don't cut themselves. Still, it's nice to hear.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Nobody should be worked that hard.", next = "BACK", reply = "I keep telling myself so, but the beams don't cut themselves. Still, it's nice to hear.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -576,7 +576,7 @@ P:NPC {
       },
     },
     bundles = {
-      lines = { { id = "bu_default", text = "Because the wolves and bears got bold and came right up to the cutting, and a man drops his bundle quick when there's a bear behind it. Raelen asked Deputy Rainer for help, but Westbrook has its own troubles." } },
+      lines = { { id = "bu_default", text = "Ever tried carrying a bundle with a bear behind you? You'd drop it quick, too. The wolves and bears got bold and came right up to the cutting, and Raelen asked Deputy Rainer for help, but Westbrook has its own troubles." } },
       choices = {
         { text = "I hope none of the crew were hurt.", next = "bundles_hurt" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -587,7 +587,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     woodsman = {
-      lines = { { id = "ws_default", text = "Then you'll remember the old foreman's rule, that you never fell a tree you haven't walked around twice. Raelen hasn't changed it, though she's changed nearly everything else." } },
+      lines = { { id = "ws_default", text = "Remember the old foreman's rule, then: you never fell a tree you haven't walked around twice. Raelen hasn't changed it, though she's changed nearly everything else." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },

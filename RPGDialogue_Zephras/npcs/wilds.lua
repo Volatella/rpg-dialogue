@@ -105,14 +105,14 @@ P:NPC {
         { id = "s2_default", text = "That is the harder storm. Fear, and grief, and the anger that wants to break something because something has broken you. Some druids think strength is mastering those things, and some think it is letting them pass through you, and I have known great druids of both kinds." },
       },
       choices = {
-        { text = "Master them. A bear that loses its temper is only a beast.", next = "BACK", reply = "Then you will be a fearsome bear, child, and a lonely one. Walk the path you have chosen with care.", fx = { affinity = 1, align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "Master them. A bear that loses its temper is only a beast.", next = "BACK", reply = "A fearsome bear, child, and a lonely one. Walk the path you have chosen with care.", fx = { affinity = 1, align = { order = 1 }, trait = { stern = 1 } } },
         { text = "Let them pass through. Holding them only makes them heavier.", next = "BACK", reply = "That is the way of the old willows in the storm, and it has kept many druids whole. Walk it with care.", fx = { affinity = 1, align = { order = -1 }, trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     mate = {
       lines = {
-        { id = "ma_default", text = "Because my mate, Ur'endra, is lost. She lies in a cave in the Shen'dar Highlands with our young, and our young are dead, and she does not remember my name." },
+        { id = "ma_default", text = "Ur'endra. My mate is lost. She lies in a cave in the Shen'dar Highlands with our young, and our young are dead, and she does not remember my name." },
       },
       choices = {
         { text = "How did she come to be lost?", next = "lost" },
@@ -307,8 +307,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Go on, I can see you deciding whether to run me through, and I'd hardly blame you. But not every one of us in grey is a zealot, whatever the ones shouting about the Windlord on the road would have you think. I'm a tailor, that's all, in a very well-made robe." },
       },
       again = {
-        { id = "h_again", text = "What else? I've hems to finish." },
-        { id = "h_again2", text = "Ask, then. Nobody else talks to me without shouting." },
+        { id = "h_again", text = "I've hems to finish, but ask." },
+        { id = "h_again2", text = "Nobody else talks to me without shouting." },
       },
       choices = {
         { text = "Sell honestly, even out here where nobody's watching.", next = "BACK", reply = "Somebody's always watching out here, friend, usually from the bushes.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -335,7 +335,7 @@ P:NPC {
     survive = {
       big = true,
       lines = {
-        { id = "su_default", text = "That's what I tell myself, most nights. The Peacekeepers might call it something else, and so might the families of the people the cult hurt, and I've never quite had the nerve to ask them." },
+        { id = "su_default", text = "Most nights, I believe that. The Peacekeepers might call it something else, and so might the families of the people the cult hurt, and I've never quite had the nerve to ask them." },
       },
       choices = {
         { text = "You survived. Nobody has the right to judge that.", next = "BACK", reply = "Thank you, friend. I'll try to believe you, though some nights I can't.", fx = { affinity = 2, align = { honor = -1 }, trait = { kind = 1 } } },
@@ -434,7 +434,7 @@ P:NPC {
     },
     raa_spot2 = {
       lines = {
-        { id = "raa_spot2_1", text = "Then you move on, quickly and quietly, and you thank the winds you smelled them before they smelled you. An ursera won't follow you far from its den, but it'll follow you far enough to make you sorry." },
+        { id = "raa_spot2_1", text = "Move on, quickly and quietly, and thank the winds you smelled them before they smelled you. An ursera won't follow you far from its den, but it'll follow you far enough to make you sorry." },
       },
       choices = {
         { text = "Good advice. Is there a third rule?", next = "raa_spot3" },
@@ -480,8 +480,8 @@ P:NPC {
           text = "You've got the basics now. Go into Shen'dar Village and learn a trade from the trainers there, because every trade has something it can add to a camp, and they'll show you what yours is." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire's not going anywhere." },
-        { id = "h_again2", text = "Ask away. I like having company out here." },
+        { id = "h_again", text = "The fire's not going anywhere, and neither am I." },
+        { id = "h_again2", text = "I like having company out here." },
       },
       choices = {
         { text = "How do I make a camp of my own?", next = "camp" },
@@ -521,7 +521,7 @@ P:NPC {
     },
     restless = {
       lines = {
-        { id = "rs_default", text = "Because the isle's coming apart and the young can feel it, and some of them would rather go and do something than sit at home and wait. The grove's safe enough, but there's a whole world past it, and some of us were never made for safe." },
+        { id = "rs_default", text = "Can't you feel it too? The isle's coming apart, and some of the young would rather go and do something than sit at home and wait. The grove's safe enough, but there's a whole world past it, and some of us were never made for safe." },
       },
       choices = {
         { text = "Is it fortune you're after, or something more?", next = "glory" },
@@ -534,7 +534,7 @@ P:NPC {
         { id = "gl_default", text = "I'll be honest, a bit of fortune wouldn't go amiss, and a bit of glory never hurt anyone either. But I've met adventurers who wander for the joy of it and adventurers who wander to bring something home, and I've never decided which kind I am." },
       },
       choices = {
-        { text = "For the joy of it, mostly. I like the road.", next = "BACK", reply = "That's what I'd like to say, and most days I mean it. Sit down, the fire's warm.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "For the joy of it, mostly. I like the road.", next = "BACK", reply = "I'd like to say the same, and most days I mean it. Sit down, the fire's warm.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "To bring something home. The isle needs us.", next = "BACK", reply = "That's the better reason, I'll admit, and the one I'd like to be true. Come back with something.", fx = { affinity = 1, align = { order = 1 }, trait = { kind = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -606,8 +606,8 @@ P:NPC {
           text = "There's my rider! How's your galestrider taking to you? Be patient with it, because they decide whom they trust, and it takes a little while." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? I could talk galestriders till sunset." },
-        { id = "h_again2", text = "Ask away, I'm only mucking out." },
+        { id = "h_again", text = "I could talk galestriders till sunset." },
+        { id = "h_again2", text = "Mucking out doesn't need my ears." },
       },
       choices = {
         { text = "Teach me to ride.", next = "BUSINESS" },
@@ -679,7 +679,7 @@ P:NPC {
     },
     sold3 = {
       big = true,
-      lines = { { id = "s3_default", text = "That's what Fenn and Tenn and I argue about over supper. Fenn says a galestrider is a shen'dorei thing and ought to stay with our people, and Tenn says a good rider is a good rider wherever they're from. What do you say?" } },
+      lines = { { id = "s3_default", text = "Fenn and Tenn and I argue about that very thing over supper. Fenn says a galestrider is a shen'dorei thing and ought to stay with our people, and Tenn says a good rider is a good rider wherever they're from. What do you say?" } },
       choices = {
         { text = "Keep them for our own people. They're part of who we are.", next = "BACK", reply = "Fenn will be pleased to hear it. I'm not sure I am, but I'll pass it on.", fx = { align = { order = 1 } } },
         { text = "Sell to anyone who'll treat them well.", next = "BACK", reply = "Tenn's side, and mine, if I'm honest. Thank you, that settles supper.", fx = { align = { order = -1 } } },
@@ -698,7 +698,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xglide = {
-      lines = { { id = "xg_default", text = "Because walking on air will carry you off a ledge, not across the isle! The wind's a fine thing for a short step, but a galestrider will take you from here to Valanaar without your legs complaining once." } },
+      lines = { { id = "xg_default", text = "Glide on the wind and you'll sail off a ledge, not across the isle! The wind's a fine thing for a short step, but a galestrider will take you from here to Valanaar without your legs complaining once." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     xorc = {
@@ -825,7 +825,7 @@ P:NPC {
     },
     big3 = {
       lines = { { id = "b3_default", text = "Every day, and not at all. It was the best fight I ever had, and nobody can say I made it up, because nobody believes me anyway. That's the trouble with honest fish stories." } },
-      choices = { { text = "I believe you.", next = "BACK", reply = "Then you're either kind or foolish. I'll take either.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
+      choices = { { text = "I believe you.", next = "BACK", reply = "Kind or foolish, and I'll take either.", fx = { affinity = 1 } }, { text = "Let me ask you about something else.", next = "BACK" } },
     },
     streams = {
       lines = { { id = "st_default", text = "They have. A stream I fished as a boy now runs off an edge that wasn't there, because the land it used to cross drifted away. The fish didn't know what to make of it, and neither did I." } },
@@ -935,12 +935,12 @@ P:NPC {
           text = "The forest feels lighter since you freed the hollows, and I can hear birds again in the mornings. I'd forgotten I liked birds." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, before I get distracted by something shiny, which happens about every forty seconds." },
-        { id = "h_again2", text = "Go on, go on, ask away, and if I stare at a squirrel halfway through, it's purely scientific interest." },
+        { id = "h_again", text = "Quickly, before I get distracted by something shiny, which happens about every forty seconds." },
+        { id = "h_again2", text = "Yes, yes, and if I stare at a squirrel halfway through, it's purely scientific interest." },
       },
       choices = {
         { text = "How does a gnome end up on a floating island?", next = "arrive" },
-        { text = "Why live alone out here?", next = "alone" },
+        { text = "It's lonely country to live in by yourself.", next = "alone" },
         { text = "Something's wrong with this forest.", next = "forest", when = { ["not"] = { questDone = TODO_QUEST("Free the Hollows") } } },
         { text = "What are you building?", next = "build" },
         { text = "Teach me to engineer a proper camp.", next = "camp", when = { profession = "Engineering" } },
@@ -973,7 +973,7 @@ P:NPC {
 
     alone = {
       lines = {
-        { id = "al_default", text = "Because nobody out here tells me my inventions are dangerous, mostly because nobody is out here. It's very good for productivity, and only slightly bad for conversation." },
+        { id = "al_default", text = "Lonely? Productive! Nobody out here tells me my inventions are dangerous, mostly since nobody is out here. It's very good for work, and only slightly bad for conversation." },
       },
       choices = {
         { text = "You seem awfully glad of the company.", next = "alone_company" },

@@ -47,12 +47,12 @@ P:NPC {
           text = "The city is calming, and the wards can come down a little at a time. I'm still out here, as you see, because there's always another mess, but it's a smaller mess, and I have you to thank for that." },
       },
       again = {
-        { id = "h_again", text = "What else? My concentration has limits." },
-        { id = "h_again2", text = "Ask quickly, before this image frays." },
+        { id = "h_again", text = "My concentration has limits, so be brief." },
+        { id = "h_again2", text = "Quickly, before this image frays." },
       },
       choices = {
         { text = "What happened in Dalaran?", next = "outbreak" },
-        { text = "Why are you only an image?", next = "image" },
+        { text = "You're only an image. Where are you, really?", next = "image" },
         { text = "Why keep this a secret?", next = "council" },
         { text = "Why would you ask the Horde for help?", next = "horde", when = { faction = "Horde" } },
         { text = "What are these creatures loose in the city?", next = "remnants" },
@@ -99,7 +99,7 @@ P:NPC {
         { id = "mh_orc", when = { race = "Orc" }, text = "It troubles my council a great deal. The last orcs who studied magic seriously opened the Dark Portal, and we've not forgotten, but you're standing at my lake with arcane on your hands and not fel, and that interests me more than it frightens me." },
       },
       choices = {
-        { text = "I'll help because it's right, whatever banner I fly.", next = "BACK", reply = "Then you're better than half the Six. Don't tell them I said so.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll help because it's right, whatever banner I fly.", next = "BACK", reply = "Better than half the Six, then. Don't tell them I said so.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll help because the Horde profits by it.", next = "BACK", reply = "Honest, at least. The Kirin Tor have done worse things for less honest reasons.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -125,7 +125,7 @@ P:NPC {
     },
     wards = {
       lines = {
-        { id = "wa_default", text = "Because the wards are the only thing keeping the outbreak inside the walls instead of spilling across Lordamere and into your lap. The barrier has already faltered once, and every magus we have is holding it up by main force, so the gates stay shut and help comes in by quieter ways." },
+        { id = "wa_default", text = "Open the gates and the outbreak spills across Lordamere and into your lap. The wards are all that hold it inside the walls, and they've faltered once already. Every magus we have is propping them up by main force, so the gates stay shut, and help comes in by quieter ways." },
       },
       choices = {
         { text = "What quieter ways?", next = "sewers" },
@@ -188,7 +188,7 @@ P:NPC {
     },
     image = {
       lines = {
-        { id = "i_default", text = "Because I'm needed inside, holding wards with the rest of them, and I can't spare my body for a walk along the shore. A projection costs me attention rather than presence, and I have slightly more of the one than the other just now." },
+        { id = "i_default", text = "My body is needed inside, holding wards with everyone else, and it can't be spared for a stroll along the shore. A projection costs attention rather than presence. I have slightly more of the one than the other just now, though not by much." },
       },
       choices = {
         { text = "Can you feel what I do?", next = "image2" },
@@ -218,9 +218,9 @@ P:NPC {
     horde = {
       big = true,
       lines = {
-        { id = "ho_default", text = "Because the Horde was already at my door, picking at my patrols and looking for a way in. I'd do anything to protect my city, even this, and I prefer you inside on my terms than outside on yours. Tell me plainly why the Horde wants in." },
+        { id = "ho_default", text = "The Horde was already at my door, picking at my patrols and looking for a way in. I would do a great deal to protect this city, even this. Better you inside on my terms than outside on yours. Now tell me plainly why the Horde wants in." },
         { id = "ho_forsaken", when = { race = "Scourge" },
-          text = "Because your queen's people were already at my door, and I'd do anything to protect my city, even consort with the likes of you. Better you inside on my terms than outside on yours. So tell me, undead, and don't dress it up: why does the Undercity want in?" },
+          text = "Your queen's people were already at my door. I would do a great deal to protect this city, even consort with the likes of you, and I'd sooner have you inside on my terms than outside on yours. So tell me, undead, and don't dress it up: why does the Undercity want in?" },
       },
       choices = {
         { text = "I will be honest. We want what your city knows.", next = "BACK", reply = "Honesty, at last, and from the Horde of all places. Then we both know what we're bargaining over.", fx = { align = { honor = 1 } } },

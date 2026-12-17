@@ -73,8 +73,8 @@ P:NPC {
     dd_cages = {
       lines = { { id = "dc_default", text = "They were, and some of them still are, though they'll mend. The youngest won't talk about the Shroud at all; he only eats and stares at the river, so I keep his bowl full and don't ask him anything." } },
       choices = {
-        { text = "A soldier who can't pay should still get fed.", next = "BACK", reply = "That's what I tell the quartermaster every week, love, and he hates hearing it as much as you'd think.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If they can't pay, they can go hungry like anyone else.", next = "BACK", reply = "Then you've never watched a hungry boy pick up a sword, love. I have, and I'll not do it again.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A soldier who can't pay should still get fed.", next = "BACK", reply = "I tell the quartermaster so every week, love, and he hates hearing it as much as you'd think.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "If they can't pay, they can go hungry like anyone else.", next = "BACK", reply = "You've never watched a hungry boy pick up a sword, love. I have, and I'll not do it again.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Is there anything they need?", next = "dd_cages2" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -152,7 +152,7 @@ P:NPC {
       big = true,
       lines = { { id = "fr_default", text = "It's how Demar wants it, and I agree, mostly. Though I sneak a bit extra to the sick ones in Sister Rowland's chapel, and if she notices, she hasn't said." } },
       choices = {
-        { text = "Good. The sick need it more than the rules do.", next = "BACK", reply = "That's what I tell myself when Demar counts the sacks. Don't tell him, mind, or I'll be cooking for the riders alone.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Good. The sick need it more than the rules do.", next = "BACK", reply = "Hush, now, Demar counts the sacks and I tell myself the same. Don't tell him, mind, or I'll be cooking for the riders alone.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Orders are orders, even in a kitchen.", next = "BACK", reply = "They are, and I follow them, mostly. The sick ones only get the scrapings, honest.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },

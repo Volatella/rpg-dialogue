@@ -51,8 +51,8 @@ P:NPC {
           text = "My mother has stopped asking questions now, which is a mercy. I still come to the square, but now I light a candle in the Cathedral before I sit." },
       },
       again = {
-        { id = "h_again", text = "What else? I've nowhere to be." },
-        { id = "h_again2", text = "Ask, then. I'll answer if I feel like it." },
+        { id = "h_again", text = "I've nowhere to be, so ask whatever you like." },
+        { id = "h_again2", text = "Fine, ask. I'll answer if I feel like it." },
       },
       choices = {
         { text = "Who is Ryan?", next = "ryan", when = { ["not"] = { questActive = TODO_QUEST("Delivering Closure") } } },
@@ -116,7 +116,7 @@ P:NPC {
 
     argument = {
       lines = {
-        { id = "ar_default", text = "Because I'd buried enough people for one life, and I wasn't going to go out to some damp keep at the edge of the world and wait to bury him too. So we argued, and I said things, and he said things, and he went." },
+        { id = "ar_default", text = "I'd buried enough people for one life, and I wasn't going to go out to some damp keep at the edge of the world and wait to bury him too. So we argued, and I said things, and he said things, and he went." },
       },
       choices = {
         { text = "You were right to stay.", next = "argument_right", fx = { affinity = 1, align = { honor = -1 } } },
@@ -272,7 +272,7 @@ P:NPC {
       },
       choices = {
         { text = "Staying was the braver choice.", next = "BACK", reply = "Was it? I tell myself so on the good days. On the bad ones it only feels like the lonelier choice.", fx = { align = { honor = -1 }, affinity = 1 } },
-        { text = "Love means going where they go, whatever it costs.", next = "BACK", reply = "Then you'd have gone east, and I'd have thought you a fool, and I'd have envied you a little.", fx = { align = { honor = 1 } } },
+        { text = "Love means going where they go, whatever it costs.", next = "BACK", reply = "You'd have gone east, and I'd have thought you a fool, and I'd have envied you a little.", fx = { align = { honor = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -323,7 +323,7 @@ P:NPC {
       },
       choices = {
         { text = "Duty comes first. He knew that, and so do I.", next = "BACK", reply = "He did, and I've stopped asking him to choose otherwise. I'd only ask you to write to someone, now and then.", fx = { align = { honor = 1 } } },
-        { text = "I'd come home. No cause is worth that.", next = "BACK", reply = "Then you've more sense than either of us, and I hope whoever loves you hears you say it.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "I'd come home. No cause is worth that.", next = "BACK", reply = "More sense than either of us had, and I hope whoever loves you hears you say it.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I'll think about it. I promise.", next = "BACK", fx = { trait = { kind = 1 } } },
       },
     },
@@ -420,8 +420,8 @@ P:NPC {
           text = "There's my fishing partner! Sit down, sit down; I've saved you a crate." },
       },
       again = {
-        { id = "h_again", text = "What else? We've all day." },
-        { id = "h_again2", text = "Go on, I'm only watching a float." },
+        { id = "h_again", text = "We've all day. What is it?" },
+        { id = "h_again2", text = "Fish are shy today; I'm only watching a float." },
       },
       choices = {
         { text = "What's biting in the harbor?", next = "fish" },
@@ -497,7 +497,7 @@ P:NPC {
         { id = "he_default", text = "Can't complain. They don't scare the fish, and they nod when they pass, which is manners. One of them asked me once what I was catching, and listened to the whole answer, which nobody's done in thirty years." },
       },
       choices = {
-        { text = "Good. The Alliance needs them, and they need us.", next = "BACK", reply = "That's what I reckon too, and the fish don't seem to mind either way.", fx = { align = { order = 1 } } },
+        { text = "Good. The Alliance needs them, and they need us.", next = "BACK", reply = "I reckon so too, and the fish don't seem to mind either way.", fx = { align = { order = 1 } } },
         { text = "Stormwind should look after its own first.", next = "BACK", reply = "Aye, maybe so, but there's plenty of fish to go round. They can have a few.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -537,7 +537,7 @@ P:NPC {
         { id = "ft_default", text = "He'd lived longer than me, by the look of his shell, and it seemed a poor way to thank him for the exercise. The lads on the docks still call me the turtle man, and I've decided to take it kindly." },
       },
       choices = {
-        { text = "A fish that fights that hard has earned its freedom.", next = "BACK", reply = "That's what I thought, and the lads still laugh at me for it. I'd do it again, mind.", fx = { align = { light = 1 } } },
+        { text = "A fish that fights that hard has earned its freedom.", next = "BACK", reply = "Thought so myself, and the lads still laugh at me for it. I'd do it again, mind.", fx = { align = { light = 1 } } },
         { text = "A catch is a catch. That was a week of suppers.", next = "BACK", reply = "A week of suppers and a lifetime of guilt, friend. I'd rather the story than the soup.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -576,7 +576,7 @@ P:NPC {
       },
       choices = {
         { text = "A proper teacher beats learning by luck.", next = "BACK", reply = "You sound like Arnold, and he'd be very pleased to hear it. Don't tell him I said so.", fx = { align = { order = 1 } } },
-        { text = "Nobody can teach patience. You learn it or you don't.", next = "BACK", reply = "That's what I keep telling him, and he keeps not listening, which is a sort of proof.", fx = { align = { order = -1 } } },
+        { text = "Nobody can teach patience. You learn it or you don't.", next = "BACK", reply = "Tell that to my nephew, because he keeps not listening to me, which is a sort of proof.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -635,7 +635,7 @@ P:NPC {
 
     xfisher = {
       lines = {
-        { id = "xf_default", text = "Then you know what I mean about the float. Tell me where the best water you've cast in is, and don't say the canals, because I'll know you're lying." },
+        { id = "xf_default", text = "You'll know what I mean about the float, then. Tell me where the best water you've cast in is, and don't say the canals, because I'll know you're lying." },
       },
       choices = {
         { text = "The lakes of Elwynn, just at dawn.", next = "xfisher_spot" },
@@ -748,8 +748,8 @@ P:NPC {
           text = "You know the way home as well as I do. Auberdine first, then the boat to Rut'theran and the great tree." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? I will trade you an answer for something of your human ways." },
-        { id = "h_again2", text = "Ask, if there is more; your kind are always in such haste, and I find I do not mind it." },
+        { id = "h_again", text = "I will trade you an answer for something of your human ways." },
+        { id = "h_again2", text = "Your kind are always in such haste, and I find I do not mind it." },
       },
       choices = {
         { text = "What's in Auberdine?", next = "auberdine" },
@@ -912,7 +912,7 @@ P:NPC {
 
     xwatch = {
       lines = {
-        { id = "xw_default", text = "Then you know its harbor better than I do, and you may correct me if I describe it wrongly to the humans. Tell me, does the old sentinel on the north tower still sing to the moon each night?" },
+        { id = "xw_default", text = "You know its harbor better than I do, and you may correct me if I describe it wrongly to the humans. Tell me, does the old sentinel on the north tower still sing to the moon each night?" },
       },
       choices = {
         { text = "She does, and still badly.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
@@ -1033,7 +1033,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've lost my place anyway." },
-        { id = "h_again2", text = "Go on. I'm in no hurry to get back to the dull bit." },
+        { id = "h_again2", text = "I'm in no hurry to get back to the dull bit." },
       },
       choices = {
         { text = "What are you reading?", next = "reading" },
@@ -1066,7 +1066,7 @@ P:NPC {
     },
     reading_hist = {
       lines = {
-        { id = "rh_default", text = "That's what I keep saying to my wife. Everybody remembers the war differently, and if you only read one book about it, you'll only know one man's war." },
+        { id = "rh_default", text = "I keep saying so to my wife. Everybody remembers the war differently, and if you only read one book about it, you'll only know one man's war." },
       },
       choices = {
         { text = "What else do you read?", next = "reading_else" },
@@ -1087,7 +1087,7 @@ P:NPC {
 
     park = {
       lines = {
-        { id = "pk_default", text = "Because it's the only quiet place in the city. The Trade District's all hawkers and the Cathedral's all bells, but here there's only birds, and the elves, who never say anything unless they mean it." },
+        { id = "pk_default", text = "It's the only quiet place in the city. The Trade District's all hawkers and the Cathedral's all bells, but here there's only birds, and the elves, who never say anything unless they mean it." },
       },
       choices = {
         { text = "Do you talk with the elves?", next = "park_elves" },
@@ -1137,7 +1137,7 @@ P:NPC {
 
     errand_why = {
       lines = {
-        { id = "ew_default", text = "Because I'm a clerk, and anything that needs doing away from a desk frightens the life out of me. I tried once, and walked round the Trade District three times, and came home without having asked anyone anything." },
+        { id = "ew_default", text = "Have you met me? I'm a clerk, and anything that needs doing away from a desk frightens the life out of me. I tried once, and walked round the Trade District three times, and came home without having asked anyone anything." },
       },
       choices = {
         { text = "Then I'll do the asking.", next = "BUSINESS", when = { questBefore = TODO_QUEST("Reading Room") } },
@@ -1342,8 +1342,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Aendaril Brookshot, of the Cenarion Circle, far from home. I came to see how humans remember the people who died for them, and this valley is where they do it." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? The trees in this city are poor company." },
-        { id = "h_again2", text = "Ask, if you wish. The city rushes past, but I am rooted here a while yet." },
+        { id = "h_again", text = "The trees in this city are poor company, so I am glad of yours." },
+        { id = "h_again2", text = "This city rushes past, but I am rooted here a while yet." },
       },
       choices = {
         { text = "Who are these statues?", next = "statues" },
@@ -1388,7 +1388,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because memory is a kind of growth. The kaldorei remember everything, and we are slow to change because of it. Humans forget quickly, and so they build, and I want to understand which of us is wiser." },
+        { id = "wy_default", text = "Memory is a kind of growth. The kaldorei remember everything, and we are slow to change because of it. Humans forget quickly, and so they build, and I want to understand which of us is wiser." },
       },
       choices = {
         { text = "Which do you think is wiser?", next = "why_wiser" },
@@ -1505,7 +1505,7 @@ P:NPC {
       },
       choices = {
         { text = "The Alliance must come first, even for druids.", next = "BACK", reply = "Perhaps, for you. But the Circle teaches otherwise, and I cannot unlearn it in Stormwind.", fx = { align = { order = 1 } } },
-        { text = "The wild matters more than any banner.", next = "BACK", reply = "Then you understand the Circle better than many of my people. The wild wears no tabard.", fx = { align = { order = -1 } } },
+        { text = "The wild matters more than any banner.", next = "BACK", reply = "You understand the Circle better than many of my people. The wild wears no tabard.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1523,7 +1523,7 @@ P:NPC {
 
     xwildhammer = {
       lines = {
-        { id = "xwh_default", text = "Then you have a better claim to grieve here than I do. Tell me, do the Wildhammer carve statues of their dead, or do they remember them some other way?" },
+        { id = "xwh_default", text = "Your claim to grieve here is better than mine. Tell me, do the Wildhammer carve statues of their dead, or do they remember them some other way?" },
       },
       choices = {
         { text = "We sing of them over ale in Aerie Peak.", next = "BACK", fx = { affinity = 1 } },
@@ -1627,8 +1627,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Fyrenz Vishonar. I weave a glamour over your armour so it looks however you wish, while the steel underneath stays exactly what it is. Do you wish to use my services?" },
       },
       again = {
-        { id = "h_again", text = "What else?" },
-        { id = "h_again2", text = "Ask, then. I am listening." },
+        { id = "h_again", text = "Something else?" },
+        { id = "h_again2", text = "Another look, or another question? I am listening." },
       },
       choices = {
         { text = "A glamour should never hide a flaw that could cost a life.", next = "BACK", reply = "Wisely said. I change how your steel looks, never what it is, and I'll not pretend otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1674,7 +1674,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because adventurers wear whatever they last pulled off a dead ogre, and most of it clashes terribly. Some want to look like a hero they admire, and some just want to stop being laughed at in the tavern." },
+        { id = "wy_default", text = "Have you seen what adventurers wear? Whatever they last pulled off a dead ogre, and most of it clashes terribly. Some want to look like a hero they admire, and some just want to stop being laughed at in the tavern." },
       },
       choices = {
         { text = "What do most people ask for?", next = "why_asks" },
@@ -1775,7 +1775,7 @@ P:NPC {
         { id = "xr_default", text = "Of course. I do not ask what you are hiding from, and I do not remember the faces I dress, which is a lie but a comforting one. Only do not come back next week looking like the drawing on a wanted poster." },
       },
       choices = {
-        { text = "I won't use it to fool anyone.", next = "BACK", reply = "Then you are a rarer customer than most. I will dress you honestly, in that case.", fx = { align = { honor = 1 } } },
+        { text = "I won't use it to fool anyone.", next = "BACK", reply = "A rarer customer than most. I will dress you honestly, in that case.", fx = { align = { honor = 1 } } },
         { text = "A new look is a rogue's best tool.", next = "BACK", reply = "It is, and I will not ask what you do with it. Only do not come back wearing someone else's face.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

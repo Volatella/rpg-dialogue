@@ -79,8 +79,8 @@ P:NPC {
           text = "Alliance, eh? The raceway doesn't care, and neither do the basilisks. Out here we've all got the same enemy, and it's got a stony stare." },
       },
       again = {
-        { id = "h_again", text = "What else? The next race is in an hour, and the basilisks never ask the goblins' permission." },
-        { id = "h_again2", text = "Go on. I can listen and watch the flats at the same time." },
+        { id = "h_again", text = "The next race is in an hour, and the basilisks never ask the goblins' permission." },
+        { id = "h_again2", text = "I can listen and watch the flats at the same time." },
       },
       choices = {
         { text = "What happened in the crash?", next = "crash" },
@@ -97,14 +97,14 @@ P:NPC {
         { id = "w7_plains_l1", text = "Every time a rocket goes past my ear, friend. Mulgore had wind and grass and the sound of a herd at dusk, and here I have salt and engines and goblins shouting odds at each other." },
       },
       choices = {
-        { text = "Then why stay?", next = "w7_plains2" },
+        { text = "What keeps you at the track, then?", next = "w7_plains2" },
         { text = "You seem to have a knack for this.", next = "w7_plains3" },
         { text = "I'd like to talk about something else, Zherin.", next = "BACK" },
       },
     },
     w7_plains2 = {
       lines = {
-        { id = "w7_plains2_l1", text = "Because the pay buys my mother a new kodo every two seasons, and because somebody has to stop the basilisks from being flattened, and the goblins certainly will not. The beasts out here were here first, and I think of myself as their guard as much as the track's." },
+        { id = "w7_plains2_l1", text = "Kodo. The pay buys my mother a new kodo every two seasons. And somebody has to stop the basilisks from being flattened, and the goblins certainly will not. The beasts out here were here first, and I think of myself as their guard as much as the track's." },
         { id = "w7_plains2_l2", when = { race = "Tauren" }, text = "You know why, I think: the herd back home eats well because I'm out here. And the beasts on the flats deserve someone who cares if they live, which the goblins do not, and the Earth Mother would not forgive me for leaving them to it." },
       },
       choices = {

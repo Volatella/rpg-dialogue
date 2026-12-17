@@ -87,7 +87,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else, sweetie? I charge for consultations, normally, and handsomely." },
-        { id = "h_again2", text = "Go on, then. You have until I lose interest, and my interest is very expensive." },
+        { id = "h_again2", text = "You have until I lose interest, and my interest is very expensive." },
       },
       choices = {
         { text = "What's in fashion this season?", next = "hats" },

@@ -71,7 +71,7 @@ P:NPC {
           text = "Somebody told me ye went under in the loch an' didnae come up. The loch's deeper than it looks, an' the cold takes yer breath long before the water does." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, for there's a miner in the back wi' a pick through his boot." },
+        { id = "h_again", text = "Talk fast, for there's a miner in the back wi' a pick through his boot." },
         { id = "h_again2", text = "Anythin' more? Hold still while ye think, I'm lookin' at that cut on yer arm." },
       },
       choices = {
@@ -100,7 +100,7 @@ P:NPC {
     },
     reagents_why = {
       lines = {
-        { id = "rw_default", text = "Because the loch's herbs are fine for a cough or a bruise, but a trogg's bite festers like nothin' natural. Somethin' in the deep ground gets intae the wound, an' it takes somethin' just as stubborn tae draw it back out." },
+        { id = "rw_default", text = "Ever seen a trogg bite fester? It's like nothin' natural. The loch's herbs are fine for a cough or a bruise, but somethin' in the deep ground gets intae the wound, an' it takes somethin' just as stubborn tae draw it back out." },
       },
       choices = {
         { text = "Something in the deep ground?", next = "reagents_deep" },
@@ -145,9 +145,9 @@ P:NPC {
     },
     patients_laugh = {
       lines = {
-        { id = "pl_default", text = "Because they're Mountaineers, an' a Mountaineer who stops laughin' is one who's seen too much. Captain Rugelfuss sends me the ones who've gone quiet, an' I give them a cot an' a bottle an' let them sleep." },
+        { id = "pl_default", text = "Laughin' is how they stay Mountaineers. One who stops has seen too much. Captain Rugelfuss sends me the ones who've gone quiet, an' I give them a cot an' a bottle an' let them sleep." },
         { id = "pl_warm", when = { disposition = { min = 65 } },
-          text = "Because they're Mountaineers. I'll tell ye a thing, though: the bottle I give the quiet ones is cold tea. They sleep just the same, an' they wake up wi'out a sore head." },
+          text = "They're Mountaineers, what else would they do? I'll tell ye a thing, though: the bottle I give the quiet ones is cold tea. They sleep just the same, an' they wake up wi'out a sore head." },
       },
       choices = {
         { text = "That's a kind lie, Ghak.", next = "BACK", fx = { affinity = 1 }, when = { disposition = { min = 65 } } },
@@ -172,7 +172,7 @@ P:NPC {
           text = "Aye, an' I mended some o' your sort too, for a wound doesnae wear a banner. Dinnae make me regret tellin' ye that." },
       },
       choices = {
-        { text = "Healing the enemy is the mark of a good healer.", next = "BACK", reply = "That's what my old teacher said, an' I didnae believe him at the time. I believe him now, mostly.", fx = { align = { honor = 1 } } },
+        { text = "Healing the enemy is the mark of a good healer.", next = "BACK", reply = "My old teacher said the same, an' I didnae believe him at the time. I believe him now, mostly.", fx = { align = { honor = 1 } } },
         { text = "Every orc you mended killed dwarves later.", next = "BACK", reply = "Aye, some o' them did, an' I've thought about that every night since. But a healer doesnae choose who bleeds.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -284,7 +284,7 @@ P:NPC {
     },
     x6_uthan2 = {
       lines = {
-        { id = "x6_uthan2_l0", text = "Because his father's name's on the Mountaineers' wall, an' a dwarf doesnae walk away from that lightly, an' I'll no' be the one tae pull him. When he's ready, he'll knock instead o' listenin', an' I'll have a brush waitin' for him." },
+        { id = "x6_uthan2_l0", text = "His father's name is on the Mountaineers' wall, lad. A dwarf doesnae walk away from that lightly, an' I'll no' be the one tae pull him. When he's ready, he'll knock instead o' listenin', an' I'll have a brush waitin' for him." },
       },
       choices = {
         { text = "A brush waiting. That's a good promise.", next = "BACK" },
@@ -319,7 +319,7 @@ P:NPC {
           text = "A night elf! Yer people remember things from before the world was broken, I hear, an' I'd love tae know what ye'd make o' our carvin's." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask me about ruins, for I'm sick tae the teeth o' talkin' about the post." },
+        { id = "h_again", text = "Ruins, please, for I'm sick tae the teeth o' talkin' about the post." },
       },
       choices = {
         { text = "What old things are in this valley?", next = "ruins" },
@@ -394,7 +394,7 @@ P:NPC {
 
     jern = {
       lines = {
-        { id = "jr_default", text = "Because somebody has tae, an' Jern's got the ledgers an' I've got the legs. He's a good dwarf, mind, an' he's no' wrong that the dig needs supplies more than it needs another dwarf wi' a trowel an' opinions." },
+        { id = "jr_default", text = "Jern's got the ledgers an' I've got the legs, simple as that. He's a good dwarf, mind, an' he's no' wrong that the dig needs supplies more than it needs another dwarf wi' a trowel an' opinions." },
       },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
@@ -517,9 +517,9 @@ P:NPC {
           text = "A warrior. Let me guess: ye've hacked troggs wi' that edge an' never once stopped tae hone it. I can see the nicks from here." },
       },
       again = {
-        { id = "h_again2", text = "Go on. I've nae forge tae mind, so ye may as well keep me company." },
-        { id = "h_again3", text = "Ask away, an' speak up, for forty years o' hammerin' has done my ears nae good." },
-        { id = "h_again", text = "What else? I've all day, which is the only good thing about bein' old." },
+        { id = "h_again2", text = "I've nae forge tae mind, so ye may as well keep me company." },
+        { id = "h_again3", text = "Louder, mind, for forty years o' hammerin' has done my ears nae good." },
+        { id = "h_again", text = "I've all day, which is the only good thing about bein' old." },
       },
       choices = {
         { text = "You trained an apprentice once?", next = "jordan" },

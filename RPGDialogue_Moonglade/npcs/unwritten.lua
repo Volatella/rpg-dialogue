@@ -51,7 +51,7 @@ P:NPC {
     },
     x8_foot2 = {
       lines = {
-        { id = "x8_foot2_1", text = "Then you turn back, or you fight your way through, and the second is a poor way to arrive at Moonglade. I tell young druids to bring the furbolgs something honest, a kindness or a task done well, because the Timbermaw remember both." },
+        { id = "x8_foot2_1", text = "You turn back, or you fight your way through, and the second is a poor way to arrive at Moonglade. I tell young druids to bring the furbolgs something honest, a kindness or a task done well, because the Timbermaw remember both." },
       },
       choices = {
         { text = "Sound advice for anyone walking that road.", next = "BACK" },
@@ -101,7 +101,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask of a traveler from the plains?" },
-        { id = "h_again2", text = "Speak freely. Moonglade listens kindly." },
+        { id = "h_again2", text = "Moonglade listens kindly, so say what you like." },
       },
       choices = {
         { text = "How did a tauren come to the Circle?", next = "xpath" },
@@ -216,7 +216,7 @@ P:NPC {
     },
     x8_barrow2 = {
       lines = {
-        { id = "x8_barrow2_1", text = "Because a sleeper's body is as helpless as a newborn fawn, and the Dream is not always kind to those who wander it. If one of them stirs or cries out, we send for Rabine Saturna, and otherwise we stand our watch and keep our voices low." },
+        { id = "x8_barrow2_1", text = "A sleeper's body is as helpless as a newborn fawn, and the Dream is not always kind to those who wander it. If one of them stirs or cries out, we send for Rabine Saturna. Otherwise we stand our watch and keep our voices low." },
       },
       choices = {
         { text = "A strange duty, but an honourable one.", next = "BACK" },
@@ -226,7 +226,7 @@ P:NPC {
 
     xfight = {
       narr = "The warden's mouth thins, and for a moment she looks very old.",
-      lines = { { id = "xfight_default", text = "More than once. An orc and a human came to blows by the lake last spring, over a word neither would repeat. We put them both in roots until they cooled. They left the glade the next morning, still glaring, but alive." } },
+      lines = { { id = "xfight_default", text = "Once or twice. An orc and a human came to blows by the lake last spring, over a word neither would repeat. We put them both in roots until they cooled. They left the glade the next morning, still glaring, but alive." } },
       choices = {
         { text = "Is that justice, holding both alike?", next = "xjustice" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -270,9 +270,9 @@ P:NPC {
       },
     },
     peace = {
-      lines = { { id = "p_default", text = "Because the land does not care which banner you follow, and neither does the Emerald Dream. The druids of both peoples study here, and a war in Moonglade would undo what Malfurion and the Circle have spent long years building." } },
+      lines = { { id = "p_default", text = "Malfurion and the Circle have spent long years building what a war here would undo. The druids of both peoples study in Moonglade, and neither the land nor the Emerald Dream cares which banner you follow." } },
       choices = {
-        { text = "A neutral ground is wise. I respect it.", next = "BACK", reply = "Then you will find no trouble from the wardens, and perhaps a little welcome.", fx = { align = { order = 1 } } },
+        { text = "A neutral ground is wise. I respect it.", next = "BACK", reply = "Wise. No warden will trouble you, and you may find a little welcome.", fx = { align = { order = 1 } } },
         { text = "My enemies are my enemies, wherever they stand.", next = "BACK", reply = "Then keep them so outside the glade. Inside it, your enemy is whoever breaks the peace.", fx = { align = { order = -1 } } },
       },
     },
@@ -343,9 +343,9 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" }, text = "I am Orokai, and I keep the lore of my kind for the Circle. Many druids pass me by on their way to the Keeper, but the wiser ones stop and ask what the trees remember." },
       },
       again = {
-        { id = "h_again", text = "Ask, small one. I have time enough for any question." },
+        { id = "h_again", text = "I have time enough for any question, small one." },
         { id = "h_again2", text = "The wind has turned, but I am still listening. What else?" },
-        { id = "h_again3", text = "Speak on. An ancient does not tire of talk, only of haste." },
+        { id = "h_again3", text = "An ancient does not tire of talk, only of haste." },
       },
       choices = {
         { text = "What is an ancient of lore?", next = "lore" },

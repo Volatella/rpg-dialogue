@@ -51,7 +51,7 @@ P:NPC {
         { id = "h_default", text = "Turuk Amberstill. The family breeds the finest rams in Khaz Modan, an' I make the weapons, because every clan needs one dwarf who's nae good wi' animals." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Ask while the forge is hot an' the rams are quiet." },
+        { id = "h_again", text = "The forge is hot an' the rams are quiet, {class}, so now's yer chance." },
         { id = "h_again2", text = "Aye, go on, the forge will keep." },
         { id = "h_again_x0", when = { class = "WARRIOR" }, text = "Back fer another look at the hammers, {class}? Mind the ram, he's in a mood." },
       },
@@ -91,7 +91,7 @@ P:NPC {
       },
     },
     hunt = {
-      lines = { { id = "hu_default", text = "Because I make hammers a great deal better than I swing them, an' I'm honest enough tae know it. Speak tae Rudra if ye've a mind tae try, for she's lost enough o' her herd tae be glad o' anyone who will." } },
+      lines = { { id = "hu_default", text = "Honest truth? I make hammers a great deal better than I swing them. Speak tae Rudra if ye've a mind tae try, for she's lost enough o' her herd tae be glad o' anyone who will." } },
       choices = { { text = "I'll speak to her. Something else.", next = "BACK" } },
     },
     dwarven = {
@@ -161,16 +161,57 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    nsh_hand = {
+      lines = {
+        { id = "nsh_hand_l", narr = "He grips his hammer tighter and looks north, as though he could see the lost kingdom past the mountains.", text = "Scattered, mostly. Uther's dead, an' the Hand's split between those who went north tae fight in the plaguelands an' those who came home tae their own hearths. Here in Khaz Modan we answer tae the Mystic Ward an' the king's priests, an' some days I wonder whether we're still a knighthood at all." },
+      },
+      choices = {
+        { text = "Who leads the dwarven paladins now?", next = "nsh_lead" },
+        { text = "Did you ever meet Uther?", next = "nsh_uther" },
+        { text = "The Hand should answer to Ironforge's king now.", next = "nsh_king", fx = { align = { order = 1 } } },
+        { text = "The Hand answers to the Light, not to any king.", next = "nsh_light", fx = { align = { order = -1 } } },
+        { text = "Let's speak of something else, Narm.", next = "BACK" },
+      },
+    },
+    nsh_lead = {
+      lines = { { id = "nsh_lead_l", text = "Nae one leads us the way Uther did. Brandur Ironhammer trains the young ones in the Hall o' Mysteries, an' High Priest Rohan keeps the Ward, an' between the two o' them they keep us pointed the right way. It's more a family than an army now, an' families argue." } },
+      choices = {
+        { text = "Families still stand together when it counts.", next = "BACK", reply = "Aye. Muiredon proved that today, though he'll nae believe it yet.", fx = { affinity = 1 } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    nsh_uther = {
+      lines = { { id = "nsh_uther_l", text = "Once, from the back o' a crowd in Ironforge, when he came tae speak wi' King Magni. He was taller than I'd expected, an' quieter. I mind he laughed at somethin' the king said, an' I thought, there's a man who's nae afraid o' anythin'." } },
+      choices = {
+        { text = "I wish I had seen him.", next = "BACK", reply = "Ye'd have liked him. Everyone did, save the one who killed him.", fx = { affinity = 1 } },
+        { text = "I'd like to talk about something else.", next = "BACK" },
+      },
+    },
+    nsh_king = {
+      lines = { { id = "nsh_king_l", text = "There's sense in that. Magni's a good king, an' a knight wi'oot a lord tends tae wander. But I took my oath tae the Light an' tae Uther, nae tae a throne, an' I'd hate tae see the Hand turned intae one more company o' the Ironforge guard." } },
+      choices = {
+        { text = "A fair worry.", next = "BACK", reply = "Aye, but a worry's nae a quarrel. I'll serve Magni gladly, so long as he never asks me tae choose.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    nsh_light = {
+      lines = { { id = "nsh_light_l", text = "Aye, that's the oath, near enough word fer word. But the Light doesnae send supplies, nor tell ye which hills the Dark Irons are hidin' in. A knight still needs someone tae answer tae on this side o' the grave, an' I've seen the other side today, so I'd ken." } },
+      choices = {
+        { text = "Then answer to both, as best you can.", next = "BACK", reply = "I've been doin' it all along, I suppose. It's good tae hear it said plainly.", fx = { affinity = 1 } },
+        { text = "Let's talk of something else.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_pal", when = { class = "PALADIN" }, text = "Narm Faulk, o' the Knights o' the Silver Hand, an' in yer debt past any payin'. That was the Symbol o' Life ye used, an' Tiza doesnae trust it tae a paladin she's unsure of, so I ken what she thinks o' ye." },
         { id = "h_default", text = "Narm Faulk, Knight o' the Silver Hand. I came here wi' Muiredon Battleforge tae count Dark Iron spies, an' we found more o' them than we'd bargained fer." },
       },
       again = {
-        { id = "h_again", text = "Ask what ye will, but keep watchin' the treeline while ye do." },
+        { id = "h_again", text = "Keep watchin' the treeline while ye talk, an' I'll answer what I can." },
         { id = "h_again2", text = "Aye, {class}? I've breath enough fer another question." },
       },
       choices = {
+        { text = "What's become of the Silver Hand since Lordaeron fell?", next = "nsh_hand" },
         { text = "What happened here?", next = "ambush" },
         { text = "Muiredon is alive. He's sick with shame.", next = "muiredon" },
         { text = "What are Dark Irons doing in Dun Morogh?", next = "spies" },
@@ -203,7 +244,7 @@ P:NPC {
       },
     },
     d0_wounds_light = {
-      lines = { { id = "d0wl_default", text = "Because I'm askin' for myself, I think, an' a paladin's prayers were never meant tae be for himself. Uther taught that the Light is strongest carried tae another, an' I've no' found him wrong yet." } },
+      lines = { { id = "d0wl_default", text = "Uther taught that the Light is strongest carried tae another, an' I've no' found him wrong yet. I'm askin' for myself, I think, an' a paladin's prayers were never meant tae be for himself." } },
       choices = {
         { text = "Then let someone carry it to you.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask something else.", next = "BACK" },
@@ -342,7 +383,7 @@ P:NPC {
         { id = "h_default", text = "Yori Crackhelm, an' it's my pleasure tae be the first friendly word a traveller hears in Kharanos. Innkeeper Belm does the beds an' the Thunderbrews do the ale, so I do the welcomin'." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell ye about the place?" },
+        { id = "h_again", text = "There's plenty more tae tell about the place, if ye've the ears for it." },
         { id = "h_again2", text = "Aye, ask away, {class}, I've all the time in the world." },
         { id = "h_again_x0", when = { race = "Gnome" }, text = "Ah, it's yerself again, wee one! Warm yer hands by the fire an' tell me how ye're farin'." },
       },
@@ -463,7 +504,7 @@ P:NPC {
         { id = "h_default", text = "Wagner Hammerstrike. I keep the Harvest Festival here at the gates, where we eat well, light the sky, an' remember the heroes who paid fer the bread on the table." },
       },
       again = {
-        { id = "h_again", text = "What else would ye ask, friend?" },
+        { id = "h_again", text = "Something more on yer mind, friend? The fireworks will keep." },
         { id = "h_again2", text = "Aye, {class}? Sit, eat, an' ask." },
       },
       choices = {

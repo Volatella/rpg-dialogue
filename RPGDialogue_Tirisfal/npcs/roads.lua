@@ -29,7 +29,7 @@ P:NPC {
   nodes = {
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "The Deathguard has use for anything that stands up and follows orders. Your Light heals, I'm told, which means one fewer body for me to replace, and that's the only sort of miracle I keep track of." } },
+      lines = { { id = "xfpala_default", text = "Anything that stands up and follows orders is of use to the Deathguard. Your Light heals, I'm told, which means one fewer body for me to replace, and that's the only sort of miracle I keep track of." } },
       choices = {
         { text = "Then count on me, Saltain. I'll keep your guards standing.", next = "BACK", reply = "Good, then I'll write you down as one fewer replacement to find. Keep them on their feet and I'll keep the ledger kind to you.", fx = { align = { order = 1 } } },
         { text = "I'll heal who needs it, not who your ledger says.", next = "BACK", reply = "Heal whoever you like, so long as the Deathguard are on the list. I don't keep a ledger of the grateful, only the useful.", fx = { align = { order = -1 } } },
@@ -100,7 +100,7 @@ P:NPC {
         { text = "Does the Deathguard have use for a paladin, Saltain?", next = "xfpala", when = { class = "PALADIN", faction = "Horde" } },
         { text = "I'll get to it.", next = "END" },
       },
-      again = { { id = "h_again", text = "What else? Time's the one thing we've plenty of, but I'd still not waste it." } },
+      again = { { id = "h_again", text = "Time's the one thing we've plenty of, but I'd still not waste it." } },
     },
     whose = {
       lines = {
@@ -125,7 +125,7 @@ P:NPC {
     },
     lady = {
       lines = {
-        { id = "la_default", text = "Because she broke the Lich King's hold on us, and nobody else bothered to try. You'll have your own reasons soon enough, and if not, the Scourge will give you some." },
+        { id = "la_default", text = "Nobody else even tried to break the Lich King's hold on us; she did. You'll have your own reasons soon enough, and if not, the Scourge will give you some." },
       },
       choices = { { text = "Grim, but true enough. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -252,7 +252,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Because they were people once, like us, and the Scourge took everything they were and left the bodies walking. Sarvis tells me to put them down without feeling anything, but I can't, so when you cut one down, please do it quickly." },
+        { id = "xrogue_default", text = "Sarvis tells me to put them down without feeling anything, but I can't. They were people once, like us, and the Scourge took everything they were and left the bodies walking, so when you cut one down, please do it quickly." },
       },
       choices = {
         { text = "I'll do it quickly. They deserve that much.", next = "BACK", reply = "Thank you. Quick is the only mercy I can offer them now.", fx = { align = { light = 1 } } },
@@ -304,7 +304,7 @@ P:NPC {
       },
       choices = {
         { text = "That word matters, Elreth. Keep saying it.", next = "BACK", reply = "I will, and I'm glad someone else thinks so. Sarvis would say I'm wasting breath I don't need.", fx = { affinity = 2, align = { light = 1 } } },
-        { text = "They're Scourge. Cut them down and move on.", next = "BACK", reply = "That's what Sarvis says, and he's usually right. Still, I'll say my word, and you can move on.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "They're Scourge. Cut them down and move on.", next = "BACK", reply = "Sarvis says so too, and he's usually right. Still, I'll say my word, and you can move on.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
     marla = {
@@ -414,7 +414,7 @@ P:NPC {
 
     xfpala = {
       big = true,
-      lines = { { id = "xfpala_default", text = "Because you lot are slow when you first crawl out, and I need the coin. But a paladin's a different matter, and I'll confess I'm curious whether the Light is on my side or yours when the fists start flying." } },
+      lines = { { id = "xfpala_default", text = "You lot are slow when you first crawl out, and I need the coin. But a paladin's a different matter, and I'll confess I'm curious whether the Light is on my side or yours when the fists start flying." } },
       choices = {
         { text = "The Light takes no sides in a brawl. Fight fair.", next = "BACK", reply = "A fair fight from a paladin, how refreshing. Put your coin down and we'll see who the Light likes better.", fx = { align = { honor = 1 } } },
         { text = "No rules, then. I'll show you whose side it's on.", next = "BACK", reply = "Now you're talking like a proper road brawler, deadman. Come on, then, and mind the ditch.", fx = { align = { honor = -1 } } },
@@ -435,7 +435,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Think it? I know it, deadman, because I've been brawling on this road since before you were buried, and you're still learning which end of the sword to hold. Bring your best, and mind your knees, because they look like they'd pop out." } },
       choices = {
         { text = "A fair fight, then. No tricks from me.", next = "BACK", reply = "Good, then let's see what you've got before the sun goes down.", fx = { align = { honor = 1 } } },
-        { text = "I'll win however I like, Montague.", next = "BACK", reply = "Then you'll find I don't fight fair either, deadman, and I've been doing it longer.", fx = { align = { honor = -1 } } },
+        { text = "I'll win however I like, Montague.", next = "BACK", reply = "Suit yourself. I don't fight fair either, deadman, and I've been doing it longer.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -490,7 +490,7 @@ P:NPC {
     },
     fights = {
       lines = {
-        { id = "fi_default", text = "Because new ones are slow and stiff and haven't learned their limbs yet. Easy coin, usually, though one or two of you have surprised me." },
+        { id = "fi_default", text = "Easy coin, usually. New ones are slow and stiff and haven't learned their limbs yet, though one or two of you have surprised me." },
       },
       choices = { { text = "I mean to surprise you too.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } } },
     },
@@ -607,7 +607,7 @@ P:NPC {
       lines = { { id = "xhpriest_default", text = "Not where Master Faranell can see, because he says prayer is a hypothesis nobody bothers to test. I said a small one over my first batch, though, and it came out rather well, so I've been wondering whether the shadow takes requests." } },
       choices = {
         { text = "A little faith never spoiled good work, Holland.", next = "BACK", reply = "I'll tell Faranell you said so, and then I'll duck. He has very strong opinions about that.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Faranell's right. Measure twice and leave the gods out.", next = "BACK", reply = "That's what Faranell says, almost exactly, and I'm starting to think he might be right. Measure twice, then.", fx = { align = { light = -1 } } },
+        { text = "Faranell's right. Measure twice and leave the gods out.", next = "BACK", reply = "Faranell says it almost exactly, and I'm starting to think he might be right. Measure twice, then.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -687,7 +687,7 @@ P:NPC {
       },
       choices = {
         { text = "Ambition's fine. Just don't lose yourself to it.", next = "BACK", reply = "I'll try, though I've no idea what I'd lose that the plague didn't take already. Thank you for caring, though.", fx = { align = { order = -1 } } },
-        { text = "Do your work and trust your masters. Smart.", next = "BACK", reply = "That's what I keep telling myself. It sounds better when you say it, somehow.", fx = { align = { order = 1 } } },
+        { text = "Do your work and trust your masters. Smart.", next = "BACK", reply = "I keep telling myself so. It sounds better when you say it, somehow.", fx = { align = { order = 1 } } },
       },
     },
     johaan = {
@@ -717,7 +717,7 @@ P:NPC {
     },
     druid_q = {
       big = true,
-      lines = { { id = "dq_default", text = "Because the plague is thickest there, I think, and the doom weed seems to like it. Johaan says that's exactly why it's useful, and he got a very strange look when he said it, so I wrote it down." } },
+      lines = { { id = "dq_default", text = "Doom weed seems to like the plague, and it's thickest there, I think. Johaan says that's exactly why it's useful, and he got a very strange look when he said it, so I wrote it down." } },
       choices = {
         { text = "Then I'll help you gather it. The Society's work matters.", next = "BACK", reply = "Splendid, and do be careful with the roots. The Society will be ever so grateful.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd burn any weed that feeds on plague, Holland.", next = "BACK", reply = "Oh, don't, please, or Johaan will have me scrubbing vials for a month. Burn something else.", fx = { align = { order = -1 } } },

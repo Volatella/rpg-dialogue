@@ -103,8 +103,8 @@ P:NPC {
           text = "Word reached us up here that Nek'rosh is dead. Longbraid didnae smile, for he never does, but he sharpened his axe a long while after, an' that's near enough." },
       },
       again = {
-        { id = "h_again", text = "What else? The archers are quiet for now." },
-        { id = "h_again2", text = "Ask what ye like, friend, for there's little else tae do but wait." },
+        { id = "h_again", text = "The archers are quiet for now, so ask." },
+        { id = "h_again2", text = "There's little else tae do but wait, friend, so ask what ye like." },
       },
       choices = {
         { text = "The Thandol Span looks badly broken.", next = "span" },

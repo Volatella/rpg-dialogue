@@ -115,7 +115,7 @@ P:NPC {
           text = "Whatever was makin' all that noise upstairs went quiet. Great for the mages, terrible for business, 'cause now they'll be countin' the books again and checkin' 'em against the ledger." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I got a schedule, and it involves not bein' here when the mages come back." },
+        { id = "h_again", text = "Got a schedule, pal, and it involves not bein' here when the mages come back." },
         { id = "h_again2", text = "Still browsin', sweetheart? Look all ya like, but touchin' costs extra, and breakin' costs a whole lot extra." },
       },
       choices = {

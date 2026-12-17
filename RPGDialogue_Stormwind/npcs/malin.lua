@@ -48,7 +48,7 @@ P:NPC {
       lines = { { id = "mlm_default", text = "Keep a master as long as you can stand one, and then keep their letters. Trelane taught me for ten years and I disagreed with him for nine of them, and I've not had an original thought since he died that he didn't argue with in my head first." } },
       choices = {
         { text = "A master's voice is worth keeping, even when it argues.", next = "BACK", reply = "Especially when it argues, I'd say. Find yours, and write down everything they tell you, even the parts you're sure are wrong.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd rather find my own way, Archmage.", next = "BACK", reply = "Then you'll find it slower and own it more, which is a fair trade. Trelane would have called you insufferable and lent you his books anyway.", fx = { align = { order = -1 } } },
+        { text = "I'd rather find my own way, Archmage.", next = "BACK", reply = "Slower, and you'll own it more, which is a fair trade. Trelane would have called you insufferable and lent you his books anyway.", fx = { align = { order = -1 } } },
         { text = "What did you argue about?", next = "ml_argue" },
       },
     },
@@ -66,7 +66,7 @@ P:NPC {
       },
     },
     ml_gem = {
-      lines = { { id = "mlg_default", text = "Then you're keeping mana in a stone for later, which is very much what Trelane did with that phylactery of his, though he'd have bristled at the comparison. Mind you don't come to rely on the gem more than on yourself, because a mage who's empty without his agate is only half a mage." } },
+      lines = { { id = "mlg_default", text = "You're keeping mana in a stone for later, which is very much what Trelane did with that phylactery of his, though he'd have bristled at the comparison. Mind you don't come to rely on the gem more than on yourself, because a mage who's empty without his agate is only half a mage." } },
       choices = {
         { text = "The gem's a reserve, not a crutch.", next = "BACK", fx = { trait = { cautious = 1 } } },
         { text = "Can we turn to something else, Archmage?", next = "BACK" },
@@ -96,9 +96,9 @@ P:NPC {
           text = "A kaldorei, in a mage's rooms. I've read that your people have little love for the arcane, so you're either very curious or very lost." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the circle as you think." },
-        { id = "h_again2", text = "Go on, then. I've a whole pot of tea and nowhere to be." },
-        { id = "h_again3", text = "Ask away. Answering questions is most of what an archmage is for." },
+        { id = "h_again", text = "Mind the circle as you think." },
+        { id = "h_again2", text = "Sit, if you like. I've a whole pot of tea and nowhere to be." },
+        { id = "h_again3", text = "Answering questions is most of what an archmage is for, so by all means." },
       },
       choices = {
         { text = "Who was your master?", next = "trelane" },
@@ -144,17 +144,17 @@ P:NPC {
     },
     trelane_shaped = {
       lines = {
-        { id = "ts_default", text = "More than I'd admit to anyone but a stranger, which you are, so there it is. Most of the rules I give my own apprentices are his, and the rest I made because he never had to deal with Kryten." },
+        { id = "ts_default", text = "Oh, more than I'd admit to anyone but a stranger, which you are, so there it is. Most of the rules I give my own apprentices are his, and the rest I made because he never had to deal with Kryten." },
       },
       choices = {
-        { text = "Then honour him by doing what he would have.", next = "BACK", reply = "That's what I try to do every day, though Trelane would have found fault with how I do it. He found fault with everything, which is why he was so good.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then honour him by doing what he would have.", next = "BACK", reply = "I try to, every day, though Trelane would have found fault with how I do it. He found fault with everything, which is why he was so good.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Make your own rules. He's gone, and you're not him.", next = "BACK", reply = "Bold advice from a stranger, and not entirely wrong. Still, a mage who throws out every rule his master gave him usually finds out why they were given.", fx = { align = { order = -1 } } },
         { text = "What would he think of Kryten?", next = "pair_kryten" },
       },
     },
     trelane_stay = {
       lines = {
-        { id = "ty_default", text = "Because the tower held things no one should hand to an ogre, and because he was stubborn, which is much the same reason in an old wizard. He sent his students south with the last of his letters, and I was one of them." },
+        { id = "ty_default", text = "Stubbornness, mostly, and duty, which in an old wizard is much the same thing. The tower held things no one should hand to an ogre. He sent his students south with the last of his letters, and I was one of them." },
       },
       choices = {
         { text = "You wish you'd stayed with him.", next = "trelane_guilt" },
@@ -226,7 +226,7 @@ P:NPC {
     },
     arathi_self = {
       lines = {
-        { id = "as_default", text = "Because I'm sixty years old and my knees have opinions, and because an archmage walking into Boulderfist Hall would be a feast for them and a funeral for me. I'm better use here, writing letters and reading what comes back." },
+        { id = "as_default", text = "I'm sixty years old and my knees have opinions. And an archmage walking into Boulderfist Hall would be a feast for the ogres and a funeral for me. I'm better use here, writing letters and reading what comes back." },
       },
       choices = {
         { text = "Sending others to bleed for you is a coward's bargain.", next = "BACK", reply = "Coward is a strong word to use in a Sanctum full of people who throw fire for a living. I send them because they'll come back, and I wouldn't.", fx = { affinity = -2, align = { honor = 1 } } },
@@ -248,7 +248,7 @@ P:NPC {
     },
     pair_kryten = {
       lines = {
-        { id = "pk_default", text = "Because books won't teach him what a Witherbark witch doctor keeps in her pouch, and because my master sent me to worse places at his age. I'll admit I read his letters faster than I read anything else." },
+        { id = "pk_default", text = "My own master sent me to worse places at his age. Books won't teach the boy what a Witherbark witch doctor keeps in her pouch, and I'll admit I read his letters faster than I read anything else." },
       },
       choices = {
         { text = "He's lucky to have a master who worries.", next = "BACK", fx = { affinity = 1 } },
@@ -293,7 +293,7 @@ P:NPC {
         { id = "sh_default", text = "Perhaps, if Stormwind hadn't been rebuilding itself from the ash at the time, and if anyone at court had cared to look north. I've said as much to the House of Nobles, and they thanked me politely and moved on to the price of grain." },
       },
       choices = {
-        { text = "Stormwind should look after its own first.", next = "BACK", reply = "That's what the court said, and look where it got Stromgarde. I'll not argue with you, but I'll remember you said it.", fx = { align = { order = 1 } } },
+        { text = "Stormwind should look after its own first.", next = "BACK", reply = "The court said the same, and look where it got Stromgarde. I'll not argue with you, but I'll remember you said it.", fx = { align = { order = 1 } } },
         { text = "The Alliance left Stromgarde to die. That's shameful.", next = "BACK", reply = "It is, and I've said so to faces that didn't want to hear it. Trelane gave his life for that city, and Stormwind sent a letter.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -371,7 +371,7 @@ P:NPC {
     },
     xstray = {
       lines = {
-        { id = "xs_default", text = "Then you saw what I only read about, and I'll not ask you to tell it. If the Citadel ever opens its doors again, I hope you're first through them, and if it doesn't, there's a chair here." },
+        { id = "xs_default", text = "So you saw what I only read about, and I'll not ask you to tell it. If the Citadel ever opens its doors again, I hope you're first through them, and if it doesn't, there's a chair here." },
       },
       choices = {
         { text = "I'll go back. Dalaran was home.", next = "BACK", reply = "I hope you do, and I hope they deserve you when you get there. Dalaran was home to a great many of us once.", fx = { align = { honor = 1 } } },
@@ -380,7 +380,7 @@ P:NPC {
     },
     xsellsword = {
       lines = {
-        { id = "xw_default", text = "Then you've stood where my master stood, more or less, and seen what's left of it. Is the tower still standing, from the walls? I've never had a straight answer from Skuerto." },
+        { id = "xw_default", text = "Ah, where my master stood, more or less, and you've seen what's left of it. Is the tower still standing, from the walls? I've never had a straight answer from Skuerto." },
       },
       choices = {
         { text = "It stands, but the ogres have made it a den.", next = "BACK", fx = { affinity = 1 } },
@@ -389,7 +389,7 @@ P:NPC {
     },
     xgnome = {
       lines = {
-        { id = "xg_default", text = "Then you carried Gnomeregan's learning out on your back, and that's a heavier load than any pack. If there's a text you lost that you can still recite, write it down for me; I'll find it a shelf and a guard." },
+        { id = "xg_default", text = "Gnomeregan's learning came out on your back, and that's a heavier load than any pack. If there's a text you lost that you can still recite, write it down for me; I'll find it a shelf and a guard." },
       },
       choices = {
         { text = "I'll write it down for you.", next = "BACK", fx = { affinity = 2 } },

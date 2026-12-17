@@ -85,8 +85,8 @@ P:NPC {
           text = "Windcaller Kaldon. You've done your field duty, so you're on my real lists now, and I've more places to send you than I have people to send." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a dozen reports to read before the sun gets any higher." },
-        { id = "h_again2", text = "Ask quickly. The war doesn't pause for questions, though I do." },
+        { id = "h_again", text = "I've a dozen reports to read before the sun gets any higher." },
+        { id = "h_again2", text = "The war doesn't pause for questions, though I do." },
       },
       choices = {
         { text = "What is field duty?", next = "duty" },
@@ -136,7 +136,7 @@ P:NPC {
     },
 
     apart = {
-      lines = { { id = "ap_default", text = "Because they hate each other more than they hate the silithid, and I can't fight a war with two armies busy watching each other's backs. Separate camps, separate captains, and one Circle in the middle trying to keep them both pointed at the hives." } },
+      lines = { { id = "ap_default", text = "They hate each other more than they hate the silithid, and I can't fight a war with two armies watching each other's backs. Separate camps, separate captains, and one Circle in the middle trying to keep them both pointed at the hives." } },
       choices = {
         { text = "Will they ever fight together?", next = "apart_together" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -256,8 +256,8 @@ P:NPC {
           text = "Both sacs, and still fresh! Ravenholdt thanks you, hero. I'll be up half the night working with these, and the other half writing to my brother about how clever I am." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the vials, mind the vials." },
-        { id = "h_again2", text = "Go on, ask. I've nothing but time and venom." },
+        { id = "h_again", text = "Mind the vials, mind the vials." },
+        { id = "h_again2", text = "I've nothing but time and venom." },
       },
       choices = {
         { text = "What is Ravenholdt?", next = "manor" },
@@ -389,7 +389,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The wind will pick up soon." },
-        { id = "h_again2", text = "Ask, then. Sand won't sell itself, and neither will salt." },
+        { id = "h_again2", text = "Sand won't sell itself, and neither will salt." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -420,7 +420,7 @@ P:NPC {
       },
     },
     rest = {
-      lines = { { id = "re_default", text = "Because the hunters pass through here on their way to the southern hives, and hunters need thread and salt. It's named for the soldiers buried here, and it's quiet, which suits me, though the quiet is not always a friendly one." } },
+      lines = { { id = "re_default", text = "Thread and salt are what hunters need on the way to the southern hives, and they all pass through here. The place is named for the soldiers buried here, and it's quiet, which suits me, though the quiet is not always a friendly one." } },
       choices = {
         { text = "Who were the soldiers buried here?", next = "rest_dead" },
         { text = "I have another question for you.", next = "BACK" },
@@ -460,7 +460,7 @@ P:NPC {
       },
     },
     weary_why = {
-      lines = { { id = "ww_default", text = "Because the Circle needed someone out here who knew which end of a hide is which, and nobody else said yes fast enough. I said yes because I was bored, and I've had a great many years since to regret being bored." } },
+      lines = { { id = "ww_default", text = "Boredom, mostly, and I've had a great many years since to regret it. The Circle needed someone out here who knew which end of a hide is which, and nobody else said yes fast enough." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "cenarion_circle" } } } },
     },
     plate = {

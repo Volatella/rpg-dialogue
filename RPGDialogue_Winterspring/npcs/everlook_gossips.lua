@@ -91,8 +91,8 @@ P:NPC {
           text = "Horde or Alliance, it's all the same to me in Everlook, pal, because you've all got ears, and ears are my whole market." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I've got more, I've always got more, and the stock never runs out." },
-        { id = "h_again2", text = "Go on, ask me anything, chum, as long as you trade me something back, because even I've got to turn a profit somewhere." },
+        { id = "h_again", text = "I've got more, pal, I've always got more, and the stock never runs out." },
+        { id = "h_again2", text = "Fire away, chum, as long as you trade me something back, because even I've got to turn a profit somewhere." },
       },
       choices = {
         { text = "Was Legacki really that frightened by the yeti?", next = "dd_yeti", when = { questDone = TODO_QUEST("Are We There, Yeti?") } },
@@ -128,7 +128,7 @@ P:NPC {
         { id = "fd_default", text = "Dangerous? Maybe, though she seemed mostly interested in the forest, and in what it does to things. Felwood's poison, pal, and she's got a gleam about it like a goblin looking at an unclaimed mine, and I'm still not sure if that's science or madness." },
       },
       choices = {
-        { text = "Someone has to study the poison. Good for her.", next = "BACK", reply = "That's what I told my cousin, pal, because somebody's got to know what's in that muck before it crawls up here. Better a curious scholar than a surprised town.", fx = { align = { order = -1 } } },
+        { text = "Someone has to study the poison. Good for her.", next = "BACK", reply = "I told my cousin the same, pal, because somebody's got to know what's in that muck before it crawls up here. Better a curious scholar than a surprised town.", fx = { align = { order = -1 } } },
         { text = "Some things shouldn't be meddled with.", next = "BACK", reply = "You sound like my mother, and she was right about most things, except the rocket. Still, I'd keep clear of anyone who smiles at a poisoned forest like that.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -144,7 +144,7 @@ P:NPC {
     },
     camp_why = {
       lines = {
-        { id = "cw_default", text = "Because it's cold out there, pal, and there are wildkin, and I'm a goblin of delicate constitution and no hazard pay. You, on the other hand, look like the cold's afraid of you." },
+        { id = "cw_default", text = "Me? I'm a goblin of delicate constitution with no hazard pay, pal. It's cold out there and there are wildkin, and you look like the cold's afraid of you." },
       },
       choices = {
         { text = "Fine, I'll go. Keep your delicate toes warm.", next = "BACK", fx = { affinity = 1 } },
@@ -269,7 +269,7 @@ P:NPC {
     },
     x8_fav2 = {
       lines = {
-        { id = "x8_fav2_1", text = "Then you haven't stopped long enough, sweetie! Next time you're out, find a rock with a view and sit on it until your feet go cold, and then sit a little longer. That's where the golden hours start." },
+        { id = "x8_fav2_1", text = "You haven't stopped long enough, sweetie! Next time you're out, find a rock with a view and sit on it until your feet go cold, and then sit a little longer. That's where the golden hours start." },
       },
       choices = {
         { text = "I'll try that.", next = "BACK" },
@@ -301,7 +301,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Where was I? Oh, yes, you were asking something." },
-        { id = "h_again2", text = "Ask away, sweetie. I've got all day, and most of the night too, and neither one costs a copper." },
+        { id = "h_again2", text = "I've got all day, sweetie, and most of the night too, and neither one costs a copper." },
       },
       choices = {
         { text = "Did Seril the swordsmith really smile at you, Meggi?", next = "dd_seril", when = { questDone = TODO_QUEST("Corruption") } },
@@ -363,7 +363,7 @@ P:NPC {
     },
     hills = {
       lines = {
-        { id = "hi_default", text = "Because the hours I spend out there are golden, sweetie, and I mean that, golden! You learn quick reflexes, and judgement, and a sort of maturity you can't buy in Booty Bay, though, by my mother's ledger, people have tried." },
+        { id = "hi_default", text = "Golden, sweetie, the hours out there are golden, and I mean that! You learn quick reflexes, and judgement, and a sort of maturity you can't buy in Booty Bay, though, by my mother's ledger, people have tried." },
       },
       choices = {
         { text = "What's the best spot you've found?", next = "hills_spot" },
@@ -389,7 +389,7 @@ P:NPC {
     },
     xhunter = {
       lines = {
-        { id = "xh_default", text = "Then you know the hunting's half of it, and the rest is being out there with nothing but the wind and your own breath. Most folk in Everlook think I'm daft for it, so it's nice to meet someone who isn't." },
+        { id = "xh_default", text = "Oh, you know the hunting's half of it, and the rest is being out there with nothing but the wind and your own breath. Most folk in Everlook think I'm daft for it, so it's nice to meet someone who isn't." },
       },
       choices = {
         { text = "You're not daft, Meggi.", next = "BACK", fx = { affinity = 2 } },

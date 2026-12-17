@@ -78,8 +78,8 @@ P:NPC {
           text = "A Bronzebeard, by the look o' ye, though I'll no' hold it against ye. Ye'll find the Wildhammer drive a fair bargain, an' a louder one." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? The wind's in no hurry." },
-        { id = "h_again2", text = "Ask away! I'm a talker, an' there's no one else up here tae talk tae." },
+        { id = "h_again", text = "The wind's in no hurry, friend." },
+        { id = "h_again2", text = "I'm a talker, an' there's no one else up here tae talk tae!" },
       },
       choices = {
         { text = "I have a writ for you.", next = "BUSINESS" },

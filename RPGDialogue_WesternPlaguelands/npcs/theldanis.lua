@@ -66,7 +66,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more on your heart? The tomb is in no hurry." },
-        { id = "h_again2", text = "Speak, then. I've nowhere else to be but here." },
+        { id = "h_again2", text = "I've nowhere else to be but here." },
       },
       choices = {
         { text = "Does anyone still come here to pray?", next = "th_pilgrims" },
@@ -84,7 +84,7 @@ P:NPC {
 
     th_pilgrims = {
       lines = {
-        { id = "thp_default", narr = "He looks toward the tomb's doors, where the candles burn low.", text = "More than you would think. Argent Dawn riders on their way to the east, old soldiers of the Silver Hand with nothing left to guard, and once a farm girl from Southshore who walked the whole way alone. They come to remember that someone here was good." },
+        { id = "thp_default", narr = "He looks toward the tomb's doors, where the candles burn low.", text = "A good many, more than you would think. Argent Dawn riders on their way to the east, old soldiers of the Silver Hand with nothing left to guard, and once a farm girl from Southshore who walked the whole way alone. They come to remember that someone here was good." },
       },
       choices = {
         { text = "What did the farm girl want?", next = "th_pi_girl" },

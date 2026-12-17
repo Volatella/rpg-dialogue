@@ -95,7 +95,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? These straps won't rivet themselves." },
-        { id = "h_again2", text = "Go on, I'm listenin'. I can talk an' hammer both." },
+        { id = "h_again2", text = "I'm listenin'. I can talk an' hammer both." },
       },
       choices = {
         { text = "Tell me about Daewyn.", next = "daewyn" },
@@ -136,7 +136,7 @@ P:NPC {
       },
     },
     redridge = {
-      lines = { { id = "r_default", text = "Because Lakeshire needed an armorer an' nobody else wanted the job wi' orcs on the ridge. It's good steel country, an' the folk pay when they can." },
+      lines = { { id = "r_default", text = "Lakeshire needed an armorer, an' nobody else wanted the job wi' orcs on the ridge. Good steel country, this. An' the folk pay when they can, which is more'n some cities manage." },
       },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },

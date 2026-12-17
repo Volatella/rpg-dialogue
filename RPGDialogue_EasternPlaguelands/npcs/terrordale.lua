@@ -54,14 +54,14 @@ P:NPC {
           text = "A priest, a priest! Don't go praying at me too hard, {class}, because the last one who tried made my teeth itch for a week." },
       },
       again = {
-        { id = "h_again", text = "What else, what else? I've got all day, and all night, and all of the next day as well." },
-        { id = "h_again2", text = "Ask me something! Nobody asks me anything except the dwarf, and he only asks me to stop humming." },
+        { id = "h_again", text = "More, more? I've got all day, and all night, and all of the next day as well." },
+        { id = "h_again2", text = "Nobody asks me anything except the dwarf, and he only asks me to stop humming!" },
       },
       choices = {
         { text = "What exactly are you selling?", next = "wares" },
         { text = "What happened to you here?", next = "inn" },
         { text = "Who's the dwarf in your house?", next = "egan" },
-        { text = "Why do they call you the Touched?", next = "touched" },
+        { text = "How did you come to be called the Touched?", next = "touched" },
         { text = "Where did you lose your receipt book?", next = "book", when = { questBefore = TODO_QUEST("Augustus' Receipt Book") } },
         { text = "You're free-willed like me. Why stay out here?", next = "xforsaken", when = { race = "Scourge" } },
         { text = "Could the Light ease your mind, Augustus?", next = "xlight", when = { class = { "PRIEST", "PALADIN" } } },
@@ -93,7 +93,7 @@ P:NPC {
       big = true,
       lines = { { id = "ws_default", text = "You would? Oh, I could weep, if I still could! But the dwarf says I ought to charge less, because people here have so little, and I say a man who charges less is a man who doesn't respect his mushrooms." } },
       choices = {
-        { text = "Charge what you like. It's your shop and your risk.", next = "BACK", reply = "That's what I keep telling him! A shop's a shop, and a mushroom's a mushroom, and mine are very special mushrooms.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Charge what you like. It's your shop and your risk.", next = "BACK", reply = "I keep telling him so! A shop's a shop, and a mushroom's a mushroom, and mine are very special mushrooms.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Egan's right. Folk out here deserve a fair price.", next = "BACK", reply = "Oh, you sound just like him, and he sounds just like my mother. I'll think about it, which means I won't.", fx = { align = { order = 1 } } },
         { text = "I'll leave the pricing to you two.", next = "BACK" },
       },
@@ -156,7 +156,7 @@ P:NPC {
     },
 
     touched = {
-      lines = { { id = "to_default", text = "Because something touched me, and I don't remember what, and it left fingerprints on the inside of my head! The Scourge called to me once, a great cold voice that wanted me to walk north, and I said I had a shop to run, and it stopped calling." } },
+      lines = { { id = "to_default", text = "Fingerprints, on the inside of my head! Something touched me, and I don't remember what. The Scourge called to me once, a great cold voice that wanted me to walk north, and I said I had a shop to run, and it stopped calling." } },
       choices = {
         { text = "You refused the Lich King's call?", next = "touched_call" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -181,7 +181,7 @@ P:NPC {
       },
     },
     book_why = {
-      lines = { { id = "bw_default", text = "Because it says who I was! Every sale I ever made is in there, every name and every copper, and when I read it I remember being a merchant instead of being whatever this is." } },
+      lines = { { id = "bw_default", text = "Every sale I ever made is in there, every name and every copper! When I read it I remember being a merchant instead of being whatever this is; it says who I was." } },
       choices = {
         { text = "Then I'll bring it back to you.", next = "BUSINESS", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -201,7 +201,7 @@ P:NPC {
       big = true,
       lines = { { id = "xl_default", text = "It might, and it might shake the whole of me loose while it's at it, and then where would my customers be? I'll keep my mind the shape it is, {class}, cracks and all, if it's all the same to you." } },
       choices = {
-        { text = "The Light would heal you, not unmake you.", next = "BACK", reply = "That's what they all say, {class}, right before something gets unmade. I'll keep my cracks.", fx = { align = { light = 1 } } },
+        { text = "The Light would heal you, not unmake you.", next = "BACK", reply = "They all say so, {class}, right before something gets unmade. I'll keep my cracks.", fx = { align = { light = 1 } } },
         { text = "Your mind, your choice. I'll not push the Light on you.", next = "BACK", reply = "Thank you, that's very kind. I'll keep it the shape it is, then.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },

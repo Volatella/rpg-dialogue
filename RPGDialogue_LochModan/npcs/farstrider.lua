@@ -148,8 +148,8 @@ P:NPC {
           text = "Daryl's been boastin' that ye beat his elder boar challenge inside the time. If ye did, ye've earned a wee bit o' my approval, an' I dinnae hand that out for free." },
       },
       again = {
-        { id = "h_again", text = "What else? The fire's warm an' I've nowhere tae be." },
-        { id = "h_again2", text = "Ask on, friend. I'll answer, an' I might throw in a story." },
+        { id = "h_again", text = "Pull a stool closer; the fire's warm an' I've nowhere tae be." },
+        { id = "h_again2", text = "I'll answer, friend, an' I might throw in a story." },
       },
       choices = {
         { text = "Daryl's challenge was nothing, Marek.", next = "dd_mk_chal", when = { questDone = TODO_QUEST("A Hunter's Challenge") } },
@@ -357,7 +357,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a bowstring to wax, and it won't wax itself." },
-        { id = "h_again2", text = "Go on, then. Daryl the Bold always has a moment for an admirer, or even a rival." },
+        { id = "h_again2", text = "Daryl the Bold always has a moment for an admirer, or even a rival. Which are you, then?" },
       },
       choices = {
         { text = "Set me a challenge, then.", next = "challenge" },
@@ -395,14 +395,14 @@ P:NPC {
           text = "Elder mountain boars, and this is no Coldridge boar hunt, so have a care. Five in twelve minutes, and I'd give you the shirt off my back if you managed it." },
       },
       choices = {
-        { text = "Why the time limit?", next = "challenge_time" },
+        { text = "A time limit seems a bit harsh.", next = "challenge_time" },
         { text = "I'll take that bow off you yet.", next = "BACK", fx = { trait = { brave = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     challenge_time = {
       lines = {
-        { id = "ct_default", text = "Because anyone can kill a beast in a week! A real hunter reads the hills, finds his quarry and finishes before the light changes, which is exactly what I'd do, if I weren't so busy." },
+        { id = "ct_default", text = "Harsh? Anyone can kill a beast in a week! A real hunter reads the hills, finds his quarry and finishes before the light changes, which is exactly what I'd do, if I weren't so busy." },
       },
       choices = {
         { text = "Busy with what, exactly?", next = "challenge_busy" },

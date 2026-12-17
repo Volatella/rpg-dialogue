@@ -47,7 +47,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you learn of the Cenarion way, young one?" },
-        { id = "h_again2", text = "Ask. We have time; trees always have time." },
+        { id = "h_again2", text = "We have time; trees always have time." },
         { id = "h_again3", text = "Breathe, and ask the next thing. There's no hurry in here." },
       },
       choices = {
@@ -67,7 +67,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_wrath", text = "Healing Touch, because Wrath you'll learn whether I teach it or not, the first time a grell steals your supper. The forest is angry often enough without our help, and a druid who reaches for anger first will reach for it last as well." } },
       choices = {
-        { text = "Healing first, then. I'll keep my anger for need.", next = "BACK", reply = "Then you'll be a druid people are glad to see coming up the path.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Healing first, then. I'll keep my anger for need.", next = "BACK", reply = "A druid people are glad to see coming up the path. Good.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Wrath first. The grells won't wait on my patience.", next = "BACK", reply = "No, they won't, and I'll not pretend otherwise. Only learn the healing before the grells learn your name.", fx = { align = { light = -1 } } },
         { text = "Where does Moonfire come from, then?", next = "d_wrath2" },
       },
@@ -80,7 +80,7 @@ P:NPC {
       big = true,
       lines = { { id = "dr_dream", text = "Perhaps, if the Circle calls you, though it calls fewer now than it did. My teacher slept through ten thousand years and woke to a world he didn't know, and he told me the hardest part was not the sleeping, but learning to be needed again." } },
       choices = {
-        { text = "I'd sleep, if the forest asked it of me.", next = "BACK", reply = "Then you'll make a good druid, and perhaps a lonely one. The forest asks slowly, so you've time to be sure.", fx = { align = { order = 1 } } },
+        { text = "I'd sleep, if the forest asked it of me.", next = "BACK", reply = "Perhaps a good druid, and perhaps a lonely one. The forest asks slowly, so you've time to be sure.", fx = { align = { order = 1 } } },
         { text = "I'd rather stay awake and be useful.", next = "BACK", reply = "The Sentinels would cheer you for that, and I'll not argue. Teldrassil needs waking druids just now.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Mardant.", next = "BACK" },
       },
@@ -95,8 +95,8 @@ P:NPC {
     obey = {
       lines = { { id = "ob_default", text = "Neither, I'd say, though the Arch Druid might say otherwise. We are the forest's friends, not its masters and not its servants." } },
       choices = {
-        { text = "Then a druid must act for the forest, even unasked.", next = "BACK", reply = "Then you will be bold and often wrong, and the forest will forgive you most of it. Act with care, at least.", fx = { align = { order = -1 } } },
-        { text = "Then a druid waits until the forest asks.", next = "BACK", reply = "Then you may wait a very long time, for the forest speaks slowly. Listen hard, and do not wait too long.", fx = { align = { order = 1 } } },
+        { text = "Then a druid must act for the forest, even unasked.", next = "BACK", reply = "Bold, and often wrong, and the forest will forgive you most of it. Act with care, at least.", fx = { align = { order = -1 } } },
+        { text = "Then a druid waits until the forest asks.", next = "BACK", reply = "The forest speaks slowly, and you may wait a very long time. Listen hard, and do not wait too long.", fx = { align = { order = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -208,7 +208,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? Speak quickly, and then go back to your drills." },
-        { id = "h_again2", text = "Ask what you need to, and then return to the practice ground before your arms forget." },
+        { id = "h_again2", text = "Quickly, then, and back to the practice ground before your arms forget." },
         { id = "h_again3", text = "Well? I haven't all night, and neither have you." },
       },
       choices = {
@@ -227,8 +227,8 @@ P:NPC {
     good = {
       lines = { { id = "go_default", text = "Discipline first, strength second, and courage only when the other two are in place. A brave fool with no discipline dies in the first rush, and takes the archers behind him down too." } },
       choices = {
-        { text = "Discipline wins battles. I'll hold the line.", next = "BACK", reply = "Then you will be a warrior the Sentinels can count on. Come back and drill with me tomorrow.", fx = { align = { order = 1 } } },
-        { text = "Battles are won by whoever strikes hardest first.", next = "BACK", reply = "Then you will strike first and hardest and die first and fastest. I have buried many who believed it.", fx = { align = { order = -1 } } },
+        { text = "Discipline wins battles. I'll hold the line.", next = "BACK", reply = "The Sentinels can count on a warrior like that. Come back and drill with me tomorrow.", fx = { align = { order = 1 } } },
+        { text = "Battles are won by whoever strikes hardest first.", next = "BACK", reply = "Strike first and hardest, and die first and fastest. I have buried many who believed it.", fx = { align = { order = -1 } } },
         { text = "How do I learn discipline?", next = "good_learn" },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -376,7 +376,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep your voice down; the shadows here are for listening." },
-        { id = "h_again2", text = "Ask, but softly." },
+        { id = "h_again2", text = "Keep your voice soft, if you have more." },
         { id = "h_again3", text = "Still here? Good, you're learning patience, at least." },
       },
       choices = {
@@ -401,7 +401,7 @@ P:NPC {
     need_stance = {
       lines = { { id = "ns_default", text = "Tell that to the satyrs, who never once fought cleanly. I'll teach you both ways, and you can decide which one keeps you alive." } },
       choices = {
-        { text = "I'll fight with honor, whatever the satyrs do.", next = "BACK", reply = "Then you are better than the satyr, and I will respect you for it. Only do not let your honour get you killed.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight with honor, whatever the satyrs do.", next = "BACK", reply = "Better than the satyr, and I respect you for it. Only do not let your honour get you killed.", fx = { align = { honor = 1 } } },
         { text = "Whatever works. The dead don't complain.", next = "BACK", reply = "They do not, and neither do the ones who left them. I will teach you whatever keeps you breathing, rogue.", fx = { align = { honor = -1 } } },
       },
     },
@@ -527,8 +527,8 @@ P:NPC {
           text = "A hunter! You'll have your own companion one day, when you're ready, and until then you'll learn to track and shoot and keep very still." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time; the glade is quiet." },
-        { id = "h_again2", text = "Ask away, young hunter." },
+        { id = "h_again", text = "I've time; the glade is quiet." },
+        { id = "h_again2", text = "Yes, young hunter? There's more, I can tell." },
         { id = "h_again3", text = "Something else on your mind? Look down there while you think; you can see the whole glade." },
       },
       choices = {
@@ -589,7 +589,7 @@ P:NPC {
       },
     },
     view_sentinels = {
-      lines = { { id = "vs_default", text = "Because the Sentinels are in Ashenvale holding back the orcs, and there are too few of them as it is. So the glade's defended by students, and by those of us too old or too stubborn to leave it." } },
+      lines = { { id = "vs_default", text = "Too few of them, and all in Ashenvale, holding back the orcs. So the glade is defended by students, and by those of us too old or too stubborn to leave it." } },
       choices = {
         { text = "Students should earn their place by fighting.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "The Sentinels should be here, not in Ashenvale.", next = "BACK", fx = { align = { order = -1 } } },
@@ -611,8 +611,8 @@ P:NPC {
         { id = "hr_old", when = { minLevel = 20 }, text = "You're well along it already, so I'll tell you what I tell the young ones, and you can laugh at how simple it sounds from where you stand now." },
       },
       again = {
-        { id = "hr_again", text = "What else about the road? I like this part of teaching best." },
-        { id = "hr_again2", text = "Go on, ask. I'll tell you if you're getting ahead of yourself." },
+        { id = "hr_again", text = "More about the road? I like this part of teaching best." },
+        { id = "hr_again2", text = "I'll tell you if you're getting ahead of yourself." },
       },
       choices = {
         { text = "Tell me about my first bow.", next = "hr_bow" },
@@ -663,7 +663,7 @@ P:NPC {
     },
     hr_ten2 = {
       lines = {
-        { id = "hrt2_default", text = "Because a companion you keep because you can is not the same as one you keep because you chose it. Dazalar wants you to learn that a beast can be won and released and won again, so you never think of one as a thing you own." },
+        { id = "hrt2_default", text = "Dazalar wants you to learn that a beast can be won and released and won again, so you never think of one as a thing you own. A companion you keep because you can is not the same as one you keep because you chose it." },
       },
       choices = { { text = "Then I'll choose carefully.", next = "hr_road", fx = { affinity = 1 } } },
     },
@@ -680,7 +680,7 @@ P:NPC {
     ne_beasts = {
       big = true,
       lines = {
-        { id = "neb_default", text = "Because we always have, since before the Sundering, when the forest's demigods still walked among us and the nightsabers came to our hunters of their own accord. Cenarius's children taught us that the beasts were our kin and not our servants, and a kaldorei hunter who forgets that is no hunter of mine." },
+        { id = "neb_default", text = "We always have. Before the Sundering, when the forest's demigods still walked among us, the nightsabers came to our hunters of their own accord. Cenarius's children taught us that the beasts were our kin and not our servants, and a kaldorei hunter who forgets that is no hunter of mine." },
       },
       choices = {
         { text = "Then my companion will be my kin, not my tool.", next = "BACK", reply = "Good. Say that to your companion as well, someday, and mean it.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -739,8 +739,8 @@ P:NPC {
           text = "Go to Laurna Morninglight in Dolanaar when your work here is done. She'll give you your first garments of the Moon, and she'll test you a little first." },
       },
       again = {
-        { id = "h_again", text = "What else, child?" },
-        { id = "h_again2", text = "Ask; Elune is patient, and I try to be." },
+        { id = "h_again", text = "Is there more, child?" },
+        { id = "h_again2", text = "Elune is patient, and I try to be." },
         { id = "h_again3", text = "There's more on your mind, I can see it. Go on." },
       },
       choices = {
@@ -778,9 +778,9 @@ P:NPC {
       },
     },
     fight = {
-      lines = { { id = "fi_default", text = "Because the Mother Moon is also the huntress, and the Sisterhood has always carried bows as well as prayers. Healing comes first, but a priestess who won't defend the wounded isn't much use to them." } },
+      lines = { { id = "fi_default", text = "Have you never seen the Sisterhood's bows? The Mother Moon is also the huntress, and we have always carried arrows as well as prayers. Healing comes first, but a priestess who won't defend the wounded isn't much use to them." } },
       choices = {
-        { text = "Healing first. A priest shouldn't seek the fight.", next = "BACK", reply = "Then you have learned the first lesson of the Sisterhood, and I am glad. The fight will come to you soon enough.", fx = { align = { light = 1 } } },
+        { text = "Healing first. A priest shouldn't seek the fight.", next = "BACK", reply = "The first lesson of the Sisterhood, and you have already learned it. I am glad. The fight will come to you soon enough.", fx = { align = { light = 1 } } },
         { text = "Strike first, and there's less to heal.", next = "BACK", reply = "There is sense in that, and the Sentinels would agree with you. Only be sure you do not forget how to heal.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -104,7 +104,7 @@ P:NPC {
         { id = "h_default", text = "I am Melarith, and I live here in Dolanaar, which is nearly all there is to say of me. I watch who comes down the road and who goes up it, and I find that is occupation enough for one who has already lived a long while." },
       },
       again = {
-        { id = "h_again", text = "What else shall we speak of?" },
+        { id = "h_again", text = "Shall we speak of something more?" },
         { id = "h_again2", text = "I am in no hurry, as you may have gathered." },
       },
       choices = {
@@ -222,7 +222,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you'd make a good escort, or a good hunter, and I'm glad either way. Amara needs both, and she needs them to know which one they are before the ambush, not during it." },
+        { id = "x5_ask2_default", text = "A good escort, or a good hunter, and I'm glad either way. Amara needs both, and she needs them to know which one they are before the ambush, not during it." },
       },
       choices = {
         { text = "I'll remember that.", next = "BACK" },
@@ -271,7 +271,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more before we ride on?" },
-        { id = "h_again2", text = "Speak, and walk with us a few paces if you like." },
+        { id = "h_again2", text = "Walk with us a few paces, if you like, and talk." },
       },
       choices = {
         { text = "How far is Darnassus from here?", next = "darnassus" },
@@ -363,19 +363,60 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    sy_glaive = {
+      lines = {
+        { id = "sy_glaive_d", narr = "She lifts the glaive in her good hand and turns it slowly, so the edge catches the light.", text = "Badly, at first, and I will not say otherwise. A moonglaive is made for two hands, one to throw and one to catch, and with one arm I must either throw and be left empty or keep it and fight close. So I have learned to wait in the brush where the Gnarlpine walk, and strike once, and strike well." },
+      },
+      choices = {
+        { text = "Can you still catch it when you throw?", next = "sy_catch" },
+        { text = "Did someone teach you to fight that way?", next = "sy_teach" },
+        { text = "Strike from hiding. Wounded, you can't afford a fair fight.", next = "sy_hide", fx = { align = { honor = -1 } } },
+        { text = "Face them openly. A Sentinel shouldn't lurk in the brush.", next = "sy_open", fx = { align = { honor = 1 } } },
+        { text = "Let me ask you something else.", next = "BACK" },
+      },
+    },
+    sy_catch = {
+      lines = { { id = "sy_catch_d", text = "Twice in five throws, which is not good enough to stake my life on. The other three times it bit into a tree, and I had to pull it out with my teeth and one hand while a timberling watched. I will not tell you what the timberling thought of it." } },
+      choices = {
+        { text = "I won't tell a soul about the teeth.", next = "BACK", reply = "See that you don't. Kyra would never let me hear the end of it.", fx = { affinity = 1 } },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    sy_teach = {
+      lines = { { id = "sy_teach_d", text = "My first captain, long before Teldrassil was planted, who lost the use of her shield arm against the satyrs and fought on for two hundred years. She said a Sentinel with one arm must think with both. I laughed at that when I was young, and I am not laughing now." } },
+      choices = {
+        { text = "She'd be proud of you, I think.", next = "BACK", reply = "She would tell me to stop talking and go and practise. She was right about most things." },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    sy_hide = {
+      lines = { { id = "sy_hide_d", text = "So I tell myself, and so I do. It sits poorly with me, waiting in the brush like a Gnarlpine, but the furbolgs no longer fight with honour, and I am not too proud to learn from what wounded me. When both arms are sound, I will meet them on the road again." } },
+      choices = {
+        { text = "Survive first. Pride can wait.", next = "BACK", reply = "Pride has waited longer than this tree has stood. It can wait another week." },
+        { text = "Let me ask something else.", next = "BACK" },
+      },
+    },
+    sy_open = {
+      lines = { { id = "sy_open_d", text = "You sound like me, before the Gnarlpine opened my arm. I would like nothing better than to stand on the road and let them see me, and some days I still do, out of stubbornness. But a Sentinel who falls is a gap in the watch, and the novices need me standing." } },
+      choices = {
+        { text = "Then stand openly, but stand carefully.", next = "BACK", reply = "That much I can promise you.", fx = { affinity = 1 } },
+        { text = "Let's speak of other things.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_garments", when = { questActive = TODO_QUEST("Garments of the Moon") }, text = "I am Sentinel Shaya, and I am told you are to mend me and bless me before I am allowed to be useful again. I will hold still, which is more than I have done for anyone this season." },
         { id = "h_default", text = "I am Sentinel Shaya, and this stretch south of Dolanaar is mine to patrol. The Gnarlpine opened my arm two nights ago, and I have been explaining ever since that one arm is enough to hold a glaive." },
       },
       again = {
-        { id = "h_again", text = "What else? I have a patrol to finish." },
-        { id = "h_again2", text = "Ask, and do not look at the bandage." },
+        { id = "h_again", text = "Be brief. I have a patrol to finish." },
+        { id = "h_again2", text = "Do not look at the bandage, and I will answer." },
       },
       choices = {
         { text = "A Sentinel who holds her post wounded is a credit to her order.", next = "BACK", reply = "Then tell that to the priestess, would you? She wants me in a bed.", fx = { align = { order = 1 } } },
         { text = "You'd serve better resting than fumbling with one arm.", next = "BACK", reply = "I'll serve how I choose, and I'll thank you to watch my glaive.", fx = { align = { order = -1 } } },
         { text = "How were you wounded?", next = "wound" },
+        { text = "How do you fight with a glaive one-handed?", next = "sy_glaive" },
         { text = "You ought to be resting in Dolanaar.", next = "rest" },
         { text = "What do you guard out here?", next = "guard" },
         { text = "Elune's grace will see you mended.", next = "priest", when = { class = "PRIEST" } },
@@ -391,7 +432,7 @@ P:NPC {
       },
       choices = {
         { text = "They're only helping.", next = "sh_help" },
-        { text = "I'd mind it too.", next = "BACK", reply = "Then you understand me, and I am grateful." },
+        { text = "I'd mind it too.", next = "BACK", reply = "You understand me, and I am grateful." },
       },
     },
     sh_help = {
@@ -552,7 +593,7 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" },
           text = "A druid, thank Elune. The Gnarlpine were your friends once, so perhaps you can tell me what's been done to them." },
       },
-      again = { { id = "h_again", text = "Ask what you like, but quickly. They'll come round on their patrol again soon." } },
+      again = { { id = "h_again", text = "Quickly, though. They'll come round on their patrol again soon." } },
       choices = {
         { text = "What happened to the other two?", next = "lost" },
         { text = "Why are the Gnarlpine gathering here?", next = "why" },
@@ -693,7 +734,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Stay a moment longer, if you can. It is easier when someone is here." },
-        { id = "h_again2", text = "Ask what you like. Talking keeps me awake." },
+        { id = "h_again2", text = "Talking keeps me awake, so please do." },
       },
       choices = {
         { text = "What happened here?", next = "ambush" },

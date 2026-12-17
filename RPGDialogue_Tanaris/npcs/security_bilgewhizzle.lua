@@ -115,8 +115,8 @@ P:NPC {
         { id = "h_dd_justice", tags = { "news" }, when = { questDone = TODO_QUEST("More Wastewander Justice") }, text = "The Chief Engineer up in Gadgetzan, no relation, says you cleared the Wastewander bosses away from his pumps, pal. That's two Bilgewhizzles you've done favours for, and we both keep very good books." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, pal; I'm being paid by the hour and you aren't." },
-        { id = "h_again2", text = "Go on, buddy, I can watch the dock and listen at the same time. It's a skill, and they don't pay me extra for it." },
+        { id = "h_again", text = "Talk fast, pal; I'm being paid by the hour and you aren't." },
+        { id = "h_again2", text = "I can watch the dock and listen at the same time, buddy. It's a skill, and they don't pay me extra for it." },
       },
       choices = {
         { text = "Who's been robbing the Cartel?", next = "protection" },
@@ -153,7 +153,7 @@ P:NPC {
       big = true,
       lines = { { id = "ps_default", text = "Now we teach them a lesson, so they remember who's the customer here. Then we go back to paying them, because the arrangement worked fine until they got greedy, and fine is all I ask for on my wage." } },
       choices = {
-        { text = "A deal's a deal. Make them keep it.", next = "BACK", reply = "That's what I keep tellin' the boss, and it's nice to hear somebody else say it, because an arrangement nobody enforces is just a donation.", fx = { align = { order = 1 } } },
+        { text = "A deal's a deal. Make them keep it.", next = "BACK", reply = "I keep tellin' the boss exactly that, and it's nice to hear somebody else say it, because an arrangement nobody enforces is just a donation.", fx = { align = { order = 1 } } },
         { text = "Stop paying them. Hang a few instead.", next = "BACK", reply = "Hang 'em? Do you know what rope costs out here, buddy, and who'd I pay off next season if every bruiser in Tanaris was danglin' from the wall?", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },

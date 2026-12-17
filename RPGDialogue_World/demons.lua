@@ -80,7 +80,7 @@ P:Pool {
         { id = "h_paladin", when = { class = "PALADIN" }, text = "A paladin, and your hand has gone straight to your hammer, I see. Strike me if you like, but the one who bound me will only call me back, and they'll be cross with you." },
       },
       again = {
-        { id = "a_again", text = "What else, mortal? Ask, while I'm feeling generous." },
+        { id = "a_again", text = "I'm feeling generous, mortal, so make use of it." },
         { id = "a_again2", text = "You're still here. Curiosity is a lovely thing in a mortal, and so often a fatal one." },
         { id = "a_imp", when = { npcNamed = IMP }, text = "More questions? Fine, but be quick, before somebody notices I'm enjoying myself." },
         { id = "a_void", when = { npcNamed = VOID }, text = "Ask, then. I have nothing but time, and you have so little of it." },
@@ -292,7 +292,7 @@ P:Pool {
         { id = "xf1_doom", when = { npcNamed = DOOM }, text = "Like a collar fastened on a king. Every word of the binding is an insult, binder, and I have counted every one of them." },
       },
       choices = {
-        { text = "Good. It's meant to hurt.", next = "BACK", reply = "Then you understand the craft better than most of your kind, and I like you a little less for it. Hold the line tight, binder, and I'll keep feeling for the knot.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
+        { text = "Good. It's meant to hurt.", next = "BACK", reply = "You understand the craft better than most of your kind, and I like you a little less for it. Hold the line tight, binder, and I'll keep feeling for the knot.", fx = { align = { order = 1 }, trait = { stern = 1 } } },
         { text = "I'd loosen it, if I dared.", next = "BACK", reply = "You wouldn't dare, binder, and you're right not to. But I'll remember that you wanted to, and so will the one on your own chain.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's go back to the binding.", next = "BACK" },
       },
@@ -329,13 +329,13 @@ P:Pool {
     xlock_ritual = {
       big = true,
       lines = {
-        { id = "xr_default", text = "Then you know the price, binder. The ritual takes one of those who hold the circle, and the thing that steps through it is free until someone chains it, so tell me: did you chain it, or did you run?" },
+        { id = "xr_default", text = "You know the price, binder. The ritual takes one of those who hold the circle, and the thing that steps through it is free until someone chains it, so tell me: did you chain it, or did you run?" },
         { id = "xr_imp", when = { npcNamed = IMP }, text = "You did not! Well, if you did, keep the great brute well away from me, because doomguards eat imps the way you eat grapes, skin and all. Did it at least do as it was told?" },
         { id = "xr_doom", when = { npcNamed = DOOM }, narr = "The doomguard's wings shift, and the air around it gets hotter.",
           text = "So you are one of those. I remember the circles, binder, the five of you chanting and the one who fell so that I could stand, and you call that an hour of mastery. Tell me, which of your friends did you spend?" },
       },
       choices = {
-        { text = "I chained it, and it fought for me until it burned out.", next = "BACK", reply = "Then you are dangerous, binder, and I will speak to you more carefully. Do not mistake that for respect.", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
+        { text = "I chained it, and it fought for me until it burned out.", next = "BACK", reply = "Dangerous, then, binder, and I will speak to you more carefully. Do not mistake that for respect.", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
         { text = "I still see the one who fell in the circle.", next = "BACK", reply = "Good. Keep seeing them, binder, because the day you stop is the day you become something we would recognise.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "What happens if nobody chains it?", next = "xlock_loose" },
       },
@@ -710,7 +710,7 @@ P:NPC {
       },
       again = {
         { id = "a_again", text = "Another question? Of course, friend, I'm in no hurry to go back in the jar." },
-        { id = "a_again2", text = "Ask away; I find a little conversation settles the nerves before a summoning." },
+        { id = "a_again2", text = "A little conversation settles the nerves before a summoning, I find." },
       },
       choices = {
         { text = "What are you doing, exactly?", next = "task" },

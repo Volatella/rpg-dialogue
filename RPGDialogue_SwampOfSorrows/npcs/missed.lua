@@ -77,8 +77,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Tharlak. Zuul and I were given this human to watch, and so I watch him, though I would sooner be in the marsh with the hunters than standing over a spy who whines." } },
       again = {
-        { id = "h_again", text = "What else? Ask it and be done, {class}." },
-        { id = "h_again2", text = "Speak. My eyes stay on the human." },
+        { id = "h_again", text = "Ask it and be done, {class}." },
+        { id = "h_again2", text = "My eyes stay on the human, but my ears are yours." },
       },
       choices = {
         { text = "The prisoner must wait for the Commander's questioner, as ordered.", next = "BACK", reply = "Yes, and that is why I stand here in the mud instead of doing it myself.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -129,7 +129,7 @@ P:NPC {
       choices = { { text = "Enemies enough for any grunt. Something else.", next = "BACK" } },
     },
     kill = {
-      lines = { { id = "k_default", text = "Because there is no honor in an axe through a bound man, and because the dead tell the Commander nothing. When he has been questioned, his fate is for others to speak, and until then I am his shield as much as his jailer." } },
+      lines = { { id = "k_default", text = "An axe through a bound man has no honor in it, and the dead tell the Commander nothing. When he has been questioned, his fate is for others to speak. Until then I am his shield as much as his jailer." } },
       choices = { { text = "That is an orc's answer. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -249,7 +249,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Zuul. Tharlak makes the noise for both of us, and I do the watching, and between the two the human has found no moment to run." } },
       again = {
-        { id = "h_again", text = "Ask, if there is more. The prisoner listens, so keep your voice low." },
+        { id = "h_again", text = "The prisoner listens, so keep your voice low if there is more." },
         { id = "h_again2", text = "I am listening, {class}, though I do not look at you." },
       },
       choices = {

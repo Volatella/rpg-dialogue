@@ -101,8 +101,8 @@ P:NPC {
           text = "One of the Earth Mother's children! The tauren hear the land better than we orcs do, so tell me, do you feel the wrongness here?" },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? Speak plainly, as an orc would; the spirits are loud, but I can hear you." },
-        { id = "h_again2", text = "Go on, {class}. I'll answer while I can still think over the noise." },
+        { id = "h_again", text = "Say it plainly, as an orc would; the spirits are loud, but I can hear you." },
+        { id = "h_again2", text = "I'll answer while I can still think over the noise, {class}." },
       },
       choices = {
         { text = "What did the spirits say about the ravine, Seereth?", next = "dd_earthen", when = { questDone = TODO_QUEST("Earthen Arise") } },
@@ -156,7 +156,7 @@ P:NPC {
     spirits_alone = {
       big = true,
       lines = {
-        { id = "sa_default", text = "Because the Horde has many fights and few shaman, and someone had to come. I asked for help when I got here, and I'm not ashamed of it; there's no dishonor in knowing your own strength." },
+        { id = "sa_default", text = "Few shaman, many fights. Someone had to come. I asked for help when I got here, and I'm not ashamed of it; there's no dishonor in knowing your own strength." },
       },
       choices = {
         { text = "Asking for help is wisdom, not weakness.", next = "BACK", reply = "It is, and I'm glad to hear it said without being taught. My own teacher had to shout it at me for a year.", fx = { align = { order = -1 } } },

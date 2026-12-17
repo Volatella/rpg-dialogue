@@ -419,7 +419,7 @@ P:Views { topic = "krol_dok", views = {
 -- Fern Crimsonleaf.
 P:Views { topic = "fern_crimsonleaf", views = {
   { id = "alive", text = "Presumed dead isn't dead. A rogue that good could still be out there.", fx = { align = { order = -1 }, opinion = { fern_crimsonleaf = "hope" }, trait = { patient = 1 } }, replies = {
-    { id = "a", text = "That's what Gray Dawnbright says, every night, into his cup. I'd like to believe him.", fx = { affinity = 1 } },
+    { id = "a", text = "Gray Dawnbright would drink to that, and does, every night. I'd like to believe him.", fx = { affinity = 1 } },
     { id = "b", text = "Careful, {class}. Hope like that can eat a soldier alive, and Farholde's buried enough already." },
   } },
   { id = "rest", text = "She died for that keep. Let her rest and honor the stone.", fx = { align = { order = 1 }, opinion = { fern_crimsonleaf = "respect" }, trait = { honest = 1 } }, replies = {

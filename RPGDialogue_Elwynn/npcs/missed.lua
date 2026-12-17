@@ -29,8 +29,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Aaron, and I keep the front corner. We're the King's guard, you see, and Cameron is the king, so he walks in the middle and the rest of us walk all around him." } },
       again = {
-        { id = "h_again", text = "What else did you want to know? I can talk and count at the same time, mostly." },
-        { id = "h_again2", text = "Go on, but keep walking, please." },
+        { id = "h_again", text = "I can talk and count at the same time, mostly." },
+        { id = "h_again2", text = "Keep walking while you ask, please." },
       },
       choices = {
         { text = "What are the rules of this game?", next = "rules" },
@@ -78,7 +78,7 @@ P:NPC {
       narr = "He loses his count and has to look at his boots to find it again.",
       lines = { { id = "yw_default", text = "My father was in the King's army, and he went away when I was small and didn't come back. Mother says he kept his post right to the end, so I want to keep mine, even if it's only a corner of a game." } },
       choices = {
-        { text = "Then you honour him every step.", next = "BACK", reply = "That's what I think too, but don't tell the others, please.", fx = { affinity = 1 } },
+        { text = "Then you honour him every step.", next = "BACK", reply = "I think so too, but don't tell the others, please.", fx = { affinity = 1 } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
     },
     e3_steps2 = {
       lines = {
-        { id = "e3_steps2_l0", text = "Because then it's two counts, and two counts aren't one walk, they're two walks, and that's not what I'm measuring. Cameron says I'm too fussy for a guard, but the real guards count their paces on patrol, I've watched them." },
+        { id = "e3_steps2_l0", text = "Then it's two counts, and two counts aren't one walk, they're two walks, and that's not what I'm measuring! Cameron says I'm too fussy for a guard, but the real guards count their paces on patrol; I've watched them." },
       },
       choices = {
         { text = "You're right; they do. Something else.", next = "BACK" },
@@ -187,7 +187,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Cameron, and I'm the king today, the same as every day. The others are my royal guard, and they walk all around me so nothing can get at me, not even wolves." } },
       again = {
         { id = "h_again", text = "The king will hear one more question, and then we really must get on." },
-        { id = "h_again2", text = "What else do you want to ask the king?" },
+        { id = "h_again2", text = "The king will hear another question now." },
       },
       choices = {
         { text = "How did you come to be king?", next = "king" },
@@ -233,7 +233,7 @@ P:NPC {
       lines = { { id = "ytu_default", text = "But if I let her, she might be better at it than me, and then everyone will want her to stay king. Should a king share his crown, or keep it?" } },
       choices = {
         { text = "Share it. A good king lets others lead.", next = "BACK", reply = "Hmm. Maybe on Sundays, then. Only on Sundays.", fx = { align = { order = -1 } } },
-        { text = "Keep it. A king must stay a king.", next = "BACK", reply = "That's what I thought! I'll tell Dana you said so.", fx = { align = { order = 1 } } },
+        { text = "Keep it. A king must stay a king.", next = "BACK", reply = "I knew it! I'll tell Dana you said so.", fx = { align = { order = 1 } } },
       },
     },
     ylaws = {
@@ -342,8 +342,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Dana, and I'm the lookout, though Cameron calls it being a guard. I watch the left side of the road for wolves and kobolds, and I haven't missed one yet." } },
       again = {
-        { id = "h_again", text = "What else? I can listen and keep watch at the same time." },
-        { id = "h_again2", text = "Ask me quickly, because there's something moving by that stump." },
+        { id = "h_again", text = "I can listen and keep watch at the same time, so ask." },
+        { id = "h_again2", text = "Quickly, because there's something moving by that stump." },
       },
       choices = {
         { text = "What have you spotted on the road?", next = "spotted" },
@@ -451,9 +451,9 @@ P:NPC {
         { id = "q7_look_l0", text = "I asked you first! You've got grown-up eyes, so you look and tell me what's there, and then I'll tell you if you're right." },
       },
       choices = {
-        { text = "A rabbit, I think.", next = "q7_look2", reply = "That's what I thought, but rabbits don't usually sit that still." },
+        { text = "A rabbit, I think.", next = "q7_look2", reply = "I thought so too, but rabbits don't usually sit that still." },
         { text = "Wolf tracks, an hour old.", next = "q7_look2", when = { class = "HUNTER" }, fx = { trait = { curious = 1 } }, reply = "An hour old? How do you know? I want to know everything about how you know." },
-        { text = "Nothing at all. Just a stump.", next = "q7_look2", reply = "That's what John always says, and John's always wrong." },
+        { text = "Nothing at all. Just a stump.", next = "q7_look2", reply = "John always says that, and John's always wrong." },
       },
     },
     q7_look2 = {
@@ -499,7 +499,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm John, and my feet hurt. We've walked to Northshire and now we're walking to Stormwind, and nobody will tell me why we can't just play in the square like Bo and his friends do." } },
       again = {
         { id = "h_again", text = "Was there something else? Ask slowly, so I've a reason to walk slowly." },
-        { id = "h_again2", text = "Go on, I don't mind talking, since it's better than counting steps." },
+        { id = "h_again2", text = "I don't mind talking, since it's better than counting steps." },
       },
       choices = {
         { text = "Why not stay behind in Goldshire?", next = "stay" },
@@ -556,7 +556,7 @@ P:NPC {
       },
     },
     ywhy = {
-      lines = { { id = "ywh_default", text = "Because everybody would go without me, and then they'd talk about the walk at supper and I wouldn't know what they meant. It's worse to miss out on a thing than to be tired from it, I've found." } },
+      lines = { { id = "ywh_default", text = "It's worse to miss out on a thing than to be tired from it, I've found. Everybody would go without me, and then they'd talk about the walk at supper and I wouldn't know what they meant." } },
       choices = { { text = "That's wise of you, John. Something else.", next = "BACK" } },
     },
     ycook = {
@@ -583,7 +583,7 @@ P:NPC {
     },
     q7_bo = {
       lines = {
-        { id = "q7_bo_l0", text = "Because Aaron would never let me hear the end of it, and because Bo's mother can see the square from her window. Bo and his friends play knucklebones by the well and never walk anywhere, and they think we're mad." },
+        { id = "q7_bo_l0", text = "Bo's mother can see the square from her window, and Aaron would never let me hear the end of it anyway. Bo and his friends play knucklebones by the well and never walk anywhere, and they think we're mad." },
       },
       choices = {
         { text = "And are you mad?", next = "q7_bo2" },
@@ -651,8 +651,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Jose! I'm supposed to be guarding the king, but there's such a lot on the ground between here and Stormwind, and nobody else ever looks down." } },
       again = {
-        { id = "h_again", text = "What else? I've got more pockets if you want to see more things." },
-        { id = "h_again2", text = "Ask me another one, I like questions!" },
+        { id = "h_again", text = "I've got more pockets if you want to see more things!" },
+        { id = "h_again2", text = "Another one! I like questions!" },
       },
       choices = {
         { text = "What have you found today?", next = "found" },
@@ -808,8 +808,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Lisa. We march to Northshire and Stormwind and back, and I say hello to everybody on the way, because it's rude not to and because they tell you things." } },
       again = {
-        { id = "h_again", text = "What else would you like to know? I know lots." },
-        { id = "h_again2", text = "Go on, ask me about anybody." },
+        { id = "h_again", text = "Me? I know lots! What do you want to hear?" },
+        { id = "h_again2", text = "Anybody at all, I know everybody." },
       },
       choices = {
         { text = "Who do you meet on the road?", next = "who" },
@@ -855,7 +855,7 @@ P:NPC {
       lines = { { id = "ysh_default", text = "But if everybody knew, people would be kind to him, wouldn't they? Isn't it better to tell a sad secret so people can help?" } },
       choices = {
         { text = "A promise is a promise. Keep it.", next = "BACK", reply = "All right. I promise I'll keep it from now on.", fx = { align = { honor = 1 } } },
-        { text = "Telling it might help him. Tell kindly.", next = "BACK", reply = "That's what I think! I'll only tell the nice people.", fx = { align = { honor = -1 } } },
+        { text = "Telling it might help him. Tell kindly.", next = "BACK", reply = "Me too! I'll only tell the nice people.", fx = { align = { honor = -1 } } },
       },
     },
     ywho = {
@@ -962,8 +962,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Joshua. Me and Bo and Mark play back here behind the forge, where it's warm and where Smith Argus can only see us if he turns right round." } },
       again = {
-        { id = "h_again", text = "What else? I've still got questions for you after, mind." },
-        { id = "h_again2", text = "Go on, then." },
+        { id = "h_again", text = "Fine, but I've still got questions for you after, mind." },
+        { id = "h_again2", text = "Your turn, then." },
       },
       choices = {
         { text = "What do you three play at?", next = "play" },
@@ -1018,7 +1018,7 @@ P:NPC {
       narr = "He goes suddenly quiet and picks at the edge of the smithy's wall.",
       lines = { { id = "yd_default", text = "My uncle joined them. He was a stonemason in Stormwind, and the nobles never paid the masons what they were owed, so he went to Westfall angry and never came back. Father says he's a thief now, and we aren't to say his name." } },
       choices = {
-        { text = "The nobles wronged him. He had cause.", next = "yuncle", reply = "That's what I think too, only I can't say it at home.", fx = { align = { order = -1 } } },
+        { text = "The nobles wronged him. He had cause.", next = "yuncle", reply = "I think so too, only I can't say it at home.", fx = { align = { order = -1 } } },
         { text = "Being cheated doesn't make thieving right.", next = "yuncle", reply = "No, I suppose it doesn't. Father says the same.", fx = { align = { order = 1 } } },
       },
     },
@@ -1118,11 +1118,11 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Mark! I'm the fastest runner in Goldshire, faster than Bo and loads faster than Joshua, and I can get from the forge to the pond before Argus has finished saying my name." } },
       again = {
-        { id = "h_again", text = "What else? Quick, before somebody's it." },
-        { id = "h_again2", text = "Go on, ask me!" },
+        { id = "h_again", text = "Quick, before somebody's it!" },
+        { id = "h_again2", text = "Anything! Try me with anything!" },
       },
       choices = {
-        { text = "Why does the smith shout at you?", next = "argus" },
+        { text = "The smith seems to shout at you a lot.", next = "argus" },
         { text = "Bo says you laugh at his sword practice.", next = "bo" },
         { text = "I heard something about a lamb.", next = "lamb" },
         { text = "Have you ever run farther than the pond?", next = "yfar" },
@@ -1135,7 +1135,7 @@ P:NPC {
       },
     },
     argus = {
-      lines = { { id = "a_default", text = "Because I'm always the nearest one when something falls over. It's only that I'm the quickest, so I get there first, and then it looks like it was me." } },
+      lines = { { id = "a_default", text = "It's not fair! I'm only the quickest, so I get there first whenever something falls over, and then it looks like it was me." } },
       choices = {
         { text = "And was it you?", next = "wasit" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1176,7 +1176,7 @@ P:NPC {
       },
     },
     yspeed = {
-      lines = { { id = "ysp_default", text = "That's what Joshua says, that clever matters more than quick. But clever didn't save the sheep either, did it? I'll keep running, just in case." } },
+      lines = { { id = "ysp_default", text = "Joshua says the same, that clever matters more than quick. But clever didn't save the sheep either, did it? I'll keep running, just in case." } },
       choices = { { text = "Fair enough. Something else.", next = "BACK" } },
     },
     yrogue = {
@@ -1210,7 +1210,7 @@ P:NPC {
       },
       choices = {
         { text = "You should hand it in, Mark.", next = "q7_kerch2", fx = { learn = { "defias" } } },
-        { text = "A real bandana makes a better game.", next = "BACK", reply = "That's what I said! Joshua says it's bad luck." },
+        { text = "A real bandana makes a better game.", next = "BACK", reply = "I said so! Joshua says it's bad luck." },
       },
     },
     q7_kerch2 = {
@@ -1274,7 +1274,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Markus, and this is my dig. There's treasure under here somewhere, because farms always have treasure buried on them, and I've only got this row and the next one left to try." } },
       again = {
         { id = "h_again", text = "Did you want something else? I can dig and talk." },
-        { id = "h_again2", text = "Ask me another, and then I've got to get back to it." },
+        { id = "h_again2", text = "One more, and then I've got to get back to it." },
       },
       choices = {
         { text = "What have you dug up so far?", next = "dug" },
@@ -1283,7 +1283,7 @@ P:NPC {
         { text = "Why do you think the treasure is here?", next = "ywhy" },
         { text = "Where are your parents, Markus?", next = "yparents" },
         { text = "I'm a miner. Want a tip?", next = "ytip", when = { profession = "Mining" } },
-        { text = "Why are you digging with a spoon?", next = "e3_spoon" },
+        { text = "That's a very small shovel you've got there.", next = "e3_spoon" },
         { text = "Do the gnolls bother Clara's farm?", next = "q7_fence" },
         { text = "I've dug up a thing or two in my time.", next = "q7_mine" },
         { text = "Good digging, Markus.", next = "END" },
@@ -1297,7 +1297,7 @@ P:NPC {
       },
     },
     dragon = {
-      lines = { { id = "dr_default", text = "That's what I said! Clara says it's only flint, but she didn't look at it properly, and she's never seen a dragon either, so she can't know." } },
+      lines = { { id = "dr_default", text = "I said so! Clara says it's only flint, but she didn't look at it properly, and she's never seen a dragon either, so she can't know." } },
       choices = { { text = "Keep it somewhere safe. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     clara = {
@@ -1309,7 +1309,7 @@ P:NPC {
       choices = { { text = "That's a good plan. Something else.", next = "BACK" } },
     },
     ywhy = {
-      lines = { { id = "ywy_default", text = "Because Clara's grandfather was here before the orcs came, in the First War, and Clara says he buried the family silver so they wouldn't get it. Nobody ever found it again, because he forgot which row, and that's practically a treasure map." } },
+      lines = { { id = "ywy_default", text = "Treasure, that's why! Clara's grandfather was here before the orcs came, in the First War, and Clara says he buried the family silver so they wouldn't get it. Nobody ever found it again, since he forgot which row, and that's practically a treasure map!" } },
       choices = {
         { text = "If you find it, it's Clara's, though.", next = "ysilver" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -1319,7 +1319,7 @@ P:NPC {
       lines = { { id = "ysi_default", text = "But I'd be the one who found it, after all this digging. Shouldn't the finder get some, or is that greedy?" } },
       choices = {
         { text = "It's hers. Give it all back.", next = "BACK", reply = "All right. But she'd better let me hold it first.", fx = { align = { honor = 1 } } },
-        { text = "A finder's share is fair enough.", next = "BACK", reply = "That's what I'll tell her! Just a little share.", fx = { align = { honor = -1 } } },
+        { text = "A finder's share is fair enough.", next = "BACK", reply = "I'll tell her that! Just a little share.", fx = { align = { honor = -1 } } },
       },
     },
     yparents = {
@@ -1343,7 +1343,7 @@ P:NPC {
     },
     e3_spoon = {
       lines = {
-        { id = "e3_spoon_l0", text = "Because Clara won't let me have the spade, after the time I dug up the onions by mistake. A spoon's slower, but it's careful, and treasure needs careful digging so you don't scratch the gold." },
+        { id = "e3_spoon_l0", text = "A spoon's slower, but it's careful, and treasure needs careful digging so you don't scratch the gold. Besides, Clara won't let me have the spade, not after the time I dug up the onions by mistake." },
       },
       choices = {
         { text = "A trowel would be better than a spoon.", next = "e3_spoon2" },
@@ -1433,7 +1433,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I'm Merissa Stilwell. The brothers train the recruits and Marshal McBride sets them to work, and I see to it that somebody says a kind word to them first." } },
       again = {
         { id = "h_again", text = "Is there anything else I can tell you about the valley?" },
-        { id = "h_again2", text = "Ask away, {class}; I've the time." },
+        { id = "h_again2", text = "There's time enough, {class}, so don't hurry." },
       },
       choices = {
         { text = "Why does Northshire need a welcomer?", next = "why" },
@@ -1449,7 +1449,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because most of them are farm lads and shop girls who've never held a blade, and the first thing they hear is a marshal shouting about vermin. A friendly face costs nothing, and I think it sends them out a little braver." } },
+      lines = { { id = "w_default", text = "Imagine it: you've never held a blade, and the first thing you hear is a marshal shouting about vermin. That's most of them, farm lads and shop girls. A friendly face costs nothing, and I think it sends them out a little braver." } },
       choices = {
         { text = "Do they all come back?", next = "comeback" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -1542,7 +1542,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes. I still am, a little.", next = "q7_fear2", fx = { trait = { kind = 1 } }, reply = "Thank you for saying so. Most of them won't, and I can see it anyway." },
-        { text = "Not at all.", next = "q7_fear2", fx = { trait = { brave = 1 } }, reply = "Then you're either very brave or very new, and I hope it's the first." },
+        { text = "Not at all.", next = "q7_fear2", fx = { trait = { brave = 1 } }, reply = "Either very brave or very new, and I hope it's the first." },
         { text = "I was too tired to be frightened.", next = "q7_fear2", when = { race = { "Dwarf", "Gnome", "NightElf" } }, reply = "A long road behind you, then, and a strange one. You've done well to get here." },
       },
     },

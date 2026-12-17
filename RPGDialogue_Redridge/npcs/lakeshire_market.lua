@@ -62,7 +62,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because I count them every evening, and because the children who take them leave the cores on my doorstep, bless them. A rogue would be harder to catch, I'll grant, but you'd have a guilty conscience, and that's worse than being caught." } },
+      lines = { { id = "xrogue_default", text = "I count them every evening, and the children who take them leave the cores on my doorstep, bless them. A rogue would be harder to catch, I'll grant. But you'd have a guilty conscience, and that's worse than being caught." } },
       choices = {
         { text = "I'd pay for every apple, Lamar.", next = "BACK", reply = "I believe you would, and it does me good to hear it. Honest customers are the sweetest fruit in Lakeshire these days.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A guilty conscience never filled a stomach.", next = "BACK", reply = "No, but it sours a full one, I've found. I'll keep counting, all the same.", fx = { align = { honor = -1 } } },
@@ -85,7 +85,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Boars, mostly, rooting up the windfalls and knocking the young trees down now that the farmers have fled. Your {pet} looks like it'd enjoy an apple, {class}, so here, a small one, but not the whole crate." },
       },
       choices = {
-        { text = "I'll clear the boars and spare the trees.", next = "BACK", reply = "Then you're a friend to the trees and to me, and I'll tell everyone in the market so.", fx = { align = { honor = 1 } } },
+        { text = "I'll clear the boars and spare the trees.", next = "BACK", reply = "A friend to the trees is a friend to me, and I'll tell everyone in the market so.", fx = { align = { honor = 1 } } },
         { text = "Fat boars make good meat. I'll hunt for the pot.", next = "BACK", reply = "Fat they are, and good meat too, but mind the young trees while you're about it. They take years.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, Lamar.", next = "BACK" },
       },
@@ -123,8 +123,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Have an apple, polished, of course, from orchards that were old friends of mine before the orcs came." },
       },
       again = {
-        { id = "h_again", text = "What else? Mind the basket; it's my last good one." },
-        { id = "h_again2", text = "Ask on, friend; the apples need polishing either way." },
+        { id = "h_again", text = "Mind the basket; it's my last good one." },
+        { id = "h_again2", text = "The apples need polishing either way, friend." },
       },
       choices = {
         { text = "Let me buy some fruit.", next = "BUSINESS" },
@@ -250,20 +250,20 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep every arrowhead sharp. A clean kill matters.", next = "BACK", reply = "Good, then you'll come home with the boar instead of under it. Hunters who think like that buy their whetstones from me.", fx = { align = { order = 1 } } },
-        { text = "I'll fire more arrows. Sharpening wastes time.", next = "BACK", reply = "Then you'll waste more arrows and still miss the kill. Sharpen them, friend, it's quicker in the end.", fx = { align = { order = -1 } } },
+        { text = "I'll fire more arrows. Sharpening wastes time.", next = "BACK", reply = "More arrows and still a missed kill. Sharpen them, friend, it's quicker in the end.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Karen.", next = "BACK" },
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "Then you'll find nothing for you here, because I don't sell boxes and I don't buy what's been in them. Honest ore is what Lakeshire needs, and Verner's forge is cold for want of it." } },
+      lines = { { id = "xro_default", text = "Nothing for you here, I'm afraid, because I don't sell boxes and I don't buy what's been in them. Honest ore is what Lakeshire needs, and Verner's forge is cold for want of it." } },
       choices = {
-        { text = "Fair. I'll bring ore, not trinkets.", next = "BACK", reply = "That's what I like to hear. Bring it by the sackful and I'll weigh it fair, and Verner might finally stop sulking.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Fair. I'll bring ore, not trinkets.", next = "BACK", reply = "Ore it is. Bring it by the sackful and I'll weigh it fair, and Verner might finally stop sulking.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A cracked lockbox is honest enough for me.", next = "BACK", reply = "Not in my shop, it isn't. Take it to someone who doesn't ask.", fx = { align = { honor = -1 } } },
         { text = "Why is Verner so short of iron?", next = "verner" },
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "That's what they all say, until their robes need a clasp and their staff needs a ferrule and they're begging at the smith's door. Everything you carry was pulled out of a hill by somebody with a pick, mage." } },
+      lines = { { id = "xma_default", text = "They all say so, until their robes need a clasp and their staff needs a ferrule and they're begging at the smith's door. Everything you carry was pulled out of a hill by somebody with a pick, mage." } },
       choices = {
         { text = "Fair point. I'll respect the craft.", next = "BACK", reply = "Good, then we'll get along. You'll want a clasp eventually, mark me.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll stick to spells and let others dig.", next = "BACK", reply = "Suit yourself, and when your clasp breaks, you'll know where I am. They always come back.", fx = { align = { order = -1 } } },
@@ -311,8 +311,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Can you swing a hammer, or just call lightning? I respect only one of those." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick about it." },
-        { id = "h_again2", text = "Ask, then, but I'll keep unpacking while you do." },
+        { id = "h_again", text = "Be quick about it; I've customers waiting." },
+        { id = "h_again2", text = "I'll keep unpacking while you talk." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -333,7 +333,7 @@ P:NPC {
       },
     },
     verner = {
-      lines = { { id = "v_default", text = "Because the Guard needs blades and arrowheads, and those come first. That leaves Verner no iron to shoe the horses, and a lame horse ends up as a gnoll's supper, and round it goes." } },
+      lines = { { id = "v_default", text = "Round and round it goes. The Guard needs blades and arrowheads first, so Verner has no iron to shoe the horses, and a lame horse ends up as a gnoll's supper." } },
       choices = {
         { text = "The soldiers have to come first.", next = "BACK", reply = "They do, I know it, and I'll not argue. But someone should mind the horses too.", fx = { align = { order = 1 } } },
         { text = "A town needs its horses too. That's poor planning.", next = "BACK", reply = "It is, and I've said so to anyone who'd listen. Verner agrees.", fx = { align = { order = -1 }, affinity = 1 } },
@@ -356,7 +356,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     smith = {
-      lines = { { id = "sm_default", text = "Then you'll know a bad hammer when you hold one, and you'll know mine aren't. Buy your flux here and your coal in Stormwind, if you're going that way; I'll not pretend mine's cheaper." } },
+      lines = { { id = "sm_default", text = "A smith will know a bad hammer when they hold one, and you'll know mine aren't. Buy your flux here and your coal in Stormwind, if you're going that way; I'll not pretend mine's cheaper." } },
       choices = { { text = "That's honest advice. I appreciate it.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -415,7 +415,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Looking at yours up close, maybe not, because I can't even tell where on it a gnoll would think to aim. I'd still feel better if whatever stands between Lakeshire and the hills was wearing proper steel instead of brimstone." },
       },
       choices = {
-        { text = "Steel's a fine thing. I'd trust your shields.", next = "BACK", reply = "Then you'll get a good one, and I'll sleep easier. Steel's honest, at least.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Steel's a fine thing. I'd trust your shields.", next = "BACK", reply = "I'll make you a good one, and sleep easier for it. Steel's honest, at least.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "What guards me is worth ten of your shields, Kara.", next = "BACK", reply = "Ten? Then it'll be ten times as hard to replace. I'll keep my shields, thank you.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else, Kara.", next = "BACK" },
       },
@@ -493,7 +493,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more? This rim won't rivet itself, and the watch wants it by dusk." },
-        { id = "h_again2", text = "Ask away, friend; my hammer keeps time while you talk." },
+        { id = "h_again2", text = "My hammer keeps time while you talk, friend." },
       },
       choices = {
         { text = "Show me your shields.", next = "BUSINESS" },
@@ -531,7 +531,7 @@ P:NPC {
     },
     who_feldon = {
       big = true,
-      lines = { { id = "wf_default", text = "What else would I do, let soldiers go out without them? Stormwind owes me for a wagon full of shields by now, and I'll never see the coin, but I'll see the soldiers come home." } },
+      lines = { { id = "wf_default", text = "Should I let soldiers go out without them? Stormwind owes me for a wagon full of shields by now, and I'll never see the coin, but I'll see the soldiers come home." } },
       choices = {
         { text = "That's real duty. Lakeshire is lucky to have you.", next = "BACK", reply = "That's kind, and Lakeshire's been good to me too. I'll keep striking them.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Charge full price. Stormwind can afford it.", next = "BACK", reply = "Stormwind could, aye, and doesn't. I'll take what I can get and keep the soldiers armed.", fx = { align = { honor = -1 } } },
@@ -615,7 +615,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "They steal tackle, nets, catches and the odd boot, and nobody's managed to stop them. If you're quick and quiet, you might creep up on their camps and take some of it back, because the murlocs are poachers and I'd like to see them poached." } },
       choices = {
         { text = "I'll take back what they stole, Vernon.", next = "BACK", reply = "That's the spirit, and I'd love to see a murloc's face when it finds its stash gone. Bring the rest back to the fishermen it came from.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Whatever I take from them, I'll keep.", next = "BACK", reply = "Then you're as much a poacher as they are, friend. Suit yourself.", fx = { align = { honor = -1 } } },
+        { text = "Whatever I take from them, I'll keep.", next = "BACK", reply = "As much a poacher as they are, friend. Suit yourself.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Vernon?", next = "BACK" },
       },
     },
@@ -654,7 +654,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "If you ask my customers, yes, and if you ask the Marshal, no, and I can't fault him for it. Murlocs take fish and the odd fool, but the Blackrock take whole towns, so I sell hooks and keep my mouth shut." } },
       choices = {
         { text = "The Marshal's right. The greater threat comes first.", next = "BACK", reply = "He is, and I don't fault him. I'll keep my mouth shut and my hooks sharp.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The Marshal's wrong. Protect the folk right in front of you.", next = "BACK", reply = "That's what my customers say. I'll not argue with them either.", fx = { align = { order = -1 } } },
+        { text = "The Marshal's wrong. Protect the folk right in front of you.", next = "BACK", reply = "My customers say the same. I'll not argue with them either.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Vernon?", next = "BACK" },
       },
     },
@@ -686,7 +686,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've line to untangle." },
-        { id = "h_again2", text = "Go on. The fish aren't going anywhere, more's the pity." },
+        { id = "h_again2", text = "Fish aren't going anywhere, more's the pity." },
       },
       choices = {
         { text = "Let me see your tackle.", next = "BUSINESS" },
@@ -716,7 +716,7 @@ P:NPC {
       big = true,
       lines = { { id = "mw_default", text = "Same reason we did, I expect, which is the fish. Baren says they're poaching, and they'd likely say the same of us, if anyone could understand a word they said." } },
       choices = {
-        { text = "The lake belongs to Lakeshire. Drive them out.", next = "BACK", reply = "That's what Baren says, and I'll not argue. The fish would thank you, maybe.", fx = { align = { light = -1 } } },
+        { text = "The lake belongs to Lakeshire. Drive them out.", next = "BACK", reply = "Baren says so, and I'll not argue. The fish would thank you, maybe.", fx = { align = { light = -1 } } },
         { text = "Maybe there's enough lake for both.", next = "BACK", reply = "Maybe there is, if they'd stop taking the boots. I'll think about it.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -871,7 +871,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more before I get back to this side of pork?" },
-        { id = "h_again2", text = "Speak up; I can't hear over the chopping." },
+        { id = "h_again2", text = "You'll need to shout; I can't hear over the chopping." },
       },
       choices = {
         { text = "Show me your meat.", next = "BUSINESS" },
@@ -1036,7 +1036,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I know every soldier's name in Lakeshire, and I'll learn yours too, if you're staying to fight." },
       },
       again = {
-        { id = "h_again", text = "What else, love? I've six more bowls to carry." },
+        { id = "h_again", text = "I've six more bowls to carry, love, so walk with me." },
         { id = "h_again2", text = "Quickly, then, before the stew goes cold." },
       },
       choices = {

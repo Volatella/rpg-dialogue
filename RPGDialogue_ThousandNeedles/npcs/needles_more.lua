@@ -44,7 +44,7 @@ P:NPC {
           text = "Did you see Rizzle's face? He came out of that hut like his beard was on fire, which, for the record, it wasn't, mostly." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money, and you're spendin' both." },
+        { id = "h_again", text = "Time's money, pal, and you're spendin' both." },
         { id = "h_again2", text = "Keep talkin', I'm listenin' and I'm billin'." },
       },
       choices = {
@@ -210,7 +210,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Jandia, and I keep the trade goods of Freewind Post. Everything up here comes up the lifts from the canyon floor, and I make sure we never run out of what matters." },
         { id = "h_screech", when = { questActive = TODO_QUEST("Stop the Screeching") }, text = "That screeching from the cliffs keeps the whole post awake at night. If you can quiet it, we'll all sleep better." },
       },
-      again = { { id = "h_again", text = "What else do you need? Speak up over the wind; it carries half of every word straight off the mesa." } },
+      again = { { id = "h_again", text = "Raise your voice over the wind; it carries half of every word straight off the mesa." } },
       choices = {
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "What troubles the post?", next = "trouble" },
@@ -408,7 +408,7 @@ P:NPC {
     },
     kodo_stance = {
       big = true,
-      lines = { { id = "ks_default", text = "That's what Abeqwa said. Some of the orcs at the Crossroads still sell it, though, and say the tauren should get used to it, because meat is meat." } },
+      lines = { { id = "ks_default", text = "Abeqwa said so. Some of the orcs at the Crossroads still sell it, though, and say the tauren should get used to it, because meat is meat." } },
       choices = {
         { text = "Respect their ways. The Horde's built on it.", next = "BACK", reply = "Respect, aye. My people learned that the hard way, and Cairne's people earned it twice over, so I don't sell kodo here.", fx = { align = { order = 1 } } },
         { text = "Meat is meat. Sell what people buy.", next = "BACK", reply = "Meat is meat, maybe, but this is Freewind, and I'll not spit on the hosts who let an orc keep a butcher's block on their mesa.", fx = { align = { order = -1 } } },

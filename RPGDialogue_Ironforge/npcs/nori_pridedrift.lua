@@ -105,8 +105,8 @@ P:NPC {
           text = "A dwarf who knows the cold! Ye'll appreciate a proper mornbrew, then, an' no' just drink it tae stay alive." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, now, the pot's waitin'." },
-        { id = "h_again2", text = "Go on. I've a minute before somebody shouts fer a cup." },
+        { id = "h_again", text = "Quick, now, what is it? The pot's waitin'." },
+        { id = "h_again2", text = "I've a minute before somebody shouts fer a cup, so let's have it." },
       },
       choices = {
         { text = "What's in Scalding Mornbrew?", next = "brew" },
@@ -147,7 +147,7 @@ P:NPC {
       },
     },
     mugs = {
-      lines = { { id = "m_default", text = "Because I've a handful o' them, an' every one I lose is a cup I cannae sell. The recruits wander off wi' them up the hills, an' the troggs don't return anythin'." },
+      lines = { { id = "m_default", text = "Every one I lose is a cup I cannae sell, an' I've only a handful. The recruits wander off wi' them up the hills, an' the troggs don't return anythin'." },
       },
       choices = {
         { text = "Why not use cheaper cups?", next = "mugs_cheap" },

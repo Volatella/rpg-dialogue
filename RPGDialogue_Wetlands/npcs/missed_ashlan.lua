@@ -85,7 +85,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Ashlan Stonesmirk, gunsmith. I had a proper shop inside those walls a while back, an' now I've a crate, a file an' a tarpaulin, an' the Dark Irons have the shop.", fx = { learn = { "dark_iron" } } } },
       again = {
-        { id = "h_again", text = "What else? Keep yer voice down while ye ask it." },
+        { id = "h_again", text = "Keep yer voice down while ye ask it." },
         { id = "h_again2", text = "Aye, go on, I can file an' listen." },
       },
       choices = {

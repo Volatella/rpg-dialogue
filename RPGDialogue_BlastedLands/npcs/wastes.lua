@@ -62,10 +62,10 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because I knew the orcs when they were only shamans and hunters, before the fel. The elements of Draenor answered them too, and they could not stop what came after, so do not expect me to be impressed." } },
+      lines = { { id = "xdsham_default", text = "I knew the orcs when they were only shamans and hunters, before the fel. The elements of Draenor answered them too, and the elements could not stop what came after. Do not expect me to be impressed." } },
       choices = {
         { text = "I'll never take a darker teacher, Kum'isha.", next = "BACK", reply = "Then hold to that, shaman, harder than they did. Kum'isha has heard such promises before, and the fel was very patient.", fx = { align = { light = 1 } } },
-        { text = "If a darker teacher served me better, I might listen.", next = "BACK", reply = "Then you are already halfway down their road, and Kum'isha will watch you walk it. Most do not notice the first step.", fx = { align = { light = -1 } } },
+        { text = "If a darker teacher served me better, I might listen.", next = "BACK", reply = "Halfway down their road already, and Kum'isha will watch you walk it. Most do not notice the first step.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -91,7 +91,7 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "Because someone must remember what was here before. Every root and stone tells me something. Bring me what you find, and I will tell you what it once was, before the Portal took it." } },
+      lines = { { id = "dt_default", text = "Someone must remember what was here before. Every root and stone tells me something. Bring me what you find, and I will tell you what it once was, before the Portal took it." } },
       choices = {
         { text = "Thank you. Let me ask something else.", next = "BACK", fx = { affinity = 1 } },
       },
@@ -107,7 +107,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a thief at least knows what a thing is worth, and does not throw it away. Bring me fragments, rogue, and we will both pretend that neither of us would steal from the other." } },
+      lines = { { id = "xrogue_default", text = "A thief at least knows what a thing is worth, and does not throw it away. Bring me fragments, rogue, and we will both pretend that neither of us would steal from the other." } },
       choices = {
         { text = "I'd never steal from you, Kum'isha.", next = "BACK", reply = "Hm. You say so, rogue, and Kum'isha will count the fragments twice. But perhaps you mean it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "We'll both pretend, then. That's an honest deal.", next = "BACK", reply = "An honest deal between liars, that is the only kind left in this place. Bring them, and we will both pretend.", fx = { align = { honor = -1 } } },
@@ -153,7 +153,7 @@ P:NPC {
         { id = "h_again2", text = "You are still here. Speak, {race}, or go and dig." },
       },
       choices = {
-        { text = "Why do you collect things from this blasted place?", next = "druid_talk", when = { class = "DRUID" } },
+        { text = "What do you want with things from this blasted place?", next = "druid_talk", when = { class = "DRUID" } },
         { text = "Who are you, really?", next = "who" },
         { text = "What do you collect?", next = "draenethyst" },
         { text = "You seem to think everyone smells of greed.", next = "greed" },
@@ -243,7 +243,7 @@ P:NPC {
       choices = {
         { text = "Then nobody is free of it.", next = "greed_others" },
         { text = "Not everyone. Some fight for others.", next = "BACK", reply = "Some, perhaps, and they are rare as fragments. Kum'isha has met few, but you may be one.", fx = { align = { honor = 1 } } },
-        { text = "You're right. Coin decides everything.", next = "BACK", reply = "Then you understand the gate, and you understand your world. Kum'isha does not say it to be cruel.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
+        { text = "You're right. Coin decides everything.", next = "BACK", reply = "You understand the gate, and you understand your world. Kum'isha does not say it to be cruel.", fx = { align = { honor = -1 }, trait = { greedy = 1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -496,7 +496,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the blood is where the secrets are, of course, the strength and speed of these beasts written in it like ink on a page. My sister reads the mind and I read the body, and between us we'll have the whole book before long, if nobody gets eaten." } },
+      lines = { { id = "xmage_default", text = "The blood is where the secrets are, of course! The strength and speed of these beasts are written in it like ink on a page. My sister reads the mind and I read the body, and between us we'll have the whole book before long, if nobody gets eaten." } },
       choices = {
         { text = "Some secrets should stay in the blood.", next = "BACK", reply = "Perhaps some should, and my sister would agree with you. But I'm not very good at leaving things alone.", fx = { align = { light = 1 } } },
         { text = "Read every page. Knowledge has no forbidden chapters.", next = "BACK", reply = "Exactly, exactly! You have the makings of a bloodmage, friend, if you ever tire of whatever you're doing now.", fx = { align = { light = -1 } } },
@@ -526,7 +526,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because my sister thinks the strength of these beasts lives in their spirits and I think it lives in their blood, and you're the first person I've met who might settle it. If the spirits are sick here, then she's wrong, and I would dearly love to tell her so." } },
+      lines = { { id = "xhsham_default", text = "My sister thinks the strength of these beasts lives in their spirits, and I think it lives in their blood, and you're the first person I've met who might settle it. If the spirits are sick here, she's wrong, and I would dearly love to tell her so." } },
       choices = {
         { text = "The spirits here are in pain. That's not for sport.", next = "BACK", reply = "In pain, perhaps, but pain teaches as well as anything. Still, I'll try to be gentle about it.", fx = { align = { honor = 1 } } },
         { text = "I'll help you win the argument, Drazial.", next = "BACK", reply = "Wonderful! My sister will be insufferable when she loses, and I'll enjoy every moment.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -555,7 +555,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Splendid; curiosity is the first sign of a healthy subject." },
-        { id = "h_again2", text = "Go on. My sister says I talk too much, so let's prove her right." },
+        { id = "h_again2", text = "My sister says I talk too much, so let's prove her right." },
       },
       choices = {
         { text = "What happened to the beasts here?", next = "beasts" },
@@ -817,7 +817,7 @@ P:NPC {
       },
       choices = {
         { text = "A cure for corruption would save many lives.", next = "BACK", reply = "It would, and that's what I keep telling Drazial. A cure would be worth more than all his bottles.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Corruption is power. I don't want it cured.", next = "BACK", reply = "Then you're a strange sort of warlock, and a dangerous one. I'll keep my cure for those who want it.", fx = { align = { light = -1 } } },
+        { text = "Corruption is power. I don't want it cured.", next = "BACK", reply = "A strange sort of warlock, and a dangerous one. I'll keep my cure for those who want it.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -825,7 +825,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Everything worth knowing, because a basilisk lies so still on the rocks that you step on it before you see it, and then you stop moving altogether. My brother bottles their strength, but I would rather understand their patience, which no elixir has ever captured." } },
       choices = {
-        { text = "Patience is a discipline. I'll study it, Lynnore.", next = "BACK", reply = "Then you'll be a fine rogue, and a patient one. Watch the basilisks, and learn.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Patience is a discipline. I'll study it, Lynnore.", next = "BACK", reply = "You'll be a fine rogue, and a patient one. Watch the basilisks, and learn.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd sooner bottle the strength and be done with it.", next = "BACK", reply = "My brother would say the same, and he has the scorch marks on his sleeves to show for it. Watch the basilisks first.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -865,7 +865,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask precisely, please; I find vague questions tiring." },
-        { id = "h_again2", text = "Go on, then; the basilisks will keep for a little while." },
+        { id = "h_again2", text = "The basilisks will keep for a little while." },
       },
       choices = {
         { text = "What's special about the basilisks?", next = "basilisks" },
@@ -972,7 +972,7 @@ P:NPC {
     },
     price_trouble = {
       big = true,
-      lines = { { id = "pt_default", text = "More than my brother would believe, because I've spent long enough watching them to know they're thinking when they die. I tell myself the knowledge outlives the beast, and most days I believe it." } },
+      lines = { { id = "pt_default", text = "A good many, more than my brother would believe, because I've spent long enough watching them to know they're thinking when they die. I tell myself the knowledge outlives the beast, and most days I believe it." } },
       choices = {
         { text = "Then take only what you need, and no more.", next = "BACK", reply = "I try to, and it's harder than Drazial thinks. They're not just beasts to me anymore.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "They're beasts. Knowledge is worth any number of them.", next = "BACK", reply = "My brother would agree with you, and maybe he's right. But I'm not sure I can think that way.", fx = { align = { honor = -1 } } },
@@ -990,7 +990,7 @@ P:NPC {
       },
     },
     keep_thadius = {
-      lines = { { id = "kt_default", text = "Because he wants things he isn't supposed to want and admits it, which makes him honest in a way the others aren't. He asked me once how the basilisks heal, and I think he was asking for himself, though he laughed before I could say so." } },
+      lines = { { id = "kt_default", text = "Honesty, of a sort. He wants things he isn't supposed to want, and he admits it, which the others don't. He asked me once how the basilisks heal, and I think he was asking for himself, though he laughed before I could say so." } },
       choices = {
         { text = "Perhaps he fears growing old.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -1072,7 +1072,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The same as any of us, only paid slower: your knees, your sleep, and the friends who stood beside you and didn't get up. My students pay with their souls, all at once, and I sometimes think yours is the crueller bargain." } },
       choices = {
-        { text = "What I pay is mine to give. No demon takes it.", next = "BACK", reply = "Then you're wiser than I was at your age, child. Keep it that way, and keep your knees.", fx = { align = { light = 1 } } },
+        { text = "What I pay is mine to give. No demon takes it.", next = "BACK", reply = "Wiser than I was at your age, child. Keep it that way, and keep your knees.", fx = { align = { light = 1 } } },
         { text = "Any price is worth it, if the strength is real.", next = "BACK", reply = "Any price? Child, you don't know what any price means yet. You will, and I'll be watching.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -1100,7 +1100,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a demon always knows what it gave you, child, and it comes back for payment at a time of its choosing, usually the worst one. I have lived beside this altar long enough to watch many clever thieves try, and you can see by my face how the cleverest bargain went." } },
+      lines = { { id = "xrogue_default", text = "A demon always knows what it gave you, child, and it comes back for payment at a time of its choosing, usually the worst one. I have lived beside this altar long enough to watch many clever thieves try. Look at my face, and you can see how the cleverest bargain went." } },
       choices = {
         { text = "A bargain should be honoured, even with a demon.", next = "BACK", reply = "Honoured and paid in full, down to the last copper, because that's the only way anyone walks away from a demon.", fx = { align = { honor = 1 } } },
         { text = "Then I'd best not get caught, old man.", next = "BACK", reply = "Then be very quick and very lucky, because they always come back. I've woken to the smell of brimstone in my tent forty years running.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -1157,7 +1157,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Good; the ones who stop asking are the ones the demons keep." },
-        { id = "h_again2", text = "Speak. I've nowhere to be, and the Scar is very quiet company." },
+        { id = "h_again2", text = "I've nowhere to be, and the Scar is very quiet company." },
       },
       choices = {
         { text = "You don't like that Kazzak is gone?", next = "dd_kazzak", when = { killed = { name = "Kazzak" } } },
@@ -1188,8 +1188,8 @@ P:NPC {
         { text = "What did you pay?", tag = "Intimidate", next = "daio_price",
           check = { pass = { any = { { class = "WARLOCK" }, { disposition = { min = 65 } }, { questDone = TODO_QUEST("Suppression") } } } },
           fail = { next = "daio_grin", fx = { affinity = -1 } } },
-        { text = "No power is worth that.", next = "BACK", reply = "That's what the wise ones say, child, and they're right. But the foolish ones keep coming to me.", fx = { align = { light = 1 }, affinity = -1 } },
-        { text = "Any price is worth paying for real power.", next = "BACK", reply = "Then you're a fool, child, and the demons love fools. I'll teach you, but I'll not weep for you.", fx = { align = { light = -1 }, affinity = 1, taint = 2 } },
+        { text = "No power is worth that.", next = "BACK", reply = "The wise ones say so, child, and they're right. But the foolish ones keep coming to me.", fx = { align = { light = 1 }, affinity = -1 } },
+        { text = "Any price is worth paying for real power.", next = "BACK", reply = "A fool, child, and the demons love fools. I'll teach you, but I'll not weep for you.", fx = { align = { light = -1 }, affinity = 1, taint = 2 } },
       },
     },
     daio_price = {
@@ -1201,7 +1201,7 @@ P:NPC {
       },
     },
     daio_why = {
-      lines = { { id = "dw_default", text = "Because you'll learn it anyway, from a book or a cultist or a voice in the dark, so you may as well learn it from someone who'll tell you the price." } },
+      lines = { { id = "dw_default", text = "You'll learn it anyway, from a book or a cultist or a voice in the dark. Better to learn it from someone who'll tell you the price." } },
       choices = { { text = "Then I'm glad it's you. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     daio_grin = {
@@ -1225,7 +1225,7 @@ P:NPC {
     },
     scar = {
       lines = { { id = "sc_default", fx = { learn = { "tainted_scar" } },
-        text = "Because the demons are here, and the lessons are here, and nobody from Nethergarde will come this far to tell me to stop. The Scar has a lord, and the lord leaves an old man alone as long as he's no trouble." } },
+        text = "The demons are here, and the lessons are here, and nobody from Nethergarde will come this far to tell me to stop. The Scar has a lord, and the lord leaves an old man alone as long as he's no trouble." } },
       choices = {
         { text = "Who is its lord?", next = "scar_lord" },
         { text = "Let me take this another way, old man.", next = "BACK" },
@@ -1262,7 +1262,7 @@ P:NPC {
       lines = { { id = "inf_default", text = "An infernal is a stone with a temper, and it falls where you throw it and smashes what's nearest until it's spent. A Doomguard thinks, warlock, and it remembers, and it has served greater masters than you and despised every one of them. So tell me, why do you want one?" } },
       choices = {
         { text = "To set a Legion commander against the Legion. That's justice.", next = "BACK", reply = "It's the only justice a warlock gets, and I'll teach you for it. Mind that the Doomguard thinks it's justice too, the day it slips your leash.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Because a Doomguard is the strongest servant there is.", next = "BACK", reply = "Strongest, yes, and the most resentful, and those always come as a pair. I'll teach you, but don't come weeping to my altar when it collects.", fx = { align = { light = -1 } } },
+        { text = "A Doomguard is the strongest servant there is.", next = "BACK", reply = "Strongest, yes, and the most resentful, and those always come as a pair. I'll teach you, but don't come weeping to my altar when it collects.", fx = { align = { light = -1 } } },
         { text = "I'm not sure yet. Let me ask something else.", next = "BACK" },
       },
     },

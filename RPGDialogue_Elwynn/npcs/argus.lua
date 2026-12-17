@@ -77,7 +77,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Bears don't wear plate, so no, unless you want a collar, and I'd charge you for the fitting. Claws dull like any blade, mind, but mine at least can be sharpened." } },
       choices = {
         { text = "Every tool has its place, and your steel keeps Goldshire safe.", next = "BACK", reply = "Kind of you to say, and I'll not argue it. Come back if you ever need that collar.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "I'd sooner trust claws than anything hammered out in a shed.", next = "BACK", reply = "Then you'll be back when the claws dull, and I'll not be sharpening those. My shed suits me fine.", fx = { align = { honor = -1 } } },
+        { text = "I'd sooner trust claws than anything hammered out in a shed.", next = "BACK", reply = "You'll be back when the claws dull, and I'll not be sharpening those. My shed suits me fine.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -86,7 +86,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "That a nick left alone becomes a crack, and a crack becomes a broken blade in some kobold's tunnel. Bring it to me after every fight, not after every month, and it'll outlast you." } },
       choices = {
         { text = "I'll bring it after every fight, and pay for the care.", next = "BACK", reply = "Good. Do that, and that blade will outlive most of the men who swing one.", fx = { align = { order = 1 } } },
-        { text = "Steel's for using. I'll buy another when this one breaks.", next = "BACK", reply = "Then you'll be buying a lot of steel, friend. I'll be glad of the custom.", fx = { align = { order = -1 } } },
+        { text = "Steel's for using. I'll buy another when this one breaks.", next = "BACK", reply = "A lot of steel you'll be buying, friend. I'll be glad of the custom.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Argus.", next = "BACK" },
       },
     },
@@ -124,7 +124,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Honest work, the same as anyone's, only more of it, because you'll stand in front while the rest hide behind you. Brother Wilhelm trains your lot behind my forge, and I hear every blow he lands on their shields." } },
       choices = {
-        { text = "Then I'll stand in front, and bring you the dents after.", next = "BACK", reply = "That's what I like to hear. Bring me every dent, and I'll tell you which one nearly killed you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll stand in front, and bring you the dents after.", next = "BACK", reply = "Ha! Bring me every dent, and I'll tell you which one nearly killed you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll stand where it's safest. Plate is for surviving, not for show.", next = "BACK", reply = "That's honest, at least, and I'll make you plate that keeps you alive. Where you stand is your business.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Argus.", next = "BACK" },
       },
@@ -161,7 +161,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf with totems on {g:his|her} belt. I don't know what your spirits make of that armour, but I'd say it needs mending before it needs blessing." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk over the hammer and I'll catch most of it." },
+        { id = "h_again", text = "Talk over the hammer and I'll catch most of it." },
         { id = "h_again2", text = "Eh? Something else, was it? Go on and say it louder." },
       },
       choices = {

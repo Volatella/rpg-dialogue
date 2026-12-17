@@ -49,7 +49,7 @@ P:NPC {
       },
     },
     prej_a = {
-      lines = { { id = "prej_a_default", text = "Then you are a rarer dwarf than any I have known, and the marsh will remember it. Speak to the diggers at Whelgar's camp for me; they hear it better from a beard than from a bog." } },
+      lines = { { id = "prej_a_default", text = "A rarer dwarf than any I have known, and the marsh will remember it. Speak to the diggers at Whelgar's camp for me; they hear it better from a beard than from a bog." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {
@@ -82,7 +82,7 @@ P:NPC {
     },
     opn_marsh_r_tame = {
       lines = {
-        { id = "opn_marsh_r_tame", text = "Then you are honest, at least, and honesty is rarer than barley. The marsh will outlast your farms, small one, as it has outlasted every road before them." },
+        { id = "opn_marsh_r_tame", text = "Honest, at least, and honesty is rarer than barley. The marsh will outlast your farms, small one, as it has outlasted every road before them." },
       },
       choices = {
         { text = "Let's speak of something else, Greenwarden.", next = "BACK" },
@@ -124,7 +124,7 @@ P:NPC {
           text = "A child of stone. Your people dig and build and do not always ask the marsh before they do, but some of you listen, and perhaps you are one." },
       },
       again = {
-        { id = "h_again", text = "Speak again, small one. I am old, and I am in no hurry." },
+        { id = "h_again", text = "Again, small one? I am old, and I am in no hurry." },
         { id = "h_again2", text = "The reeds are listening. Ask what you would ask." },
       },
       choices = {
@@ -192,7 +192,7 @@ P:NPC {
         { id = "gk_default", text = "I would have them fewer, and the marsh cannot ask kindly. A forest culls its weak trees with storms, small one, and I have no storms, so I have you." },
       },
       choices = {
-        { text = "Balance is worth the blood. I'll do it.", next = "BACK", reply = "Then you understand more than most who pass under my branches. Be the storm, and the marsh will breathe easier when you are done.", fx = { align = { light = -1 } } },
+        { text = "Balance is worth the blood. I'll do it.", next = "BACK", reply = "Few who pass under my branches understand so much. Be the storm, and the marsh will breathe easier when you are done.", fx = { align = { light = -1 } } },
         { text = "I'll do it, but I take no joy in it.", next = "BACK", reply = "Good, for joy in culling is how a storm becomes a blight. Carry your sorrow with you, small one, and the marsh will know the difference.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -200,7 +200,7 @@ P:NPC {
 
     fire = {
       lines = {
-        { id = "fi_default", text = "Because fire eats what it touches and gives nothing back, and the Mosshides feed it with the flesh of my trees. I will suffer that pain no longer." },
+        { id = "fi_default", text = "Fire eats what it touches and gives nothing back. The Mosshides feed it with the flesh of my trees, and I have felt every one of them burn. I will suffer that pain no longer." },
       },
       choices = {
         { text = "Fire keeps people warm, Rethiel.", next = "fire_warm" },

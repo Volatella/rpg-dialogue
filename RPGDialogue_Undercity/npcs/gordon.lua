@@ -61,7 +61,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've a whetstone waiting, and it's better company than most." },
-        { id = "h_again2", text = "Go on, then. I've all the time in the world, which is the one thing death is generous with." },
+        { id = "h_again2", text = "I've all the time in the world, which is the one thing death is generous with." },
         { id = "h_again_living", when = { race = { "Orc", "Troll", "Tauren" } }, text = "More questions from the warm one. Ask, and keep your hands off the display." },
       },
       choices = {

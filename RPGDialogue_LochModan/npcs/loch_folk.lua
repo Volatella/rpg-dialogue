@@ -83,7 +83,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? What else, friend? I've a minute while the ponies drink." },
-        { id = "h_again2", text = "Go on, ask. It keeps my mind off the gully." },
+        { id = "h_again2", text = "Talk tae me, please. It keeps my mind off the gully." },
       },
       choices = {
         { text = "I'll walk with you to the dig.", next = "escort", when = { questActive = Q_AMBUSH } },
@@ -140,7 +140,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because the dig needs powder, an' because I'd be ashamed tae go home an' tell my mother I quit after one bad day. Mostly the second one, if I'm honest." },
+      lines = { { id = "wh_default", text = "Two reasons, an' one's better than the other. The dig needs powder, aye, but mostly I'd be ashamed tae go home an' tell my mother I quit after one bad day." },
       },
       choices = {
         { text = "That's braver than you think.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
@@ -229,7 +229,7 @@ P:NPC {
     },
     lt_tr_snare = {
       lines = {
-        { id = "ltts_default", text = "Because they'll eat anythin' that walks an' a good deal that doesnae, an' the road's where the walkin' is. They came boilin' up out o' the deep places when the digs went too far, an' nobody's ever taught them that a pony has a name. I walk the road every mornin' now wi' a lantern an' a big stick." },
+        { id = "ltts_default", text = "Hungry, the lot o' them. They'll eat anythin' that walks an' a good deal that doesnae, an' the road's where the walkin' is. They came boilin' up out o' the deep places when the digs went too far, an' nobody's ever taught them that a pony has a name. I walk the road every mornin' now wi' a lantern an' a big stick." },
       },
       choices = {
         { text = "A lantern and a big stick. Very sensible.", next = "BACK", reply = "The stick's for the troggs. The lantern's so I can see where tae swing it.", fx = { affinity = 1 } },
@@ -268,13 +268,13 @@ P:NPC {
         { id = "w2_trouble_l0", text = "Old Stubbin, the grey one by the trough. He's broken the gate four times, eaten half o' Kali's herb garden, an' once got intae the inn's cellar, where my brother found him asleep on a barrel o' stout." },
       },
       choices = {
-        { text = "Why keep him?", next = "w2_trouble_keep" },
+        { text = "Then what keeps him in your stable?", next = "w2_trouble_keep" },
         { text = "He sounds like a proper Thelsamar dwarf.", next = "BACK" },
       },
     },
     w2_trouble_keep = {
       lines = {
-        { id = "w2_trouble_keep_l0", text = "Because he was my first, an' he carried me over the pass in a blizzard when I was a girl, an' he's never once let a rider fall. A ram like that can eat all the herbs he likes, an' Kali knows it." },
+        { id = "w2_trouble_keep_l0", text = "A blizzard on the pass, when I was a girl. He carried me through it, my first ram, an' he's never once let a rider fall. A ram like that can eat all the herbs he likes, an' Kali knows it." },
       },
       choices = {
         { text = "I had something else on my mind.", next = "BACK" },

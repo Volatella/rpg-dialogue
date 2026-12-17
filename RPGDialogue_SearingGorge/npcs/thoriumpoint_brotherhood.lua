@@ -91,7 +91,7 @@ P:NPC {
     es_oil2 = {
       lines = { { id = "eso2_1", text = "Tried is a strong word; asked a goblin what he'd pay, hypothetically, is nearer the mark. Oilfist found out an' had me sweepin' the smithy for a month, which was very nostalgic an' no' at all what I left home for." } },
       choices = {
-        { text = "A month of sweeping. You got off lightly.", next = "BACK", reply = "That's what Oilfist said, an' then he handed me the broom." },
+        { text = "A month of sweeping. You got off lightly.", next = "BACK", reply = "Oilfist said so, an' then he handed me the broom." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -129,8 +129,8 @@ P:NPC {
           text = "Overseer Oilfist says ye're a friend o' the Brotherhood now, which means I'm no' allowed tae exploit ye. Explore ye, I mean, explore. Ach, ye know what I mean." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm all ears, an' most o' my ears are for business." },
-        { id = "h_again2", text = "Go on, I've time. The slag's no' goin' anywhere." },
+        { id = "h_again", text = "I'm all ears, an' most o' my ears are for business." },
+        { id = "h_again2", text = "I've time. The slag's no' goin' anywhere." },
       },
       choices = {
         { text = "Where does a name like Sootsmoker come from?", next = "ev_name" },

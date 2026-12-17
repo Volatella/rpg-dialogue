@@ -121,7 +121,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because they've been thievin' in my city, an' I'll no' have that, whatever good they think they're doin'. If ye want tae serve Ironforge from the shadows, go after the Dark Iron, for they've secrets in Shadowforge I'd like tae know, an' I'll forget yer friends' names for it." } },
+      lines = { { id = "xrogue_default", text = "Thievin' in my city, that's what they've been about, an' I'll no' have it, whatever good they think they're doin'. If ye want tae serve Ironforge from the shadows, go after the Dark Iron, for they've secrets in Shadowforge I'd like tae know, an' I'll forget yer friends' names for it." } },
       choices = {
         { text = "Then I'll serve the throne, Your Majesty, against the Dark Iron.", next = "BACK", reply = "Good, then we've a bargain, an' every Dark Iron secret ye bring me is one less reason for my guards tae ask what ye're doin' in my vaults.", fx = { align = { order = 1 } } },
         { text = "The Circle serves itself, Your Majesty. So do I.", next = "BACK", reply = "Then serve yerself well an' far from my treasury, rogue, because the throne has a long memory an' a longer reach than any circle.", fx = { align = { order = -1 } } },
@@ -132,13 +132,13 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "As guests who've earned their place, for the Mystic Ward has never been sharper an' the gnomes fight like dwarves twice their size. I'd only ask them tae stop blowin' holes in my walls when they practise." } },
       choices = {
-        { text = "Ironforge's kindness deserves loyalty. I'll serve it well.", next = "BACK", reply = "That's what I like tae hear, an' the Mystic Ward will be glad of ye, so long as ye practise yer fire somewhere other than near my anvils.", fx = { align = { honor = 1 } } },
+        { text = "Ironforge's kindness deserves loyalty. I'll serve it well.", next = "BACK", reply = "Well said, an' the Mystic Ward will be glad of ye, so long as ye practise yer fire somewhere other than near my anvils.", fx = { align = { honor = 1 } } },
         { text = "Gnomes or dwarves, mages answer to their art first.", next = "BACK", reply = "Aye, I've heard that before, an' it's why there's a scorch mark on my study wall, but serve yer art well an' it'll serve Ironforge too.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "More than ye'd guess. Ye listen tae the forest an' we listen tae the mountain, an' the both of us know the world's older than any crown sittin' on it, mine included." } },
+      lines = { { id = "dq_default", text = "A great deal, I'd guess. Ye listen tae the forest an' we listen tae the mountain, an' the both of us know the world's older than any crown sittin' on it, mine included." } },
       choices = {
         { text = "The land comes before any crown, Your Majesty.", next = "BACK", reply = "Spoken like a druid, an' I'll no' quarrel, because I've felt the mountain's moods, an' I know it was here long before a Bronzebeard sat down.", fx = { align = { order = -1 } } },
         { text = "A strong crown is what keeps the land safe.", next = "BACK", reply = "Aye, an' that's the burden o' it, keepin' the land safe while the land itself doesnae care who wears the crown, but somebody must.", fx = { align = { order = 1 } } },
@@ -230,8 +230,8 @@ P:NPC {
           text = "Archesonus tells me ye've been up tae the ruins o' Thaurissan an' brought her back what she needed. She's my historian, an' a dry one, but when she speaks well o' somebody I listen." },
       },
       again = {
-        { id = "h_again", text = "What else, then? The court can wait; it's well used tae it." },
-        { id = "h_again2", text = "Go on. I've more ears than answers, but ye're welcome tae both." },
+        { id = "h_again", text = "The court can wait; it's well used tae it. What's on yer mind?" },
+        { id = "h_again2", text = "I've more ears than answers, but ye're welcome tae both." },
         { id = "h_again3", when = { race = "Dwarf" }, text = "Speak freely. A king hears enough 'Yes, my king' tae last him." },
       },
       choices = {

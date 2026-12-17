@@ -107,7 +107,7 @@ P:NPC {
     druid_q = {
       lines = { { id = "dq_default", text = "I have to believe so, or there is little point in an old man fishing here. The Light can cleanse a soul, but the land wants something slower, and I think it wants us to stop fighting over it first." } },
       choices = {
-        { text = "It will heal with patience and mercy.", next = "BACK", reply = "That's what I'd hoped you'd say. They're slow, I'll grant you, and I've watched a good many young knights lose patience with both.", fx = { align = { light = 1 } } },
+        { text = "It will heal with patience and mercy.", next = "BACK", reply = "I'd hoped you'd say so. They're slow, I'll grant you, and I've watched a good many young knights lose patience with both.", fx = { align = { light = 1 } } },
         { text = "It heals when every plague-thing is burned.", next = "BACK", reply = "Burning clears, but it doesn't heal. I fear we'll need both, and the second will take longer.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -506,7 +506,7 @@ P:NPC {
     op_sylvanas = {
       big = true,
       lines = {
-        { id = "opsy_default", text = "Because she was my Ranger-General in life, and death didn't change who gives the orders. You've walked into her city or heard of it, so tell me what you make of my queen." },
+        { id = "opsy_default", text = "Death didn't change who gives the orders. She was my Ranger-General in life, and she is still. You've walked into her city or heard of it, so tell me what you make of my queen." },
       },
       choices = {
         { text = "Sylvanas has earned her crown. I'd serve her too.", next = "op_sylvanas_r1", fx = { affinity = 1, align = { order = 1 }, opinion = { sylvanas = "admire" } } },
@@ -516,7 +516,7 @@ P:NPC {
       },
     },
     op_sylvanas_r1 = {
-      lines = { { id = "opsy_r1", text = "Then you've better sense than most of the living. Serve her well, and you'll find she remembers it longer than any king." } },
+      lines = { { id = "opsy_r1", text = "Better sense than most of the living. Serve her well, and you'll find she remembers it longer than any king." } },
       choices = { { text = "I'd like to talk about something else, Blightcaller.", next = "BACK" } },
     },
     op_sylvanas_r2 = {
@@ -541,7 +541,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Advance, and keep advancing, through the Scarlet camps and the plaguebats alike, without waiting on orders from the Undercity. The Scourge has all the patience in the world, so the only way to beat it is to be faster." } },
       choices = {
         { text = "Then I'll press forward and give them no rest.", next = "BACK", reply = "Good. The Scourge never rests, so neither shall we; rest is for those who have already won.", fx = { align = { order = -1 } } },
-        { text = "Without orders an army's only a mob. I'll wait for the plan.", next = "BACK", reply = "Then you'll wait until the Scourge has eaten the plan and the army both. Suit yourself.", fx = { align = { order = 1 } } },
+        { text = "Without orders an army's only a mob. I'll wait for the plan.", next = "BACK", reply = "Wait, and the Scourge will eat the plan and the army both. Suit yourself.", fx = { align = { order = 1 } } },
         { text = "Let me take this another way, Blightcaller.", next = "BACK" },
       },
     },
@@ -599,7 +599,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More? Ask it quickly, because the plaguebats won't wait on your curiosity." },
-        { id = "h_again2", text = "Go on, then, though I warn you my patience is thinner than these fields." },
+        { id = "h_again2", text = "My patience is thinner than these fields, so be brief." },
       },
       choices = {
         { text = "How did a human come to train among the elves?", next = "na_quel" },

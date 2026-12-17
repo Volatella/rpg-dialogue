@@ -100,7 +100,7 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "A wizard could drop my bridge in the lake in a week, more like, and I've met the sort who'd do it for a laugh. Stone is laid by hand and checked by eye, and that's how bridges stay up." } },
       choices = {
-        { text = "Craft and rules, then. I can respect that.", next = "BACK", reply = "Then you're the first wizard I've met who does, and I've met a few. Stand clear of the mortar, if you please.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Craft and rules, then. I can respect that.", next = "BACK", reply = "First wizard I've met who does, and I've met a few. Stand clear of the mortar, if you please.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Bridges fall either way. Mine would be faster.", next = "BACK", reply = "Faster down, maybe, and never back up again. Mind your fireworks on the other side of the bridge, if you don't mind.", fx = { align = { order = -1 } } },
         { text = "Can I see your plans?", next = "plans" },
       },
@@ -126,8 +126,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Every one, and I'd tell their mothers so to their faces, because without that bridge Lakeshire is an island the Blackrock can starve at leisure. I don't build bridges for the beauty of them; I build them so people can run." } },
       choices = {
-        { text = "Then I'll guard it until the last stone is set.", next = "BACK", reply = "Then you've a friend in Foreman Oslow for life, and that's no small thing. The crew will cheer when they see you at the far end.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Bridges come and go, Oslow. I won't bleed for one.", next = "BACK", reply = "Then you've never been trapped on the wrong side of the water with orcs at your back. I hope you never are.", fx = { align = { honor = -1 } } },
+        { text = "Then I'll guard it until the last stone is set.", next = "BACK", reply = "A friend in Foreman Oslow for life, that is, and no small thing. The crew will cheer when they see you at the far end.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Bridges come and go, Oslow. I won't bleed for one.", next = "BACK", reply = "Spoken like someone who's never been trapped on the wrong side of the water with orcs at your back. I hope you never are.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Oslow?", next = "BACK" },
       },
     },
@@ -135,7 +135,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Strong enough to stand, aye, but nothing's strong enough against catapults when nobody's guarding the far end. Give me a company of soldiers and one dry month, and I'll give Lakeshire a bridge that outlasts us all." } },
       choices = {
-        { text = "The Marshal should send soldiers. Your crew shouldn't stand alone.", next = "BACK", reply = "That's what I've been telling him for a year, and the Marshal agrees, until the Blackrock come down the north road. Tell him yourself, maybe he'll listen to you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Marshal should send soldiers. Your crew shouldn't stand alone.", next = "BACK", reply = "I've been telling him that for a year, and the Marshal agrees, until the Blackrock come down the north road. Tell him yourself, maybe he'll listen to you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Forget soldiers. Build it quick, and rebuild when it falls.", next = "BACK", reply = "Quick and cheap falls down, and I've a reputation to keep. I'll build it right or not at all, and the orcs can wait.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -169,7 +169,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask, by all means; the measuring line won't run off." },
-        { id = "h_again2", text = "Go on. The bridge isn't going anywhere, which is rather the problem." },
+        { id = "h_again2", text = "The bridge isn't going anywhere, which is rather the problem." },
       },
       choices = {
         { text = "You don't trust gnomish engineering, do you, Foreman?", next = "prej", when = { prejudiced = true } },

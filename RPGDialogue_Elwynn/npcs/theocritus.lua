@@ -141,7 +141,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because it can't be measured, only felt. A spell should be precise, and I've never yet met a druid who could tell me how a thing works, only that it does." } },
+      lines = { { id = "dq_default", text = "Measurement, or rather the lack of it. A spell should be precise, and nature magic can only be felt; I've never yet met a druid who could tell me how a thing works, only that it does." } },
       choices = {
         { text = "Not everything must be measured to be true.", next = "BACK", reply = "And yet the thing still works, which is infuriating. I'll grant you that much.", fx = { align = { order = -1 } } },
         { text = "You're right. Magic should be understood.", next = "BACK", reply = "At last, someone sensible! You may stay a moment longer.", fx = { align = { order = 1 } } },
@@ -244,7 +244,7 @@ P:NPC {
     duty = {
       big = true,
       lines = {
-        { id = "d_default", text = "Because I care nothing for tax rolls or harvests or who the Regent is dining with, but I know what Morganth is, and if I don't stop him, no one competent will." },
+        { id = "d_default", text = "I care nothing for tax rolls or harvests or who the Regent is dining with, but I know what Morganth is. There is no one else competent within a hundred miles to stop him, and that settles it." },
       },
       choices = {
         { text = "Then I'll help.", next = "BACK", reply = "Splendid, and do try to be useful rather than merely willing. Redridge is that way.", fx = { affinity = 2, learn = { "morganth" }, align = { order = 1 } } },

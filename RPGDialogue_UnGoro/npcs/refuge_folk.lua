@@ -38,8 +38,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because I've seen too many expeditions go down there an' no' come back, an' the things they brought back weren't worth the graves. The crater's full o' strange things, an' strange things make folk sick, so I'll sell clean food an' buy nothin', an' ye can call me a coward if ye like." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because I've seen too many expeditions go down there an' no' come back, an' the things they brought back weren't worth the graves. The crater makes folk sick, an' that creature o' yours makes my bread sick just lookin' at it, so I'll sell ye clean food, an' it'll stand back while I do." },
+        { id = "xlock_default", text = "Ye can call me a coward if ye like, lad. Too many expeditions went down there an' never came back, an' what the rest brought up wasnae worth the graves. Strange things make folk sick, so I'll sell clean food an' buy nothin'." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "I've seen too many expeditions go down there an' no' come back, an' what they brought back wasnae worth the graves. The crater makes folk sick, an' that creature o' yours makes my bread sick just lookin' at it, so I'll sell ye clean food, an' it'll stand back while I do." },
       },
       choices = {
         { text = "That's not cowardice, Nergal. That's sense.", next = "BACK", reply = "Aye, that's what I tell myself on the long nights, an' it's grand tae hear it from someone else. Besides, a live coward sells more meal than a dead hero.", fx = { affinity = 1, align = { order = 1 } } },
@@ -49,7 +49,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because everything down there's either trying to eat ye or glowing with something, and I've seen what crater meat did to a guard's belly. A warrior needs bread and salt pork and a steady stomach when the devilsaurs come, not a gutful of who knows what." } },
+      lines = { { id = "xwarcl_default", text = "Ask the guard whose belly met crater meat. Everything down there's either tryin' tae eat ye or glowin' wi' somethin'. A warrior needs bread an' salt pork an' a steady stomach when the devilsaurs come, no' a gutful o' who knows what." } },
       choices = {
         { text = "Plain rations and a steady stomach. That's how soldiers march.", next = "BACK", reply = "Now there's a soldier wi' sense, and I'll stock extra hardtack in yer honour. Marching on a glowing stomach never ended well.", fx = { align = { order = 1 } } },
         { text = "I live off the land wherever I fight. It's served me fine.", next = "BACK", reply = "It's served ye fine elsewhere, aye, but this crater's no' elsewhere. Eat a glowing berry and ye'll see what I mean, from the inside.", fx = { align = { order = -1 } } },
@@ -70,7 +70,7 @@ P:NPC {
     },
     xhcast = {
       big = true,
-      lines = { { id = "xhcast_default", text = "More than I care to count, and the crater kept half of them, so I've buried empty sacks with names stitched on. Say what ye like about the Forsaken, but I'd not want anything walking out o' that crater that I'd put in the ground." } },
+      lines = { { id = "xhcast_default", text = "Too many to count, and the crater kept half of them, so I've buried empty sacks with names stitched on. Say what ye like about the Forsaken, but I'd not want anything walking out o' that crater that I'd put in the ground." } },
       choices = {
         { text = "The dead you buried will rest, Nergal. I'll see to it.", next = "BACK", reply = "Bless ye for that, truly. I stitched every one o' those names myself, and I'd like tae think somebody's watching over them.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Death isn't always an ending, dwarf, whatever you've buried.", next = "BACK", reply = "That's no comfort tae a dwarf, friend, whatever it is tae ye. I'll keep my sacks buried and my dead resting, if it's all the same.", fx = { align = { light = -1 } } },
@@ -78,7 +78,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because the fruit down there is either poison or guarded by something with teeth. The devilsaurs don't share their hunting grounds, so I pay good coin to haul bread up the cliff." } },
+      lines = { { id = "dq_default", text = "Live off it? The fruit down there's either poison or guarded by somethin' wi' teeth, an' the devilsaurs dinnae share their huntin' grounds. So I pay good coin tae haul bread up the cliff." } },
       choices = {
         { text = "The crater would feed you if you respected it.", next = "BACK", reply = "Respected it, have I? I've respected it from up here for a long while, and it's never once fed me anything that didn't bite back.", fx = { align = { light = 1 } } },
         { text = "Kill one devilsaur and you'd eat for a month.", next = "BACK", reply = "Ha! Ye'd eat for a month, aye, if ye lived through the first minute. Bring me one and I'll cook it myself.", fx = { align = { light = -1 } } },
@@ -87,7 +87,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because I've seen what it does to them as eats it. Fruit that makes a man's skin glow, roots that set his belly fighting him, and one lad who ate a raptor egg and swore for a week the mountain was calling his name." } },
+      lines = { { id = "xhsham_default", text = "One lad ate a raptor egg an' swore for a week the mountain was callin' his name. I've seen fruit make a man's skin glow, an' roots set his belly fightin' him. Trust it? No' me." } },
       choices = {
         { text = "The crater's gifts are meant for its own. Wise of you.", next = "BACK", reply = "Aye, that's what I've always said, though no' so prettily. That lad wi' the raptor egg still hums at night, an' I'll no' be joinin' him.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The land feeds those who respect it. You're missing out.", next = "BACK", reply = "Missing out on glowing skin and a burning belly, aye, I'll miss it terribly. Ye go ahead and eat, and I'll keep the bandages ready.", fx = { align = { order = -1 } } },
@@ -155,7 +155,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more ye need from the stores, friend, before I get back to my crates?" },
-        { id = "h_again2", text = "Ask away, but I'll keep stacking while ye do." },
+        { id = "h_again2", text = "I'll keep stackin' while ye talk." },
       },
       choices = {
         { text = "Why won't you trust anything that grows in the crater?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -186,7 +186,7 @@ P:NPC {
       },
     },
     crater_food = {
-      lines = { { id = "cf_default", text = "Because half the plants down there want to eat ye first, and the other half make ye sick. The meat's all right if ye can kill it, but most of what's worth eating down there is bigger than a kodo and twice as angry." } },
+      lines = { { id = "cf_default", text = "Bigger than a kodo an' twice as angry, that's most o' the meat worth eatin', if ye can kill it. As for the plants, half o' them want tae eat ye first, an' the other half make ye sick." } },
       choices = {
         { text = "I could hunt something for the Refuge.", next = "crater_hunt" },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -256,7 +256,7 @@ P:NPC {
     },
     op_peace_r1 = {
       lines = {
-        { id = "op_peace_r1", text = "That's what I like to hear, because a war's terrible for the flight business. Everybody wants to fly away from one and nobody pays." },
+        { id = "op_peace_r1", text = "Splendid, because a war's terrible for the flight business. Everybody wants to fly away from one and nobody pays." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -386,8 +386,8 @@ P:NPC {
         { id = "h_dd_fall", when = { deathCause = "falling" }, text = "You've gone off a cliff somewhere and paid for it, I'd guess, by the way you're looking at the rim path. It's a long way down into the crater, so let my birds take you, because they've never once missed the bottom." },
       },
       again = {
-        { id = "h_again", text = "What else, chum? The flyer's gettin' twitchy, and twitchy flyers cost me feathers." },
-        { id = "h_again2", text = "Go on, ask, chum, but don't take too long, because the meter's running." },
+        { id = "h_again", text = "The flyer's gettin' twitchy, chum, and twitchy flyers cost me feathers." },
+        { id = "h_again2", text = "Make it snappy, chum, because the meter's running." },
       },
       choices = {
         { text = "What are the winds like over the crater?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -406,7 +406,7 @@ P:NPC {
       },
     },
     neutral = {
-      lines = { { id = "n_default", text = "Because the Cartel keeps this place running, chum, and the Cartel doesn't take sides, it takes percentages. The Bruisers keep everybody civil, I keep everybody moving, and it's a fine arrangement for all of us." } },
+      lines = { { id = "n_default", text = "Sides? The Cartel doesn't take sides, chum, it takes percentages, and the Cartel keeps this place running. The Bruisers keep everybody civil, I keep everybody moving, and it's a fine arrangement for all of us." } },
       choices = {
         { text = "Do you think the peace will hold?", next = "op_peace" },
         { text = "More places should work like that.", next = "BACK", reply = "They should, chum, and they would if everyone thought like goblins. Percentages over politics, every time.", fx = { affinity = 1, align = { order = 1 } } },

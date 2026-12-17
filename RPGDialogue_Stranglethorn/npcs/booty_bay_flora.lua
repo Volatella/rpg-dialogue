@@ -53,8 +53,8 @@ P:NPC {
           text = "Forgive me, I was watching the mouth of the bay again. Sit down and talk to me, because it keeps me from counting the sails." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? The Kingsblood won't dry any faster for my watching it." },
-        { id = "h_again2", text = "Go on, ask me something else, friend. I don't get many visitors who make it all the way up." },
+        { id = "h_again", text = "The Kingsblood won't dry any faster for my watching it, so I may as well talk." },
+        { id = "h_again2", text = "I don't get many visitors who make it all the way up, friend, so stay a little." },
         { id = "h_again3", text = "Anything else? I've time, and there's tea, if you don't mind that it tastes of Liferoot." },
       },
       choices = {
@@ -121,8 +121,8 @@ P:NPC {
       big = true,
       lines = { { id = "dgr_default", text = "The Venture Company's crews tear up whole hillsides and leave the dirt bare behind them, and some of the gatherers who sell on the docks are no better. In a few seasons the Steelbloom near their camps won't come back at all, and then they'll move on and do the same to the next valley." } },
       choices = {
-        { text = "Take only what grows back. The jungle's no one's to strip.", next = "BACK", reply = "That's what my mother taught me in the Mage Quarter gardens, and I'm glad someone still says it. Leave the roots, and the jungle will feed you for years.", fx = { align = { order = 1 }, affinity = 1 } },
-        { text = "If I don't pick it, someone else will. That's the jungle.", next = "BACK", reply = "That's what everyone tells themselves, love, and that's exactly how hillsides go bare. I'll buy your herbs all the same, but I'd sleep easier if you'd thought twice.", fx = { align = { order = -1 } } },
+        { text = "Take only what grows back. The jungle's no one's to strip.", next = "BACK", reply = "My mother taught me the same in the Mage Quarter gardens, and I'm glad someone still says it. Leave the roots, and the jungle will feed you for years.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "If I don't pick it, someone else will. That's the jungle.", next = "BACK", reply = "Everyone tells themselves so, love, and that's exactly how hillsides go bare. I'll buy your herbs all the same, but I'd sleep easier if you'd thought twice.", fx = { align = { order = -1 } } },
         { text = "Has anyone tried to stop the Venture Company?", next = "danger_venture" },
       },
     },
@@ -134,7 +134,7 @@ P:NPC {
     -- Why she's here
     why = {
       lines = {
-        { id = "wy_default", text = "Because Stranglethorn is the richest garden south of Redridge, friend, and Booty Bay is the only door into it with a roof. I came down from Stormwind with someone who wanted to go to sea, and when he sailed I stayed, and the goblins turned out to be honest customers so long as you read what you sign." },
+        { id = "wy_default", text = "I came down from Stormwind with someone who wanted to go to sea. When he sailed, I stayed. Stranglethorn is the richest garden south of Redridge, and Booty Bay is the only door into it with a roof, and the goblins turned out to be honest customers, so long as you read what you sign." },
       },
       choices = {
         { text = "How do you get on with the goblins?", next = "why_goblins" },

@@ -116,7 +116,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "Bolvar says they keep the kingdom safe in ways that wouldn't look very nice if I saw them, and that's why he doesn't let me see them. I think a king ought to know, though, even if he's only ten." } },
       choices = {
-        { text = "A king should know what's done in his name, Your Majesty.", next = "BACK", reply = "That's what I said! Bolvar only sighed and told me I'd understand when I'm older, which is what grown-ups say when they've lost an argument.", fx = { align = { honor = 1 } } },
+        { text = "A king should know what's done in his name, Your Majesty.", next = "BACK", reply = "I said so! Bolvar only sighed and told me I'd understand when I'm older, which is what grown-ups say when they've lost an argument.", fx = { align = { honor = 1 } } },
         { text = "Some things are better left in the dark, Your Majesty.", next = "BACK", reply = "Maybe you're right, but I don't like not knowing. I'll leave it to Bolvar for now, since he's very good at worrying for me.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -169,7 +169,7 @@ P:NPC {
       },
       choices = {
         { text = "People are frightened, Your Majesty. Fear makes them cruel.", next = "BACK",
-          reply = "That's what the Archbishop says, and he says the Light is for frightened people most of all. I'll try to remember it when I'm frightened.",
+          reply = "The Archbishop says so, and he says the Light is for frightened people most of all. I'll try to remember it when I'm frightened.",
           fx = { align = { light = 1 } } },
         { text = "Some refugees bring trouble. People remember that.", next = "BACK",
           reply = "Oh. Lady Prestor says something like that, and I never know what to say back. I suppose I'll have to think of something before I'm grown.",
@@ -292,7 +292,7 @@ P:NPC {
     },
     an_mo_light = {
       lines = {
-        { id = "anml_default", text = "That's what the Archbishop says too. I pray for her every night, and for Father. Sometimes I think I can feel somebody listening. I hope it's her." },
+        { id = "anml_default", text = "Archbishop Benedictus says so too. I pray for her every night, and for Father. Sometimes I think I can feel somebody listening. I hope it's her." },
       },
       choices = {
         { text = "I'm sure it is.", next = "BACK", fx = { affinity = 1 } },

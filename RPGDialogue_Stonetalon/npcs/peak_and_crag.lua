@@ -45,8 +45,8 @@ P:NPC {
           text = "A druid of the Circle, come to see the Keeper. You'll want water and a little food, and then you'll forget to eat for three days, like all the rest of them." },
       },
       again = {
-        { id = "h_again", text = "What else? I have time, which is the one thing up here that isn't rationed." },
-        { id = "h_again2", text = "Ask, then. The hippogryphs won't land for another hour." },
+        { id = "h_again", text = "I have time, which is the one thing up here that isn't rationed." },
+        { id = "h_again2", text = "The hippogryphs won't land for another hour, so there's time." },
       },
       choices = {
         { text = "Who buys supplies this high up?", next = "buyers" },
@@ -97,7 +97,7 @@ P:NPC {
 
     knives = {
       lines = {
-        { id = "kn_default", text = "Because the harpies land on the rocks just out of reach and scream at you, and a knife in the throat is the only answer they understand. The Sentinels taught me to throw, and I taught the travellers, and the harpies have learned to land further off." },
+        { id = "kn_default", text = "Have you met the harpies? They land on the rocks just out of reach and scream at you, and a knife in the throat is the only answer they understand. The Sentinels taught me to throw, I taught the travellers, and now the harpies land further off." },
       },
       choices = {
         { text = "You've fought them yourself?", next = "knives_fought" },
@@ -209,7 +209,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm only mending a hem." },
-        { id = "h_again2", text = "Ask, then. The light's still good for sewing." },
+        { id = "h_again2", text = "While the light's still good for sewing, I can talk." },
       },
       choices = {
         { text = "Is that soot on your white cloth?", next = "il_soot" },
@@ -238,7 +238,7 @@ P:NPC {
     il_so_wash = {
       lines = { { id = "il_so_wash_l1", text = "Cold water from the moonwell, a little crushed soapwort, and a great deal of patience, because you must never rub it. Rub soot into silk and it becomes part of the weave, and then you have a grey robe and a long sulk." } },
       choices = {
-        { text = "Never rub it. I'll remember that.", next = "BACK", reply = "Then you've learned more than most of my customers ever do.", fx = { affinity = 1 } },
+        { text = "Never rub it. I'll remember that.", next = "BACK", reply = "You've learned more than most of my customers ever do.", fx = { affinity = 1 } },
         { text = "I'd like to ask about something else.", next = "BACK" },
       },
     },
@@ -324,7 +324,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because the priestesses here kept coming to me with their robes in shreds from the climb, and I got tired of mending them for nothing. So I started selling instead, and now I mend them for a little something." },
+        { id = "wh_default", text = "I got tired of mending for nothing, that's the truth of it. The priestesses kept coming to me with their robes in shreds from the climb, so I started selling instead, and now I mend them for a little something." },
       },
       choices = {
         { text = "A sensible trade.", next = "BACK", fx = { trait = { practical = 1 } } },
@@ -359,9 +359,9 @@ P:NPC {
       },
     },
     darnassus2 = {
-      lines = { { id = "dn2_default", text = "Because the priestesses like to look like priestesses, and I like to be paid. I line it with my mountain wool, and then it's pretty and useful both, which is the only kind of thing I want my name on." } },
+      lines = { { id = "dn2_default", text = "Vanity pays, friend, and I like to be paid. The priestesses want to look like priestesses, so I line it with my mountain wool, and then it's pretty and useful both, which is the only kind of thing I want my name on." } },
       choices = {
-        { text = "I'm a priest. Pretty and useful suits me.", next = "BACK", reply = "Then you'll be my favourite customer today. Let me see your hems.", when = { class = "PRIEST" } },
+        { text = "I'm a priest. Pretty and useful suits me.", next = "BACK", reply = "My favourite customer today! Let me see your hems.", when = { class = "PRIEST" } },
         { text = "I have another question for you, then.", next = "BACK" },
       },
     },
@@ -424,7 +424,7 @@ P:NPC {
           text = "Horde, eh? The tauren up at Sun Rock hate this outfit worse than the elves do, and I don't blame 'em, but I'm not Venture anymore, not in my heart, so keep the axe down." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talk quick, the foreman counts picks." },
+        { id = "h_again", text = "Talk quick, pal; the foreman counts picks." },
         { id = "h_again2", text = "Something more? Make it worth the risk, because standing still costs me wages." },
       },
       choices = {
@@ -633,7 +633,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I study what grows on the peak for the Cenarion Circle, and what has stopped growing in the valleys below. The goblins of the Venture Company are cutting Stonetalon to the bone, and someone must remember what it was." } },
-      again = { { id = "h_again", text = "Speak, if you wish. The roots will keep." }, { id = "h_again2", text = "What else would you know of the peak?" } },
+      again = { { id = "h_again", text = "If you wish to talk more, the roots will keep." }, { id = "h_again2", text = "Is there more you would know of the peak?" } },
       choices = {
         { text = "What are the goblins doing to the mountains?", next = "goblins" },
         { text = "What grows up here that's so precious?", next = "growth" },
@@ -831,7 +831,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "x_xdruid", text = "Then you know the weight of this work. Stay a while, if you can, and help me carry it." },
+        { id = "x_xdruid", text = "You know the weight of this work. Stay a while, if you can, and help me carry it." },
       },
       choices = {
         { text = "I'll help where I can.", next = "BACK", reply = "Elune bless you, friend.", fx = { affinity = 1 } },
@@ -860,7 +860,7 @@ P:NPC {
     hawk2 = {
       lines = { { id = "hk2_default", text = "Every creature here has courage, or it would not have climbed out of the fire. When she flies, I will take her to the edge of the Peak and let her go over the vale, so she can see that it is growing back. I think she would want to know." } },
       choices = {
-        { text = "I'm a hunter. My companion would understand that.", next = "BACK", reply = "Then you know already what I mean. Look after it, as it looks after you.", when = { class = "HUNTER" } },
+        { text = "I'm a hunter. My companion would understand that.", next = "BACK", reply = "Already you know what I mean. Look after it, as it looks after you.", when = { class = "HUNTER" } },
         { text = "I hope she flies soon. Something else.", next = "BACK" },
       },
     },

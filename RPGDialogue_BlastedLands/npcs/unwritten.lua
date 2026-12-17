@@ -104,7 +104,7 @@ P:NPC {
       lines = { { id = "ps_default", text = "It is, and every soldier here would tell you so, but somebody has to stand between the Portal and Stormwind. My father fought the Horde when they first came through, and I'd not see that happen again." } },
       choices = {
         { text = "That's a duty worth any misery. Stormwind thanks you.", next = "BACK", reply = "Stormwind forgets us, mostly, but I'll take the thanks.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Guarding a dead gate is a waste of good soldiers.", next = "BACK", reply = "Then you go explain that to the next demon that walks out of the Scar.", fx = { align = { order = -1 } } },
+        { text = "Guarding a dead gate is a waste of good soldiers.", next = "BACK", reply = "Go and explain that to the next demon that walks out of the Scar.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -131,7 +131,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn their holds. Teach them to fear us.", next = "BACK", reply = "Aye, I'd like to see it. If we ever get enough men.", fx = { align = { order = -1 } } },
-        { text = "Guard the road. Don't start a war you can't finish.", next = "BACK", reply = "That's what the officer says. I suppose he's right.", fx = { align = { order = 1 } } },
+        { text = "Guard the road. Don't start a war you can't finish.", next = "BACK", reply = "The officer says the same. I suppose he's right.", fx = { align = { order = 1 } } },
       },
     },
     xawake = {
@@ -207,14 +207,14 @@ P:NPC {
         { id = "x8_size_1", text = "Habit. Every stranger who comes through that gate is either a help or a problem, and I like to know which before they reach the barracks. So tell me plainly, {class}, what brings you to the edge of the world?" },
       },
       choices = {
-        { text = "I'm here to fight whatever comes out of that Portal.", next = "BACK", reply = "Then you're the kind I want on my walls, and I'll make sure the sergeants know your face.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "I'm here to fight whatever comes out of that Portal.", next = "BACK", reply = "That's the kind I want on my walls, and I'll make sure the sergeants know your face.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Profit, mostly. There's coin in these wastes for the bold.", next = "BACK", reply = "Honest, at least. Spend it in the Keep and keep your blade out of my soldiers' backs, and we'll get along.", fx = { align = { honor = -1 } } },
         { text = "Why do you need to know?", next = "x8_size2" },
       },
     },
     x8_size2 = {
       lines = {
-        { id = "x8_size2_1", text = "Because the last stranger who wouldn't say turned out to be selling our watch rotations to the Dreadmaul for a sack of trinkets. The mages found him out, and I hanged him, and I'd rather not do that twice in one year." },
+        { id = "x8_size2_1", text = "The last stranger who wouldn't say turned out to be selling our watch rotations to the Dreadmaul for a sack of trinkets. The mages found him out, and I hanged him. I'd rather not do that twice in one year." },
       },
       choices = {
         { text = "Fair enough. I'd have asked the same. Back to the rest.", next = "BACK" },
@@ -252,7 +252,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I command a watch on the walls of Nethergarde, and I keep the soldiers awake, armed and sober, which out here is three separate battles. The Keep stands because we never stop standing." } },
-      again = { { id = "h_again", text = "Go on. Briefly." } },
+      again = { { id = "h_again", text = "Briefly, if you've more." } },
       choices = {
         { text = "How do you keep morale up out here?", next = "morale" },
         { text = "Who actually runs Nethergarde?", next = "runs" },
@@ -373,7 +373,7 @@ P:NPC {
       lines = { { id = "ncb2_1", text = "Not that I can prove, which is why I keep my peace. But this land is soaked in demon magic, child, and whatever runs in these beasts' blood runs in the soldiers' after, and the Light alone knows what it will do to them in ten years." } },
       choices = {
         { text = "Then watch them closely. You're their best ward.", next = "BACK", fx = { affinity = 1 } },
-        { text = "A soldier must live through today before worrying about ten years on.", next = "BACK", reply = "That's what the bloodmages say, and on the worst nights I can't fault them." },
+        { text = "A soldier must live through today before worrying about ten years on.", next = "BACK", reply = "The bloodmages say the same, and on the worst nights I can't fault them." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -394,7 +394,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I tend the wounded of Nethergarde, and I pray over the Portal each night, for whatever good it does. This land was torn by demon magic, and you can feel it in the soil and the air." } },
-      again = { { id = "h_again", text = "What else troubles you, child?" } },
+      again = { { id = "h_again", text = "Is something else troubling you, child?" } },
       choices = {
         { text = "Even here, beside the Portal, the Light shelters us.", next = "BACK", reply = "It does, though some nights I need you to remind me of it.", fx = { align = { light = 1 } } }, -- dp_stance
         { text = "The Light abandoned this place when the Portal opened.", next = "BACK", reply = "I've heard that said by dying men, and I held their hands anyway. It's still here.", fx = { align = { light = -1 } } }, -- dp_stance
@@ -519,7 +519,7 @@ P:NPC {
       },
     },
     nf_shaft2 = {
-      lines = { { id = "nfs2_1", text = "Because nothing grows in this dust taller than a thornbush, so every beam comes down the road from Stormwind, and every load gets counted twice by Quartermaster Lungertz before I see a splinter of it. He's not a bad man, but he's a careful one, and careful's slow." } },
+      lines = { { id = "nfs2_1", text = "Nothing grows in this dust taller than a thornbush. Every beam comes down the road from Stormwind, and every load gets counted twice by Quartermaster Lungertz before I see a splinter of it. He's not a bad man, but he's a careful one, and careful is slow." } },
       choices = {
         { text = "Careful keeps the Keep standing too.", next = "BACK", reply = "So he tells me, every time, in exactly those words." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -550,7 +550,7 @@ P:NPC {
         { text = "How many miners have you lost?", next = "xlost" },
         { text = "What do you think of the clerics?", next = "xclerics" },
         { text = "How did you become foreman?", next = "xrise" },
-        { text = "I'm a dwarf, and I know a mine when I see one.", next = "BACK", when = { race = "Dwarf" }, reply = "Then you know this one's poor rock and bad air. I could use a dwarf's eye on the supports, if you've an hour." },
+        { text = "I'm a dwarf, and I know a mine when I see one.", next = "BACK", when = { race = "Dwarf" }, reply = "Aye? This one's poor rock and bad air. I could use a dwarf's eye on the supports, if you've an hour." },
         { text = "Which part of the mine gives you the most grief?", next = "nf_shaft" },
         { text = "Your ore carts go out under heavy guard.", next = "nf_carts" },
         { text = "Who's your best miner?", next = "w9_best" },
@@ -794,7 +794,7 @@ P:NPC {
         { id = "xxcrystal_0", text = "The old-timers say they make you ill, and the mages want them anyway. Some of us think we should smash them and seal the seam. Others want to sell them to the mages. Which would you do?" },
       },
       choices = {
-        { text = "Seal the seam. Some things belong underground.", next = "BACK", reply = "That's what my gut says too. I'll talk to the foreman.", fx = { align = { light = 1 } } },
+        { text = "Seal the seam. Some things belong underground.", next = "BACK", reply = "My gut says the same. I'll talk to the foreman.", fx = { align = { light = 1 } } },
         { text = "Sell them. The mages pay well.", next = "BACK", reply = "Aye, and coin's coin. I'll think on it.", fx = { align = { light = -1 } } },
       },
     },

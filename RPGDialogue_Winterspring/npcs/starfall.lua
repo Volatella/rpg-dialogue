@@ -84,8 +84,8 @@ P:NPC {
           text = "We don't see many of the Horde at Starfall, and I'll not pretend the Sentinels wouldn't frown. But the snow doesn't care who you are, so come in out of it." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? There's always more buried in this snow, some of it from before the Sundering." },
-        { id = "h_again2", text = "Go on. I've little to do but talk, between the storms." },
+        { id = "h_again", text = "There's always more buried in this snow, some of it from before the Sundering." },
+        { id = "h_again2", text = "I've little to do but talk, between the storms." },
       },
       choices = {
         { text = "What do the kaldorei make of the blue dragons?", next = "op_ask" },
@@ -155,7 +155,7 @@ P:NPC {
     },
     crystal = {
       lines = {
-        { id = "c_default", text = "Because the temple it came from lies in ruin, and it can never go home. A crystal like that should rest in the hands of people who won't abuse it, and only a handful of the strongest would be able to control it at all." },
+        { id = "c_default", text = "It can never go home; the temple it came from lies in ruin. Only a handful of the strongest could control a crystal like that at all, and it should rest in the hands of people who won't abuse it." },
       },
       choices = {
         { text = "You trust Darnassus with it?", next = "crystal_trust" },
@@ -185,7 +185,7 @@ P:NPC {
       },
     },
     kal_silence = {
-      lines = { { id = "ksi_d", text = "Because every elder you know either served them or envied them, once, and that is not a thing anyone enjoys remembering. When the Well was lost, the Highborne who survived were cast out across the sea, and the rest of us found it easier to speak as though we had always been druids and Sentinels." } },
+      lines = { { id = "ksi_d", text = "Every elder you know either served them or envied them, once, and nobody enjoys remembering that. When the Well was lost, the Highborne who survived were cast out across the sea, and the rest of us found it easier to speak as though we had always been druids and Sentinels." } },
       choices = {
         { text = "Cast out where?", next = "kal_silence2" },
         { text = "Let's speak of something else, Wynd.", next = "BACK" },
@@ -199,7 +199,7 @@ P:NPC {
       big = true,
       lines = { { id = "kfo_d", text = "That is a question I have asked myself every night since you brought the crystal back. They are sorry, I believe it, but sorrow did not raise the drowned shores of the old world, and our people paid for their hunger for ten thousand years." } },
       choices = {
-        { text = "Regret is the beginning of mending. We should forgive.", next = "BACK", reply = "Then you are kinder than I am, and perhaps wiser. I will try to keep your words in mind when I walk past the lake.", fx = { align = { light = 1 } } },
+        { text = "Regret is the beginning of mending. We should forgive.", next = "BACK", reply = "Kinder than I am, and perhaps wiser. I will try to keep your words in mind when I walk past the lake.", fx = { align = { light = 1 } } },
         { text = "Some debts can't be forgiven, only remembered.", next = "BACK", reply = "That is the older view, and the Sentinels' view. I do not think it is wrong, only very heavy.", fx = { align = { light = -1 } } },
       },
     },
@@ -255,7 +255,7 @@ P:NPC {
   nodes = {
     dw_titan = {
       lines = {
-        { id = "dw_titan_default", text = "That's what the League would dearly love to know! The elves built most of what ye see here, Highborne towers and the like, but the League's after older marks. We found titan carvings in Uldaman and in the Badlands, and if they're here too, it means the makers walked all over this world before anyone else did." },
+        { id = "dw_titan_default", text = "Ah, the League would dearly love to know! The elves built most of what ye see here, Highborne towers and the like, but the League's after older marks. We found titan carvings in Uldaman and in the Badlands, and if they're here too, it means the makers walked all over this world before anyone else did." },
       },
       choices = {
         { text = "Then keep digging. Whatever you find matters.", next = "BACK", reply = "Aye, it matters to me, and to the King. It'll matter to the wildkin too, sadly, for they hate a pick.", fx = { align = { order = -1 } } },
@@ -326,8 +326,8 @@ P:NPC {
           text = "A gnome! Don't touch my pick, it's perfect as it is, and I know that look ye're giving it." },
       },
       again = {
-        { id = "h_again", text = "What else, {g:lad|lass}? I've stories enough for a whole winter, and ale enough for half of one." },
-        { id = "h_again2", text = "Go on, ask. I'm not going anywhere till the wildkin calm down." },
+        { id = "h_again", text = "I've stories enough for a whole winter, {g:lad|lass}, and ale enough for half of one." },
+        { id = "h_again2", text = "The wildkin have me pinned here till they calm down, so I'm not going anywhere." },
       },
       choices = {
         { text = "Wynd won't let you see the crystal?", next = "dd_crystal", when = { questDone = TODO_QUEST("The Crystal of Zin-Malor") } },

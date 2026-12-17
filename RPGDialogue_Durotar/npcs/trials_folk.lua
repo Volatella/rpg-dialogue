@@ -100,8 +100,8 @@ P:NPC {
           text = "A warrior, with feet planted like a stubborn tree. The earth like that, mon, even if your sergeant tell you to move." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? The ground be in no hurry, and neither be I." },
-        { id = "h_again2", text = "Speak, speak. The rocks be listenin' too." },
+        { id = "h_again", text = "De ground be in no hurry, mon, and neither be I." },
+        { id = "h_again2", text = "Talk all you like. De rocks be listenin' too." },
       },
       choices = {
         { text = "Who is Hana'zua?", next = "hanazua" },
@@ -153,7 +153,7 @@ P:NPC {
     },
 
     felstalkers = {
-      lines = { { id = "fe_default", text = "Because the felstalkers be demon-touched beasts that walk on our earth without its blessing, mon. Takin' their hooves be your way of tellin' the ground you will stand against what poison it." } },
+      lines = { { id = "fe_default", text = "Hooves be a promise, mon. The felstalkers be demon-touched beasts that walk on our earth without its blessing, and takin' their hooves be your way of tellin' the ground you will stand against what poison it." } },
       choices = {
         { text = "Two hooves, then. I'll bring them back.", next = "BACK" },
         { text = "I have another question for you.", next = "BACK" },

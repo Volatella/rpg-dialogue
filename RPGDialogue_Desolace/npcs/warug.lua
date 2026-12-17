@@ -47,7 +47,7 @@ P:NPC {
           text = "Go away! Warug does not waste words on the weak, and you are weak until the Gelkis know your name. Kill many of them, and then come back." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak loud, so the Gelkis hear it." },
+        { id = "h_again", text = "Speak loud, so the Gelkis hear it." },
         { id = "h_again2", text = "More talk? Talk is good, but killing Gelkis is better." },
       },
       choices = {

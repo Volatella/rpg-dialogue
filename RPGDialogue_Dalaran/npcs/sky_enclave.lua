@@ -74,7 +74,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've time until the next skycutter comes in, and I'd much rather talk than watch the sky." },
-        { id = "h_again2", text = "Go on, ask away. Visitors are the best part of this post." },
+        { id = "h_again2", text = "Visitors are the best part of this post, so stay a moment." },
       },
       choices = {
         { text = "That skycutter is a strange-looking ship.", next = "skycutter" },
@@ -350,7 +350,7 @@ P:NPC {
     },
     cloth = {
       lines = {
-        { id = "cl_default", text = "Because we came down from Skywall with what we could carry, and these mountains are colder than any wind on Zephras. Belanaa can tell you better than I can; it's her charge." },
+        { id = "cl_default", text = "These mountains bite harder than any wind on Zephras, and we came down from Skywall with only what we could carry. Belanaa can tell you better than I can; it's her charge." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -431,8 +431,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else I can tell you? Winds be with you, whatever you need." },
-        { id = "h_again2", text = "Go on, I'm listening, though I'll keep sorting while you talk, if you don't mind." },
-        { id = "h_again3", text = "What else? This wool won't grade itself, more's the pity." },
+        { id = "h_again2", text = "I'm listening, though I'll keep sorting while you talk, if you don't mind." },
+        { id = "h_again3", text = "This wool won't grade itself, more's the pity. Ask." },
       },
       choices = {
         { text = "Why does the High Order need cloth?", next = "why" },
@@ -447,7 +447,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because we came down from Skywall with what we could carry, and Azeroth's mountains are colder than any wind on Zephras. Every bolt goes to someone who needs it before the next snow." },
+        { id = "wy_default", text = "Feel that wind? Azeroth's mountains are colder than any on Zephras, and we came down from Skywall with only what we could carry. Every bolt goes to someone who needs it before the next snow." },
       },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
@@ -496,7 +496,7 @@ P:NPC {
     },
     sk_bought = {
       lines = {
-        { id = "skb_default", text = "Then you've paid for it twice, once at market and once by giving it away, and I'm grateful for both. I'll mark your name in the ledger beside the clean bundles, which is a very short list." },
+        { id = "skb_default", text = "You've paid for it twice, once at market and once by giving it away, and I'm grateful for both. I'll mark your name in the ledger beside the clean bundles, which is a very short list." },
       },
       choices = { { text = "I have another question for you, Belanaa.", next = "BACK" } },
     },
@@ -690,7 +690,7 @@ P:NPC {
         { id = "h_horde", when = { faction = "Horde" },
           text = "Horde, in the Sky Enclave. I've no quarrel with you here, so long as you leave the plants where they grow." },
       },
-      again = { { id = "h_again", text = "What else? I've seedlings to see to, but they're patient." } },
+      again = { { id = "h_again", text = "I've seedlings to see to, but they're patient." } },
       choices = {
         { text = "Why would a druid teach in Dalaran?", next = "why" },
         { text = "All this magic can't be good for the land.", next = "land" },
@@ -720,7 +720,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because the Skyborne asked for a teacher, and there are few enough druids willing to live inside a mage's city. Someone has to remind these towers that there's soil underneath them." },
+        { id = "wy_default", text = "Someone has to remind these towers that there is soil underneath them. The Skyborne asked for a teacher, and few druids would agree to live inside a mage's city." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -743,7 +743,7 @@ P:NPC {
       },
       choices = {
         { text = "Cleanse it. Even tainted ground can heal.", next = "BACK", reply = "I hope you're right, and the Cenarion Circle has seen Felwood's edges heal before, but it takes patience, and the Kirin Tor have very little of that.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Burn it out before it spreads.", next = "BACK", reply = "That's what any Sentinel would say, and I'm half inclined to agree, though fire in a city of mages is its own kind of trouble.", fx = { align = { light = -1 } } },
+        { text = "Burn it out before it spreads.", next = "BACK", reply = "Spoken like a Sentinel, and I'm half inclined to agree, though fire in a city of mages is its own kind of trouble.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -773,7 +773,7 @@ P:NPC {
         { id = "xm_default", text = "Your spells don't, but your certainty might. Every mage I've met here believes the power will always do what it's told, and my people believed that too, once." },
       },
       choices = {
-        { text = "You're right. I'll respect the limits.", next = "BACK", reply = "Then you're wiser than most who come through here, mage. I'll trust you a little further than the rest of your order, though not by much.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "You're right. I'll respect the limits.", next = "BACK", reply = "Wiser than most who come through here, mage. I'll trust you a little further than the rest of your order, though not by much.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fear of power never built anything worth having.", next = "BACK", reply = "My people said much the same ten thousand years ago. Go and look at the sea where their city used to be, and then tell me again.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

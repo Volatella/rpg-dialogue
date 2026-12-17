@@ -105,7 +105,7 @@ P:NPC {
       lines = { { id = "dq_default", text = "I did at first, and I hunted them until my arms gave out. Now I think they did only what beasts do, and I'm the one who let a boy go hunting alone." } },
       choices = {
         { text = "The beasts did only what they must. Forgive them.", next = "BACK", reply = "Maybe I have, slowly. The beasts were only hungry, and I was only careless.", fx = { align = { light = 1 } } },
-        { text = "They took your son. They deserve no forgiveness.", next = "BACK", reply = "That's what I told myself for a year, and it didn't bring him back. I'm too tired to hate them any more, and some nights that feels like rest.", fx = { align = { light = -1 } } },
+        { text = "They took your son. They deserve no forgiveness.", next = "BACK", reply = "I told myself so for a year, and it didn't bring him back. I'm too tired to hate them any more, and some nights that feels like rest.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
         { text = "I'll leave you in peace.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "Ask what you will, then. The wind does most of my talking these days." },
+        { id = "h_again", text = "The wind does most of my talking these days, so I'm glad of yours." },
         { id = "h_again2", text = "Something more? I have time, if nothing else." },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     co_mixed = {
-      lines = { { id = "com_default", text = "Then you are kinder to them than I could ever be, and you have more reason not to be. Strange, the things the dead teach the living." } },
+      lines = { { id = "com_default", text = "Kinder to them than I could ever be, and with more reason not to be. Strange, the things the dead teach the living." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     alone = {
@@ -221,7 +221,7 @@ P:NPC {
       choices = { { text = "I'll look in on Margoz.", next = "BACK" } },
     },
     camps = {
-      lines = { { id = "c_default", text = "Then you know why I will not forget, because the camps took years from us and the hills took the rest. Carry them with you, child, but do not let them make you bitter." } },
+      lines = { { id = "c_default", text = "You know why I will not forget, because the camps took years from us and the hills took the rest. Carry them with you, child, but do not let them make you bitter." } },
       choices = { { text = "I'll try, Misha. Thank you.", next = "BACK", fx = { affinity = 2 } } },
     },
   },
@@ -260,7 +260,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "I don't know, and I'd like to. The Silver Hand burned my people with it when we were already beaten, which tells me it burns whoever it's pointed at. Point it at Skull Rock, and I'll count the cultists who come out." } },
       choices = {
         { text = "I'll burn the cultists, and gladly, for the Horde.", next = "BACK", reply = "Good, and I'll count every one that falls. Go for the Horde, and come back for your coin.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'll burn whoever pays best, Margoz.", next = "BACK", reply = "Then you'll find Orgnil pays fair, and I'll count your cultists either way. Just burn them well.", fx = { align = { light = -1 } } },
+        { text = "I'll burn whoever pays best, Margoz.", next = "BACK", reply = "Orgnil pays fair, and I'll count your cultists either way. Just burn them well.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -278,7 +278,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "More every week, and I stopped counting at forty, because counting doesn't kill them. They've got apprentices and fanatics and the imps they call up between them, so go in with your shield first and your axe second, and back out the way you came if they swarm." } },
       choices = {
         { text = "I'll hold the cave mouth while the others get clear.", next = "BACK", reply = "That's the grunt I'd want beside me, and the one I'd follow out. Hold it well.", fx = { align = { honor = 1 } } },
-        { text = "I'll go in alone and take all the glory.", next = "BACK", reply = "Then you'll be the forty-first I count, and the first I bury. Go with someone, or don't go.", fx = { align = { honor = -1 } } },
+        { text = "I'll go in alone and take all the glory.", next = "BACK", reply = "Alone? You'll be the forty-first I count, and the first I bury. Go with someone, or don't go.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -290,7 +290,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll map every way in and let Orgnil plan.", next = "BACK", reply = "That's the right way. Orgnil plans better with a map in his hand than a rumour in his ear.", fx = { align = { order = 1 } } },
-        { text = "Why wait for Orgnil? I'll hunt the imps myself.", next = "BACK", reply = "Because one hunter is one hunter, and the Blade has forty. Map it first, and let Orgnil send an army.", fx = { align = { order = -1 } } },
+        { text = "Why wait for Orgnil? I'll hunt the imps myself.", next = "BACK", reply = "One hunter is one hunter, and the Blade has forty. Map it first, and let Orgnil send an army.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -320,7 +320,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Nothing grows by that cave mouth, not even the thorns, and the stones at the entrance are warm at midnight. I'm no shaman, but I know a wound when I see one, and Skull Rock is bleeding something that isn't blood." } },
       choices = {
-        { text = "Then I'll go in and close that wound myself.", next = "BACK", reply = "Then you're braver than me, and maybe wiser. The earth will thank you, if you live through it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll go in and close that wound myself.", next = "BACK", reply = "Braver than me, and maybe wiser. The earth will thank you, if you live through it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Let them fester, and pick them off as they come out.", next = "BACK", reply = "That's how I've been doing it, and it's slow work. Maybe you'll have better luck.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -374,7 +374,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Fine, but keep one eye on the rock while you ask them." },
-        { id = "h_again2", text = "Go on. I'm not going anywhere, and neither are they." },
+        { id = "h_again2", text = "I'm not going anywhere, and neither are they." },
       },
     },
     blade = {
@@ -665,7 +665,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Then the hunter finds out how good he is with an axe, usually in a hurry. Your {pet} looks sturdy, and I'd still rather you learned to fight without it, because nothing in Durotar stays sturdy forever." },
       },
       choices = {
-        { text = "I'll practise with steel. I won't lean on my beast alone.", next = "BACK", reply = "Then you'll live longer than my friend did. His wolf died first, and he'd never learned to hold an axe.", fx = { align = { order = 1 } } },
+        { text = "I'll practise with steel. I won't lean on my beast alone.", next = "BACK", reply = "Good. Live longer than my friend did, then. His wolf died first, and he'd never learned to hold an axe.", fx = { align = { order = 1 } } },
         { text = "My beast won't go down. I trust it completely.", next = "BACK", reply = "So did he, right up until it did. Practise anyway, hunter.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -696,7 +696,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If you can take a hit and give one back, yes, and a shaman with a shield can do both. The ones who hang back calling lightning are useful too, but they're the ones I end up dragging out of the scrub when the quilboar get behind them." } },
       choices = {
-        { text = "My place is in the line beside the grunts.", next = "BACK", reply = "Then you're welcome in my line, shaman. Shield up, and lightning ready.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "My place is in the line beside the grunts.", next = "BACK", reply = "Welcome to my line, shaman. Shield up, and lightning ready.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll fight where the elements need me, not where I'm told.", next = "BACK", reply = "The elements need you in one piece, and that means in the line. I'll teach you why.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -705,7 +705,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "In bear shape you'd hold it better than half my recruits, because a bear doesn't flinch and doesn't drop its shield. But you'll need to learn when to stay put, because a line with a hole in it is worse than no line at all." } },
       choices = {
-        { text = "I'll hold my place in the line, whatever comes at it.", next = "BACK", reply = "Then you'll be the best recruit I've had this season. Hold it, and they'll break against you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll hold my place in the line, whatever comes at it.", next = "BACK", reply = "Best recruit I've had this season, if you mean it. Hold it, and they'll break against you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll go wherever the fight needs me, line or no line.", next = "BACK", reply = "A line with a bear running loose in it is worse than no line. Learn to stay put first.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },

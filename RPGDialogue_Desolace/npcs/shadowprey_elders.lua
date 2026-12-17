@@ -49,8 +49,8 @@ P:NPC {
           text = "With the Hand in our keeping, the portals at the coven can be sealed one by one. The Blade will look for another way, because they always do, but we've bought the land time." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Ask while the tide is low." },
-        { id = "h_again2", text = "Speak. An old tauren has nothing but time and worries." },
+        { id = "h_again", text = "The tide is low, {class}, so there is time." },
+        { id = "h_again2", text = "An old tauren has nothing but time and worries." },
       },
       choices = {
         { text = "Who are the Burning Blade?", next = "blade" },
@@ -96,7 +96,7 @@ P:NPC {
     },
     hand_destroy = {
       lines = {
-        { id = "hd_default", text = "Because the portals it opened stay open until something closes them, and the Hand that opened them can seal them again. When the last portal is shut, I will ask the shaman to bury it where no one will ever dig." },
+        { id = "hd_default", text = "Not yet. The portals it opened stay open until something closes them, and only the Hand that opened them can seal them again. When the last portal is shut, I will ask the shaman to bury it where no one will ever dig." },
       },
       choices = {
         { text = "Then it must be used one more time.", next = "hand_use" },
@@ -137,7 +137,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because Shadowprey is close enough to watch them and far enough to be forgotten, and because the trolls here keep sharp eyes. The Blade send scouts down to the coast sometimes, and the trolls send them back in pieces." },
+        { id = "wh_default", text = "Shadowprey is close enough to watch them and far enough to be forgotten, and the trolls here keep sharp eyes. The Blade send scouts down to the coast sometimes, and the trolls send them back in pieces." },
       },
       choices = {
         { text = "The trolls seem good allies.", next = "why_trolls" },
@@ -272,8 +272,8 @@ P:NPC {
           text = "You're not ready for Maraudon yet, {class}, and I won't send you in to be eaten. Come back when you've a few more scars of your own." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not going anywhere until the satyr is." },
-        { id = "h_again2", text = "Ask. I've a vial to guard and nothing else to do." },
+        { id = "h_again", text = "I'm not going anywhere until the satyr is." },
+        { id = "h_again2", text = "I've a vial to guard and nothing else to do." },
       },
       choices = {
         { text = "What do you make of humans, Vark?", next = "hu_view" },
@@ -331,7 +331,7 @@ P:NPC {
     },
     vy_why = {
       lines = {
-        { id = "vw_default", text = "Because it's holy, and a satyr ruins holy things for the pleasure of it. The night elves at Nijel's Point say he was something better once, and I don't believe a word of it." },
+        { id = "vw_default", text = "For the pleasure of ruining it. Maraudon is holy, and that's reason enough for a satyr. The night elves at Nijel's Point say he was something better once. I don't believe a word of it." },
       },
       choices = {
         { text = "Even monsters were something once.", next = "BACK", fx = { trait = { curious = 1 } } },
@@ -397,7 +397,7 @@ P:NPC {
     plants = {
       big = true,
       lines = {
-        { id = "pl_default", text = "Because a warrior who only knows how to kill ends up with nothing left to protect. I've spent twenty years killing centaur, and I'd like to spend a few years making something grow before the Earth Mother takes me back." },
+        { id = "pl_default", text = "Twenty years I've spent killing centaur, and I've nothing left to protect but scars. I'd like to spend a few years making something grow before the Earth Mother takes me back." },
       },
       choices = {
         { text = "Healing is braver than killing.", next = "BACK", reply = "I have come to believe so, after twenty years, and I am glad to hear it from someone younger.", fx = { align = { honor = 1 } } },
@@ -407,7 +407,7 @@ P:NPC {
     },
     druid = {
       lines = {
-        { id = "druid_d", text = "Then you understand it better than I do, and I'll not pretend otherwise. I only know that the tauren here grieve for that place, and that a warrior who ignores what his allies grieve for is no ally." },
+        { id = "druid_d", text = "You understand it better than I do, and I'll not pretend otherwise. I only know that the tauren here grieve for that place, and that a warrior who ignores what his allies grieve for is no ally." },
       },
       choices = {
         { text = "That's reason enough.", next = "BACK", fx = { affinity = 1 } },
@@ -468,7 +468,7 @@ P:NPC {
         { id = "dd_kd_default", text = "I don't know if I approve or not, and that troubles me. The old kodo walk to that place to lay their bones with their ancestors, and Smeed leads them away to work. But perhaps a kodo would rather work than die, and who am I to say what a kodo wants?" },
       },
       choices = {
-        { text = "Let the kodo die where their ancestors lie.", next = "BACK", reply = "That's what my heart says too, though my head isn't so sure. I'll pray to the Earth Mother on it tonight.", fx = { align = { order = 1 } } },
+        { text = "Let the kodo die where their ancestors lie.", next = "BACK", reply = "My heart says the same, though my head isn't so sure. I'll pray to the Earth Mother on it tonight.", fx = { align = { order = 1 } } },
         { text = "Better a working life than a lonely death.", next = "BACK", reply = "Perhaps, and Smeed would say the same, though he'd say it with a price attached. You may be right; I'll think on it.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Roon.", next = "BACK" },
       },
@@ -487,8 +487,8 @@ P:NPC {
           text = "He took it, and he laughed? Of course he laughed; he always laughed, even when the beast was winning. Thank you, friend; you've given an old hunter something to look forward to." },
       },
       again = {
-        { id = "h_again", text = "What else? I've more stories than the sea has fish." },
-        { id = "h_again2", text = "Ask on, friend. My spear's resting, and so's my tongue, nearly." },
+        { id = "h_again", text = "I've more stories than the sea has fish." },
+        { id = "h_again2", text = "My spear's resting, friend, and so's my tongue, nearly." },
       },
       choices = {
         { text = "You don't approve of Smeed's kodo roundup, Roon?", next = "dd_kodo", when = { questDone = TODO_QUEST("Kodo Roundup") } },
@@ -519,7 +519,7 @@ P:NPC {
       lines = { { id = "rh2_default", text = "It is more than I would take, and I have told him so, and he laughed. But the jungle is thick and the cats there breed like rabbits, and the trolls of Grom'gol say the panthers have taken more than one of their own. Perhaps the jungle needs a Hemet more than Desolace did." } },
       choices = {
         { text = "Too many kills dishonor any hunt.", next = "BACK", reply = "Then go, and take less than he asks, and tell him Roon said so. He will laugh again, but he will hear it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "If the jungle needs thinning, I'll thin it.", next = "BACK", reply = "Then you two will get along, and I'll be glad, mostly. Say the words over them, at least the first few.", fx = { align = { light = -1 } } },
+        { text = "If the jungle needs thinning, I'll thin it.", next = "BACK", reply = "You two will get along, and I'll be glad, mostly. Say the words over them, at least the first few.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },

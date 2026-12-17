@@ -116,8 +116,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, all the way up here? Have an apple. If your spirits can tell me when Jordan will write again, I'd count it a kindness." },
       },
       again = {
-        { id = "h_again", text = "What else, love? I've a whole basket of apples to sort." },
-        { id = "h_again2", text = "Go on, then. They won't come while we're talking, because they don't like witnesses." },
+        { id = "h_again", text = "I've a whole basket of apples to sort, love." },
+        { id = "h_again2", text = "They won't come while we're talking, because they don't like witnesses." },
       },
       choices = {
         { text = "You must be afraid out here.", next = "afraid" },
@@ -144,7 +144,7 @@ P:NPC {
       },
       choices = {
         { text = "That's courage.", next = "BACK", reply = "Maybe, though it feels more like plain habit most days. Thank you for calling it something nicer.", fx = { affinity = 2, align = { light = 1 }, trait = { brave = 1 } } },
-        { text = "I'd let the thieves have the apples before my neck.", next = "BACK", reply = "Then you'll never know how sweet a Westfall apple tastes after a hard morning. I'll take my chances.", fx = { align = { light = -1 } } },
+        { text = "I'd let the thieves have the apples before my neck.", next = "BACK", reply = "You'll never know how sweet a Westfall apple tastes after a hard morning. I'll take my chances.", fx = { align = { light = -1 } } },
         { text = "It sounds like stubbornness.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "What frightens you most?", next = "afraid_most" },
       },

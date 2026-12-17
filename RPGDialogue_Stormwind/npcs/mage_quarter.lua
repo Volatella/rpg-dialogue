@@ -51,9 +51,9 @@ P:NPC {
     },
     mg_evoc = {
       big = true,
-      lines = { { id = "mge_default", text = "Then you've learned the spell I wrote my book for. Evocation draws mana back into you from the currents all around, the nearest a mage comes to drinking from the river, so mind how deep you drink. The quel'dorei built a kingdom on a fountain they could never stop drinking from, and Elsharin's face tells you how that ended." } },
+      lines = { { id = "mge_default", text = "Ah, the spell I wrote my book for. Evocation draws mana back into you from the currents all around, the nearest a mage comes to drinking from the river, so mind how deep you drink. The quel'dorei built a kingdom on a fountain they could never stop drinking from, and Elsharin's face tells you how that ended." } },
       choices = {
-        { text = "I'll take only what I need, and stop.", next = "BACK", reply = "Then you've learned it properly, which most never do. Come back in a year and tell me whether you still can.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take only what I need, and stop.", next = "BACK", reply = "Most never learn it properly, and you have. Come back in a year and tell me whether you still can.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If the river's there, I'll drink as deep as I please.", next = "BACK", reply = "So did half the students I've buried. I'll not stop you, but I'll ask you to remember that I warned you.", fx = { align = { order = -1 } } },
         { text = "Which book of yours is this, Master Dumas?", next = "mg_book" },
       },
@@ -96,7 +96,7 @@ P:NPC {
       lines = { { id = "mga_default", text = "The purest school and the most dangerous, because there is nothing between you and the power but your own discipline. Dalaran's finest were arcanists, and so was Kel'Thuzad, so you'll forgive me if I congratulate you and worry about you in the same breath." } },
       choices = {
         { text = "Discipline will be enough. It has to be.", next = "BACK", reply = "It has to be, and it often is, so long as you never mistake it for something you've finished learning.", fx = { align = { order = 1 } } },
-        { text = "The arcane is meant to be pushed, not feared.", next = "BACK", reply = "That's what the bright ones always say, and some of them are right. I'd simply like to meet more of the ones who were right and lived.", fx = { align = { order = -1 } } },
+        { text = "The arcane is meant to be pushed, not feared.", next = "BACK", reply = "The bright ones always say so, and some of them are right. I'd simply like to meet more of the ones who were right and lived.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Master Dumas.", next = "BACK" },
       },
     },
@@ -108,7 +108,7 @@ P:NPC {
       },
     },
     mg_wand = {
-      lines = { { id = "mgw_default", text = "Because mana runs out and a wand doesn't, and when you're empty in the middle of a fight, a wand is the difference between a mage and a corpse. Tabetha will make you gather the makings yourself, and she's right to, because a wand you gathered is a wand you understand." } },
+      lines = { { id = "mgw_default", text = "Mana runs out and a wand doesn't. When you're empty in the middle of a fight, a wand is the difference between a mage and a corpse. Tabetha will make you gather the makings yourself, and she's right to: a wand you gathered is a wand you understand." } },
       choices = { { text = "Let's speak of something else, Master Dumas.", next = "BACK", fx = { learn = { "dalaran" } } } },
     },
     mg_sixty = {
@@ -125,7 +125,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Master Dumas?", next = "BACK" } },
     },
     mg_dwarf = {
-      lines = { { id = "mgd_default", text = "Then you're rarer than an apology from the Kirin Tor, and twice as welcome. Your people never wanted much to do with the arcane, so the dwarves who study it do so out of sheer stubbornness, which is the best reason I know." } },
+      lines = { { id = "mgd_default", text = "You're rarer than an apology from the Kirin Tor, and twice as welcome. Your people never wanted much to do with the arcane, so the dwarves who study it do so out of sheer stubbornness, which is the best reason I know." } },
       choices = {
         { text = "Stubbornness got me this far.", next = "BACK", fx = { affinity = 1 } },
         { text = "I have another question for you, Master Dumas.", next = "BACK" },
@@ -197,7 +197,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a spell read by the wrong eyes is worse than a dagger in the wrong hand, and this city already has enough daggers. SI:7 understands that, and I'm told Master Shaw keeps a shelf of his own that nobody is allowed to read." } },
+      lines = { { id = "xrogue_default", text = "A spell read by the wrong eyes is worse than a dagger in the wrong hand, and this city already has enough daggers. SI:7 understands that, and I'm told Master Shaw keeps a shelf of his own that nobody is allowed to read." } },
       choices = {
         { text = "Some knowledge should stay locked away. You're right to chain it.", next = "BACK", reply = "Thank you. It's an unpopular view in a tower full of students.", fx = { align = { order = 1 } } },
         { text = "Knowledge locked up only helps whoever holds the key.", next = "BACK", reply = "It helps whoever holds the key, and that's precisely why I hold it carefully.", fx = { align = { order = -1 } } },
@@ -208,7 +208,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Respect, not fear, and know when to close the distance before the spell is finished. The orc warlocks of the Second War were stopped by soldiers who learned to charge through the fire instead of fleeing it." } },
       choices = {
-        { text = "I'll respect magic, and stand with those who wield it.", next = "BACK", reply = "Then you'll be welcome on any field where my students stand. They need people like you.", fx = { align = { order = 1 } } },
+        { text = "I'll respect magic, and stand with those who wield it.", next = "BACK", reply = "My students need people like you, and you'll be welcome on any field where they stand.", fx = { align = { order = 1 } } },
         { text = "Magic is just one more thing to cut down.", next = "BACK", reply = "Then make sure you cut it down before it finishes, because it won't wait for you.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -277,7 +277,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? I have students waiting, but they can wait." },
-        { id = "h_again2", text = "Go on. Questions are the beginning of every discipline." },
+        { id = "h_again2", text = "Questions are the beginning of every discipline, so I welcome another." },
       },
       choices = {
         { text = "Is magic truly so dangerous, Master Dumas?", next = "burn" },
@@ -466,7 +466,7 @@ P:NPC {
     },
     el_nova = {
       big = true,
-      lines = { { id = "eln_default", text = "Because you cast it out of fright, and frightened frost melts. Hold the shape in your mind the way you'd hold your breath under water, steady and quite still, and the ice will hold until you choose to let it go." } },
+      lines = { { id = "eln_default", text = "Fright, I think. You cast it afraid, and frightened frost melts. Hold the shape in your mind the way you'd hold your breath under water, steady and quite still, and the ice will hold until you choose to let it go." } },
       choices = {
         { text = "Steadiness over strength, then. I'll practise it.", next = "BACK", reply = "Good, and practise it when you're calm, so that it's there when you're not.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd rather hit harder and run faster.", next = "BACK", reply = "Most young mages would, and the gnolls of Westfall are very grateful to them. Run fast, at least.", fx = { align = { order = -1 } } },
@@ -492,9 +492,9 @@ P:NPC {
     },
     el_nelf = {
       big = true,
-      lines = { { id = "eln3_default", text = "Then you know better than anyone why your elders sent mine away, and you've chosen the arcane anyway, which takes a particular courage among the kaldorei. Be gentle with yourself, and be very careful with the Well's old habits, because they live in all of us still." } },
+      lines = { { id = "eln3_default", text = "You know better than anyone why your elders sent mine away, and you've chosen the arcane anyway, which takes a particular courage among the kaldorei. Be gentle with yourself, and be very careful with the Well's old habits, because they live in all of us still." } },
       choices = {
-        { text = "I'll study it with the restraint the Highborne never had.", next = "BACK", reply = "Then you'll honour both our peoples, and shame neither. Come to me whenever the habits stir.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll study it with the restraint the Highborne never had.", next = "BACK", reply = "Do that and you'll honour both our peoples, and shame neither. Come to me whenever the habits stir.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "My elders' fear was a mistake, and I'll prove it.", next = "BACK", reply = "Perhaps you will, cousin, but prove it slowly. The last kaldorei who hurried to prove something drowned a continent.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Elsharin.", next = "BACK" },
       },
@@ -543,7 +543,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "The Farstriders, who guarded our forests for thousands of years, and they move with a patience your soldiers would find maddening. They wait in the trees for hours, and then a battle is over in a breath." } },
       choices = {
         { text = "Patience is a weapon too. I'll learn it.", next = "BACK", reply = "Good. The Farstriders would welcome you for it; we once waited three days in a tree for a single troll scout.", fx = { align = { order = 1 } } },
-        { text = "Waiting is wasted time. Strike first and strike hard.", next = "BACK", reply = "Then you'd not have lasted a season with the Farstriders. The Amani waited out our patrols for years, and struck the night someone grew impatient.", fx = { align = { order = -1 } } },
+        { text = "Waiting is wasted time. Strike first and strike hard.", next = "BACK", reply = "A season with the Farstriders would have ended you. The Amani waited out our patrols for years, and struck the night someone grew impatient.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -692,7 +692,7 @@ P:NPC {
     },
     kaldorei = {
       big = true,
-      lines = { { id = "kaldorei_l", text = "Because your people exiled mine, once, for loving magic too much, and mine have never quite forgiven it, nor quite admitted we deserved some of it. I'd rather be careful than repeat that argument in a human city." } },
+      lines = { { id = "kaldorei_l", text = "Ten thousand years is a long time to nurse a quarrel. Your people exiled mine, once, for loving magic too much, and mine have never quite forgiven it, nor quite admitted we deserved some of it. I'd rather be careful than repeat that argument in a human city." } },
       choices = {
         { text = "The exile was just. Magic nearly ended the world.", next = "BACK", reply = "It was, and I'll say so in front of my own people. We nearly did.", fx = { align = { order = 1 } } },
         { text = "It was long ago. We can let it go.", next = "BACK", reply = "That's generous, and I'll try. It's easier for those who don't live as long as we do.", fx = { affinity = 2, align = { order = -1 } } },
@@ -779,7 +779,7 @@ P:NPC {
     },
     la_wait = {
       big = true,
-      lines = { { id = "law_default", text = "Because a teleport moves only you, and if you get it wrong, only you pay for it. A portal holds the door for anyone who steps through, a friend, a stranger, a child who wandered too close, and until you're strong enough to hold it steady I won't let you gamble with them." } },
+      lines = { { id = "law_default", text = "Think of who might step through behind you. A teleport moves only you, and if you get it wrong, only you pay. A portal holds the door for anyone, a friend, a stranger, a child who wandered too close, and until you're strong enough to hold it steady I won't let you gamble with them." } },
       choices = {
         { text = "That's fair. I'll be patient.", next = "BACK", reply = "Thank you, and I mean that. Patience is the first thing I teach and the last thing most students learn.", fx = { align = { order = 1 } } },
         { text = "I'm strong enough now. You're simply cautious.", next = "BACK", reply = "Everyone who has ever said that to me was wrong, and I have a very long memory for names.", fx = { align = { order = -1 } } },
@@ -790,7 +790,7 @@ P:NPC {
       big = true,
       lines = { { id = "las_default", text = "You will, constantly, and in Ironforge they'll queue for you. People will press silver into your hand and ask for Stormwind as though you were a ferry, and you'll have to decide whether a mage's gift is a service or a favour." } },
       choices = {
-        { text = "A service, freely given to anyone who needs it.", next = "BACK", reply = "Then you'll be very popular and very tired, and the Alliance will be the better for both.", fx = { align = { honor = 1 } } },
+        { text = "A service, freely given to anyone who needs it.", next = "BACK", reply = "Very popular and very tired, that's what you'll be, and the Alliance will be the better for both.", fx = { align = { honor = 1 } } },
         { text = "A favour, and favours carry a price.", next = "BACK", reply = "A practical view, and a common one among the goblin-minded. I only ask that you never strand anyone for want of a coin.", fx = { align = { honor = -1 } } },
         { text = "Do you charge for yours?", next = "la_charge" },
       },
@@ -847,7 +847,7 @@ P:NPC {
       },
       choices = {
         { text = "You're right. I'll treat every door I open as a danger.", next = "BACK", reply = "That's the right instinct. Most of my students take years to learn it.", fx = { align = { light = 1 } } },
-        { text = "Whatever comes through my door answers to me.", next = "BACK", reply = "Then you'd better be right, because it won't answer to anyone else.", fx = { align = { light = -1 } } },
+        { text = "Whatever comes through my door answers to me.", next = "BACK", reply = "You'd better be right, because it won't answer to anyone else.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -886,7 +886,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Not with my own life, but with yours, possibly, and they do need someone to practise on. Most arrive in one piece, and the ones who don't are usually missing something they won't miss." } },
       choices = {
         { text = "Then I'll wait for a master. Rules exist for good reasons.", next = "BACK", reply = "A wise choice, and a rare one. I'll find you a master who won't lose you.", fx = { align = { order = 1 } } },
-        { text = "I'll risk it. Someone has to help them learn.", next = "BACK", reply = "Then you're braver than I'd be, and I'll make sure they practise slowly.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "I'll risk it. Someone has to help them learn.", next = "BACK", reply = "Braver than I'd be. I'll make sure they practise slowly.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -945,12 +945,12 @@ P:NPC {
       },
     },
     how_slip = {
-      lines = { { id = "hs_default", text = "Then you arrive somewhere else, or partly somewhere else, and I don't teach that part because nobody has ever come back to describe it, and so I'm very particular about my students." } },
+      lines = { { id = "hs_default", text = "You arrive somewhere else, or partly somewhere else, and I don't teach that part because nobody has ever come back to describe it, and so I'm very particular about my students." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     acuity = {
       big = true,
-      lines = { { id = "a_default", text = "Because portal magic doesn't forgive, and I would sooner offend you than bury you. If that sounds arrogant, consider that I've never yet lost a student between here and Ironforge." } },
+      lines = { { id = "a_default", text = "Call it arrogance if you like. Portal magic doesn't forgive, and I would sooner offend you than bury you, and I've never yet lost a student between here and Ironforge." } },
       choices = {
         { text = "Fair. Better proud than careless.", next = "BACK", reply = "Exactly. Arrogance I can live with, but carelessness buries people.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Gatekeepers like you hold the world back.", next = "BACK", reply = "Perhaps I do, but every one of my students is alive. I'll take that bargain.", fx = { affinity = -1, align = { order = -1 } } },
@@ -1006,7 +1006,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They did, my friend, because power seeks power, and the spirits are slow and fussy while demons are quick. I merely note what history shows." } },
       choices = {
-        { text = "I'll keep to slow and honest power, thank you.", next = "BACK", reply = "Then you'll live longer and achieve less, and I'll not say which I'd choose.", fx = { align = { order = 1 } } },
+        { text = "I'll keep to slow and honest power, thank you.", next = "BACK", reply = "You'll live longer and achieve less, and I'll not say which I'd choose.", fx = { align = { order = 1 } } },
         { text = "History favours the bold. I'll remember that.", next = "BACK", reply = "It does, and the bold also fill most of the footnotes about explosions. Remember that part too, my friend.", fx = { align = { order = -1 } } },
         { text = "Let's leave history alone.", next = "BACK" },
       },
@@ -1031,7 +1031,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because he'd rather know where we are than wonder, and because he's a sensible man under all that disapproval. The Sanctum and the cellar are two floors of the same house, my friend, and both of us know it, even if he'll never say so." } },
+      lines = { { id = "xmage_default", text = "Dumas is a sensible man under all that disapproval, my friend. He'd rather know where we are than wonder, and the Sanctum and the cellar are two floors of the same house; both of us know it, even if he'll never say so." } },
       choices = {
         { text = "The Sanctum should have shut you down long ago.", next = "BACK", reply = "Perhaps it should have, but Dumas is wiser than you think, and he'd rather have a floor between us than a war.", fx = { align = { light = 1 } } },
         { text = "Better you down here than scattered and hidden. That's sense.", next = "BACK", reply = "You understand the arrangement better than most of the Sanctum, and I'll tell Dumas so if he ever asks.", fx = { align = { light = -1 } } },
@@ -1063,7 +1063,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The crown's tolerance, Master Dumas's discretion, and the simple fact that you don't know which of us to arrest first. You'd make a terrible racket and find a great many locked doors, and the people you came to save would read about it in Wishock's speech." } },
       choices = {
-        { text = "Then I'll wait for the law and come back with its warrant.", next = "BACK", reply = "Then you'll wait a very long time, paladin, and we'll still be here when you come.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll wait for the law and come back with its warrant.", next = "BACK", reply = "A very long wait, paladin, and we'll still be here when you come.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Locked doors have never stopped the Light before.", next = "BACK", reply = "No, they haven't, and they rarely needed to, but these doors open from our side too.", fx = { align = { order = -1 } } },
         { text = "Let's leave the law for now.", next = "BACK" },
       },
@@ -1097,7 +1097,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? I've the whole evening, and so, it seems, have you." },
-        { id = "h_again2", text = "Go on, my friend. Discretion is my favourite subject, and I'm always glad of company in it." },
+        { id = "h_again2", text = "Please, my friend, continue. Discretion is my favourite subject, and I'm always glad of company in it." },
       },
       choices = {
         { text = "What do you want with Wishock?", next = "wishock", when = { any = { { questActive = TODO_QUEST("A Noble Brew") }, { questDone = TODO_QUEST("A Noble Brew") }, { heardLine = "zardeth.h_brew_before" }, { heardLine = "gakin.ln_default" } } } },
@@ -1121,7 +1121,7 @@ P:NPC {
     },
     xorig_lamb = {
       lines = {
-        { id = "xlb_default", text = "Because nobody upstairs would have asked you a single interesting question, and curiosity left unfed goes looking for worse kitchens than ours. Tell me, now that you've seen what's beyond the circles, do you regret the stairs?" },
+        { id = "xlb_default", text = "Nobody upstairs would have asked you a single interesting question, and curiosity left unfed goes looking for worse kitchens than ours. Tell me, now that you've seen what's beyond the circles, do you regret the stairs?" },
       },
       choices = {
         { text = "No. Power is power, and I'd take it again.", next = "xorig_lamb2", fx = { align = { light = -1 }, trait = { curious = 1 } } },
@@ -1355,7 +1355,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because what I teach can burn a street to the ground, and the crown would like to know whose street. I don't resent the watching, so long as Shaw's people remember that I'm watching them back." } },
+      lines = { { id = "xrogue_default", text = "Let them watch. What I teach can burn a street to the ground, and the crown would like to know whose street. I don't resent it, so long as Shaw's people remember that I'm watching them back." } },
       choices = {
         { text = "The crown is right to watch you. Somebody must.", next = "BACK", reply = "Somebody must, and Shaw does it well, and I'd rather have him than an idiot.", fx = { align = { order = 1 } } },
         { text = "What you teach down here is nobody's business but yours.", next = "BACK", reply = "The crown knows it, and mostly leaves us alone, though Shaw's men still come by to count the candles.", fx = { align = { order = -1 } } },
@@ -1364,7 +1364,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a mage who loses control burns a curtain, while a warlock who loses control is eaten, so we're not permitted to be careless. Dumas teaches caution as a virtue, and I teach it as a means of staying alive." } },
+      lines = { { id = "xmage_default", text = "A mage who loses control burns a curtain. A warlock who loses control is eaten, so we're not permitted to be careless. Dumas teaches caution as a virtue, and I teach it as a means of staying alive." } },
       choices = {
         { text = "Then I'll keep to my own path and leave yours alone.", next = "BACK", reply = "A wise choice for someone who cares about curtains.", fx = { align = { light = 1 } } },
         { text = "Your discipline sounds worth learning, Ursula, whatever it costs.", next = "BACK", reply = "It costs a great deal, and most students can't pay it, so come back if you think you can.", fx = { align = { light = -1 } } },
@@ -1373,10 +1373,10 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the things beyond this world are drawn to steel that has tasted blood, and they like to whisper to it. Most warriors are deaf to it, which makes them restful company down here." } },
+      lines = { { id = "xwarcl_default", text = "Listen closely and you might hear it. The things beyond this world are drawn to steel that has tasted blood, and they like to whisper to it. Most warriors are deaf to it, which makes them restful company down here." } },
       choices = {
-        { text = "Nothing whispers to my blade. My will is my own.", next = "BACK", reply = "That's what every warrior says before they hear it, and I hope you're the exception.", fx = { align = { light = 1 } } },
-        { text = "If a blade sings of power, I'd listen.", next = "BACK", reply = "Then you'll listen, and you'll learn, and perhaps you'll survive it, though few do.", fx = { align = { light = -1 } } },
+        { text = "Nothing whispers to my blade. My will is my own.", next = "BACK", reply = "Every warrior says so before they hear it, and I hope you're the exception.", fx = { align = { light = 1 } } },
+        { text = "If a blade sings of power, I'd listen.", next = "BACK", reply = "Listen, then, and learn, and perhaps you'll survive it, though few do.", fx = { align = { light = -1 } } },
         { text = "I'll keep my sword quiet. What else?", next = "BACK" },
       },
     },
@@ -1388,7 +1388,7 @@ P:NPC {
       },
       choices = {
         { text = "Affection is stronger than any binding.", next = "BACK", reply = "Stronger, perhaps, but far less reliable, and a demon never sulks.", fx = { align = { light = 1 } } },
-        { text = "A demon that obeys is all I need.", next = "BACK", reply = "Then you've learned the first lesson without paying for it. Affection is a weakness, and demons have none.", fx = { align = { light = -1 } } },
+        { text = "A demon that obeys is all I need.", next = "BACK", reply = "You've learned the first lesson without paying for it. Affection is a weakness, and demons have none.", fx = { align = { light = -1 } } },
         { text = "Let's move on.", next = "BACK" },
       },
     },
@@ -1403,7 +1403,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because I teach discipline to people who would otherwise learn without it, and that's the worse danger by far. Close this cellar and those who want this power will find it in the woods, alone and badly taught." } },
+      lines = { { id = "xapala_default", text = "Close this cellar, and see what happens. Those who want this power will find it in the woods, alone and badly taught. I teach discipline to people who would otherwise learn without it, and that's the worse danger by far." } },
       choices = {
         { text = "Dark power taught well is still dark power, Ursula.", next = "BACK", reply = "It is, and I've never pretended otherwise, but taught badly it's a plague.", fx = { align = { light = 1 } } },
         { text = "Perhaps you're right. Better taught here than wild in the woods.", next = "BACK", reply = "Shut this cellar and you'll have warlocks in every barn in Elwynn, and the Cathedral knows it.", fx = { affinity = 1, align = { light = -1 } } },
@@ -1534,7 +1534,7 @@ P:NPC {
       lines = { { id = "imp_test_l", text = "Then one day it sets your robes alight in front of a city guard and swears it was an accident, and you believe it. The imp is your first demon so you learn command while the stakes are small, and the voidwalker won't be so forgiving." } },
       choices = {
         { text = "Then I'll break it of the habit now.", next = "BACK", reply = "Good, and don't be cruel about it. Cruelty is just another kind of losing your temper.", fx = { align = { order = 1 } } },
-        { text = "A little mischief keeps it sharp. I'll allow some.", next = "BACK", reply = "Then you'll allow a little more next week, and a little more after that, and I'll be sweeping up the ashes.", fx = { align = { order = -1 } } },
+        { text = "A little mischief keeps it sharp. I'll allow some.", next = "BACK", reply = "Some this week, a little more next week, and a little more after that, and I'll be sweeping up the ashes.", fx = { align = { order = -1 } } },
         { text = "Let's move on.", next = "BACK" },
       },
     },
@@ -1550,7 +1550,7 @@ P:NPC {
       },
     },
     banish_why = {
-      lines = { { id = "bw_default", text = "Because you have to hold it while it fights you, and it fights hardest at the very end. The warlock who can keep a banish up while three other things are trying to kill him can do anything else I teach." } },
+      lines = { { id = "bw_default", text = "The very end, that's where it bites. A banish fights you the whole time you hold it, hardest just before it breaks, and the warlock who can keep one up while three other things are trying to kill him can do anything else I teach." } },
       choices = { { text = "Then I'll practise it until it's easy.", next = "BACK", fx = { affinity = 1 } } },
     },
     banish_free = {
@@ -1682,7 +1682,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Once, a herbal with a demon pressed between the pages like a flower, but the druid who bought it set it on fire in the street. I thought that was a bit much, though I suppose it was her book by then." } },
       choices = {
         { text = "She was right to burn it. Some books shouldn't exist at all.", next = "BACK", reply = "Perhaps she was, though I thought the binding was lovely, and it's a shame about the cover.", fx = { align = { order = 1 } } },
-        { text = "It was hers to burn or keep. That's nobody else's business.", next = "BACK", reply = "That's what I thought too, though I'd have preferred she didn't do it in the street.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "It was hers to burn or keep. That's nobody else's business.", next = "BACK", reply = "I thought so too, though I'd have preferred she didn't do it in the street.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Show me something else.", next = "BACK" },
       },
     },
@@ -1700,7 +1700,7 @@ P:NPC {
       lines = { { id = "xmage_default", text = "Oh, they know, and they pretend not to, and every so often an apprentice creeps down the stairs for a look and goes back up very pale. I think it's good for them, and it keeps them from pinching my biscuits for a week afterwards." } },
       choices = {
         { text = "Some things a mage is better off never knowing.", next = "BACK", reply = "Perhaps, but then they'd never know what's under their own tower, and I think that's worse.", fx = { align = { light = 1 } } },
-        { text = "Knowing is never wasted, Spackle. Not even about demons.", next = "BACK", reply = "That's what I always say! Knowledge is never wasted, only sometimes very alarming.", fx = { align = { light = -1 } } },
+        { text = "Knowing is never wasted, Spackle. Not even about demons.", next = "BACK", reply = "Exactly! Knowledge is never wasted, only sometimes very alarming.", fx = { align = { light = -1 } } },
         { text = "Never mind the Sanctum.", next = "BACK" },
       },
     },
@@ -1766,8 +1766,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Do your elementals have little personalities? My demons certainly do, and one of them sulks, which is adorable." },
       },
       again = {
-        { id = "h_again", text = "What else? I love a good chat between customers, and by my own tally I sell eleven percent more grimoires while I'm talking." },
-        { id = "h_again2", text = "Ask away, ask away! I've a whole shelf of answers and only half of them are on fire." },
+        { id = "h_again", text = "I love a good chat between customers, and by my own tally I sell eleven percent more grimoires while I'm talking." },
+        { id = "h_again2", text = "Fire away! Er, not literally. I've a whole shelf of answers and only half of them are on fire." },
       },
       choices = {
         { text = "Show me the grimoires you keep for serious buyers.", next = "BUSINESS", when = { class = "WARLOCK" } },
@@ -1842,7 +1842,7 @@ P:NPC {
         { id = "cv_gnome", when = { race = "Gnome" }, text = "The succubus, by a good thirty percent on my scale, with the imp close behind and complaining about the measurement. I tested the voidwalker three times and got a different number each time, which I've decided is a result in itself." },
       },
       choices = {
-        { text = "Then the clever ones need the tightest leash.", next = "BACK", reply = "That's what Ursula says, and she's very rarely wrong, which is terribly annoying of her.", fx = { align = { order = 1 } } },
+        { text = "Then the clever ones need the tightest leash.", next = "BACK", reply = "Ursula says so, and she's very rarely wrong, which is terribly annoying of her.", fx = { align = { order = 1 } } },
         { text = "Clever servants are worth a little risk.", next = "BACK", reply = "I think so too, though I'd never say it in front of Ursula, and I'd keep it from your succubus.", fx = { align = { order = -1 } } },
         { text = "How did you measure that?", next = "catalog" },
       },
@@ -1877,7 +1877,7 @@ P:NPC {
       lines = { { id = "cf_default", text = "The doomguard, without a moment's hesitation. An infernal is only a burning rock with a temper, but a doomguard is clever, and it comes through the Ritual of Doom already knowing your name, and it takes somebody with it if it can." } },
       choices = {
         { text = "Some things shouldn't be summoned at all.", next = "BACK", reply = "I quite agree, and I've written that in the margin in red ink, though nobody ever reads the margins.", fx = { align = { light = 1 } } },
-        { text = "If it can be summoned, it can be mastered.", next = "BACK", reply = "That's what the last owner of my doomguard notes said, and that's how I came to own his notes.", fx = { align = { light = -1 } } },
+        { text = "If it can be summoned, it can be mastered.", next = "BACK", reply = "The last owner of my doomguard notes said the same, and that's how I came to own his notes.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something cheerier.", next = "BACK" },
       },
     },

@@ -94,8 +94,8 @@ P:NPC {
           text = "A gnome! Ye'll want tae see the old stonework in the Irondeep, if ever we hold it long enough. Mind, ye'd want tae see the Coldtooth too, an' that's crawlin' wi' kobolds." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quick, I've a map tae mark." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}, I'm listenin', and if it's about rocks I'm listenin' twice as hard." },
+        { id = "h_again", text = "Quick, quick, I've a map tae mark." },
+        { id = "h_again2", text = "I'm listenin', {g:lad|lass}, and if it's about rocks I'm listenin' twice as hard." },
       },
       choices = {
         { text = "What artifacts are in the valley?", next = "artifacts" },
@@ -178,7 +178,7 @@ P:NPC {
       },
       choices = {
         { text = "Then share the valley. There's room enough.", next = "BACK", reply = "Ye'd have a hard time sellin' that tae Vanndar, or tae Drek'Thar either. But I'd no' say no tae a quiet dig.", fx = { align = { light = 1 } } },
-        { text = "Ironforge wants it. That's claim enough.", next = "BACK", reply = "That's what the King says, an' I'm no' about tae argue wi' him. Off ye go, then.", fx = { align = { light = -1 } } },
+        { text = "Ironforge wants it. That's claim enough.", next = "BACK", reply = "Aye, so says the King, an' I'm no' about tae argue wi' him. Off ye go, then.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -261,7 +261,7 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "Ye've time for questions, have ye? Then the Frostwolves must be havin' a quiet day." },
-        { id = "h_again", text = "What else, soldier? Say it plain, for the Frostwolves willnae wait on manners." },
+        { id = "h_again", text = "Say it plain, soldier, for the Frostwolves willnae wait on manners." },
         { id = "h_again2", text = "Quick, now. There's a war on." },
       },
       choices = {
@@ -327,7 +327,7 @@ P:NPC {
 
     graves = {
       lines = {
-        { id = "gr_default", text = "Because a soldier who falls comes back at the nearest graveyard we hold, an' the more we hold, the closer tae the front he wakes. The Horde know it too, so they fight savagely for every one." },
+        { id = "gr_default", text = "Ye've no' fought here long, have ye? A soldier who falls comes back at the nearest graveyard we hold, an' the more we hold, the closer tae the front he wakes. The Horde know it too, so they fight savagely for every one." },
       },
       choices = {
         { text = "Fighting over the dead feels wrong.", next = "graves_wrong" },
@@ -440,8 +440,8 @@ P:NPC {
       },
       again = {
         { id = "h_again3", text = "You still have words. Spend them quickly, then spend your strength on the Stormpike." },
-        { id = "h_again", text = "What else? Speak, then fight." },
-        { id = "h_again2", text = "Ask. The snow will not melt while you do." },
+        { id = "h_again", text = "Speak, then fight." },
+        { id = "h_again2", text = "Snow will not melt while you talk." },
       },
       choices = {
         { text = "What makes the mines worth taking?", next = "mines" },
@@ -506,7 +506,7 @@ P:NPC {
 
     graves = {
       lines = {
-        { id = "gr_default", text = "Graveyards are where the battles rage most fierce, because the fallen rise again at the nearest one their side holds. Find one with an Alliance banner in its midst and pull it from the ground." },
+        { id = "gr_default", text = "Watch where the fallen rise, and you will see where the fighting is. They wake at the nearest graveyard their side holds, so the battles rage fiercest there. Find one with an Alliance banner in its midst and pull it from the ground." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -646,7 +646,7 @@ P:NPC {
       again = {
         { id = "h_again3", text = "You have another question. Ask it; my ledgers will keep, and so will the cold." },
         { id = "h_again", text = "Anything else? Ask before the ink in my ledger freezes again." },
-        { id = "h_again2", text = "Speak; the snow and I are both patient." },
+        { id = "h_again2", text = "The snow and I are both patient." },
       },
       choices = {
         { text = "A soldier should take only what their deeds have earned.", next = "BACK", reply = "Just so. The ledger is honest because those who sign it are, and I thank you for remembering it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -828,7 +828,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something further? Be brief, for the ink freezes if I leave it." },
-        { id = "h_again2", text = "Ask. I have nothing but time, as it happens." },
+        { id = "h_again2", text = "I have nothing but time, as it happens." },
         { id = "h_again3", text = "Yes? I am listening, and counting, and I can do both." },
       },
       choices = {
@@ -964,7 +964,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "This beauty is the PX-238 Winter Wondervolt, finest holiday machine Smokywood money can buy. Step on the pad, and you'll be dressed for the season in a flash." } },
       again = {
-        { id = "h_again", text = "What else? The line's getting long behind you." },
+        { id = "h_again", text = "The line's getting long behind you." },
         { id = "h_again2", text = "Make it quick, pal. The coils need to cool." },
       },
       choices = {

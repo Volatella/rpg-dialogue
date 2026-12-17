@@ -38,7 +38,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Was there something further? Speak plainly; the dead here keep better hours than the living." },
-        { id = "hello_again2", text = "Go on. I've a great deal of patience, because the work requires it." },
+        { id = "hello_again2", text = "I've a great deal of patience, because the work requires it." },
         { id = "hello_again3", when = { class = "WARLOCK" }, text = "Something more for the ledger, then?" },
       },
       choices = {
@@ -112,7 +112,7 @@ P:NPC {
     },
     contract = {
       lines = {
-        { id = "contract_1", text = "Because it is one, and a far stricter one than any I drew up in Stormwind. The circle is the witness, the shard is the seal, and the terms are whatever your will can hold; the moment it holds less, the demon reads the clause you forgot." },
+        { id = "contract_1", text = "Indeed it is, and far stricter than any I drew up in Stormwind. The circle is the witness, the shard is the seal, and the terms are whatever your will can hold; the moment it holds less, the demon reads the clause you forgot." },
       },
       choices = {
         { text = "Then what clause do most warlocks forget?", next = "contract_clause" },
@@ -230,8 +230,8 @@ P:NPC {
         { id = "hello_2", when = { class = "DRUID" }, text = "I'm Donni, dear, and oh, you're one of the ones who can be a cat, aren't you? Don't do it in here, please. It upsets the silver tabby, and the last time the tabby proposed marriage." },
       },
       again = {
-        { id = "hello_again1", text = "What else, dear? Sit down, don't mind the fur." },
-        { id = "hello_again2", text = "Go on. The kettle's nearly ready." },
+        { id = "hello_again1", text = "Sit down, dear, and don't mind the fur." },
+        { id = "hello_again2", text = "The kettle's nearly ready, so stay a while." },
         { id = "hello_again3", text = "Yes, dear? Speak up, there's purring." },
       },
       choices = {
@@ -278,7 +278,7 @@ P:NPC {
     healthy = {
       big = true,
       lines = {
-        { id = "healthy_1", text = "That's what my sister said, and she went to live in Stormwind with a husband who doesn't purr. I've a warm house and a full table and somebody pleased to see me every morning. I'd like to know what she's got that's healthier." },
+        { id = "healthy_1", text = "My sister said the same, and she went to live in Stormwind with a husband who doesn't purr. I've a warm house and a full table and somebody pleased to see me every morning. I'd like to know what she's got that's healthier." },
       },
       choices = {
         { text = "If it makes you happy, it's nobody else's business.", next = "BACK", reply = "There, now. I knew you were a sensible one. The tabby said so.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -587,7 +587,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else? The catch won't keep all day." },
-        { id = "hello_again2", text = "Go on. I can gut and talk." },
+        { id = "hello_again2", text = "Gutting fish leaves my ears free, so talk on." },
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
@@ -762,7 +762,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Anything else? Say it short; the rack needs counting." },
-        { id = "hello_again2", text = "Go on. Short, if you can." },
+        { id = "hello_again2", text = "Keep it short, if you can." },
         { id = "hello_again3", text = "Aye?" },
       },
       choices = {
@@ -939,8 +939,8 @@ P:NPC {
         { id = "hello_2", when = { questDone = TODO_QUEST("Wanted: \"Hogger\"") }, text = "Quartermaster Hudson, and you're the one who put down Hogger. I'll admit that's good news. Mind you, there'll be another just like him by harvest; there always is." },
       },
       again = {
-        { id = "hello_again1", text = "What else? We've time, probably." },
-        { id = "hello_again2", text = "Go on, I'm only counting what we've got left." },
+        { id = "hello_again1", text = "We've time for another question, probably." },
+        { id = "hello_again2", text = "Only counting what we've got left, so go ahead." },
         { id = "hello_again3", text = "Aye, what?" },
       },
       choices = {
@@ -1021,7 +1021,7 @@ P:NPC {
     },
     e3_helms = {
       lines = {
-        { id = "e3_helms_l0", text = "Because a helm is hot and heavy and makes you look like a kettle, and a young fighter would sooner look brave than be alive. I've seen three lads come through this door with kobold dents in their skulls, and each of them swore he'd never needed one before." },
+        { id = "e3_helms_l0", text = "Three lads came through this door with kobold dents in their skulls, and each of them swore he'd never needed a helm before. It's hot and heavy and makes you look like a kettle, and a young fighter would sooner look brave than be alive." },
       },
       choices = {
         { text = "Did they buy one afterwards?", next = "e3_helms2" },
@@ -1116,8 +1116,8 @@ P:NPC {
         { id = "hello_2", when = { class = { "ROGUE", "HUNTER", "DRUID" } }, text = "Veldan Lightfoot, and leather's your trade as much as mine, I see. I've jerkins, bracers and soft-soled boots, all cut for somebody who'd rather not be heard, and you may try on anything you like." },
       },
       again = {
-        { id = "hello_again1", text = "What else can I show you? I've bracers just in, and a pair of gloves that'd suit you." },
-        { id = "hello_again2", text = "Go on, friend. I can stitch and listen." },
+        { id = "hello_again1", text = "Can I show you something else? I've bracers just in, and a pair of gloves that'd suit you." },
+        { id = "hello_again2", text = "I can stitch and listen, friend, so don't let me stop you." },
         { id = "hello_again3", text = "Yes, yes, ask, friend, and I'll have measured your wrist before you've finished." },
       },
       choices = {

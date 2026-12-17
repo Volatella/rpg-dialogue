@@ -56,8 +56,8 @@ P:NPC {
           text = "So it's decided: the High Order goes to the Kirin Tor and the Sky Enclave in Dalaran. Go below, find what our ancestors lost, and bring it home, because Zephras is counting on it whether it knows so or not." },
       },
       again = {
-        { id = "h_again", text = "What else? I've letters to answer, but ask." },
-        { id = "h_again2", text = "Go on. I'd rather answer questions than write another report for the Council." },
+        { id = "h_again", text = "I've letters to answer, but ask." },
+        { id = "h_again2", text = "I'd rather answer questions than write another report for the Council." },
         { id = "h_again3", when = { faction = "Horde" }, text = "Is there more? Be brief; the High Order does not keep a Supreme Magister waiting on Horde business." },
       },
       choices = {
@@ -214,7 +214,7 @@ P:NPC {
     },
     blame = {
       lines = {
-        { id = "bl_default", key = true, text = "Because I sent him. I thought Lorthuna might be bargained with, that peace with the cult might buy us time the orders couldn't buy each other, and he went because I asked. The Windshapers frightened him, but it was my errand that put him in front of her, and I think of that every night." },
+        { id = "bl_default", key = true, text = "I sent him. I thought Lorthuna might be bargained with, that peace with the cult might buy us time the orders couldn't buy each other, and he went at my asking. The Windshapers frightened him, but it was my errand that put him in front of her, and I think of that every night." },
       },
       choices = {
         { text = "You couldn't have known what she'd do.", next = "BACK", fx = { affinity = 3, trait = { kind = 1 } } },
@@ -251,7 +251,7 @@ P:NPC {
     },
     xenclave = {
       lines = {
-        { id = "xe_default", text = "Then you've seen what the Kirin Tor have that we don't, and you've seen what we have that they don't, which is rarer. So tell me: did you bring anything useful home, or only a sore neck from staring at the ceilings?" },
+        { id = "xe_default", text = "So you've seen what the Kirin Tor have that we don't, and what we have that they don't, which is rarer. Tell me: did you bring anything useful home, or only a sore neck from staring at the ceilings?" },
       },
       choices = {
         { text = "Notes, and a good deal of them.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } },
@@ -443,7 +443,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more? I've a moment between pages." },
-        { id = "h_again2", text = "Go on, please. Talking helps me think." },
+        { id = "h_again2", text = "Please, continue. Talking helps me think." },
       },
       choices = {
         { text = "Tell me about the missing scholar.", next = "missing" },
@@ -632,7 +632,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Quickly, please, before this tincture turns the wrong shade of blue." },
-        { id = "h_again2", text = "Ask, and I'll answer while I stir." },
+        { id = "h_again2", text = "I'll answer while I stir." },
       },
       choices = {
         { text = "I'd like to train in alchemy.", next = "BUSINESS" },
@@ -849,7 +849,7 @@ P:NPC {
       choices = {
         { text = "A tailor's skill comes from honest hours at the loom.", next = "BACK", reply = "Hours and pricked fingers, yes, and you'll have plenty of both with me.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Copy a master's pattern and sell it as your own.", next = "BACK", reply = "People do, and the master always knows, believe me, because I've been that master.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "He was brave to go. Someone had to try for peace.", next = "BACK", reply = "That's what I tell myself when I pass his empty chair at the hall. It helps, a little.", fx = { align = { light = 1 } } },
+        { text = "He was brave to go. Someone had to try for peace.", next = "BACK", reply = "When I pass his empty chair at the hall, I remind myself of it. It helps, a little.", fx = { align = { light = 1 } } },
         { text = "Talking to Lorthuna was folly, and he paid for it.", next = "BACK", reply = "Perhaps, but don't say it where the Supreme Magister can hear. He sent him, and he hasn't forgiven himself.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -862,7 +862,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm only hemming." },
-        { id = "h_again2", text = "Go on; my needle can listen." },
+        { id = "h_again2", text = "My needle can listen." },
       },
       choices = {
         { text = "Did you know Belathaan Brightwish?", next = "dd_belathaan", when = { questDone = TODO_QUEST("Avenged Tenfold") } },
@@ -1042,8 +1042,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Gelia. I sit here most days because you see everyone from this step: magisters going in and out of the hall, the dockhands coming up from the skycutters, and now mainlanders, which is the best thing that's happened to this town in years." },
       },
       again = {
-        { id = "h_again", text = "What else? I've the whole day free." },
-        { id = "h_again2", text = "Go on, I love a good question." },
+        { id = "h_again", text = "The whole day's free, and I'd like to spend some of it talking." },
+        { id = "h_again2", text = "I love a good question. Try me." },
         { id = "h_again3", text = "Yes? Sit, if you like, the step's wide enough for two." },
       },
       choices = {
@@ -1104,7 +1104,7 @@ P:NPC {
       },
       choices = {
         { text = "Go. You'd love the world below the clouds.", next = "BACK", reply = "Maybe I will, one day, and I'll blame you if I fall. Winds guide you.", fx = { affinity = 1, align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "Stay. Valanaar needs people who stay.", next = "BACK", reply = "That's what I tell myself, and it's nice to hear somebody agree. I'll stay a while longer.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Stay. Valanaar needs people who stay.", next = "BACK", reply = "It's nice to hear somebody agree. I'll stay a while longer.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -1228,8 +1228,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else before the ship comes in?" },
-        { id = "h_again2", text = "Ask. I'll keep one eye on the sky." },
-        { id = "h_again3", text = "Go on. She's not due for a while yet." },
+        { id = "h_again2", text = "One eye stays on the sky, but the other's yours." },
+        { id = "h_again3", text = "She's not due for a while yet." },
       },
       choices = {
         { text = "How does a skycutter cross between worlds?", next = "crossing" },

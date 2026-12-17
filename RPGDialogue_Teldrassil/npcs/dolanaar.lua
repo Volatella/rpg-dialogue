@@ -51,7 +51,7 @@ P:NPC {
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_b = {
-      lines = { { id = "prej_b_default", text = "Then you're a better guest than many. Teldrassil remembers who treads softly, and so do I." } },
+      lines = { { id = "prej_b_default", text = "A better guest than many. Teldrassil remembers who treads softly, and so do I." } },
       choices = { { text = "Let's speak of something else.", next = "BACK" } },
     },
     prej_calm = {
@@ -72,7 +72,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Guard them, perhaps, though I would not have you pour your Light into the water, for Elune's wells answer to her alone. Stand watch by the third well if you would serve, and if whatever fouls it comes by night, let it find a shield there." } },
       choices = {
         { text = "I'll stand guard as you ask, and leave the water be.", next = "BACK", reply = "Thank you, paladin, and Elune will see the courtesy even if the water cannot. Your shield is welcome here.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If the Light can cleanse the well, I won't wait for permission.", next = "BACK", reply = "Then you will answer to the priestesses as well as to me, and they are less patient than I am. Please, leave the water be.", fx = { align = { order = -1 } } },
+        { text = "If the Light can cleanse the well, I won't wait for permission.", next = "BACK", reply = "The priestesses are less patient than I am, and you will answer to them as well as to me. Please, leave the water be.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -90,7 +90,7 @@ P:NPC {
     },
     xrogue = {
       lines = {
-        { id = "xro_default", text = "Then you would see more than I have, for I watch openly and whatever does this waits until I am gone. Keep to the shadow of the trees near the well and stay until dawn, and tell me what comes to drink." },
+        { id = "xro_default", text = "You would see more than I have, for I watch openly and whatever does this waits until I am gone. Keep to the shadow of the trees near the well and stay until dawn, and tell me what comes to drink." },
         { id = "xro_nightelf", when = { race = "NightElf" }, text = "You walk as the Sentinels' scouts do, soft on the heel. Keep to the trees beside the well and stay until dawn, and tell me what comes to drink." },
       },
       choices = {
@@ -160,8 +160,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "One who speaks with spirits. Then perhaps you will taste what I taste in the third moonwell, for the Sentinels think I fuss over nothing." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak softly near the well, for the water has heard enough loud voices since the sundering of the world." },
-        { id = "h_again2", text = "Ask what you like. The water is patient, and so am I, though my knees are less so after a night kneeling on wet stone." },
+        { id = "h_again", text = "Keep your voice soft near the well, for the water has heard enough loud voices since the sundering of the world." },
+        { id = "h_again2", text = "The water is patient, and so am I, though my knees are less so after a night kneeling on wet stone." },
       },
       choices = {
         { text = "Was Lord Melenas the one fouling the third well?", next = "dd_melenas", when = { questDone = TODO_QUEST("Twisted Hatred") } },
@@ -326,7 +326,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "They were friends to the kaldorei, gentle and wise in their way, and now they rave in the woods. Something has twisted them. My heart is heavy with it." } },
       choices = {
-        { text = "Then we should find the cause and help them if we can.", next = "BACK", reply = "Then you have a druid's heart, whatever your spirits say. Help me find the cause, and we may yet save them.", fx = { align = { honor = 1 } } },
+        { text = "Then we should find the cause and help them if we can.", next = "BACK", reply = "A druid's heart, whatever your spirits say. Help me find the cause, and we may yet save them.", fx = { align = { honor = 1 } } },
         { text = "They are lost. Defend the groves and grieve later.", next = "BACK", reply = "That may be all we can do, for now, and I will not argue it. But I will grieve them, and I hope you will too.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -344,7 +344,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Sick, though a sick bear will kill you as surely as a wicked one. Strike when they attack you and no more than that, and leave the judging to those of us who knew them before the fel moss came." } },
       choices = {
-        { text = "I'll strike only those who strike at me.", next = "BACK", reply = "Then you are a better friend to the Gnarlpine than most, paladin. That is all I ask.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll strike only those who strike at me.", next = "BACK", reply = "Paladin, that makes you a better friend to the Gnarlpine than most. That is all I ask.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A furbolg raising a club is guilty enough for me.", next = "BACK", reply = "It is guilty enough to strike, perhaps, but not guilty enough to hate. Remember they were friends once.", fx = { align = { honor = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -353,7 +353,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "If they come at you, you must, because they have stopped hearing reason and they will tear you open if you hesitate. But they were our friends once, warrior, so fight them as you would a friend who has lost his mind, and take no joy in it." } },
       choices = {
-        { text = "I'll fight them, but I won't take joy in it.", next = "BACK", reply = "Then you are the warrior I hoped you would be. Joy has no place in a fight like this.", fx = { align = { honor = 1 } } },
+        { text = "I'll fight them, but I won't take joy in it.", next = "BACK", reply = "The warrior I hoped you would be. Joy has no place in a fight like this.", fx = { align = { honor = 1 } } },
         { text = "A foe is a foe, whatever they once were.", next = "BACK", reply = "Then fight them, and I will not stop you. But I will grieve for what they were.", fx = { align = { honor = -1 } } },
         { text = "Let me take this another way, then.", next = "BACK" },
       },
@@ -364,7 +364,7 @@ P:NPC {
         { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "You know it, and with that creature of yours standing in my grove, I can guess how. I watched its kind burn Hyjal, and every root here shrinks from it, yet if you can lead me to where the fel grows thickest, I will still listen before I judge you." },
       },
       choices = {
-        { text = "I'll help you burn it out, and then I'll leave.", next = "BACK", reply = "Then you would be doing more good than I could have hoped for. Help me, and then go in peace.", fx = { align = { light = 1 } } },
+        { text = "I'll help you burn it out, and then I'll leave.", next = "BACK", reply = "That would be more good than I could have hoped for. Help me, and then go in peace.", fx = { align = { light = 1 } } },
         { text = "It's power, druid. Your fear won't keep it away.", next = "BACK", reply = "Fear has kept my people alive for ten thousand years. Power without it burned Hyjal.", fx = { align = { light = -1 } } },
         { text = "What is driving the furbolgs mad?", next = "moss" },
       },
@@ -385,7 +385,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll hunt them as I'd hunt any sick beast.", next = "BACK", reply = "Then hunt them as a sick beast is hunted, with mercy and a clean kill. That is all I ask.", fx = { align = { light = -1 } } },
-        { text = "I'll spare any I can. They didn't choose this.", next = "BACK", reply = "Then you are more than a hunter to me. Thank you, truly.", fx = { align = { light = 1 }, affinity = 2 } },
+        { text = "I'll spare any I can. They didn't choose this.", next = "BACK", reply = "Thank you, truly. You are more than a hunter to me.", fx = { align = { light = 1 }, affinity = 2 } },
         { text = "What should I look for?", next = "moss" },
       },
     },
@@ -425,8 +425,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Speak plainly, then, as I do. The Gnarlpine were never our enemies, and I would know whether your spirits can tell me what poisoned them." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak quickly, if you would; I have watched the Gnarlpine since this tree first grew, and I never saw them fall so fast." },
-        { id = "h_again2", text = "Speak, then, for the Gnarlpine won't wait on us." },
+        { id = "h_again", text = "Be quick, if you would; I have watched the Gnarlpine since this tree first grew, and I never saw them fall so fast." },
+        { id = "h_again2", text = "Hurry, then, for the Gnarlpine won't wait on us." },
       },
       choices = {
         { text = "Were the Gnarlpine ever friends?", next = "friends" },
@@ -509,7 +509,7 @@ P:NPC {
         { id = "hv_default", text = "Some of the younger druids do, and they are wrong. I have watched hunters on this island with their beasts, and a companion that will not leave its hunter's side when the Gnarlpine come is no slave, but I do worry when hunters forget to give anything back to the forest they take from." },
       },
       choices = {
-        { text = "I give back. I cull only the sick and the mad.", next = "BACK", reply = "Then you are doing a druid's work with a bow, and I am grateful.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "I give back. I cull only the sick and the mad.", next = "BACK", reply = "Culling the sick and the mad is a druid's work, done with a bow, and I am grateful.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "The forest takes care of itself. I hunt what I need.", next = "BACK", reply = "The forest on this tree is young and frightened, and it needs more care than you think.", fx = { align = { light = -1 } } },
       },
     },
@@ -638,7 +638,7 @@ P:NPC {
         { id = "rt_default", text = "Could you? The furbolgs sleep in my neighbours' beds now and they wake at a twig snapping, so if you can get in and out of my house without a fight, you're a better thief than I'd like to know about." },
       },
       choices = {
-        { text = "No one need ever know I was there.", next = "BACK", reply = "Then you are exactly what I need, and the furbolgs will never know. Thank you.", fx = { align = { honor = -1 }, affinity = 1 } },
+        { text = "No one need ever know I was there.", next = "BACK", reply = "Exactly what I need, and the furbolgs will never know. Thank you.", fx = { align = { honor = -1 }, affinity = 1 } },
         { text = "I'd rather they knew who took it back.", next = "BACK", reply = "Then they will remember you, and perhaps come looking. Be careful what you leave behind.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
       },
     },
@@ -647,7 +647,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Both, if you can, though the ones that come at you with madness in their eyes are past healing for today. Protect the groves first and leave the curing to Athridas, because he has a better chance of it than either of us." } },
       choices = {
         { text = "I'll protect the groves first, as you say.", next = "BACK", reply = "Thank you, druid. The groves were planted by hands I knew, and I would not see them trampled.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I won't give up on a furbolg just because it attacks me.", next = "BACK", reply = "Then you are braver than I am, and kinder too. Be careful, all the same.", fx = { align = { order = -1 } } },
+        { text = "I won't give up on a furbolg just because it attacks me.", next = "BACK", reply = "Braver than I am, and kinder too. Be careful, all the same.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -707,7 +707,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, young one? Ask freely, for the young always have one more question, and the old have the time to answer it." },
-        { id = "h_again2", text = "Go on, I'm listening, as patiently as the groves themselves." },
+        { id = "h_again2", text = "I'm listening, as patiently as the groves themselves." },
       },
       choices = {
         { text = "Athridas must be relieved that Ursal is gone.", next = "dd_ursal", when = { questDone = TODO_QUEST("Ursal the Mauler") } },
@@ -857,8 +857,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "None written down, but Denalan's work by Lake Al'Ameth leaves him scratched and stung more often than he admits, and Iverron lies sick near Shadowglen. The Council would never order it, so I will only say that a healer would be welcome at both." } },
       choices = {
-        { text = "I'll see to them both, for healing needs no order.", next = "BACK", reply = "Then you will be welcome in Dolanaar for as long as you like. Healing needs no order, indeed.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I heal those who pay me, the same as any trade.", next = "BACK", reply = "Then you will find few customers here, priest. The Council does not pay for mending.", fx = { align = { light = -1 } } },
+        { text = "I'll see to them both, for healing needs no order.", next = "BACK", reply = "Healing needs no order, indeed. You will be welcome in Dolanaar for as long as you like.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I heal those who pay me, the same as any trade.", next = "BACK", reply = "Few customers here, priest. The Council does not pay for mending.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -867,7 +867,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "The Council trusts what it sees done, and an oath sworn in Stormwind means little in Dolanaar until it has been kept here. Take an order and carry it through, and they will remember your name better than any vow." } },
       choices = {
         { text = "Then give me an order, and I'll see it done.", next = "BACK", reply = "Then I will give you one, and the Council will see it done. Come back when you are ready.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "My oath is to the Light, not to your Council.", next = "BACK", reply = "Then your oath is your own, and the Council will judge you by your deeds instead. That is fair.", fx = { align = { order = -1 } } },
+        { text = "My oath is to the Light, not to your Council.", next = "BACK", reply = "Your oath is your own, and the Council will judge you by your deeds instead. That is fair.", fx = { align = { order = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
     },
@@ -908,8 +908,8 @@ P:NPC {
         { id = "wsy_default", text = "The Council has no shortage of those, and most of them mean clearing timberlings from Denalan's lake, which the young ones avoid. Ask me for the dull orders, though, and I'll know you're serious." },
       },
       choices = {
-        { text = "I'll take the dull ones. Someone must.", next = "BACK", reply = "Then you are a rare warrior, and the Council will remember it. Dull orders keep the forest safe.", fx = { align = { order = 1 }, affinity = 2 } },
-        { text = "Dull orders are for other people.", next = "BACK", reply = "Then you will find the Council has little else for you. Most of our work is dull.", fx = { align = { order = -1 } } },
+        { text = "I'll take the dull ones. Someone must.", next = "BACK", reply = "A rare warrior, and the Council will remember it. Dull orders keep the forest safe.", fx = { align = { order = 1 }, affinity = 2 } },
+        { text = "Dull orders are for other people.", next = "BACK", reply = "The Council has little else for you, I fear. Most of our work is dull.", fx = { align = { order = -1 } } },
       },
     },
     xdruid = {
@@ -929,7 +929,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll do the work and ask for no thanks.", next = "BACK", reply = "Then I will thank you anyway, quietly. The Council need not know.", fx = { align = { honor = 1 } } },
-        { text = "If the Council won't have me, I'll work for coin and spite.", next = "BACK", reply = "Then you will find few who will pay you here, but I will not stop you. Work honestly, at least.", fx = { align = { honor = -1 } } },
+        { text = "If the Council won't have me, I'll work for coin and spite.", next = "BACK", reply = "Coin and spite will not buy much here, but I will not stop you. Work honestly, at least.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -954,8 +954,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and welcome. I have more orders than hands, and I sort them by which ones will get someone hurt if they wait, so perhaps your spirits can carry one or two." },
       },
       again = {
-        { id = "h_again", text = "What else? There are always more orders." },
-        { id = "h_again2", text = "Speak, and I'll find you something useful." },
+        { id = "h_again", text = "There are always more orders. Ask yours." },
+        { id = "h_again2", text = "Tell me what you need, and I'll find you something useful." },
       },
       choices = {
         { text = "Should Zenn Foulhoof be allowed to stay?", next = "op_ask" },
@@ -1009,7 +1009,7 @@ P:NPC {
       },
     },
     herbs = {
-      lines = { { id = "h2_default", text = "Then you'll see what I mean about the soil: the plants are still deciding what to be. Show Denalan whatever looks wrong to you." } },
+      lines = { { id = "h2_default", text = "You'll see what I mean about the soil: the plants are still deciding what to be. Show Denalan whatever looks wrong to you." } },
       choices = { { text = "I will.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } } },
     },
     ne_hold = {
@@ -1071,7 +1071,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than they used to, since the Gnarlpine turned and the spiders grew bold in the Webwood. I give them a bed and a hot meal, and I would sleep easier if someone who knew a prayer looked in on them now and then." } },
+      lines = { { id = "xapriest_default", text = "Far more often than they used to, since the Gnarlpine turned and the spiders grew bold in the Webwood. I give them a bed and a hot meal, and I would sleep easier if someone who knew a prayer looked in on them now and then." } },
       choices = {
         { text = "I'll look in on them before I sleep.", next = "BACK", reply = "Thank you, priest. The one by the window cries out in her sleep, so go gently with her.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'm resting tonight, and the wounded can wait for morning.", next = "BACK", reply = "They can, and you have earned your rest. Sleep well, priest.", fx = { align = { light = -1 } } },
@@ -1134,7 +1134,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "Most of them, sooner or later, and a few stay longer than they meant to because the Gnarlpine trouble them more than they say. I don't ask why they look tired, but I keep the tea hot." } },
       choices = {
-        { text = "The Gnarlpine trouble me too, and I've the claw marks to show for it.", next = "BACK", reply = "Then you are welcome here, druid, and the tea is hot. Rest those claw marks.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Gnarlpine trouble me too, and I've the claw marks to show for it.", next = "BACK", reply = "Welcome, druid, and the tea is hot. Rest those claw marks.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A druid should keep their worries and not burden your inn.", next = "BACK", reply = "Nonsense, that is what an inn is for. Sit, and tell me about it.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1294,8 +1294,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Pray, sleep, eat and think, all of it, because a roof only gets in the way of the moon. The priestesses say Elune hears you wherever you are, and I've always taken that to mean she'd rather you came outside." } },
       choices = {
-        { text = "My faith goes wherever I go, roof or no roof.", next = "BACK", reply = "Then you understand me better than most, priest. The moon is the best roof of all.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'd rather have a roof and a dry blanket than a sermon.", next = "BACK", reply = "Then you will sleep well under Keldamyr's roof, and I will sleep well under mine. Each to their own.", fx = { align = { light = -1 } } },
+        { text = "My faith goes wherever I go, roof or no roof.", next = "BACK", reply = "You understand me better than most, priest. The moon is the best roof of all.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'd rather have a roof and a dry blanket than a sermon.", next = "BACK", reply = "Keldamyr's roof for you, and mine for me, and we will both sleep well. Each to their own.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1303,8 +1303,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Anyone can learn, though you'll wake with bark printed on your back and dew in every joint. You have to stop fighting the ground and let it hold you, which I suspect is the hardest lesson there is for a paladin." } },
       choices = {
-        { text = "Then I'll learn to bear it, as I bear everything else.", next = "BACK", reply = "Then you will learn, and quickly, I think. The woods will take care of you.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll take the armor off and trust the woods instead.", next = "BACK", reply = "Then you will sleep better than you ever have. Trust them.", fx = { align = { order = -1 } } },
+        { text = "Then I'll learn to bear it, as I bear everything else.", next = "BACK", reply = "Bear it you will, and quickly, I think. The woods will take care of you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll take the armor off and trust the woods instead.", next = "BACK", reply = "Sleep, then, better than you ever have. Trust them.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -1313,7 +1313,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Easy enough, once you take the armor off and stop listening for every snapped twig. Pick a spot with your back to a trunk, count the stars through the leaves, and let the forest keep watch for a while." } },
       choices = {
         { text = "I'll trust the forest and sleep.", next = "BACK", reply = "Good, and you will wake rested for the first time in weeks. Keep the fire low, and the owls will keep watch for you.", fx = { align = { light = 1 } } },
-        { text = "I'll sleep in my armor with my sword in hand.", next = "BACK", reply = "Then you will wake stiff and tired, and the forest will laugh at you. Take it off.", fx = { align = { light = -1 } } },
+        { text = "I'll sleep in my armor with my sword in hand.", next = "BACK", reply = "Armour in bed? You will wake stiff and tired, and the forest will laugh at you. Take it off.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -1365,7 +1365,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll learn the forest's ways, then.", next = "BACK", reply = "Good. Sit still for an hour tonight and tell me what you heard; most can name three sounds, and there are thirty.", fx = { align = { order = 1 } } },
-        { text = "The forest can keep its silence. I sleep fine without it.", next = "BACK", reply = "Then you will sleep alone, and very soundly. The forest will not mind.", fx = { align = { order = -1 } } },
+        { text = "The forest can keep its silence. I sleep fine without it.", next = "BACK", reply = "Alone, then, and very soundly. The forest will not mind.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1417,7 +1417,7 @@ P:NPC {
         { text = "The elders lost everything. Show them some patience.", next = "BACK",
           reply = "I do, every time I pass his wells, and I bring him the first berries I find. Patience is easy; agreeing with him is the hard part.", fx = { align = { order = 1 } } },
         { text = "Then go. The world's too big to waste on one tree.", next = "BACK",
-          reply = "That's what I keep telling the Sentinels at the gate, and they look at me as though I'd suggested swimming to Stormwind.", fx = { align = { order = -1 } } },
+          reply = "I keep telling the Sentinels at the gate the very same, and they look at me as though I'd suggested swimming to Stormwind.", fx = { align = { order = -1 } } },
         { text = "Where would you go first?", next = "young2" },
       },
     },

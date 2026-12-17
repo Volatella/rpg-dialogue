@@ -53,8 +53,8 @@ P:NPC {
           text = "Bellowfiz says ye stocked his flier for that long trip o' his. Eleven hundred miles in a gnome's contraption, mind, an' I'd sooner drive Trollplow through a mountain." },
       },
       again = {
-        { id = "h_again", text = "What else? Trollplow's listenin' too." },
-        { id = "h_again2", text = "Go on, then, but make it quick; I've a cannon tae polish." },
+        { id = "h_again", text = "Trollplow's listenin' too, so make it a good one." },
+        { id = "h_again2", text = "Make it quick, mind; I've a cannon tae polish." },
       },
       choices = {
         { text = "Tell me about Trollplow.", next = "trollplow" },
@@ -76,7 +76,7 @@ P:NPC {
       },
     },
     trollplow_name = {
-      lines = { { id = "tn_default", text = "Because that's what she does tae Frostmane, an' they know it. One look at her comin' up the road an' they scatter like snow off a roof." },
+      lines = { { id = "tn_default", text = "Watch the Frostmane the next time she comes up the road, an' ye'll see why. One look at her an' they scatter like snow off a roof, for they know what she does tae them." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },

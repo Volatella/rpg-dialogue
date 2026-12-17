@@ -75,7 +75,7 @@ P:NPC {
     hello = {
       big = true,
       lines = { { id = "h_default", text = "I am Anachronos, and I watch over these caverns for the Timeless One. Time is a river, mortal, and my brood stands on its banks to keep it from flooding." } },
-      again = { { id = "h_again", text = "Ask, then. I have all the time there is, which is not the same as having patience." } },
+      again = { { id = "h_again", text = "I have all the time there is, which is not the same as having patience." } },
       choices = {
         { text = "What lies in the Caverns of Time?", next = "caverns" },
         { text = "You fought at the Scarab Wall?", next = "wall" },
@@ -223,7 +223,7 @@ P:NPC {
     },
     al_home = {
       lines = {
-        { id = "alh_default", narr = "She fiddles with a gear in her pocket, turning it over and over.", text = "Because Gnomeregan is full of radiation and troggs and our own people, poisoned and mad. Mekkatorque has an army of engineers for that. Out here, there's only me, and the Dunemaul took my cousin. One fight at a time." },
+        { id = "alh_default", narr = "She fiddles with a gear in her pocket, turning it over and over.", text = "One fight at a time. Mekkatorque has an army of engineers for Gnomeregan, with its radiation and troggs and our own people, poisoned and mad. Out here, there's only me, and the Dunemaul took my cousin." },
       },
       choices = {
         { text = "Do you think he's still alive?", next = "al_ho_alive" },
@@ -253,7 +253,7 @@ P:NPC {
     },
     al_ho_pay = {
       lines = {
-        { id = "alhp_default", narr = "Her eyes harden behind her goggles.", text = "That's what I keep a tally for. Every line is one less ogre on the road. When it's long enough, maybe it'll feel like enough. It hasn't yet." },
+        { id = "alhp_default", narr = "Her eyes harden behind her goggles.", text = "I keep a tally for it. Every line is one less ogre on the road. When it's long enough, maybe it'll feel like enough. It hasn't yet." },
       },
       choices = {
         { text = "Maybe it never will.", next = "BACK" },
@@ -299,7 +299,7 @@ P:NPC {
     },
     friends = {
       narr = "She runs a fingertip down the red ink without looking at it.",
-      lines = { { id = "fr_default", text = "That's what the red ink is for, you see, because red can still be scratched out and written over. Ogres take prisoners when they're feeling clever, which isn't often, but I've built my hopes on smaller odds." } },
+      lines = { { id = "fr_default", text = "It's why I use red ink, you see, because red can still be scratched out and written over. Ogres take prisoners when they're feeling clever, which isn't often, but I've built my hopes on smaller odds." } },
       choices = {
         { text = "Then hope. I'll look for them in the compound.", next = "BACK", reply = "You will? Oh, thank you, I'll keep the ink wet.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Better to grieve now than hope for nothing.", next = "BACK", reply = "Maybe, but I'm a gnome, and gnomes don't do things in the sensible order.", fx = { align = { light = -1 } } },
@@ -794,7 +794,7 @@ P:NPC {
         { text = "What was the desert like when you were young?", next = "y_young" },
         { text = "Do you ever want to see the sea?", next = "y_sea" },
         { when = { ["not"] = { questDone = TODO_QUEST("Tooga's Quest") } }, text = "What will you do when Tooga comes home?", next = "y_tooga" },
-        { text = "I can talk to animals a little.", next = "BACK", when = { class = "HUNTER" }, reply = "Then you know Torta is not an animal. Torta is a turtle. There is a difference." },
+        { text = "I can talk to animals a little.", next = "BACK", when = { class = "HUNTER" }, reply = "Torta is not an animal. Torta is a turtle. There is a difference." },
         { text = "Are there other turtles out here?", next = "w9_turtles" },
         { when = { ["not"] = { questDone = TODO_QUEST("Tooga's Quest") } }, text = "I'll look out for him.", next = "END" },
         { when = { questDone = TODO_QUEST("Tooga's Quest") }, text = "Tell Tooga I said hello, Torta.", next = "END" },
@@ -853,7 +853,7 @@ P:NPC {
       },
     },
     xdruid = {
-      lines = { { id = "xxdruid_d", text = "Then you know how it is. The shell is heavy, the desert is hot and Tooga is foolish. Torta is glad someone understands." } },
+      lines = { { id = "xxdruid_d", text = "So you know how it is. The shell is heavy, the desert is hot and Tooga is foolish. Torta is glad someone understands." } },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -1067,7 +1067,7 @@ P:NPC {
         { id = "x8_young_2", when = { race = "Tauren" }, text = "That they learn to walk slowly, as our grandmothers did across the plains. The young run toward the fight and the next horizon and miss what the Earth Mother says. Tell me, child of the herds, do you walk or do you run?" },
       },
       choices = {
-        { text = "I walk. The land has much to say.", next = "BACK", reply = "Then you are already wiser than I was at your age.", fx = { trait = { kind = 1 } } },
+        { text = "I walk. The land has much to say.", next = "BACK", reply = "Walk, then. Already wiser than I was at your age.", fx = { trait = { kind = 1 } } },
         { text = "I run. There's too much to do.", next = "BACK", reply = "Then run, child, but stop now and then, or you will arrive with nothing.", fx = { trait = { brave = 1 } } },
         { text = "Which did you do, Elder?", next = "x8_young2" },
       },
@@ -1119,7 +1119,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Ragetotem, an elder of my people, and for the Lunar Festival I stand in this desert as the ancestors ask. Those who seek the elders carry honour from one to the next." } },
-      again = { { id = "h_again", text = "Ask, child. There is no hurry in the desert, only heat." } },
+      again = { { id = "h_again", text = "There is no hurry in the desert, child, only heat." } },
       choices = {
         { text = "Why would the ancestors send you to the desert?", next = "desert" },
         { text = "I've come to honour you, elder.", next = "honour", when = { questActive = TODO_QUEST("Ragetotem the Elder") } },
@@ -1295,7 +1295,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Prospector Gunstan, o' the Explorers' League. I've been watchin' these great gates for months, waitin' for some way to open 'em, an' writin' down every scratch on these statues." } },
-      again = { { id = "h_again", text = "What else, then? I've nothin' but time an' sand." }, { id = "h_again2", text = "Go on, ask! It's grand to hear a voice that isn't mine." } },
+      again = { { id = "h_again", text = "Anythin' more? I've nothin' but time an' sand." }, { id = "h_again2", text = "It's grand to hear a voice that isn't mine!" } },
       choices = {
         { text = "What lies behind the gates?", next = "gates" },
         { text = "Why does the League care about this place?", next = "league" },
@@ -1426,7 +1426,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "Rumsen Fizzlebrack, Steamwheedle Cartel, Department of Second Chances. Anybody who's made the goblins of Tanaris mad can come to me and work it off, see, because grudges are bad for business and so's an empty warehouse." } },
-      again = { { id = "h_again", text = "What else, buddy? Time is money, and you're spendin' mine." }, { id = "h_again2", text = "Talk to me, pal. I'm listening, and I'm billing." } },
+      again = { { id = "h_again", text = "Time is money, buddy, and you're spendin' mine." }, { id = "h_again2", text = "Talk to me, pal. I'm listening, and I'm billing." } },
       choices = {
         { text = "How do I get back in the Cartel's good books?", next = "how" },
         { text = "Why do you need mageweave and flux?", next = "materials" },
@@ -1487,7 +1487,7 @@ P:NPC {
       choices = { { text = "Point taken. Something else.", next = "BACK" } },
     },
     war = {
-      lines = { { id = "w_default", text = "That's what I like to see! Every bolt of cloth is another sail, every bit of flux is another cannon, and every cannon is one less pirate. Keep it coming!" } },
+      lines = { { id = "w_default", text = "Now that's what I like to see! Every bolt of cloth is another sail, every bit of flux is another cannon, and every cannon is one less pirate. Keep it coming!" } },
       choices = { { text = "I'll keep at it.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -1552,7 +1552,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep quiet. That information gets people killed.", next = "BACK", reply = "Ugh. You sound like my mother. Fine. I'll keep it shut.", fx = { align = { light = 1 } } },
-        { text = "Sell it. Information is your trade.", next = "BACK", reply = "That's what I was thinking. Shame about the caravans, but a girl has to eat.", fx = { align = { light = -1 } } },
+        { text = "Sell it. Information is your trade.", next = "BACK", reply = "I was thinking the same. Shame about the caravans, but a girl has to eat.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1611,7 +1611,7 @@ P:NPC {
       },
     },
     xcomplain = {
-      lines = { { id = "xxcomplain_d", text = "Because the Cartel takes a cut of everything, and complaining to the Cartel is like complaining to the sun. Some say that's fair trade, and some say it's robbery in a nice hat." } },
+      lines = { { id = "xxcomplain_d", text = "Complaining to the Cartel is like complaining to the sun, and who else would they complain to? The Cartel takes a cut of everything. Some say that's fair trade, and some say it's robbery in a nice hat." } },
       choices = {
         { text = "A market's a market. They earned their prices.", next = "BACK", reply = "Spoken like a goblin. Noggenfogger would buy you a drink, if he bought anyone drinks.", fx = { align = { order = 1 } } },
         { text = "It's robbery. Someone should stand up to them.", next = "BACK", reply = "Careful saying that too loud. The bruisers have very good hearing.", fx = { align = { order = -1 } } },

@@ -117,7 +117,7 @@ P:NPC {
       lines = { { id = "xpt_priest_default", text = "Tell them to sleep when they can and eat before they pray, because a healer who falls in the road heals nobody, and I've watched good priests burn out in a single season at Hillsbrad. And tell them that the ones they couldn't save were never theirs to save; I wish someone had told me that sooner." } },
       choices = {
         { text = "Wise words. A healer must look after themselves too.", next = "BACK", reply = "Yes, and it's the hardest lesson of all for the young ones, who think exhaustion is a kind of devotion.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "A healer's duty doesn't stop for sleep while people bleed.", next = "BACK", reply = "Then you'll learn it the way I did, at the bottom of a ditch with your hands shaking. I hope someone's there to pick you up when you do.", fx = { align = { order = 1 } } },
+        { text = "A healer's duty doesn't stop for sleep while people bleed.", next = "BACK", reply = "I learned otherwise at the bottom of a ditch with my hands shaking, and so will you. I hope someone's there to pick you up when you do.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -159,7 +159,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Too well, and for the wrong war. They teach you to hold a line against the Scourge, then they teach you the line runs through every village that won't wear the tabard, and by then you're too disciplined to ask why." } },
       choices = {
         { text = "Discipline is no sin. It depends who's giving the orders.", next = "BACK", reply = "Perhaps, but I gave myself to men who'd long since stopped deserving it, and discipline didn't save a single village from us.", fx = { align = { order = 1 } } },
-        { text = "A soldier who can't refuse an order is only a weapon.", next = "BACK", reply = "That's what I became, and I'm still learning how to be a man again. Some days it goes better than others.", fx = { align = { order = -1 } } },
+        { text = "A soldier who can't refuse an order is only a weapon.", next = "BACK", reply = "A weapon is what I became, and I'm still learning how to be a man again. Some days it goes better than others.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Raleigh.", next = "BACK" },
       },
     },
@@ -224,7 +224,7 @@ P:NPC {
       },
       choices = {
         { text = "The Light belongs to everyone, not only to men.", next = "BACK",
-          reply = "That's what Uther's paladins believed, and it's what I believe again now. It took me longer than it should have.",
+          reply = "Uther's paladins believed so, and I believe it again now. It took me longer than it should have.",
           fx = { align = { light = 1 }, opinion = { scarlet_crusade = "hate" } } },
         { text = "The Crusade's methods are cruel, but trusting only our own is sense.", next = "BACK",
           reply = "That's how it begins, friend, and I'd ask you to remember you said it. I said much the same, once, before I went to the Monastery.",
@@ -279,7 +279,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask away; I've stopped keeping secrets for them." },
-        { id = "h_again2", text = "Go on, the road's quiet tonight, apart from the wolves and my stomach." },
+        { id = "h_again2", text = "The road's quiet tonight, apart from the wolves and my stomach. Speak your mind." },
       },
       choices = {
         { text = "You don't seem like a man who left the Crusade lightly.", next = "left" },
@@ -363,7 +363,7 @@ P:NPC {
       },
     },
     anton_tell = {
-      lines = { { id = "at_default", text = "Then you tell him. He'll believe it from someone who's walked the path he sent them down. From me it would only sound like a deserter's excuse." } },
+      lines = { { id = "at_default", text = "Tell him yourself. He'll believe it from someone who's walked the path he sent them down. From me it would only sound like a deserter's excuse." } },
       choices = {
         { text = "Is anything in the Crusade still worth saving?", next = "opn_crusade" },
         { text = "I'll tell him.", next = "BACK", fx = { affinity = 2, flag = { set = "scarlet_tell_anton" } } },
@@ -385,7 +385,7 @@ P:NPC {
       },
     },
     refugee = {
-      lines = { { id = "r_default", text = "Then you know how it was at the start, with everyone afraid of everyone. The Crusade made a faith of that fear, so don't let anyone make one of yours." } },
+      lines = { { id = "r_default", text = "At the start, everyone was afraid of everyone. The Crusade made a faith of that fear, so don't let anyone make one of yours." } },
       choices = {
         { text = "I won't.", next = "BACK", reply = "Good, because you'll be tempted, and so was I. Fear is a terrible teacher and a worse priest.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Fear kept me alive back then, and I'll keep it.", next = "BACK", reply = "Keep it, then, but keep it on a leash. I let mine off the leash once, in the Crusade, and I still see the faces.", fx = { align = { light = -1 } } },

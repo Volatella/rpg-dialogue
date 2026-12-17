@@ -99,7 +99,7 @@ P:NPC {
       again = {
         { id = "h_again", text = "Anything else, friend? I've all day, and I've had all day for years." },
         { id = "h_again2", text = "Still here? Wonderful, because company's free." },
-        { id = "h_again3", text = "Go on, ask me something else. The auctioneers won't need my opinion until the evening rush." },
+        { id = "h_again3", text = "Something else? The auctioneers won't need my opinion until the evening rush." },
         { id = "h_again_night", when = { timeOfDay = "night" }, text = "What else, then? The lamplighter won't be round again for an hour, so it's just you, me and the canal." },
       },
       choices = {
@@ -260,7 +260,7 @@ P:NPC {
       choices = { { text = "I'll tell them you asked after them.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } } },
     },
     f_goodbye = {
-      lines = { { id = "fg_default", text = "Because I left in the night, friend, and that's as much of that story as you'll get without a better reason than curiosity. Ask me some other time, when I've had something to eat." } },
+      lines = { { id = "fg_default", text = "I left in the night, friend, and that's as much of that story as you'll get without a better reason than curiosity. Ask me some other time, when I've had something to eat." } },
       choices = { { text = "I'll ask again another day.", next = "BACK", fx = { affinity = 1 } } },
     },
     f_moonbrook = {
@@ -379,8 +379,8 @@ P:NPC {
         { id = "lv_night", when = { timeOfDay = "night" }, text = "Nights are the hard part, friend, nights and winters. In the day there's the begging and the shining and the stories, and at night there's only the canal and the cat." },
       },
       again = {
-        { id = "lv_again", text = "What else would you like to know about the beggar's trade? It's not secret, it's just not popular." },
-        { id = "lv_again2", text = "Go on, ask. I've given lessons to cheaper folk than you." },
+        { id = "lv_again", text = "There's more to the beggar's trade if you want it. It's not secret, it's just not popular." },
+        { id = "lv_again2", text = "Another question? I've given lessons to cheaper folk than you." },
       },
       choices = {
         { text = "The occasional miracle?", next = "lv_blind" },
@@ -631,7 +631,7 @@ P:NPC {
       lines = { { id = "di_default", text = "Who doesn't! I see the whole Trade District from this step, friend: the auction house, the Gilded Rose, the cheese shop, the canal and the little orphans who rob me. Ask about anyone you like." } },
       again = {
         { id = "di_again", text = "Who else? Everyone passes this step sooner or later, even the ones who pretend they don't see me." },
-        { id = "di_again2", text = "Go on, name a door and I'll tell you what goes in and out of it." },
+        { id = "di_again2", text = "Name a door and I'll tell you what goes in and out of it." },
       },
       choices = {
         { text = "The auction house seems to do good business.", next = "d_auction" },
@@ -660,7 +660,7 @@ P:NPC {
       lines = { { id = "das_default", text = "Honest, is it? Honest the way a scale is honest, friend, as long as you don't ask who made the weights. I don't begrudge them, mind, they tip better than the nobles." } },
       choices = {
         { text = "Fair trade needs rules. They keep the market straight.", next = "BACK", reply = "They do, friend, and they keep my pockets crooked. Still, I'll grant you the auctioneers don't cheat, they just charge for it.", fx = { align = { order = 1 } } },
-        { text = "A market with a toll on every coin is a racket.", next = "BACK", reply = "That's what I said, friend, though not so loud, because one of them throws me a copper on Fridays.", fx = { align = { order = -1 } } },
+        { text = "A market with a toll on every coin is a racket.", next = "BACK", reply = "Said as much myself, friend, though not so loud, because one of them throws me a copper on Fridays.", fx = { align = { order = -1 } } },
       },
     },
     d_rose = {
@@ -768,7 +768,7 @@ P:NPC {
       },
     },
     d_gnomes2 = {
-      lines = { { id = "dg2_default", text = "That's what I told myself, friend, sitting next to him, and it made me feel worse and better at the same time. He'd lost a whole city and he was still building stoves, and I'd lost forty acres and I was still sulking." } },
+      lines = { { id = "dg2_default", text = "I told myself the same, friend, sitting next to him, and it made me feel worse and better at the same time. He'd lost a whole city and he was still building stoves, and I'd lost forty acres and I was still sulking." } },
       choices = { { text = "You're not sulking, Topper. You're surviving.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 }, learn = { "gnomeregan" } } } },
     },
 
@@ -780,7 +780,7 @@ P:NPC {
       lines = { { id = "nw_default", text = "Ah, now you've found my real trade, friend, because nobody tells a beggar anything and everybody says it in front of one. Ask me about the king, Westfall, the Stockade, Redridge or the masons, and I'll tell you what the step has heard." } },
       again = {
         { id = "nw_again", text = "More news? It's a busy week on the step, friend." },
-        { id = "nw_again2", text = "What else would you like to hear? I've half of what the guards say and all of what the washerwomen say." },
+        { id = "nw_again2", text = "I've half of what the guards say and all of what the washerwomen say, so pick your gossip." },
       },
       choices = {
         { text = "People talk about the king a lot, I notice.", next = "n_king" },
@@ -1002,7 +1002,7 @@ P:NPC {
       choices = { { text = "I'm sorry. Tell me about her, then.", next = "f_elsie" } },
     },
     o_lordaeron = {
-      lines = { { id = "olo_default", text = "Then you've lost more than me, friend, a whole kingdom where I lost a field. There's a few of your folk on the canal, come down from the north with nothing and talking about the dead walking, and nobody here quite believes them." } },
+      lines = { { id = "olo_default", text = "You've lost more than me, friend, a whole kingdom where I lost a field. There's a few of your folk on the canal, come down from the north with nothing and talking about the dead walking, and nobody here quite believes them." } },
       choices = {
         { text = "They should believe them. I've seen it.", next = "o_lordaeron2" },
         { text = "Do you help them, out here?", next = "o_lordaeron2" },
@@ -1013,7 +1013,7 @@ P:NPC {
       choices = { { text = "That's more help than most give.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } } },
     },
     o_gnomeregan = {
-      lines = { { id = "og_default", text = "Then you're one of the stove-builders, friend, and I've a debt to your people, or a burn, depending how you look at it. Do you think you'll ever get it back, your city?" } },
+      lines = { { id = "og_default", text = "One of the stove-builders! I've a debt to your people, friend, or a burn, depending how you look at it. Do you think you'll ever get it back, your city?" } },
       choices = {
         { text = "We will. Gnomeregan will be ours again.", next = "o_gnomeregan2", fx = { align = { light = 1 } } },
         { text = "No. Some things are gone for good.", next = "o_gnomeregan2", fx = { align = { light = -1 } } },
@@ -1082,8 +1082,8 @@ P:NPC {
     k_horde = {
       big = true,
       lines = {
-        { id = "kho_default", text = "Because I've nothing for you to take, friend, and nothing left to burn. I ran from your sort once, and I've run from my own sort since, and you get tired of running at my age." },
-        { id = "kho_orc", when = { race = "Orc" }, text = "Because I've nothing left to burn, friend. I ran from an orc with a pitchfork in my hands in the First War, and now one's standing on my step being polite, and I'd like to see how the story ends." },
+        { id = "kho_default", text = "What would they find? I've nothing for you to take, friend, and nothing left to burn. I ran from your sort once, and I've run from my own sort since, and you get tired of running at my age." },
+        { id = "kho_orc", when = { race = "Orc" }, text = "I've nothing left to burn, friend. I ran from an orc with a pitchfork in my hands in the First War, and now one's standing on my step being polite, and I'd like to see how the story ends." },
       },
       choices = {
         { text = "The old wars were wrong. We are not that Horde now.", next = "k_horde2", fx = { align = { light = 1 } } },
@@ -1099,7 +1099,7 @@ P:NPC {
       },
     },
     k_forsaken = {
-      lines = { { id = "kf_default", text = "Because you look the way I feel some mornings, friend, and I've never had the heart to flinch at a mirror. Were you a farmer, before? You've got the shoulders of {g:a man|a woman} who hauled sacks." } },
+      lines = { { id = "kf_default", text = "You look the way I feel some mornings, friend, and I've never had the heart to flinch at a mirror. Were you a farmer, before? You've got the shoulders of {g:a man|a woman} who hauled sacks." } },
       choices = {
         { text = "I was. In Lordaeron, before the plague.", next = "k_forsaken2" },
         { text = "I don't remember what I was.", next = "k_forsaken2" },
@@ -1292,7 +1292,7 @@ P:NPC {
       },
       fail = {
         { id = "f1", text = "Friend, I've slept under a bridge through six winters and been moved along by every guard in the city. You'll need something worse than a scowl to frighten Topper McNabb." },
-        { id = "f2", text = "Go on and shout, then, with the whole street watching you bully a beggar. I've nothing left to lose, and you've a good name that you're spending." },
+        { id = "f2", text = "Shout, then, with the whole street watching you bully a beggar. I've nothing left to lose, and you've a good name that you're spending." },
       },
     },
   },

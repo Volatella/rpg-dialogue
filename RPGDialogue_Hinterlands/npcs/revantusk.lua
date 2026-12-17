@@ -94,7 +94,7 @@ P:NPC {
     },
     xcl_zg = {
       big = true,
-      lines = { { id = "xcl_zg_default", text = "Then you done what the old empires never could. Hakkar ate the Gurubashi from the inside once already, and they drove his priests out to save themselves, and if the Vilebranch had ever got his blood in their bowls, they'd have come down on Revantusk with a god at their backs. I be owin' you twice now." } },
+      lines = { { id = "xcl_zg_default", text = "You done what the old empires never could. Hakkar ate the Gurubashi from the inside once already, and they drove his priests out to save themselves, and if the Vilebranch had ever got his blood in their bowls, they'd have come down on Revantusk with a god at their backs. I be owin' you twice now." } },
       choices = {
         { text = "The Zandalari called for help, and honour said to answer.", next = "BACK", reply = "Ya, honour, and de Zandalari will remember it. You make dis old Primal proud, mon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Honour had nothing to do with it. I went for the city's treasures.", next = "BACK", reply = "Ha! At least you be honest about it, mon. De loa don't care why, so long as Hakkar stay dead.", fx = { align = { honor = -1 } } },
@@ -188,8 +188,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A dead one wit' the Light, comin' to Revantusk. The Amani fought the humans and the elves and their holy men for longer than anyone remember, and now a Light-bearer stand in my village and call me ally, so the world be very strange these days." },
       },
       again = {
-        { id = "h_again", text = "What else you need, den? Say it quick." },
-        { id = "h_again2", text = "Go on. The tide be comin' in, but I can listen." },
+        { id = "h_again", text = "You need somethin' more, den? Say it quick." },
+        { id = "h_again2", text = "De tide be comin' in, but I can listen." },
         { id = "h_again3", when = { questDone = TODO_QUEST("Return to Primal Torntusk") }, text = "Ask what you want, friend of Revantusk. I be listenin'." },
       },
       choices = {
@@ -258,7 +258,7 @@ P:NPC {
       },
     },
     raid_spies = {
-      lines = { { id = "rs_default", text = "Because they watched us for many moons, the same way my spies be watchin' them now. Trolls been doin' this to each other since before your grandfather's grandfather was born." } },
+      lines = { { id = "rs_default", text = "Same as my spies be watchin' them now, they watched us for many moons. Trolls been doin' this to each other since before your grandfather's grandfather was born." } },
       choices = {
         { text = "What do your spies say?", next = "raid_hexx" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -284,7 +284,7 @@ P:NPC {
     },
     tribes = {
       big = true,
-      lines = { { id = "tb_default", text = "Because we kept faith. When the old Horde broke, the Witherbark and Vilebranch ran home and spat on the orcs, but we could not forget who we fought beside. So now they call us weaklings, and we call them traitors, and only one of us be right." } },
+      lines = { { id = "tb_default", text = "Only one of us be right, and it be us. When the old Horde broke, the Witherbark and Vilebranch ran home and spat on the orcs, but we could not forget who we fought beside. We kept faith and they did not, so now they call us weaklings, and we call them traitors." } },
       choices = {
         { text = "Couldn't you have freed the orcs?", next = "tribes_camps" },
         { text = "I'd take ten loyal Revantusk over a hundred Vilebranch.", next = "BACK", reply = "Ya, and ten loyal be all we got, mon. Ten be enough to hold dis beach, most days, and de Vilebranch know it.", fx = { align = { honor = 1 }, affinity = 2 } },
@@ -593,8 +593,8 @@ P:NPC {
           text = "Primal Torntusk tells me Hexx is dead and her altar at Jintha'Alor stands empty. I've hunted the Hinterlands for years, and I'll say plainly I never got that close to her." },
       },
       again = {
-        { id = "h_again", text = "What else you be needin', hunter?" },
-        { id = "h_again2", text = "Speak, then. The beasts be quiet for now." },
+        { id = "h_again", text = "You be needin' somethin' more, hunter?" },
+        { id = "h_again2", text = "De beasts be quiet for now, so talk." },
       },
       choices = {
         { text = "Do the spirits of the wilds favor the hunter or the hunted?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -643,8 +643,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because a beast know what belong in the wild and what don't, and your little demon don't belong anywhere in this world. I don't judge a weapon by how it smell, but I judge the hunter by how tight the hunter hold the leash." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because a beast know what belong in the wild and what don't, and look how my wolves all backin' away from that thing by your side. I don't judge a weapon by how it smell, but I judge the hunter by how tight the hunter hold the leash, so you hold it tighter." },
+        { id = "xlock_default", text = "I judge the hunter by how tight he hold the leash, not the weapon by how it smell. A beast know what belong in the wild and what don't, and your little demon don't belong anywhere in this world." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Look how my wolves all backin' away from that thing by your side. A beast know what belong in the wild and what don't. I don't judge a weapon by how it smell, but I judge the hunter by how tight the hunter hold the leash, so you hold it tighter." },
       },
       choices = {
         { text = "I hold the leash tight. It obeys me.", next = "BACK", reply = "Tight, ya, and keep it tighter near my beasts, mon. Dey don't like it.", fx = { affinity = 1, align = { order = 1 } } },
@@ -763,7 +763,7 @@ P:NPC {
   start = "hello",
   nodes = {
     prej = {
-      lines = { { id = "prej_default", text = "Because the dead belong to Bwonsamdi, and you walked away from him without payin' the toll. It isn't you I mind so much, mon; it's the bad luck that follows a debt like that." } },
+      lines = { { id = "prej_default", text = "It isn't you I mind so much, mon; it's the bad luck that follows you. The dead belong to Bwonsamdi, and you walked away from him without payin' the toll." } },
       choices = {
         { text = "Death took everything from me. I owe it nothing more.", next = "BACK", reply = "Bwonsamdi don't care what you feel you owe, mon. He keep his own ledger.", fx = { align = { light = -1 } } },
         { text = "Then I'll pay my debt in the living I protect.", next = "BACK", reply = "Ya, dat be a better answer, mon. Bwonsamdi might even smile at dat.", fx = { align = { light = 1 } } },
@@ -909,7 +909,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Somethin' more? Ask, mon; de spirits be listenin', and so be Yayo'jin." },
-        { id = "h_again2", text = "Ask, mon, and don't step on the candles." },
+        { id = "h_again2", text = "Don't step on the candles, mon, and tell me what you need." },
       },
       choices = {
         { text = "Who are the Vilebranch?", next = "vilebranch" },
@@ -1083,7 +1083,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the sea teach you to wait, mon, and a warrior who learn to wait swing at the right time instead of the first time. The snapjaws know it already, which be why they steal my bait and I never catch them." } },
+      lines = { { id = "xwarcl_default", text = "Ask the snapjaws, mon; they steal my bait and I never catch them. They learned what the sea teach, which be to wait. A warrior who learn to wait swing at the right time instead of the first time." } },
       choices = {
         { text = "There's wisdom in that. Patience wins more than fury.", next = "BACK", reply = "Ya, it do, mon. Sit here one whole mornin' and catch nothin', and you learn more about patience dan any war ever teach you.", fx = { align = { order = 1 } } },
         { text = "Waiting is for fishermen. A warrior strikes first.", next = "BACK", reply = "Strike first and strike wrong, mon. De sea teach dat too.", fx = { align = { order = -1 } } },
@@ -1150,8 +1150,8 @@ P:NPC {
           text = "You drown, mon, I can see it on you. De sea take everybody once, but she give you back, so maybe she don't like de taste of you." },
       },
       again = {
-        { id = "h_again", text = "What else you need, mon? The fish be patient with us." },
-        { id = "h_again2", text = "Go on, I be listenin' and fishin' both." },
+        { id = "h_again", text = "The fish be patient with us, mon, so take your time." },
+        { id = "h_again2", text = "I be listenin' and fishin' both, mon." },
       },
       choices = {
         { text = "Do you ever thank the water for what you catch, Katoom?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1348,7 +1348,7 @@ P:NPC {
           text = "You bring the old Elder home from the Vilebranch! Lard was so happy Lard ate two dinners, and then a third one for the Elder, because the Elder was too busy tellin' stories." },
       },
       again = {
-        { id = "h_again", text = "What else little one want? Lard listenin'." },
+        { id = "h_again", text = "Little one want more? Lard listenin'." },
         { id = "h_again2", text = "You still here, and that good, because Lard like company." },
       },
       choices = {
@@ -1562,8 +1562,8 @@ P:NPC {
           text = "Markhor says you brought him the savages he was after, and he's been in a good enough mood to bring me his spears to sharpen instead of sharpening them on his own. That's practically a gift, from him." },
       },
       again = {
-        { id = "h_again", text = "Speak, then, but these borrowed tools make me short of temper, so keep it plain." },
-        { id = "h_again2", text = "Ask away; I can talk and hammer at once." },
+        { id = "h_again", text = "These borrowed tools make me short of temper, so keep it plain." },
+        { id = "h_again2", text = "I can talk and hammer at once." },
       },
       choices = {
         { text = "Can you mend a warrior's armor, Slagtree?", next = "xhwar", when = { class = "WARRIOR", race = { "Orc", "Troll", "Tauren", "Scourge" } } },
@@ -1813,8 +1813,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin, mon! The dwarves at Aerie Peak think the Light belong to the Alliance, so imagine their faces when a dead one come down the mountain shinin'." },
       },
       again = {
-        { id = "h_again", text = "What else you need, mon? Talk fast now." },
-        { id = "h_again2", text = "Go on. I be thinkin' up the next message anyway." },
+        { id = "h_again", text = "Talk fast now, mon." },
+        { id = "h_again2", text = "I be thinkin' up the next message anyway." },
       },
       choices = {
         { text = "Would you set the spirits against the Wildhammer, Otho?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -1992,7 +1992,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Every time we fly west past Aerie Peak, though the riders keep high and the gryphons don't like the cold up there. A spellcaster riding with us makes the dwarves think twice, because they're happy to shoot at a wind rider but they don't like being shot back at." } },
       choices = {
         { text = "I'll fly escort, and fight only if they strike first.", next = "BACK", reply = "Good. The Wildhammer patrols watch for a rider who turns toward them, so keep your beast's head pointed down the coast and they'll mostly let you be.", fx = { align = { honor = 1 } } },
-        { text = "I'll knock a few gryphons down before they get the chance.", next = "BACK", reply = "Then you'll start a war over the Hinterlands, and the Primal will have your head. Mind yourself.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "I'll knock a few gryphons down before they get the chance.", next = "BACK", reply = "You'll start a war over the Hinterlands, and the Primal will have your head. Mind yourself.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -2030,7 +2030,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Be quick, and keep your shadow off the water; the line's twitching." },
-        { id = "h_again2", text = "Speak up, but quietly." },
+        { id = "h_again2", text = "Say it, but quietly." },
       },
       choices = {
         { text = "Do the sea spirits mind you fishing between flights, Gorkas?", next = "xhsham", when = { class = "SHAMAN" } },

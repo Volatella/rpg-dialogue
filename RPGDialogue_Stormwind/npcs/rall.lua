@@ -63,15 +63,15 @@ P:NPC {
       choices = { { text = "I have another question for you, my lord.", next = "BACK" } },
     },
     op_silverhand_4 = {
-      lines = { { id = "op_silverhand_r4", text = "Then you'll serve it alone, and alone is how good paladins become strange ones. I hope you prove me wrong, and I'll pray on it." } },
+      lines = { { id = "op_silverhand_r4", text = "Alone, then, and alone is how good paladins become strange ones. I hope you prove me wrong, and I'll pray on it." } },
       choices = { { text = "Let's speak of something else, my lord.", next = "BACK" } },
     },
     xpt_rall = {
       big = true,
-      lines = { { id = "xpt_rall_default", text = "Because pride tells you to stand in front of every blow, and the Light has no need of your pride. A company where one person insists on bearing everything loses that person first, and then everyone else after." } },
+      lines = { { id = "xpt_rall_default", text = "Pride tells you to stand in front of every blow, and the Light has no need of your pride. A company where one person insists on bearing everything loses that person first, and then everyone else after." } },
       choices = {
         { text = "We each bear our share, as a company should.", next = "BACK", reply = "Good. Remember that when you're bleeding and someone else steps forward, because letting them is its own kind of courage.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'd take every blow myself, whatever anyone says.", next = "BACK", reply = "Then you'll die young, and some squire will carry your shield home. Think on that before you take your next blow alone.", fx = { align = { order = -1 } } },
+        { text = "I'd take every blow myself, whatever anyone says.", next = "BACK", reply = "You'll die young, and some squire will carry your shield home. Think on that before you take your next blow alone.", fx = { align = { order = -1 } } },
         { text = "I'll ask about something else.", next = "BACK" },
       },
     },
@@ -80,7 +80,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "Service without reward. If your spirits demand the same, we may be closer than either of us thinks." } },
       choices = {
         { text = "Service without reward is the truest kind, Duthorian.", next = "BACK", reply = "We may be closer than I thought, then. Go well, and serve your spirits as honestly as I try to serve the Light.", fx = { align = { light = 1 } } },
-        { text = "Even spirits expect something back. Nothing's free.", next = "BACK", reply = "Then your spirits and I disagree, and I'll leave you to settle that with them. The Light asks nothing, and that is its hardest demand.", fx = { align = { light = -1 } } },
+        { text = "Even spirits expect something back. Nothing's free.", next = "BACK", reply = "Your spirits and I disagree, and I'll leave you to settle that with them. The Light asks nothing, and that is its hardest demand.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -99,7 +99,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I think every gift asks a debt, and yours is heavier than many, because you're given the strength of the wild and must answer to the wild for how you use it. I'd not want to be tested by a forest, I'll tell you that." } },
       choices = {
-        { text = "Every gift is a debt, and I mean to repay mine.", next = "BACK", reply = "Then you've answered better than most paladins I've trained. Go and pay it in the open.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Every gift is a debt, and I mean to repay mine.", next = "BACK", reply = "A better answer than most paladins I've trained could give. Go and pay it in the open.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "My gifts are mine. I owe nobody for them.", next = "BACK", reply = "Mine, you say? I've heard paladins say the same of the Light, and none of them kept it long.", fx = { align = { honor = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -108,7 +108,7 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "The Light has a use for anyone willing to stand where they're needed, and some of the bravest people I've known worked in the dark. It asks you the same thing it asks a paladin, which is who your work protects." } },
       choices = {
-        { text = "My work protects people who can't protect themselves.", next = "BACK", reply = "Then you and I serve the same thing, whatever we call it. I'll not ask you how.", fx = { align = { honor = 1 } } },
+        { text = "My work protects people who can't protect themselves.", next = "BACK", reply = "We serve the same thing, you and I, whatever we call it. I'll not ask you how.", fx = { align = { honor = 1 } } },
         { text = "My work protects me, Rall. That's enough for now.", next = "BACK", reply = "For now, perhaps. Come back when it isn't enough, and we'll talk again.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -184,8 +184,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I test paladins, not shamans, but the Light is a debt owed to people who can't repay it. I wonder what your spirits ask." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it straight." },
-        { id = "h_again2", text = "Go on; I've time for questions, though not for excuses." },
+        { id = "h_again", text = "Put it straight, and I'll answer straight." },
+        { id = "h_again2", text = "I've time for questions, though not for excuses." },
       },
       choices = {
         { text = "The Forsaken deserve the Light as much as anyone.", next = "BACK", reply = "That is a generous thought, and I'm not certain the Light agrees. But I'll pray on it.", fx = { align = { light = 1 } } }, -- dp_stance
@@ -232,14 +232,14 @@ P:NPC {
       lines = { { id = "bw_default", text = "Brave men without compassion are how good orders become cruel ones. You've heard what the Scarlet Crusade does in the north, I take it.",
         fx = { learn = { "scarlet_crusade" } } } },
       choices = {
-        { text = "I've heard.", next = "BACK", reply = "Then you understand why I ask. Never let the Light become an excuse for cruelty.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
+        { text = "I've heard.", next = "BACK", reply = "So you understand why I ask. Never let the Light become an excuse for cruelty.", fx = { align = { light = 1 }, trait = { cautious = 1 } } },
         { text = "Someone has to burn out the plague, compassion or not.", next = "BACK", reply = "That is precisely what they say, and that is why I fear them. Watch yourself, and remember why you took up the hammer.", fx = { align = { light = -1 } } },
       },
     },
 
     why = {
       lines = {
-        { id = "w_default", text = "Because a paladin left untested goes soft. The tasks keep you honest, and they keep me honest too." },
+        { id = "w_default", text = "A paladin left untested goes soft. The tasks keep you honest, and they keep me honest too." },
       },
       choices = {
         { text = "Who tests you?", next = "why_self" },
@@ -263,7 +263,7 @@ P:NPC {
       },
     },
     tome_charity = {
-      lines = { { id = "tc_default", text = "Because a paladin who won't kneel to sew a child's shirt has no business kneeling to the Light. Stephanie Turner has taught more of mine than I have." } },
+      lines = { { id = "tc_default", text = "Stephanie Turner has taught more of mine than I have. A paladin who won't kneel to sew a child's shirt has no business kneeling to the Light." } },
       choices = { { text = "Then I'll start there.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } } },
     },
 

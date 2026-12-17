@@ -40,7 +40,7 @@ P:NPC {
   start = "hello",
   nodes = {
     dd_gilded = {
-      lines = { { id = "dd_gilded_default", text = "Because it tells how the magi of Strom came here and built a city so they could study in peace, and there are perhaps a dozen copies left that the Scourge didn't burn. Now one of them is a gaudy trinket on a goblin's shelf, sold to some fool as an archmage's own." } },
+      lines = { { id = "dd_gilded_default", text = "A history book, nothing more, and look what they've made of it. It tells how the magi of Strom came here and built a city so they could study in peace, and there are perhaps a dozen copies left that the Scourge didn't burn. Now one of them is a gaudy trinket on a goblin's shelf, sold to some fool as an archmage's own." } },
       choices = {
         { text = "You're right. I'll be more careful with Dalaran's past.", next = "BACK", reply = "Thank you. That's all an archivist can ask, and more than most people give.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "Someone's reading it now who never would have. That's not nothing.", next = "BACK", reply = "Hm. I hadn't considered that, and I don't much like that you've made me. Perhaps the paint will flake.", fx = { align = { order = -1 } } },
@@ -67,7 +67,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I've a teapot to polish, but it has waited years and can wait a little longer." },
-        { id = "h_again2", text = "Go on, then. Questions keep the place alive, which is more than dust does." },
+        { id = "h_again2", text = "Questions keep the place alive, which is more than dust does." },
       },
       choices = {
         { text = "Whose things were these?", next = "antonidas" },
@@ -188,7 +188,7 @@ P:NPC {
 
     xmage = {
       lines = {
-        { id = "xm_default", text = "Then you've his voice in your head already, telling you to mind your focus and check your sums. That worn blue primer in the third case is the first copy, and the notes in its margins are in his hand." },
+        { id = "xm_default", text = "You've his voice in your head already, telling you to mind your focus and check your sums. That worn blue primer in the third case is the first copy, and the notes in its margins are in his hand." },
       },
       choices = {
         { text = "May I read his notes?", next = "xmage2" },
@@ -267,8 +267,8 @@ P:NPC {
           text = "Somebody's been hawkin' a copy of The Founding of Dalaran painted gold, of all the daft things. If ye see it, tell the seller it was worth more before the paint." },
       },
       again = {
-        { id = "h_again", text = "What else, then? I've a hundred stories, and most of 'em are even true." },
-        { id = "h_again2", text = "Go on, ask away. Fortuz says I talk too much, and he's right, but he's not here." },
+        { id = "h_again", text = "I've a hundred stories, and most of 'em are even true." },
+        { id = "h_again2", text = "Fortuz says I talk too much, and he's right, but he's not here. What is it?" },
       },
       choices = {
         { text = "What's in the Exhibit?", next = "exhibit" },
@@ -495,8 +495,8 @@ P:NPC {
           text = "A magus. You may watch me work, if you like, so long as you do not try to help; your teachers' teachers were not yet born when these words were written." },
       },
       again = {
-        { id = "h_again", text = "What else? I have all the time in the world, which is the one thing the dead have plenty of." },
-        { id = "h_again2", text = "Ask. Merry has taken my lap, so I am not going anywhere." },
+        { id = "h_again", text = "I have all the time in the world, which is the one thing the dead have plenty of." },
+        { id = "h_again2", text = "Merry has taken my lap, so I am not going anywhere." },
       },
       choices = {
         { text = "What is the Linguists Lounge?", next = "lounge" },
@@ -517,13 +517,13 @@ P:NPC {
         { id = "lo_default", text = "A quiet room where the Kirin Tor send whatever they cannot read: old scrolls, carved stones, a door with words on it that one of them brought me in pieces. Most of it is in the tongue of my people as it was spoken long ago, and the young ones mangle it terribly." },
       },
       choices = {
-        { text = "Why help the Kirin Tor at all?", next = "why" },
+        { text = "What brings you to the Kirin Tor's service?", next = "why" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because they asked politely, and nobody has asked me anything politely in a very long time. And because a word that no one can read is a word that has died, and I have some sympathy for the dead." },
+        { id = "wy_default", text = "They asked politely, and nobody has asked me anything politely in a very long time. There is also this: a word that no one can read is a word that has died, and I have some sympathy for the dead." },
       },
       choices = {
         { text = "That's a kind reason.", next = "BACK", fx = { affinity = 1 } },
@@ -573,7 +573,7 @@ P:NPC {
     },
     skyborne2 = {
       lines = {
-        { id = "s2_default", key = true, text = "Because she wants to hear that her ancestors were heroes, and I cannot tell her whether they were. I can tell her what the Highborne were like, and I am not certain she will thank me for it." },
+        { id = "s2_default", key = true, text = "Heroes, that is what she wants to hear her ancestors were, and I cannot tell her whether they were. I can tell her what the Highborne were like. Whether she will thank me for it is another matter." },
       },
       choices = {
         { text = "She'd rather have the truth than a story.", next = "BACK", fx = { affinity = 1, trait = { honest = 1 } } },
@@ -692,7 +692,7 @@ P:NPC {
     why = {
       big = true,
       lines = {
-        { id = "wy_default", text = "Because my people fear the arcane, and with reason, and I found I couldn't stop wanting to learn it anyway. Here nobody frowns at a spellweaver, except at the length of my waiting list." },
+        { id = "wy_default", text = "It's the oldest story the kaldorei have, if you think on it: my people fear the arcane, with good reason, and I found I could not stop wanting to learn it anyway. Here nobody frowns at a spellweaver, except at the length of my waiting list." },
         { id = "wy_nightelf", when = { race = "NightElf" },
           text = "You know why, or you can guess. Our elders remember the Well and what came of it, and they think any kaldorei who touches the arcane is halfway to Azshara's court, and I thought I'd rather prove them wrong somewhere they couldn't watch." },
       },
@@ -888,7 +888,7 @@ P:NPC {
       },
     },
     party2 = {
-      lines = { { id = "p2_default", text = "Because the last fellow I knew who went into a hole alone is still in it, friend, and I'd like to finish my ale someday. Nobody's brave enough to go down alone, only foolish enough, and I gave up being foolish around the time I gave up my knees." } },
+      lines = { { id = "p2_default", text = "Brave? Nobody's brave enough to go down alone, friend, only foolish enough, and I gave up being foolish around the time I gave up my knees. The last fellow I knew who went into a hole alone is still in it, and I'd like to finish my ale someday." } },
       choices = {
         { text = "What happened to that fellow?", next = "party3" },
         { text = "I'd like to talk about something else.", next = "BACK" },

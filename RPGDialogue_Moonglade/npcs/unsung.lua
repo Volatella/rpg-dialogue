@@ -55,7 +55,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Not many, but the ones who come tend to stay a day longer than they meant, because the grove is quieter than any temple. I've a theory that the peace here rubs off on anyone who stays long enough, and I've watched a few stern knights leave smiling, so I'd say it holds." } },
       choices = {
-        { text = "A little peace would do me good, Daeolyn.", next = "BACK", reply = "Then you've come to the right grove. Stay the extra day, as the others did, and I'll find you a bench with a view of the water.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "A little peace would do me good, Daeolyn.", next = "BACK", reply = "You've come to the right grove. Stay the extra day, as the others did, and I'll find you a bench with a view of the water.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Peace makes a warrior soft. I'll not linger.", next = "BACK", reply = "Soft? Perhaps, but the ones who rested here always seemed to fight better when they left. Go well, all the same.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -150,7 +150,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? The grove is in no hurry." },
-        { id = "h_again2", text = "Ask what you like. Peace makes for long conversations." },
+        { id = "h_again2", text = "Peace makes for long conversations." },
       },
       choices = {
         { text = "Let me see your goods.", next = "BUSINESS" },
@@ -260,7 +260,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "I believe so, though I can't prove it, because they grow a little differently each night, as if they'd been somewhere and come back changed. A warrior who walks gently here might find the plants lean toward them, and I've seen it happen." } },
       choices = {
-        { text = "Then I'll walk gently here. A warrior can be careful.", next = "BACK", reply = "Then you'll find the herbs grow a little greener behind you. I'll watch for it, and tell you if they do.", fx = { align = { order = 1 } } },
+        { text = "Then I'll walk gently here. A warrior can be careful.", next = "BACK", reply = "Watch the herbs behind you, then; I'd wager they grow a little greener. I'll tell you if they do.", fx = { align = { order = 1 } } },
         { text = "Plants are plants. I'll walk where I like.", next = "BACK", reply = "Of course, and they'll grow back, as they always do. But I'll walk behind you and straighten them, if you don't mind.", fx = { align = { order = -1 } } },
         { text = "I have another question for you, Malvor.", next = "BACK" },
       },
@@ -321,7 +321,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "I ask myself that each season. They heal better than any herb in Kalimdor, and I hate to keep them from the wounded, but some of what grows near the Dream should never be crushed into a potion. So I sell what grows freely and leave the rest, and I'll trust the Circle to tell me if I'm wrong." } },
       choices = {
         { text = "Sell what heals. Hoarding medicine helps no one.", next = "BACK", reply = "You may be right, and I'll think on it again this season. I hate to keep healing from anyone who needs it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Keep the rarest ones here. Some things shouldn't leave the glade.", next = "BACK", reply = "That's what I lean toward too, most nights. The Dream gave them to us, and I'd not see them scattered carelessly.", fx = { align = { order = 1 } } },
+        { text = "Keep the rarest ones here. Some things shouldn't leave the glade.", next = "BACK", reply = "I lean that way myself, most nights. The Dream gave them to us, and I'd not see them scattered carelessly.", fx = { align = { order = 1 } } },
         { text = "Let's speak of something else, Malvor.", next = "BACK" },
       },
     },
@@ -344,7 +344,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there another herb on your mind, or something else entirely?" },
-        { id = "h_again2", text = "Go on. I was only listening to the leaves." },
+        { id = "h_again2", text = "I was only listening to the leaves." },
       },
       choices = {
         { text = "Teach me herbalism.", next = "BUSINESS" },
@@ -430,7 +430,7 @@ P:NPC {
   nodes = {
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because Felwood's spirits are sick, and sick things don't always answer. I've heard tauren say they called to the earth there and got nothing back but a moan, so I'd carry something with an edge, just in case the elements are having a bad day." } },
+      lines = { { id = "xhsham_default", text = "I've heard tauren say they called to the earth in Felwood and got nothing back but a moan. The spirits there are sick, and sick things don't always answer. I'd carry something with an edge, just in case the elements are having a bad day." } },
       choices = {
         { text = "The spirits won't fail me. I trust them.", next = "BACK", reply = "Trust them, then, but trust a sharp blade too, in Felwood. The spirits there are sick, and sick things forget their friends.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Good advice. I'll carry a blade as well.", next = "BACK", reply = "Good, because I've seen too many come back without one, or not come back at all.", fx = { align = { light = -1 } } },
@@ -439,7 +439,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because it's peaceful here, and nowhere else is, and the travellers who leave have to cross Felwood to get home. I'd rather sell a bow to someone who never uses it than bury someone who needed one, and I've done more of the second than I'd like." } },
+      lines = { { id = "xapala_default", text = "I'd rather sell a bow to someone who never uses it than bury someone who needed one, and I've done more of the second than I'd like. It's peaceful here and nowhere else, and the travellers who leave have to cross Felwood to get home." } },
       choices = {
         { text = "A sensible choice. Peace needs protecting too.", next = "BACK", reply = "It does. The best bow I ever sold came back to me unstrung after a year, with a note saying it had never once been needed.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Weapons in a sanctuary? It seems a betrayal of the place.", next = "BACK", reply = "I'd agree, if the grove were all there was. But every traveller has to leave, and Felwood is waiting.", fx = { align = { order = -1 } } },
@@ -448,7 +448,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a satyr in Felwood will throw fel fire from the trees, and a warrior who has to run thirty paces to reach it arrives half-burnt. A bow won't make you a hunter, but it'll make the satyr come down to you." } },
+      lines = { { id = "xwarcl_default", text = "Ever chased a satyr through Felwood? It throws fel fire from the trees, and a warrior who has to run thirty paces to reach it arrives half-burnt. A bow won't make you a hunter, but it'll make the satyr come down to you." } },
       choices = {
         { text = "A warrior closes the distance and faces the enemy. No bow.", next = "BACK", reply = "Brave, and I'll admire it from here, warrior. Only don't come crying to me with your eyebrows burnt off.", fx = { align = { honor = 1 } } },
         { text = "A bow from cover suits me fine. Let them come to me.", next = "BACK", reply = "Good, then you've learned something already. The satyrs will curse you from the treetops, and you can smile and nock another.", fx = { align = { honor = -1 } } },
@@ -463,7 +463,7 @@ P:NPC {
       },
       choices = {
         { text = "A bow from fallen wood is the only honest kind.", next = "BACK", reply = "It is, and it shoots straighter too, I think, out of gratitude. Don't tell the druids I said that; they'll want to bless it.", fx = { align = { light = 1 } } },
-        { text = "Living wood makes a better bow. I'd cut it myself.", next = "BACK", reply = "Then you'll cut it somewhere else, because nobody cuts a living tree in Moonglade. The Keeper would have something to say about that.", fx = { align = { light = -1 } } },
+        { text = "Living wood makes a better bow. I'd cut it myself.", next = "BACK", reply = "Not in Moonglade, you won't. Nobody cuts a living tree here, and the Keeper would have something to say about it.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -535,8 +535,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid. You've claws and moonfire, so you'll not need a bow, I suppose, but the roads out of Moonglade are cruel ones, and I'd still feel better if you carried something." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, and then mind the roads out; Felwood has not been kind since the Legion came." },
-        { id = "h_again2", text = "Go on, ask. A sanctuary is a good place for questions, if not for bows." },
+        { id = "h_again", text = "Mind the roads out when we're done; Felwood has not been kind since the Legion came." },
+        { id = "h_again2", text = "A sanctuary is a good place for questions, if not for bows." },
       },
       choices = {
         { text = "Show me your bows.", next = "BUSINESS" },
@@ -756,7 +756,7 @@ P:NPC {
         { id = "x8_serve_2", when = { profession = "Cooking" }, text = "That depends, and since you cook yourself, I would rather ask you. Tell me, {class}, what does home taste like to you?" },
       },
       choices = {
-        { text = "Bread and smoke. Simple food, eaten together.", next = "BACK", reply = "Then you shall have the same here, and someone to eat it with. That is the best dish I know.", fx = { trait = { kind = 1 }, affinity = 1 } },
+        { text = "Bread and smoke. Simple food, eaten together.", next = "BACK", reply = "You shall have the same here, and someone to eat it with. That is the best dish I know.", fx = { trait = { kind = 1 }, affinity = 1 } },
         { text = "Whatever's fastest. I don't have time for a table.", next = "BACK", reply = "Then I shall wrap something, and you may eat it running. But I shall hope you sit one day.", fx = { trait = { practical = 1 } } },
         { text = "I'm not sure anymore. Is that strange?", next = "x8_serve2" },
       },
@@ -776,8 +776,8 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" }, text = "You are of the Circle, so this is your house as much as mine. Eat, and then go and pay your respects to Keeper Remulos, if you have not. He notices who comes." },
       },
       again = {
-        { id = "h_again", text = "What else? There is no hurry in the Glade." },
-        { id = "h_again2", text = "Ask. The pot will mind itself a while." },
+        { id = "h_again", text = "Sit, if you have more to ask. There is no hurry in the Glade." },
+        { id = "h_again2", text = "The pot will mind itself a while." },
         { id = "h_again3", text = "Something more? Sit, at least, while you ask it." },
       },
       choices = {

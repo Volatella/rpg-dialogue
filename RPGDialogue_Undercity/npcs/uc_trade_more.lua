@@ -64,7 +64,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I can lean on my broom and talk for a while, it's my one luxury." },
-        { id = "h_again2", text = "Go on, the bats are asleep, more or less, and Lord Ashby snores." },
+        { id = "h_again2", text = "The bats are asleep, more or less, and Lord Ashby snores, so ask away." },
         { id = "h_again3", text = "By all means, ask. Conversation is the one thing down here that doesn't need sweeping." },
       },
       choices = {
@@ -149,7 +149,7 @@ P:NPC {
       },
     },
     dig = {
-      lines = { { id = "dg_default", text = "Then you'll know there's a right way to shore a trench and a great many wrong ones. We Garretts dug for the dwarves by the yard and were paid by the find, and my grandfather held that a clean trench wall was the mark of a gentleman." } },
+      lines = { { id = "dg_default", text = "You'll know there's a right way to shore a trench and a great many wrong ones. We Garretts dug for the dwarves by the yard and were paid by the find, and my grandfather held that a clean trench wall was the mark of a gentleman." } },
       choices = {
         { text = "He'd approve of your floors, then.", next = "BACK", reply = "Do you know, I believe he would. That's the kindest thing anyone has said in this tower.", fx = { affinity = 1 } },
         { text = "Can we turn to something else?", next = "BACK" },
@@ -227,13 +227,13 @@ P:NPC {
       again = {
         { id = "h_again", text = "Something more? Ask it, then." },
         { id = "h_again2", text = "I have nowhere to be, and no one waiting. Go on." },
-        { id = "h_again3", text = "Ask. It passes the time, and I've a great deal of that." },
+        { id = "h_again3", text = "It passes the time, and I've a great deal of that." },
       },
       choices = {
         { text = "Who was Deliah?", next = "deliah" },
         { text = "Why did Valdred kill her?", next = "valdred" },
         { text = "How can you want revenge but feel no grief?", next = "feeling" },
-        { text = "Why did you stop cooking?", next = "chef" },
+        { text = "You were a cook once. What happened?", next = "chef" },
         { text = "You stand a long way from any kitchen.", next = "kitchen" },
         { text = "I cook. What did you make best?", next = "best", when = { profession = "Cooking" } },
         { text = "I've stopped feeling things too.", next = "numb", when = { race = "Scourge" } },
@@ -273,7 +273,7 @@ P:NPC {
       },
     },
     chef = {
-      lines = { { id = "cf_default", text = "Because I can't taste anything now, and a cook who can't taste is only a man who burns things. I still know every recipe, though, and sometimes I recite them in my head to remember what saffron was like." } },
+      lines = { { id = "cf_default", text = "Saffron. I still recite every recipe in my head, just to remember what saffron was like. I can't taste anything now, and a cook who can't taste is only a man who burns things." } },
       choices = { { text = "Let me ask you about something else, Raleigh.", next = "BACK" } },
     },
     kitchen = {
@@ -305,7 +305,7 @@ P:NPC {
       },
     },
     numb = {
-      lines = { { id = "nu_default", text = "Then you know. People tell me it comes back, in pieces, and that I'll grieve for her one morning without warning. I can't decide whether I want that morning to come." } },
+      lines = { { id = "nu_default", text = "You know, then. People tell me it comes back, in pieces, and that I'll grieve for her one morning without warning. I can't decide whether I want that morning to come." } },
       choices = {
         { text = "Some of mine came back. It was worth it.", next = "BACK", reply = "Then perhaps I'll leave a door open for it. After Valdred, and not before.", fx = { affinity = 1 } },
         { text = "None of mine did. It's easier this way.", next = "BACK", reply = "Easier, yes. I've noticed that easier and better stopped being the same thing when I died." },
@@ -394,7 +394,7 @@ P:NPC {
       },
       choices = {
         { text = "Engrave something just for yourself.", next = "w3_self" },
-        { text = "Plain steel suits the Forsaken better anyway.", next = "BACK", reply = "That's what I tell people, and they nod, and none of us believes it. Still, it does save time." },
+        { text = "Plain steel suits the Forsaken better anyway.", next = "BACK", reply = "I tell people so, and they nod, and none of us believes it. Still, it does save time." },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -416,8 +416,8 @@ P:NPC {
           text = "How do the legguards fit? Let me know if you need any changes, I aim to please, or at least I used to aim to please." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm listening, though I'm hammering, and the hammer's louder." },
-        { id = "h_again2", text = "Ask. If I don't know, I'll make something up, and it'll be funnier than the truth." },
+        { id = "h_again", text = "I'm listening, though I'm hammering, and the hammer's louder." },
+        { id = "h_again2", text = "If I don't know, I'll make something up, and it'll be funnier than the truth." },
       },
       choices = {
         { text = "Why tell jokes if they don't land?", next = "jokes" },
@@ -433,7 +433,7 @@ P:NPC {
     },
     jokes = {
       big = true,
-      lines = { { id = "jo_default", text = "Because I used to be funny, everyone said so, and I keep hoping that one day a joke will come out the way it used to. Here's one: a Dragonmaw orc walks into my forge and limps out without his shins. You're not laughing, are you?" } },
+      lines = { { id = "jo_default", text = "Hope, mostly. Everyone said I was funny once, and I keep thinking one day a joke will come out the way it used to. Here's one: a Dragonmaw orc walks into my forge and limps out without his shins. You're not laughing, are you?" } },
       choices = {
         { text = "I'll laugh anyway, to be kind.", next = "jokes_kind", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Not really, but keep trying. It'll come back to you.", next = "jokes_honest", fx = { align = { honor = 1 } } },

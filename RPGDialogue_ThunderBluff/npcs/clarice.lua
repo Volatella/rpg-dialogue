@@ -42,7 +42,7 @@ P:NPC {
       },
     },
     x7_pools2 = {
-      lines = { { id = "x7_pools2_l", text = "Because useful is what the Royal Apothecary Society calls you right before it hands you a vial. I spent one life being useful to a man who wanted to save the world, and I'd like to spend this one being useless to everyone, thank you." } },
+      lines = { { id = "x7_pools2_l", text = "Do you know who else called me useful? The Royal Apothecary Society, right before it handed me a vial. I spent one life being useful to a man who wanted to save the world. This one I'd like to spend being useless to everyone, thank you." } },
       choices = {
         { text = "The Dark Lady needs every one of us.", next = "BACK", reply = "Then she can come to Thunder Bluff and ask me herself. I'll put the kettle on, out of habit.", fx = { align = { order = 1 } } },
         { text = "Your unlife is yours to waste as you please.", next = "BACK", reply = "Finally, someone who understands. Don't tell Zamah you said so.", fx = { align = { order = -1 } } },
@@ -75,8 +75,8 @@ P:NPC {
           text = "Another one of the Dark Lady's lost souls, so far from the Undercity. Sit, if you like; the tauren won't mind, and I've stopped caring who does." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not going anywhere; the dead rarely have appointments." },
-        { id = "h_again2", text = "Go on. Talking passes the time, and unlife has left me nothing but time." },
+        { id = "h_again", text = "I'm not going anywhere; the dead rarely have appointments." },
+        { id = "h_again2", text = "Talking passes the time, and unlife has left me nothing but time." },
       },
       choices = {
         { text = "Tell me about your husband.", next = "yuriv" },
@@ -114,7 +114,7 @@ P:NPC {
       },
     },
     protect = {
-      lines = { { id = "p_default", text = "That's what he said, and I believed him for years. But what about his children? What about me, sitting there with the door barred, wondering which knock would be the one that told me he was dead?" } },
+      lines = { { id = "p_default", text = "He said so too, and I believed him for years. But what about his children? What about me, sitting there with the door barred, wondering which knock would be the one that told me he was dead?" } },
       choices = {
         { text = "Your children? What happened to them?", next = "children" },
         { text = "Let's speak of something else, Clarice.", next = "BACK" },
@@ -134,7 +134,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else, Clarice?", next = "BACK" } },
     },
     bluff = {
-      lines = { { id = "b_default", text = "Because nobody here knew me before, and nobody here knew him. The tauren treat me like a strange guest, which is better than how the living of Lordaeron would treat me." } },
+      lines = { { id = "b_default", text = "A clean slate, mostly. Nobody here knew me before, and nobody here knew him. The tauren treat me like a strange guest, which is a great deal kinder than the living of Lordaeron would be." } },
       choices = {
         { text = "The tauren are good hosts.", next = "BACK", fx = { affinity = 1 } },
         { text = "Then Lordaeron's loss is Thunder Bluff's gain.", next = "BACK", fx = { trait = { kind = 1 } } },

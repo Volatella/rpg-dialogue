@@ -34,8 +34,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Elfarran of the Silverwing Sentinels, and I send fighters to Warsong Gulch. The Warsong orcs fell our trees for their war, and we mean to make them pay for every one.", fx = { learn = { "warsong", "sentinels" } } } },
       again = {
-        { id = "h_again", text = "What else would you ask? Be brief; the Sentinels do not wait." },
-        { id = "h_again2", text = "Speak, then, and plainly; the Sentinels taught me to listen for what lies under words." },
+        { id = "h_again", text = "Be brief; the Sentinels do not wait." },
+        { id = "h_again2", text = "Say it plainly; the Sentinels taught me to listen for what lies under words." },
       },
       choices = {
         { text = "Ashenvale should be defended with honour, face to face.", next = "BACK", reply = "As the Sentinels have always fought, and as Elune would have us fight.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -67,7 +67,7 @@ P:NPC {
       },
     },
     far = {
-      lines = { { id = "f_default", text = "Because Stormwind is where the Alliance gathers its strength, and the Sentinels cannot hold Ashenvale alone. Your king's city has many swords and few reasons to use them, so I give it one." } },
+      lines = { { id = "f_default", text = "The Sentinels cannot hold Ashenvale alone, and Stormwind is where the Alliance gathers its strength. Your king's city has many swords and few reasons to use them, so I give it one." } },
       choices = { { text = "A fair trade of swords. Something else.", next = "BACK" } },
     },
     x_loss = {
@@ -90,7 +90,7 @@ P:NPC {
     },
     x_loss3 = {
       lines = {
-        { id = "x_loss3_l0", text = "Because the axes did not die with him. Each tree in the gulch is a promise Elune made to my people, and the Sentinels mean to keep it." },
+        { id = "x_loss3_l0", text = "The axes did not die with him. Each tree in the gulch is a promise Elune made to my people, and the Sentinels mean to keep it." },
       },
       choices = {
         { text = "I'll help you keep it. Something else.", next = "BACK", fx = { affinity = 1 } },
@@ -106,7 +106,7 @@ P:NPC {
     },
     x_druid = {
       lines = {
-        { id = "x_druid_l0", text = "Then you feel what I only see. The Cenarion Circle counsels patience, but patience is a long road when the axes are short." },
+        { id = "x_druid_l0", text = "You feel what I only see. The Cenarion Circle counsels patience, but patience is a long road when the axes are short." },
       },
       choices = {
         { text = "Balance will return. Something else.", next = "BACK" },
@@ -154,7 +154,7 @@ P:NPC {
         { id = "q7_ask_l0", text = "I am. Tell me, outlander, when you lift a blade for Ashenvale, what will you be fighting for?" },
       },
       choices = {
-        { text = "For the trees, and what they mean to your people.", next = "q7_ask2", fx = { trait = { kind = 1 } }, reply = "Then you have listened, which is more than most outlanders do." },
+        { text = "For the trees, and what they mean to your people.", next = "q7_ask2", fx = { trait = { kind = 1 } }, reply = "Spoken by one who has listened, and that is more than most outlanders do." },
         { text = "For the Alliance, and the oaths between us.", next = "q7_ask2", fx = { trait = { stern = 1 } }, reply = "An oath is a fine root to grow from, if it runs deep." },
         { text = "For the glory of the fight.", next = "q7_ask2", fx = { trait = { brave = 1 } }, reply = "Glory fades quicker than a felled trunk rots, but I will take your blade all the same." },
         { text = "For home, sister. Only that.", next = "q7_ask2", when = { race = "NightElf" }, reply = "Then we fight for the same thing, and Elune hears us both." },
@@ -202,8 +202,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Lady Hoteshem of the League of Arathor, and I gather fighters for Arathi Basin. The Forsaken's Defilers want the basin's farms and mines, and Stromgarde will not give up another field of its homeland.", fx = { learn = { "stromgarde" } } } },
       again = {
-        { id = "h_again", text = "What else would you know? The league is waiting." },
-        { id = "h_again2", text = "Ask, and then decide. Arathor has waited long enough." },
+        { id = "h_again", text = "Our league is waiting, but I can spare another answer." },
+        { id = "h_again2", text = "Hear what you need, and then decide. Arathor has waited long enough." },
       },
       choices = {
         { text = "Arathi Basin must be won fairly, as Stromgarde's honour demands.", next = "BACK", reply = "As my house has always fought, and as it always shall.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -240,7 +240,7 @@ P:NPC {
     },
     x_why = {
       lines = {
-        { id = "x_why_l0", text = "Because the Syndicate and the ogres hold half the city, and a noble without a house is only another sword. Here I can raise many swords instead of being one." },
+        { id = "x_why_l0", text = "Stromgarde left me first. The Syndicate and the ogres hold half the city, and a noble without a house is only another sword. Here I can raise many swords instead of being one." },
       },
       choices = {
         { text = "Who holds the Basin now?", next = "x_why2" },
@@ -274,7 +274,7 @@ P:NPC {
     },
     x_human = {
       lines = {
-        { id = "x_human_l0", text = "Then you know Arathor was the first kingdom of men, and Stromgarde its heir. Every human in this city owes those hills a debt, whether they remember it or not." },
+        { id = "x_human_l0", text = "You'll know Arathor was the first kingdom of men, then, and Stromgarde its heir. Every human in this city owes those hills a debt, whether they remember it or not." },
       },
       choices = {
         { text = "I remember. Something else.", next = "BACK" },
@@ -282,7 +282,7 @@ P:NPC {
     },
     e3_refugees = {
       lines = {
-        { id = "e3_refugees_l0", text = "More than the census admits, for half of them are too proud to give their names to a clerk. They work the docks and the stonecutting yards, and on a clear night a few of them gather by the harbor and sing the old Arathor songs." },
+        { id = "e3_refugees_l0", text = "Many more than the census admits, for half of them are too proud to give their names to a clerk. They work the docks and the stonecutting yards, and on a clear night a few of them gather by the harbor and sing the old Arathor songs." },
       },
       choices = {
         { text = "Would they return, if the Basin were won?", next = "e3_refugees2" },
@@ -369,7 +369,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Thelman Slatefist o' the Stormpike Guard. We dug intae Alterac Valley for what's under it, and the Frostwolf orcs say it's theirs, so I'm here gatherin' fighters tae settle the matter.", fx = { learn = { "alterac" } } } },
       again = {
         { id = "h_again", text = "Aye, what else? Speak up, the War Room echoes." },
-        { id = "h_again2", text = "Go on, ask. I've nothin' but time an' maps." },
+        { id = "h_again2", text = "I've nothin' but time an' maps, so ask." },
       },
       choices = {
         { text = "The valley should be won by honest fightin' in the snow.", next = "BACK", reply = "Aye, toe tae toe wi' the Frostwolves, an' nae other way.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -533,8 +533,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Mithras Ironhill. I keep this map honest for the generals, which means I move the little flags about every time a runner comes in wi' bad news." } },
       again = {
-        { id = "h_again", text = "What else? I've a flag tae move in Duskwood." },
-        { id = "h_again2", text = "Go on, an' mind yer elbow, for that's Westfall under it an' I've only just sorted the flags." },
+        { id = "h_again", text = "Quick, now; I've a flag tae move in Duskwood." },
+        { id = "h_again2", text = "Mind yer elbow, for that's Westfall under it an' I've only just sorted the flags." },
       },
       choices = {
         { text = "A good map shows the truth, even when the news is bad.", next = "BACK", reply = "Aye, an' that's why I move the flags honestly, even when it pains me.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -561,7 +561,7 @@ P:NPC {
       lines = { { id = "grim_default", text = "It is, an' the generals stare at it for hours an' move the soldiers about like the flags. I tell them what's on it, an' they decide what tae do about it, an' that's the part I'm glad isn't mine." } },
       choices = {
         { text = "Stormwind should send the army to clear it all.", next = "BACK", reply = "With what army? Half of it's still on Lordaeron's bones. Still, I like yer nerve.", fx = { align = { order = 1 } } },
-        { text = "The people will have to save themselves.", next = "BACK", reply = "That's what Westfall said, an' look how that's gone. Mind, they're not wrong.", fx = { align = { order = -1 } } },
+        { text = "The people will have to save themselves.", next = "BACK", reply = "Westfall said as much, an' look how that's gone. Mind, they're not wrong.", fx = { align = { order = -1 } } },
       },
     },
     dwarf = {
@@ -596,7 +596,7 @@ P:NPC {
     },
     x_report = {
       lines = {
-        { id = "x_report_l0", text = "Go on, then, but tell me true, for I've had enough rumour pinned on this map tae choke a mule. A good report saves a flag goin' in the wrong place." },
+        { id = "x_report_l0", text = "Tell me true, for I've had enough rumour pinned on this map tae choke a mule. A good report saves a flag goin' in the wrong place." },
       },
       choices = {
         { text = "Gnolls are bolder in Redridge, and Defias camps sit along Westfall's coast.", next = "BACK", reply = "Aye, that matches the last courier, an' he was half dead when he said it. I'll move the Redridge flags east an' put two more along the coast. Thank ye, that's a proper report." },
@@ -623,7 +623,7 @@ P:NPC {
     },
     e3_flags2 = {
       lines = {
-        { id = "e3_flags2_l0", text = "Because a body who's just killed a gnoll chieftain tends tae remember him bigger, an' the gnolls tae be more numerous. I had one swear tae me there were three thousand Blackrock in the Redridge hills, an' if that were true, Lakeshire would be a crater." },
+        { id = "e3_flags2_l0", text = "Ha! A body who's just killed a gnoll chieftain tends tae remember him bigger, an' the gnolls tae be more numerous. I had one swear tae me there were three thousand Blackrock in the Redridge hills, an' if that were true, Lakeshire would be a crater." },
       },
       choices = {
         { text = "Fair enough. Something else, Mithras.", next = "BACK" },
@@ -650,7 +650,7 @@ P:NPC {
     },
     q7_pt = {
       lines = {
-        { id = "q7_pt_l0", text = "Go on, then, put yer finger on it, an' mind ye don't knock the flags over." },
+        { id = "q7_pt_l0", text = "Put yer finger on it, then, an' mind ye don't knock the flags over." },
       },
       choices = {
         { text = "Here, Westfall, by Sentinel Hill.", next = "q7_pt2", fx = { learn = { "people_militia" } }, reply = "Sentinel Hill! Stoutmantle's still holdin', then, an' that's a flag I'm glad tae leave standin'." },
@@ -775,8 +775,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Master Sergeant Maclure, war effort recruitment. The Alliance is gathering supplies for a great push, and every citizen who can carry a crate is asked to help." } },
       again = {
-        { id = "h_again", text = "What else, soldier? I've a line forming behind you." },
-        { id = "h_again2", text = "Ask what you need to, then get to work." },
+        { id = "h_again", text = "I've a line forming behind you, soldier." },
+        { id = "h_again2", text = "Get your answers, then get to work." },
       },
       choices = {
         { text = "Do the Defias trouble the war effort's wagons?", next = "mc_defias" },
@@ -801,7 +801,7 @@ P:NPC {
     where = {
       lines = { { id = "w_default", text = "Ironforge, to the collectors by the military ward, and they'll count every bar and bolt. Tell them Maclure sent you, so I get the credit in my report." } },
       choices = {
-        { text = "Then I'll go. The Alliance comes first.", next = "BACK", reply = "That's what I like to hear. You'd have made a fine sergeant.", fx = { align = { order = 1 } } },
+        { text = "Then I'll go. The Alliance comes first.", next = "BACK", reply = "Good {class}. You'd have made a fine sergeant.", fx = { align = { order = 1 } } },
         { text = "I'll give what I can spare, no more.", next = "BACK", reply = "Spare, then, but spare generously. Wars run on what people can spare.", fx = { align = { order = -1 } } },
       },
     },
@@ -813,14 +813,14 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "y_default", text = "Because soldiers who go hungry don't come home, and the ones who do come home will remember who fed them. That's the whole of my sermon, and I don't preach it twice." } },
+      lines = { { id = "y_default", text = "Soldiers who go hungry don't come home, and the ones who do come home will remember who fed them. That's the whole of my sermon, and I don't preach it twice." } },
       choices = { { text = "A short sermon, and a fair one. Something else.", next = "BACK" } },
     },
     feud = {
       lines = { { id = "fe_default", text = "Depends which side you ask, and both sides will talk your ear off. Ma Stonefield says it was a stolen pig, my uncle says it was a broken promise, and I say it was two families with too much time between harvests." } },
       choices = {
         { text = "Someone ought to make them shake hands.", next = "BACK", reply = "Someone's tried, and they ended up with pie on their tunic. Good luck to you.", fx = { align = { order = 1 } } },
-        { text = "Let them squabble. It's their business.", next = "BACK", reply = "That's what I tell myself every Harvest Festival, and it nearly works.", fx = { align = { order = -1 } } },
+        { text = "Let them squabble. It's their business.", next = "BACK", reply = "I tell myself that every Harvest Festival, and it nearly works.", fx = { align = { order = -1 } } },
       },
     },
     fight = {
@@ -843,8 +843,8 @@ P:NPC {
     },
     e3_quota2 = {
       lines = {
-        { id = "e3_quota2_l0", text = "Because every adventurer in the Alliance cuts it into bandages before it reaches me, and I can hardly fault them for it. If I could get the tailors' guild to send me their offcuts, I'd make my quota in a month, but they'd want paying." },
-        { id = "e3_quota2_l1", when = { profession = "Tailoring" }, text = "Because every bolt goes to bandages, and you'll know better than me how quick a stack vanishes on the road. If you've offcuts left at the end of a day's sewing, soldier, the collectors would take them gladly." },
+        { id = "e3_quota2_l0", text = "Bandages, that's where it all goes! Every adventurer in the Alliance cuts it up before it reaches me, and I can hardly fault them for it. If the tailors' guild sent me their offcuts I'd make my quota in a month, but they'd want paying." },
+        { id = "e3_quota2_l1", when = { profession = "Tailoring" }, text = "Every bolt goes to bandages, and you'll know better than me how quick a stack vanishes on the road. If you've offcuts left at the end of a day's sewing, soldier, the collectors would take them gladly." },
       },
       choices = {
         { text = "Bandages are the war effort too. Something else.", next = "BACK" },
@@ -910,8 +910,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Guchie Jinglepocket, and I sell the good stuff, while my cousin Khole over there sells the cheap stuff. You can tell the difference by the price, and the price is the point." } },
       again = {
-        { id = "h_again", text = "What else, pal? Every minute you think is a minute you're not buyin'." },
-        { id = "h_again2", text = "Go on, I'm all ears and both hands out." },
+        { id = "h_again", text = "Every minute you think is a minute you're not buyin', pal." },
+        { id = "h_again2", text = "I'm all ears and both hands out, pal. Talk." },
       },
       choices = {
         { text = "What is Smokywood Pastures?", next = "smokywood" },
@@ -1082,7 +1082,7 @@ P:NPC {
         { id = "yswkholejinglepocket3", text = "Our dads ran a cargo line between Ratchet an' Booty Bay. One storm, one bad rivet, an' gone. Guchie says it was the company's fault, an' she should sue. I say leave it, 'cause the company gives us work." },
       },
       choices = {
-        { text = "Leave it. The company feeds your family now.", next = "BACK", reply = "That's what I say! Guchie calls me soft, but I'm practical.", fx = { align = { order = 1 } } },
+        { text = "Leave it. The company feeds your family now.", next = "BACK", reply = "Right ya are! Guchie calls me soft, but I'm practical.", fx = { align = { order = 1 } } },
         { text = "Sue them. They owe your family.", next = "BACK", reply = "Huh. Maybe Guchie's right. Don't tell her I said that, either.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1116,7 +1116,7 @@ P:NPC {
       lines = { { id = "gu_default", text = "We get along great, as long as she stays on her side of the stall and I stay on mine. She says I cheapen the brand, and I say I'm the only one sellin' it, so we're square." } },
       choices = {
         { text = "Sounds like she's right, honestly.", next = "BACK", reply = "Hey, whose side are you on? Never mind, don't answer, you'll hurt sales.", fx = { align = { honor = 1 } } },
-        { text = "Volume beats margin, every time.", next = "BACK", reply = "That's what I keep tellin' her! You're a sharp one, pal.", fx = { align = { honor = -1 } } },
+        { text = "Volume beats margin, every time.", next = "BACK", reply = "I keep tellin' her! You're a sharp one, pal.", fx = { align = { honor = -1 } } },
       },
     },
     x_low = {
@@ -1265,7 +1265,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Lillian Singh. My cousin Darian sells fireworks all year in the Mage Quarter, and I take the stall out to the Trade District when the festivals bring the crowds." } },
       again = {
         { id = "h_again", text = "Anything else? Mind your sleeve near the fuses." },
-        { id = "h_again2", text = "Go on, ask. I can sell and talk at once." },
+        { id = "h_again2", text = "I can sell and talk at once, so ask." },
       },
       choices = {
         { text = "How did your family get into fireworks?", next = "family" },
@@ -1439,15 +1439,15 @@ P:NPC {
       },
       choices = {
         { text = "Go and look. You owe him that.", next = "BACK", reply = "You're right, I suppose. I'll ask the tinkers if there's a way to go safely.", fx = { align = { light = 1 } } },
-        { text = "Stay. The orphans need you here.", next = "BACK", reply = "That's what I tell myself. Thank you for saying it aloud.", fx = { align = { light = -1 } } },
+        { text = "Stay. The orphans need you here.", next = "BACK", reply = "I tell myself the same. Thank you for saying it aloud.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
     hello = {
       lines = { { id = "h_default", text = "Emmithue Smails, confectioner, and formerly of Gnomeregan's own Sugar Works, back when Gnomeregan had sugar and works. Now I sell sweets to the orphans of Stormwind during Children's Week, and it is the best job in the world." } },
       again = {
-        { id = "h_again", text = "What else would you like? I've calculated the perfect sweet for everyone." },
-        { id = "h_again2", text = "Go on, ask. I've a lull between orphans." },
+        { id = "h_again", text = "Sweets are a science, and I've calculated the perfect one for everyone, so tell me more." },
+        { id = "h_again2", text = "I've a lull between orphans. Ask." },
       },
       choices = {
         { text = "Why sell to orphans?", next = "orphans" },
@@ -1531,7 +1531,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the hardest part, cooking here?", next = "q7_oven2" },
-        { text = "A gnome improving a baker's oven. He's lucky.", next = "BACK", reply = "That's what I told him, and he's started to agree, mostly when the bread comes out even." },
+        { text = "A gnome improving a baker's oven. He's lucky.", next = "BACK", reply = "Told him so myself, and he's started to agree, mostly when the bread comes out even." },
       },
     },
     q7_oven2 = {
@@ -1626,17 +1626,17 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Squire Rowe, sworn to Marshal Reginald Windsor. He rode for Blackrock Mountain and never came home, but I keep his horse fed and his post watched, because a squire doesn't stop serving.", fx = { learn = { "windsor" } } } },
       again = {
-        { id = "h_again", text = "What else? Ask, please; I'll keep one eye on the road while you do." },
-        { id = "h_again2", text = "Ask, please. It passes the time." },
+        { id = "h_again", text = "Of course. I'll keep one eye on the road while you ask." },
+        { id = "h_again2", text = "Please, keep talking. It passes the time." },
       },
       choices = {
         { text = "Tell me about Marshal Windsor.", next = "windsor" },
-        { text = "Why wait here, by the gate?", next = "gate" },
+        { text = "You've been at this gate all day.", next = "gate" },
         { text = "He's been gone a long time, Rowe.", next = "gone" },
         { text = "The marshal lives. He's coming home.", next = "home", when = { questActive = TODO_QUEST("Stormwind Rendezvous") } },
         { text = "How did you come to serve the marshal?", next = "yserve" },
         { text = "What will you do if he never returns?", next = "ynever" },
-        { text = "I'd squire for a knight like that.", next = "BACK", when = { class = { "PALADIN", "WARRIOR" } }, reply = "Then you know what it means. If he comes back, I'll introduce you. He likes a straight back." },
+        { text = "I'd squire for a knight like that.", next = "BACK", when = { class = { "PALADIN", "WARRIOR" } }, reply = "You know what it means, then. If he comes back, I'll introduce you. He likes a straight back." },
         { text = "What do you think of Lady Prestor?", next = "yprestor" },
         { text = "Who is Mercutio?", next = "e3_mercutio" },
         { text = "What did the marshal tell you before he rode out?", next = "q7_left" },
@@ -1659,7 +1659,7 @@ P:NPC {
       },
     },
     gate = {
-      lines = { { id = "gate_default", text = "Because this is where he'll come in, if he comes in, and I want to be the first face he sees. The guards laugh at me, but they let me stand here, and that's enough." } },
+      lines = { { id = "gate_default", text = "This is where he'll come in, if he comes in, and I want to be the first face he sees. The guards laugh at me, but they let me stand here, and that's enough." } },
       choices = { { text = "That's loyalty. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     gone = {
@@ -1711,7 +1711,7 @@ P:NPC {
         { id = "q7_knight_l0", text = "Do you think so? Tell me honestly, then, because I ask everyone who stops: what makes a good knight?" },
       },
       choices = {
-        { text = "Keeping your word, whatever it costs you.", next = "q7_knight2", fx = { align = { honor = 1 } }, reply = "That's what the marshal says, nearly word for word." },
+        { text = "Keeping your word, whatever it costs you.", next = "q7_knight2", fx = { align = { honor = 1 } }, reply = "The marshal says that, nearly word for word." },
         { text = "Winning. Nobody remembers the knight who lost honourably.", next = "q7_knight2", fx = { align = { honor = -1 } }, reply = "Maybe, but I'd rather be remembered for the right thing than for nothing at all." },
         { text = "Faith in the Light, first and last.", next = "q7_knight2", when = { class = "PALADIN" }, reply = "The marshal's no paladin, but he'd say you were right." },
       },
@@ -1759,8 +1759,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Marshal Reginald Windsor, and I've been a prisoner of the Dark Irons longer than I care to remember. I found proof in that mountain that Lady Katrana Prestor is no lady at all, and I mean to lay it before Highlord Bolvar myself.", fx = { learn = { "prestor", "windsor" } } } },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, we've a city to cross." },
-        { id = "h_again2", text = "Speak, but keep your hand near your blade; this city's halls have ears I don't trust." },
+        { id = "h_again", text = "Be quick about it, we've a city to cross." },
+        { id = "h_again2", text = "Keep your hand near your blade while we talk; this city's halls have ears I don't trust." },
       },
       choices = {
         { text = "What did you find in Blackrock?", next = "proof" },
@@ -1981,8 +1981,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Porena, an acolyte of the circle that meets beneath the Slaughtered Lamb. We study what the Church would rather we didn't, and the guards above are kind enough to look the other way." } },
       again = {
-        { id = "h_again", text = "What else? Lower your voice; the circles carry sound in ways the Sanctum never taught you." },
-        { id = "h_again2", text = "Go on. The walls don't listen, but Zardeth might." },
+        { id = "h_again", text = "Lower your voice; the circles carry sound in ways the Sanctum never taught you." },
+        { id = "h_again2", text = "Those walls don't listen, but Zardeth might." },
       },
       choices = {
         { text = "What does the circle study?", next = "study" },
@@ -2036,7 +2036,7 @@ P:NPC {
     },
     x_lock = {
       lines = {
-        { id = "x_lock_l0", text = "Then you'll know Gakin by sight, and you'll know to bring your own candles. Zggi eats ours." },
+        { id = "x_lock_l0", text = "You'll know Gakin by sight, and you'll know to bring your own candles. Zggi eats ours." },
       },
       choices = {
         { text = "Noted. Something else.", next = "BACK" },
@@ -2062,7 +2062,7 @@ P:NPC {
     },
     e3_circles2 = {
       lines = {
-        { id = "e3_circles2_l0", text = "Because the last acolyte who did is the reason Gakin keeps the trapdoor bolted and won't speak his name. The chip at the north mark is where whatever he called stepped out, and the stain beside it never quite scrubs away." },
+        { id = "e3_circles2_l0", text = "The last acolyte who did is the reason Gakin keeps the trapdoor bolted and won't speak his name. The chip at the north mark is where whatever he called stepped out, and the stain beside it never quite scrubs away." },
       },
       choices = {
         { text = "Then let it lie. Something else.", next = "BACK" },
@@ -2132,7 +2132,7 @@ P:NPC {
         { text = "I'm a warlock. Mind your tongue, imp.", next = "x_lock", when = { class = "WARLOCK" } },
         { text = "What does Zardeth do all day?", next = "yzardeth" },
         { text = "What would you do if you were free?", next = "yfree" },
-        { text = "Why do you eat the acolytes' candles?", next = "e3_candles" },
+        { text = "Are you eating the acolytes' candles?", next = "e3_candles" },
         { text = "Never mind, imp.", next = "END" },
       },
     },
@@ -2189,7 +2189,7 @@ P:NPC {
     },
     e3_candles = {
       lines = {
-        { id = "e3_candles_l0", text = "Because they are the only fire Zggi is allowed, and a candle eaten is a candle burning in Zggi's belly, warm and sweet. The tallow ones taste of pig and the beeswax ones of flowers, and Zggi likes the beeswax best, so Zggi steals those first." },
+        { id = "e3_candles_l0", text = "They are the only fire Zggi is allowed! A candle eaten is a candle burning in Zggi's belly, warm and sweet. The tallow ones taste of pig and the beeswax ones of flowers, and Zggi likes the beeswax best, so Zggi steals those first." },
       },
       choices = {
         { text = "Where do the beeswax ones come from?", next = "e3_candles2" },
@@ -2235,7 +2235,7 @@ P:NPC {
   nodes = {
     yscared = {
       lines = {
-        { id = "ybswpriestesstyriona1", text = "Terribly. My hands shake in this robe, and I keep forgetting the words. But Tyrion says if we don't do something, nobody will, and the Defias will keep their friends in high places for good." },
+        { id = "ybswpriestesstyriona1", text = "Terribly. My hands shake in this robe, and I keep forgetting the words. But Tyrion says someone has to act or nobody will, and the Defias will keep their friends in high places for good." },
         { id = "ybswpriestesstyriona2", when = { class = "PRIEST" }, text = "You'll know the words, then. Could you teach me a proper blessing before we reach the garden?" },
       },
       choices = {
@@ -2299,7 +2299,7 @@ P:NPC {
     },
     x_tyrion2 = {
       lines = {
-        { id = "x_tyrion2_l0", text = "Because he's my friend, and because he thinks something is rotten in the House of Nobles, and so do I. The robe is only borrowed, and I'll give it back clean." },
+        { id = "x_tyrion2_l0", text = "Honestly? Something is rotten in the House of Nobles, and my friend thinks so too. He asked, and I said yes. The robe is only borrowed, and I'll give it back clean." },
       },
       choices = {
         { text = "What does he suspect?", next = "x_tyrion3" },
@@ -2425,7 +2425,7 @@ P:NPC {
         { text = "Commanding from a keep seems odd.", next = "keep" },
         { text = "Where did you first go to sea?", next = "ysea" },
         { text = "What does the fleet need most?", next = "yneed" },
-        { text = "I'd serve the fleet if called.", next = "BACK", when = { race = "Human" }, reply = "Then you'll be called, in time. Stormwind's coast is longer than it was, and its sailors fewer." },
+        { text = "I'd serve the fleet if called.", next = "BACK", when = { race = "Human" }, reply = "You'll be called, in time. Stormwind's coast is longer than it was, and its sailors fewer." },
         { text = "Do you ever miss the sea?", next = "ymiss" },
         { text = "How do you fight the Bloodsails with so few ships?", next = "e3_bloodsail" },
         { text = "Who builds your ships, with Kul Tiras gone?", next = "q7_ships" },
@@ -2501,7 +2501,7 @@ P:NPC {
       },
       choices = {
         { text = "Yes, the crossing from Menethil to Auberdine.", next = "q7_aboard2", reply = "A gentle run in summer and a cruel one in winter, as you may have learned." },
-        { text = "Only to come here from Auberdine.", next = "q7_aboard2", when = { race = "NightElf" }, reply = "Then you've crossed more sea than most of this court ever will." },
+        { text = "Only to come here from Auberdine.", next = "q7_aboard2", when = { race = "NightElf" }, reply = "Even so, you've crossed more sea than most of this court ever will." },
         { text = "The goblin boats, Booty Bay to Ratchet.", next = "q7_aboard2", when = { minLevel = 30 }, reply = "On goblin decks? Then you are braver than you look, and you look fairly brave." },
         { text = "Never, and I'd rather keep it that way.", next = "q7_aboard2", fx = { trait = { cautious = 1 } }, reply = "An honest answer, and the sea would respect it." },
       },
@@ -2593,7 +2593,7 @@ P:NPC {
       },
     },
     dwarf = {
-      lines = { { id = "d_default", text = "Because dwarves make the best armour, an' the best soldiers, an' the humans know it. Besides, somebody has to keep this hall in order." } },
+      lines = { { id = "d_default", text = "Look around ye! Dwarves make the best armour, an' the best soldiers, an' the humans know it. Besides, somebody has tae keep this hall in order." } },
       choices = {
         { text = "The humans might disagree.", next = "humans" },
         { text = "I have another question for you.", next = "BACK" },
@@ -2701,7 +2701,7 @@ P:NPC {
         { id = "ybswstormwindcityguard2", when = { race = "Human" }, text = "You'll have heard the same rumours I have, I expect. I don't believe half of them, and the other half I'd rather not." },
       },
       choices = {
-        { text = "The guard's job is to keep the peace, whatever it takes.", next = "BACK", reply = "That's what the tabard's for, citizen, and we wear it proudly.", fx = { align = { order = 1 } } }, -- dp_stance
+        { text = "The guard's job is to keep the peace, whatever it takes.", next = "BACK", reply = "It's what the tabard's for, citizen, and we wear it proudly.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Stormwind would manage fine without the guard poking its nose in.", next = "BACK", reply = "Tell that to the Defias, citizen, because they'd thank you for it.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2721,7 +2721,7 @@ P:NPC {
         { id = "yswstormwindcityguard3", text = "I do, and I don't. They built the city and got nothing, and they had every right to be angry. But they kill farmers in Westfall now, and that's not right either." },
       },
       choices = {
-        { text = "They're outlaws now. The law must stop them.", next = "BACK", reply = "That's what I tell myself every morning when I put on this tabard.", fx = { align = { order = 1 } } },
+        { text = "They're outlaws now. The law must stop them.", next = "BACK", reply = "I tell myself the same every morning when I put on this tabard.", fx = { align = { order = 1 } } },
         { text = "They were wronged first. The nobles share the blame.", next = "BACK", reply = "Keep your voice down, but aye, I think so too.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

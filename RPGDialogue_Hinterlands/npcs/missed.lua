@@ -68,7 +68,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Brannik Ironbelly, armorsmith tae the Wildhammer! I make mail for the gryphon riders an' plate for them that fight afoot, an' every piece is hammered up here where the air's clean an' the fire burns true." } },
       again = {
         { id = "h_again", text = "Aye, what else? Shout up, {g:lad|lass}, the forge is roarin' an' so am I." },
-        { id = "h_again2", text = "Go on, {g:lad|lass}!" },
+        { id = "h_again2", text = "Louder, {g:lad|lass}!" },
       },
       choices = {
         { text = "How do you armor someone who flies?", next = "riders" },
@@ -201,8 +201,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Grella Stonefist, an' I keep the stores here. The Hinterlands are a week across on foot an' full o' trolls from end tae end, so nobody leaves my counter wi' an empty pack if I've aught tae say about it." } },
       again = {
-        { id = "h_again", text = "What else, dearie? I've packs tae fill an' a gryphon load due in before supper." },
-        { id = "h_again2", text = "Go on, I'm listenin' while I pack." },
+        { id = "h_again", text = "Somethin' more, dearie? I've packs tae fill an' a gryphon load due in before supper." },
+        { id = "h_again2", text = "I'm listenin' while I pack." },
       },
       choices = {
         { text = "Supplies for the road should be sold at an honest price.", next = "BACK", reply = "Aye, an' I'd no sooner cheat a traveller headin' east than I'd cheat my own gran.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -255,7 +255,7 @@ P:NPC {
       lines = { { id = "y_warn_d", text = "I could refuse tae sell tae anyone headin' toward the troll cities. But folk would go anyway, wi' less food. Is it better tae sell an' warn, or refuse an' hope?" } },
       choices = {
         { text = "Refuse. Don't help them die.", next = "BACK", reply = "Aye, maybe I'll try that, for the young ones.", fx = { align = { light = 1 } } },
-        { text = "Sell and warn. Their choice.", next = "BACK", reply = "That's what my mam did. I'll keep on.", fx = { align = { light = -1 } } },
+        { text = "Sell and warn. Their choice.", next = "BACK", reply = "My mam did the same. I'll keep on.", fx = { align = { light = -1 } } },
       },
     },
     y_ale = {
@@ -317,7 +317,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Ruppo Zipcoil, engineering supplies! Gigget handles the general trade goods and I handle anything with a spring in it, and between us we've got the only parts depot in the whole of the Hinterlands." } },
       again = {
         { id = "h_again", text = "Yes, yes, what else? I'm listening with at least one ear, the other one's still ringing from the last test." },
-        { id = "h_again2", text = "Go on, I can solder and talk." },
+        { id = "h_again2", text = "I can solder and talk, so don't mind the sparks." },
       },
       choices = {
         { text = "Parts should be sold as tested, not as hoped.", next = "BACK", reply = "Exactly! I test everything twice, and some things three times, ever since the incident.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -370,7 +370,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because the testing range is excellent! There's nothing for a mile in any direction that anyone would mind us blowing up, and the Wildhammer riders overhead make a very useful check on how high the debris goes." } },
+      lines = { { id = "w_default", text = "Nothing for a mile in any direction that anyone would mind us blowing up! It's an excellent testing range, and the Wildhammer riders overhead make a very useful check on how high the debris goes." } },
       choices = {
         { text = "The gryphon riders don't object?", next = "riders" },
         { text = "I have another question for you.", next = "BACK" },
@@ -485,11 +485,11 @@ P:NPC {
       lines = { { id = "h_default", text = "I am Jalinde Summerdrake, ranger of the Highvale. This lodge has sheltered our people since long before the Scourge marched on Quel'Thalas, and now it is one of the few homes that the high elves have left." } },
       again = {
         { id = "h_again", text = "What more would you ask? Be brief, for my watch is not ended and the trees are restless today." },
-        { id = "h_again2", text = "Speak, and I will answer what I may." },
+        { id = "h_again2", text = "I will answer what I may." },
       },
       choices = {
         { text = "A ranger's oath holds, even this far from Quel'Thalas.", next = "BACK", reply = "It does. We are few here, and our word is all that keeps the lodge standing.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Promise the dwarves anything; they're not your people.", next = "BACK", reply = "Then you know little of the lodge. We have lived on Wildhammer goodwill longer than you have lived.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Promise the dwarves anything; they're not your people.", next = "BACK", reply = "You know little of the lodge, then. We have lived on Wildhammer goodwill longer than you have lived.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What became of Quel'Thalas?", next = "quel" },
         { text = "Who threatens the lodge?", next = "threat" },
         { text = "How do you stand with the Wildhammer?", next = "dwarves" },

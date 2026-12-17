@@ -87,7 +87,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Was there anything else? I'm afraid I'm in no hurry to be alone with my thoughts." },
-        { id = "hello_a2", text = "Go on, friend. I've time." },
+        { id = "hello_a2", text = "Something more, friend? I've time, and the swords aren't selling themselves." },
         { id = "hello_a3", text = "Ask what you like." },
       },
       choices = {
@@ -146,7 +146,7 @@ P:NPC {
     gone3 = {
       lines = { { id = "gone3_1", text = "The oldest single stroke is a girl called Wren, who bought a short sword with her first wages and went to the Bulwark. That was two winters back. I've not put the second stroke through, and I've not given up either." } },
       choices = {
-        { text = "She may yet walk in for a whetstone.", next = "BACK", reply = "That's what I tell the chalk." },
+        { text = "She may yet walk in for a whetstone.", next = "BACK", reply = "I tell the chalk the same." },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
     },
@@ -239,7 +239,7 @@ P:NPC {
     },
     d2_creak = {
       lines = {
-        { id = "d2_creak_1", text = "Then you'll want leather oiled twice and worked soft, and none of that new stuff the War Quarter sends me. Gillian Moore in the Rogues' Quarter does it best, I'll admit, but I'll have it done for you if you'd rather not go below." },
+        { id = "d2_creak_1", text = "You'll want leather oiled twice and worked soft, and none of that new stuff the War Quarter sends me. Gillian Moore in the Rogues' Quarter does it best, I'll admit, but I'll have it done for you if you'd rather not go below." },
       },
       choices = {
         { text = "I'll see what you've got.", next = "BUSINESS" },
@@ -253,7 +253,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Anything else? Arms down, please." },
-        { id = "hello_a2", text = "Go on, I can pin and talk." },
+        { id = "hello_a2", text = "Stand straight while you ask. I can pin and talk." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -279,7 +279,7 @@ P:NPC {
       },
     },
     fit2 = {
-      lines = { { id = "fit2_1", text = "Then you can't lift your arms, and you die tidy. I learned the trade fitting militia in Brill, farm lads who'd never worn more than a shirt. I got it wrong for the first dozen, and I heard afterwards which dozen it was." } },
+      lines = { { id = "fit2_1", text = "Buy it tight and you can't lift your arms, and you die tidy. I learned the trade fitting militia in Brill, farm lads who'd never worn more than a shirt. I got it wrong for the first dozen, and I heard afterwards which dozen it was." } },
       choices = {
         { text = "And you've fitted properly ever since.", next = "BACK", reply = "Every one. I'd sooner be rude than be wrong again.", fx = { affinity = 1 } },
         { text = "No fit would have saved them from the Scourge.", next = "BACK", reply = "That's likely true. I'd still rather it hadn't been my seams." },
@@ -422,7 +422,7 @@ P:NPC {
         { id = "hello_a3", text = "Yes? I'm listening." },
       },
       choices = {
-        { text = "A soldier should wear his armour into battle, not hang it up.", next = "BACK", reply = "That's what it's for. I'd give a great deal to have worn mine once.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "A soldier should wear his armour into battle, not hang it up.", next = "BACK", reply = "Exactly so. I'd give a great deal to have worn mine once.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Keep the good plate polished for show. Fight in old mail.", next = "BACK", reply = "Show! I polish it to fight in, not to hang in a hall.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your armour.", next = "BUSINESS" },
         { text = "You keep it all very bright.", next = "polish" },
@@ -445,7 +445,7 @@ P:NPC {
       },
     },
     polish2 = {
-      lines = { { id = "polish2_1", text = "That's what I think, the first one, I mean. Mr. Ellingson says the second, and he's right too, I suppose. Only, when you've already died once, you need a reason to walk out and risk it again, and looking like a soldier is a reason." } },
+      lines = { { id = "polish2_1", text = "I think the first one too. Mr. Ellingson says the second, and he's right too, I suppose. Only, when you've already died once, you need a reason to walk out and risk it again, and looking like a soldier is a reason." } },
       choices = {
         { text = "Then you're arming more than their bodies.", next = "BACK", reply = "I hadn't put it that way. I'll remember that.", fx = { affinity = 1 } },
         { text = "I have another matter to ask about.", next = "BACK" },
@@ -463,7 +463,7 @@ P:NPC {
       lines = { { id = "fight_1", key = true, text = "No. I'd just been sworn to the Brill militia when the sickness came, and I never drew my sword. Now I hand armour to people going to the Bulwark, and I stay here with a rag. Sometimes I think I ought to put a suit on and go. Should I?" } },
       choices = {
         { text = "Yes. A man should test himself once.", next = "BACK", reply = "I think so too. I've a suit set by, in my size. I just haven't told Mr. Ellingson.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
-        { text = "No. Your post is here, and it matters.", next = "BACK", reply = "That's what he says. It's easier to hear from a stranger, somehow.", fx = { align = { order = 1 } } },
+        { text = "No. Your post is here, and it matters.", next = "BACK", reply = "Thank you. It's easier to hear from a stranger, somehow.", fx = { align = { order = 1 } } },
         { text = "Tell me about something else.", next = "BACK" },
       },
     },
@@ -584,7 +584,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Hmph. What else?" },
-        { id = "hello_a2", text = "Go on, I can rivet and listen." },
+        { id = "hello_a2", text = "Hold that strap a moment and tell me what's next. I can rivet and listen." },
         { id = "hello_a3", text = "Well?" },
       },
       choices = {
@@ -750,7 +750,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Anything else? I've only the sacks to mind." },
-        { id = "hello_a2", text = "Go on. It's a slow day for salt." },
+        { id = "hello_a2", text = "It's a slow day for salt." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -902,7 +902,7 @@ P:NPC {
     },
     d2_tailor = {
       lines = {
-        { id = "d2_tailor_1", text = "Then you'll want the fine spools from the far crate, not the coarse ones the deathguards buy for their mending. Rhiannon Davis buys half of every shipment, so get yours before she comes by on the turn of the week." },
+        { id = "d2_tailor_1", text = "You'll want the fine spools from the far crate, not the coarse ones the deathguards buy for their mending. Rhiannon Davis buys half of every shipment, so get yours before she comes by on the turn of the week." },
       },
       choices = {
         { text = "I'll take some now.", next = "BUSINESS" },
@@ -915,8 +915,8 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Felicia Doan. I've restocked since you came, and the weak flux went in an afternoon, which tells me the smiths have a large order." },
       },
       again = {
-        { id = "hello_a1", text = "What else do you need for the road? Tell me plainly and I'll tell you if I have it." },
-        { id = "hello_a2", text = "Go on, I'm only counting." },
+        { id = "hello_a1", text = "Tell me plainly what you need for the road, and I'll tell you if I have it." },
+        { id = "hello_a2", text = "Don't mind me, I'm only counting. Ask away." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -1081,7 +1081,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Anything else, pet?" },
-        { id = "hello_a2", text = "Go on, I love a chat." },
+        { id = "hello_a2", text = "Sit a moment, dear. I love a chat." },
         { id = "hello_a3", text = "Yes, dear?" },
       },
       choices = {
@@ -1217,16 +1217,16 @@ P:NPC {
         { id = "x3_burn_1", text = "That depends what you burn, so tell me plainly, and I'll tell you what you are. Runes, candles, ankhs, or nothing at all?" },
       },
       choices = {
-        { text = "Runes. I'd rather open a portal than walk.", next = "BACK", when = { class = "MAGE" }, reply = "Then you're the sort who burns a rune to cross a street. I'll sell you twenty, and judge you for every one." },
+        { text = "Runes. I'd rather open a portal than walk.", next = "BACK", when = { class = "MAGE" }, reply = "A rune to cross a street, I'd wager. I'll sell you twenty, and judge you for every one." },
         { text = "Candles, for my prayers.", next = "BACK", when = { class = "PRIEST" }, reply = "A priest of the Forgotten Shadow, or the other sort? Never mind. Candles are honest stock, and so is whoever lights them." },
         { text = "Soul shards, mostly, which you don't sell.", next = "BACK", when = { class = "WARLOCK" }, reply = "No, I don't, and I'll not start. I'll sell you chalk, and you can find your souls somewhere else." },
-        { text = "Nothing. I fight with steel.", next = "BACK", reply = "Then you're my favourite sort of customer, the one who only comes in out of the rain. Stay as long as you like.", fx = { trait = { practical = 1 } } },
+        { text = "Nothing. I fight with steel.", next = "BACK", reply = "My favourite sort of customer, the one who only comes in out of the rain. Stay as long as you like.", fx = { trait = { practical = 1 } } },
         { text = "What does it matter what I burn?", next = "x3_burn2" },
       },
     },
     x3_burn2 = {
       lines = {
-        { id = "x3_burn2_1", text = "Because what a caster burns is the price they've agreed to pay, and I like to know who's paying what before I take their coin. A rune's paid in silver, a candle in patience, and the other things in a coin that doesn't come out of any purse." },
+        { id = "x3_burn2_1", text = "Silver for a rune, patience for a candle, and the other things in a coin that doesn't come out of any purse. What a caster burns is the price they've agreed to pay, and I like to know who's paying what before I take their coin." },
       },
       choices = {
         { text = "Fair enough. Something else.", next = "BACK" },
@@ -1258,14 +1258,14 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Something else? Mind the jars on your way past." },
-        { id = "hello_a2", text = "Go on. I'll keep the lid on while you ask." },
+        { id = "hello_a2", text = "I'll keep the lid on while you ask." },
         { id = "hello_a3", text = "Well?" },
       },
       choices = {
         { text = "Some spells are better left unlearned, whatever they'd win you.", next = "BACK", reply = "Yes. I've watched what some reagents do. I'd not sell them all.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Learn any spell you can. Power is never wasted.", next = "BACK", reply = "Power is often wasted, on the dead. I've buried the evidence myself.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your reagents.", next = "BUSINESS" },
-        { text = "Why the tongs?", next = "tongs" },
+        { text = "You handle everything with tongs.", next = "tongs" },
         { text = "Who buys the most from you?", next = "buyers" },
         { text = "What's in the jars?", next = "jars" },
         { text = "I can tell you what the ankh is like.", next = "ankh", when = { class = "SHAMAN" } },
@@ -1276,7 +1276,7 @@ P:NPC {
       },
     },
     tongs = {
-      lines = { { id = "tongs_1", text = "Because I've seen what handles them bare. A reagent's a thing that wants to become something else, and it's not particular about whose hand it starts with. My predecessor at this stall used his fingers. He's the stain on the third flagstone." } },
+      lines = { { id = "tongs_1", text = "See the stain on the third flagstone? That's my predecessor at this stall, who used his fingers. A reagent's a thing that wants to become something else, and it's not particular about whose hand it starts with." } },
       choices = {
         { text = "You're joking.", next = "tongs2" },
         { text = "That's a sensible habit, then.", next = "tongs2" },
@@ -1315,14 +1315,14 @@ P:NPC {
       },
     },
     jars2 = {
-      lines = { { id = "jars2_1", text = "Because if it's truly what he said, opening it is the last thing I do. If it's not, I paid forty silver for air. As long as the lid's on, I've neither been robbed nor burned, and I find I can live with not knowing." } },
+      lines = { { id = "jars2_1", text = "Suppose it's truly what he said; then opening it is the last thing I do. Suppose it isn't; then I paid forty silver for air. As long as the lid's on, I've neither been robbed nor burned, and I find I can live with not knowing." } },
       choices = {
         { text = "That's one way to be at peace.", next = "BACK", reply = "It's the only one I've found that works." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
       },
     },
     ankh = {
-      lines = { { id = "ankh_1", text = "Go on, then. I've wondered for a year." } },
+      lines = { { id = "ankh_1", text = "Ask it, then, whatever it is. I've wondered for a year." } },
       choices = {
         { text = "Like waking from a fall you thought had killed you.", next = "ankh2" },
         { text = "Like being called back by name.", next = "ankh2" },
@@ -1332,7 +1332,7 @@ P:NPC {
     ankh2 = {
       lines = { { id = "ankh2_1", text = "Hm. I've had something like that, once, in a churchyard, with nobody asking my leave. I'm glad yours comes with a choice in it. That'll be why your sort thank the spirits, and mine doesn't thank anyone." } },
       choices = {
-        { text = "The spirits ask before they give.", next = "BACK", reply = "Then you've better suppliers than I ever had." },
+        { text = "The spirits ask before they give.", next = "BACK", reply = "Better suppliers than I ever had, then." },
         { text = "Tell me about something else.", next = "BACK" },
       },
     },
@@ -1431,7 +1431,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Something else? Best be quick, in case." },
-        { id = "hello_a2", text = "Go on. Nothing's gone wrong yet today." },
+        { id = "hello_a2", text = "Nothing's gone wrong yet today." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -1601,7 +1601,7 @@ P:NPC {
       },
       choices = {
         { text = "A tabard should be worn with pride in the company it names.", next = "BACK", reply = "Yes! Oh, yes. That's the whole joy of it, really.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Wear any colours that get you through the gate.", next = "BACK", reply = "Then you'll have no colours at all. That's the saddest thing I know.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Wear any colours that get you through the gate.", next = "BACK", reply = "No colours at all, then. That's the saddest thing I know.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Show me your tabards.", next = "BUSINESS" },
         { text = "Do you remember every company's colours?", next = "colours" },
         { text = "You're very cheerful, for the Undercity.", next = "cheer" },
@@ -1632,7 +1632,7 @@ P:NPC {
       big = true,
       lines = { { id = "colours3_1", text = "I suppose I do. Mr. Drakul strikes them from the register when the last name's gone, because that's the rule. I've asked him to leave the Lanterns in a bit longer. He says a register must be true. Do you think he ought to bend it?" } },
       choices = {
-        { text = "Yes. Leave them their page a while.", next = "BACK", reply = "That's what I said! I'll tell him a customer agreed.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Yes. Leave them their page a while.", next = "BACK", reply = "Exactly! I'll tell him a customer agreed.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "No. A register must record what is.", next = "BACK", reply = "Oh. Well, I've still my own book, and nobody strikes anything out of that.", fx = { align = { order = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -1659,7 +1659,7 @@ P:NPC {
       },
     },
     green = {
-      lines = { { id = "green_1", text = "Because it would suit you! With that skin, a dark forest green and a bronze device, and you'd look like something out of an old tale. But no, it's the axe and the red, every time. I've a green set by, just in case one of you is brave." } },
+      lines = { { id = "green_1", text = "Picture it: a dark forest green with a bronze device, against that skin, like something out of an old tale! But no, it's the axe and the red, every time. I've a green set by, just in case one of you is ever brave." } },
       choices = {
         { text = "Red is for blood and black for the old shame.", next = "BACK", reply = "Oh! I never knew it meant something. Then I'll not tease again. It's a fine red." },
         { text = "Let me ask about something else.", next = "BACK" },
@@ -1759,8 +1759,8 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Fenner. Still here, still selling steel to anyone who'll point it at the Scourge. What do you need?" },
       },
       again = {
-        { id = "hello_a1", text = "What else, recruit?" },
-        { id = "hello_a2", text = "Go on, speak up." },
+        { id = "hello_a1", text = "Something more, recruit?" },
+        { id = "hello_a2", text = "Speak up, soldier. I don't hear mumbling." },
         { id = "hello_a3", text = "Well? Out with it." },
       },
       choices = {
@@ -1789,7 +1789,7 @@ P:NPC {
       big = true,
       lines = { { id = "soldier2_1", text = "For a day and a night. Then the dead we'd lost that morning stood up behind us, in our own colours. I gave the order to fall back. Some say a sergeant holds till he drops. I've wondered about it since, with plenty of time for wondering. What's your judgement?" } },
       choices = {
-        { text = "You saved who could be saved. That's command.", next = "BACK", reply = "That's what I told the lads who lived. It's good to hear it from outside.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "You saved who could be saved. That's command.", next = "BACK", reply = "I told the lads who lived the same. It's good to hear it from outside.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "A soldier holds his ground.", next = "BACK", reply = "Aye. I've said the same to recruits. It was a different thing, standing on it.", fx = { align = { order = 1 } } },
         { text = "I have another matter to ask about.", next = "BACK" },
       },
@@ -1901,7 +1901,7 @@ P:NPC {
     },
     d2_taste2 = {
       lines = {
-        { id = "d2_taste2_1", text = "Because there's no gentry in Brill, only farmers and Deathguard and that dreadful inn. Here at least the Dark Lady's officers pass, and occasionally someone asks me about a crest, and that's enough to keep a man in his trade." },
+        { id = "d2_taste2_1", text = "In Brill I'd have farmers and Deathguard and that dreadful inn, and not one gentleman among them. Here at least the Dark Lady's officers pass, and now and then someone asks me about a crest, which is enough to keep a man in his trade." },
       },
       choices = {
         { text = "A small consolation.", next = "BACK", reply = "A small one, yes, but small consolations are the only kind left in Lordaeron." },
@@ -1965,7 +1965,7 @@ P:NPC {
       },
     },
     gentry = {
-      lines = { { id = "gentry_1", text = "More than one might think. The Dark Lady's officers, a few old names who rose with their wits intact, and of late certain orc captains who appreciate a good edge even if they are baffled by the engraving. A troll once bought a rapier from me to wear in his hair." } },
+      lines = { { id = "gentry_1", text = "A fair few, as it happens. The Dark Lady's officers, a few old names who rose with their wits intact, and of late certain orc captains who appreciate a good edge even if they are baffled by the engraving. A troll once bought a rapier from me to wear in his hair." } },
       choices = {
         { text = "What do the orc captains ask for?", next = "gentry2" },
         { text = "And you sold it to him.", next = "BACK", reply = "I did. He wore it very well, I am bound to say." },
@@ -2087,8 +2087,8 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Geoffrey Hartwell, still collecting faster than I sell. Anastasia says I ought to be a museum and charge at the door." },
       },
       again = {
-        { id = "hello_a1", text = "What else? I've plenty more to show." },
-        { id = "hello_a2", text = "Go on, ask. Or I'll go on, if you'd rather." },
+        { id = "hello_a1", text = "There's plenty more on the rack to show, if you've the curiosity." },
+        { id = "hello_a2", text = "You ask, or I'll carry on talking about blades; your choice." },
         { id = "hello_a3", text = "Yes? Oh, do look at this while you think." },
       },
       choices = {
@@ -2106,7 +2106,7 @@ P:NPC {
       },
     },
     strange = {
-      lines = { { id = "strange_1", text = "Because every one is an answer to a question. A dwarf fights in a tunnel, so his pick is short and has a spike behind. A troll fights in jungle, so his blade's curved for a draw cut through vines. You can read a whole people off a weapon rack." } },
+      lines = { { id = "strange_1", text = "Read a weapon rack and you can read a whole people. A dwarf fights in a tunnel, so his pick is short and has a spike behind. A troll fights in jungle, so his blade's curved for a draw cut through vines. Every piece answers a question." } },
       choices = {
         { text = "What does a Forsaken weapon say of us?", next = "strange2" },
         { text = "You talk like a scholar, not a merchant.", next = "strange2" },
@@ -2257,7 +2257,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Anything else? I've powder to sift." },
-        { id = "hello_a2", text = "Go on, ask. I like the questions." },
+        { id = "hello_a2", text = "Fire away, so to speak. I like the questions." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -2408,7 +2408,7 @@ P:NPC {
     },
     d2_miner = {
       lines = {
-        { id = "d2_miner_1", text = "Then you'll know what I pay for clean copper and tin, and you'll know I check the weight on the scale twice. Sarah Killian sends her pupils to me with their first bags, and I've never had to send one back twice." },
+        { id = "d2_miner_1", text = "You'll know what I pay for clean copper and tin, and you'll know I check the weight on the scale twice. Sarah Killian sends her pupils to me with their first bags, and I've never had to send one back twice." },
       },
       choices = {
         { text = "Then I'll trade with you.", next = "BUSINESS" },
@@ -2422,7 +2422,7 @@ P:NPC {
       },
       again = {
         { id = "hello_a1", text = "Anything else? I'm in the middle of a count." },
-        { id = "hello_a2", text = "Go on." },
+        { id = "hello_a2", text = "Say what you came to say." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -2587,8 +2587,8 @@ P:NPC {
         { id = "hello_2", when = { profession = "Mining" }, text = "Sarah Killian. I've picks, lamps, oil and a good stout sack. Brom's the one to ask about finding a vein. I'm the one to ask about getting home again after." },
       },
       again = {
-        { id = "hello_a1", text = "Go on, petal, what else? I've a crate to unpack, but it's not going anywhere." },
-        { id = "hello_a2", text = "Go on. Brom's busy with a pupil." },
+        { id = "hello_a1", text = "Something else, petal? I've a crate to unpack, but it's not going anywhere." },
+        { id = "hello_a2", text = "Brom's busy with a pupil, so I'm all yours." },
         { id = "hello_a3", text = "Yes?" },
       },
       choices = {
@@ -2606,7 +2606,7 @@ P:NPC {
       },
     },
     under = {
-      lines = { { id = "under_1", text = "More than most. The others miss the sky, and I never saw that much of it. A good dry gallery with a lamp and the sound of picks is as near to peace as I know. Mind, these aren't mine workings. Somebody built these, and it wasn't for ore." } },
+      lines = { { id = "under_1", text = "Better than most. The others miss the sky, and I never saw that much of it. A good dry gallery with a lamp and the sound of picks is as near to peace as I know. Mind, these aren't mine workings. Somebody built these, and it wasn't for ore." } },
       choices = {
         { text = "What were they built for?", next = "under2" },
         { text = "Not all of this is sewer, then.", next = "under2" },
@@ -2640,7 +2640,7 @@ P:NPC {
       big = true,
       lines = { { id = "shut_1", text = "Three that I know of. The apothecaries have walled one and posted an abomination. One floods. And one Brom and I found ourselves, behind the lowest forge drain, that goes down further than our rope. There was a draught coming up it, warm. I bricked it shut and told nobody. Was I wrong?" } },
       choices = {
-        { text = "No. Some doors are best left bricked.", next = "BACK", reply = "That's what my gut said, and my gut's kept me alive in the dark for forty years.", fx = { align = { order = 1 } } },
+        { text = "No. Some doors are best left bricked.", next = "BACK", reply = "My gut said the same, and my gut's kept me alive in the dark for forty years.", fx = { align = { order = 1 } } },
         { text = "Yes. I'd want to know what's down there.", next = "BACK", reply = "Would you? Then you've never smelled warm air in a place it shouldn't be.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -2753,8 +2753,8 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Auctioneer Cain! You know how it's done. A deposit down, a price named, and patience. Mostly patience." },
       },
       again = {
-        { id = "hello_a1", text = "What else? Going once." },
-        { id = "hello_a2", text = "Go on, I've a moment between lots." },
+        { id = "hello_a1", text = "Another question on the block? Going once." },
+        { id = "hello_a2", text = "There's a moment between lots, so speak up and speak loud." },
         { id = "hello_a3", text = "Yes, friend?" },
       },
       choices = {
@@ -2919,7 +2919,7 @@ P:NPC {
       again = {
         { id = "hello_a1", text = "Next question." },
         { id = "hello_a2", text = "Yes? Briefly." },
-        { id = "hello_a3", text = "Go on, then." },
+        { id = "hello_a3", text = "Spit it out, then." },
       },
       choices = {
         { text = "Show me the listings.", next = "BUSINESS" },
@@ -2958,7 +2958,7 @@ P:NPC {
       },
     },
     price2 = {
-      lines = { { id = "price2_1", text = "Then you were wrong about what it's worth, and you've lost your deposit learning so. That's the cheapest lesson this stand offers. Cut the price by a tenth and list again. The market isn't insulting you. It doesn't know you exist." } },
+      lines = { { id = "price2_1", text = "You were wrong about what it's worth, and you've lost your deposit learning so. That's the cheapest lesson this stand offers. Cut the price by a tenth and list again. The market isn't insulting you. It doesn't know you exist." } },
       choices = {
         { text = "That's bracing advice.", next = "BACK", reply = "It's accurate. Bracing is extra." },
         { text = "Tell me about something else.", next = "BACK" },
@@ -2974,7 +2974,7 @@ P:NPC {
       },
     },
     stacks = {
-      lines = { { id = "stacks_1", text = "Because a crafter needs twenty, or forty, or sixty, and can do the sum in their head. List seventeen and they have to think, and a buyer who has to think moves on to the next line. Make it easy to buy, and it gets bought." } },
+      lines = { { id = "stacks_1", text = "Make it easy to buy, and it gets bought. A crafter needs twenty, or forty, or sixty, and can do the sum in their head. List seventeen and they have to think, and a buyer who has to think moves on to the next line." } },
       choices = {
         { text = "Easy to buy. Understood.", next = "BACK", reply = "Good. That took under a minute. You're improving." },
         { text = "There's another matter I'd like to raise.", next = "BACK" },
@@ -3081,8 +3081,8 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Leeka, as ever. Lean in, I've had a lot come through this week you'll not believe, and I can't tell you whose it was, so I'll only hint heavily." },
       },
       again = {
-        { id = "hello_a1", text = "What else? I'm in no rush." },
-        { id = "hello_a2", text = "Go on, I'm all ears. Well, one and a half." },
+        { id = "hello_a1", text = "Nobody's rushing me. What's the news, then?" },
+        { id = "hello_a2", text = "All ears, dear. Well, one and a half." },
         { id = "hello_a3", text = "Yes, dear?" },
       },
       choices = {
@@ -3119,7 +3119,7 @@ P:NPC {
       lines = { { id = "hint_1", text = "A set of child's clothes, never worn, and with them a silver rattle. Listed low, by someone who paid the deposit in exact coin and didn't look at me. I've not put it up yet. I can't decide if selling it is a kindness or a trespass. What would you do?" } },
       choices = {
         { text = "Sell it. They asked you to let it go.", next = "BACK", reply = "Yes. Yes, you're right. It's their choice, and I'm only the stand.", fx = { align = { order = 1 } } },
-        { text = "Hold it a week. They may come back for it.", next = "BACK", reply = "That's what I've been doing. I'll give it till the new moon.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
+        { text = "Hold it a week. They may come back for it.", next = "BACK", reply = "I've been doing just that. I'll give it till the new moon.", fx = { align = { order = -1 }, trait = { kind = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },
@@ -3273,7 +3273,7 @@ P:NPC {
       big = true,
       lines = { { id = "law2_1", text = "It needs it, and it has not got it. The Dark Lady's word is law, and beneath that there is only the strong and the useful. At this stand an orc, a tauren and a risen beggar pay the same fee to the copper. I call that justice of a small sort. Do you?" } },
       choices = {
-        { text = "Yes. Equal terms are where justice begins.", next = "BACK", reply = "Then you understand why I will not bend them, for anyone.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Yes. Equal terms are where justice begins.", next = "BACK", reply = "You understand why I will not bend them, for anyone.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "No. Fees aren't justice. Mercy matters more.", next = "BACK", reply = "Mercy is a magistrate's luxury. I was only ever the bailiff.", fx = { align = { order = -1 } } },
         { text = "Let me turn to another matter.", next = "BACK" },
       },
@@ -3408,7 +3408,7 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Rhyker. Go on, then. You're not the worst I get." },
       },
       again = {
-        { id = "hello_a1", text = "What else? I've heard it before, but go on." },
+        { id = "hello_a1", text = "Let me guess: I've heard it before. Say it anyway." },
         { id = "hello_a2", text = "Mm?" },
         { id = "hello_a3", text = "Ask. I'm braced." },
       },
@@ -3571,8 +3571,8 @@ P:NPC {
         { id = "hello_2", when = { metBefore = true }, text = "Tricket, yes! Come and see. There's a lot up today that I've been turning over all morning, and I oughtn't to tell you which, so I shan't. It's the third one down." },
       },
       again = {
-        { id = "hello_a1", text = "What else? Anything rare?" },
-        { id = "hello_a2", text = "Go on, I'm listening with one eye on the listings." },
+        { id = "hello_a1", text = "Got anything rare for me?" },
+        { id = "hello_a2", text = "Eyes on the listings, ears on you. Go ahead." },
         { id = "hello_a3", text = "Yes, yes?" },
       },
       choices = {
@@ -3607,7 +3607,7 @@ P:NPC {
       big = true,
       lines = { { id = "own_1", text = "Who says? Leeka. It's Leeka. Well, it's true. There's no term against it, I asked Naxxremis, and she looked for an hour. I pay the same as anyone. But I do see the lots first. Is that cheating, do you think?" } },
       choices = {
-        { text = "No. You pay fair coin like anyone else.", next = "BACK", reply = "That's what I say! And I lose more often than I win, which surely proves it.", fx = { align = { honor = -1 } } },
+        { text = "No. You pay fair coin like anyone else.", next = "BACK", reply = "Exactly! And I lose more often than I win, which surely proves it.", fx = { align = { honor = -1 } } },
         { text = "Yes. First sight is an unfair edge.", next = "BACK", reply = "Oh. Hm. I suppose it is, a bit. I could wait an hour before bidding. A quarter hour.", fx = { align = { honor = 1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -3771,7 +3771,7 @@ P:NPC {
       lines = { { id = "book3_1", text = "Three days before anyone said it aloud. I didn't tell the captains. I'm an auctioneer, and it was only a gap in a column. I've wondered since whether a man who notices a thing is bound to say so. What do you think?" } },
       choices = {
         { text = "Yes. If you see it, you must speak.", next = "BACK", reply = "I think so too, now. I've started sending the Royal Overseer a page each week.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "No. Your work is the stand, not the war.", next = "BACK", reply = "That's what I told myself. It was a comfortable answer, and I've stopped trusting it.", fx = { align = { honor = -1 } } },
+        { text = "No. Your work is the stand, not the war.", next = "BACK", reply = "A comfortable answer, isn't it? I took it for years, and I've stopped trusting it.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
     },

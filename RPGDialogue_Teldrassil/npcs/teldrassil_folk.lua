@@ -68,7 +68,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you saw what my scouts have seen, and the Council will hear it again from me tonight. The moss comes from the Fel Rock, and as long as they carry it home, the barrow will keep breeding madness." },
+        { id = "x5_ask2_default", text = "You saw what my scouts have seen, and the Council will hear it again from me tonight. The moss comes from the Fel Rock, and as long as they carry it home, the barrow will keep breeding madness." },
       },
       choices = {
         { text = "Then burn the moss at its source.", next = "BACK", reply = "The Council would agree, if it could spare the Sentinels to do it.", fx = { align = { order = -1 } } },
@@ -99,7 +99,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Be brief; the Council's business is never finished." },
-        { id = "h_again2", text = "Ask what you need to." },
+        { id = "h_again2", text = "Say what you need to." },
       },
       choices = {
         { text = "What does a Sentinel swear when she takes the oath?", next = "ky_oath" },
@@ -168,7 +168,7 @@ P:NPC {
       lines = { { id = "co_default", text = "Elders of the Sentinels and the druids, who see to the forest's laws while Darnassus sees to the city's. The Arch Druid and the High Priestess have the final word, but the Council has the first, and the first is the one most people hear." } },
       choices = {
         { text = "The forest needs its laws. I'll respect them.", next = "BACK", reply = "Good, and the Council will be glad of it. The forest has kept its own laws longer than any city.", fx = { align = { order = 1 } } },
-        { text = "A forest has no use for councils.", next = "BACK", reply = "Then you have not been on Teldrassil very long, {class}. The forest has a great use for them, and so do the Sentinels.", fx = { align = { order = -1 } } },
+        { text = "A forest has no use for councils.", next = "BACK", reply = "Spoken like someone new to Teldrassil, {class}. The forest has a great use for them, and so do the Sentinels.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -214,7 +214,7 @@ P:NPC {
     },
     w_zenn = {
       lines = {
-        { id = "w_zenn_default", text = "Because I have been watching him since the day he came up the road and asked Danlyia for directions as politely as any traveller. Satyrs are always polite at first. It is the second request you must listen to." },
+        { id = "w_zenn_default", text = "Satyrs are always polite at first. He came up the road and asked Danlyia for directions, as politely as any traveller, and I have been watching him since. It is the second request you must listen to." },
       },
       choices = {
         { text = "What was his second request?", next = "w_zenn2" },
@@ -294,9 +294,9 @@ P:NPC {
           text = "I'll say it plainly, since I've no patience for courtly lies: I didn't ask for you, and neither did the Oracle Tree. The harpies at least had the honesty to come shrieking." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep your eyes on the branches." },
-        { id = "h_again2", text = "Ask, but stay alert." },
-        { id = "h_again3", text = "Go on. I can listen and watch at once." },
+        { id = "h_again", text = "Keep your eyes on the branches while you ask." },
+        { id = "h_again2", text = "Stay alert while you talk." },
+        { id = "h_again3", text = "I can listen and watch at once." },
       },
       choices = {
         { text = "What is the Oracle Tree?", next = "oracle" },
@@ -328,7 +328,7 @@ P:NPC {
       },
     },
     oracle_why = {
-      lines = { { id = "ow_default", text = "Because I was told to, and because a forest that loses its eyes walks into every trap that's laid for it. I don't need it to like me to know it matters." } },
+      lines = { { id = "ow_default", text = "A forest that loses its eyes walks into every trap that's laid for it. Besides, I was told to. I don't need it to like me to know it matters." } },
       choices = {
         { text = "Orders are orders. That's reason enough.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "I'd want to know what I'm bleeding for.", next = "BACK", fx = { align = { order = -1 } } },
@@ -537,8 +537,8 @@ P:NPC {
           text = "Sister Aquinne awaits you in Darnassus. The Sisterhood has need of you, and I'm prouder than I can say that it's one of mine they've asked for." },
       },
       again = {
-        { id = "h_again", text = "What else? The kettle's still warm." },
-        { id = "h_again2", text = "Ask away, child." },
+        { id = "h_again", text = "The kettle's still warm, if you want to stay." },
+        { id = "h_again2", text = "Yes, child? I'm listening." },
         { id = "h_again3", text = "Something more? Sit, sit, I'll pour while you think." },
       },
       choices = {
@@ -599,7 +599,7 @@ P:NPC {
       choices = { { text = "I'll ask him. Something else.", next = "BACK", fx = { learn = { "furbolgs" } } } },
     },
     teach = {
-      lines = { { id = "te_default", text = "Because one healer can only be in one place, and a dozen healers I've trained can be in a dozen. It's a hard lesson for someone who'd rather do a thing than talk about doing it." } },
+      lines = { { id = "te_default", text = "Twelve healers in twelve places, instead of one in one. It's a hard lesson for someone who'd rather do a thing than talk about doing it." } },
       choices = {
         { text = "Where would you go, if you could?", next = "teach_go" },
         { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -687,8 +687,8 @@ P:NPC {
           text = "You've got the rose? Keep it out of the sun, and don't forget to tell her it's from Jannok. Say it nicely, if you can." },
       },
       again = {
-        { id = "h_again", text = "What else? Unless you want to hear about her eyes again." },
-        { id = "h_again2", text = "Go on, I am listening, though half of me is still out among the trees." },
+        { id = "h_again", text = "Is there more, or do you want to hear about her eyes again?" },
+        { id = "h_again2", text = "I am listening, though half of me is still out among the trees." },
         { id = "h_again3", text = "Sorry, where was I? Oh, you were asking me something. Go on." },
       },
       choices = {
@@ -853,8 +853,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The sabers are napping, so we can talk." },
-        { id = "h_again2", text = "What else? The sabers are watching you, but they mean no harm." },
-        { id = "h_again3", text = "Go on, I've a brush in my hand but my ears are free." },
+        { id = "h_again2", text = "The sabers are watching you, but they mean no harm." },
+        { id = "h_again3", text = "I've a brush in my hand but my ears are free." },
       },
       choices = {
         { text = "I've had to kill nightsabers out in the hills.", next = "dd_sabers", when = { killed = { name = "Nightsaber", min = 20 } } },
@@ -1040,8 +1040,8 @@ P:NPC {
           text = "Wynd Nightchaser spends most of his time at Starfall in Winterspring, and he knows the ruins there better than anyone. Tell him you're a student of mine, and he'll be kind to you." },
       },
       again = {
-        { id = "h_again", text = "What else? I've three books open and no intention of closing any of them." },
-        { id = "h_again2", text = "Ask! I love a question." },
+        { id = "h_again", text = "I've three books open and no intention of closing any of them, so ask." },
+        { id = "h_again2", text = "Oh, I love a question!" },
       },
       choices = {
         { text = "What's the oldest record you keep?", next = "dy_oldest" },
@@ -1081,7 +1081,7 @@ P:NPC {
     },
     dy_ol_lock = {
       lines = {
-        { id = "dyol_default", text = "Because a leaf ten thousand years old will crumble if you look at it too hard. Some knowledge lives only as long as you're careful with it." },
+        { id = "dyol_default", text = "Gently, please. A leaf ten thousand years old will crumble if you look at it too hard, and some knowledge lives only as long as you're careful with it." },
       },
       choices = {
         { text = "That makes sense.", next = "BACK", fx = { affinity = 1 } },
@@ -1107,7 +1107,7 @@ P:NPC {
       },
     },
     turtles = {
-      lines = { { id = "tu_default", text = "Because they're old, and they remember things, in their way, longer than most of the people on this shore. A snapjaw as big as Gammerita has seen the beach change shape a dozen times, and I'd love to know what she thinks of it." } },
+      lines = { { id = "tu_default", text = "Have you looked into a snapjaw's eyes? They remember things, in their way, longer than most of the people on this shore. One as big as Gammerita has seen the beach change shape a dozen times, and I'd love to know what she thinks of it." } },
       choices = {
         { text = "Can a turtle really remember anything?", next = "turtle_mind" },
         { text = "Let me ask you about something else.", next = "BACK" },

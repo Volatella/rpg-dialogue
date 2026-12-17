@@ -81,8 +81,8 @@ P:NPC {
           text = "Oh, it's you, the one who's been killing all those Syndicate fellows in the hills. Not that I'd know any of them, of course, but do be careful who you're seen with, friend." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I'm in no hurry, and the bottle isn't either." },
-        { id = "h_again2", text = "Go on, go on, I'm listening. Mostly." },
+        { id = "h_again", text = "I'm in no hurry, friend, and the bottle isn't either." },
+        { id = "h_again2", text = "Yes, yes, I'm listening. Mostly." },
       },
       choices = {
         { text = "What sort of things do you deal in?", next = "trade" },

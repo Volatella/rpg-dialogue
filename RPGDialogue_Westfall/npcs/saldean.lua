@@ -73,7 +73,7 @@ P:NPC {
       },
     },
     op_tithe_1 = {
-      lines = { { id = "op_tithe_r1", text = "That's what my father would have said, and he's long in the ground, so I'll take it as his vote. The tithe goes up the road next week, light as it is." } },
+      lines = { { id = "op_tithe_r1", text = "My father would have said the same, and he's long in the ground, so I'll take it as his vote. The tithe goes up the road next week, light as it is." } },
       choices = { { text = "I'd like to talk about something else, then.", next = "BACK" } },
     },
     op_tithe_2 = {
@@ -86,7 +86,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because a farmer belongs on his farm, thieves or not. My furrows are straight, and they're the only straight thing left. The earth here deserves someone who stays." } },
+      lines = { { id = "xdsham_default", text = "My furrows are straight, and they're the only straight thing left in Westfall. A farmer belongs on his farm, thieves or no thieves, and the earth here deserves someone who stays." } },
       choices = {
         { text = "Staying took courage, Saldean. The land is lucky to have you.", next = "BACK", reply = "Lucky, is it? I don't know about luck, but I know about staying, and I'll keep doing it. My furrows thank you.", fx = { align = { honor = 1 } } },
         { text = "Staying was foolish. Your family's safety matters more.", next = "BACK", reply = "Salma's safe enough with me and my pitchfork. Leaving would've been safer for a season and foolish for a lifetime.", fx = { align = { honor = -1 } } },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Coyotes at night and vultures by day, and the goretusks when they're feeling brave. That {pet} of yours would scare off the coyotes, I'd bet, so bring it round at night if you're passing." },
       },
       choices = {
-        { text = "I'll keep the beasts off your farm, Saldean.", next = "BACK", reply = "Then you're the first help I've had out here in a long while. Salma will want to feed you for it.", fx = { align = { honor = 1 } } },
+        { text = "I'll keep the beasts off your farm, Saldean.", next = "BACK", reply = "First help I've had out here in a long while. Salma will want to feed you for it.", fx = { align = { honor = 1 } } },
         { text = "I'll hunt where the game is, not where you need it.", next = "BACK", reply = "That's your right, I suppose, though the game's here because nobody's stopping it. Go on, then.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -137,14 +137,14 @@ P:NPC {
       lines = { { id = "xlo_default", text = "I didn't need the likes of you to tell me that, though I'll admit it's a strange comfort to hear it said aloud. Something puts the walk in those scarecrows, and it isn't Westfall straw." } },
       choices = {
         { text = "I'll find what moves them and turn it to my use.", next = "BACK", reply = "Turn it to your use, eh? I'll not ask what you mean by that, so long as it's off my land.", fx = { align = { light = -1 } } },
-        { text = "I'll burn them down and let the darkness go with them.", next = "BACK", reply = "That's what I'd do, if I knew how. Burn them, and I'll stand at the edge and cheer.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll burn them down and let the darkness go with them.", next = "BACK", reply = "I'd do the same, if I knew how. Burn them, and I'll stand at the edge and cheer.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Where did the watchers come from?", next = "watchers" },
       },
     },
     druid_talk = {
       lines = { { id = "dt_default", text = "That's the best news I've had since the Defias took the Jansen farm. My father always said Westfall dirt was stubborn, and I reckon he was right about that much." } },
       choices = {
-        { text = "Then rest a field each year, and it will repay you.", next = "BACK", reply = "That's what my father did, and his father before him. Good to hear a druid say it too.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then rest a field each year, and it will repay you.", next = "BACK", reply = "Just what my father did, and his father before him. Good to hear a druid say it too.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Let the weeds have it awhile. The wild knows best.", next = "BACK", reply = "Weeds? I've fought weeds my whole life, druid, and I'll not hand them the farm now.", fx = { align = { order = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -162,7 +162,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Gryan's militia, when he can spare a man, and me with a pitchfork when he can't. I'm not proud, so if the Silver Hand wants to send a few of its own down this road, Salma will feed them." } },
       choices = {
-        { text = "The Silver Hand stands with those who stay. So will I.", next = "BACK", reply = "Then you're welcome at my table, and Salma will make sure you leave full. The Silver Hand's always welcome out here.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The Silver Hand stands with those who stay. So will I.", next = "BACK", reply = "Welcome at my table, then, and Salma will make sure you leave full. The Silver Hand's always welcome out here.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A lone farm out here isn't worth defending, Saldean.", next = "BACK", reply = "It's worth defending to me, and to Salma, and to my grandfather in the ground. That's enough.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Saldean?", next = "BACK" },
       },
@@ -224,7 +224,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Make it quick, because daylight's for working." },
-        { id = "h_again2", text = "Ask away. The pumpkins won't mind if I stop to answer you." },
+        { id = "h_again2", text = "The pumpkins won't mind if I stop to answer you." },
       },
       choices = {
         { text = "You hold my family against me, Farmer Saldean.", next = "prej", when = { prejudiced = true } },
@@ -330,14 +330,14 @@ P:NPC {
       },
     },
     salma_defias = {
-      lines = { { id = "sd_default", text = "More than once. I keep my pitchfork by the door and my mouth shut, which is most of what marriage is." } },
+      lines = { { id = "sd_default", text = "Once or twice. I keep my pitchfork by the door and my mouth shut, which is most of what marriage is." } },
       choices = {
         { text = "Wise man.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "That's a risk.", next = "BACK", fx = { trait = { cautious = 1 } } },
       },
     },
     farmhand = {
-      lines = { { id = "fa_default", text = "Then you know the soil out here's gone thin. Whose fields were you on, before?" } },
+      lines = { { id = "fa_default", text = "You'll know the soil out here's gone thin, then. Whose fields were you on, before?" } },
       choices = {
         { text = "A farm the Defias hold now.", next = "farmhand_theirs" },
         { text = "I'd rather not say.", next = "BACK" },

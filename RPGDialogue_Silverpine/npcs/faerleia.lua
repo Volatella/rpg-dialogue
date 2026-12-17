@@ -40,7 +40,7 @@ P:NPC {
       },
       choices = {
         { text = "What did the worgen teach you?", next = "w3_worgen" },
-        { text = "Charles taught me the same lesson.", next = "BACK", when = { class = "ROGUE" }, reply = "Then you'll know why I haven't moved in an hour. Don't fidget now; you'll shame us both." },
+        { text = "Charles taught me the same lesson.", next = "BACK", when = { class = "ROGUE" }, reply = "Charles! So you'll know why I haven't moved in an hour. Don't fidget now; you'll shame us both." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -79,7 +79,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Quickly. I'm listening for footsteps as well as you." },
-        { id = "h_again2", text = "Go on, but keep one ear on the stairs." },
+        { id = "h_again2", text = "Keep one ear on the stairs while you talk." },
       },
       choices = {
         { text = "Kill every one of the Council and let nothing be spared.", next = "BACK", reply = "Nothing will be. The Light spared nobody in Lordaeron, and I've no intention of being kinder than the Light.", fx = { align = { light = -1 } } }, -- dp_stance

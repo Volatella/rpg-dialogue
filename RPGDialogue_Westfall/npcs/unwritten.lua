@@ -29,8 +29,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Protector Dorana, People's Militia. I walk from Sentinel Hill to Saldean's Farm and back, all day long, so the Saldeans know somebody's watching their road.", fx = { learn = { "people_militia" } } } },
       again = {
-        { id = "h_again", text = "What else? Talk while we walk." },
-        { id = "h_again2", text = "Go on, I'm listening, but I'm not stopping." },
+        { id = "h_again", text = "Talk while we walk." },
+        { id = "h_again2", text = "I'm listening, but I'm not stopping." },
       },
       choices = {
         { text = "A patrol should keep to its route, even when it's dull.", next = "BACK", reply = "That's how the Saldeans sleep at night. I keep my route, every hour of it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -87,7 +87,7 @@ P:NPC {
       lines = { { id = "y_jory_d", text = "The law out here is a rope on Sentinel Hill. My spear would be quicker. Should a protector bring him in, or settle it herself?" } },
       choices = {
         { text = "Bring him in. That's what you swore.", next = "BACK", reply = "Aye. I'll try to remember that if I see his face.", fx = { align = { order = 1 } } },
-        { text = "Settle it. It's your father's blood.", next = "BACK", reply = "That's what I tell myself at night.", fx = { align = { order = -1 } } },
+        { text = "Settle it. It's your father's blood.", next = "BACK", reply = "I tell myself so at night.", fx = { align = { order = -1 } } },
       },
     },
     y_road = {
@@ -227,7 +227,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Protector Korelor, People's Militia. I walk the road out to the Molsen farm and back, and every day I hope I'll find somebody there who belongs." } },
       again = {
         { id = "h_again", text = "Anything else? Ask, then I've got to keep moving." },
-        { id = "h_again2", text = "Go on. The road isn't going anywhere." },
+        { id = "h_again2", text = "Road's not going anywhere." },
       },
       choices = {
         { text = "A protector stands by his oath, even far from Stormwind's eyes.", next = "BACK", reply = "Aye, though some days I wonder who's watching. It doesn't matter; I'm here.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -259,7 +259,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because if the Brotherhood thinks nobody's watching, they'll push their camps right up to the hill. Every time I walk out there, I'm telling them we haven't given up, and they hate that." } },
+      lines = { { id = "w_default", text = "It tells the Brotherhood somebody's still watching. Let them think the hill's given up and they'll push their camps right up to the gate. Every time I walk out there they see me, and they hate it." } },
       choices = { { text = "Then keep walking. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     xknew = {
@@ -276,7 +276,7 @@ P:NPC {
       },
       choices = {
         { text = "Chase him down. Scouts bring raids.", next = "BACK", reply = "Aye, maybe. Next time I'll have a horse and a friend.", fx = { align = { honor = -1 } } },
-        { text = "You did right. Don't throw your life away.", next = "BACK", reply = "That's what I told myself. Glad to hear someone agree.", fx = { align = { honor = 1 } } },
+        { text = "You did right. Don't throw your life away.", next = "BACK", reply = "I told myself so. Glad to hear someone agree.", fx = { align = { honor = 1 } } },
       },
     },
     xsee = {
@@ -298,7 +298,7 @@ P:NPC {
     },
     e3_candle2 = {
       lines = {
-        { id = "e3_candle2_l0", text = "That's what I hope, and I've stopped telling the others about it in case it isn't. I leave a loaf on the table now, and when it's gone, I feel a little better about the whole road." },
+        { id = "e3_candle2_l0", text = "Maybe so. I've stopped telling the others about it in case it isn't. I leave a loaf on the table now, and when it's gone, I feel a little better about the whole road." },
       },
       choices = {
         { text = "That's a good kindness. Something else.", next = "BACK" },
@@ -369,8 +369,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Protector Deni, People's Militia. I watch the mill, because what little grain Westfall still grows comes through it, and the Brotherhood would love to burn it." } },
       again = {
-        { id = "h_again", text = "What else? Ask while the sails are turning; they're louder when they stop." },
-        { id = "h_again2", text = "Go on, ask. It's a quiet hour." },
+        { id = "h_again", text = "While the sails are turning, there's time; they're louder when they stop." },
+        { id = "h_again2", text = "It's a quiet hour, so ask what you like." },
       },
       choices = {
         { text = "A promise made to Westfall's families should never be broken.", next = "BACK", reply = "No, it shouldn't. Half the folk at this mill have been let down by Stormwind once already.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -388,7 +388,7 @@ P:NPC {
       },
     },
     burn = {
-      lines = { { id = "b_default", text = "Because hungry people are easier to recruit, and VanCleef knows it. Burn the mill and every family on this hill has to choose between starving and taking up the red mask.", fx = { learn = { "defias" } } } },
+      lines = { { id = "b_default", text = "VanCleef knows hungry people are easier to recruit. Burn the mill and every family on this hill has to choose between starving and taking up the red mask.", fx = { learn = { "defias" } } } },
       choices = {
         { text = "Then the mill matters more than any wall.", next = "BACK", reply = "Exactly. Stoutmantle understood that before anyone, and that's why I'm here.", fx = { align = { light = 1 } } },
         { text = "Burn their camps first, then. Make them hungry.", next = "BACK", reply = "Some of the militia say that, and maybe they're right. I'll still guard the mill.", fx = { align = { light = -1 } } },
@@ -427,7 +427,7 @@ P:NPC {
         { id = "xxcaught_0", text = "Stoutmantle sent them to Stormwind for trial. Some of the militia wanted them hanged on the spot. I'm not sure who was right. What do you think?" },
       },
       choices = {
-        { text = "Trial is right. We're not bandits ourselves.", next = "BACK", reply = "That's what Stoutmantle said, and I trust him.", fx = { align = { order = 1 } } },
+        { text = "Trial is right. We're not bandits ourselves.", next = "BACK", reply = "Stoutmantle said the same, and I trust him.", fx = { align = { order = 1 } } },
         { text = "Hang them. Stormwind won't punish them properly.", next = "BACK", reply = "Some days I agree with you. Some days I don't.", fx = { align = { order = -1 } } },
       },
     },
@@ -509,7 +509,7 @@ P:NPC {
     },
     d6_build2 = {
       lines = {
-        { id = "d6_build2_a", text = "Because every plank in this pile is owed to a wall, and Stoutmantle would be right to say so. I've been saving the offcuts, though, a bit at a time, and I think by midwinter I'll have enough for a small one, if nobody burns them first." },
+        { id = "d6_build2_a", text = "Stoutmantle would say every plank in this pile is owed to a wall, and he'd be right. I've been saving the offcuts, though, a bit at a time. By midwinter I'll have enough for a small one, if nobody burns them first." },
         { id = "d6_build2_gnome", when = { race = "Gnome" }, text = "Would it go off when a Defias touched the wood, or when I did? Because if it's when I did, I'd be deaf by supper. Make it ring a bell instead of exploding, and I'll take it, and I'll stop joking about the woodpile for a week." },
       },
       choices = {
@@ -521,13 +521,13 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Protector Leick, People's Militia, and guardian of the lumber. Laugh if you like, but every wall and roof on this hill came out of this pile." } },
       again = {
-        { id = "h_again", text = "What else? Ask away; the woodpile and I have nowhere to be but here, and it's a poor talker." },
-        { id = "h_again2", text = "Ask away. The wood doesn't talk back much." },
+        { id = "h_again", text = "The woodpile and I have nowhere to be but here, and it's a poor talker." },
+        { id = "h_again2", text = "Wood doesn't talk back much, so I'll take what I can get." },
       },
       choices = {
         { text = "Guarding wood is still a duty, and it deserves doing right.", next = "BACK", reply = "Thank you! Somebody finally said it. Without this wood, there's no palisade.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "I'd help myself to a few planks; nobody would notice.", next = "BACK", reply = "Gryan would, friend. He counts them, and I swear he counts them twice.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why guard lumber?", next = "lumber" },
+        { text = "Lumber seems a strange thing to stand guard over.", next = "lumber" },
         { text = "Where does the wood come from?", next = "source" },
         { text = "What's your best woodpile joke?", next = "xjoke" },
         { text = "Do you miss carpentry?", next = "xmiss" },
@@ -540,7 +540,7 @@ P:NPC {
       },
     },
     lumber = {
-      lines = { { id = "l_default", text = "Because the Defias need wood too, for their ships and their stockades down in the Deadmines. Every plank they steal from us is one less roof over a family's head and one more mast on VanCleef's boat.", fx = { learn = { "deadmines" } } } },
+      lines = { { id = "l_default", text = "Strange? Every plank they steal is one less roof over a family's head and one more mast on VanCleef's boat. The Defias need wood too, for their ships and their stockades down in the Deadmines.", fx = { learn = { "deadmines" } } } },
       choices = {
         { text = "They have a ship?", next = "ship" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -602,7 +602,7 @@ P:NPC {
     },
     e3_chair2 = {
       lines = {
-        { id = "e3_chair2_l0", text = "That's what they tell me, and I've not decided whether it's an insult or a compliment. Either way, I mean to get it back, and I'll be very cross if he's put his boots on the arms." },
+        { id = "e3_chair2_l0", text = "So they tell me, and I've not decided whether it's an insult or a compliment. Either way, I mean to get it back, and I'll be very cross if he's put his boots on the arms." },
       },
       choices = {
         { text = "I'll keep an eye out for it. Something else.", next = "BACK" },
@@ -693,8 +693,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Skychaser, and in life I watched the skies over the plains of Kalimdor. At the Lunar Festival my spirit wanders, and this year it brought me to a tower in a land I never knew." } },
       again = {
-        { id = "h_again", text = "Ask on, little one. I have time enough." },
-        { id = "h_again2", text = "What else stirs in your heart?" },
+        { id = "h_again", text = "I have time enough, little one." },
+        { id = "h_again2", text = "Something else stirs in your heart, I think." },
       },
       choices = {
         { text = "Why does a tauren elder rest in human lands?", next = "sk_human" },
@@ -710,7 +710,7 @@ P:NPC {
     },
     sk_human = {
       lines = {
-        { id = "skh_default", narr = "The spirit looks out from the tower over the brown, broken farmland below.", text = "Because the Earth Mother does not stop at the borders the living draw. Once, long before any human ploughed it, this was green grass and wild herds, and my people walked it. The land remembers. So do I." },
+        { id = "skh_default", narr = "The spirit looks out from the tower over the brown, broken farmland below.", text = "Long before any human ploughed it, this was green grass and wild herds, and my people walked it. The Earth Mother does not stop at the borders the living draw. The land remembers. So do I." },
       },
       choices = {
         { text = "What do you think of the humans here?", next = "sk_hu_humans" },
@@ -852,7 +852,7 @@ P:NPC {
       },
     },
     tempt = {
-      lines = { { id = "t_default", text = "Because Stormwind took our sons for its wars and our coin for its taxes, and gave nothing back but a king's promise. The Brotherhood at least pays its men, though I'd sooner starve than rob a neighbour." } },
+      lines = { { id = "t_default", text = "A king's promise, that's all we got back. Stormwind took our sons for its wars and our coin for its taxes. The Brotherhood at least pays its men. Still, I'd sooner starve than rob a neighbour." } },
       choices = {
         { text = "Stay honest. The militia needs men like you.", next = "BACK", reply = "Aye, maybe I'll take Stoutmantle my axe one of these days.", fx = { align = { order = 1 } } },
         { text = "Stormwind earned every bit of that anger.", next = "BACK", reply = "Careful who hears you say it, but you're not wrong.", fx = { align = { order = -1 } } },
@@ -881,7 +881,7 @@ P:NPC {
       },
       choices = {
         { text = "Join the militia. Westfall needs you.", next = "BACK", reply = "Aye. Maybe I'll swap the axe for a spear one day.", fx = { align = { order = 1 } } },
-        { text = "Look after your family first.", next = "BACK", reply = "That's what my wife says, and she's usually right.", fx = { align = { order = -1 } } },
+        { text = "Look after your family first.", next = "BACK", reply = "My wife says the same, and she's usually right.", fx = { align = { order = -1 } } },
       },
     },
     xbefore = {

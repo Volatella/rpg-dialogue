@@ -104,8 +104,8 @@ P:NPC {
           text = "A gnome! You'll understand golems better than I do, I expect. These ones came up out of the earth like they'd been waiting, and I'd very much like a clever head to tell me why." },
       },
       again = {
-        { id = "h_again", text = "What else? I've time, at least until someone brings news from the dig." },
-        { id = "h_again2", text = "Go on, ask. Talking keeps me from pacing the jetty." },
+        { id = "h_again", text = "I've time, at least until someone brings news from the dig." },
+        { id = "h_again2", text = "Talking keeps me from pacing the jetty." },
       },
       choices = {
         { text = "What do the tablets at Ameth'Aran mean to the League?", next = "dd_ameth", when = { questDone = TODO_QUEST("The Fall of Ameth'Aran") } },
@@ -176,10 +176,10 @@ P:NPC {
       },
     },
     league_waste = {
-      lines = { { id = "lw_default", text = "That's what my father said, and he's never once wondered why the oldest halls under Ironforge are cut so straight. You can mine iron anywhere, but you only get one chance to find out who you are." } },
+      lines = { { id = "lw_default", text = "My father said the same, and he's never once wondered why the oldest halls under Ironforge are cut so straight. You can mine iron anywhere, but you only get one chance to find out who you are." } },
       choices = {
         { text = "The past should be remembered. Keep digging.", next = "BACK", reply = "Aye, and I will, whatever my father says. The past has more to tell us than he knows.", fx = { align = { order = 1 } } },
-        { text = "The past is dead. Leave it buried.", next = "BACK", reply = "That's what my father says, and he's wrong, and so are ye, if ye don't mind me saying. There's a golem down at the dig that would argue the point.", fx = { align = { order = -1 } } },
+        { text = "The past is dead. Leave it buried.", next = "BACK", reply = "Ye sound like my father, and he's wrong, and so are ye, if ye don't mind me saying. There's a golem down at the dig that would argue the point.", fx = { align = { order = -1 } } },
       },
     },
 
@@ -194,7 +194,7 @@ P:NPC {
       lines = { { id = "em_default", text = "We don't touch the elf ruins, that was the bargain, and the dig is on older ground besides. Even so, a Sentinel comes by the camp now and then and counts our shovels, as if we'd steal a hillside." } },
       choices = {
         { text = "Their land, their rules. They're right to watch.", next = "BACK", reply = "Aye, and I don't begrudge them. A Sentinel with a bow by the camp keeps the golems honest, too.", fx = { align = { light = 1 } } },
-        { text = "Nobody owns the past. Dig where you please.", next = "BACK", reply = "That's what the League says, but the Sentinels say otherwise, and they've the arrows. I'll stick to the bargain.", fx = { align = { light = -1 } } },
+        { text = "Nobody owns the past. Dig where you please.", next = "BACK", reply = "The League says so, but the Sentinels say otherwise, and they've the arrows. I'll stick to the bargain.", fx = { align = { light = -1 } } },
       },
     },
 
@@ -271,8 +271,8 @@ P:NPC {
           text = "Ishnu-alah, human. Your kingdoms lived beside the high elves for a long time, so perhaps you've seen what their hunger for magic does to them." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The jars keep, and so do I." },
-        { id = "h_again2", text = "Go on. Questions are cheaper than brain stems." },
+        { id = "h_again", text = "The jars keep, and so do I." },
+        { id = "h_again2", text = "Questions are cheaper than brain stems." },
       },
       choices = {
         { text = "Why study brain stems, of all things?", next = "stems" },
@@ -291,7 +291,7 @@ P:NPC {
     },
 
     stems = {
-      lines = { { id = "st_default", text = "Because whatever changed the satyr began behind the eyes, and the body only followed after. The naga of the Deeps and the satyr in Ashenvale were twisted by different hands, ten thousand years apart, and I want to see whether the same marks are left on both." } },
+      lines = { { id = "st_default", text = "Behind the eyes, that is where the change in the satyr began; the body only followed after. The naga of the Deeps and the satyr in Ashenvale were twisted by different hands, ten thousand years apart, and I want to see whether both bear the same marks." } },
       choices = {
         { text = "That's grim work.", next = "stems_grim" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -322,7 +322,7 @@ P:NPC {
       },
     },
     fear_care = {
-      lines = { { id = "fca_default", text = "Because Azeroth cannot afford another race of monsters, and because I would rather understand a danger than fight it. My people already learned that lesson once, at great cost, and we sank a continent learning it." } },
+      lines = { { id = "fca_default", text = "We sank a continent learning that lesson, my people. I would rather understand a danger than fight it, and Azeroth cannot afford another race of monsters." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { learn = { "queen_azshara" } } } },
     },
 
@@ -361,9 +361,9 @@ P:NPC {
     },
     quel = {
       lines = {
-        { id = "qu_default", text = "Because I know exactly who their ancestors were. Malfurion's people sent the last Highborne across the sea rather than let them build another Well, and they built one anyway in Quel'Thalas, and now that the Scourge has taken it from them, I hear the survivors are starving for magic like drunkards for wine." },
+        { id = "qu_default", text = "Their ancestors? I know exactly who they were. Malfurion's people sent the last Highborne across the sea rather than let them build another Well, and they built one anyway in Quel'Thalas. Now the Scourge has taken it from them, and I hear the survivors are starving for magic like drunkards for wine." },
         { id = "qu_mage", when = { class = "MAGE" },
-          text = "Because their ancestors taught yours, and I know what they were. Malfurion's people exiled the last Highborne rather than let them build another Well, they built one anyway in Quel'Thalas, and now that the Scourge has taken it, the survivors starve for magic like drunkards for wine." },
+          text = "Their ancestors taught yours, and I know what they were. Malfurion's people exiled the last Highborne rather than let them build another Well, they built one anyway in Quel'Thalas, and now that the Scourge has taken it, the survivors starve for magic like drunkards for wine." },
       },
       choices = {
         { text = "Exile was cruel. Perhaps we made them what they are.", next = "BACK", reply = "Perhaps we did, and I've lost sleep over it more than once. But I would sooner be cruel once than drown twice.", fx = { align = { light = 1 } } },
@@ -386,7 +386,7 @@ P:NPC {
         { id = "xm_default", text = "Not horns, no, only the way you glanced at my lamp just now, as if you were weighing how much power was in the flame. That glance is where it starts, and I'd ask you to notice yourself doing it." },
       },
       choices = {
-        { text = "Fair warning. I'll mind my glances.", next = "BACK", reply = "Then you're already wiser than half of Dalaran. Come back in ten years and let me look at you again.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Fair warning. I'll mind my glances.", next = "BACK", reply = "Wiser than half of Dalaran already. Come back in ten years and let me look at you again.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I control my power. That's what study is for.", next = "BACK", reply = "Every one of Azshara's court studied, and harder than you ever will. Control is the first thing it takes from you, and you never feel it go.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -396,7 +396,7 @@ P:NPC {
       lines = { { id = "xl_default", text = "Every satyr in Ashenvale once believed the same thing, stranger, and they were not weak; they were the finest minds of their age. I'd take more care with that belief than you're taking now." } },
       choices = {
         { text = "I'll master it. It will never master me.", next = "BACK", reply = "So did they, every one of them. I hope you are the first to succeed.", fx = { align = { light = -1 } } },
-        { text = "You may be right. I'll keep watch on myself.", next = "BACK", reply = "Then you are wiser than most who carry it. Watch closely, and come back if you need help.", fx = { align = { light = 1 } } },
+        { text = "You may be right. I'll keep watch on myself.", next = "BACK", reply = "Few who carry it would say so. Watch closely, and come back if you need help.", fx = { align = { light = 1 } } },
       },
     },
     kal_highborne = {
@@ -458,6 +458,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    sl_dig = {
+      lines = {
+        { id = "sl_dig_d", narr = "Her gaze drifts north along the shore, toward the broken towers.", text = "The Explorers' League came with the first boats, and now there are dwarves with shovels in half the ruins of Darkshore. Some of what they dig up are things my people walked past every day for a thousand years, and some are things no one living should touch. I watch them pass the dock with their crates and wonder which kind they carry." },
+      },
+      choices = {
+        { text = "What kind of things shouldn't be touched?", next = "sl_danger" },
+        { text = "Do the dwarves ever ask your people for leave?", next = "sl_leave" },
+        { text = "They should dig only with Darnassus's leave.", next = "sl_law", fx = { align = { order = 1 } } },
+        { text = "Let them dig. Buried things teach no one anything.", next = "sl_free", fx = { align = { order = -1 } } },
+        { text = "Let me ask you something else, Sentinel.", next = "BACK" },
+      },
+    },
+    sl_danger = {
+      lines = { { id = "sl_danger_d", text = "Highborne work, mostly, from before the Sundering, when my people were careless with magic. There are wards in some of those stones that still hum if you put your ear to them. The dwarves call them curiosities, and I call them a reason to keep a Sentinel on every dock." } },
+      choices = {
+        { text = "I'll keep my ear off the stones.", next = "BACK", reply = "Wise. Your ears will thank you, and so will I.", fx = { affinity = 1 } },
+        { text = "I'd like to hear about something else.", next = "BACK" },
+      },
+    },
+    sl_leave = {
+      lines = { { id = "sl_leave_d", text = "One did, an old dwarf with his beard in braids, who came to me with his hat in his hands and asked whether the tower he wished to dig was a grave. I told him it was, and he left it alone, and I have thought better of dwarves ever since. The others ask Gershala, or no one at all." } },
+      choices = {
+        { text = "Courtesy goes a long way.", next = "BACK", reply = "It does, and it costs nothing, which is why so few people spend it." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
+    sl_law = {
+      lines = { { id = "sl_law_d", text = "That is the law, or it would be if anyone in Darnassus had thought to write it down before the boats came. I have sent word to the Temple twice, and I am told the matter is being considered, which in Darnassus may mean a century. Until then I watch, and I write down what leaves the shore." } },
+      choices = {
+        { text = "Someone has to keep the record.", next = "BACK", reply = "Someone does, and it seems it's me. I've had worse duties.", fx = { affinity = 1 } },
+        { text = "I want to ask about something else.", next = "BACK" },
+      },
+    },
+    sl_free = {
+      lines = { { id = "sl_free_d", text = "Perhaps, though a buried thing harms no one either. The dwarves mean well, I think, and they brought us friends in a hard time. But my people buried some of those things on purpose, and I'd rather they stayed in the dark until we remember why." } },
+      choices = {
+        { text = "Fair. Not every lesson needs digging up.", next = "BACK", reply = "No. Some are best learned from the stories alone." },
+        { text = "Let me ask another thing.", next = "BACK" },
+      },
+    },
     x5_ask = {
       lines = {
         { id = "x5_ask_default", text = "A {class} who could make it to Astranaar, if they're careful past the Blackwood camps. Tell me, have you fought furbolgs before, or will this be your first time?" },
@@ -469,7 +509,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you'll do. Keep to the road, don't stop at the Master's Glaive, and when you reach Astranaar, tell Raene I sent you." },
+        { id = "x5_ask2_default", text = "You'll do. Keep to the road, don't stop at the Master's Glaive, and when you reach Astranaar, tell Raene I sent you." },
       },
       choices = {
         { text = "I'll tell her.", next = "BACK" },
@@ -486,7 +526,7 @@ P:NPC {
     },
     x5_book2 = {
       lines = {
-        { id = "x5_book2_default", text = "Because I don't know they're dead, only that they didn't come back this way. Some went on to Stonetalon or the Barrens, and some went home by sea. I'd rather think that." },
+        { id = "x5_book2_default", text = "I'd rather think they went on, some to Stonetalon or the Barrens and some home by sea. I don't know they're dead, only that they didn't come back this way." },
       },
       choices = {
         { text = "Hope is a kindness.", next = "BACK", reply = "It's the only one I can give them.", fx = { align = { light = 1 } } },
@@ -507,11 +547,12 @@ P:NPC {
           text = "{g:Brother|Sister} of the forest, well met. Ashenvale is our oldest home and it's burning at the edges, so if you've grown strong here, I'd ask you to take that strength south." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm on watch, but I can talk and watch at once." },
-        { id = "h_again2", text = "Ask. The road will wait a moment longer." },
+        { id = "h_again", text = "I'm on watch, but I can talk and watch at once." },
+        { id = "h_again2", text = "Let the road wait a moment longer." },
       },
       choices = {
         { text = "Who is Raene Wolfrunner?", next = "raene" },
+        { text = "What do you make of the dwarves digging in the old ruins?", next = "sl_dig" },
         { text = "What's wrong in Ashenvale?", next = "ashen" },
         { text = "What's the road south like?", next = "road" },
         { text = "Why are you here and not with her?", next = "post" },
@@ -568,7 +609,7 @@ P:NPC {
     },
 
     post = {
-      lines = { { id = "po_default", text = "Because the boats bring help from the human lands and the hippogryphs bring it from Teldrassil, and all of it lands here first. If I can turn one in ten of them south to Astranaar, I've done more than another bow on the wall would." } },
+      lines = { { id = "po_default", text = "Everything lands here first: help from the human lands by boat, help from Teldrassil by hippogryph. Turn one in ten of them south to Astranaar, and I've done more than another bow on the wall ever could." } },
       choices = {
         { text = "A smart use of one Sentinel.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -665,7 +706,7 @@ P:NPC {
       },
     },
     xsailor = {
-      lines = { { id = "xs_default", text = "Then you'll have opinions about the Bravery's crew, and I should love to hear them, because I have only my own. They reef late and they sing flat, but their captain has never been a minute behind the tide." } },
+      lines = { { id = "xs_default", text = "Oh, you'll have opinions about the Bravery's crew, and I should love to hear them, because I have only my own. They reef late and they sing flat, but their captain has never been a minute behind the tide." } },
       choices = { { text = "Late reefing and flat singing. That's a human crew.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     xnelf = {
@@ -680,9 +721,9 @@ P:NPC {
           text = "Going home to the great tree, or leaving it? The Moonspray will take you to Rut'theran, and the Bravery will take you farther than most kaldorei ever care to go." },
       },
       again = {
-        { id = "h_again3", text = "Go on, friend. The tide's an hour off and the gulls are poor conversation." },
+        { id = "h_again3", text = "The tide's an hour off and the gulls are poor conversation, friend." },
         { id = "h_again", text = "Anything else? I'll be here until the last boat's tied up." },
-        { id = "h_again2", text = "Ask away. Nobody ever asks me anything once they're on deck." },
+        { id = "h_again2", text = "Nobody ever asks me anything once they're on deck." },
       },
       choices = {
         { text = "Tell me about the boat to Menethil.", next = "bravery" },
@@ -799,8 +840,8 @@ P:NPC {
           text = "A miner, good! Show me how ye hold that pick, and I'll show ye where ye've been doing it wrong." },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick, the damp gets in my knees if I stand still." },
-        { id = "h_again2", text = "Go on, then. I've opinions on everything from ore to elves." },
+        { id = "h_again", text = "Make it quick, the damp gets in my knees if I stand still." },
+        { id = "h_again2", text = "I've opinions on everything from ore to elves, so ask." },
         { id = "h_again3", text = "More? Fine, fine, but I'm sitting down for it." },
       },
       choices = {
@@ -952,7 +993,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a spring to rewind, but I can talk while I do it." },
-        { id = "h_again2", text = "Ask! Questions are how inventions start." },
+        { id = "h_again2", text = "Every invention starts with a question!" },
         { id = "h_again3", text = "More? Wonderful, I was running out of things to say to this sprocket." },
       },
       choices = {
@@ -1044,7 +1085,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     survivor = {
-      lines = { { id = "su_default", text = "Then you know, and I needn't say any of it. If you ever want to sit here and not talk about it over a cup of something, my workbench has two stools, and one of them hardly wobbles." } },
+      lines = { { id = "su_default", text = "You know, and I needn't say any of it. If you ever want to sit here and not talk about it over a cup of something, my workbench has two stools, and one of them hardly wobbles." } },
       choices = { { text = "I'd like that. Something else.", next = "BACK", fx = { affinity = 2 } } },
     },
   },

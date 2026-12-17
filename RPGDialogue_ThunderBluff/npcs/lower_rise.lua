@@ -76,7 +76,7 @@ P:NPC {
     },
     op_magatha_r4 = {
       lines = {
-        { id = "op_magatha_r4", text = "Then you know more than any outsider could tell you. Write it down somewhere, calf, because one day the council may want to hear it." },
+        { id = "op_magatha_r4", text = "Ah, you were there yourself. Write it down somewhere, calf, because one day the council may want to hear it." },
       },
       choices = {
         { text = "Let's speak of something else, sage.", next = "BACK" },
@@ -96,8 +96,8 @@ P:NPC {
         { id = "h_dd_auld", tags = { "news" }, when = { questDone = TODO_QUEST("A Vengeful Fate") }, text = "Auld Stonespire walked past my door this morning and nodded to me, which is the first greeting Auld has given me since we both came to live on this rise. I hear Charlga Razorflank is dead and that you're the one to thank, so thank you, for my sake as much as for Auld's." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, and I'll answer as honestly as is wise, which the Earth Mother would say is honestly enough." },
-        { id = "h_again2", text = "Go on. Questions are the only coin I collect." },
+        { id = "h_again", text = "I'll answer as honestly as is wise, which the Earth Mother would say is honestly enough." },
+        { id = "h_again2", text = "Questions are the only coin I collect." },
       },
       choices = {
         { text = "How do the tauren keep their history?", next = "st_history" },
@@ -204,7 +204,7 @@ P:NPC {
       },
     },
     compendium_ask = {
-      lines = { { id = "ca_default", text = "Because everyone tells their own story kindly, and the Forsaken have more reason than most. The Scarlet zealots hate them so much they'd never trouble to lie on their behalf, which makes their books useful in a sour sort of way." } },
+      lines = { { id = "ca_default", text = "Everyone tells their own story kindly, and the Forsaken have more reason than most. The Scarlet zealots hate them far too much to ever lie on their behalf, which makes their books useful in a sour sort of way." } },
       choices = {
         { text = "And what did the book tell you?", next = "compendium_read", when = { questDone = TODO_QUEST("Compendium of the Fallen") } },
         { text = "Using one enemy to judge another. Clever.", next = "BACK", fx = { affinity = 1 } },
@@ -216,7 +216,7 @@ P:NPC {
       lines = { { id = "cr_default", text = "That a man named Kel'Thuzad carried plague grain to villages full of hungry, frightened people, and that their own deaths made them soldiers. The Forsaken were victims before they were anything else, and that makes my suspicion harder to hold, though I'm still holding it." } },
       choices = {
         { text = "Then let it go. They suffered enough.", next = "BACK", reply = "Perhaps they have, and I find I'm softening even as I say it. Still, a sage who lets go of every doubt at the first sad story isn't much of a sage.", fx = { align = { honor = 1 } } },
-        { text = "Victims can still be dangerous. Hold it tight.", next = "BACK", reply = "That's what my head tells me, and my heart grumbles at it. I'll hold it, then, but more gently than I did before I read those pages.", fx = { align = { honor = -1 } } },
+        { text = "Victims can still be dangerous. Hold it tight.", next = "BACK", reply = "My head tells me the same, and my heart grumbles at it. I'll hold it, then, but more gently than I did before I read those pages.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -297,7 +297,7 @@ P:NPC {
     },
 
     o_spirit = {
-      lines = { { id = "os_default", text = "Then you'll have heard more than the seers think you did, because nobody notices the one carrying the water. Tell me, did the Forsaken ever come up out of the Pools of Vision to speak with them?" } },
+      lines = { { id = "os_default", text = "Nobody notices the one carrying the water, so I'd wager you heard more than the seers think. Tell me, did the Forsaken ever come up out of the Pools of Vision to speak with them?" } },
       choices = {
         { text = "Often, and quietly.", next = "BACK", fx = { affinity = 1 } },
         { text = "Never that I saw.", next = "BACK" },
@@ -458,7 +458,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there more? I can talk and sew at the same time." },
-        { id = "h_again2", text = "Ask on, friend. The feathers aren't going anywhere, and neither am I." },
+        { id = "h_again2", text = "The feathers aren't going anywhere, friend, and neither am I." },
       },
       choices = {
         { text = "Why does Ruul stand before the chieftain?", next = "ruul" },
@@ -517,7 +517,7 @@ P:NPC {
       },
     },
     ruul = {
-      lines = { { id = "r_default", text = "Because he has sent more young tauren safely out of Mulgore than anyone in Bloodhoof Village, and the chieftain wishes to honor him. Ruul says he only did his work, and he says it in a voice that means he'd like us all to stop talking about it." },
+      lines = { { id = "r_default", text = "Count the young tauren who left Mulgore safely, and Ruul's name is behind more of them than anyone's in Bloodhoof Village. The chieftain wishes to honor him. Ruul says he only did his work, in the voice that means he would like us all to stop talking about it." },
       },
       choices = {
         { text = "You sound proud of him.", next = "ruul_proud" },
@@ -552,11 +552,11 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     feathers = {
-      lines = { { id = "f_default", text = "Because the harpies steal from every bird on the plains and keep the brightest feathers for themselves. Taking them back is old tauren justice, and the colors carry better than anything a trader in Orgrimmar could dye." } },
+      lines = { { id = "f_default", text = "Old tauren justice, simply. The harpies steal from every bird on the plains and hoard the brightest feathers for themselves, so we take them back. And the colors carry better than anything an Orgrimmar trader could dye." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     tested = {
-      lines = { { id = "t_default", text = "Then you're one of his, and I'm glad to meet you. He told me he'd send word of anyone worth knowing, and he's never once been wrong about a young one, though he's often wrong about headdresses." } },
+      lines = { { id = "t_default", text = "One of his! I'm glad to meet you. He told me he'd send word of anyone worth knowing, and he's never once been wrong about a young one, though he's often wrong about headdresses." } },
       choices = { { text = "He was a hard teacher.", next = "BACK", fx = { affinity = 1 } } },
     },
   },
@@ -813,7 +813,7 @@ P:NPC {
       lines = { { id = "mate_d", text = "She is, though she wouldn't call it patience. She calls it a long-suffering nose, and she makes me wash in the stream below the bluff before I'm allowed into the lodge." } },
       choices = {
         { text = "That seems fair.", next = "mate_fair" },
-        { text = "Leather smells honest, at least.", next = "BACK", reply = "That's what I tell her! She says honest and pleasant aren't the same thing." },
+        { text = "Leather smells honest, at least.", next = "BACK", reply = "I tell her so! She says honest and pleasant aren't the same thing." },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -848,7 +848,7 @@ P:NPC {
       },
     },
     bag = {
-      lines = { { id = "b_default", text = "Because kodo hide forgives a beginner's mistakes, and because a tauren carries her life with her. When we wandered, the bag you made was where everything you owned lived, so it's a good first lesson in why the work matters." } },
+      lines = { { id = "b_default", text = "Kodo hide forgives a beginner's mistakes, and a tauren carries her life with her. When we wandered, the bag you made was where everything you owned lived. It is a good first lesson in why the work matters." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     kodo = {

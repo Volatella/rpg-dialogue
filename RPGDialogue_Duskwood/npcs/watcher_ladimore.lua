@@ -99,11 +99,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? I'm on watch till dawn." },
-        { id = "h_again2", text = "Go on. Talking helps the hours pass." },
+        { id = "h_again2", text = "Talking helps the hours pass." },
       },
       choices = {
         { text = "What happened to your father?", next = "father" },
-        { text = "Why did you join the Night Watch?", next = "watch" },
+        { text = "What brought you into the Night Watch?", next = "watch" },
         { text = "Keeping the Watch must be hard work.", next = "duty" },
         { text = "He spoke your name at the grave.", next = "grave", when = { questDone = TODO_QUEST("A Daughter's Love") } },
         { text = "Can I help?", next = "BUSINESS" },
@@ -133,13 +133,13 @@ P:NPC {
       lines = { { id = "fd_default", text = "Some do say so, and Sirra has his books full of theories. But a man still swung the sword, and I can't decide whether to forgive the man or the darkness." },
       },
       choices = {
-        { text = "Forgive him. The darkness did this, not your father.", next = "BACK", reply = "That's what my heart wants to hear, and I thank you for it. He sang to me when I couldn't sleep, and I'd like to remember that man instead of the other.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "Forgive him. The darkness did this, not your father.", next = "BACK", reply = "My heart wants to hear it, and I thank you for it. He sang to me when I couldn't sleep, and I'd like to remember that man instead of the other.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "He chose. Don't excuse him because it's easier.", next = "BACK", reply = "You're harder than Sirra and maybe more honest. I won't make it easy for him, then, though I wish I could.", fx = { align = { light = -1 } } },
         { text = "That's yours to decide, not mine.", next = "BACK" },
       },
     },
     watch = {
-      lines = { { id = "w_default", text = "Because somebody had to keep the town safe from what he became, and better it was someone who remembered him as he was. The Commander understood that." },
+      lines = { { id = "w_default", text = "Better someone who remembered him as he was. Somebody had to keep the town safe from what he became, and the Commander understood that." },
       },
       choices = {
         { text = "So Commander Ebonlocke took you in.", next = "watch_althea" },

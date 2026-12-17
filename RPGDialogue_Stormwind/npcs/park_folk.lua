@@ -65,9 +65,9 @@ P:NPC {
           text = "Elune be with you, {class}, though I'll confess the trees have gone very still since you came under them." },
       },
       again = {
-        { id = "h_again", text = "What else is on your heart, {name}?" },
-        { id = "h_again2", text = "Go on. The moon is patient, and I try to be." },
-        { id = "h_again3", text = "Ask what you like. Listening is half of a priestess's work." },
+        { id = "h_again", text = "Is there more on your heart, {name}?" },
+        { id = "h_again2", text = "The moon is patient, and I try to be. Take what time you need." },
+        { id = "h_again3", text = "Listening is half of a priestess's work, so I am glad of the questions." },
       },
       choices = {
         { text = "Train me, Priestess.", next = "BUSINESS", when = { class = "PRIEST" } },
@@ -111,7 +111,7 @@ P:NPC {
     },
 
     stormwind = {
-      lines = { { id = "sw2_default", text = "Because priests find their calling wherever they happen to be standing, and some of ours are standing here, among the Alliance's soldiers and envoys. Someone must teach them, and someone must remind the humans that the moon has priests as well as the sun." } },
+      lines = { { id = "sw2_default", text = "Look around the Park: soldiers, envoys, and a few of them called to the moon. Priests find their calling wherever they happen to be standing, and someone must teach them, and remind the humans that the moon has priests as well as the sun." } },
       choices = {
         { text = "Do the Cathedral's priests accept you?", next = "laurena" },
         { text = "The city must feel cramped after Teldrassil.", next = "stormwind_walls" },
@@ -162,7 +162,7 @@ P:NPC {
       },
     },
     elune_moon = {
-      lines = { { id = "elm_default", text = "Because the sun asks nothing of you, and the moon asks you to look up in the dark. My people lived ten thousand years by her light, and when the World Tree's gift left us she was still there, which is more than can be said for most promises.",
+      lines = { { id = "elm_default", text = "The sun asks nothing of you, and the moon asks you to look up in the dark. My people lived ten thousand years by her light, and when the World Tree's gift left us she was still there, which is more than can be said for most promises.",
         fx = { learn = { "elune" } } } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
@@ -252,7 +252,7 @@ P:NPC {
       },
     },
     xorigin = {
-      lines = { { id = "xo_default", text = "Then you'll remember the novices' cold feet on the temple floor at dawn, and the pool that never quite warmed. I'd guess you came here thinking a human city could teach you something Darnassus couldn't, and I hope it has." } },
+      lines = { { id = "xo_default", text = "You'll remember the novices' cold feet on the temple floor at dawn, and the pool that never quite warmed. I'd guess you came here thinking a human city could teach you something Darnassus couldn't, and I hope it has." } },
       choices = {
         { text = "It has. Humans pray louder, but no less truly.", next = "BACK", fx = { affinity = 2, trait = { pious = 1 } } },
         { text = "Mostly it's taught me how much I miss home.", next = "BACK", fx = { affinity = 1 } },
@@ -337,8 +337,8 @@ P:NPC {
           text = "The bell's rung, and the elves have gone quiet the way they do at sunset. I've a few minutes yet before the little ones need fetching home, so talk if you like." },
       },
       again = {
-        { id = "h_again", text = "What else, then? The tutor won't let them out for a while yet." },
-        { id = "h_again2", text = "Go on. I've nowhere to be until the bell rings." },
+        { id = "h_again", text = "Their tutor won't let them out for a while yet, so I'm all yours." },
+        { id = "h_again2", text = "I've nowhere to be until the bell rings, so talk as long as you like." },
       },
       choices = {
         { text = "What brings you to this well every day?", next = "well" },
@@ -435,7 +435,7 @@ P:NPC {
     },
     elsewhere_go = {
       big = true,
-      lines = { { id = "eg_default", text = "Because the children need me and my mother needs my wages, and there's always a reason that's better than mine. Still, I keep Father's sword oiled, and I tell myself that means something." } },
+      lines = { { id = "eg_default", text = "I've asked myself that a hundred times. The children need me and my mother needs my wages, and there's always a reason that's better than mine. Still, I keep Father's sword oiled, and I tell myself that means something." } },
       choices = {
         { text = "Your family needs you. That's a duty worth keeping.", next = "elsewhere_ask", fx = { align = { order = 1 } } },
         { text = "Life's short, Imelda. Go before the chance is gone.", next = "elsewhere_ask", fx = { align = { order = -1 } } },
@@ -540,7 +540,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've accounts to finish before Kelly wanders off again." },
-        { id = "h_again2", text = "Go on, then, quickly. Time is coin, and I've less of both than I'd like." },
+        { id = "h_again2", text = "Quickly, if you please. Time is coin, and I've less of both than I'd like." },
       },
       choices = {
         { text = "What sort of furs do you trade?", next = "trade" },
@@ -576,7 +576,7 @@ P:NPC {
       big = true,
       lines = { { id = "tp_default", text = "I charge what they'll pay, and the tailors charge them double that again. Kristy risks her neck for every hide out there, and if a lord wants to pay for the privilege of a cloak, I don't see why my sister shouldn't eat well from it." } },
       choices = {
-        { text = "A fair price is a fair price, whoever's buying.", next = "BACK", reply = "That's what I keep telling Kelly. If a lord pays a lord's price, that's his lookout, and the hides are worth it.", fx = { align = { honor = 1 } } },
+        { text = "A fair price is a fair price, whoever's buying.", next = "BACK", reply = "I keep telling Kelly the same. If a lord pays a lord's price, that's his lookout, and the hides are worth it.", fx = { align = { honor = 1 } } },
         { text = "Good. Fleece them, if they're foolish enough to pay.", next = "BACK", reply = "Fleece them? I'd never say it so plain, but I'll not refuse their coin either. Kristy's boots don't pay for themselves.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -590,7 +590,7 @@ P:NPC {
       },
     },
     kristy_thalanaar = {
-      lines = { { id = "kt_default", text = "Because the hyenas are thick there and the elves let her work, so long as she takes only what she needs. She writes that the Sentinels have taught her to skin a beast without wasting a scrap, and that she's never been so happy, and I believe the second part less than the first." } },
+      lines = { { id = "kt_default", text = "It suits her down to the ground, from what she writes. The hyenas are thick there and the elves let her work, so long as she takes only what she needs. She says the Sentinels have taught her to skin a beast without wasting a scrap, and that she's never been so happy, and I believe the second part less than the first." } },
       choices = {
         { text = "You're worried about her.", next = "kristy_worry" },
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -622,7 +622,7 @@ P:NPC {
       big = true,
       lines = { { id = "kc_default", text = "That's the question I ask myself every night, and I never like the answer. Father left the business to the three of us, and somebody has to stay and keep it, and Kristy's already chosen not to." } },
       choices = {
-        { text = "Family comes first. Kelly should stay and do her share.", next = "BACK", reply = "That's what I keep telling her, though she never listens, and she gets a look in her eye whenever Shailiea comes by. Thank you, anyway.", fx = { align = { order = 1 } } },
+        { text = "Family comes first. Kelly should stay and do her share.", next = "BACK", reply = "Every day I tell her so, though she never listens, and she gets a look in her eye whenever Shailiea comes by. Thank you, anyway.", fx = { align = { order = 1 } } },
         { text = "Let her go. Nobody should live out someone else's duty.", next = "BACK", reply = "You sound just like her, and maybe you're both right. But someone has to keep the shop when Kristy's in Feralas and Kelly's dreaming.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -755,8 +755,8 @@ P:NPC {
           text = "You look like you've been to the ends of the world and back again. Have you been to Feralas, or to Darnassus? Please say you have." },
       },
       again = {
-        { id = "h_again", text = "What else? Kimberly hasn't noticed I'm gone yet." },
-        { id = "h_again2", text = "Ask me anything, I don't mind. It's better than counting." },
+        { id = "h_again", text = "Quick, before Kimberly notices I'm gone." },
+        { id = "h_again2", text = "Honestly, I'd answer anything. It's better than counting." },
       },
       choices = {
         { text = "What do you do here in the Park?", next = "park" },
@@ -825,7 +825,7 @@ P:NPC {
       },
     },
     run_cost = {
-      lines = { { id = "rc_default", text = "More than I've saved and less than I'd feared, which is the most annoying answer there is. I've been putting a few coppers aside from every sale, in a sock under the floorboard, and if Kimberly ever finds it, I'll say it's for her birthday." } },
+      lines = { { id = "rc_default", text = "Less than I'd feared and more than I've saved, which is the most annoying answer there is. I've been putting a few coppers aside from every sale, in a sock under the floorboard, and if Kimberly ever finds it, I'll say it's for her birthday." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     run_where = {
@@ -960,7 +960,7 @@ P:NPC {
         { id = "h_again2", text = "Another lap, then. Ask what you like." },
       },
       choices = {
-        { text = "Why do you walk in circles?", next = "circles" },
+        { text = "You've passed me four times now.", next = "circles" },
         { text = "What do the tracks tell you about me?", next = "tracks" },
         { text = "Where did you learn to track?", next = "ashenvale" },
         { text = "Kelly Grant says you're teaching her elvish.", next = "kelly" },
@@ -975,7 +975,7 @@ P:NPC {
     },
 
     circles = {
-      lines = { { id = "c_default", text = "Because the Park is small and I am not, and a straight line in this city ends at a wall in a few hundred paces. If I walk in circles, I can pretend the path goes on, and by the hundredth lap I've stopped noticing that it doesn't." } },
+      lines = { { id = "c_default", text = "The Park is small and I am not, and a straight line in this city ends at a wall in a few hundred paces. If I walk in circles, I can pretend the path goes on, and by the hundredth lap I've stopped noticing that it doesn't." } },
       choices = {
         { text = "Why stay in Stormwind, if the walls trouble you?", next = "circles_walls" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -1084,7 +1084,7 @@ P:NPC {
       big = true,
       lines = { { id = "xh_default", text = "I could tell you to look at the edges of a print, not the middle, and to read a trail backward to see where the beast was afraid. Whether you use that to hunt for food or for sport is your business, though I'll think less of you for one of them." } },
       choices = {
-        { text = "I hunt what I need, and nothing more.", next = "BACK", reply = "Then you hunt as my people do, and the forest will remember you kindly. That's more than most hunters can say.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I hunt what I need, and nothing more.", next = "BACK", reply = "You hunt as my people do, and the forest will remember you kindly. Few hunters can say as much.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The hunt is the sport. That's what makes it worth doing.", next = "BACK", reply = "Sport, is it? Then you'll learn nothing from me, and one day the forest will teach you the rest itself.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },

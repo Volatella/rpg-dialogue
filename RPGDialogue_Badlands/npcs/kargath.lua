@@ -136,7 +136,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Trouble me? Ha! I've fought beside the dead and I've fought against the Light, and you're both at once, so I can't decide whether to salute you or duck. Take the Spire road and smite a few Blackrock for me, and I'll decide you're one of mine." } },
       choices = {
-        { text = "I fight for the Warchief, Light or no Light.", next = "BACK", reply = "Then you'll stand on my walls beside the rest. Light or no Light, the Warchief's enemies are ours.", fx = { align = { order = 1 } } },
+        { text = "I fight for the Warchief, Light or no Light.", next = "BACK", reply = "Good. Light or no Light, the Warchief's enemies are ours, and you'll stand on my walls beside the rest.", fx = { align = { order = 1 } } },
         { text = "I fight for myself. The Horde just points the same way.", next = "BACK", reply = "Same way is good enough, for now. But the day it points another, I'll want to know which way you turn.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -217,7 +217,7 @@ P:NPC {
       },
     },
     xorig_brock = {
-      lines = { { id = "xbr_default", text = "Then you know the Spire better than most of my grunts, and you'll know some of the faces up there. If it came to it, could you put your axe through a brother who still wears Rend's colors?" } },
+      lines = { { id = "xbr_default", text = "You know the Spire better than most of my grunts, and you'll know some of the faces up there. If it came to it, could you put your axe through a brother who still wears Rend's colors?" } },
       choices = {
         { text = "If he stands with Rend, yes.", next = "BACK", fx = { trait = { stern = 1 } } },
         { text = "I don't know, Warlord. I hope I never find out.", next = "BACK", fx = { trait = { cautious = 1 } } },
@@ -265,7 +265,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More? Good, talking keeps me from counting vultures." },
-        { id = "h_again2", text = "Speak up, {class}; the wind on this tower steals every second word, and I won't miss a good boast for the wind's sake." },
+        { id = "h_again2", text = "Louder, {class}; the wind on this tower steals every second word, and I won't miss a good boast for the wind's sake." },
       },
       choices = {
         { text = "I earned my rank on the battlefields, Warlord.", next = "dd_gt_rank", when = { pvpRank = 6, faction = "Horde" } },
@@ -690,7 +690,7 @@ P:NPC {
     },
     machines_marks = {
       lines = {
-        { id = "mm_default", text = "That's what my monocle is for, darling, the enormous one. Every fragment has a maker's initials and a rank stamped into it, and anyone who signs his golems has a very high opinion of himself." },
+        { id = "mm_default", text = "My monocle is for exactly that, darling, the enormous one. Every fragment has a maker's initials and a rank stamped into it, and anyone who signs his golems has a very high opinion of himself." },
         { id = "mm_done", when = { questDone = TODO_QUEST("The Rise of the Machines") },
           text = "G.L.A., darling, on every shard, and the ones you smashed were only Rank IV, the lowliest sort. Lotwil, the gnome in the Dustbowl, went white as a sheet when he saw them, and gnomes don't go white easily." },
       },
@@ -1192,9 +1192,9 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a fireball lights up the ridge for a mile, and every Blackrock on the Spire road sees it. I need people who can watch for a week without being seen, and a mage who can do that is rarer than an honest goblin." } },
+      lines = { { id = "xmage_default", text = "I need eyes that can watch for a week without being seen, and a fireball lights the ridge for a mile. Every Blackrock on the Spire road would see it. A mage who can do that is rarer than an honest goblin." } },
       choices = {
-        { text = "I can be patient when the Horde needs it.", next = "BACK", reply = "Then you'll do. A mage who can sit still for a week is worth ten who can't.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I can be patient when the Horde needs it.", next = "BACK", reply = "You'll do. A mage who can sit still for a week is worth ten who can't.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Patience is for spies. I'd rather burn it all.", next = "BACK", reply = "Burn it all, and the Blackrock will see the fire and come down on us. Patience, or go somewhere else.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Lexlort.", next = "BACK" },
       },
@@ -1245,7 +1245,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Say it quickly, then." },
-        { id = "h_again2", text = "Ask, but keep your voice down; the wind carries." },
+        { id = "h_again2", text = "Keep your voice down; the wind carries." },
       },
       choices = {
         { text = "What do you watch for near Blackrock Spire?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
@@ -1458,7 +1458,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because conjured bread tastes of nothing, or so every mage at my table tells me, and my stew tastes of something, even if nobody can tell me what. A hot meal's a comfort as much as a fill, and out here comfort's rarer than food." } },
+      lines = { { id = "xmage_default", text = "Conjured bread tastes of nothing, so every mage at my table tells me. My stew tastes of something, even if nobody can say what. Out here a hot meal is comfort as much as food, and comfort is the rarer of the two." } },
       choices = {
         { text = "Comfort matters. That's why I came in.", next = "BACK", reply = "Then sit, and eat, and let the stew do its work. Comfort's my trade, and I'm good at it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Food is fuel. Comfort is for the weak.", next = "BACK", reply = "Weak, is it? Then you'll be hungry and miserable while the weak eat well. Suit yourself.", fx = { align = { light = -1 } } },

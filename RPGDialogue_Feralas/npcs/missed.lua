@@ -34,7 +34,7 @@ P:NPC {
         { id = "h_default", text = "I am Bethan Bluewater. I keep this house in order for the druids and I watch the water, and between the two I am rarely idle, though it may not look so to one in a hurry." },
       },
       again = {
-        { id = "h_again", text = "Ask what you will. The tide is in no haste, and neither am I." },
+        { id = "h_again", text = "The tide is in no haste, and neither am I." },
         { id = "h_again2", text = "There was something more, I think. Say it; the water will carry my thoughts away again if you wait too long." },
       },
       choices = {
@@ -200,7 +200,7 @@ P:NPC {
       },
       choices = {
         { text = "Enormous. As long as my arm, at least.", next = "BACK", reply = "They are always as long as your arm. That is how you know it was real.", fx = { trait = { witty = 1 } } },
-        { text = "I've never lost a fish in my life.", next = "BACK", reply = "Then you have never fished properly. Come back when you have, and I'll sell you a better line.", fx = { trait = { skeptical = 1 } } },
+        { text = "I've never lost a fish in my life.", next = "BACK", reply = "Never? Come back when you have fished properly, and I'll sell you a better line.", fx = { trait = { skeptical = 1 } } },
         { text = "I'm not a fisher. That's just my face.", next = "x8_lost2" },
       },
     },
@@ -219,11 +219,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something more you needed? Ask, and I will tell you which three hooks you can do without." },
-        { id = "h_again2", text = "Ask, then. The fish will wait, as they always do." },
+        { id = "h_again2", text = "Fish always wait, so take your time." },
       },
       choices = {
         { text = "A good fisherman respects the water.", next = "BACK", reply = "Yes, and the water gives back to those who do.", fx = { align = { light = 1 } } },
-        { text = "The water is just a place to pull fish from.", next = "BACK", reply = "Then you will pull very few. Tackle is there, on the shelf.", fx = { align = { light = -1 } } },
+        { text = "The water is just a place to pull fish from.", next = "BACK", reply = "Very few, in that case. Tackle is there, on the shelf.", fx = { align = { light = -1 } } },
         { text = "Did you fish before Feathermoon?", next = "ysav_before" },
         { text = "I'm a fisher too. Settle the bait argument.", next = "ysav_fish", when = { profession = "Fishing" } },
         { text = "What does a fisher need for these waters?", next = "need" },
@@ -313,7 +313,7 @@ P:NPC {
     },
     ysav_fish = {
       lines = {
-        { id = "yysav_fish_d", text = "Then you know I am right. A bright lure for the yellowtail, and nightcrawlers only for the slow fish in the shallows. Brannock will tell you otherwise, but he is old and stubborn, and so am I." },
+        { id = "yysav_fish_d", text = "You know I am right. A bright lure for the yellowtail, and nightcrawlers only for the slow fish in the shallows. Brannock will tell you otherwise, but he is old and stubborn, and so am I." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -364,7 +364,7 @@ P:NPC {
     },
     x8_shan2 = {
       lines = {
-        { id = "x8_shan2_1", text = "Because each one came from a battle she survived and someone else did not, and she wishes to carry them. I asked her once whether she would like a new cloak, and she looked at me so kindly that I have never asked again." },
+        { id = "x8_shan2_1", text = "She wishes to carry them. Each tear came from a battle she survived and someone else did not. I asked her once whether she would like a new cloak, and she looked at me so kindly that I have never asked again." },
       },
       choices = {
         { text = "Some things shouldn't be mended.", next = "BACK" },
@@ -395,8 +395,8 @@ P:NPC {
         { id = "h_default", text = "I am Dulciea Frostmoon. In a stronghold full of mail and glaives I sell silk and woven cloth, and you would be surprised how many Sentinels come to me when their watch is over." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? Ask, and stand still while you do; I am measuring your sleeve by eye." },
-        { id = "h_again2", text = "Speak freely. Folding can wait." },
+        { id = "h_again", text = "Stand still while you talk, {class}; I am measuring your sleeve by eye." },
+        { id = "h_again2", text = "Folding can wait. Talk freely." },
       },
       choices = {
         { text = "Fine cloth has its place, even among soldiers.", next = "BACK", reply = "It does. The Sentinels need it more than they admit.", fx = { align = { order = 1 } } },
@@ -424,7 +424,7 @@ P:NPC {
     },
     w7_dye2 = {
       lines = {
-        { id = "w7_dye2_l1", text = "Because the blue is made from a flower that grows only in Ashenvale, and it does not care for the salt. I have been trying a dye from the Feralas sea-shells, but so far it comes out the colour of a bruise." },
+        { id = "w7_dye2_l1", text = "Salt, mostly. The blue comes from a flower that grows only in Ashenvale, and it does not care for the sea air. I have been trying a dye from the Feralas sea-shells, but so far it comes out the colour of a bruise." },
         { id = "w7_dye2_l2", when = { profession = "Tailoring" }, text = "The blue is from an Ashenvale flower, and the salt eats it. If you try a sea-shell dye, set it with alum and seawater, not fresh; mine came out bruise-purple, but it held a full season." },
       },
       choices = {
@@ -480,7 +480,7 @@ P:NPC {
     },
     ydul_why = {
       lines = {
-        { id = "yydul_why_d", text = "Because beauty was the first step they took toward ruin, and we should not forget it. The young ones call me old-fashioned, and they are right, but I have seen what pride in beautiful things can do to a people." },
+        { id = "yydul_why_d", text = "Beauty was the first step they took toward ruin, and we should not forget it. The young ones call me old-fashioned, and they are right. But I have seen what pride in beautiful things can do to a people." },
       },
       choices = {
         { text = "You're right. Some beauty is dangerous.", next = "BACK", reply = "Thank you. I feel very old when I say it, and very sure.", fx = { align = { light = 1 } } },
@@ -560,7 +560,7 @@ P:NPC {
     },
     x8_bound2 = {
       lines = {
-        { id = "x8_bound2_1", text = "Then you will need light, rope and more patience than you have ever had in your life. People come back from those halls with treasure, or with stories, or not at all, and I would like you to come back with both of the first." },
+        { id = "x8_bound2_1", text = "You will need light, rope and more patience than you have ever had in your life. People come back from those halls with treasure, or with stories, or not at all, and I would like you to come back with both of the first." },
       },
       choices = {
         { text = "I'll do my best, Faralorn.", next = "BACK" },
@@ -572,8 +572,8 @@ P:NPC {
         { id = "h_default", text = "I am Faralorn, and anything a traveller needs that is not a weapon passes across my counter. The Sentinels provision here before every crossing to the mainland, and I have yet to send one out short." },
       },
       again = {
-        { id = "h_again", text = "What else do you need to know before you go? Ask now; once you are on the boat, I can't hand you what you forgot." },
-        { id = "h_again2", text = "Go on. I am listening while I count." },
+        { id = "h_again", text = "Once you are on the boat, I can't hand you what you forgot, so think now." },
+        { id = "h_again2", text = "I am listening while I count." },
       },
       choices = {
         { text = "Good order keeps travelers alive.", next = "BACK", reply = "It does. Feralas forgives no carelessness.", fx = { align = { order = 1 } } },
@@ -923,8 +923,8 @@ P:NPC {
         { id = "h_default", text = "I am Mardrack Greenwell, and I keep the Sentinels fed, which is harder than keeping them armed. A soldier will forgive a dull blade sooner than a cold supper, and I have ten thousand years of experience to say so." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Eat while you ask, and don't let that bread go cold on my account." },
-        { id = "h_again2", text = "Go on, I am only watching the kettle." },
+        { id = "h_again", text = "Eat while we talk, friend, and don't let that bread go cold on my account." },
+        { id = "h_again2", text = "I am only watching the kettle. Speak." },
       },
       choices = {
         { text = "A well-fed soldier fights well.", next = "BACK", reply = "Exactly! You understand what keeps the Sentinels on their feet.", fx = { align = { order = 1 } } },
@@ -952,7 +952,7 @@ P:NPC {
     },
     w7_fav2 = {
       lines = {
-        { id = "w7_fav2_l1", text = "Because every soldier who ate my tart before a battle and did not come home deserves to have it baked once more. I set out a slice for each of them at the head of the table, and the young ones think it a strange custom, and the old ones weep." },
+        { id = "w7_fav2_l1", text = "A slice goes at the head of the table for each soldier who ate my tart before a battle and did not come home. Each of them deserves to have it baked once more. The young ones think it a strange custom. The old ones weep." },
         { id = "w7_fav2_l2", when = { race = "NightElf" }, text = "You will know the night I mean, {g:brother|sister}. I bake a slice for each of the fallen and set them out at the head of the table; if you are on Feathermoon that night, come and share one with me." },
       },
       choices = {
@@ -1137,7 +1137,7 @@ P:NPC {
     },
     w7_quiet3 = {
       lines = {
-        { id = "w7_quiet3_l1", text = "Because I would have to remember the way up, and the way is very old and very winding. Stones are quicker, even when they do not arrive." },
+        { id = "w7_quiet3_l1", text = "Have you seen that path? It is very old and very winding, and I would have to remember all of it. Stones are quicker, even when they do not arrive." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -1193,7 +1193,7 @@ P:NPC {
     },
     ymarl_elf = {
       lines = {
-        { id = "yymarl_elf_d", text = "Then you will understand, I think, how the years blur together after a while. Ten thousand years is a long time to remember things, and I am afraid I have been letting some of them go." },
+        { id = "yymarl_elf_d", text = "You will understand, I think, how the years blur together after a while. Ten thousand years is a long time to remember things, and I am afraid I have been letting some of them go." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1272,8 +1272,8 @@ P:NPC {
         { id = "h_default", text = "I am Kalin Windflight. From this stone I can see the highlands, the road and the sea, and I send word of what moves on them to Feathermoon. My partner Marli keeps the camp below, and decides when I come down." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask; I have time, wind and a very long view, and only the first is running short." },
-        { id = "h_again2", text = "Speak up, the wind takes half of every word." },
+        { id = "h_again", text = "I have time, wind and a very long view, and only the first is running short." },
+        { id = "h_again2", text = "Louder, if you would; the wind takes half of every word." },
       },
       choices = {
         { text = "Keeping watch from on high saves lives.", next = "BACK", reply = "It does. Feathermoon knows what comes long before it arrives.", fx = { align = { order = 1 } } },

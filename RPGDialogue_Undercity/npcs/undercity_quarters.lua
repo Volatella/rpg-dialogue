@@ -40,7 +40,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Not yours, at any rate, though I'd keep it dimmed in the saddle, because a bat that sees a flash of holy light over Brill is going to assume the Crusade has found it. Fly quiet and pray quiet, {class}, and you'll both land in one piece." } },
       choices = {
         { text = "The Light doesn't need to shout. I'll keep it quiet.", next = "BACK", reply = "Good. A quiet Light is still Light, and my bats will thank you for it, {class}.", fx = { align = { order = 1 } } },
-        { text = "I won't hide the Light for anyone, bats included.", next = "BACK", reply = "Then you'll be flying with a terrified bat, and I'll be scraping you off the road to Tarren Mill. Your choice, {class}.", fx = { align = { order = -1 } } },
+        { text = "I won't hide the Light for anyone, bats included.", next = "BACK", reply = "Your bat will be terrified, and I'll be scraping you off the road to Tarren Mill. Your choice, {class}.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -58,7 +58,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Heavy riders, and fidgety ones, because they don't like sitting still while something else does the work. Hold the harness, keep your shield off the bat's wing, and you'll reach the Sepulcher with your dignity and most of your armour." } },
       choices = {
         { text = "I'll sit still and trust the bat, Garrett.", next = "BACK", reply = "Good, and the bat will thank you for it by not tipping you into the river. Off you go.", fx = { align = { order = 1 } } },
-        { text = "I'd rather walk. I like my feet on the ground.", next = "BACK", reply = "Then you'll get there by Tuesday, warrior, and your feet will hate you. The bats are faster.", fx = { align = { order = -1 } } },
+        { text = "I'd rather walk. I like my feet on the ground.", next = "BACK", reply = "You'll get there by Tuesday, warrior, and your feet will hate you. The bats are faster.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -77,7 +77,7 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because your teleport only brings you here, and the bats take you to the Sepulcher or Tarren Mill without complaint. Be kind to them and they'll be kind to you, and you'll find that rarer in this city than you'd hope." },
+        { id = "xmage_default", text = "The Sepulcher, Tarren Mill, wherever you need, and without complaint; your teleport only brings you here. Be kind to the bats and they'll be kind to you, and you'll find that rarer in this city than you'd hope." },
       },
       choices = {
         { text = "I'll be kind to them, Garrett.", next = "BACK", reply = "Kind to them, and they'll be kind to you. That's how it works with bats.", fx = { align = { light = 1 } } },
@@ -101,7 +101,7 @@ P:NPC {
           text = "Fell from somewhere high, did you? You've the crumpled look of it, and my bats would have set you down gently for a few coins, you know." },
       },
       again = {
-        { id = "h_again", text = "What else? The bats are waiting, and one of them has started chewing on a saddle." },
+        { id = "h_again", text = "The bats are waiting, and one of them has started chewing on a saddle. Quickly, now." },
         { id = "h_again2", text = "Anything more?" },
       },
       choices = {
@@ -366,9 +366,9 @@ P:NPC {
     xwarlock = {
       big = true,
       lines = {
-        { id = "xwarlock_default", text = "Because the arcane asks you to understand the world, and your craft asks you to make deals with things that would eat it. I share a quarter with the warlocks and I'm civil to them, but civil isn't the same as respect." },
+        { id = "xwarlock_default", text = "Civil isn't the same as respect. The arcane asks you to understand the world, and your craft asks you to make deals with things that would eat it. I share a quarter with the warlocks and I'm civil to them, and that is all." },
         { id = "xwarlock_scourge", when = { race = "Scourge" }, text = "Kel'Thuzad was a scholar of the Kirin Tor before he was anything else, and he went from study to necromancy one small bargain at a time. So I watch every warlock in this quarter with that in mind." },
-        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "Because the arcane asks you to understand the world, and your craft asks you to make deals with things like the one beside you, which would eat it. I'm civil to the warlocks I share a quarter with and I'll be civil to your servant, but civil isn't the same as respect." },
+        { id = "xwarlock_demon", when = { pet = { type = "Demon" } }, text = "The arcane asks you to understand the world, and your craft asks you to make deals with things like the one beside you, which would eat it. I'm civil to the warlocks I share a quarter with and I'll be civil to your servant, but civil isn't the same as respect." },
       },
       choices = {
         { text = "Fair. I'll strike few bargains, and read each one twice.", next = "BACK", reply = "Careful and few, that's all I ask. I'll be civil to you, and perhaps a little more.", fx = { affinity = 1, align = { order = 1 } } },
@@ -384,7 +384,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll leave your notes alone, Anastasia.", next = "BACK", reply = "Good, and the chest thanks you. I'd hate to have to burn a rogue.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Dull equations sell well enough, Anastasia.", next = "BACK", reply = "Then you'll have to find something better than my notes, because they're very dull indeed. I'll keep them locked.", fx = { align = { order = -1 } } },
+        { text = "Dull equations sell well enough, Anastasia.", next = "BACK", reply = "Find something better than my notes, then, because they're very dull indeed. I'll keep them locked.", fx = { align = { order = -1 } } },
         { text = "What do you think of Dalaran?", next = "dalaran" },
       },
     },
@@ -499,7 +499,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll bring back whatever the Society needs.", next = "BACK", reply = "Good. The Master Apothecary will be glad of you, and I'll be glad of the samples.", fx = { align = { order = 1 } } },
-        { text = "I'll bring back samples, if the price is right.", next = "BACK", reply = "Then you'll have to discuss that with the Master Apothecary. I only pay in gratitude.", fx = { align = { order = -1 } } },
+        { text = "I'll bring back samples, if the price is right.", next = "BACK", reply = "The price is for the Master Apothecary to discuss. I only pay in gratitude.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -518,8 +518,8 @@ P:NPC {
           text = "Master Faranell has stopped shouting at me quite so much since your work for Renferrel's recipe came in. I'm not saying I'm grateful, because grateful isn't a word we use in the Apothecarium, but I'm noticing it." },
       },
       again = {
-        { id = "h_again", text = "What else? My mixture is reducing." },
-        { id = "h_again2", text = "Ask, and quickly." },
+        { id = "h_again", text = "My mixture is reducing. Ask while it does." },
+        { id = "h_again2", text = "Quickly, if you've more; the vats won't wait." },
       },
       choices = {
         { text = "Did a blessing really cloud your vial, Zinge?", next = "xhpriest", when = { class = "PRIEST", race = { "Troll", "Scourge" } } },
@@ -561,7 +561,7 @@ P:NPC {
       lines = { { id = "xhwar_default", text = "On prisoners, on rats, and once, regrettably, on my assistant. A warrior like you understands that victories cost something, and I simply pay the cost earlier than most." } },
       choices = {
         { text = "Even the dead should have limits, Zinge.", next = "BACK", reply = "Limits are for people who aren't trying to save their city, warrior. I'll consider yours.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "The war demands it. I won't judge you.", next = "BACK", reply = "Then you understand, which is more than my assistant did. Victories cost what they cost.", fx = { align = { light = -1 } } },
+        { text = "The war demands it. I won't judge you.", next = "BACK", reply = "You understand, which is more than my assistant did. Victories cost what they cost.", fx = { align = { light = -1 } } },
       },
     },
     faranell = {

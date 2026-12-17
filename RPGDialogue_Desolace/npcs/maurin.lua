@@ -53,7 +53,7 @@ P:NPC {
           text = "A tauren, looking at me as your people always do, as though I were a sickness on the land. I am, perhaps, but I am the Horde's sickness, and I am pointed at its enemies." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it precisely, and I will answer the same way." },
+        { id = "h_again", text = "Put it precisely, and I will answer the same way." },
         { id = "h_again2", text = "Continue. I have all the time the grave allows, though I prefer not to waste it." },
       },
       choices = {
@@ -91,7 +91,7 @@ P:NPC {
         { id = "bl2_default", text = "In death, and in the Undercity's libraries afterwards, and that is all you will hear of it. Knowledge does not care where it was found, {class}, only how it is used." },
       },
       choices = {
-        { text = "Some knowledge is too dangerous to keep.", next = "BACK", reply = "Then you have not been dead long enough to know what is dangerous, and I will leave it at that.", fx = { align = { light = 1 }, opinion = { necromancy = "dangerous" } } },
+        { text = "Some knowledge is too dangerous to keep.", next = "BACK", reply = "You have not been dead long enough to know what is dangerous, and I will leave it at that.", fx = { align = { light = 1 }, opinion = { necromancy = "dangerous" } } },
         { text = "Any weapon is worth having against our enemies.", next = "BACK", reply = "Precisely, and if more of the living understood that, there would be fewer of us needed to remind them.", fx = { align = { light = -1 }, opinion = { necromancy = "useful" } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

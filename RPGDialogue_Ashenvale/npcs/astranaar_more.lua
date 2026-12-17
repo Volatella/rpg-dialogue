@@ -62,8 +62,8 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "By holding when the Warsong come, and by not boasting of it afterward. I have sent many names to Darnassus, and every one belonged to someone who did their duty quietly." } },
       choices = {
-        { text = "I'll do my duty and keep quiet about it.", next = "BACK", reply = "Then your name will reach Darnassus, and it will be one I'm proud to send. Quietly.", fx = { align = { order = 1 } } },
-        { text = "If I earn glory, I'll let people know.", next = "BACK", reply = "Then you'll find Astranaar is not the place for it. We remember deeds, not boasts.", fx = { align = { order = -1 } } },
+        { text = "I'll do my duty and keep quiet about it.", next = "BACK", reply = "Your name will reach Darnassus, and it will be one I'm proud to send. Quietly.", fx = { align = { order = 1 } } },
+        { text = "If I earn glory, I'll let people know.", next = "BACK", reply = "Astranaar is not the place for it. We remember deeds, not boasts.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, then?", next = "BACK" },
       },
     },
@@ -83,14 +83,14 @@ P:NPC {
       big = true,
       lines = { { id = "xrogue_default", text = "We make use of them when they serve the kaldorei, because the Warsong scouts can't be caught by arrows alone. But a blade in the dark can serve anyone who pays for it, so I judge a rogue by whose coin they carry, and I watch them longer than most." } },
       choices = {
-        { text = "My blade serves Ashenvale, not whoever pays most.", next = "BACK", reply = "Then you'll find Astranaar a friend, and I'll remember your face.", fx = { align = { honor = 1 } } },
+        { text = "My blade serves Ashenvale, not whoever pays most.", next = "BACK", reply = "Spoken like a Sentinel. You'll find Astranaar a friend, and I'll remember your face.", fx = { align = { honor = 1 } } },
         { text = "Coin is coin. I take the best offer.", next = "BACK", reply = "Then I'll be watching who pays you, rogue. The Sentinels keep careful lists.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because Queen Azshara and her Highborne drew on the Well of Eternity until the Legion heard them, and the Sundering that followed drowned half our homeland. The Sisterhood has never forgotten it, and the arcane has been forbidden among us ever since." } },
+      lines = { { id = "xmage_default", text = "The Sundering drowned half our homeland, and the arcane is what drowned it. Queen Azshara and her Highborne drew on the Well of Eternity until the Legion heard them. The Sisterhood has never forgotten, and the arcane has been forbidden among us ever since." } },
       choices = {
         { text = "Then your law was wise. I'll respect it here.", next = "BACK", reply = "Thank you. The law is old, but it was written in grief, and we keep it.", fx = { align = { order = 1 } } },
         { text = "Ten thousand years is long enough to forgive.", next = "BACK", reply = "For you, perhaps, who did not drown. For us it is yesterday.", fx = { align = { order = -1 } } },
@@ -129,7 +129,7 @@ P:NPC {
     },
     dd_honor = {
       lines = {
-        { id = "ddh_default", text = "Then you know what they are like up close, which most of the city's elders do not. The orcs fight bravely, I will give them that, but every tree they fell at Warsong is older than their whole Horde, and they do not care." },
+        { id = "ddh_default", text = "You know what they are like up close, which most of the city's elders do not. The orcs fight bravely, I will give them that, but every tree they fell at Warsong is older than their whole Horde, and they do not care." },
       },
       choices = {
         { text = "They're soldiers like us, following orders.", next = "BACK", reply = "Perhaps. It is still our forest they cut, whoever gives the orders. Keep your sympathy, but keep your blade sharp too.", fx = { align = { honor = 1 } } },
@@ -167,8 +167,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I weigh newcomers to decide where to post them, and I think your spirits might be useful on the roads." },
       },
       again = {
-        { id = "h_again", text = "What else? The watch changes soon, as it has every night for ten thousand years." },
-        { id = "h_again2", text = "Ask. A Sentinel listens even while she watches the trees." },
+        { id = "h_again", text = "The watch changes soon, as it has every night for ten thousand years." },
+        { id = "h_again2", text = "A Sentinel listens even while she watches the trees." },
       },
       choices = {
         { text = "I've fought the Horde in Ashenvale often enough.", next = "dd_honor", when = { honorKills = { min = 50 } } },
@@ -239,7 +239,7 @@ P:NPC {
     },
     scout_t = {
       lines = {
-        { id = "sc_default", text = "Then you know what we ask of our own, and why we ask it. Raene could use someone who already knows how to keep still in the brush, so tell her I sent you." },
+        { id = "sc_default", text = "So you know what we ask of our own, and why we ask it. Raene could use someone who already knows how to keep still in the brush, so tell her I sent you." },
       },
       choices = {
         { text = "I'll go to her.", next = "BACK", fx = { affinity = 2, standing = { astranaar = 1 } } },
@@ -328,7 +328,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the Warsong keep archers at their lumber camps to the east, and a bird up high is a target while a bird down low is a blur. I've lost one already this season, and I don't mean to lose another." } },
+      lines = { { id = "xwarcl_default", text = "A bird up high is a target; a bird down low is a blur. The Warsong keep archers at their lumber camps to the east, and I lost one already this season. I don't mean to lose another." } },
       choices = {
         { text = "Fly as you must. I'll trust your judgment.", next = "BACK", reply = "Thank you, and the birds will thank you too. I'll send you over the lake; the Warsong never watch the water.", fx = { align = { order = 1 } } },
         { text = "If they shoot your birds, I'll go and stop them.", next = "BACK", reply = "That's brave, and I'll not stop you. Bring back the archers' bows, if you can.", fx = { align = { order = -1 } } },
@@ -402,13 +402,13 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, or are we flying? Ask quickly, because that one's been eyeing your hat." },
-        { id = "h_again2", text = "Go on. The birds are in no hurry, even if you are." },
+        { id = "h_again2", text = "The birds are in no hurry, even if you are." },
       },
       choices = {
         { text = "Astranaar needs the birds to keep its people safe.", next = "BACK", reply = "It does. Without them, we would be cut off.", fx = { align = { order = 1 } } },
         { text = "The hippogryphs could serve the Sentinels better in battle.", next = "BACK", reply = "They serve well enough by flying. Pay and go.", fx = { align = { order = -1 } } },
         { text = "Show me where I can fly.", next = "BUSINESS" },
-        { text = "Why fly so low over the trees?", next = "low" },
+        { text = "You fly very low over the trees.", next = "low" },
         { text = "The birds seem at home in Ashenvale.", next = "birds" },
         { text = "Can a hunter's eye help you spot trouble?", next = "hunter_d", when = { class = "HUNTER" } },
         { text = "My home's a long way off. How far can they go?", next = "far_d", when = { race = { "Human", "Dwarf", "Gnome" } } },
@@ -425,7 +425,7 @@ P:NPC {
     },
     low = {
       lines = {
-        { id = "lo_default", text = "Because the Horde has archers in the east, and a bird against the open sky is a target. Low over the canopy, the trees hide us, and the birds know every gap." },
+        { id = "lo_default", text = "Against the open sky, a bird is a target, and the Horde has archers in the east. Low over the canopy, the trees hide us, and the birds know every gap." },
       },
       choices = {
         { text = "Have the orcs ever brought one down?", next = "low2" },

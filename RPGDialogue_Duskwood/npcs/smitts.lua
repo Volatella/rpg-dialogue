@@ -52,7 +52,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else, Smitts.", next = "BACK" } },
     },
     op_worgen_2 = {
-      lines = { { id = "op_worgen_r2", text = "That's what the drunk ones say, and I've always liked the drunk ones better. If anybody ever finds a cure, I'll pour for them free until the barrel's dry." } },
+      lines = { { id = "op_worgen_r2", text = "The drunk ones say so, and I've always liked the drunk ones better. If anybody ever finds a cure, I'll pour for them free until the barrel's dry." } },
       choices = { { text = "Let me ask you about something else, Smitts.", next = "BACK" } },
     },
     op_worgen_3 = {
@@ -88,7 +88,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Every night, and some of the tales of cart-sized worgs and horse-swallowing spiders are true, which is the worst part. Your {pet} looks steadier than most of my customers, {class}, and it doesn't ask for credit, which makes it my favourite already." },
       },
       choices = {
-        { text = "I'll tell only what's true. The town's frightened enough.", next = "BACK", reply = "Then you're the rarest thing that's ever sat at my bar, a hunter who doesn't stretch the tale. The regulars will be disappointed.", fx = { align = { honor = 1 } } },
+        { text = "I'll tell only what's true. The town's frightened enough.", next = "BACK", reply = "A hunter who doesn't stretch the tale, the rarest thing that's ever sat at my bar. The regulars will be disappointed.", fx = { align = { honor = 1 } } },
         { text = "A good tale's worth a drink, true or not.", next = "BACK", reply = "Ha, you'll fit in at my bar, then, and I'll start the bidding. Just don't tell them the spider was any bigger than a horse.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else, Smitts.", next = "BACK" },
       },
@@ -154,8 +154,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I pour, listen, and remember what Darkshire wants to forget. Your spirits must do the same." },
       },
       again = {
-        { id = "h_again", text = "What else can I do for you? I've a long memory and a short queue." },
-        { id = "h_again2", text = "Go on, then; the fog's bad for trade, so I've time." },
+        { id = "h_again", text = "Can I do more for you? I've a long memory and a short queue." },
+        { id = "h_again2", text = "The fog's bad for trade, so I've time." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away, since nobody's leaving before dawn anyway." },
       },
       choices = {
@@ -393,7 +393,7 @@ P:NPC {
       choices = {
         { text = "Then I'll go and look at the manor.", next = "rumors_manor" },
         { text = "Secrets are coin. I'd sell yours to the highest bidder.", next = "BACK", reply = "Then I'll keep my secrets behind the bar where they belong. You're welcome to drink, friend, just not to listen.", fx = { affinity = -1, align = { honor = -1 } } },
-        { text = "I'll keep what you tell me to myself.", next = "BACK", reply = "Then you're welcome to more of them, and I'll trust you as far as the door. Watch the Mistmantle manor, like Haggard said.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll keep what you tell me to myself.", next = "BACK", reply = "Wise. There's more where that came from, and I'll trust you as far as the door. Watch the Mistmantle manor, like Haggard said.", fx = { affinity = 2, align = { honor = 1 } } },
       },
     },
     dwarf = {

@@ -47,7 +47,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     op_varimathras_r2 = {
-      lines = { { id = "opvm_r2", text = "That's what the Sepulcher's officers say, and I'd like to believe them. I'll go on watching the woods and leave the dreadlord to the Dark Lady." } },
+      lines = { { id = "opvm_r2", text = "The Sepulcher's officers say so, and I'd like to believe them. I'll go on watching the woods and leave the dreadlord to the Dark Lady." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     op_varimathras_r3 = {
@@ -130,7 +130,7 @@ P:NPC {
         { text = "Who do the deathstalkers answer to?", next = "op_varimathras" },
         { text = "Good luck on the road.", next = "END" },
       },
-      again = { { id = "h_again", text = "What else? Speak low; the trees are listening." } },
+      again = { { id = "h_again", text = "Keep it low; the trees are listening." } },
     },
     worgen = {
       lines = {
@@ -172,7 +172,7 @@ P:NPC {
       },
     },
     recruit = {
-      lines = { { id = "rc_default", text = "Then you'll know the drill, at least. Watch the tree line, not the road, because the worgen come from the side and never from the front." } },
+      lines = { { id = "rc_default", text = "Ah, the drill, at least. Watch the tree line, not the road, because the worgen come from the side and never from the front." } },
       choices = { { text = "The tree line. Understood.", next = "BACK", fx = { affinity = 2 } } },
     },
     xhsham = {
@@ -201,7 +201,7 @@ P:NPC {
       },
       choices = {
         { text = "Patience and stealth. I'll keep to the shadows.", next = "BACK", reply = "Good. Move slowly, and the shadows will keep you better than any armor in the Sepulcher.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "If a worgen finds me, I'll stand and fight.", next = "BACK", reply = "Then you'll be fighting more than one, because they never come alone. Keep to the shadows if you can.", fx = { align = { honor = 1 } } },
+        { text = "If a worgen finds me, I'll stand and fight.", next = "BACK", reply = "Stand and you'll be fighting more than one, because they never come alone. Keep to the shadows if you can.", fx = { align = { honor = 1 } } },
         { text = "What are the worgen, exactly?", next = "worgen" },
       },
     },
@@ -349,7 +349,7 @@ P:NPC {
     },
     deathstalker = {
       lines = {
-        { id = "de_default", text = "Then you'll know orders come from the Sepulcher, not from me. But if you're going south anyway, count the worgen you see and tell me the number, because nobody else is counting properly." },
+        { id = "de_default", text = "Orders come from the Sepulcher, not from me. But if you're going south anyway, count the worgen you see and tell me the number, because nobody else is counting properly." },
       },
       choices = { { text = "I'll count them.", next = "BACK", fx = { affinity = 2 } } },
     },
@@ -369,7 +369,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Fire, and a deathstalker who doesn't blink. Your lightning might put them off for a night, but a pack that's been put off comes back angrier, so if you mean to fight them, mean it." } },
       choices = {
-        { text = "Then I'll mean it, and finish what I start.", next = "BACK", reply = "Then you'll do. Packs like that respect anything that doesn't run.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then I'll mean it, and finish what I start.", next = "BACK", reply = "Good, you'll do. Packs like that respect anything that doesn't run.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I'll strike and fade. Let them chase shadows.", next = "BACK", reply = "Shadows, yes, but they hunt by smell. Strike and fade quickly, then.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -477,11 +477,11 @@ P:NPC {
     xmage = {
       big = true,
       lines = {
-        { id = "xmage_default", text = "Because your spells take you to the Undercity and nowhere else, and my bats go to Tarren Mill and back again. They don't care for magic, though, so keep your hands still in the saddle and they won't drop you in the lake." },
+        { id = "xmage_default", text = "Your spells take you to the Undercity and nowhere else. My bats go to Tarren Mill and back again. They don't care for magic, mind, so keep your hands still in the saddle, or you'll be swimming the last mile." },
       },
       choices = {
         { text = "I'll ride gently. Your bats deserve that.", next = "BACK", reply = "They'll know, believe me, and they'll carry you smooth as still water over Lordamere.", fx = { align = { light = 1 } } },
-        { text = "A bat that drops me becomes a frozen bat.", next = "BACK", reply = "Then you'll be walking to Tarren Mill, frozen bat and all. I'd reconsider.", fx = { align = { light = -1 } } },
+        { text = "A bat that drops me becomes a frozen bat.", next = "BACK", reply = "Frost my bat and walk to Tarren Mill. I'd reconsider.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -538,7 +538,7 @@ P:NPC {
         { id = "bm_default", text = "That depends on you. The steady ones go to riders who sit still and say thank you, and the young ones go to riders who kick, so they'll learn better or fall off. Which sort are you, would you say?" },
       },
       choices = {
-        { text = "The sort who sits still and says thank you.", next = "BACK", reply = "Then you'll get the steadiest bat in the roost, and a smooth flight to wherever you're going.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The sort who sits still and says thank you.", next = "BACK", reply = "Good answer. The steadiest bat in the roost is yours, and a smooth flight to wherever you're going.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Give me the young one. I like a lively ride.", next = "BACK", reply = "The young one it is, and hold on tight over the lake. They like to show off.", fx = { align = { order = -1 }, trait = { brave = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -551,7 +551,7 @@ P:NPC {
       },
       choices = {
         { text = "My companion's well trained. It won't trouble them.", next = "BACK", reply = "Good. The last one that wasn't tried to eat a wing, and I had to listen to the shrieking for a week.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "If it bites a bat, the bat should have been quicker.", next = "BACK", reply = "Then your beast will be walking, and so will you. Mind it.", fx = { align = { honor = -1 } } },
+        { text = "If it bites a bat, the bat should have been quicker.", next = "BACK", reply = "Your beast will be walking, and so will you. Mind it.", fx = { align = { honor = -1 } } },
       },
     },
     roads = {
@@ -588,7 +588,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "They trust whoever feeds them and doesn't wave about, and they don't care which side of the grave you're on. Tauren are heavier than they'd like and trolls fidget, but the orcs sit still, I'll give them that, as if they'd ridden worse." } },
       choices = {
-        { text = "I'll sit still and respect the beast.", next = "BACK", reply = "Then you'll be their favourite rider today, which is a short list.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll sit still and respect the beast.", next = "BACK", reply = "Their favourite rider today, which is a short list.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A mount should carry whoever pays.", next = "BACK", reply = "It does carry whoever pays, but it chooses how gently. Mind yourself.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -610,7 +610,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll walk the last mile quietly, as you say.", next = "BACK", reply = "Good. That deathstalker I mentioned still has to walk everywhere, and I'd hate to add you to the list.", fx = { affinity = 1, align = { honor = -1 } } },
-        { text = "I'd rather arrive with a shriek and fight.", next = "BACK", reply = "Then you'll land in a fight, and I'll lose a bat. I'd rather you didn't.", fx = { align = { honor = 1 } } },
+        { text = "I'd rather arrive with a shriek and fight.", next = "BACK", reply = "Land in a fight and I lose a bat. I'd rather you didn't.", fx = { align = { honor = 1 } } },
         { text = "Are the roads really that bad?", next = "roads" },
       },
     },
@@ -623,7 +623,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll dismiss it first. The bats deserve that much.", next = "BACK", reply = "Thank you. Bats can't stand the smell of brimstone, and neither, frankly, can I.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "The demon stays with me, Karos. Always.", next = "BACK", reply = "Then you'll both be walking to Tarren Mill. I'll not risk my bats.", fx = { align = { order = -1 } } },
+        { text = "The demon stays with me, Karos. Always.", next = "BACK", reply = "Both of you walk, then. I'll not risk my bats.", fx = { align = { order = -1 } } },
         { text = "These bats must come from somewhere dark.", next = "bats" },
       },
     },

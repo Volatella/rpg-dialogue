@@ -76,7 +76,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because ye go where the soldiers dinnae, an' ye listen where they talk. If ye ever hear Sully's name on the wind, I'd be grateful tae know it, good or bad, for the not knowin' is the worst o' it." } },
+      lines = { { id = "xrogue_default", text = "The not knowin' is the worst o' it, ye see. Ye go where the soldiers dinnae, an' ye listen where they talk, so if ye ever hear Sully's name on the wind, I'd be grateful tae know it, good or bad." } },
       choices = {
         { text = "I'll listen for his name and bring you the truth.", next = "BACK", reply = "Thank ye, I mean it. The not knowin' is worse than any truth, an' ye've a way o' hearin' things the post doesnae.", fx = { align = { honor = 1 } } },
         { text = "I'll bring you good news, Sara, whatever I actually hear.", next = "BACK", reply = "I'd rather ye didnae, for I'd know, an' then I'd never trust good news again, an' that would be the cruellest thing ye could do.", fx = { align = { honor = -1 } } },
@@ -130,7 +130,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there somethin' else? I've nowhere I need tae be today." },
-        { id = "h_again2", text = "Go on. It's good tae talk." },
+        { id = "h_again2", text = "It's good tae talk. Keep me company a while longer." },
       },
       choices = {
         { text = "Tell me about Sully.", next = "sully" },
@@ -163,7 +163,7 @@ P:NPC {
     },
     sully_why = {
       lines = {
-        { id = "sw_default", text = "Because somebody has tae hold the bridges, he'd say, or there's nothin' between the Dark Irons an' the rest o' us but water. I used tae tell him that's what the water's for." },
+        { id = "sw_default", text = "That was Sully all over: somebody has tae hold the bridges, he'd say, or there's nothin' between the Dark Irons an' the rest o' us but water. I used tae tell him that's what the water's for." },
       },
       choices = {
         { text = "He was right; someone has to stand there.", next = "BACK", reply = "Aye, that's what he'd say, an' he'd be right, but I'd still rather he was standin' somewhere a wee bit closer tae home.", fx = { align = { order = 1 }, trait = { brave = 1 } } },
@@ -331,7 +331,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I'd train the bear, aye, an' I'd shout at it the same as I shout at the rest. A bear that knows how tae hold a line is worth three dwarves who don't." } },
       choices = {
-        { text = "Discipline sharpens even a beast's instincts. Train me.", next = "BACK", reply = "That's what I like tae hear, an' I'll shout at ye just as loud as I shout at the rest, bear or no bear.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Discipline sharpens even a beast's instincts. Train me.", next = "BACK", reply = "Discipline it is! I'll shout at ye just as loud as I shout at the rest, bear or no bear.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "A bear needs no drillmaster. Instinct is enough.", next = "BACK", reply = "Instinct gets ye killed when the trolls fight smarter than ye, so come back when ye've learned what a drill is good for.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -344,7 +344,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the training. Every hunter should stand firm.", next = "BACK", reply = "Then I'll knock ye down gentle the first time, an' a wee bit less gentle every time after. That's how it's learned.", fx = { align = { order = 1 } } },
-        { text = "A good hunter never lets the bear get that close.", next = "BACK", reply = "That's what they all say, right up until it does, an' then they're in my yard learnin' tae stand up again, so come anyway.", fx = { align = { order = -1 } } },
+        { text = "A good hunter never lets the bear get that close.", next = "BACK", reply = "They all say so, right up until it does, an' then they're in my yard learnin' tae stand up again, so come anyway.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -401,7 +401,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've trained warriors for longer than ye've been alive an' never once had yer kind come through, so dinnae expect me tae know what tae do wi' ye." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, now, for my students are standin' about an' they'll take root if I let them." },
+        { id = "h_again", text = "Quick, now, for my students are standin' about an' they'll take root if I let them." },
         { id = "h_again2", text = "Spit it out, then, for warriors don't dither, an' neither do their trainers." },
       },
       choices = {
@@ -610,7 +610,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I think any crutch makes a fighter lazy, whether it's a shield, a spell or a talking rock. That said, I've no data on shamans, and a gnome without data is a gnome with an opinion, which is a dangerous thing. Come and spar with me sometime and I'll collect some." } },
       choices = {
         { text = "Real skill comes from drills and repetition, not shortcuts.", next = "BACK", reply = "Correct, and drill seven-B exists precisely to remove shortcuts from a fighter's habits.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a gadget can do the fighting for you, use the gadget.", next = "BACK", reply = "Then you'll fight exactly as well as the gadget, which in Gnomeregan turned out to be not nearly well enough.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If a gadget can do the fighting for you, use the gadget.", next = "BACK", reply = "You'll fight exactly as well as the gadget, which in Gnomeregan turned out to be not nearly well enough.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "I'll spar with you. Discipline should serve the gift.", next = "BACK", reply = "Splendid, I'll fetch my notebook and a spare helmet, and we'll find out together exactly where the gift ends and the crutch begins.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The elements aren't a crutch, Bilban. They're my strength.", next = "BACK", reply = "Then I'd very much like to measure that strength, so do stop by the yard, and I'll bring the calipers and a fire bucket.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -716,7 +716,7 @@ P:NPC {
       choices = {
         { text = "A hundred kills, Bilban. Want to check my technique?", next = "dd_bb_hk", when = { honorKills = { min = 100 }, faction = "Alliance" } },
         { text = "Train me.", next = "BUSINESS", when = { class = "WARRIOR" } },
-        { text = "Why does a gnome take up arms?", next = "why" },
+        { text = "How does a gnome end up taking up arms?", next = "why" },
         { text = "Combat sounds a lot like engineering, the way you put it.", next = "engineering" },
         { text = "Calibrate me, Bilban. Where am I weakest?", next = "calib", when = { class = "WARRIOR" } },
         { text = "Explain stances to me the way you'd explain a machine.", next = "bb_stances", when = { class = "WARRIOR", minLevel = 10 } },
@@ -782,7 +782,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wh_default", text = "Because the troggs did not wait for us to finish our calculations. A great many gnomes learned to fight on the way out of Gnomeregan, and some of us found we had an aptitude." },
+        { id = "wh_default", text = "Necessity, mostly! The troggs did not wait for us to finish our calculations. A great many gnomes learned to fight on the way out of Gnomeregan, and some of us found we had an aptitude." },
       },
       choices = {
         { text = "Every gnome should learn to fight now.", next = "BACK", reply = "I agree, and I've been saying so for years, though some of the older gnomes still think a spanner is an adequate defensive tool.", fx = { align = { order = 1 }, learn = { "gnomeregan" } } },
@@ -832,9 +832,9 @@ P:NPC {
     },
     gnome = {
       lines = {
-        { id = "gn_default", text = "Because a gear will not run from you, but a trogg will, and I discovered I had a talent for making it. You chose a different path from the workshops yourself, so you understand that the old plans did not survive Gnomeregan." },
+        { id = "gn_default", text = "You chose a different path from the workshops yourself, so you understand that the old plans did not survive Gnomeregan. A gear will not run from you, but a trogg will, and I discovered I had a talent for making it." },
         { id = "gn_mage", when = { class = "MAGE" },
-          text = "Because I failed my first-year arcana examination twice, and the second time I set the examiner's beard alight. You passed yours, clearly, so you will appreciate that the Hall of Arms is far less flammable." },
+          text = "I failed my first-year arcana examination twice, and the second time I set the examiner's beard alight. You passed yours, clearly, so you will appreciate that the Hall of Arms is far less flammable." },
       },
       choices = {
         { text = "Every gnome should still learn to fight.", next = "BACK", reply = "I agree completely, and I'll put that in my next pamphlet, though I suspect the engineers will use it to line their toolboxes.", fx = { align = { order = 1 } } },
@@ -984,7 +984,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else?" },
-        { id = "h_again2", text = "Go on, then, ask." },
+        { id = "h_again2", text = "Mind yer voice; the beasts are listenin'." },
       },
       choices = {
         { text = "Do hunters and druids see the beasts the same way?", next = "druid_q", when = { class = "DRUID" } },
@@ -994,7 +994,7 @@ P:NPC {
         { text = "Have a look at my beast, Daera.", next = "pet", when = { class = "HUNTER", pet = { type = "Beast" } } },
         { text = "Humans don't take the bow much, they tell me.", next = "human", when = { race = "Human", class = "HUNTER" } },
         { text = "I ride a nightsaber at home, Daera.", next = "elf", when = { race = "NightElf", class = "HUNTER" } },
-        { text = "Why do dwarves keep rams?", next = "rams" },
+        { text = "What is it with dwarves and rams?", next = "rams" },
         { text = "Do hunters and rogues often cross paths?", next = "xrogue", when = { class = "ROGUE", faction = "Alliance" } },
         { text = "I've heard a mage once turned a hunter's beast into a sheep.", next = "xmage", when = { class = "MAGE", faction = "Alliance" } },
         { text = "What would a hunter teach a warrior, Daera?", next = "xwarcl", when = { class = "WARRIOR", faction = "Alliance" } },
@@ -1014,7 +1014,7 @@ P:NPC {
         { id = "hp_low", when = { maxLevel = 9 }, text = "Ye're at the start o' it, so I'll no' fill yer head wi' the end. Learn the Aspect o' the Monkey an' yer Serpent Sting first, an' then go tae Grif Wildheart when ye've ten seasons on ye." },
         { id = "hp_high", when = { minLevel = 40 }, text = "Ye're well down the road already, an' there's mail on yer back tae prove it. Ask what ye like, an' I'll tell ye what I know o' the stretch ahead." },
       },
-      again = { { id = "hp_again", text = "What else, then? The beasts on that road would tell ye more than I can, if ye knew how tae listen." }, { id = "hp_again2", text = "Go on, I've time for a hunter." } },
+      again = { { id = "hp_again", text = "The beasts on that road would tell ye more than I can, if ye knew how tae listen." }, { id = "hp_again2", text = "I've time for a hunter, so ask." } },
       choices = {
         { text = "Which aspect should I keep up most?", next = "hp_aspect" },
         { text = "How do I keep my beast from leaving me?", next = "hp_loyal", when = { minLevel = 10 } },
@@ -1155,7 +1155,7 @@ P:NPC {
     },
     rams = {
       lines = {
-        { id = "ra_default", text = "Because they're the only beast in Dun Morogh as stubborn as we are, an' they'll climb where a horse would sit down an' weep. Veron Amberstill sells the best o' them out past Kharanos, an' he'll tell ye so himself." },
+        { id = "ra_default", text = "Stubborn as we are, that's a ram, the only beast in Dun Morogh that is! They'll climb where a horse would sit down an' weep. Veron Amberstill sells the best o' them out past Kharanos, an' he'll tell ye so himself." },
       },
       choices = {
         { text = "A ram would make a fine hunting companion.", next = "rams_pet" },

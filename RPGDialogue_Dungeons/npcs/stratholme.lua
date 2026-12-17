@@ -61,7 +61,7 @@ P:NPC {
         { id = "h_paladin", when = { class = "PALADIN" }, text = "Light be with you. Aurius, once of the Silver Hand. I take it you are here for the same reason I am: someone must answer for this city." },
       },
       again = {
-        { id = "h_again", text = "Ask what you must. Then go carefully." },
+        { id = "h_again", text = "Whatever you must know, I'll tell you. Then go carefully." },
         { id = "h_again2", text = "I am still here, and the dead are still walking. What else would you ask?" },
       },
       choices = {
@@ -179,7 +179,7 @@ P:NPC {
       },
     },
     forsaken = {
-      lines = { { id = "fo_default", text = "Then you know better than I what this city suffered. I will not pretend to trust your Dark Lady, but tonight we want the same thing, and the Light can sort the rest out later." } },
+      lines = { { id = "fo_default", text = "You know better than I what this city suffered. I will not pretend to trust your Dark Lady, but tonight we want the same thing, and the Light can sort the rest out later." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     alone = {
@@ -334,7 +334,7 @@ P:NPC {
       },
     },
     forsaken = {
-      lines = { { id = "fk_default", text = "Then you know what this city was, and what it became. I don't understand what you are now, but you opened the cage when the dead I knew only ever locked it, and I'll remember that." } },
+      lines = { { id = "fk_default", text = "You know what this city was, and what it became. I don't understand what you are now, but you opened the cage when the dead I knew only ever locked it, and I'll remember that." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     light = {

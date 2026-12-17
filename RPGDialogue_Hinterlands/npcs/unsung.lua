@@ -122,7 +122,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? The birds are restless, and so am I." },
-        { id = "h_again2", text = "Speak up, friend; the wind's loud up here." },
+        { id = "h_again2", text = "Louder, friend; the wind's loud up here." },
       },
       choices = {
         { text = "Show me where I can fly.", next = "BUSINESS", when = { faction = "Alliance" } },
@@ -270,7 +270,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Some, aye, for every mine leaves a hole, and some leave a scar. But the Wildhammer mine less than Ironforge an' they put back what they can, an' I'd say we're kinder tae the hills than most." } },
       choices = {
         { text = "Kinder isn't kind enough. Mine less, Harggan.", next = "BACK", reply = "Less, aye, an' I'll try. But the Peak needs iron, an' iron doesnae grow on trees.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "A town needs iron. A few holes are the cost.", next = "BACK", reply = "That's what I tell meself, an' most days I believe it. Fraggar gives me a look every time I bring a new cart up, though.", fx = { align = { order = 1 } } },
+        { text = "A town needs iron. A few holes are the cost.", next = "BACK", reply = "I tell meself so, an' most days I believe it. Fraggar gives me a look every time I bring a new cart up, though.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -339,7 +339,7 @@ P:NPC {
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Ye'll be no use tae me at the forge, {class}, unless ye can make coal out of thin air, an' I've yet tae meet a mage who could." },
       },
       again = {
-        { id = "h_again", text = "What else, then?" },
+        { id = "h_again", text = "You've more to say, then?" },
         { id = "h_again2", text = "Out with it, friend; I've a delivery to check." },
       },
       choices = {
@@ -362,7 +362,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than I'd like, an' no all of it tae the edge. The Witherbark watch the road from the forest, an' a cart o' iron's worth more tae a troll than the dwarf drivin' it, so a {g:lad|lass} wi' quiet feet ridin' along would earn their keep." } },
+      lines = { { id = "xrogue_default", text = "Aye, a fair bit, an' no all of it tae the edge. The Witherbark watch the road from the forest, an' a cart o' iron's worth more tae a troll than the dwarf drivin' it, so a {g:lad|lass} wi' quiet feet ridin' along would earn their keep." } },
       choices = {
         { text = "I'd guard your carts for honest coin.", next = "BACK", reply = "Honest coin for honest guardin', aye. I'll take ye up on it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Easier to rob the trolls before they rob you.", next = "BACK", reply = "Ha! Rob the robbers, is it? I like the sound o' that, though the Thane might no'.", fx = { align = { honor = -1 } } },
@@ -383,7 +383,7 @@ P:NPC {
     },
     ore = {
       lines = {
-        { id = "o_default", text = "Because the Peak's good rock but poor ore, friend, and the good seams in the Hinterlands are in troll country. A dwarf who goes digging near Witherbark land comes home with an arrow in him, or doesn't come home at all." },
+        { id = "o_default", text = "Witherbark land is where the good seams are, friend, an' a dwarf who goes diggin' near it comes home with an arrow in him, or doesn't come home at all. The Peak's good rock but poor ore." },
       },
       choices = {
         { text = "Someone should clear the trolls out.", next = "BACK", reply = "Aye, someone should, an' the riders try. But trolls are stubborn as stone.", fx = { align = { light = -1 }, trait = { brave = 1 } } },
@@ -543,8 +543,8 @@ P:NPC {
           text = "Gigget Zipcoil, trade supplies! You're with the Revantusk on the coast, I expect, and not the ones in the ruins. I can tell because you haven't thrown anything, and I do appreciate it." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? I do like questions, they're the only thing out here that doesn't need dusting." },
-        { id = "h_again2", text = "Go on! I've nobody to talk to out here but the mule, and she's a poor conversationalist." },
+        { id = "h_again", text = "I do like questions; they're the only thing out here that doesn't need dusting." },
+        { id = "h_again2", text = "I've nobody to talk to out here but the mule, and she's a poor conversationalist!" },
         { id = "h_again3", text = "Yes? Ask away, I can talk and take inventory at the same time, within a small margin of error." },
       },
       choices = {

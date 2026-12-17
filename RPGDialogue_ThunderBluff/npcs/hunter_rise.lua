@@ -43,12 +43,12 @@ P:NPC {
           text = "A warrior, good, you'll know what a shield is worth. I'm Mosarn, and I've made more of them than I could count, though I could tell you about every one that ever came back broken." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a quench going, and hot iron is less patient than a kodo." },
-        { id = "h_again2", text = "Ask, ask. My hammer can listen." },
+        { id = "h_again", text = "I have a quench going, and hot iron is less patient than a kodo. Speak." },
+        { id = "h_again2", text = "My hammer can listen while you think of the next one." },
       },
       choices = {
         { text = "Who buys the most of your work?", next = "buyers" },
-        { text = "Why so many apprentices?", next = "apprentices" },
+        { text = "You keep a lot of apprentices.", next = "apprentices" },
         { text = "I didn't know tauren made good smiths.", next = "smiths" },
         { text = "Krog wants to know who carried that shield.", next = "krog", when = { questActive = TODO_QUEST("The Black Shield") } },
         { text = "Show me your wares.", next = "BUSINESS" },
@@ -119,7 +119,7 @@ P:NPC {
       },
     },
     apprentices = {
-      lines = { { id = "a_default", text = "Because one smith makes one good shield a day, and the braves need a hundred. I teach them the rivets and the temper, and I check every piece before it leaves, or near enough every piece." } },
+      lines = { { id = "a_default", text = "Count it out with me: the braves need a hundred shields, and one smith makes one good one a day. So I teach them the rivets and the temper, and I check every piece before it leaves. Or near enough every piece." } },
       choices = {
         { text = "Near enough doesn't sound good enough.", next = "apprentices_near" },
         { text = "I have another question for you.", next = "BACK" },
@@ -211,14 +211,14 @@ P:NPC {
     },
     hard_end = {
       big = true,
-      lines = { { id = "he_default", text = "Then you stop him, and you don't enjoy it. The day you start enjoying it, come back here and I'll knock that out of you myself." } },
+      lines = { { id = "he_default", text = "Stop him, and don't enjoy it. The day you start enjoying it, come back here and I'll knock that out of you myself." } },
       choices = {
         { text = "A warrior fights only as long as needed.", next = "BACK", reply = "Good, you were listening, which puts you ahead of half the bulls I train. Now go show me you can hold back, because that's harder than swinging.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I'll enjoy a good fight, Sark. No shame in it.", next = "BACK", reply = "No shame in the joy of a clean bout, no, and I've felt it myself. Just watch that the joy stays in the fight, and doesn't follow you home.", fx = { align = { light = -1 } } },
       },
     },
     tribe = {
-      lines = { { id = "t_default", text = "Because somebody has to, and we're good at it! Ragetotem calves wrestle before they can walk, and the ones who survive their cousins grow up to be very hard to knock over." } },
+      lines = { { id = "t_default", text = "Ha! You should see a Ragetotem calf wrestle before it can even walk. Somebody has to fight, and we're good at it, and the ones who survive their cousins grow up very hard to knock over." } },
       choices = {
         { text = "Who are Ker and Torm to you?", next = "cousins" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -232,7 +232,7 @@ P:NPC {
       },
     },
     alterac = {
-      lines = { { id = "al_default", text = "Because Thrall's orcs stood with us against the centaur when we were wandering, and the Frostwolf clan is his own blood! We pay our debts, so if you want a real fight, go and talk to Taim, and take warm furs, because those mountains are no place for a bull without them." } },
+      lines = { { id = "al_default", text = "Thrall's orcs stood with us against the centaur when we were wandering, and the Frostwolf clan is his own blood! We pay our debts. Want a real fight? Go and talk to Taim, and take warm furs. Those mountains are no place for a bull without them." } },
       choices = { { text = "Can we turn to something else, Sark?", next = "BACK" } },
     },
     centaur = {
@@ -336,7 +336,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Take your time, as the grass does." },
-        { id = "h_again2", text = "Ask, if you like. The wind is quiet up here, so I'll hear you." },
+        { id = "h_again2", text = "The wind is quiet up here, so I'll hear whatever you have left." },
       },
       choices = {
         { text = "Teach me, Torm. I'll listen closely.", next = "BUSINESS", when = { class = "WARRIOR" } },
@@ -352,7 +352,7 @@ P:NPC {
       },
     },
     feet = {
-      lines = { { id = "f_default", text = "Because a tauren is heavy, and a heavy thing that falls over stays fallen. The centaur learned to aim for our legs years ago, and the warriors who listened to me are the ones who are still walking." } },
+      lines = { { id = "f_default", text = "Watch a kodo go down sometime; it does not get up quickly. A tauren is no different, and the centaur learned to aim for our legs years ago. The warriors who listened to me are the ones still walking." } },
       choices = {
         { text = "So strength isn't enough.", next = "feet_end" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -380,7 +380,7 @@ P:NPC {
       big = true,
       lines = { { id = "ws2_default", text = "Exactly, and few warriors ever hear it, because they think a shield is a wall. A wall breaks eventually, and a shield that turns blows lasts until the fight is over, so which would you rather be for the ones behind you?" } },
       choices = {
-        { text = "Something that bends and lasts, like the grass.", next = "BACK", reply = "Then you understand the plains better than most braves born on them.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Something that bends and lasts, like the grass.", next = "BACK", reply = "Spoken like someone who has watched the plains longer than most braves born on them.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A wall. Nothing gets past me.", next = "BACK", reply = "Walls fall all at once, and those behind them with it. Think on it, at least.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -479,7 +479,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I'm Urek Thunderhorn, and I train hunters with Holt and Kary. Holt teaches the bow, Kary teaches the trail, and I teach what to do when you've lost the bow and the trail both, which happens more than they'd admit." },
         { id = "h_nothunt", when = { ["not"] = { class = "HUNTER" } }, text = "Not a hunter? Never mind, everyone's welcome on the Rise, as long as they don't startle the beasts." },
       },
-      again = { { id = "h_again", text = "What else, friend? I've a hundred stories left, and the night's long as a migration." } },
+      again = { { id = "h_again", text = "I've a hundred stories left, friend, and the night's long as a migration." } },
       choices = {
         { text = "Train me.", next = "BUSINESS", when = { class = "HUNTER" } },
         { text = "Tell me about getting lost.", next = "lost" },
@@ -504,7 +504,7 @@ P:NPC {
       lines = { { id = "le_default", text = "That a hunter who won't turn back is just a meal that hasn't happened yet. I let that lion go, and I've never been sorry, though I still think about his mane." } },
       choices = {
         { text = "Knowing when to turn back is wisdom.", next = "BACK", reply = "It is, though it took me three days and a sore belly to learn it. Some lessons the plains only teach you the hard way.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'd have followed him a fourth day.", next = "BACK", reply = "Then you'd be the lion's supper, and he'd have a fine mane and a full belly. Go on, laugh, but I've buried hunters who thought the same.", fx = { align = { honor = -1 } } },
+        { text = "I'd have followed him a fourth day.", next = "BACK", reply = "You'd be the lion's supper, and he'd have a fine mane and a full belly. Go on, laugh, but I've buried hunters who thought the same.", fx = { align = { honor = -1 } } },
       },
     },
     beast = {
@@ -538,7 +538,7 @@ P:NPC {
       },
       again = {
         { id = "ut_again", text = "Another? The fire's still good." },
-        { id = "ut_again2", text = "Go on, pick another, and I'll try to keep this one shorter. I won't manage it." },
+        { id = "ut_again2", text = "Pick another, and I'll try to keep this one shorter. I won't manage it." },
       },
       choices = {
         { text = "Tell me about the white lion of the Barrens.", next = "u_white" },
@@ -581,7 +581,7 @@ P:NPC {
     u_feign = {
       lines = { { id = "uf_default", text = "Once, in Thousand Needles, when a pack of Galak centaur came round a rock I'd sworn was empty. I dropped like a stone and lay there with my eyes shut while they argued over my bow, and when they rode off without it, I got up and walked home and told everyone I'd won." } },
       choices = {
-        { text = "That isn't cowardice. It's sense.", next = "u_tales", reply = "That's what Holt said, though he laughed for an hour first.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "That isn't cowardice. It's sense.", next = "u_tales", reply = "Holt said the same, though he laughed for an hour first.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'd have stood and fought them.", next = "u_tales", reply = "And there'd be one less story by this fire, and one more name on the totems. Learn to drop when it counts.", fx = { align = { honor = 1 } } },
         { text = "Back to the stories.", next = "u_tales" },
       },
@@ -689,8 +689,8 @@ P:NPC {
         { id = "kt_high", when = { minLevel = 35 }, text = "You read the ground better than you did, I can see it in how you came up the ramp, eyes down and then up. Ask what you like, and I'll see if there's anything left to teach you." },
       },
       again = {
-        { id = "kt_again", text = "What else? An'she's still up, so the tracks are still good." },
-        { id = "kt_again2", text = "Go on, and keep your eyes on the ground while you ask." },
+        { id = "kt_again", text = "An'she's still up, so the tracks are still good. What more?" },
+        { id = "kt_again2", text = "Keep your eyes on the ground while you ask." },
       },
       choices = {
         { text = "How do I sense a beast before I see it?", next = "k_sense" },
@@ -735,7 +735,7 @@ P:NPC {
       choices = { { text = "Back to the trail.", next = "k_trail" } },
     },
     k_sky = {
-      lines = { { id = "ksk_default", text = "Then you'll have to learn the ground here, because the wind on the plains lies about which way the herd went. I'd like to hear what the wind tells you, though, and whether it's ever told you something the ground didn't." } },
+      lines = { { id = "ksk_default", text = "You'll have to learn the ground here, because the wind on the plains lies about which way the herd went. I'd like to hear what the wind tells you, though, and whether it's ever told you something the ground didn't." } },
       choices = {
         { text = "It tells me when a storm is coming.", next = "k_trail", reply = "So does my knee, but I'll grant the wind is prettier about it.", fx = { trait = { witty = 1 } } },
         { text = "Our spirits have been quiet. I hope they speak again.", next = "k_trail", reply = "Then I hope so too, and until they do, the ground will talk to you. It never stops.", fx = { affinity = 1 } },
@@ -767,7 +767,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     troll_jungle = {
-      lines = { { id = "tj_default", text = "Then you'd be half wasted on the plains, where the grass springs back and the wind carries the smell away. Walk the Mulgore trails with me one morning and I'll show you what the ground does instead." } },
+      lines = { { id = "tj_default", text = "Half of that would be wasted on the plains, where the grass springs back and the wind carries the smell away. Walk the Mulgore trails with me one morning and I'll show you what the ground does instead." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     rogue = {
@@ -837,8 +837,8 @@ P:NPC {
         { id = "hb_pet", when = { pet = { type = "Beast" } }, text = "{pet} is listening already, look at the ears. Ask what you like about the bond, and I'll answer for the both of you." },
       },
       again = {
-        { id = "hb_again", text = "What else? Your companion has settled, so we have a little while." },
-        { id = "hb_again2", text = "Ask on. I'd rather answer you than mend a bond that's broken." },
+        { id = "hb_again", text = "Your companion has settled, so we have a little while for questions." },
+        { id = "hb_again2", text = "I'd rather answer you than mend a bond that's broken, so keep asking." },
       },
       choices = {
         { text = "How does a companion grow to trust me?", next = "h_loyal" },
@@ -897,7 +897,7 @@ P:NPC {
     },
     teach_end = {
       big = true,
-      lines = { { id = "te_default", text = "Then you let it go back to the wild, with thanks. Some hunters keep a beast that's unhappy with them, and I think less of them for it." } },
+      lines = { { id = "te_default", text = "Let it go back to the wild, with thanks. Some hunters keep a beast that's unhappy with them, and I think less of them for it." } },
       choices = {
         { text = "If it's unhappy, I'd set it free.", next = "BACK", reply = "Then the Earth Mother will smile on you, and so will the beast, in its way. Bring it to me the first time it refuses you, because they all do once.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "A companion learns to obey, in time.", next = "BACK", reply = "Some do, and they're good beasts for it. But obedience isn't the same as trust, and a beast knows the difference better than any hunter.", fx = { align = { light = -1 } } },
@@ -1027,7 +1027,7 @@ P:NPC {
         { id = "h_frost", when = { origin = "orc_frostwolf" },
           text = "You're Frostwolf born, aren't you? I can hear the mountains in your voice. Go home and fight for it, then, and take some tauren with you." },
       },
-      again = { { id = "h_again_x", text = "Speak, {class}. The snow in Alterac will not melt while we talk." }, { id = "h_again", text = "More questions? The snow won't wait, and neither will the Frostwolf." } },
+      again = { { id = "h_again_x", text = "The snow in Alterac will not melt while we talk, {class}. What more?" }, { id = "h_again", text = "More questions? The snow won't wait, and neither will the Frostwolf." } },
       choices = {
         { text = "Send me to Alterac.", next = "BUSINESS" },
         { text = "Why should tauren fight for the Frostwolf?", next = "why" },
@@ -1039,7 +1039,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because Thrall saved us from the centaur when nobody else would, and the Frostwolf are his blood. A debt like that you pay in the snow, if that's where it's owed." } },
+      lines = { { id = "w_default", text = "Snow or sun, a debt is a debt. Thrall saved us from the centaur when nobody else would, and the Frostwolf are his blood, so I pay what is owed in the place where it is owed." } },
       choices = {
         { text = "Not every debt should be paid in blood.", next = "why_end", fx = { learn = { "alterac" } } },
         { text = "I had something else on my mind.", next = "BACK", fx = { learn = { "alterac" } } },
@@ -1062,7 +1062,7 @@ P:NPC {
     },
     x_snow = {
       lines = {
-        { id = "xs1", text = "Because the Earth Mother made my hooves for grass and sun, and the valley gives me only ice. I have fought on the plains of Mulgore and the Barrens, and nothing there ever froze my horns to my helm." },
+        { id = "xs1", text = "Ice, and then more ice. The Earth Mother made my hooves for grass and sun, and I fought across Mulgore and the Barrens without once having my horns freeze to my helm. That valley managed it on the first night." },
       },
       choices = {
         { text = "Then why do you send others there?", next = "x_snow2" },
@@ -1071,7 +1071,7 @@ P:NPC {
     },
     x_snow2 = {
       lines = {
-        { id = "xs2", text = "Because Drek'Thar's Frostwolves sheltered Thrall when he was a hunted slave, and Thrall stood with us when the centaur would have scattered the tribes for good. A debt like that is paid in whatever weather it falls due." },
+        { id = "xs2", text = "Ask an old Frostwolf who sheltered Thrall when he was a hunted slave, and he will name Drek'Thar. Thrall then stood with us when the centaur would have scattered the tribes for good. Such debts are paid in whatever weather they fall due." },
       },
       choices = {
         { text = "Have you fought there yourself?", next = "x_snow3" },
@@ -1088,7 +1088,7 @@ P:NPC {
     },
     x_orc = {
       lines = {
-        { id = "xo1", text = "Then you hardly need me to send you, for your blood calls you to the valley already. Go to Drek'Thar, and tell him the tauren of Thunder Bluff still remember what the Frostwolves did for Thrall." },
+        { id = "xo1", text = "Your blood calls you to the valley already, so you hardly need me to send you. Go to Drek'Thar, and tell him the tauren of Thunder Bluff still remember what the Frostwolves did for Thrall." },
       },
       choices = {
         { text = "I will. Something else.", next = "BACK" },
@@ -1147,8 +1147,8 @@ P:NPC {
         { id = "h_young", when = { maxLevel = 15 }, text = "You have the look of someone fresh from Camp Narache. Listen well, and you'll come home from more hunts than you would otherwise." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask before the young ones come back and want the fire." },
-        { id = "h_again2", text = "Go on. My bowstring isn't going anywhere, and neither am I." },
+        { id = "h_again", text = "The young ones will be back soon wanting the fire, so speak now." },
+        { id = "h_again2", text = "My bowstring isn't going anywhere, and neither am I." },
       },
       choices = {
         { text = "Where has the game gone?", next = "game" },
@@ -1279,16 +1279,57 @@ P:NPC {
   },
   start = "hello",
   nodes = {
+    rl_herbs = {
+      lines = {
+        { id = "rl_herbs_d", narr = "He brightens and pulls a crushed sprig of peacebloom from his belt pouch.", text = "Sometimes, to the alchemists here on the bluff, when my mother says I ought to earn my keep. But the healers need herbs too, and they can't pay much, and I always feel terrible choosing who gets the good bundle." },
+      },
+      choices = {
+        { text = "Which herbs fetch the best price?", next = "rl_price" },
+        { text = "Do the healers ever ask you for anything special?", next = "rl_heal" },
+        { text = "Healers first. Medicine shouldn't go to the highest bidder.", next = "rl_healers", fx = { align = { honor = 1 } } },
+        { text = "Sell to whoever pays best. Your time is worth coin.", next = "rl_coin", fx = { align = { honor = -1 } } },
+        { text = "Can we talk about something else?", next = "BACK" },
+      },
+    },
+    rl_price = {
+      lines = { { id = "rl_price_d", text = "Mageroyal, right now, because a caravan came through wanting potions for the Barrens and the alchemists ran short. Briarthorn sells well too, if you don't mind your hands looking like you wrestled a cat. Earthroot almost nobody wants, which is a shame, because it's my favourite to dig." } },
+      choices = {
+        { text = "Earthroot is your favourite? Truly?", next = "BACK", reply = "It smells like the ground after rain. I can't help it.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    rl_heal = {
+      lines = { { id = "rl_heal_d", text = "Once, a shaman asked me for swiftthistle, the burr that's always caught in my mane, for a fever salve. I'd been pulling it out and throwing it away for years! Now I bring her a handful every week, and she says I'm the only hunter who ever turned up with something useful stuck to him." } },
+      choices = {
+        { text = "So the burrs were worth something after all.", next = "BACK", reply = "Ha! My mother didn't laugh as much as I hoped when I told her." },
+        { text = "I'd like to hear about something else.", next = "BACK" },
+      },
+    },
+    rl_healers = {
+      lines = { { id = "rl_healers_d", text = "Oh, I needed somebody else to say it out loud. My mother says a gift you can't afford is just a debt to yourself, but I've never once been hungry enough to regret a bundle that went to the healers. I'll keep the best ones for them." } },
+      choices = {
+        { text = "The Earth Mother will notice.", next = "BACK", reply = "I hope she notices quietly. My mother's watching too.", fx = { affinity = 1 } },
+        { text = "Let's turn to something else.", next = "BACK" },
+      },
+    },
+    rl_coin = {
+      lines = { { id = "rl_coin_d", text = "My mother would like you very much. She says a hunter who gives everything away ends up eating grass, and I said I don't mind grass, and she didn't speak to me for a whole evening. Maybe you're both right; I'll sell half, and only feel bad about half." } },
+      choices = {
+        { text = "Half the guilt sounds like progress.", next = "BACK", reply = "That's how I'm choosing to see it, yes." },
+        { text = "Let me ask about something different.", next = "BACK" },
+      },
+    },
     hello = {
       lines = {
         { id = "h_default", key = true, text = "I'm still learning the bow from the trainers here, though I confess I spend more time watching the grass grow than watching for game. My mother says I was named well, and she doesn't always mean it kindly." },
       },
       again = {
         { id = "h_again", text = "Anything else? I'm in no rush, which is part of my trouble." },
-        { id = "h_again2", text = "Ask away. Sky says patience is a hunter's first gift, and it's the only one I've got so far." },
+        { id = "h_again2", text = "Patience, Sky says, is a hunter's first gift, and it's the only one I've got so far." },
       },
       choices = {
         { text = "What do you watch for in the grass?", next = "grass" },
+        { text = "Do you ever sell the herbs you gather?", next = "rl_herbs" },
         { text = "A hunter has to learn to take a life.", next = "take" },
         { text = "Your mother doesn't approve, then?", next = "mother" },
         { text = "How are the trainers treating you?", next = "trainers" },
@@ -1340,7 +1381,7 @@ P:NPC {
       },
     },
     mother2 = {
-      lines = { { id = "mo2_default", text = "That's what I keep saying! Last winter she followed my directions and brought home three in a day, and she didn't say a word about it, but she did put an extra bead in my mane." } },
+      lines = { { id = "mo2_default", text = "I keep saying so! Last winter she followed my directions and brought home three in a day, and she didn't say a word about it, but she did put an extra bead in my mane." } },
       choices = { { text = "That sounds like approval to me. Something else.", next = "BACK" } },
     },
     trainers = {
@@ -1367,7 +1408,7 @@ P:NPC {
     druid2 = {
       lines = { { id = "dr2_default", text = "I will, I think, once I've learned the bow properly, so my mother can't say I gave up on it. A druid who can shoot can't hurt, can he?" } },
       choices = {
-        { text = "Finish what you started first. That's wise.", next = "BACK", reply = "That's what I hoped someone would say. Thank you.", fx = { affinity = 1, learn = { "cenarion_circle" } } },
+        { text = "Finish what you started first. That's wise.", next = "BACK", reply = "Thank you. I hoped someone would say so.", fx = { affinity = 1, learn = { "cenarion_circle" } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

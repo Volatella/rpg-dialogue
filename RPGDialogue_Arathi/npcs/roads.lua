@@ -92,7 +92,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because there are more orcs down there than either of us could fight, and because Phin wants to know what they're doing, not merely stop it. Kinelory has a plan for the courier, and she'll need someone loud when it goes wrong, so stay close to her." } },
+      lines = { { id = "xwarcl_default", text = "Phin wants to know what they're doing, not merely stop it, and there are more orcs down there than either of us could fight. Kinelory has a plan for the courier, and she'll need someone loud when it goes wrong, so stay close to her." } },
       choices = {
         { text = "I'll protect Kinelory. She shouldn't face this alone.", next = "BACK", reply = "Thank you. She'd never admit she needs it, but she does, and I'll rest easier knowing you're there.", fx = { align = { honor = 1 } } },
         { text = "Kinelory's plan is her own. I'll look after myself.", next = "BACK", reply = "Then I'll look after her myself, from up here, and hope my arrows are faster than her feet.", fx = { align = { honor = -1 } } },
@@ -106,7 +106,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Wagons, and the crates on them, and who signs for them when they arrive, because they come from the Forsaken lands. And keep {pet} still, please, because the orcs keep wolves down there, and a wolf can smell a beast on the ridge." },
       },
       choices = {
-        { text = "If it's plague, we stop it, whatever it costs.", next = "BACK", reply = "That's what Phin says, and he's usually right. I'd rather it cost us than Hillsbrad.", fx = { align = { light = 1 } } },
+        { text = "If it's plague, we stop it, whatever it costs.", next = "BACK", reply = "Phin says the same, and he's usually right. I'd rather it cost us than Hillsbrad.", fx = { align = { light = 1 } } },
         { text = "Watch and report. What the Forsaken brew isn't our concern.", next = "BACK", reply = "Easy to say from up here, where the wind blows the smell away. I'll report, but I'll not pretend it's nothing.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -124,7 +124,7 @@ P:NPC {
       lines = { { id = "xapriest_default", text = "I fear it more than I let Kinelory see, because everyone knows what the plague did to Lordaeron, and nothing I've watched at that farm looks like farming. If it does come, it won't stop at the Highlands, and I don't think Southshore is ready." } },
       choices = {
         { text = "The Light will stand against it. We'll stop it here.", next = "BACK", reply = "I hope so. I'll pray for it too, quietly, where Kinelory can't see me do it.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Then strike first and leave nothing standing. Mercy can wait.", next = "BACK", reply = "That's what my heart says, every night up here. My head keeps telling it to wait.", fx = { align = { light = -1 } } },
+        { text = "Then strike first and leave nothing standing. Mercy can wait.", next = "BACK", reply = "My heart agrees with you, every night up here. My head keeps telling it to wait.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Quae?", next = "BACK" },
       },
     },
@@ -133,7 +133,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "Nothing loud, not yet, because if Phin's right, there's plague being moved through that farm, and if we charge in, they'll only move it somewhere we can't see. Help Kinelory take the courier's papers first, and once we know what the Forsaken are planning, you can be as loud and shiny as you like." } },
       choices = {
         { text = "Patience first, then. Let's learn what they're planning.", next = "BACK", reply = "Patience it is, and thank you. Kinelory will hate it, but she'll thank you later.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "If there's plague down there, I'll burn it out now.", next = "BACK", reply = "Then you'll spread it across the Highlands if you're wrong about the wind. Wait a little, please.", fx = { align = { order = -1 } } },
+        { text = "If there's plague down there, I'll burn it out now.", next = "BACK", reply = "And if you're wrong about the wind, you'll spread it across the Highlands. Wait a little, please.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else, Quae.", next = "BACK" },
       },
     },
@@ -185,8 +185,8 @@ P:NPC {
         { text = "Stay low, then, and farewell.", next = "END" },
       },
       again = {
-        { id = "h_again", text = "What else? I can talk and watch at the same time, mostly." },
-        { id = "h_again2", text = "Go on, quietly." },
+        { id = "h_again", text = "I can talk and watch at the same time, mostly." },
+        { id = "h_again2", text = "Quietly, if you've more." },
       },
     },
     xrogue = {
@@ -202,7 +202,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Apothecary shorthand, I think, full of measures and words I don't know, and a few lines that look like a recipe. A mage might see a pattern in it, and Phin would be very glad of anyone who could tell him what the Forsaken are brewing." } },
       choices = {
-        { text = "If it's plague, it has to be stopped at once.", next = "BACK", reply = "That's what I'm afraid of, and why I want the papers read properly before we do anything.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "If it's plague, it has to be stopped at once.", next = "BACK", reply = "I'm afraid of exactly that, and it's why I want the papers read properly before we do anything.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Their recipes could be useful to us, you know.", next = "BACK", reply = "Useful? I've seen what plague does, and I'd rather not see what we'd do with it. Let's burn it.", fx = { align = { light = -1 } } },
         { text = "Can we turn to something else, Quae?", next = "BACK" },
       },
@@ -226,7 +226,7 @@ P:NPC {
     },
     phin = {
       lines = {
-        { id = "ph_default", text = "Because his cousin's dog went mad in a single night, and Phin doesn't believe in coincidences. Neither do I, now that I've watched what goes in and out of that farm." },
+        { id = "ph_default", text = "His cousin's dog went mad in a single night, and Phin doesn't believe in coincidences. Neither do I, now that I've watched what goes in and out of that farm." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = "new_plague" } } },
     },
@@ -314,7 +314,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "Because somebody has to, and Phin trusted me with this, and if I let fear decide for me then I'd never do anything at all. I've been scared since the day we got here, so scared I couldn't eat the first week, and I've found I can be scared and still keep walking." } },
+      lines = { { id = "xapriest_default", text = "Somebody has to, and Phin trusted me with this. I've been scared since the day we got here, so scared I couldn't eat the first week. It turns out you can be scared and still keep walking." } },
       choices = {
         { text = "That's true courage. The Light walks with you.", next = "BACK", reply = "Thank you. I'll take any company the Light offers, and yours too.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Your fear is telling you something. Let someone else take him.", next = "BACK", reply = "It is, and it's been telling me since I woke up. I'm going anyway.", fx = { align = { light = -1 } } },
@@ -358,7 +358,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll take the loud part. Stealth was never my way.", next = "warrior", when = { class = "WARRIOR" } },
-        { text = "Why go after him yourself?", next = "why" },
+        { text = "You mean to chase the courier yourself?", next = "why" },
         { text = "You must have a plan.", next = "plan" },
         { text = "Quae says you're braver than you are sensible.", next = "quae", when = { heardLine = "quae.cp_default" } },
         { text = "Then I'll keep what follows me walking behind you.", next = "xlock", when = { class = "WARLOCK", faction = "Alliance" } },
@@ -395,7 +395,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wh_default", text = "Because Quae has the better eyes and I have the faster legs, and someone has to. If those papers reach the farm, Phin's whole worry comes true, and Hillsbrad's farms pay for it." },
+        { id = "wh_default", text = "Quae has the better eyes and I have the faster legs. If those papers reach the farm, Phin's whole worry comes true, and Hillsbrad's farms pay for it." },
       },
       choices = {
         { text = "Fear doesn't stop you, and that's real courage.", next = "BACK", reply = "Thank you. I've never thought of myself as brave, and I'd like to start.", fx = { affinity = 2, align = { light = 1 } } },

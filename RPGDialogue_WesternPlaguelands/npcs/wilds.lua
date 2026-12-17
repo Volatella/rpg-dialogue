@@ -35,7 +35,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Left to the wild? But it's our farm, and John says we'll plant again in spring, once the sickness passes. Oh, but the sickness doesn't pass, does it? I keep forgetting that." } },
       choices = {
         { text = "Let the wild have it, Janice. It's time to rest.", next = "BACK", reply = "Rest? But there's the wheat to bring in, and John's not back yet. Perhaps a little rest, once the package comes.", fx = { affinity = 1, align = { order = -1 } } },
-        { text = "Your family's farm should stay yours, even now.", next = "BACK", reply = "That's what Pa says, and he's always right about the farm. You're very kind to say so, {class}.", fx = { align = { order = 1 } } },
+        { text = "Your family's farm should stay yours, even now.", next = "BACK", reply = "Pa says so, and he's always right about the farm. You're very kind to say so, {class}.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -759,7 +759,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Keep it quiet, though, sound carries up here." },
-        { id = "h_again2", text = "Go on, I'm not going anywhere, not on this leg." },
+        { id = "h_again2", text = "I'm not going anywhere, not on this leg." },
       },
       choices = {
         { text = "Who sent you?", next = "who" },

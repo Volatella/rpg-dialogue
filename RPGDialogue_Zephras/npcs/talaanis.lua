@@ -162,8 +162,8 @@ P:NPC {
           text = "You've fallen more than once already. We scatter our dead to the wind, child. Don't make me stand on a cliff for you." },
       },
       again = {
-        { id = "h_again", text = "Go on. The Council can wait a little longer; it usually does." },
-        { id = "h_again2", text = "What else? Ask it now, while I've the patience for it." },
+        { id = "h_again", text = "The Council can wait a little longer; it usually does." },
+        { id = "h_again2", text = "Now, while I've the patience for it." },
       },
       choices = {
         { text = "Why are our people going down to Azeroth?", next = "skywall", when = { race = "Skyborne" } },
@@ -339,7 +339,7 @@ P:NPC {
     },
     shaman = {
       lines = {
-        { id = "sm_default", text = "Then you've drunk the sapta and faced the elements, and they let you go, which is more than they promise. Skysight is weakening in our people, so if yours is strong, guard it and use it well." },
+        { id = "sm_default", text = "You've drunk the sapta and faced the elements, and they let you go, which is more than they promise. Skysight is weakening in our people, so if yours is strong, guard it and use it well." },
       },
       choices = {
         { text = "I'll guard it.", next = "BACK", reply = "Good, because there are fewer of you every year. Guard it, child, and the winds may yet answer.", fx = { affinity = 2, align = { order = 1 } } },
@@ -392,8 +392,8 @@ P:NPC {
         { id = "rf2_default", text = "The Peacekeepers hold one now who killed one of their own for windstones, a man whose whole family died after they fled Shen'dramar. The law says he hangs, and the law isn't wrong, and I still haven't signed it." },
       },
       choices = {
-        { text = "Spare him. Grief made him what he is.", next = "BACK", reply = "That's what my heart says, and why my pen hasn't moved. Thank you for saying it aloud.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
-        { text = "Sign it. Mercy for him is cruelty to the Peacekeepers.", next = "BACK", reply = "That's what the Peacekeepers say, and they are not wrong. I'll sign it, child, when I can bear to.", fx = { opinion = { zep_bandit = "hang" }, align = { light = -1 } } },
+        { text = "Spare him. Grief made him what he is.", next = "BACK", reply = "My heart says so, and it's why my pen hasn't moved. Thank you for saying it aloud.", fx = { opinion = { zep_bandit = "mercy" }, affinity = 1, align = { light = 1 } } },
+        { text = "Sign it. Mercy for him is cruelty to the Peacekeepers.", next = "BACK", reply = "The Peacekeepers say so, and they are not wrong. I'll sign it, child, when I can bear to.", fx = { opinion = { zep_bandit = "hang" }, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },

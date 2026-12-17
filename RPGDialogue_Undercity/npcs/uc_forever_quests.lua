@@ -52,7 +52,7 @@ P:NPC {
     },
     d2_accept2 = {
       lines = {
-        { id = "d2_accept2_1", text = "Because a Forsaken who can mend a wound with the Light is worth ten who cannot, and she is practical before she is anything else. I don't flatter myself that she approves of the Light, only that she approves of soldiers who don't fall down." },
+        { id = "d2_accept2_1", text = "She is practical before she is anything else, and a Forsaken who can mend a wound with the Light is worth ten who cannot. I don't flatter myself that she approves of the Light, only that she approves of soldiers who don't fall down." },
       },
       choices = {
         { text = "That's honest of you.", next = "BACK" },
@@ -94,8 +94,8 @@ P:NPC {
         { id = "h_notpal", when = { ["not"] = { class = "PALADIN" } }, text = "You're no paladin, and I've no training to give you, but sit a moment if you like. The Light isn't only for those of us who carry a hammer." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak plainly; I've no patience for flattery." },
-        { id = "h_again2", text = "Go on. My next student is late, so the time's yours." },
+        { id = "h_again", text = "Is there something more? Speak plainly; I've no patience for flattery." },
+        { id = "h_again2", text = "My next student is late, so the time's yours." },
       },
       choices = {
         { text = "The Light's gifts should be taught to anyone who asks humbly.", next = "BACK", reply = "Humility is the first lesson, and the Light keeps teaching it to me.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -206,7 +206,7 @@ P:NPC {
         { id = "h_tauren", when = { race = "Tauren" }, text = "A tauren in my chair would break the chair, buddy, so let's talk business standing up. You want a horn polish? I could do a horn polish." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money, and you're using mine." },
+        { id = "h_again", text = "Time's money, pal, and you're using mine." },
         { id = "h_again2", text = "Keep talking, chum, I'm billing by the minute." },
         { id = "h_again3", text = "Another question? Sure, sure, the first one was free, and so's this one, I'm generous like that." },
       },
@@ -364,7 +364,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there anything else? I don't mind talking. Nobody else does, with me." },
-        { id = "h_again2", text = "Go on, if you like. Merra's resting, and I've nowhere to be." },
+        { id = "h_again2", text = "Talk, if you like. Merra's resting, and I've nowhere to be." },
       },
       choices = {
         { text = "What's wrong with your wife?", next = "wife" },
@@ -427,7 +427,7 @@ P:NPC {
 
     fear = {
       lines = {
-        { id = "fe_default", text = "Because the last paladins I saw wore red, and they burned the Hendricks farm with the family still inside, saying it was to stop the plague. It wasn't you, I know that, but the armour looks the same in the dark." },
+        { id = "fe_default", text = "The Hendricks farm burned with the family still inside, and red-clad paladins lit it, saying it was to stop the plague. It wasn't you, I know that, but the armour looks the same in the dark." },
         { id = "fe_paladin", when = { class = "PALADIN", race = "Scourge" }, text = "Forgive me, but you'll know the Scarlets, and what they did in the Light's name. When I see the hammer and the tabard, my legs decide for me before my head can catch up." },
       },
       choices = {
@@ -519,8 +519,8 @@ P:NPC {
           text = "I saw a Deathguard on the stair yesterday with an arm that wasn't his, and he saluted me with it. I thought of you." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Ask, and I'll answer plainly." },
-        { id = "h_again2", text = "Speak. The Dark Lady's work waits for no one, but it can wait for a question." },
+        { id = "h_again", text = "I'll answer plainly, whatever more you'd know." },
+        { id = "h_again2", text = "The Dark Lady's work waits for no one, but it can wait for a question." },
         { id = "h_again3", when = { class = "PALADIN" }, text = "Go on, {class}. We have to stand together, our kind, or not at all." },
       },
       choices = {
@@ -535,7 +535,7 @@ P:NPC {
     },
 
     earn = {
-      lines = { { id = "ea_default", text = "Because the last paladins Lordaeron knew wore red and burned villages, and the Forsaken remember. The Banshee Queen keeps a close eye on us, and some in her service would sooner see us gone, so we prove ourselves with every Scourge we put down." } },
+      lines = { { id = "ea_default", text = "Ask any Forsaken what paladins did here last, and they'll tell you about red tabards and burned villages. The Banshee Queen keeps a close eye on us, and some in her service would sooner see us gone, so we prove ourselves with every Scourge we put down." } },
       choices = {
         { text = "Does it trouble you, being watched?", next = "watched" },
         { text = "Who in her service would see you gone?", next = "enemies" },
@@ -745,7 +745,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Ha! Ask on, Rugbul got all day for questions, so long as dey end with somethin' going boom." },
-        { id = "h_again2", text = "Ask quick, mon, de next boat be leavin' soon and Rugbul don't swim." },
+        { id = "h_again2", text = "Quick, mon, de next boat be leavin' soon and Rugbul don't swim." },
       },
       choices = {
         { text = "What happens on the Darkspear Islands?", next = "islands" },
@@ -791,7 +791,7 @@ P:NPC {
     },
 
     undercity = {
-      lines = { { id = "un_default", text = "Because the Horde be the Horde, everywhere, and a dead fighter be as good as a living one on the beach, maybe better. Also, the Dark Lady's people never get seasick, and that be worth a long walk through these tunnels." } },
+      lines = { { id = "un_default", text = "Dead folk never get seasick, and that be worth a long walk through these tunnels. Besides, the Horde be the Horde everywhere, and a dead fighter be as good as a living one on the beach, maybe better." } },
       choices = {
         { text = "How do you find the Undercity?", next = "undercity_more" },
         { text = "I had something else on my mind.", next = "BACK" },

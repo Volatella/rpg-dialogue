@@ -56,7 +56,7 @@ P:NPC {
       },
     },
     op_demons_1 = {
-      lines = { { id = "op_demons_r1", text = "That's what I've written in three reports, and I'll write it in a fourth with your name under mine. The Light help any city that keeps a demon in its basement." } },
+      lines = { { id = "op_demons_r1", text = "I've written as much in three reports, and I'll write it in a fourth with your name under mine. The Light help any city that keeps a demon in its basement." } },
       choices = { { text = "Let's speak of something else, Marshal.", next = "BACK" } },
     },
     op_demons_2 = {
@@ -90,7 +90,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "If I had the men, yes, so give me numbers, shaman. Your spirits won't win this alone, but they might help." } },
       choices = {
-        { text = "Then count me among your numbers, Marshal.", next = "BACK", reply = "Then you're one more than I had this morning. Report to the barracks, and I'll find a place for you.", fx = { align = { order = 1 } } },
+        { text = "Then count me among your numbers, Marshal.", next = "BACK", reply = "One more than I had this morning, and I'll take it. Report to the barracks, and I'll find a place for you.", fx = { align = { order = 1 } } },
         { text = "Numbers don't win battles, Marshal. Courage does.", next = "BACK", reply = "Courage gets men killed, shaman, and I've buried plenty of brave ones. Numbers keep the rest of us alive.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -106,8 +106,8 @@ P:NPC {
     xmage = {
       lines = { { id = "xma_default", text = "One mage can hold a bridge, true enough, until the mana runs dry and the orcs don't. I want you where the Blackrock least expect you, which is wherever I tell you to be." } },
       choices = {
-        { text = "Put me where you need me, Marshal.", next = "BACK", reply = "Then you'll be worth your weight in iron, mage. I'll have orders for you by morning.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll hold wherever I think best.", next = "BACK", reply = "Then you'll be holding it alone, and I'll not send anyone to pull you out. Think on that before you go wandering.", fx = { align = { order = -1 } } },
+        { text = "Put me where you need me, Marshal.", next = "BACK", reply = "Worth your weight in iron, mage, a caster who goes where he's sent. I'll have orders for you by morning.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll hold wherever I think best.", next = "BACK", reply = "Hold it alone, then, because I'll not send anyone to pull you out. Think on that before you go wandering.", fx = { align = { order = -1 } } },
         { text = "Where should I start?", next = "start" },
       },
     },
@@ -174,8 +174,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I want numbers, not stories. How many orcs can your lightning drop?" },
       },
       again = {
-        { id = "h_again", text = "What else? Make it quick; the road's quiet, and I don't trust it." },
-        { id = "h_again2", text = "Go on; I'm listening with one ear, and the other's on the bridge." },
+        { id = "h_again", text = "Make it quick; the road's quiet, and I don't trust it." },
+        { id = "h_again2", text = "I'm listening with one ear, and the other's on the bridge." },
       },
       choices = {
         { text = "Lakeshire should hold the line until Stormwind sends soldiers.", next = "BACK", reply = "I'll hold it, friend, but my guards grow thinner every week, and the Keep is slow to remember us.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -206,7 +206,7 @@ P:NPC {
         { id = "sw_default", text = "We held the Keep with a platoon, and they came with an army. Good soldiers died on those walls, and the rest of us fell back to the lake." },
       },
       choices = {
-        { text = "Then we take it back.", next = "BACK", reply = "That's what I tell myself every morning when I look up at those walls, and I mean to see it done. Help me thin the orcs out first, though, because a platoon won't retake what an army holds.", fx = { affinity = 2, trait = { brave = 1 }, align = { honor = 1 } } },
+        { text = "Then we take it back.", next = "BACK", reply = "Every morning I look up at those walls and tell myself the same, and I mean to see it done. Help me thin the orcs out first, though, because a platoon won't retake what an army holds.", fx = { affinity = 2, trait = { brave = 1 }, align = { honor = 1 } } },
         { text = "Stonewatch is lost, so hold the lake and let it go.", next = "BACK", reply = "Easy to say for someone who didn't watch it burn. I'll hold the lake, aye, but I'll not let it go.", fx = { align = { honor = -1 } } },
         { text = "You did what you could.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } },
         { text = "You must have lost good soldiers there.", next = "stonewatch_lost" },
@@ -214,12 +214,12 @@ P:NPC {
     },
     stonewatch_lost = {
       lines = {
-        { id = "sl_default", text = "More than I'll name standing in the street. Keeshan's on the missing list, not the dead one. Until someone shows me otherwise, that's where he stays." },
+        { id = "sl_default", text = "Too many to name standing in the street. Keeshan's on the missing list, not the dead one. Until someone shows me otherwise, that's where he stays." },
         { id = "sl_back", when = { questDone = TODO_QUEST("Missing In Action") },
           text = "Keeshan came off the missing list, thanks to you. The rest of that list hasn't moved." },
       },
       choices = {
-        { text = "I'll bring him home.", next = "BACK", reply = "Then you'll have my thanks and the town's, and his mother's most of all. Bring him back alive if you can.", fx = { affinity = 2, align = { honor = 1 } } },
+        { text = "I'll bring him home.", next = "BACK", reply = "Bless you. Bring him back alive if you can, and you'll have the town's thanks, and his mother's most of all.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "I won't risk my neck for one missing corporal.", next = "BACK", reply = "That's your right, and I'll not order a stranger into the hills. But someone has to, and I'd hoped it would be you.", fx = { affinity = -1, align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -320,7 +320,7 @@ P:NPC {
       },
     },
     warrior_count = {
-      lines = { { id = "wc_default", text = "Because Solomon writes letters and letters want numbers. Stormwind won't move for a frightened town, but it might move for a column of figures." } },
+      lines = { { id = "wc_default", text = "A column of figures might move Stormwind where a frightened town won't. Solomon writes letters, and letters want numbers." } },
       choices = { { text = "Let's speak of something else, Marshal.", next = "BACK" } },
     },
     hunter = {

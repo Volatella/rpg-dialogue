@@ -39,8 +39,8 @@ P:NPC {
           text = "Your spirit burns brighter than any torch I've ever seen, and you should be proud of it. Go on down this path, and the elements will be yours to command, and the Horde will look to you for guidance." },
       },
       again = {
-        { id = "h_again", text = "What else, {class}? The fire's warm, and I'm in no hurry." },
-        { id = "h_again2", text = "Ask. Fire doesn't wait, but I can." },
+        { id = "h_again", text = "The fire's warm, {class}, and I'm in no hurry." },
+        { id = "h_again2", text = "Fire doesn't wait, but I can." },
       },
       choices = {
         { text = "What do you make of the Burning Blade?", next = "kf_blade" },
@@ -74,7 +74,7 @@ P:NPC {
       },
     },
     kf_bl_join = {
-      lines = { { id = "kf_bl_join_l1", text = "Because power is quick and the spirits are slow, and an orc in a hurry hears only the first voice that answers him. I understand the hunger, {class}, believe me. I only chose to wait for a better voice." } },
+      lines = { { id = "kf_bl_join_l1", text = "Believe me, {class}, I understand the hunger. Power is quick and the spirits are slow, and an orc in a hurry hears only the first voice that answers him. I only chose to wait for a better voice." } },
       choices = {
         { text = "I'm glad you waited.", next = "BACK", reply = "So is the fire.", fx = { affinity = 1 } },
         { text = "Let's move on.", next = "BACK" },
@@ -260,7 +260,7 @@ P:NPC {
       },
     },
     old_lion = {
-      lines = { { id = "ol_default", text = "Because a heart is not a stall to be filled again the next morning. The old lioness in the corner belonged to a hunter who went into the Wailing Caverns and did not come out, so I keep her instead, and that is enough for me." } },
+      lines = { { id = "ol_default", text = "The old lioness in the corner belonged to a hunter who went into the Wailing Caverns and did not come out. A heart is not a stall, to be filled again the next morning. I keep her instead, and that is enough for me." } },
       choices = {
         { text = "Grief has its own pace. You're right to honor it.", next = "BACK", fx = { align = { light = 1 } } },
         { text = "The dead are gone. The living hunters need you.", next = "BACK", fx = { align = { light = -1 } } },

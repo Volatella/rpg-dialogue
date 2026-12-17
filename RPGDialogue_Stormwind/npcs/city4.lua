@@ -58,7 +58,7 @@ P:NPC {
 
     xpt_marcus = {
       big = true,
-      lines = { { id = "xpt_marcus_default", text = "Because the levies we raise now are farmers' sons who've never held a line, and too many of our veterans are buried in Lordaeron or guarding the roads to Lakeshire. A pair who already know how to fight together would teach a company more in a week than my sergeants manage in a season." } },
+      lines = { { id = "xpt_marcus_default", text = "Look at the levies we raise now: farmers' sons who've never held a line. Too many of our veterans are buried in Lordaeron or guarding the roads to Lakeshire. A pair who already know how to fight together would teach a company more in a week than my sergeants manage in a season." } },
       choices = {
         { text = "Then perhaps we owe the kingdom a season of service.", next = "BACK", reply = "You do, and I'd welcome you on the wall any season you choose. The farm boys learn faster beside someone who's bled.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "We do more good on the road than drilling farm boys.", next = "BACK", reply = "Perhaps you do, and I'll not argue the bounties. But a road with nobody behind it is only a road to a grave.", fx = { align = { order = -1 } } },
@@ -67,7 +67,7 @@ P:NPC {
     },
     xcl_brd = {
       big = true,
-      lines = { { id = "xcl_brd_default", text = "Then you've been where the Dark Irons have hidden since the Second War, when they threw in with the Horde and made Ironforge pay for it. They held Reginald Windsor in that mountain too, an old comrade of mine, and I'll not pretend to mourn the man who kept him there." } },
+      lines = { { id = "xcl_brd_default", text = "You've been where the Dark Irons have hidden since the Second War, when they threw in with the Horde and made Ironforge pay for it. They held Reginald Windsor in that mountain too, an old comrade of mine, and I'll not pretend to mourn the man who kept him there." } },
       choices = {
         { text = "A soldier doesn't gloat over a dead enemy, General.", next = "BACK", reply = "No, he doesn't, and you'd have made a good officer for saying so. Still, I'll drink to Ironforge's peace tonight.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "He made war on us. I'm glad he's dead, and I'll say so.", next = "BACK", reply = "Say it, then, and say it in the Pig and Whistle, where the Ironforge lads will buy you a round for it.", fx = { align = { honor = -1 } } },
@@ -112,9 +112,9 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because the Mage Quarter answers to its own masters as much as to the crown, and half of them still look to Dalaran before they look to us. I don't blame them for it, but I can't hold a wall with men who are waiting for a letter." } },
+      lines = { { id = "xmage_default", text = "Ask the Mage Quarter who it answers to, and listen to how long the answer takes. Half of them still look to Dalaran before they look to us. I don't blame them for it, but I can't hold a wall with men who are waiting for a letter." } },
       choices = {
-        { text = "A mage of Stormwind should serve Stormwind first, General.", next = "BACK", reply = "That's what I'd like to hear from all of them. You'd be a rare mage in the Quarter, I suspect.", fx = { align = { order = 1 } } },
+        { text = "A mage of Stormwind should serve Stormwind first, General.", next = "BACK", reply = "I'd like to hear that from all of them. You'd be a rare mage in the Quarter, I suspect.", fx = { align = { order = 1 } } },
         { text = "A mage serves knowledge first, General, not any crown.", next = "BACK", reply = "Then knowledge had better learn to hold a wall, mage, because the Horde won't stop for a lecture.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -167,7 +167,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else, citizen? Ask away; it's a quiet watch." },
-        { id = "h_again2", text = "Go on. The gate can spare me a moment more." },
+        { id = "h_again2", text = "The gate can spare me a moment more." },
       },
       choices = {
         { text = "Did you serve under Anduin Lothar, General?", next = "mj_lothar" },
@@ -571,7 +571,7 @@ P:NPC {
         { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Renzik keeps a file on everybody, pal, and yours just got a page longer, because Renzik's clerk charges extra to describe whatever that thing is. The Lamb's cellar is the best-watched cellar in Stormwind, so tell your friend to quit sniffing Renzik's boots, because those cost more than you do." },
       },
       choices = {
-        { text = "Then keep the file thin. I'll give you no reason.", next = "BACK", reply = "That's what they all say, pal, and the thin ones are always the most expensive. Renzik's watchin'.", fx = { align = { order = 1 } } },
+        { text = "Then keep the file thin. I'll give you no reason.", next = "BACK", reply = "They all say so, pal, and the thin ones are always the most expensive. Renzik's watchin'.", fx = { align = { order = 1 } } },
         { text = "Files burn, Renzik. Mine especially.", next = "BACK", reply = "Files burn, sure, and Renzik keeps copies, pal, in three places, one of 'em fireproof. Try harder.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Renzik?", next = "BACK" },
       },
@@ -655,8 +655,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "Renzik sees a dwarf with totems, and Renzik thinks a shaman might be worth somethin' to SI:7, if the shaman can keep quiet. Quiet's the expensive part, chum." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Renzik's got a schedule, and every minute you stand there is a minute nobody's payin' him for." },
-        { id = "h_again2", text = "Go on and talk, chum, 'cause Renzik's always listenin', and listenin' is half of what the crown pays him for." },
+        { id = "h_again", text = "Renzik's got a schedule, pal, and every minute you stand there is a minute nobody's payin' him for." },
+        { id = "h_again2", text = "Talk, chum, 'cause Renzik's always listenin', and listenin' is half of what the crown pays him for." },
         { id = "h_again3", text = "Still here, pal? Renzik likes a customer who knows what he wants, so ask, and ask quick, 'cause the next guy in line pays better." },
       },
       choices = {
@@ -678,7 +678,7 @@ P:NPC {
     third = {
       big = true,
       lines = {
-        { id = "t_default", text = "Because Renzik is a reputation, pal, and a reputation's an asset. Me, I'm just a goblin in a back room, but Renzik is the guy nobody wants to meet in an alley, and an asset like that's gotta be fed." },
+        { id = "t_default", text = "Renzik's a reputation, pal, and a reputation's an asset. Me, I'm just a goblin in a back room, but Renzik is the guy nobody wants to meet in an alley, and an asset like that's gotta be fed." },
       },
       choices = {
         { text = "Then I'll stay out of Renzik's alleys.", next = "BACK", fx = { affinity = 2 } },
@@ -801,7 +801,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because I can't tell a parlour trick from an attack until it's too late, and neither can my men. The Regent agreed with me and Lady Prestor agreed with the Regent, so it's the rule, and it'll stay one." } },
+      lines = { { id = "xmage_default", text = "Could you tell a parlour trick from an attack in the half a heartbeat you'd get? I can't, and neither can my men. The Regent agreed with me and Lady Prestor agreed with the Regent, so it's the rule, and it'll stay one." } },
       choices = {
         { text = "A sensible rule, Major, and I'll keep to it.", next = "BACK", reply = "Good. The Regent will appreciate it, and so will I.", fx = { align = { order = 1 } } },
         { text = "Rules like that make a court weaker, not safer.", next = "BACK", reply = "Weaker, perhaps, but alive. I'll take that trade.", fx = { align = { order = -1 } } },
@@ -816,7 +816,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll keep to your rules, Major. The Keep deserves order.", next = "BACK", reply = "Good. The Keep is orderly because people like you keep it so.", fx = { align = { order = 1 } } },
-        { text = "My pet goes where I go, Major. That's the bargain.", next = "BACK", reply = "Then your pet waits at the gate, and you'll wait beside it. That's my bargain.", fx = { align = { order = -1 } } },
+        { text = "My pet goes where I go, Major. That's the bargain.", next = "BACK", reply = "Your pet waits at the gate, and you'll wait beside it. That's my bargain.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -1023,7 +1023,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "Not much, because it's dry as parchment and tastes of nothing, and folk come back to mine within the week. Still, every time I see a mage pull a loaf from the air, my feet ache a little more." } },
       choices = {
-        { text = "A good trade is worth keeping, even when magic is easier.", next = "BACK", reply = "That's what I keep telling myself, friend, every time a mage conjures a loaf.", fx = { align = { order = 1 } } },
+        { text = "A good trade is worth keeping, even when magic is easier.", next = "BACK", reply = "I keep telling myself so, friend, every time a mage conjures a loaf.", fx = { align = { order = 1 } } },
         { text = "If magic does the job better, the trade should change.", next = "BACK", reply = "Maybe it will, friend, but not before my foot gives out. Good bread doesn't conjure.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -1033,7 +1033,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "All the time, because the Barracks cooks bake like they're punishing someone. I sell soldiers my hard-crust rolls by the dozen, and I like to think I've kept more warriors fighting than any priest." } },
       choices = {
         { text = "Good bread keeps an army marching. I'll take a dozen.", next = "BACK", reply = "Ha! A soldier after my own heart. A dozen hard-crusts, coming right up.", fx = { align = { order = 1 } } },
-        { text = "I'd rather fight hungry than carry bread around.", next = "BACK", reply = "Then you'll fight with a rumbling belly, friend, and that's an awful noise in a quiet ambush.", fx = { align = { order = -1 } } },
+        { text = "I'd rather fight hungry than carry bread around.", next = "BACK", reply = "A rumbling belly's an awful noise in a quiet ambush, friend.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -1060,7 +1060,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "More than ever, and most of them heading out to Westfall or Redridge. I used to sell to the same faces every week, but now half of them buy once and I never see them again." } },
+      lines = { { id = "xapala_default", text = "Dozens a day, friend, and most of them heading out to Westfall or Redridge. I used to sell to the same faces every week, but now half of them buy once and I never see them again." } },
       choices = {
         { text = "Then I'll make sure some of them come home.", next = "BACK", reply = "Would you? Then I'll bake extra for when they do. Light keep them all.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "That's a soldier's lot. They knew it when they signed.", next = "BACK", reply = "They knew, I suppose, but knowing doesn't make it lighter. I'll keep baking.", fx = { align = { honor = -1 } } },

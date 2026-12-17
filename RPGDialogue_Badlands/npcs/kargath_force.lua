@@ -71,15 +71,15 @@ P:NPC {
           text = "You have broken many of the stone spirits that walk the Badlands. I do not blame you, for their anger is not theirs, but I feel each one go back into the earth, and it is a heavy feeling." },
       },
       again = {
-        { id = "h_again", text = "What else is on your mind? Speak slowly; the fire does not hurry, and neither should we." },
-        { id = "h_again2", text = "Ask what you will. I have time, though the mountain may not." },
-        { id = "h_again3", text = "Go on, young one. I am listening, and so is the ground." },
+        { id = "h_again", text = "Slowly; the fire does not hurry, and neither should we." },
+        { id = "h_again2", text = "I have time, though the mountain may not." },
+        { id = "h_again3", text = "I am listening, young one, and so is the ground." },
       },
       choices = {
         { text = "I've had to put down a lot of rock elementals.", next = "dd_tz_rock", when = { killed = { name = "Rock Elemental", min = 20 } } },
         { text = "What's wrong with the elements here?", next = "sick" },
         { text = "Who is Pyron?", next = "pyron" },
-        { text = "Why is a tauren with the Expeditionary Force?", next = "why" },
+        { text = "A tauren seems far from home with the Expeditionary Force.", next = "why" },
         { text = "Tell me about the Firelord.", next = "firelord" },
         { text = "I hear the fire too, Thunderheart.", next = "xshaman", when = { class = "SHAMAN" } },
         { text = "What's become of the land around Kargath?", next = "land" },
@@ -143,7 +143,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wy_default", text = "Because the Warchief asked for shamans who could feel what the mountain hides, and Cairne said my ears were the best he knew. I did not want to leave Mulgore, but a debt to the Horde is a debt to the people who gave us back our lands." },
+        { id = "wy_default", text = "The Warchief asked for shamans who could hear what the mountain hides, and Cairne said my ears were the best he knew. I did not want to leave Mulgore. But the Horde helped give us back our lands, and a debt like that is paid in walking." },
       },
       choices = {
         { text = "The Horde is stronger for your coming.", next = "BACK", reply = "I hope so. I would rather sweat on this rock beside the orcs than sit in Thunder Bluff wishing I had come.", fx = { align = { honor = 1 }, affinity = 1 } },
@@ -199,7 +199,7 @@ P:NPC {
 
     xshaman = {
       lines = {
-        { id = "xs_default", text = "Then you know why I sleep so poorly. Tell me, when you call on fire here, does it answer you willingly, or does it answer because it must?" },
+        { id = "xs_default", text = "You know why I sleep so poorly. Tell me, when you call on fire here, does it answer you willingly, or does it answer because it must?" },
       },
       choices = {
         { text = "It answers, but I ask gently, never command.", next = "BACK", reply = "Gently is the only true way, and you honour the spirits by it. May the winds always walk beside you.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -266,9 +266,9 @@ P:NPC {
           text = "A hunter, and a careful one, I'd guess, if you've walked this far. Let me know when you're ready for the mountain's beasts; they're worth the trouble." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak low; sound carries strangely off these rocks." },
-        { id = "h_again2", text = "Ask. I'll keep watching the mountain while you do, so don't take it amiss." },
-        { id = "h_again3", text = "Go on. My eyes are on the ridge, but my ears are yours." },
+        { id = "h_again", text = "Keep it low; sound carries strangely off these rocks." },
+        { id = "h_again2", text = "I'll keep watching the mountain while you talk, so don't take it amiss." },
+        { id = "h_again3", text = "My eyes are on the ridge, but my ears are yours." },
       },
       choices = {
         { text = "What do you see from here?", next = "watch" },
@@ -375,7 +375,7 @@ P:NPC {
 
     name = {
       lines = {
-        { id = "nm_default", text = "Because I don't miss, or not often enough for anyone to notice. An orc in Kargath gave me the name, mocking, after I shot a buzzard off his supper from across the camp, and I decided to keep it." },
+        { id = "nm_default", text = "I don't miss, or not often enough for anyone to notice. An orc here gave me the name to mock me, right after I shot a buzzard off his supper from across the camp. I decided I liked it, and I kept it." },
       },
       choices = {
         { text = "Where did you learn to shoot?", next = "name_learn" },
@@ -455,6 +455,46 @@ P:NPC {
 
   start = "hello",
   nodes = {
+    rz_food = {
+      lines = {
+        { id = "rz_food_d", narr = "He pats his belly as if to console it.", text = "Not fish, mon, an' dat be my whole sorrow. Back on de islands I eat fish every day of my life, an' here I eat buzzard an' coyote an' whatever Shul'kar boil in dat pot an' call stew. Some nights I catch a basilisk, an' dat be a feast, if you don't mind de taste of rock." },
+      },
+      choices = {
+        { text = "How do you hunt a basilisk without looking at it?", next = "rz_bas" },
+        { text = "Have you tried fishing anywhere around here?", next = "rz_fish" },
+        { text = "Whatever you catch, you should share it round the camp.", next = "rz_share", fx = { align = { honor = 1 } } },
+        { text = "A scout feeds himself first. Hungry scouts make mistakes.", next = "rz_self", fx = { align = { honor = -1 } } },
+        { text = "I'd like to ask about something else.", next = "BACK" },
+      },
+    },
+    rz_bas = {
+      lines = { { id = "rz_bas_d", text = "You don't look, mon, you listen. De basilisk scrape his belly on de stone when he move, so I close my eyes an' follow de sound, an' den I put de spear where de sound stop. Thunderheart say I be crazy, but Thunderheart never had to eat coyote six nights runnin'." } },
+      choices = {
+        { text = "Eyes closed against a basilisk. That's bold.", next = "BACK", reply = "Bold, or hungry, mon. Out here dey be de same ting.", fx = { affinity = 1 } },
+        { text = "Let's talk about something else.", next = "BACK" },
+      },
+    },
+    rz_fish = {
+      lines = { { id = "rz_fish_d", text = "Ha! I tried, mon, in a little muddy pool down in de canyon, wit' a line made from an old bowstring. I sat dere all day an' caught one tin cup an' a very angry turtle, so I take de turtle home an' call it a good day." } },
+      choices = {
+        { text = "And how was the turtle?", next = "BACK", reply = "Tough as Gargal's head, mon, an' twice as stubborn goin' down." },
+        { text = "I have something else to ask you.", next = "BACK" },
+      },
+    },
+    rz_share = {
+      lines = { { id = "rz_share_d", text = "Dat be de old way, mon, an' de right one. On de islands, de one who catch de fish feed de village first an' eat last, an' nobody go hungry while a Darkspear got a full net. I share my basilisk wit' de grunts, dey share deir grog wit' me, an' dat be how Kargath stay alive." } },
+      choices = {
+        { text = "Then I'd be glad to share a meal with you.", next = "BACK", reply = "Bring somethin' dat ain't coyote, mon, an' you be welcome forever.", fx = { affinity = 1 } },
+        { text = "Let me ask about something else.", next = "BACK" },
+      },
+    },
+    rz_self = {
+      lines = { { id = "rz_self_d", text = "You talk like a Badlands troll already, mon, an' I don't say dat to be kind. Maybe you be right, 'cause a scout wit' an empty belly see things dat ain't dere. But I still give de grunts a piece, 'cause a camp dat don't share don't stand when de Dark Irons come." } },
+      choices = {
+        { text = "A little for them, then, and the rest for you.", next = "BACK", reply = "Dat be de Kargath way, mon. Small pieces, big smiles." },
+        { text = "Let's speak of something else.", next = "BACK" },
+      },
+    },
     force = {
       lines = {
         { id = "fo_default", text = "Dat's Kargath, mon. Warlord Goretooth give the orders, Lexlort shout them again louder, an' the rest of us go where we pointed. Thunderheart read the land, Galamav shoot what I find, an' Gargal stand in front." },
@@ -530,12 +570,13 @@ P:NPC {
           text = "A Darkspear here, so far from the islands! Sit, mon, an' tell me how Sen'jin Village be gettin' on." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Ain't nothin' else to do but talk." },
-        { id = "h_again2", text = "Go on, ask, before the Warlord find me somethin' to do." },
+        { id = "h_again", text = "Ain't nothin' else to do but talk, mon." },
+        { id = "h_again2", text = "Quick, before the Warlord find me somethin' to do." },
         { id = "h_again3", text = "Keep talkin', mon. The sun be up for hours yet, an' I don't walk till dark." },
       },
       choices = {
         { text = "What do you do here?", next = "job" },
+        { text = "What does a Darkspear find to eat out here?", next = "rz_food" },
         { text = "How does a Darkspear end up in the Badlands?", next = "darkspear" },
         { text = "What do you think of the mountain?", next = "mountain" },
         { text = "How does the force here at Kargath run, Razal'blade?", next = "force" },
@@ -689,7 +730,7 @@ P:NPC {
           text = "The Warlord says you hunted Dark Irons off his poster. That's fewer of them hitting my shield, so I owe you, and I don't say that to many." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask it. I'm rooted here like the rock, and I'll stay that way till sundown." },
+        { id = "h_again", text = "I'm rooted here like the rock, and I'll stay that way till sundown. Ask it." },
         { id = "h_again2", text = "Speak. I'm listening, but my shield's facing the ridge." },
       },
       choices = {
@@ -850,7 +891,7 @@ P:NPC {
         { id = "mo_default", text = "Every night, from the ridge, with the smoke glowing red underneath like a forge with the door left open. The Dark Irons hold the deeps and the Blackrock orcs hold the spire above, and both of them are enemies of the Warchief." },
       },
       choices = {
-        { text = "Earn your place in the mountain with honor, not tricks.", next = "BACK", reply = "That's what I mean to do, and they'll sing about it in Orgrimmar when I'm done.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Earn your place in the mountain with honor, not tricks.", next = "BACK", reply = "I mean to, and they'll sing about it in Orgrimmar when I'm done.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Stab the Blackrock in the back. Glory is for the living.", next = "BACK", reply = "That's not how Grom fought, and it's not how I'll fight either.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Orcs holding the spire? Not Thrall's orcs.", next = "mountain_orcs" },
         { text = "It's an ugly thing to look at every night.", next = "mountain_ugly" },
@@ -919,8 +960,8 @@ P:NPC {
           text = "A rogue! Teach me something, anything, so I can show Gargal I'm more than a mouth." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quick; Gargal says I talk too much, and he's watching." },
-        { id = "h_again2", text = "Go on. I've got nothing to do but sharpen this, and it's already sharp." },
+        { id = "h_again", text = "Make it quick; Gargal says I talk too much, and he's watching." },
+        { id = "h_again2", text = "Nothing to do but sharpen this, and it's already sharp." },
         { id = "h_again3", text = "Still here? Good, because nobody else in this camp lets me finish a sentence." },
       },
       choices = {
@@ -937,7 +978,7 @@ P:NPC {
     },
     keen = {
       lines = {
-        { id = "kn_default", text = "Because that's where the honour is, and the loot, and the stories. My father fought at Blackrock in the old war, and I want a story of my own to tell him." },
+        { id = "kn_default", text = "That's where the honour is! And the loot, and the stories. My father fought at Blackrock in the old war. I want a story of my own to tell him, one he hasn't already told me." },
       },
       choices = {
         { text = "Glory is worth chasing while you're young.", next = "BACK", reply = "It is! That's what I keep telling Gargal, and he keeps telling me to sit down. You understand, at least.", fx = { align = { order = -1 } } },
@@ -960,7 +1001,7 @@ P:NPC {
       },
       choices = {
         { text = "Everyone starts carrying water.", next = "BACK", reply = "Even Gargal? I can't picture it, but all right, I'll carry the water a bit longer. Not forever, though!", fx = { align = { honor = 1 } } },
-        { text = "Don't wait to be trusted. Take your chance.", next = "BACK", reply = "That's what I've been saying, and nobody listens! Next time they go up the mountain, I'm going with them.", fx = { align = { honor = -1 } } },
+        { text = "Don't wait to be trusted. Take your chance.", next = "BACK", reply = "I've been saying it, and nobody listens! Next time they go up the mountain, I'm going with them.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },

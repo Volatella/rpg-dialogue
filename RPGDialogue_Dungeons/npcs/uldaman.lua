@@ -83,8 +83,8 @@ P:NPC {
       },
       choices = {
         { text = "I'd rather learn the art properly than buy shortcuts from charlatans.", next = "BACK", reply = "Good. The cheap enchanters in the cities cut corners, and their runes fade before the season's out.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a cheap rune sells, don't bother with the hard ones.", next = "BACK", reply = "Then you will never sell to me, because I can tell a cheap rune from across the room, and so can anyone worth enchanting for.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Why hide in Uldaman?", next = "hide" },
+        { text = "If a cheap rune sells, don't bother with the hard ones.", next = "BACK", reply = "You will never sell to me, because I can tell a cheap rune from across the room, and so can anyone worth enchanting for.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Uldaman seems a strange place to set up shop.", next = "hide" },
         { text = "The titans' stone hums?", next = "stone" },
         { text = "Teach me.", next = "BUSINESS", when = { profession = { "Enchanting" } } },
         { text = "How did you get past the scorpids yourself?", next = "xscorp" },
@@ -99,10 +99,10 @@ P:NPC {
       },
     },
     hide = {
-      lines = { { id = "h2_default", text = "Because cities are noisy and full of people asking me to enchant their boots for free. Here the only interruptions are troggs and dwarves of the Explorers' League, and the scorpids handle both nicely." } },
+      lines = { { id = "h2_default", text = "Free boots, that's what a city wants from me: everyone asking me to enchant theirs for nothing. Here the only interruptions are troggs and dwarves of the Explorers' League, and the scorpids handle both nicely." } },
       choices = {
         { text = "Knowledge should be shared, not hidden.", next = "BACK", reply = "I share it, with those who come looking. That's a test, not a wall.", fx = { align = { order = 1 } } },
-        { text = "I'd hide too, if I were you.", next = "BACK", reply = "Then you understand me better than most.", fx = { align = { order = -1 } } },
+        { text = "I'd hide too, if I were you.", next = "BACK", reply = "Hmph. You understand me better than most.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },

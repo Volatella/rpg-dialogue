@@ -36,7 +36,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "It's a close race, by my beard. The Dark Irons called up fire and it burned half their own kingdom, so I keep a close eye on anyone who talks to the elements, even one of ours." } },
       choices = {
         { text = "Ironforge's law keeps me honest, whatever the spirits say.", next = "BACK", reply = "Aye, that's the answer I hoped for, and Ironforge will be glad of you. Fly safe out of this soot.", fx = { align = { order = 1 } } },
-        { text = "The elements answer to no king, and neither will I.", next = "BACK", reply = "That's what Thaurissan's sorcerers told themselves, {g:lad|lass}, and look what's left of their kingdom. Mind yourself.", fx = { align = { order = -1 } } },
+        { text = "The elements answer to no king, and neither will I.", next = "BACK", reply = "Thaurissan's sorcerers told themselves the same, {g:lad|lass}, and look what's left of their kingdom. Mind yourself.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -71,7 +71,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a teleport takes you home and nowhere else, and my gryphons will carry you to Morgan's Vigil, which your spell can't. Besides, the birds like a passenger who doesn't smell of slag, and you smell of library." } },
+      lines = { { id = "xmage_default", text = "Can your spell take you to Morgan's Vigil? My gryphons can. A teleport takes you home and nowhere else. Besides, the birds like a passenger who doesn't smell of slag, and you smell of library." } },
       choices = {
         { text = "Old ways are good ways. I'll fly.", next = "BACK", reply = "Good, and the birds will be glad of the company. Morgan's Vigil it is, then.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Spells are faster. Your birds are a luxury.", next = "BACK", reply = "A luxury that'll carry you over the Burning Steppes, which your spell won't. Suit yourself, friend.", fx = { align = { order = -1 } } },
@@ -146,8 +146,8 @@ P:NPC {
           text = "You came off one of the Gorge's ledges, didn't you? It happens to everyone who tries to walk where my birds fly, and the rock out there is loose as ash." },
       },
       again = {
-        { id = "h_again", text = "What else, {g:lad|lass}? The birds are getting twitchy in this smoke, and so am I." },
-        { id = "h_again2", text = "Go on, ask. I've nowhere to be but here." },
+        { id = "h_again", text = "The birds are getting twitchy in this smoke, {g:lad|lass}, and so am I." },
+        { id = "h_again2", text = "I've nowhere to be but here, so ask what you like." },
       },
       choices = {
         { text = "I did fall, yes. The ledges here are treacherous.", next = "dd_lr_fall", when = { deathCause = "falling" } },
@@ -178,7 +178,7 @@ P:NPC {
       lines = { { id = "bt_default", text = "I trust them to keep their word, because they keep it to each other, and they've not broken it to me yet. I'll not say I'd turn my back on all of them, but I'd say the same of a Stormwind tavern." } },
       choices = {
         { text = "People can change. They've proved it.", next = "BACK", reply = "They have, and here I am, sleeping among them every night with my throat uncut. That's proof enough for me.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Changed or not, they're still Dark Irons.", next = "BACK", reply = "That's what my grandfather said, and he never met these ones. I'll judge them myself.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Changed or not, they're still Dark Irons.", next = "BACK", reply = "My grandfather said so, and he never met these ones. I'll judge them myself.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -254,7 +254,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "They hate it, all smoke and fire and no clean wind, so I fly them out early in the day before the heat comes up off the Cauldron. They're tough, but not made for this place, nor was I. Your {pet} looks like it's handling the heat better than my riders, so keep feeding it whatever you are." },
       },
       choices = {
-        { text = "A strict routine keeps a beast healthy anywhere.", next = "BACK", reply = "That's what keeps mine alive in this pit. Early wings, home by noon.", fx = { align = { order = 1 } } },
+        { text = "A strict routine keeps a beast healthy anywhere.", next = "BACK", reply = "It keeps mine alive in this pit. Early wings, home by noon.", fx = { align = { order = 1 } } },
         { text = "Let them fly when they want. A beast knows best.", next = "BACK", reply = "Then they'd never leave the roost, in this heat. I'll keep my routine.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -271,7 +271,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "They mind the smell of the arcane, which they say is like lightning that never lands, but they carry you all the same. Watch what you buy from the dwarves while you're here, mage, because some of their enchantments were first made for Ragnaros." } },
       choices = {
-        { text = "Power is power, whoever forged it first.", next = "BACK", reply = "Then you'll carry Ragnaros's work home on your back, mage. Mind what it whispers.", fx = { align = { light = -1 } } },
+        { text = "Power is power, whoever forged it first.", next = "BACK", reply = "Ragnaros's work, carried home on your back, mage. Mind what it whispers.", fx = { align = { light = -1 } } },
         { text = "Nothing made for Ragnaros belongs in Horde hands.", next = "BACK", reply = "Good, that's a mage with sense. The Warchief would agree with you.", fx = { align = { light = 1 } } },
         { text = "Let's speak of something else, Grisha.", next = "BACK" },
       },
@@ -299,7 +299,7 @@ P:NPC {
     },
     xhpriest = {
       big = true,
-      lines = { { id = "xhpriest_default", text = "More than I'd like, since the fire elementals throw flame at anything in the air and the Dark Iron watchtowers throw everything else. I patch them up as best I can, and if you'd lay a hand on the worst of them before you fly, I'd count it a kindness." } },
+      lines = { { id = "xhpriest_default", text = "Too many, since the fire elementals throw flame at anything in the air and the Dark Iron watchtowers throw everything else. I patch them up as best I can, and if you'd lay a hand on the worst of them before you fly, I'd count it a kindness." } },
       choices = {
         { text = "I'll tend your riders gladly before I go, Grisha.", next = "BACK", reply = "My thanks, and theirs too, though they'll only snort. The worst is the grey on the end.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Beasts heal on their own, Grisha. I'll save my prayers.", next = "BACK", reply = "They heal slowly, priest, and slow gets them killed up here. Suit yourself.", fx = { align = { honor = -1 } } },
@@ -331,8 +331,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A Forsaken paladin. The dwarves around here will stare at you twice, once for the Light and once for the rot, so let them stare and keep your hand off your hammer." },
       },
       again = {
-        { id = "h_again", text = "What else? The riders smell the lava and they want to be gone." },
-        { id = "h_again2", text = "Speak, then. I'm listening, and an orc doesn't ask twice." },
+        { id = "h_again", text = "The riders smell the lava and they want to be gone." },
+        { id = "h_again2", text = "I'm listening, and an orc doesn't ask twice." },
       },
       choices = {
         { text = "How do the wind riders fare in the Gorge?", next = "druid_q", when = { class = "DRUID" } },

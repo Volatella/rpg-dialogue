@@ -54,8 +54,8 @@ P:NPC {
           text = "An Alliance face in Tarren Mill. I'll assume you are lost, and I'll assume you will shortly be gone." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick; I have notes to write." },
-        { id = "h_again2", text = "Go on. I can spare a moment, though not two." },
+        { id = "h_again", text = "Be quick; I have notes to write." },
+        { id = "h_again2", text = "I can spare a moment, though not two." },
       },
       choices = {
         { text = "Why do you want Dalaran so badly?", next = "dalaran" },
@@ -101,7 +101,7 @@ P:NPC {
 
     dalaran = {
       lines = {
-        { id = "da_default", text = "Because there's no other place on Azeroth with such knowledge of the arcane, and the wizards have kept it behind a dome for years. Archimonde flattened their city like a child's toy, and still they rebuilt it on the Dark Lady's very doorstep." },
+        { id = "da_default", text = "Have you any notion what lies under that dome? No other place on Azeroth holds such knowledge of the arcane, and the wizards have hoarded it for years. Archimonde flattened their city like a child's toy, and still they rebuilt it on the Dark Lady's very doorstep." },
       },
       choices = {
         { text = "Why did they build the dome?", next = "dalaran_dome" },
@@ -314,7 +314,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've bracers to sort." },
-        { id = "h_again2", text = "Ask away. I've time, if not much else, since the Magus pays in promises and the odd stale biscuit." },
+        { id = "h_again2", text = "I've time, if not much else, since the Magus pays in promises and the odd stale biscuit." },
       },
       choices = {
         { text = "How do the wizards bind elementals?", next = "binding" },
@@ -377,7 +377,7 @@ P:NPC {
 
     lock = {
       lines = {
-        { id = "lo_default", text = "Then you'll know the binding's the easy part and the keeping is the hard one. Do your demons resent you, I wonder, or are they past caring?" },
+        { id = "lo_default", text = "Ah, a fellow keeper. The binding's the easy part and the keeping is the hard one. Do your demons resent you, I wonder, or are they past caring?" },
       },
       choices = {
         { text = "They resent me. It keeps them honest.", next = "BACK", fx = { affinity = 1 } },

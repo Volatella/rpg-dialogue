@@ -49,7 +49,7 @@ P:NPC {
       },
     },
     op_westfall_1 = {
-      lines = { { id = "op_westfall_r1", text = "That's what Gryan says, and he's been right more often than I have. I'll keep my pins in the map, then, and my temper in my pocket." } },
+      lines = { { id = "op_westfall_r1", text = "Gryan says the same, and he's been right more often than I have. I'll keep my pins in the map, then, and my temper in my pocket." } },
       choices = { { text = "Let me take this another way, scout.", next = "BACK" } },
     },
     op_westfall_2 = {
@@ -95,9 +95,9 @@ P:NPC {
       },
     },
     druid_talk = {
-      lines = { { id = "dt_default", text = "Because it's my farmland too. I grew up two hills from here, and when the Defias came I had a choice between a pitchfork and a map, and I've a better eye than arm." } },
+      lines = { { id = "dt_default", text = "I grew up two hills from here, so it's my farmland too. When the Defias came I had a choice between a pitchfork and a map, and I've a better eye than arm." } },
       choices = {
-        { text = "Then the land's lucky to have you. I'll help.", next = "BACK", reply = "Then you're welcome on the hill, druid, and I'm glad of the company. The soil here could use someone who listens to it.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Then the land's lucky to have you. I'll help.", next = "BACK", reply = "Welcome on the hill, druid, and I'm glad of the company. The soil here could use someone who listens to it.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Land this poisoned should be left to heal alone.", next = "BACK", reply = "Perhaps it should, but the families on it can't wait that long. Until they can, I'm staying.", fx = { align = { honor = -1 } } },
         { text = "Let me ask about something else.", next = "BACK" },
       },
@@ -144,7 +144,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Don't stand on my maps. Do your spirits know these roads better than my pins do?" },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, since I lose the light at dusk." },
+        { id = "h_again", text = "Be quick about it, since I lose the light at dusk." },
         { id = "h_again2", text = "More questions? Fine, but mind the pins." },
       },
       choices = {

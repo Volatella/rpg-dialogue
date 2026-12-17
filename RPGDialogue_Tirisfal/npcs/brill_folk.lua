@@ -62,7 +62,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Speak up, I've a road to watch." },
-        { id = "h_again2", text = "Go on, then. Loyalty never minds a question, so long as it's the right one." },
+        { id = "h_again2", text = "Loyalty never minds a question, so long as it's the right one." },
       },
       choices = {
         { text = "The Scarlets were your own people once. Do you hate them?", next = "bu_scarlet" },
@@ -101,7 +101,7 @@ P:NPC {
     },
     bu_sc_why = {
       lines = {
-        { id = "busw_default", text = "Because we are what they fear they'll become. Every Forsaken is someone's brother, someone's wife. It's easier to burn a monster than to look at your own grandmother and see what the plague made of her." },
+        { id = "busw_default", text = "Ask yourself who they're really burning. Every Forsaken is someone's brother, someone's wife, and it's easier to burn a monster than to look at your own grandmother and see what the plague made of her. We are what they fear they'll become." },
       },
       choices = {
         { text = "That's a hard truth.", next = "BACK", fx = { affinity = 1 } },
@@ -170,7 +170,7 @@ P:NPC {
       big = true,
       lines = { { id = "vt_default", text = "The Dark Lady trusts him, and I trust the Dark Lady, so the question never troubles me for long. Some of the deathguards mutter about it in the Gallows' End, and I write their names down, purely out of habit." } },
       choices = {
-        { text = "The Dark Lady's judgment is good enough for me.", next = "BACK", reply = "Then you'll go far in the Dark Lady's service, and you'll never find your name in my book. Varimathras serves her, and that is the whole of what we need to know.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The Dark Lady's judgment is good enough for me.", next = "BACK", reply = "You'll go far in the Dark Lady's service, and you'll never find your name in my book. Varimathras serves her, and that is the whole of what we need to know.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd keep a close eye on any demon, lieutenant or not.", next = "BACK", reply = "Careful, now, because that's the sort of thing the deathguards mutter in the Gallows' End. I'll not write your name down, this once, but I'd keep that opinion quieter.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "You write down their names?", next = "varim_names" },
       },
@@ -292,7 +292,7 @@ P:NPC {
       },
       choices = {
         { text = "A rider should treat a dead horse as well as a living one.", next = "BACK", reply = "Exactly. They can't feel it, but they know it, in their way, and they'll carry you further for it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "A dead horse feels nothing. Drive it until its bones crack.", next = "BACK", reply = "Then you'll walk the rest of the way, and you'll deserve to. I don't teach riders like that.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "A dead horse feels nothing. Drive it until its bones crack.", next = "BACK", reply = "You'll walk the rest of the way, and you'll deserve to. I don't teach riders like that.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Teach me to ride.", next = "BUSINESS", when = { minLevel = 40 } },
         { text = "How is a dead horse different?", next = "horses" },
         { text = "Who rides them besides the Forsaken?", next = "others" },
@@ -342,7 +342,7 @@ P:NPC {
       },
     },
     lesson3 = {
-      lines = { { id = "l3_default", text = "Because they remember walls better than anyone, {class}, having stood on so many of them. The farmers think of fences and the horse jumps them, which is a lesson of its own, and a muddy one." } },
+      lines = { { id = "l3_default", text = "Who knows walls better than an old soldier, {class}? They've stood on so many of them. The farmers think of fences and the horse jumps them, which is a lesson of its own, and a muddy one." } },
       choices = {
         { text = "I'll think of a very tall wall.", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },

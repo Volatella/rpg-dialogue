@@ -51,9 +51,9 @@ P:NPC {
           text = "You've been dead, so you've seen things on the far side that my students only read about. Don't describe them in here, because the young ones would want to go and look." },
       },
       again = {
-        { id = "h_again", text = "What else do you want to know? Keep your voice down when you ask it." },
+        { id = "h_again", text = "Keep your voice down, whatever you want to know." },
         { id = "h_again3", when = { class = "WARLOCK" }, text = "Ask what you need, warlock. Better you ask me than the thing that follows you about." },
-        { id = "h_again2", text = "Go on. The demons aren't the only ones in Stonard with patience." },
+        { id = "h_again2", text = "The demons aren't the only ones in Stonard with patience." },
       },
       choices = {
         { text = "Power must be earned through study, not stolen.", next = "BACK", reply = "Wise. Stolen power always has an owner, and owners come looking.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -109,7 +109,7 @@ P:NPC {
         { id = "lh_default", text = "It's the strangest lesson and the most needed, because the moment a warlock believes his demon serves out of fear, the demon starts to plan. I've buried students who forgot that, and there wasn't much of them left to bury." },
       },
       choices = {
-        { text = "Strict rules keep a warlock alive. I'd follow yours.", next = "BACK", reply = "Then you may live long enough to teach it yourself, so here is the first rule: never believe your demon likes you.", fx = { align = { order = 1 } } },
+        { text = "Strict rules keep a warlock alive. I'd follow yours.", next = "BACK", reply = "You may live long enough to teach it yourself, so here is the first rule: never believe your demon likes you.", fx = { align = { order = 1 } } },
         { text = "Rules are for the timid. A real warlock finds their own way.", next = "BACK", reply = "Every warlock in the old Horde found their own way, and I helped bury what was left of them. Come back and tell me that again when you've lost a finger.", fx = { align = { order = -1 } } },
         { text = "Back to the lessons, then.", next = "BACK" },
       },
@@ -212,7 +212,7 @@ P:NPC {
       lines = { { id = "in2_default", text = "For a little while, if your will holds, and after that it turns on whatever is nearest, including you. I'll teach the rite because the Warchief's enemies are many, but I'll ask you first: who do you mean to drop it on?" } },
       choices = {
         { text = "Only the Horde's enemies, and only when nothing else will serve.", next = "BACK", reply = "Then I'll teach it, and I'll sleep. Remember those words when you're angry, because that's when you'll want to forget them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Whoever stands in my way. That's what power's for.", next = "BACK", reply = "That's what the Shadow Council said, and they dropped them on the Horde's own allies when it suited them. I'll still teach you, because the trainers must, but I'll be watching.", fx = { align = { order = -1 } } },
+        { text = "Whoever stands in my way. That's what power's for.", next = "BACK", reply = "The Shadow Council said the same, and they dropped them on the Horde's own allies when it suited them. I'll still teach you, because the trainers must, but I'll be watching.", fx = { align = { order = -1 } } },
         { text = "I'd rather think it over first.", next = "BACK" },
       },
     },
@@ -287,8 +287,8 @@ P:NPC {
           text = "A Darkspear hunter. Your people hunted the jungle long before mine came to this world, so I'll not pretend I've much to teach you about wet ground, only about this particular wet ground." },
       },
       again = {
-        { id = "h_again", text = "What else? The tracks are drying." },
-        { id = "h_again2", text = "Ask, then, and keep it short." },
+        { id = "h_again", text = "The tracks are drying. Speak." },
+        { id = "h_again2", text = "Make it short." },
       },
       choices = {
         { text = "You've been reading my tracks?", next = "dd_crocs", when = { killed = { name = "Sawtooth", min = 30 } } },
@@ -310,8 +310,8 @@ P:NPC {
         { id = "gr_high", when = { minLevel = 55 }, text = "You've walked further than any hunter I've trained, so I'll keep my answers short and you can correct them. Ask." },
       },
       again = {
-        { id = "gr_again", text = "What else? Be quick, the light's going." },
-        { id = "gr_again2", text = "Ask, then. I've answered worse questions from better-dressed hunters." },
+        { id = "gr_again", text = "Be quick, the light's going." },
+        { id = "gr_again2", text = "I've answered worse questions from better-dressed hunters." },
       },
       choices = {
         { text = "Is mail worth the noise it makes in the swamp?", next = "g_mail" },
@@ -343,7 +343,7 @@ P:NPC {
       big = true,
       lines = { { id = "gn2_default", text = "It's a trick, and it's the one that keeps Stonard's scouts alive when Nethergarde's mages come down the road. Dirty is when you put the sting in their back while they're talking terms, and I've never done that, and I've known orcs who have." } },
       choices = {
-        { text = "A fight's a fight. I'll use what works.", next = "g_road", reply = "Then you'll do well in this swamp, and badly with the elders. That's their trouble, not mine.", fx = { align = { honor = -1 } } },
+        { text = "A fight's a fight. I'll use what works.", next = "g_road", reply = "You'll do well in this swamp, and badly with the elders. That's their trouble, not mine.", fx = { align = { honor = -1 } } },
         { text = "I'll never sting a foe who's talking terms.", next = "g_road", reply = "Good. There's a line, and you've found it, which is more than some.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Back to the road.", next = "g_road" },
       },
@@ -438,7 +438,7 @@ P:NPC {
     xtroll = {
       big = true,
       lines = {
-        { id = "xt_default", text = "Then you'll do well here, but the jungle's beasts hunt you openly and these ones wait under the water for you to grow careless. What do the Darkspear do with a beast that's taken one of theirs?" },
+        { id = "xt_default", text = "The jungle will have taught you well, but its beasts hunt you openly, and these ones wait under the water for you to grow careless. What do the Darkspear do with a beast that's taken one of theirs?" },
       },
       choices = {
         { text = "We hunt it down, mon. A debt's a debt.", next = "BACK", reply = "A debt's a debt, aye, and the crocolisk pays it. You'll fit in here, troll.", fx = { align = { honor = 1 } } },
@@ -495,8 +495,8 @@ P:NPC {
           text = "A tauren. Your people raise kodos and mine raised wolves, and I've always thought we'd have a good deal to say to each other about it." },
       },
       again = {
-        { id = "h_again", text = "What else? The beasts are dozing, so there's time." },
-        { id = "h_again2", text = "Go on, I'm listening, and so is everything in the pens." },
+        { id = "h_again", text = "The beasts are dozing, so there's time." },
+        { id = "h_again2", text = "I'm listening, and so is everything in the pens." },
       },
       choices = {
         { text = "A beast's trust must be earned with patience and care.", next = "BACK", reply = "Yes, and the beast always knows when you've been patient, even when you don't.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -520,8 +520,8 @@ P:NPC {
         { id = "kp_pet", when = { pet = { type = "Beast" } }, text = "Your {pet} has come a long way to be standing in this mud, and it's still beside you, which says something about you both. Ask me about the keeping, and we'll see what else it needs." },
       },
       again = {
-        { id = "kp_again", text = "What else? The jaguar likes the company, so take your time." },
-        { id = "kp_again2", text = "Go on. Nothing in the pens is going anywhere tonight." },
+        { id = "kp_again", text = "The jaguar likes the company, so take your time." },
+        { id = "kp_again2", text = "Nothing in the pens is going anywhere tonight." },
       },
       choices = {
         { text = "My beast won't fight as hard as it used to.", next = "k_happy" },
@@ -598,7 +598,7 @@ P:NPC {
     },
     swamp_spiders = {
       lines = {
-        { id = "ss_default", text = "Because a spider never loves you, it only stops trying to eat you, and it's hard to teach a beast that doesn't care whether I'm pleased. Still, they're patient and their bite is poison, so I train them when I must." },
+        { id = "ss_default", text = "Spiders don't care whether I'm pleased. A spider never loves you; it only stops trying to eat you, and that's hard to teach. Still, they're patient and their bite is poison, so I train them when I must." },
       },
       choices = {
         { text = "A beast doesn't need to love you, only obey you.", next = "BACK", reply = "Obey, aye, until something tastier comes along. A spider's obedience lasts as long as its last meal.", fx = { align = { light = -1 } } },
@@ -724,8 +724,8 @@ P:NPC {
           text = "A shaman! I always thank the earth when I pull a root, though most herbalists don't bother, so I hope the spirits haven't any complaints about me." },
       },
       again = {
-        { id = "h_again", text = "What else? Keep talking, I'm only stirring." },
-        { id = "h_again2", text = "Go on, the flask needs another few minutes anyway." },
+        { id = "h_again", text = "Keep talking, I'm only stirring." },
+        { id = "h_again2", text = "The flask needs another few minutes anyway." },
       },
       choices = {
         { text = "A recipe should be learned by trial, error and honest work.", next = "BACK", reply = "And burns, friend, plenty of burns. That's how I learned every one of mine.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -753,7 +753,7 @@ P:NPC {
     },
     thrall_why = {
       lines = {
-        { id = "tw_default", text = "Because Orgrimmar sits in a desert, and the Barrens are dry, and a healing draught needs things that only grow where it's wet. Every flask I send north on Breyk's riders is one fewer warrior buried, and the Warchief can count as well as I can." },
+        { id = "tw_default", text = "He can count flasks as well as I can. Every one I send north on Breyk's riders is one fewer warrior buried, and a healing draught needs things that only grow where it's wet. Orgrimmar sits in a desert, and the Barrens are dry." },
       },
       choices = {
         { text = "The Warchief chose well. Serve him gladly.", next = "BACK", reply = "He did, and I do. Every flask that goes north keeps a grunt alive in the Barrens.", fx = { align = { order = 1 } } },
@@ -774,7 +774,7 @@ P:NPC {
     },
     herbs_blind = {
       lines = {
-        { id = "hb_default", text = "Because I boil it, and because I'm stubborn, and because nobody's shown me a better way to draw out the good in it. Karakul says the great hall smells of it on still nights, and he's asked me twice now to work further from the door." },
+        { id = "hb_default", text = "Stubbornness, mostly. I boil it, and nobody's shown me a better way to draw out the good in it. Karakul says the great hall smells of it on still nights, and he's asked me twice now to work further from the door." },
       },
       choices = {
         { text = "Then move the bench. A town has to live together.", next = "BACK", reply = "Move it? Where, into the swamp? But aye, I'll think on it, if only to stop Karakul complaining.", fx = { align = { order = 1 } } },
@@ -1006,8 +1006,8 @@ P:NPC {
           text = "I teach only those the spirits have already chosen, and you are not one of them. Still, you may sit and listen, because listening harms no one." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The water is patient, and so am I." },
-        { id = "h_again2", text = "Speak, and the spirits and I will listen together." },
+        { id = "h_again", text = "Water is patient, and so am I." },
+        { id = "h_again2", text = "Together, the spirits and I will listen." },
       },
       choices = {
         { text = "The elements answer those who honour them with patience.", next = "BACK", reply = "They do. The water remembers kindness, even here, where it has known so little of it.", fx = { align = { honor = 1 } } }, -- dp_stance

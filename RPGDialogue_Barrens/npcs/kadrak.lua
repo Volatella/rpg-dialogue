@@ -45,7 +45,7 @@ P:NPC {
   nodes = {
     dd_honor = {
       lines = {
-        { id = "dd_hn_default", text = "Then you've seen what we're up against. The night elves fight like the forest itself is angry at us, and maybe it is, because Grom killed their demigod and they've never forgiven any of us for it. Do you think the Warsong should keep cutting, or leave the forest be?" },
+        { id = "dd_hn_default", text = "So you've stood where we stand. The night elves fight like the forest itself is angry at us, and maybe it is, because Grom killed their demigod and they've never forgiven any of us for it. Do you think the Warsong should keep cutting, or leave the forest be?" },
       },
       choices = {
         { text = "Keep cutting. The Horde needs that timber to survive.", next = "BACK", reply = "Spoken like a Warsong, and that's the answer I give the Warchief every season. Lok'tar, and keep your axe sharp.", fx = { align = { order = 1 } } },
@@ -96,8 +96,8 @@ P:NPC {
           text = "You're a tough one! Rynthariel the Keymaster is dead and the Talon Den will be slow to regroup, so there'll be fewer Alliance runners crossing the Barrens for a while." },
       },
       again = {
-        { id = "h_again", text = "What else? The forest won't watch itself." },
-        { id = "h_again2", text = "Ask, and make it quick." },
+        { id = "h_again", text = "Keep your eyes on the treeline while you ask. The forest won't watch itself." },
+        { id = "h_again2", text = "Make it quick, {class}; the Sentinels are watching the rampart." },
       },
       choices = {
         { text = "What do you make of humans, Kadrak?", next = "hu_view" },
@@ -112,7 +112,7 @@ P:NPC {
       },
     },
     ashenvale = {
-      lines = { { id = "a_default", text = "Because the Horde needs timber to build, and Ashenvale has more trees than the Barrens has dust. The night elves call every trunk sacred, and they'd rather we froze in Durotar than cut a single branch." } },
+      lines = { { id = "a_default", text = "Timber. The Horde needs it to build, and Ashenvale has more trees than the Barrens has dust. The night elves call every trunk sacred; they'd rather we froze in Durotar than cut a single branch." } },
       choices = {
         { text = "Maybe they have reason to guard their forest.", next = "reason" },
         { text = "Then we take what we need.", next = "take" },
@@ -160,7 +160,7 @@ P:NPC {
       },
     },
     go_hero = {
-      lines = { { id = "goh_default", text = "Then you'd fit at the rampart, {class}. We sing his name every night at the fire, and you're welcome to sing it with us." } },
+      lines = { { id = "goh_default", text = "Ha! There's a place for that at the rampart, {class}. We sing his name every night at the fire, and you're welcome to sing it with us." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     go_blame = {
@@ -172,7 +172,7 @@ P:NPC {
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     go_orc = {
-      lines = { { id = "goo_default", text = "Then you know it better than most. Every orc walking free owes him that, and the Warsong collect it in timber and blood." } },
+      lines = { { id = "goo_default", text = "Few know it better. Every orc walking free owes him that, and the Warsong collect it in timber and blood." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     leads = {
@@ -190,16 +190,16 @@ P:NPC {
           text = "You dead have it easy, because an arrow in the chest only annoys you. The rest of us learn the hard way that a Sentinel can sit in a tree for a day and never miss twice." },
       },
       choices = {
-        { text = "Why do they hate us so much?", next = "elves_hate" },
+        { text = "What did we ever do to the elves?", next = "elves_hate" },
         { text = "They sound like worthy enemies.", next = "BACK", reply = "Worthy, aye, and I'll say it in front of any grunt on the rampart. A worthy enemy is still an enemy, though, so don't let respect slow your axe.", fx = { learn = { "sentinels" } } },
         { text = "I'd like to talk about something else.", next = "BACK", fx = { learn = { "sentinels" } } },
       },
     },
     elves_hate = {
       lines = {
-        { id = "eh_default", text = "Because Grom killed Cenarius, their forest god, in the hills of Ashenvale, and they've hated every orc born since for it. Never mind that he had Mannoroth's blood in him that day, or that he died killing the demon who put it there; to the kaldorei, an orc is an orc." },
+        { id = "eh_default", text = "To the kaldorei, an orc is an orc. Grom Hellscream killed Cenarius, their forest god, in the hills of Ashenvale, and they've hated every orc born since. Never mind that he had Mannoroth's blood in him that day, or that he died killing the demon who put it there." },
         { id = "eh_orc", when = { race = "Orc" },
-          text = "Because Grom killed Cenarius, their forest god, and to them you carry his axe whether you were born yet or not. They don't care that he died killing the demon who cursed us, so don't expect them to care about you." },
+          text = "Grom killed Cenarius, their forest god, and to them you carry his axe whether you were born yet or not. They don't care that he died killing the demon who cursed us, so don't expect them to care about you." },
       },
       choices = {
         { text = "Then let them hate. We'll give them reasons.", next = "BACK", reply = "Hah! That's Warsong talk, and the rampart likes it. Give them reasons, then, but come back alive to tell me about it.", fx = { align = { light = -1 }, opinion = { night_elves = "hate" } } },

@@ -57,7 +57,7 @@ P:NPC {
     },
     x5_fee = {
       lines = {
-        { id = "x5_fee_default", text = "Because a seller who pays nothing to post a lot will post a hundred and sell none, and the house would choke on them. The deposit is small, and it is returned in part if the lot sells, so that only honest sellers lose by it." },
+        { id = "x5_fee_default", text = "Charge a seller nothing to post a lot and he will post a hundred and sell none, and the house would choke on them. The deposit is small, and it is returned in part if the lot sells, so that only careless sellers lose by it." },
       },
       choices = {
         { text = "It still feels like a tax.", next = "x5_fee2" },
@@ -128,7 +128,7 @@ P:NPC {
     },
     sells3 = {
       lines = {
-        { id = "sells3_default", text = "Because a thing ten thousand years old cannot be bought back once a dwarf has carried it under a mountain. Most of the sellers are certain. One was not, and she took her mother's comb home again. The house lost its fee that day, and I did not mind it." },
+        { id = "sells3_default", text = "Once a dwarf has carried a thing under a mountain, it is gone, and this one was ten thousand years old. Most of the sellers are certain. One was not, and she took her mother's comb home again. The house lost its fee that day, and I did not mind it." },
       },
       choices = {
         { text = "That was well done, Tolon. Something else.", next = "BACK", fx = { trait = { kind = 1 } } },
@@ -234,8 +234,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Golothas. Tolon speaks for this house and Cazarez smiles for it, and I count for it. Every bid and every sale in Darnassus passes under my pen, and my columns have agreed with one another for a very long time." },
       },
       again = {
-        { id = "h_again", text = "What else? I can answer and add a column at once." },
-        { id = "h_again2", text = "Ask it, and I shall answer what I can." },
+        { id = "h_again", text = "I can answer and add a column at once." },
+        { id = "h_again2", text = "I shall answer what I can." },
         { id = "h_again3", text = "Yes. Go on." },
       },
       choices = {
@@ -414,8 +414,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Cazarez, the third auctioneer of this house, and the one who enjoys it. Tolon hears the quarrels and Golothas does the counting. I talk to the people who come in, and from them I am slowly collecting the whole world." },
       },
       again = {
-        { id = "h_again", text = "What else? I have all the time in the world for you." },
-        { id = "h_again2", text = "Ask, ask! Golothas is not looking." },
+        { id = "h_again", text = "I have all the time in the world for you." },
+        { id = "h_again2", text = "Quick, quick! Golothas is not looking." },
         { id = "h_again3", text = "Something more, my friend?" },
       },
       choices = {
@@ -630,8 +630,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Ealyshia Dewwhisper. Merelyssa beside me sells the lighter blades, and Glorandiir the axes. Mine are the long arms, the ones that end a fight in one stroke or leave you open if they do not." },
       },
       again = {
-        { id = "h_again", text = "Ask on. A greatsword buyer should have all her questions answered before she swings." },
-        { id = "h_again2", text = "Ask. I have the time." },
+        { id = "h_again", text = "A greatsword buyer should have all her questions answered before she swings." },
+        { id = "h_again2", text = "I have the time, if you have the question." },
         { id = "h_again3", text = "Yes? Step back a little; I am swinging this one." },
       },
       choices = {
@@ -651,7 +651,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "why_default", text = "Because a great blade is a promise to stand in one place and be struck at. If you mean to dart and harry, it will get you killed, and I should have helped. I have turned buyers away to Merelyssa before now, and she has sent a few to me." },
+        { id = "why_default", text = "Swing one and you will feel it: a great blade is a promise to stand in one place and be struck at. If you mean to dart and harry, it will get you killed, and I should have helped. I have turned buyers away to Merelyssa before now, and she has sent a few to me." },
       },
       choices = {
         { text = "A merchant should care who she arms.", next = "BACK", reply = "I was a Sentinel before I was a merchant. I have not learned to stop.", fx = { align = { order = 1 } } },
@@ -821,9 +821,9 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Merelyssa. I sell the blades a person can actually move with, which sets me apart from Ealyshia and her great slabs, and from Glorandiir, who thinks an axe is a subtle instrument. We three share the terrace in perfect contempt." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, before Ealyshia comes over to interrupt." },
-        { id = "h_again2", text = "Ask, and be quick, as a blade should be." },
-        { id = "h_again3", text = "Go on. I am only sharpening." },
+        { id = "h_again", text = "Hurry, before Ealyshia comes over to interrupt." },
+        { id = "h_again2", text = "Be quick, as a blade should be." },
+        { id = "h_again3", text = "I am only sharpening, so talk as long as you like." },
       },
       choices = {
         { text = "A blade should be kept sharp and clean.", next = "BACK", reply = "It should. A dull edge in a sheath is a lie you tell yourself until the day you need it.", fx = { align = { order = 1 } } },
@@ -978,7 +978,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything more from the racks? I have plain steel and nothing fancy, which is how I like it." },
-        { id = "h_again2", text = "Ask away. I'll give you plain answers, as I give plain steel." },
+        { id = "h_again2", text = "You'll get plain answers from me, as I give plain steel." },
         { id = "h_again3", text = "Yes, friend? Nothing fancy here, but ask." },
       },
       choices = {
@@ -1157,8 +1157,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Turian, and I sell what flies. The Sentinels' glaive is the grandest of thrown weapons, but they make their own and will not let me near them. I have everything smaller than that, and I can show you how to use it." },
       },
       again = {
-        { id = "h_again", text = "What else? I can throw and talk." },
-        { id = "h_again2", text = "Ask! And mind your head." },
+        { id = "h_again", text = "I can throw and talk. Ask." },
+        { id = "h_again2", text = "Mind your head, and fire away!" },
         { id = "h_again3", text = "Something more? I can hit that knot while you think." },
       },
       choices = {
@@ -1166,7 +1166,7 @@ P:NPC {
         { text = "Throwing weapons are toys.", next = "BACK", reply = "Then don't throw them.", fx = { align = { honor = -1 } } },
         { text = "Show me your wares.", next = "BUSINESS" },
         { text = "Can you hit that knot every time?", next = "knot" },
-        { text = "Why won't the Sentinels let you near a glaive?", next = "glaive" },
+        { text = "The Sentinels won't let you near a glaive? What happened?", next = "glaive" },
         { text = "Is throwing a serious art, or a sport?", next = "sport" },
         { text = "How do I balance my own knives?", next = "xrogue", when = { class = { "ROGUE", "WARRIOR", "HUNTER" } } },
         { text = "Dwarves throw hammers. It's true.", next = "xdwarf", when = { race = "Dwarf" } },
@@ -1233,7 +1233,7 @@ P:NPC {
     },
     glaive = {
       lines = {
-        { id = "glaive_default", text = "Because I asked to change it. The moonglaive has three blades, and I said two would fly truer. I was right, and I still am. But it has had three blades for ten thousand years, and I was told that it would have three for ten thousand more, and that I should stay with my knives." },
+        { id = "glaive_default", text = "Three blades, for ten thousand years. I once said two would fly truer, and I was right, and I still am. But it has had three blades since before Zin-Azshari fell, I was told, and it would have three for ten thousand more, and I should stay with my knives." },
       },
       choices = {
         { text = "If two blades fly truer, they should hear it.", next = "BACK", reply = "So I said, and I was younger then. I have a two-bladed one under the counter, all the same.", fx = { align = { order = -1 } } },
@@ -1286,7 +1286,7 @@ P:NPC {
     },
     w_trick2 = {
       lines = {
-        { id = "w_trick2_default", text = "Then you pick it up and you try again, and you do not tell Landria about it. She keeps a tally of my misses on a board by her stall, and she would be delighted to add yours." },
+        { id = "w_trick2_default", text = "You pick it up and you try again, and you do not tell Landria about it. She keeps a tally of my misses on a board by her stall, and she would be delighted to add yours." },
       },
       choices = {
         { text = "I'll practise where she can't see.", next = "BACK", fx = { trait = { witty = 1 } } },
@@ -1377,8 +1377,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? Mind your fingers near the rack; the bearded ones are newly honed." },
-        { id = "h_again2", text = "Ask! I am not proud." },
-        { id = "h_again3", text = "Go on, friend. My axes are patient listeners." },
+        { id = "h_again2", text = "No question is beneath me! I am not proud." },
+        { id = "h_again3", text = "My axes are patient listeners, friend, and so am I." },
       },
       choices = {
         { text = "An axe is a fine weapon for anyone.", next = "BACK", reply = "It is! You understand.", fx = { align = { honor = 1 } } },
@@ -1532,7 +1532,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Mythidan. Andrus, beside me, sells the staves of the scholars and the druids. I sell the working staff and the mace, to the priestesses of the Temple above all. A Sister of Elune may fight, and many have, but she does it without an edge." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask of an old mace-seller?" },
+        { id = "h_again", text = "Would you ask more of an old mace-seller?" },
         { id = "h_again2", text = "Please, go on, and take your time with it." },
         { id = "h_again3", text = "Yes? A question is a fine thing to carry." },
       },
@@ -1742,7 +1742,7 @@ P:NPC {
         { id = "x5_ask2_default", text = "Then I should carve it plain and leave space above, because a staff should grow as its bearer does. I never carve the top third until I have known the bearer a century, and nobody has ever minded waiting." },
       },
       choices = {
-        { text = "Remembrance is a duty we owe each other.", next = "BACK", reply = "Then you would make a good apprentice, if you had a steadier hand.", fx = { align = { order = 1 } } },
+        { text = "Remembrance is a duty we owe each other.", next = "BACK", reply = "A good apprentice would say so. If only you had a steadier hand.", fx = { align = { order = 1 } } },
         { text = "A life should speak for itself.", next = "BACK", reply = "Perhaps, but lives are quiet and wood is not.", fx = { align = { order = -1 } } },
         { text = "I'll come back when I have a story.", next = "BACK" },
       },
@@ -1752,8 +1752,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Andrus, and I carve staves for the druids and the learned of Darnassus. Mythidan, at the next stall, sells the kind one walks and fights with. Mine are for standing with, and for remembering who one is." },
       },
       again = {
-        { id = "h_again", text = "Ask on. Every staff on this wall would tell you something, if staves could talk." },
-        { id = "h_again2", text = "Ask. I am happy to explain." },
+        { id = "h_again", text = "Every staff on this wall would tell you something, if staves could talk." },
+        { id = "h_again2", text = "I am happy to explain anything here." },
         { id = "h_again3", text = "Yes? Go on; I was only polishing." },
       },
       choices = {
@@ -1944,13 +1944,13 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Caynrus, and I sell shields. The three along the terrace sell the means of ending a fight, and I sell the means of living through one. They have the more exciting stalls. Mine has the more grateful customers." },
       },
       again = {
-        { id = "h_again", text = "What else? I have nothing to guard here but shields, and they guard themselves." },
+        { id = "h_again", text = "I have nothing to guard here but shields, and they guard themselves." },
         { id = "h_again2", text = "Take your time. A shield buyer who hurries is usually back within the week." },
         { id = "h_again3", text = "Yes? I am standing ready, as a shield should." },
       },
       choices = {
         { text = "A shield protects more than its bearer.", next = "BACK", reply = "It does. Raise it for the one behind you and you have done more good than any sword.", fx = { align = { honor = 1 } } },
-        { text = "Shields slow you down.", next = "BACK", reply = "Then you'll be quick, and dead.", fx = { align = { honor = -1 } } },
+        { text = "Shields slow you down.", next = "BACK", reply = "Quick, yes, and dead.", fx = { align = { honor = -1 } } },
         { text = "Show me your shields.", next = "BUSINESS" },
         { text = "The only honest weapon, you say?", next = "honest" },
         { text = "Who made these?", next = "made" },
@@ -1968,7 +1968,7 @@ P:NPC {
         { id = "honest_default", text = "A shield never pretends. A sword may be for defence or for murder, and it looks the same either way. A shield is for standing between harm and somebody else, and it cannot be used for much besides. I find that restful, in a world with so much in it that is two things at once." },
       },
       choices = {
-        { text = "Protecting others is the highest use of arms.", next = "BACK", reply = "Then you and I shall get on. I shall find you a good one.", fx = { align = { light = 1 } } },
+        { text = "Protecting others is the highest use of arms.", next = "BACK", reply = "We shall get on, you and I. I shall find you a good one.", fx = { align = { light = 1 } } },
         { text = "A shield only delays. The blade is what decides.", next = "BACK", reply = "Merelyssa says so, daily. I notice that she stands behind the Sentinels' shields like the rest of us.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -1984,7 +1984,7 @@ P:NPC {
     },
     made2 = {
       lines = {
-        { id = "made2_default", text = "Because the face spreads a blow and the rim must take it whole. A blade that catches an unbound rim will split the shield from edge to boss, and then you are holding firewood. Andiss in Aldrassil taught me to bind them in rawhide while it is wet. It shrinks as it dries, and it grips like a hand." },
+        { id = "made2_default", text = "Ever held firewood with a handle on it? That is what an unbound rim leaves you once a blade catches it and splits the shield from edge to boss. The face spreads a blow, but the rim must take it whole. Andiss in Aldrassil taught me to bind them in rawhide while it is wet. It shrinks as it dries, and it grips like a hand." },
       },
       choices = {
         { text = "Andiss fits the young in Shadowglen.", next = "made3" },
@@ -2096,7 +2096,7 @@ P:NPC {
   nodes = {
     x5_ask = {
       lines = {
-        { id = "x5_ask_default", text = "Then you'll want mail that fits at the neck and shoulder, because the Warsong swing high, and something that does not rattle when you lie in the ferns. Have you fought orcs before, or will this be your first time?" },
+        { id = "x5_ask_default", text = "Mail, in that case, that fits at the neck and shoulder, because the Warsong swing high, and something that does not rattle when you lie in the ferns. Have you fought orcs before, or will this be your first time?" },
       },
       choices = {
         { text = "My first. I've only heard stories.", next = "x5_ask2" },
@@ -2136,7 +2136,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything further? Mail is heavy talk, but I do not mind the weight of it." },
-        { id = "h_again2", text = "Ask it. I can fit and talk at once." },
+        { id = "h_again2", text = "I can fit and talk at once, so don't stop." },
         { id = "h_again3", text = "Yes? Quickly, now." },
       },
       choices = {
@@ -2174,7 +2174,7 @@ P:NPC {
     },
     bound = {
       lines = {
-        { id = "bound_default", text = "Because Darkshore is wet and Ashenvale is war, and they want different shirts. In the wet you need rings that are oiled and will not rust, and a shirt that you can swim in. For Ashenvale you need coverage at the neck, since the Warsong aim high. I have fitted both, and I have seen what comes back from each." },
+        { id = "bound_default", text = "Where are you going, Darkshore or Ashenvale? One is wet and the other is war. In the wet you need rings that are oiled and will not rust, and a shirt you can swim in. For Ashenvale you need coverage at the neck, since the Warsong aim high. I have fitted both, and I have seen what comes back from each." },
       },
       choices = {
         { text = "The Warsong aim high?", next = "bound2" },
@@ -2290,7 +2290,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Vinasia. Anadyia beside me sells the robe, and I sell everything that goes with one, at the shoulder, the hand, the waist and the foot. A robe by itself is only a statement. What goes with it is how one makes the argument." },
       },
       again = {
-        { id = "h_again", text = "What else may I show you?" },
+        { id = "h_again", text = "Shall I show you something more?" },
         { id = "h_again2", text = "Please, ask. I see you are wondering about the gloves." },
         { id = "h_again3", text = "Yes? Tell me who you mean to be seen by." },
       },
@@ -2320,7 +2320,7 @@ P:NPC {
     },
     vi_shelf = {
       lines = {
-        { id = "vi_shelf_1", text = "Because they are the first thing a customer sees, and I want them to see what is truly ours. The red and gold are fine for a feast in Stormwind, but they would look strange in the Temple of the Moon." },
+        { id = "vi_shelf_1", text = "A customer sees the shelves before they see me, and I want them to see what is truly ours. The red and gold are fine for a feast in Stormwind, but they would look strange in the Temple of the Moon." },
       },
       choices = {
         { text = "Colours for the place you wear them. Wise.", next = "BACK" },
@@ -2347,10 +2347,10 @@ P:NPC {
     },
     company = {
       lines = {
-        { id = "company_default", text = "Because we dress for those who will be looking at us. A novice dresses for her Sisters, a scholar for his rivals, and a traveller for strangers who must decide quickly whether to trust her. Tell me who must trust you, and I shall know what to put at your shoulders." },
+        { id = "company_default", text = "Think of who is looking. A novice dresses for her Sisters, a scholar for his rivals, and a traveller for strangers who must decide quickly whether to trust her. Tell me who must trust you, and I shall know what to put at your shoulders." },
       },
       choices = {
-        { text = "I dress for no one but myself.", next = "BACK", reply = "Then you are freer than most, or you have not yet noticed who is watching.", fx = { align = { order = -1 } } },
+        { text = "I dress for no one but myself.", next = "BACK", reply = "Freer than most, perhaps, or you have not yet noticed who is watching.", fx = { align = { order = -1 } } },
         { text = "Fair. One should dress to suit one's place.", next = "BACK", reply = "Just so. It is a courtesy to the people who must look at us.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -2474,12 +2474,12 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there something else you wish to see? The violet ones are new." },
-        { id = "h_again2", text = "Speak freely. I can listen and pin a hem at once." },
+        { id = "h_again2", text = "I can listen and pin a hem at once." },
         { id = "h_again3", text = "Yes? Do not touch the silver hems." },
       },
       choices = {
         { text = "The old ways of cutting robes are best.", next = "BACK", reply = "They are. A robe cut the old way falls like moonlight, and the new ways only imitate it.", fx = { align = { order = 1 } } },
-        { text = "New styles are better than old.", next = "BACK", reply = "Then you will look foolish.", fx = { align = { order = -1 } } },
+        { text = "New styles are better than old.", next = "BACK", reply = "You will look foolish.", fx = { align = { order = -1 } } },
         { text = "Show me your robes.", next = "BUSINESS" },
         { text = "What makes the old pattern right?", next = "pattern" },
         { text = "Trianna's new cuts displease you.", next = "trianna" },
@@ -2657,7 +2657,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more do you need carried? I have a bag for nearly everything." },
-        { id = "h_again2", text = "Ask. I shall be here." },
+        { id = "h_again2", text = "I shall be here, whatever else you need." },
         { id = "h_again3", text = "Yes? I will judge your pack later." },
       },
       choices = {
@@ -2874,13 +2874,13 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Ellandrieth. I sell the plain things that everybody needs and nobody remembers to bring. And since everyone must pass my stall to reach the auction house, I see the whole of Darnassus go by in a day." },
       },
       again = {
-        { id = "h_again", text = "What else for the road? Flint, rope and bread are the three I would never leave without." },
-        { id = "h_again2", text = "Ask me anything. I shall very likely know." },
+        { id = "h_again", text = "Anything more for the road? Flint, rope and bread are the three I would never leave without." },
+        { id = "h_again2", text = "Try me. I shall very likely know." },
         { id = "h_again3", text = "Yes, dear?" },
       },
       choices = {
         { text = "Being prepared keeps travelers safe.", next = "BACK", reply = "It does! A traveler with dry tinder and a full waterskin has already won half her battles.", fx = { align = { order = 1 } } },
-        { text = "I'll manage without supplies.", next = "BACK", reply = "Then you'll go hungry.", fx = { align = { order = -1 } } },
+        { text = "I'll manage without supplies.", next = "BACK", reply = "Hungry, dear, that's how you'll manage.", fx = { align = { order = -1 } } },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "Where is everything in this city?", next = "where" },
         { text = "You see all of Darnassus pass by.", next = "pass" },
@@ -2904,7 +2904,7 @@ P:NPC {
     },
     where2 = {
       lines = {
-        { id = "where2_default", text = "Because the Arch Druid does not care for noise, and of late he does not care for much. People come back over that bridge looking as if they had been scolded, and they usually have been. I send them to Dendrythis for something sweet, and then I ask them what he said." },
+        { id = "where2_default", text = "Watch the bridge for an hour. People come back over it looking as if they had been scolded, and they usually have been; the Arch Druid does not care for noise, and of late he does not care for much at all. I send them to Dendrythis for something sweet, and then I ask them what he said." },
       },
       choices = {
         { text = "And what does he say?", next = "where3" },
@@ -3075,8 +3075,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Dendrythis. I keep the food stall between the Temple and the bridges, and so I see everyone on their way to be advised and on their way back from it. The second lot are hungrier. I think that being told what to do must give one an appetite." },
       },
       again = {
-        { id = "h_again", text = "What else can I bring you?" },
-        { id = "h_again2", text = "Ask. I have nowhere to be." },
+        { id = "h_again", text = "Can I bring you something more?" },
+        { id = "h_again2", text = "I have nowhere to be, so linger if you like." },
         { id = "h_again3", text = "Yes, friend? Sit, if you like; the bench is warm." },
       },
       choices = {
@@ -3267,7 +3267,7 @@ P:NPC {
       },
       choices = {
         { text = "A tool is only as good as its user.", next = "BACK", reply = "That is true, and I will hold you to it.", fx = { align = { light = -1 } } },
-        { text = "Some tools shouldn't be used at all.", next = "BACK", reply = "Then you would make a fine healer, and a poor customer.", fx = { align = { light = 1 } } },
+        { text = "Some tools shouldn't be used at all.", next = "BACK", reply = "A fine healer, you would make, and a poor customer.", fx = { align = { light = 1 } } },
         { text = "Fair. Something else, then.", next = "BACK" },
       },
     },
@@ -3276,8 +3276,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Kyrai. I sell poisons to those whom this city has trained to use them, and to nobody else. Syurna, Erion and Anishar teach in these rooms, and the druids overhead have agreed not to ask what is kept in the cellar." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak low; the vials do not like a loud voice." },
-        { id = "h_again2", text = "Ask it plainly." },
+        { id = "h_again", text = "Low voices, please; the vials do not like loud ones." },
+        { id = "h_again2", text = "Say it plainly, and I'll answer the same way." },
         { id = "h_again3", text = "Yes? Keep your hands where I can see them, please." },
       },
       choices = {
@@ -3432,8 +3432,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Cyroen. I supply the druids of the Enclave with what their workings consume, and I supply anyone else who comes, for a reagent does not ask who holds it. Denatharion and Fylerian Nightwing send their students down to me before each lesson." },
       },
       again = {
-        { id = "h_again", text = "What else may I find for you?" },
-        { id = "h_again2", text = "Ask, friend. A question asked kindly is half answered." },
+        { id = "h_again", text = "Is there something more I can find for you?" },
+        { id = "h_again2", text = "A question asked kindly is half answered, friend." },
         { id = "h_again3", text = "Yes? Each question is a seed, so plant it carefully." },
       },
       choices = {
@@ -3489,7 +3489,7 @@ P:NPC {
     },
     promise = {
       lines = {
-        { id = "promise_default", text = "Because a working that needs one is asking you to give something up. A seed that might have been a tree is spent to call a friend back to life. I think that the old druids arranged it so on purpose, so that we should not do great things lightly." },
+        { id = "promise_default", text = "Think what the seed might have been: a tree, spent to call a friend back to life. A working that needs one is asking you to give something up. I think the old druids arranged it so on purpose, so that we should not do great things lightly." },
       },
       choices = {
         { text = "A wise design. Power should cost something.", next = "BACK", reply = "So I believe. I count them out slowly, so that the buyer may think it over.", fx = { align = { order = 1 } } },
@@ -3534,7 +3534,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "xdruid_default", text = "Then you have been where it is bad. Sit down. There is no shame in a pouch that empties quickly, for it means that you were needed. But the working takes something from the one who does it, and no seed pays that part. Rest, before you go back." },
+        { id = "xdruid_default", text = "You have been where it is bad. Sit down. There is no shame in a pouch that empties quickly, for it means that you were needed. But the working takes something from the one who does it, and no seed pays that part. Rest, before you go back." },
       },
       choices = {
         { text = "I will rest. Thank you, Cyroen.", next = "BACK", fx = { affinity = 1 } },
@@ -3559,7 +3559,7 @@ P:NPC {
     },
     w_self2 = {
       lines = {
-        { id = "w_self2_default", text = "Because it is a promise that was never kept, and I think somebody ought to hold one of those, so that we remember how many there were. The druids would call it sentiment. I call it bookkeeping of a gentler kind." },
+        { id = "w_self2_default", text = "Somebody ought to hold one of the promises that were never kept, so that we remember how many there were. The druids would call it sentiment. I call it bookkeeping of a gentler kind." },
         { id = "w_self2_w1", when = { class = "DRUID" }, text = "You may feel it if you hold the box; most druids say it is very faint and very far away, like a voice at the bottom of a well." },
       },
       choices = {
@@ -3652,7 +3652,7 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Ellaercia. Lysheana registers the guilds of Darnassus, Shalumon sells the cloth, and I design what is to be put on it. A tabard is a promise worn on the outside, and I try to see that the promise can be read." },
       },
       again = {
-        { id = "h_again", text = "What else would you have on your banner?" },
+        { id = "h_again", text = "Would you add anything more to your banner?" },
         { id = "h_again2", text = "Tell me more. A good tabard begins with listening to the ones who will wear it." },
         { id = "h_again3", text = "Yes? Tell me what your company stands for." },
       },
@@ -3673,7 +3673,7 @@ P:NPC {
     },
     sworn = {
       lines = {
-        { id = "sworn_default", text = "Because the emblem must say it. A company that is sworn to defend Ashenvale should not wear a purse. A company of merchants should not wear a glaive. People come to me wanting what looks fierce, and I ask them what they are, and quite often they do not know." },
+        { id = "sworn_default", text = "The emblem must say it. A company sworn to defend Ashenvale should not wear a purse, and a company of merchants should not wear a glaive. People come to me wanting what looks fierce, and I ask them what they are, and quite often they do not know." },
       },
       choices = {
         { text = "What do you do when they don't know?", next = "sworn2" },

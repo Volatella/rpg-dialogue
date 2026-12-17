@@ -57,9 +57,9 @@ P:NPC {
           text = "Hakkar is cast out of dis world, for now. My people will sing of it, but de Zandalar have long memories, and we remember dat gods do not stay dead." },
       },
       again = {
-        { id = "h_again", text = "Ask what you must. De priests in Zul'Gurub are not waiting for us to finish talking." },
-        { id = "h_again2", text = "What else? Speak plainly, for I have little patience for riddles dat are not mine." },
-        { id = "h_again3", text = "Go on. I am listening, and I am counting de hours." },
+        { id = "h_again", text = "Be quick, for de priests in Zul'Gurub are not waiting for us to finish talking." },
+        { id = "h_again2", text = "Use plain words, for I have little patience for riddles dat are not mine." },
+        { id = "h_again3", text = "I am listening, and I am counting de hours." },
       },
       choices = {
         { text = "Who is Hakkar the Soulflayer?", next = "hakkar" },
@@ -100,7 +100,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because de Zandalar are de eldest of all trolls, and every troll empire dat ever rose remembers us as deir first teachers. If a troll god is loosed upon de world, it is our shame, and so it is our war, whether de other tribes thank us for it or not." } },
+      lines = { { id = "wh_default", text = "De Zandalar are de eldest of all trolls, and every troll empire dat ever rose remembers us as deir first teachers. A troll god loosed upon de world is our shame, and so it is our war, whether de other tribes thank us for it or not." } },
       choices = {
         { text = "And yet you need outsiders to fight it.", next = "outsiders" },
         { text = "I have another question for you.", next = "BACK" },
@@ -111,7 +111,7 @@ P:NPC {
       hub = true,
       lines = { { id = "zg_default", text = "Zul'Gurub is a city of temples, and each temple holds a high priest who channels a loa into de Soulflayer. Kill de priests, break de bindings, and go up de great stair to Hakkar himself, and if you live, bring me his heart." } },
       again = {
-        { id = "zg_again", text = "What else of Zul'Gurub? Ask, for de more you know, de longer you live dere." },
+        { id = "zg_again", text = "Zul'Gurub has more to teach you, and de more you know, de longer you live dere." },
       },
       choices = {
         { text = "How many should go?", next = "zg_many" },
@@ -140,7 +140,7 @@ P:NPC {
       },
     },
     isle_why = {
-      lines = { { id = "iw_default", text = "Because de water is between us and Zul'Gurub, and Hakkar's servants do not swim well. And because de orcs at Grom'gol and de goblins at Booty Bay are near enough to send heroes, and far enough dat deir quarrels do not land on my beach." } },
+      lines = { { id = "iw_default", text = "Hakkar's servants do not swim well, and de water lies between us and Zul'Gurub. De orcs at Grom'gol and de goblins at Booty Bay are near enough to send heroes, and far enough dat deir quarrels do not land on my beach." } },
       choices = {
         { text = "A wise choice.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -366,8 +366,8 @@ P:NPC {
           text = "De heads hang where de king's envoys will see dem when dey come. You will be remembered in my report, {class}, which is more dan most outsiders can say." },
       },
       again = {
-        { id = "h_again", text = "Speak. De king's servant has a moment for you." },
-        { id = "h_again2", text = "What else? De prisoner is not going anywhere, and neither am I." },
+        { id = "h_again", text = "For you, de king's servant has a moment, no more." },
+        { id = "h_again2", text = "De prisoner is not going anywhere, and neither am I. Ask." },
       },
       choices = {
         { text = "What is your homeland of Zandalar like?", next = "ez_home" },
@@ -401,7 +401,7 @@ P:NPC {
     },
 
     heads = {
-      lines = { { id = "hd_default", text = "Because de king must see proof, and because the priests must be seen to fall. A head on a cord is a message every troll understands, from the Gurubashi to the Amani in the north, and the message is dat de Zandalar still rule the old ways." } },
+      lines = { { id = "hd_default", text = "De king must see proof, and de priests must be seen to fall. A head on a cord is a message every troll understands, from de Gurubashi to de Amani in de north, and de message is dat de Zandalar still rule de old ways." } },
       choices = {
         { text = "That sounds more like politics than war.", next = "heads_politics" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -490,7 +490,7 @@ P:NPC {
     },
     vx_fa_wander = {
       lines = {
-        { id = "vxfw_default", text = "Because a spirit newly loosed is confused, like a man waking in a strange hut, and it goes toward de strongest voice it hears. In dis jungle de strongest voice is de Soulflayer's, and he would make a feast of a Zandalari warrior. De fire and de prayer give dem a louder voice to follow, and dat voice is Zanza's." },
+        { id = "vxfw_default", text = "Think of a man waking in a strange hut: confused, he goes toward de strongest voice he hears. A spirit newly loosed is de same. In dis jungle, dat voice be de Soulflayer's, and he would make a feast of a Zandalari warrior. De fire and de prayer give dem a louder voice to follow, and dat voice is Zanza's." },
       },
       choices = {
         { text = "Then your prayers guard the dead as well.", next = "BACK", reply = "Dat is most of what a servitor does, mon. De living can guard demselves.", fx = { affinity = 1 } },
@@ -593,8 +593,8 @@ P:NPC {
           text = "Revered of de tribe, and you still come to de altar yourself instead of sending a servant. Zanza notices such things, and so do I." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? De altar is patient, and so am I." },
-        { id = "h_again2", text = "Ask. Dere is time, here, even with de god stirring." },
+        { id = "h_again", text = "Take your time. De altar is patient, and so am I." },
+        { id = "h_again2", text = "Even with de god stirring, dere is time here for talk." },
       },
       choices = {
         { text = "What becomes of the Zandalar who fall at Zul'Gurub?", next = "vx_fallen" },
@@ -746,7 +746,7 @@ P:NPC {
       },
     },
     d6_only = {
-      lines = { { id = "d6_only_a", text = "Because I deal in mail and plate, and de others go to dose who know deir craft. Al'tabim de All-Seeing serves de mages and priests and warlocks, and Falthir and Maywiki see to de rest, and none of us steal from de others." } },
+      lines = { { id = "d6_only_a", text = "Mail and plate be my craft, mon, and de rest go to dose who know deirs. Al'tabim de All-Seeing serves de mages and priests and warlocks, Falthir and Maywiki see to de rest, and none of us steal from de others." } },
       choices = {
         { text = "What makes a warrior worthy in your eyes?", next = "d6_only2" },
         { text = "So everyone fights for the Zandalar in their own way.", next = "d6_only2" },
@@ -776,7 +776,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Speak quick. Talkin' is not fightin'." },
-        { id = "h_again2", text = "What else? I be listenin', but I am not sittin' down." },
+        { id = "h_again2", text = "I be listenin', but I am not sittin' down." },
       },
       choices = {
         { text = "What are the Paragons of Power?", next = "paragons" },
@@ -799,7 +799,7 @@ P:NPC {
     },
     paragons_why = {
       big = true,
-      lines = { { id = "pw_default", text = "Because armor on a shelf kills nobody. Exzhal says de tribe's craft should stay with de tribe, and I say a dead hero takes nothing to his grave, so let dem wear it." } },
+      lines = { { id = "pw_default", text = "A dead hero takes nothing to his grave, so let dem wear it. Exzhal says de tribe's craft should stay with de tribe, but armor on a shelf kills nobody." } },
       choices = {
         { text = "Gear belongs on whoever fights hardest. You're right.", next = "BACK", reply = "Ha! Dat is what I tell Exzhal every morning, and he scowls at me every morning. Fight hard, hero, and de armor will find you.", fx = { align = { order = -1 } } },
         { text = "A tribe's craft is its own. Exzhal has a point.", next = "BACK", reply = "Exzhal will be very pleased to hear an outsider say so, and he will never let me forget it. But a craft dat sits in a chest does not save anyone from Hakkar.", fx = { align = { order = 1 } } },

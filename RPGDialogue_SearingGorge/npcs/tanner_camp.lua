@@ -49,9 +49,9 @@ P:NPC {
           text = "You carry the smell of the Gorge's fire spirits on you; you've broken a good many of them. Their heat leaves a mark on a hunter the same way it does on a hide, and yours is plain to me." },
       },
       again = {
-        { id = "h_again", text = "What else would you like to know? I'm only scraping, and scraping can wait." },
-        { id = "h_again2", text = "Ask away. Company's rare enough out here that I'm not about to waste it." },
-        { id = "h_again3", text = "Go on. Mind the vent behind you; it breathes every few minutes." },
+        { id = "h_again", text = "I'm only scraping, and scraping can wait." },
+        { id = "h_again2", text = "Company's rare enough out here that I'm not about to waste it." },
+        { id = "h_again3", text = "Mind the vent behind you; it breathes every few minutes." },
       },
       choices = {
         { text = "What is elemental leatherworking?", next = "craft" },
@@ -107,7 +107,7 @@ P:NPC {
     },
     path_one = {
       lines = {
-        { id = "po_default", text = "Because your hands learn one way of listening, and the other ways start to sound like shouting. I've seen leatherworkers try to keep a foot in every camp, and their work ends up belonging nowhere." },
+        { id = "po_default", text = "I've watched leatherworkers try to keep a foot in every camp, and their work ends up belonging nowhere. Your hands learn one way of listening, and the other ways start to sound like shouting." },
       },
       choices = {
         { text = "Good. Mastery means picking one road and walking it.", next = "BACK", reply = "That's how I've always found it, and it's good to hear someone else say so. Pick yours carefully, and then don't look back.", fx = { align = { order = 1 }, affinity = 1 } },
@@ -137,7 +137,7 @@ P:NPC {
 
     gorge = {
       lines = {
-        { id = "go_default", text = "Because nowhere else in the world are fire and earth so close to the surface. In Stormwind I tanned hides in a shed by the canal, and I learned more here in a month than I did there in ten years." },
+        { id = "go_default", text = "Ten years I tanned hides in a shed by the Stormwind canal, and I learned more here in a month. Where else are fire and earth so close to the surface?" },
       },
       choices = {
         { text = "You came from Stormwind?", next = "gorge_home" },
@@ -198,7 +198,7 @@ P:NPC {
         { id = "xs_default", text = "No, I only feel them, and I don't think I'd want to hear. From what I've seen of this place, the elements in the Gorge are furious, and whatever they're saying, I doubt it's kind." },
       },
       choices = {
-        { text = "They're in pain. Someone should listen.", next = "BACK", reply = "Then you're braver than me, and I hope they listen back. Tell me what they say, if they say anything.", fx = { align = { light = 1 }, affinity = 1 } },
+        { text = "They're in pain. Someone should listen.", next = "BACK", reply = "Someone should, and I'm glad it's you. Tell me what they say, if they say anything.", fx = { align = { light = 1 }, affinity = 1 } },
         { text = "Furious is right. They need taming.", next = "BACK", reply = "Perhaps, but I've never tamed anything I didn't respect first. Go carefully with them.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },

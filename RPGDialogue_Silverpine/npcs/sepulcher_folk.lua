@@ -93,7 +93,7 @@ P:NPC {
       },
     },
     dead3 = {
-      lines = { { id = "d3_default", text = "Because Arugal's magic runs in them, or so the deathstalkers say, and magic is a very poor patient. It heals what I do to it before the poison's halfway round the heart, which is terribly rude of it." } },
+      lines = { { id = "d3_default", text = "Terribly rude of them, really. The deathstalkers say Arugal's magic runs in them, and magic makes a very poor patient: it heals whatever I do to it before the poison is halfway round the heart." } },
       choices = {
         { text = "Then you'll need something nastier.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -107,7 +107,7 @@ P:NPC {
       },
     },
     ingred2 = {
-      lines = { { id = "i2_default", text = "That's what she tells the Deathguard, and it's even true, if you're making the soup for someone you dislike. We have an understanding, Gwyn and I, which is that she doesn't ask and I pay in full." } },
+      lines = { { id = "i2_default", text = "She tells the Deathguard so, and it's even true, if you're making the soup for someone you dislike. We have an understanding, Gwyn and I, which is that she doesn't ask and I pay in full." } },
       choices = {
         { text = "And the root you won't name?", next = "ingred3" },
         { text = "I had something else on my mind.", next = "BACK" },

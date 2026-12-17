@@ -418,7 +418,7 @@ P:NPC {
     },
     priest_answer = {
       lines = {
-        { id = "pa_default", text = "Then you know more than your Church admits. Come and tell me what they say some evening, and we'll compare notes." },
+        { id = "pa_default", text = "You know more than your Church admits. Come and tell me what they say some evening, and we'll compare notes." },
       },
       choices = { { text = "Some evening, then.", next = "BACK", fx = { affinity = 2, trait = { curious = 1 } } } },
     },

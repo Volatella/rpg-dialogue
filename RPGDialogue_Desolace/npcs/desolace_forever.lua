@@ -54,8 +54,8 @@ P:NPC {
           text = "They'll come back, mon, because demons always find new fools. But they'll come back fewer and slower, and every one you killed is one less whispering to the Burning Blade." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Speak." },
-        { id = "h_again2", text = "Ask, ask. I got nothin' but time and hate in dis place." },
+        { id = "h_again", text = "Spit it out, mon." },
+        { id = "h_again2", text = "I got nothin' but time and hate in dis place, mon." },
       },
       choices = {
         { text = "Who are the Hatefury?", next = "hatefury" },
@@ -110,7 +110,7 @@ P:NPC {
     },
     durotar = {
       lines = {
-        { id = "du_default", text = "Then you know they're everywhere, mon, like rot under a log. Every one you kill here is one fewer there, and maybe one less knife at Thrall's back." },
+        { id = "du_default", text = "You know they're everywhere, mon, like rot under a log. Every one you kill here is one fewer there, and maybe one less knife at Thrall's back." },
       },
       choices = {
         { text = "I'd like to talk about something else.", next = "BACK" },
@@ -118,7 +118,7 @@ P:NPC {
     },
     hate = {
       lines = {
-        { id = "ha_default", text = "Because the Darkspear know what it costs to bargain with dark things, mon. We've seen our own witch doctors go bad, and we've seen what's left after, and the satyrs are what happens when a whole people goes bad together." },
+        { id = "ha_default", text = "Ever see a witch doctor go bad, mon? The Darkspear have, and we seen what be left after. The satyrs be what happens when a whole people goes bad together." },
       },
       choices = {
         { text = "You mean Zalazane?", next = "zalazane" },
@@ -183,7 +183,7 @@ P:NPC {
     },
     stay = {
       lines = {
-        { id = "st_default", text = "Because somebody has to, mon. If the Horde leaves Desolace to the satyrs and the Blade, then the rot spreads, and one day it's at Orgrimmar's gates." },
+        { id = "st_default", text = "Who else gonna do it, mon? Leave Desolace to the satyrs and the Blade and the rot spreads, and one day it be knockin' at Orgrimmar's gates." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -262,8 +262,8 @@ P:NPC {
           text = "The Maraudine have a new khan already, I hear, a young one who is frightened of his own shadow. That is good, because a frightened khan makes mistakes." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak quickly, outsider, I am old." },
-        { id = "h_again2", text = "Ask, then. I have answered worse questions from worse creatures." },
+        { id = "h_again", text = "Be quick, outsider. I am old." },
+        { id = "h_again2", text = "I have answered worse questions from worse creatures, so try me." },
       },
       choices = {
         { text = "Who is Khan Hratha?", next = "hratha" },
@@ -305,7 +305,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "wy_default", text = "Because his riders came for Kolkar herds when I was still strong enough to stop them, and I could not. My sons died in that raid, and Hratha laughed, and I have heard that laugh every night since." },
+        { id = "wy_default", text = "Hratha laughed. That is the whole of it, outsider. His riders came for Kolkar herds when I was still strong enough to stop them, and I could not; my sons died in that raid, and I have heard that laugh every night since." },
       },
       choices = {
         { text = "I'm sorry about your sons.", next = "sons" },
@@ -354,7 +354,7 @@ P:NPC {
     },
     alone = {
       lines = {
-        { id = "al_default", text = "Because the Kolkar have no use for a centaur who cannot ride, outsider, and the young khans do not listen to old voices. So I stand apart and I talk to outsiders, which is a shame no Kolkar should have to bear." },
+        { id = "al_default", text = "An old centaur who cannot ride is a burden to the Kolkar, outsider, and the young khans do not listen to old voices. So I stand apart and I talk to outsiders, which is a shame no Kolkar should have to bear." },
       },
       choices = {
         { text = "Your clan abandoned you?", next = "abandoned" },

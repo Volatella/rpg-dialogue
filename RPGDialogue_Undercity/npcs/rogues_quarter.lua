@@ -202,7 +202,7 @@ P:NPC {
     },
     gc_sy_danger = {
       lines = {
-        { id = "gcsd_default", text = "Because a common thief wants your purse and will leave when he has it, but a thief who thinks himself a lord wants your respect, and he will never have enough of it. That is a debt you cannot pay, so you must end it instead." },
+        { id = "gcsd_default", text = "A common thief wants your purse and will leave when he has it. A thief who thinks himself a lord wants your respect, and he will never have enough of it. That is a debt you cannot pay, so you must end it instead." },
       },
       choices = {
         { text = "I'll remember that.", next = "BACK", reply = "Remember it in Hillsbrad, where they will be watching you." },
@@ -266,7 +266,7 @@ P:NPC {
       },
       choices = {
         { text = "An assassin keeps a contract once he's taken the coin.", next = "BACK", reply = "Quite so. A broken contract is a mark on the man who broke it.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "If a better offer comes along, the first contract can wait.", next = "BACK", reply = "Then you'll find your name on someone's contract before long.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "If a better offer comes along, the first contract can wait.", next = "BACK", reply = "Someone will have your name on a contract before long, then.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do you make of the Syndicate in Alterac?", next = "gc_synd" },
         { text = "Who was the nobleman?", next = "noble" },
         { text = "The Dark Lady must have work for rogues.", next = "service" },
@@ -331,7 +331,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     mennet = {
-      lines = { { id = "me_default", text = "Because Mennet Carkad tells every recruit they have promise, and he tells it so warmly that they believe him. I have buried enough promising young people, in two lives, to prefer evidence." } },
+      lines = { { id = "me_default", text = "I have buried enough promising young people, in two lives, to prefer evidence. Mennet Carkad tells every recruit they have promise, and he tells it so warmly that they believe him." } },
       choices = {
         { text = "Encouragement makes good recruits. Mennet's right.", next = "BACK", reply = "He's right often enough to be dangerous. Show me some evidence and I'll warm to you as he did.", fx = { align = { order = -1 } } },
         { text = "Trust is earned. You're right to wait.", next = "BACK", reply = "Good. Then we agree, and you'll understand why I'm watching you.", fx = { affinity = 1, align = { order = 1 } } },

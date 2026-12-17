@@ -37,8 +37,8 @@ P:NPC {
         { id = "h_hostdone", when = { questDone = TODO_QUEST("A Host of Evil") }, text = "Thank you again for your hunting. If you seek greater danger, gather friends and go into the great maw below; you will find the source of this sickness inside." },
       },
       again = {
-        { id = "h_again", text = "What else would you know? Speak quietly." },
-        { id = "h_again2", text = "Ask. I will keep one eye on the camps while I answer." },
+        { id = "h_again", text = "Keep your voice low if there is more you would know." },
+        { id = "h_again2", text = "I will keep one eye on the camps while I answer." },
       },
       choices = {
         { text = "What did you find below?", next = "found" },
@@ -195,8 +195,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Wind Rider") }, text = "The eggs you brought are warm in the straw, and one of them moved this morning. Nyse says the first to hatch may be mine, if I do not drop it." },
       },
       again = {
-        { id = "h_again", text = "What else? I have nothing to do but sweep." },
-        { id = "h_again2", text = "Ask me anything, I am glad of the company." },
+        { id = "h_again", text = "I have nothing to do but sweep, so talk." },
+        { id = "h_again2", text = "Company is welcome here, so ask me anything." },
         { id = "h_again3", text = "Yes? Sorry, I was watching Nyse take off again, I always do." },
       },
       choices = {
@@ -382,8 +382,8 @@ P:NPC {
         { id = "h_tonic", when = { questActive = TODO_QUEST("Testing the Tonic") }, text = "She's bottled, pal, and she ain't exploded yet, which in my trade is what we call a success. All I need now is a volunteer with a strong stomach." },
       },
       again = {
-        { id = "h_again", text = "What else, chum? Clock's runnin', but go ahead." },
-        { id = "h_again2", text = "Ask away, I can talk and solder." },
+        { id = "h_again", text = "Clock's runnin', chum, but go ahead." },
+        { id = "h_again2", text = "Talk all you like, chum; I can solder and listen." },
         { id = "h_again3", text = "Yeah, chum? Spit it out, I got a soldering iron that's cooling and that's money walkin' away." },
       },
       choices = {
@@ -559,9 +559,9 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("The Swarm Grows") }, text = "Belgrom has your proof, and he knows now that I was not seeing shadows. You did the Horde a service that few will ever hear of." },
       },
       again = {
-        { id = "h_again", text = "What else? Say it plainly; a warrior on watch has no time for long speeches." },
-        { id = "h_again2", text = "Ask. I am watching the ridge, not ignoring you." },
-        { id = "h_again3", text = "Speak." },
+        { id = "h_again", text = "Say it plainly; a warrior on watch has no time for long speeches." },
+        { id = "h_again2", text = "My eyes are on the ridge, but my ears are yours." },
+        { id = "h_again3", text = "Out with it." },
       },
       choices = {
         { text = "What are the silithid?", next = "silithid" },
@@ -650,7 +650,7 @@ P:NPC {
     },
     camp = {
       lines = {
-        { id = "camp_d", text = "Because someone must count them. If the swarm spreads onto the Shimmering Flats or north toward the Barrens, the Horde must hear of it from an orc who saw, and not from a goblin racer's rumour." },
+        { id = "camp_d", text = "The Horde must hear of it from an orc who saw, and not from a goblin racer's rumour. If the swarm spreads onto the Shimmering Flats or north toward the Barrens, someone must already have counted them." },
       },
       choices = {
         { text = "A lonely watch.", next = "camp_lonely" },
@@ -736,8 +736,8 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "I am Montarr. The orcs keep their history in songs of battle, and we keep ours in the land itself, so you may find my stories slow. They are meant to be." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear, young one? The wind carries my stories off the mesa if I tell them too fast." },
-        { id = "h_again2", text = "Ask. I have a long memory and a short day." },
+        { id = "h_again", text = "The wind carries my stories off the mesa if I tell them too fast, young one. What would you hear?" },
+        { id = "h_again2", text = "Old memory is long and the day is short, so choose well." },
         { id = "h_again3", text = "Yes?" },
       },
       choices = {
@@ -774,7 +774,7 @@ P:NPC {
     },
     w7_first3 = {
       lines = {
-        { id = "w7_first3_l1", text = "Because a chieftain is remembered by the whole tribe, and a calf only by those who loved her, and they are gone. The great names will survive without me; the small ones will not." },
+        { id = "w7_first3_l1", text = "The great names will survive without me; the small ones will not. A chieftain is remembered by the whole tribe, but a calf is remembered only by those who loved her, and they are gone." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -800,7 +800,7 @@ P:NPC {
     },
     mesa = {
       lines = {
-        { id = "mesa_d", text = "Because nothing with four hooves can climb it. The centaur ruled the canyon floor for generations, and the tribes learned that the only safe ground in Thousand Needles was the ground the Galak could not reach." },
+        { id = "mesa_d", text = "The tribes learned it the hard way: the only safe ground in Thousand Needles was the ground the Galak could not reach. The centaur ruled the canyon floor for generations, and nothing with four hooves can climb this mesa." },
       },
       choices = {
         { text = "And now there are lifts.", next = "mesa_lifts" },
@@ -907,8 +907,8 @@ P:NPC {
         { id = "h_orc", when = { race = "Orc" }, text = "I am Starn. Orcs come to me for guns, mostly, and I sell them, and each time I ask them to hold a bow first. One in ten walks away with the bow." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak while I fletch; my hands do not need my ears." },
-        { id = "h_again2", text = "Ask. I am only fletching." },
+        { id = "h_again", text = "Fletching needs my hands, not my ears, so talk while I work." },
+        { id = "h_again2", text = "Nothing here but feathers and shafts; go ahead." },
         { id = "h_again3", text = "Yes?" },
       },
       choices = {
@@ -963,7 +963,7 @@ P:NPC {
     respect_sell = {
       big = true,
       lines = {
-        { id = "respect_sell_d", text = "Because the Grimtotem and the Galak do not care how elegantly they are shot. A young brave with a rifle can hold the lift this season, and a young brave with a bow can hold it in five years." },
+        { id = "respect_sell_d", text = "Five years to make an archer, one season to make a rifleman. A young brave with a rifle can hold the lift this season, and the Grimtotem and the Galak do not care how elegantly they are shot." },
       },
       choices = {
         { text = "Practical. The post comes before pride.", next = "BACK", reply = "It does. I tell myself so each time I hand one over.", fx = { align = { order = 1 } } },
@@ -1079,8 +1079,8 @@ P:NPC {
         { id = "h_scourge", when = { race = "Scourge" }, text = "I am Jawn Highmesa. We do not see many of the Forsaken up here, friend, and I will say this for you: the heat does not seem to trouble you, which is more than I can say for the orcs." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I am not going anywhere." },
-        { id = "h_again2", text = "Ask away, friend. A merchant on a mesa gets lonely between lifts, and you will do nicely." },
+        { id = "h_again", text = "This mesa isn't going anywhere, friend, and neither am I." },
+        { id = "h_again2", text = "A merchant on a mesa gets lonely between lifts, friend, and you will do nicely." },
         { id = "h_again3", text = "Yes?" },
       },
       choices = {
@@ -1250,8 +1250,8 @@ P:NPC {
         { id = "h_eng", when = { profession = "Engineering" }, text = "I am Laer Stepperunner, and I sell bread and drink. I would trade you a loaf for an honest answer, though, for you look as if you understand machines." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? Ask, and I will listen while the bread stone heats." },
-        { id = "h_again2", text = "Ask, and take some more water while you do." },
+        { id = "h_again", text = "Bread stone's heating, friend, so I can listen a while." },
+        { id = "h_again2", text = "Take some more water while you talk." },
         { id = "h_again3", text = "Yes, traveller?" },
       },
       choices = {
@@ -1432,7 +1432,7 @@ P:NPC {
         { id = "h_eng", when = { profession = "Engineering" }, text = "Synge, gunsmith. You're in the trade, so I'll be straight with ya, which costs me nothin': half this stock I put together myself, and the other half I'd rather not say where it came from." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? I'm losin' daylight and margin." },
+        { id = "h_again", text = "I'm losin' daylight and margin, pal, so make it count." },
         { id = "h_again2", text = "Keep talkin', I can count shot and listen." },
         { id = "h_again3", text = "Yeah, friend? Go on, I'm listenin', and I'm also polishin', 'cause salt don't sleep and neither do I." },
       },
@@ -1612,8 +1612,8 @@ P:NPC {
         { id = "h_drunk", when = { drunk = true }, text = "Riznek, drinks, and by the look of ya that's the last thing I oughta sell ya. Lucky for us both, friend, I also carry water." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Talkin's thirsty work, I'll point out." },
-        { id = "h_again2", text = "Go on, I got ears and a full cooler." },
+        { id = "h_again", text = "Talkin's thirsty work, pal, I'll point out." },
+        { id = "h_again2", text = "I got ears and a full cooler, pal." },
         { id = "h_again3", text = "Yeah, pal? Quick, the cooler's open and every second's a copper of cold I'm givin' away." },
       },
       choices = {
@@ -1650,7 +1650,7 @@ P:NPC {
     },
     w7_crash3 = {
       lines = {
-        { id = "w7_crash3_l1", text = "That's what I keep tellin' Kronkrider, pal! He says I'm profitin' from misfortune, and I say I'm providin' comfort at a reasonable markup." },
+        { id = "w7_crash3_l1", text = "Exactly, pal! Kronkrider says I'm profitin' from misfortune, and I say I'm providin' comfort at a reasonable markup." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -1713,7 +1713,7 @@ P:NPC {
     },
     desert = {
       lines = {
-        { id = "desert_d", text = "That's what I figured, friend, and I was mostly right! What I didn't figure was the salt eatin' my barrel hoops, the sun cookin' the milk, and a customer base that pays me in race tickets when their car loses." },
+        { id = "desert_d", text = "I figured the same, friend, and I was mostly right! What I didn't figure was the salt eatin' my barrel hoops, the sun cookin' the milk, and a customer base that pays me in race tickets when their car loses." },
       },
       choices = {
         { text = "Do you take the tickets?", next = "BACK", reply = "Once, pal. I got a drawer fulla losin' goblin tickets, and I keep 'em to remind me what a sure thing looks like.", fx = { trait = { curious = 1 } } },
@@ -1855,7 +1855,7 @@ P:NPC {
     },
     why = {
       lines = {
-        { id = "why_d", text = "Because nobody else had thought of it, and I calculated that demand would rise with every degree! I was right about the demand, and I simply underestimated the degrees, by quite a lot." },
+        { id = "why_d", text = "I calculated that demand would rise with every degree, and nobody else had thought of it! I was right about the demand. I simply underestimated the degrees, by quite a lot." },
       },
       choices = {
         { text = "Do you regret coming?", next = "why_regret" },
@@ -1974,7 +1974,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something further? Be concise; I have a wager on the next heat and a missing apprentice on my mind." },
-        { id = "h_again2", text = "Go on, if you must. The heat is not improving my patience." },
+        { id = "h_again2", text = "Continue, if you must. The heat is not improving my patience." },
         { id = "h_again3", text = "Well?" },
       },
       choices = {
@@ -2071,7 +2071,7 @@ P:NPC {
       big = true,
       lines = { { id = "mt_d", text = "To read the whole book before trying anything in it, to keep away from racetracks, and to remember that a ritual is a promise you make to the world on your own behalf. Break enough of them and the world stops listening, and then you are a man with a hat and some chickens." } },
       choices = {
-        { text = "Keep my word to the world. I'll remember.", next = "BACK", reply = "Then you have learned more from me today than Johnson did in a year, and he had a book.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "Keep my word to the world. I'll remember.", next = "BACK", reply = "Johnson didn't learn that much from me in a year, and he had a book.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The world doesn't listen. Power does as I say.", next = "BACK", reply = "So I believed, at your age and in your robes. Come and buy a chicken when you're my age.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

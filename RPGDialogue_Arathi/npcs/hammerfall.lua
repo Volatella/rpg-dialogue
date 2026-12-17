@@ -60,7 +60,7 @@ P:NPC {
     },
     opn_thrall = {
       lines = {
-        { id = "opn_thrall_q", text = "Go on, then, and don't dress it up for an old orc with one bad leg. I've heard enough songs about him at Drum's fire to fill a camp." },
+        { id = "opn_thrall_q", text = "Don't dress it up for an old orc with one bad leg. I've heard enough songs about him at Drum's fire to fill a camp." },
       },
       choices = {
         { text = "Thrall's the best thing that's happened to our people.", next = "opn_thrall_r_trust", fx = { affinity = -1, align = { light = 1 }, opinion = { warchief = "trust" } } },
@@ -280,14 +280,14 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "Then you know the Doomhammer fell not far from here, freeing our people from the camps. A warrior who honors his name doesn't only fight, but fights for those who can't." } },
+      lines = { { id = "xhwar_default", text = "Good. The Doomhammer fell not far from here, freeing our people from the camps. A warrior who honors his name doesn't only fight, but fights for those who can't." } },
       choices = {
-        { text = "I'll fight for those who can't, as he did.", next = "BACK", reply = "Then you honor him, and me as well. Go, and come back with your shield still on your arm.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I fight to win. Honor can come second.", next = "BACK", reply = "Then you will win, and you will not be remembered. Doomhammer was both.", fx = { align = { honor = -1 } } },
+        { text = "I'll fight for those who can't, as he did.", next = "BACK", reply = "You honor him with that, and me as well. Go, and come back with your shield still on your arm.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I fight to win. Honor can come second.", next = "BACK", reply = "Win, then, and no one will remember you. Doomhammer was both.", fx = { align = { honor = -1 } } },
       },
     },
     camp = {
-      lines = { { id = "c_default", text = "Then you know the smell of it, the mud and the rusted iron and the slop bucket nobody emptied. Do not let anyone tell you that you should forget it, but do not let it hold you the way it held me." } },
+      lines = { { id = "c_default", text = "Ah, you know the smell of it, then: the mud and the rusted iron and the slop bucket nobody emptied. Do not let anyone tell you that you should forget it, but do not let it hold you the way it held me." } },
       choices = { { text = "I won't.", next = "BACK", fx = { affinity = 2 } } },
     },
     forsaken = {
@@ -410,8 +410,8 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "A paladin of the Forsaken, mon. The spirits whisper about your kind, and they can't decide whether you be a wonder or a wound, so maybe you tell me which." },
       },
       again = {
-        { id = "h_again", text = "What else be on your mind, mon?" },
-        { id = "h_again2", text = "Ask. The spirits got patience, and so do I." },
+        { id = "h_again", text = "Somethin' else on your mind, mon?" },
+        { id = "h_again2", text = "The spirits got patience, and so do I." },
       },
       choices = {
         { text = "Why are the spirits here so tired, Tor'gan?", next = "druid_q", when = { class = "DRUID" } },
@@ -454,7 +454,7 @@ P:NPC {
     },
     gormul = {
       big = true,
-      lines = { { id = "gm_default", text = "Because de Horde be more than the strong ones, and a warrior lost in grief be still a warrior. If the shaman's gifts woke our people from the demon's curse, they can wake one tired orc." } },
+      lines = { { id = "gm_default", text = "Thrall's shamans woke our people from de demon's curse, so dey can wake one tired orc. De Horde be more than de strong ones, and a warrior lost in grief be still a warrior." } },
       choices = {
         { text = "What have you tried?", next = "gormul_tried" },
         { text = "Everyone deserves a second chance, even him.", next = "BACK", reply = "Ya, everybody, mon. Gor'mul included.", fx = { align = { light = 1 }, affinity = 1 } },
@@ -611,7 +611,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Softly, please. Drum has ears like a wolf when his name is spoken." },
-        { id = "h_again2", text = "Ask, but be quick about it, because the drum's already on the wall." },
+        { id = "h_again2", text = "Be quick about it, because the drum's already on the wall." },
       },
       choices = {
         { text = "What else have the bones told you, Korin?", next = "druid_q", when = { class = "DRUID" } },
@@ -653,7 +653,7 @@ P:NPC {
       },
       choices = {
         { text = "I read every line. I won't be fooled.", next = "BACK", reply = "Good. Ogres cannot write, so whoever wrote it for them is the one you should be reading.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Bargains are made to be broken, by either side.", next = "BACK", reply = "Then you will learn what the orcs learned, and it will not be cheap.", fx = { align = { order = -1 } } },
+        { text = "Bargains are made to be broken, by either side.", next = "BACK", reply = "The orcs learned what that costs, and you will learn it too. It will not be cheap.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -670,7 +670,7 @@ P:NPC {
     },
     secret = {
       big = true,
-      lines = { { id = "s_default", text = "Because he would rush off the moment he heard the name, and he'd go alone, because that's who he is. I hid the signs of the ogre from him, and I'll go on hiding them until someone else has dealt with it." } },
+      lines = { { id = "s_default", text = "You don't know Drum. He'd rush off the moment he heard the name, and he'd go alone; that's who he is. I hid the signs of the ogre from him, and I'll go on hiding them until someone else has dealt with it." } },
       choices = {
         { text = "He'd want to know, Korin. You should tell him.", next = "secret_tell", fx = { align = { honor = 1 } } },
         { text = "A wise lie keeps him alive. I'll say nothing.", next = "secret_tell", fx = { align = { honor = -1 }, affinity = 2 } },
@@ -689,7 +689,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhwar_default", text = "Better than I expected, frankly. The orcs remember the camps and the Forsaken remember dying, and Stromgarde gave both of them reasons to fight, so they stand together well enough." } },
       choices = {
-        { text = "Then I'll stand with them, whatever we once were.", next = "BACK", reply = "Then you'll be welcome among them, and so will I. We were all broken once.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll stand with them, whatever we once were.", next = "BACK", reply = "They'll welcome you, and me with you. We were all broken once.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Alliances last until they don't. I'll watch my back.", next = "BACK", reply = "That is wise in Hammerfall. Half the orcs on this wall once fought the other half's clans, and some of them have not forgotten.", fx = { align = { order = -1 } } },
       },
     },
@@ -784,7 +784,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Thrown, no, but I've watched a grunt in full plate try to fight the wind with his shoulders and lose, and the beast had to dive halfway to the Witherbark camps to catch him. He walked back to Hammerfall, and he's flown with his helmet off ever since." } },
       choices = {
         { text = "Then I'll follow your rules in the air, Urda.", next = "BACK", reply = "Good. Up there the wind is the only one giving orders, and it never says them twice.", fx = { align = { order = 1 } } },
-        { text = "Wind or no wind, I'll ride as I see fit.", next = "BACK", reply = "Then you'll learn the way the grunt did, upside down over the hills.", fx = { align = { order = -1 } } },
+        { text = "Wind or no wind, I'll ride as I see fit.", next = "BACK", reply = "Ha! You'll learn the way the grunt did, upside down over the hills.", fx = { align = { order = -1 } } },
         { text = "Let me take this another way, Urda.", next = "BACK" },
       },
     },
@@ -801,7 +801,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "You can try, and I won't stop you, but I've listened to these winds for years and never once heard them say yes. They come off the Thandol Span and the old Stromgarde walls in gusts that knock a rider sideways, so maybe they'll be kinder to someone who asks politely." } },
       choices = {
-        { text = "The winds deserve respect. I'll ask, and heed their answer.", next = "BACK", reply = "Then you're wiser than most who ask. The winds may even answer you.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "The winds deserve respect. I'll ask, and heed their answer.", next = "BACK", reply = "Wiser than most who ask, that. The winds may even answer you.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "The winds can grumble all they like. Your riders fly regardless.", next = "BACK", reply = "They do, and they curse me for it every day. But the messages get through.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -873,7 +873,7 @@ P:NPC {
       },
     },
     winds_straight = {
-      lines = { { id = "ws_default", text = "Because straight is how you lose a rider, and I've lost one already this season. Wide and slow gets everyone home." } },
+      lines = { { id = "ws_default", text = "Straight is how you lose a rider, and I've lost one already this season. Wide and slow gets everyone home." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     xhhunt = {

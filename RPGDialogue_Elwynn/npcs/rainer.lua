@@ -123,11 +123,11 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I asked Stormwind for a squad and got you, and I'm not complaining, mind; you'll do." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I watch the road." },
-        { id = "h_again2", text = "Go on. The gnolls give us a breather around now." },
+        { id = "h_again", text = "Say your piece while I watch the road." },
+        { id = "h_again2", text = "The gnolls give us a breather around now, so let's use it." },
       },
       choices = {
-        { text = "Why so few soldiers?", next = "soldiers" },
+        { text = "Where are all the soldiers?", next = "soldiers" },
         { text = "Tell me about the gnolls.", next = "gnolls" },
         { text = "What's happening in Westfall?", next = "westfall" },
         { text = "Supervisor Raelen's waiting on you in Eastvale.", next = "raelen", when = { heardLine = "raelen.h_rainer" } },
@@ -148,7 +148,7 @@ P:NPC {
     soldiers = {
       big = true,
       lines = {
-        { id = "s_default", text = "Because the court decides where the Army goes, and the court doesn't live in Elwynn. So I write to Marshal Dughan, and the Marshal sends adventurers, and here we are.",
+        { id = "s_default", text = "It's the court that decides where the Army goes, and the court doesn't live in Elwynn. So I write to Marshal Dughan, and the Marshal sends adventurers, and here we are.",
           fx = { hear = "stormwind_abandoned_westfall" } },
       },
       choices = {
@@ -216,7 +216,7 @@ P:NPC {
     },
     farmhand = {
       lines = {
-        { id = "fh_default", text = "Then you know how it is. Did anyone stop you at this gate on your way through? No, because there's nobody here to, and that's my whole complaint in one breath." },
+        { id = "fh_default", text = "You know how it is. Did anyone stop you at this gate on your way through? No, because there's nobody here to, and that's my whole complaint in one breath." },
       },
       choices = {
         { text = "I'm here now.", next = "BACK", fx = { affinity = 2, standing = { goldshire = 1 } } },

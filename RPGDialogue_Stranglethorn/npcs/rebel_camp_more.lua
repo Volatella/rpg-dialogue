@@ -85,8 +85,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a roster to finish before the dusk watch." },
-        { id = "h_again2", text = "Go on. Quietly, if you please." },
-        { id = "h_again3", text = "What else? Mind the ink." },
+        { id = "h_again2", text = "Keep your voice down, if you please, and I'll answer." },
+        { id = "h_again3", text = "Mind the ink, and ask your question." },
       },
       choices = {
         { text = "Who is in the missing column of your ledger?", next = "se_missing" },
@@ -125,7 +125,7 @@ P:NPC {
     },
     se_mi_why = {
       lines = {
-        { id = "semw_default", text = "Because Colonel Kurzen never did. He lost men by the dozen and never wrote down a single name. I swore if I ever left his army, I'd do the opposite. It's a small rebellion, but it's mine." },
+        { id = "semw_default", text = "It's a small rebellion, but it's mine. Colonel Kurzen lost men by the dozen and never wrote down a single name, and I swore that if I ever left his army, I'd do the opposite." },
       },
       choices = {
         { text = "That's not small at all.", next = "BACK", fx = { affinity = 1 } },
@@ -151,7 +151,7 @@ P:NPC {
       },
     },
     ledger = {
-      lines = { { id = "le_default", text = "Because the Colonel kept none, at the end, and men started disappearing without anyone knowing when. When we walked away from Kurzen I swore that every soldier in this camp would have his name written down, so that if he goes missing, somebody knows the hour." } },
+      lines = { { id = "le_default", text = "Men disappeared, at the end, and nobody knew when. The Colonel kept no records. When we walked away from Kurzen, I swore every soldier in this camp would have his name written down. If he goes missing, somebody knows the hour." } },
       choices = {
         { text = "The Colonel kept no records?", next = "kurzen_records" },
         { text = "I have another question for you, Corporal.", next = "BACK" },
@@ -161,7 +161,7 @@ P:NPC {
       big = true,
       lines = { { id = "kr_default", text = "He kept them in the first months, neat as a quartermaster. Then he burned them in a pot one night and told us the jungle didn't need to know our names, and the men around him cheered, and that's the night I started thinking about leaving." } },
       choices = {
-        { text = "An army without records is a mob. You were right to leave.", next = "BACK", reply = "That's what I told myself the night I walked out, and I've kept a roster every day since. A man with a name can be counted, and a man who's counted can be missed.", fx = { align = { order = 1 }, learn = { "kurzen" } } },
+        { text = "An army without records is a mob. You were right to leave.", next = "BACK", reply = "I told myself the same the night I walked out, and I've kept a roster every day since. A man with a name can be counted, and a man who's counted can be missed.", fx = { align = { order = 1 }, learn = { "kurzen" } } },
         { text = "Maybe he was right. Names are only a leash.", next = "BACK", reply = "A leash, maybe, but it's also how your mother learns where you're buried. I'll keep writing them down, even if the jungle doesn't care.", fx = { align = { order = -1 }, learn = { "kurzen" } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -324,8 +324,8 @@ P:NPC {
           text = "The Lieutenant's been looking at me strangely since you brought him that roster. I expect he looks at everyone strangely now, doesn't he?" },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I've nowhere to be till the watch changes." },
-        { id = "h_again2", text = "Go on, I like the company, and it's a long night out here." },
+        { id = "h_again", text = "There's nowhere I need to be till the watch changes, friend." },
+        { id = "h_again2", text = "Stay a while; I like the company, and it's a long night out here." },
       },
       choices = {
         { text = "Why did you leave Kurzen?", next = "leave" },
@@ -509,7 +509,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm counting tins, and I keep losing my place." },
-        { id = "h_again2", text = "What else? The stores aren't going anywhere, more's the pity." },
+        { id = "h_again2", text = "The stores aren't going anywhere, more's the pity, so neither am I." },
       },
       choices = {
         { text = "Share the stores fairly, even if an officer asks for more.", next = "BACK", reply = "I do, and Lieutenant Doren's never asked for more than his share, to his credit. The men see that, and it matters.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -558,7 +558,7 @@ P:NPC {
         { text = "He was your commander. Bring him home for trial.", next = "BACK", fx = { align = { order = 1 } },
           reply = "If we can, aye. Stormwind would want its answers. I just doubt they'd like them." },
         { text = "Kill him and be done. Orders died with his mind.", next = "BACK", fx = { align = { order = -1 } },
-          reply = "That's what half the camp says when the Lieutenant isn't listening. Light help me, I'm one of them." },
+          reply = "Half the camp says so when the Lieutenant isn't listening. Light help me, I'm one of them." },
         { text = "Let me take this in another direction.", next = "BACK", fx = { learn = { "kurzen" } } },
       },
     },

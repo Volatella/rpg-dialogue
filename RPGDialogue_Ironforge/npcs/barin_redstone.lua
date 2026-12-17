@@ -62,7 +62,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? The Senate sits in an hour, an' I'd like tae eat first." },
-        { id = "h_again2", text = "Go on. I've another grievance or two left in me, if ye're askin'." },
+        { id = "h_again2", text = "I've another grievance or two left in me, if ye're askin'." },
         { id = "h_again_gnome", when = { race = "Gnome" }, text = "Anythin' else? Be quick about it, for the Senate doesnae wait on anybody, tall or short." },
       },
       choices = {
@@ -321,7 +321,7 @@ P:NPC {
 
     vote_again = {
       lines = {
-        { id = "va_default", text = "More than I'd like. I put a question tae the Senate last week about the refugees' rations, an' I voted for more, an' Stonehallow looked at me as if I'd grown a second beard. Dinnae make anythin' of it." },
+        { id = "va_default", text = "Aye, too much. I put a question tae the Senate last week about the refugees' rations, an' I voted for more, an' Stonehallow looked at me as if I'd grown a second beard. Dinnae make anythin' of it." },
         { id = "va_gnome", when = { race = "Gnome" },
           text = "I have. I went down tae Tinker Town for the first time in a year an' watched them work, an' I didnae enjoy how much I admired it. Dinnae tell Mekkatorque; he'd be insufferable." },
       },

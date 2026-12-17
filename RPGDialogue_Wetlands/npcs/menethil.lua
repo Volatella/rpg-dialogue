@@ -215,8 +215,8 @@ P:NPC {
           text = "Longbraid's men tell me ye went down intae the Thandol Span's footings after the Dark Irons. That bridge is the only road north tae Arathi, so I'm in yer debt, an' I hate bein' in debt." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, mind, for the wall doesnae keep itself." },
-        { id = "h_again2", text = "Go on, I'm listenin' wi' one ear, though the other's on the hills." },
+        { id = "h_again", text = "Be quick about it, mind, for the wall doesnae keep itself." },
+        { id = "h_again2", text = "I'm listenin' wi' one ear, though the other's on the hills." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask what ye like. I'll be up on these walls till dawn either way." },
       },
       choices = {
@@ -364,7 +364,7 @@ P:NPC {
       },
     },
     dwarf_retreat = {
-      lines = { { id = "dr_default", text = "Because then the boats stop, an' Ironforge would be talkin' to Theramore by shoutin'. No, we hold." } },
+      lines = { { id = "dr_default", text = "Pull back, an' the boats stop. Then Ironforge'd be talkin' tae Theramore by shoutin' across the sea. No, lad. We hold." } },
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
 
@@ -456,7 +456,7 @@ P:NPC {
       },
     },
     xshaman_wild = {
-      lines = { { id = "xsw_default", text = "Because when I was a lad the stone was for carvin' an' minin', no' for talkin' to. The world's changin' faster than an old captain can keep up wi', an' I'm tryin', so bear wi' me." } },
+      lines = { { id = "xsw_default", text = "Talkin' tae stone! When I was a lad it was for carvin' an' minin', an' the world's changin' faster than an old captain can keep up wi'. I'm tryin', mind, so bear wi' me." } },
       choices = {
         { text = "Maybe Ironforge should listen.", next = "BACK", fx = { trait = { curious = 1 } } },
         { text = "I had something else on my mind, Captain.", next = "BACK" },
@@ -679,7 +679,7 @@ P:NPC {
     },
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "That's what the grumpy one up at the chapel says, Brother Glorin, and I believe him when I'm sober enough to. They're still at their posts out in the bay, you see, because nobody ever gave them the order to stand down." } },
+      lines = { { id = "xapala_default", text = "The grumpy one up at the chapel says so too, Brother Glorin, and I believe him when I'm sober enough to. They're still at their posts out in the bay, you see, because nobody ever gave them the order to stand down." } },
       choices = {
         { text = "Then I'll give them that order and set them free.", next = "BACK", reply = "Would you? I've hoped for that since the night she sank, friend, and I'll buy you a drink when it's done, whatever it costs me.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some posts are better kept, even in death.", next = "BACK", reply = "Kept? By drowned men in the dark? You've a hard heart, friend, or you've never stood a watch you couldn't leave.", fx = { align = { light = -1 } } },
@@ -719,14 +719,14 @@ P:NPC {
       big = true,
       lines = {
         { id = "fzn3_default",
-          text = "Because to a kaldorei he was a child, friend, and so are you and I and the oldest man in Menethil. They don't mean it cruelly, I think, but it's a hard thing to hear from someone who looks thirty that she was stringing bows before your great-grandfather's great-grandfather was born." },
+          text = "To a kaldorei he was a child, friend, and so are you and I and the oldest man in Menethil. They don't mean it cruelly, I think. Still, it's a hard thing to hear from someone who looks thirty that she was stringing bows before your great-grandfather's great-grandfather was born." },
       },
       choices = {
         { text = "Age earns respect. They've earned theirs.", next = "BACK",
           reply = "Spoken like a sailor who's been on a ship with an old bosun. Aye, they've earned it, and they know it, which is the part that grates.",
           fx = { align = { order = 1 }, opinion = { night_elves = "respect" } } },
         { text = "Age is no excuse for arrogance.", next = "BACK",
-          reply = "That's what our captain said, only with more swearing. They called him a child again for the swearing, and that ended the conversation.",
+          reply = "Our captain said the same, only with more swearing. They called him a child again for the swearing, and that ended the conversation.",
           fx = { align = { order = -1 }, opinion = { night_elves = "arrogant" } } },
         { text = "Can we turn to something else, Fitzsimmons?", next = "BACK" },
       },
@@ -778,7 +778,7 @@ P:NPC {
       },
       choices = {
         { text = "Your fleet seems to have met a bad end.", next = "fleet" },
-        { text = "Why do you drink so much?", next = "why" },
+        { text = "You drink a great deal, Fitzsimmons.", next = "why" },
         { text = "You keep looking out at the bay.", next = "bay" },
         { text = "Got a tale for an adventurer?", next = "greenwarden" },
         { text = "Let me pray for your crew.", next = "priest", when = { class = "PRIEST" } },
@@ -826,7 +826,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because when I'm drunk the bay's just water. When I'm sober it's a graveyard with my friends in it. You'd drink too." } },
+      lines = { { id = "w_default", text = "You'd drink too. Sober, the bay's a graveyard with my friends in it, and drunk, it's just water." } },
       choices = {
         { text = "Maybe I would.", next = "BACK", fx = { affinity = 1 } },
         { text = "I'll buy you one.", next = "mead" },
@@ -1013,7 +1013,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than I'd like an' fewer than I'd expect, given there's sailors stranded here wi' no ship an' no pay. I'd sooner feed a thief than hang one, but Captain Stoutfist sees it different, an' it's his wall." } },
+      lines = { { id = "xrogue_default", text = "Some, though fewer than I'd expect, given there's sailors stranded here wi' no ship an' no pay. I'd sooner feed a thief than hang one, but Captain Stoutfist sees it different, an' it's his wall." } },
       choices = {
         { text = "Feed them, Brother. Hunger makes most thieves.", next = "BACK", reply = "I will, an' ye've a kind heart for sayin' so. Most o' them are sailors who've lost everything, an' bread's cheaper than a rope.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A fed thief still steals. Let the Captain judge.", next = "BACK", reply = "Aye, he might, but the Light asks me tae feed him first. The Captain can judge what's left when I'm done.", fx = { align = { order = 1 } } },
@@ -1099,7 +1099,7 @@ P:NPC {
           text = "Ye drowned, didn't ye? I can always tell, for the ones the sea gave back have a look about them, as if they're still listenin' for the tide." },
       },
       again = {
-        { id = "h_again", text = "What else? Quick, before the next soul comes in drippin'." },
+        { id = "h_again", text = "Quick, before the next soul comes in drippin'." },
         { id = "h_again2", text = "Aye? Go on, then, I'm listenin', mostly." },
       },
       choices = {
@@ -1206,7 +1206,7 @@ P:NPC {
     },
     eye_why = {
       lines = {
-        { id = "ew_default", text = "Because their makin's no' mine. Dwarven prayer on human craft is like fixin' a gnome's clock wi' a hammer: ye'd get a result, but no' the right one." },
+        { id = "ew_default", text = "Like fixin' a gnome's clock wi' a hammer, it'd be: ye'd get a result, but no' the right one. Their makin's no' mine, an' dwarven prayer on human craft does nae good." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -1246,7 +1246,7 @@ P:NPC {
       big = true,
       lines = {
         { id = "gl_default", text = "Hmph. Two winters back I wrote to Ironforge askin' to be posted home, to a proper chapel wi' a dry floor an' a choir that can hold a note. They said aye, an' I tore the letter up the same night." },
-        { id = "gl_after", text = "Because who'd bury the Third Fleet when the tide brings it in, an' who'd sit wi' Fitzsimmons when the drink turns on him? Naebody, that's who. So I stayed, an' I grumble, an' the grumblin's the price o' stayin'." },
+        { id = "gl_after", text = "Naebody else would bury the Third Fleet when the tide brings it in, or sit wi' Fitzsimmons when the drink turns on him. So I stayed, an' I grumble, an' the grumblin's the price o' stayin'." },
         { id = "gl_priest", when = { class = "PRIEST" }, text = "An' now there's you, askin' after me like a proper colleague. I'll no' say it twice, so listen: it's good to have ye here." },
       },
       choices = {
@@ -1266,8 +1266,8 @@ P:NPC {
     },
     xwarlock = {
       big = true,
-      lines = { { id = "xwl_default", text = "Because ye have, an' I can smell it from here, like brimstone in a wet cellar. I'll not turn ye out o' the chapel, since the Light turns nobody out, but I'd like ye to leave whatever's followin' ye on the step." },
-        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "Because ye have, an' it's standin' right behind ye on my chapel floor, an' the whole room smells like brimstone in a wet cellar. I'll not turn ye out, since the Light turns nobody out, but I'd like ye tae walk that thing back tae the step an' leave it there." },
+      lines = { { id = "xwl_default", text = "Brimstone in a wet cellar, that's what ye smell of. I'll no' turn ye out o' the chapel, for the Light turns nobody out, but I'd like ye tae leave whatever's followin' ye on the step." },
+        { id = "xwl_demon", when = { pet = { type = "Demon" } }, text = "Ye have, an' it's standin' right behind ye on my chapel floor, an' the whole room smells like brimstone in a wet cellar. I'll no' turn ye out, for the Light turns nobody out, but walk that thing back tae the step an' leave it there." },
       },
       choices = {
         { text = "It stays outside, Brother. You have my word.", next = "BACK", reply = "Thank ye, an' I'll hold ye tae it. The Light turns nobody out, but it's easier on my nose.", fx = { affinity = 1, align = { honor = 1 } } },
@@ -1446,8 +1446,8 @@ P:NPC {
           text = "Ye've been killin' Dark Irons, I hear, an' plenty o' them. Good, for every one is a debt paid for the lads at Dun Modr who never woke up in a cot like I did." },
       },
       again = {
-        { id = "h_again", text = "Ask away, for I'm no' goin' anywhere till this rain stops, an' it never stops." },
-        { id = "h_again2", text = "What else? Talkin' keeps my mind off the back." },
+        { id = "h_again", text = "I'm no' goin' anywhere till this rain stops, an' it never stops." },
+        { id = "h_again2", text = "Talkin' keeps my mind off the back, so keep at it." },
       },
       choices = {
         { text = "I've killed my share of Dark Irons, Harlo.", next = "dd_ha_di", when = { killed = { name = "Dark Iron", min = 30 } } },
@@ -1650,7 +1650,7 @@ P:NPC {
         { id = "xma_default", text = "Dry! You'd be the first in Menethil to manage it. If you could put a ward on a hold that keeps out the rain and the rot, you'd be rich by the end of the season, though I don't suppose the Kirin Tor stoop to grain sacks." },
       },
       choices = {
-        { text = "Magic is for the war, not for grain sacks.", next = "BACK", reply = "That's what Dalaran says too, and I'll grant there's a war on. But I've thrown out more grain to the damp this year than the Dragonmaw ever stole.", fx = { align = { order = 1 } } },
+        { text = "Magic is for the war, not for grain sacks.", next = "BACK", reply = "Dalaran says so too, and I'll grant there's a war on. But I've thrown out more grain to the damp this year than the Dragonmaw ever stole.", fx = { align = { order = 1 } } },
         { text = "Magic should serve ordinary folk, cargo and all.", next = "BACK", reply = "Now there's a mage I'd buy a drink for! Come to the warehouse and look at my holds, if you've a spell for damp.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "How do you keep the harbour going?", next = "manage" },
       },
@@ -1676,8 +1676,8 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "The garrison, when the Captain can spare them, which isn't often with the Dragonmaw in Algaz. Most days it's me, a lantern and a lot of shouting, and the shouting keeps the murlocs off better than the lantern does." } },
       choices = {
-        { text = "The Alliance's supply lines must hold. I'll help guard them.", next = "BACK", reply = "That's what the Alliance needs, and what I need too. The crates for Ironforge go out at dawn, if you're up early.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Let the merchants guard their own crates, Karl.", next = "BACK", reply = "Then you'd see the crates go missing by morning, and the garrison starving by week's end. Somebody has to care, friend.", fx = { align = { order = -1 } } },
+        { text = "The Alliance's supply lines must hold. I'll help guard them.", next = "BACK", reply = "Help is welcome. The crates for Ironforge go out at dawn, if you're up early.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Let the merchants guard their own crates, Karl.", next = "BACK", reply = "The crates would go missing by morning, friend, and the garrison would be starving by week's end. Somebody has to care.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Karl.", next = "BACK" },
       },
     },
@@ -1737,7 +1737,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've crates waiting, but they'll wait." },
-        { id = "h_again2", text = "Go on, talk while I stack." },
+        { id = "h_again2", text = "Talk while I stack, then." },
       },
       choices = {
         { text = "What troubles you about the raptors?", next = "druid_q", when = { class = "DRUID" } },
@@ -1768,7 +1768,7 @@ P:NPC {
       },
     },
     never = {
-      lines = { { id = "n_default", text = "Then you'll have moved a great many crates. There are worse ways to spend a life." } },
+      lines = { { id = "n_default", text = "You'll have moved a great many crates. There are worse ways to spend a life." } },
       choices = {
         { text = "Times seem lean in Menethil.", next = "lean" },
         { text = "I have another question for you.", next = "BACK" },
@@ -1822,7 +1822,7 @@ P:NPC {
     },
     nightelf = {
       lines = {
-        { id = "ne_default", text = "Then you've had the crossing. Your folk always come off that boat looking up, as if the sky's lower here, and I think it is; it's the rain." },
+        { id = "ne_default", text = "Ah, you've had the crossing. Your folk always come off that boat looking up, as if the sky's lower here, and I think it is; it's the rain." },
       },
       choices = {
         { text = "It is lower. And a good deal wetter.", next = "BACK", fx = { affinity = 2, trait = { witty = 1 } } },
@@ -2236,7 +2236,7 @@ P:NPC {
     },
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because the earth remembers what it buried, an' we're always guessin'! A shaman could tell us where a hall stood or which wall hides a chamber, an' that's worth a hundred shovels. The old guard says it's cheatin' history, but history's been cheatin' us for centuries, so I call it fair." } },
+      lines = { { id = "xdsham_default", text = "The earth remembers what it buried, an' we're forever guessin'! A shaman could tell us where a hall stood or which wall hides a chamber, an' that's worth a hundred shovels. The old guard calls it cheatin' history. History's been cheatin' us for centuries, so I call it fair." } },
       choices = {
         { text = "I'll ask the earth's leave before I help you dig.", next = "BACK", reply = "Then ye're a better dwarf than most o' the League, an' I'll stand back while ye ask. Tell me if it says no, though, for I'll want it in my notes.", fx = { align = { honor = 1 } } },
         { text = "The earth owes us its secrets. I'll help you take them.", next = "BACK", reply = "That's the spirit! The League would hire ye on the spot, an' I'd sign the papers maself.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -2358,7 +2358,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The League's been arguin' about dwarves like ye since the first one turned up in Ironforge, an' I'm firmly on the side that wants ye on every dig." },
       },
       again = {
-        { id = "h_again", text = "What else? Only mind the maps." },
+        { id = "h_again", text = "Only mind the maps, an' ye can ask what ye like." },
         { id = "h_again2", text = "Aye? Ask away. I've nothin' but time an' a tavern." },
       },
       choices = {
@@ -2425,7 +2425,7 @@ P:NPC {
     },
     fossil_laugh = {
       lines = {
-        { id = "fl_default", text = "Because I said 'power' instead o' 'interestin'', an' because I'd had two ales, so I've learned my lesson: one ale." },
+        { id = "fl_default", text = "I said 'power' instead o' 'interestin'', an' I'd had two ales at the time. Lesson learned: one ale." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -2535,7 +2535,7 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because I've seen what comes out of it, and I'm fond of both my legs, thank you. You hunters are welcome to the shore; I'll stay behind this bar and keep an eye on the door." },
+        { id = "xhuntcl_default", text = "Both my legs are dear to me, thank you, and I've seen what comes out of that swamp. You hunters are welcome to the shore; I'll stay behind this bar and keep an eye on the door." },
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That {pet} of yours keeps watching the door too, I see, so perhaps we've more in common than I thought." },
       },
       choices = {
@@ -2593,7 +2593,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, friend? Keep it quiet in here, if you please." },
-        { id = "h_again2", text = "Go on. Eyes on the door while you talk, if you don't mind." },
+        { id = "h_again2", text = "Eyes on the door while you talk, if you don't mind." },
       },
       choices = {
         { text = "You stand behind a bar but never sell a drink.", next = "drinks" },
@@ -2638,7 +2638,7 @@ P:NPC {
     },
     miss_elling = {
       lines = {
-        { id = "me_default", text = "Because he'd have me back in Stormwind by the end of the week, and I'd go. That's the trouble with old friends. They know which strings to pull." },
+        { id = "me_default", text = "That's the trouble with old friends: they know which strings to pull. He'd have me back in Stormwind by the end of the week, and I'd go, too." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },

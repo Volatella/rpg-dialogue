@@ -80,8 +80,8 @@ P:NPC {
         { id = "h_default", text = "Mikal Pierce. My wife Amie and I came over the sea with Lady Proudmoore's fleet, and both our children were born inside these walls. Theramore's all the home they've ever known, and I mean to keep it standing for them." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? Ask, though if Dahne comes in waving a stick, I'll have to break off and rescue the furniture." },
-        { id = "h_again2", text = "Go on, while the house is quiet." },
+        { id = "h_again", text = "If Dahne comes in waving a stick, I'll have to break off and rescue the furniture, but until then I'm yours." },
+        { id = "h_again2", text = "The house is quiet, for once." },
       },
       choices = {
         { text = "What was the crossing like?", next = "crossing" },
@@ -217,7 +217,7 @@ P:NPC {
       },
       choices = {
         { text = "Let her choose. A child should follow her own heart.", next = "BACK", reply = "You sound like Mikal. Perhaps you're both right, and I'm only frightened.", fx = { align = { order = 1 } } },
-        { text = "Guide her firmly. A mother knows best.", next = "BACK", reply = "That's what my own mother would have said. I'll think on it, though Sara won't thank either of us.", fx = { align = { order = -1 } } },
+        { text = "Guide her firmly. A mother knows best.", next = "BACK", reply = "My own mother would have said the same. I'll think on it, though Sara won't thank either of us.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -227,7 +227,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something else? I'm listening, even if I'm looking at the children." },
-        { id = "h_again2", text = "Go on, dear, I'm listening. Just keep half an eye on Dahne for me; he's very quiet, and that's never good." },
+        { id = "h_again2", text = "I'm listening, dear. Just keep half an eye on Dahne for me; he's very quiet, and that's never good." },
       },
       choices = {
         { text = "Tell me about your children.", next = "children" },
@@ -333,7 +333,7 @@ P:NPC {
       },
       choices = {
         { text = "Learning your letters is important.", next = "BACK", reply = "The priest says so too! I'm getting good at them.", fx = { align = { order = 1 } } },
-        { text = "Letters are boring. Adventure is better.", next = "BACK", reply = "That's what I think! But Mama says no.", fx = { align = { order = -1 } } },
+        { text = "Letters are boring. Adventure is better.", next = "BACK", reply = "Me too! But Mama says no.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -378,8 +378,8 @@ P:NPC {
         { id = "h_default", text = "I'm Sara, and that's my brother Dahne, and he's littler than me even though everyone says I'm little. I'm going to be a Theramore guard, and I already know how to salute." },
       },
       again = {
-        { id = "h_again", text = "Ask me something else! I know lots of things." },
-        { id = "h_again2", text = "What else, what else? I've got about a hundred more things to tell you, and Dahne only listens to three!" },
+        { id = "h_again", text = "I know lots of things! Pick another!" },
+        { id = "h_again2", text = "I've got about a hundred more things to tell you, and Dahne only listens to three!" },
       },
       choices = {
         { text = "Show me your salute.", next = "salute" },
@@ -619,7 +619,7 @@ P:NPC {
   start = "hello",
   nodes = {
     x7_smile = {
-      lines = { { id = "x7_smile_l", text = "Because I never stop, friend! Lynn told me on the day we opened that a frown never paid for a single bed, so I've smiled at every traveller since, the rude ones twice." } },
+      lines = { { id = "x7_smile_l", text = "Lynn's doing, friend! She told me on the day we opened that a frown never paid for a single bed, so I've smiled at every traveller since, the rude ones twice." } },
       choices = {
         { text = "Even the rude ones?", next = "x7_smile2" },
         { text = "It must be hard, smiling all the time.", next = "x7_smile2" },
@@ -868,12 +868,12 @@ P:NPC {
         { id = "h_default", text = "Ingo Woolybush, of the Explorers' League, at yer service. The League sent me west to see what's under all this mud, and I'll tell ye, there's a good deal more than the humans think." },
       },
       again = {
-        { id = "h_again", text = "What else are ye after, {g:lad|lass}? I've a map for nearly everything in this bog, and a guess for the rest." },
+        { id = "h_again", text = "Maps I've got for nearly everything in this bog, {g:lad|lass}, and a guess for the rest." },
         { id = "h_again2", text = "Aye, go on, I can talk and draw." },
       },
       choices = {
         { text = "What's under the mud?", next = "under" },
-        { text = "Why work from an inn?", next = "inn" },
+        { text = "An inn seems an odd place to work.", next = "inn" },
         { text = "A swamp is a strange place for a dwarf.", next = "swamp" },
         { text = "What's the League after, really?", next = "yleague" },
         { text = "What news would you send Ironforge?", next = "BACK", when = { race = "Dwarf" }, reply = "That the marsh hides more than mud, and I need more paper and another pair o' boots. Tell Magellas I'm still alive, if ye see him." },
@@ -925,7 +925,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     inn = {
-      lines = { { id = "i_default", text = "Because it's dry, {g:lad|lass}, and that's a rare thing in Dustwallow. Paper rots in a tent out here in a week, and Lillian downstairs keeps a decent keg, so I've no cause to complain." } },
+      lines = { { id = "i_default", text = "Feel that roof, {g:lad|lass}? Not a drip, and that's a rare thing in Dustwallow, where paper rots in a tent within the week. Lillian downstairs keeps a decent keg besides, so I've no cause to complain." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     swamp = {
@@ -1040,8 +1040,8 @@ P:NPC {
         { id = "h_default", text = "Jensen Farran, bowyer. I string for the Theramore Guard and for any hunter with sense enough to come by, and I've not had a bow come back broken that wasn't the owner's fault." },
       },
       again = {
-        { id = "h_again", text = "What else did you want to know? Ask, while I've a fletching between my teeth and can't argue back." },
-        { id = "h_again2", text = "Go on, I'm only fletching." },
+        { id = "h_again", text = "Now's your chance, while I've a fletching between my teeth and can't argue back." },
+        { id = "h_again2", text = "I'm only fletching, so talk away." },
       },
       choices = {
         { text = "What do the guard's archers shoot at?", next = "guard" },
@@ -1194,7 +1194,7 @@ P:NPC {
     },
     ywhy = {
       lines = {
-        { id = "ydecedrawillham2", text = "Because my father's a ship away from there, in Boralus, and if I got off in Menethil I might keep going. I've not decided whether I want to see him again, and the pier lets me put off deciding." },
+        { id = "ydecedrawillham2", text = "Honestly? My father's in Boralus, and Boralus is only a ship away from Menethil. If I got off there I might keep going. I've not decided whether I want to see him again, and the pier lets me put off deciding." },
       },
       choices = {
         { text = "Go and see him. He's your father.", next = "BACK", reply = "Maybe I will. Next season, when the tides are kinder. I always say that, mind.", fx = { align = { honor = 1 } } },
@@ -1349,7 +1349,7 @@ P:NPC {
       },
     },
     x7_cook2 = {
-      lines = { { id = "x7_cook2_l", text = "Then you need a bowl of my chowder and a heel of fresh bread, sat down, with nobody shooting at you. The marsh takes more out of a body than people think, and the ones who eat badly are the ones the fever finds first." } },
+      lines = { { id = "x7_cook2_l", text = "You need a bowl of my chowder and a heel of fresh bread, sat down, with nobody shooting at you. The marsh takes more out of a body than people think, and the ones who eat badly are the ones the fever finds first." } },
       choices = {
         { text = "I'll sit down and eat properly, then.", next = "BACK", fx = { affinity = 1 } },
         { text = "Let me ask something else.", next = "BACK" },
@@ -1362,7 +1362,7 @@ P:NPC {
       },
       choices = {
         { text = "A good feast keeps the town cheerful.", next = "BACK", reply = "It does, and a cheerful garrison eats its greens without complaint. A feast is the cheapest morale there is, if you know how to stretch it.", fx = { align = { light = 1 } } },
-        { text = "A feast is a waste of good supplies.", next = "BACK", reply = "Then you'll not be at my table. Out of the doorway.", fx = { align = { light = -1 } } },
+        { text = "A feast is a waste of good supplies.", next = "BACK", reply = "A waste? You'll not be at my table, then. Out of the doorway.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -1388,8 +1388,8 @@ P:NPC {
         { id = "h_default", text = "Dwane Wertle, chef to the citadel, and before you ask, yes, it's my name and my father wanted a boy. I feed the Theramore Guard three times a day, and not a man of them has gone on watch with an empty belly." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk while I stir, and don't mind the steam; it's mostly onion and a little bit of Kul Tiran pepper." },
-        { id = "h_again2", text = "Go on, and pass me that ladle." },
+        { id = "h_again", text = "Talk while I stir, and don't mind the steam; it's mostly onion and a little bit of Kul Tiran pepper." },
+        { id = "h_again2", text = "Pass me that ladle, and ask away." },
       },
       choices = {
         { text = "What does the garrison eat?", next = "eat" },
@@ -1539,7 +1539,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there another matter for the record?" },
-        { id = "h_again2", text = "Go on. I'll note it as we speak." },
+        { id = "h_again2", text = "I'll note it as we speak." },
       },
       choices = {
         { text = "What happened to James Hyal?", next = "hyal", when = { any = { { questActive = TODO_QUEST("James Hyal") }, { questDone = TODO_QUEST("James Hyal") } } } },
@@ -1612,7 +1612,7 @@ P:NPC {
       },
     },
     deserters = {
-      lines = { { id = "d_default", text = "More than Captain Vimes would like spoken aloud, so I'll not give you the number. Most were Kul Tiras marines before they were Theramore guards, and I think some of them never quite changed their coats." } },
+      lines = { { id = "d_default", text = "Enough that Captain Vimes would rather it weren't spoken aloud, so I'll not give you the number. Most were Kul Tiras marines before they were Theramore guards, and I think some of them never quite changed their coats." } },
       choices = { { text = "Let me take this in another direction.", next = "BACK" } },
     },
     everyone = {

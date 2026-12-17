@@ -30,7 +30,7 @@ P:NPC {
         { id = "h_druid", when = { class = "DRUID" }, text = "A druid, at least. You'll know how to walk softly in the woods, which is more than I can say for most visitors." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick about it, before someone follows you up here." },
+        { id = "h_again", text = "Be quick about it, before someone follows you up here." },
         { id = "h_again2", text = "Still here? Then ask." },
       },
       choices = {
@@ -46,7 +46,7 @@ P:NPC {
       },
     },
     hide = {
-      lines = { { id = "hi_default", text = "Because Ashenvale is a war now, with orcs in the south and satyrs in the east, and Astranaar full of Sentinels who want every elf holding a bow. I've no wish to hold one for anyone." } },
+      lines = { { id = "hi_default", text = "I've no wish to hold a bow for anyone, and Astranaar is full of Sentinels who want every elf holding one. Ashenvale is a war now, with orcs in the south and satyrs in the east." } },
       choices = {
         { text = "The forest needs everyone to defend it.", next = "hide2", fx = { align = { order = 1 } } },
         { text = "A man has the right to keep to himself.", next = "hide2", fx = { align = { order = -1 } } },
@@ -108,7 +108,7 @@ P:NPC {
       },
       choices = {
         { text = "Tell them the truth. Let them choose.", next = "BACK", reply = "Aye, maybe that's fairer. I'll tell them what I've seen, and let them decide.", fx = { align = { honor = 1 } } },
-        { text = "Turn them away. Spare them what you saw.", next = "BACK", reply = "That's what I've done so far, and I'll keep doing it.", fx = { align = { honor = -1 } } },
+        { text = "Turn them away. Spare them what you saw.", next = "BACK", reply = "I've done so far, and I'll keep doing it.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -219,7 +219,7 @@ P:NPC {
       },
     },
     xhidden = {
-      lines = { { id = "xhidden_default", text = "Because Ashenvale is at war with itself, and those who keep out of the fighting are the ones nobody remembers to burn. We'd like to stay forgotten as long as we can." } },
+      lines = { { id = "xhidden_default", text = "Nobody remembers to burn the ones who keep out of the fighting. Ashenvale is at war with itself, and we'd like to stay forgotten as long as we can." } },
       choices = {
         { text = "Hiding won't save you if the war comes here.", next = "BACK", reply = "Maybe not. But it's saved us so far, and I'll take so far.", fx = { align = { honor = 1 } } },
         { text = "Staying out of it is the wise thing.", next = "BACK", reply = "Bolyun would like you. Say that to him.", fx = { align = { honor = -1 } } },
@@ -251,7 +251,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Harlown doesn't get many visitors, so ask while I'm feeling talkative." },
-        { id = "h_again2", text = "Speak your mind." },
+        { id = "h_again2", text = "Say what's on your mind." },
       },
       choices = {
         { text = "Your leather is darker than most. How do you dye it?", next = "hd_dye" },
@@ -262,14 +262,14 @@ P:NPC {
         { text = "What do you make of the Warsong camps?", next = "xwarsong" },
         { text = "I work leather too. Any advice?", next = "xlw", when = { profession = "Leatherworking" } },
 
-        { text = "Why only sell to friends?", next = "friends" },
+        { text = "You only sell to friends?", next = "friends" },
         { text = "Where do you get your hides?", next = "hides" },
         { text = "Show me your goods.", next = "BUSINESS" },
         { text = "Farewell, Harlown.", next = "END" },
       },
     },
     friends = {
-      lines = { { id = "fr_default", text = "Because strangers talk, and soon half of Ashenvale would be climbing up here. I'd rather sell less and keep the quiet." } },
+      lines = { { id = "fr_default", text = "Quiet is worth more than coin up here. Strangers talk, and soon half of Ashenvale would be climbing the path, so I sell less and keep the peace." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     hides = {
@@ -301,7 +301,7 @@ P:NPC {
     },
     yhar_refuse = {
       lines = {
-        { id = "yyhar_refuse_d", text = "Because I didn't want my work to kill anyone, orc or elf. Bolyun says that's foolish, for leather on a Sentinel's back saves her life as often as it takes another, and I've started to think he might be right." },
+        { id = "yyhar_refuse_d", text = "Orc or elf, I didn't want my work to kill anyone. Bolyun says that's foolish, for leather on a Sentinel's back saves her life as often as it takes another. Lately I've started to think he might be right." },
       },
       choices = {
         { text = "Make the armour. It would save lives.", next = "BACK", reply = "Maybe. I'll make one piece, and see how it feels.", fx = { align = { honor = 1 } } },
@@ -311,7 +311,7 @@ P:NPC {
     },
     yhar_elf = {
       lines = {
-        { id = "yyhar_elf_d", text = "Because the Sentinels want every elf with a bow, and I would sooner hold a scraping knife. You'll understand that, I think, even if you wear a Sentinel's colours yourself. There's more than one way to serve the forest." },
+        { id = "yyhar_elf_d", text = "The Sentinels want every elf with a bow, and I would sooner hold a scraping knife. You'll understand that, I think, even wearing a Sentinel's colours yourself. There's more than one way to serve the forest." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -379,7 +379,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Was there something else, or may I return to my watch?" },
-        { id = "h_again2", text = "Speak, if you wish. The wisps don't mind." },
+        { id = "h_again2", text = "The wisps don't mind if we talk a while." },
       },
       choices = {
         { text = "What was Elendil like?", next = "ylil_elendil" },
@@ -512,7 +512,7 @@ P:NPC {
         { id = "h_default", key = true, text = "Gapp Jinglepocket, Smokywood Pastures' man in Ashenvale. Gingerbread, eggnog, candy canes, you name it, I've got it, and at a price that's practically charity." },
       },
       again = {
-        { id = "h_again", text = "What else, pal? Time's money and the season's short." },
+        { id = "h_again", text = "Time's money, pal, and the season's short." },
         { id = "h_again2", text = "Still lookin'? Good, good." },
       },
       choices = {
@@ -554,7 +554,7 @@ P:NPC {
     ygap_move = {
       narr = "Gapp glances at the elves walking past and lowers his voice to a stage whisper.",
       lines = {
-        { id = "yygap_move_d", text = "Because here's the thing, pal, I kinda like it here. Nobody yells, nobody shoves, and the elves say thank you when they buy somethin', which is more than I can say for Ratchet. Smokywood offered me Ironforge next year, and I'm thinkin' about sayin' no." },
+        { id = "yygap_move_d", text = "Better than this? Pal, nobody yells here, nobody shoves, and the elves say thank you when they buy somethin', which is more than I can say for Ratchet. I kinda like it. Smokywood offered me Ironforge next year, and I'm thinkin' about sayin' no." },
       },
       choices = {
         { text = "Would Smokywood let you stay?", next = "ygap_stay" },
@@ -664,7 +664,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "What more would you ask of a tauren who lives among the axes?" },
-        { id = "h_again2", text = "Speak, friend. I am listening." },
+        { id = "h_again2", text = "You have my ear, friend." },
       },
       choices = {
         { text = "What do you see when the trees fall?", next = "ylor_trees" },
@@ -681,7 +681,7 @@ P:NPC {
       },
     },
     why = {
-      lines = { { id = "wh_default", text = "Because Thrall gave my people a place among the Horde when the centaur would have driven us from Mulgore. A debt like that is not paid in a season." } },
+      lines = { { id = "wh_default", text = "A debt like that is not paid in a season. When the centaur would have driven us from Mulgore, Thrall gave my people a place among the Horde." } },
       choices = {
         { text = "A debt of honor must be paid.", next = "BACK", reply = "Yes. Even when it costs more than gold.", fx = { align = { honor = 1 } } },
         { text = "No debt is worth a forest.", next = "BACK", reply = "Perhaps you are right. I ask the Earth Mother that each night.", fx = { align = { honor = -1 } } },
@@ -795,8 +795,8 @@ P:NPC {
         { id = "h_default", key = true, text = "I am Sargath, once of the Highborne. When the world broke apart, a sorcerer named Athrikus Narassin came to us and promised to protect us from harm. Instead, he sealed us inside a gem." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear from a ghost?" },
-        { id = "h_again2", text = "Ask. I have had a very long time to think." },
+        { id = "h_again", text = "Would you hear more from a ghost?" },
+        { id = "h_again2", text = "I have had a very long time to think, so there is much to say." },
       },
       choices = {
         { text = "Tell me about Dalarel and Teronis.", next = "ysar_friends" },
@@ -913,7 +913,7 @@ P:NPC {
     xwar = {
       lines = { { id = "xwar_default", text = "Prices go up and customers go down, and I'm told I should raise my rates while I can. But these are my neighbours. Should a merchant profit from her own people's war?" } },
       choices = {
-        { text = "Keep prices fair. Your neighbours need you.", next = "BACK", reply = "That's what I'll do, and my purse will forgive me eventually.", fx = { align = { honor = 1 } } },
+        { text = "Keep prices fair. Your neighbours need you.", next = "BACK", reply = "I'll do it, and my purse will forgive me eventually.", fx = { align = { honor = 1 } } },
         { text = "Charge what the market bears. It's only business.", next = "BACK", reply = "Spoken like a goblin. I'll think about it, but I don't like it.", fx = { align = { honor = -1 } } },
       },
     },
@@ -1048,7 +1048,7 @@ P:NPC {
         { id = "h_horde", when = { faction = "Horde" }, text = "You come from the Horde, and yet you come in peace during the festival. Ashenvale does not see that often, so I will not waste it." },
       },
       again = {
-        { id = "h_again", text = "What else would you hear, young one?" },
+        { id = "h_again", text = "There is more to tell, young one, if you wish to hear it." },
         { id = "h_again2", text = "The river is patient, and so am I. Ask." },
       },
       choices = {
@@ -1312,7 +1312,7 @@ P:NPC {
 
     hello = {
       lines = { { id = "h_default", text = "I am Ordanus, keeper of this grove and son of Cenarius. I guard Raynewood against those who would burn it, and of late there are a great many of those." } },
-      again = { { id = "h_again", text = "What else would you ask of a keeper?" } },
+      again = { { id = "h_again", text = "A keeper has time for more questions." } },
       choices = {
         { text = "What is a keeper of the grove?", next = "xkeeper" },
         { text = "Do you speak with the other keepers of the grove?", next = "ko_brothers" },
@@ -1399,7 +1399,7 @@ P:NPC {
       },
     },
     xwhy = {
-      lines = { { id = "xwhy_default", text = "Because Ordanus is old and patient, and he does not ask for help. Those who never ask are often the ones who need it most, and so I came without being asked." } },
+      lines = { { id = "xwhy_default", text = "Those who never ask are often the ones who need it most. Ordanus is old and patient, and he does not ask for help, so I came without being asked." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtrespass = {
@@ -1421,7 +1421,7 @@ P:NPC {
       choices = { { text = "I will.", next = "BACK", reply = "Thank you. The grove remembers those who guard it." } },
     },
     xdruid = {
-      lines = { { id = "xdruid_default", text = "Then you know what these trees are worth, and you know they cannot run. Climb gently, kin of the Circle, and give Ordanus a druid's greeting. It will please him more than he shows." } },
+      lines = { { id = "xdruid_default", text = "You know what these trees are worth, and you know they cannot run. Climb gently, kin of the Circle, and give Ordanus a druid's greeting. It will please him more than he shows." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     xhorde = {
@@ -1842,12 +1842,12 @@ P:NPC {
       choices = {
         { text = "The Horde needs every axe in Ashenvale.", next = "BACK", reply = "It does! We'll take the forest yet.", fx = { align = { order = 1 } } },
         { text = "Fighting the elves for trees is pointless.", next = "BACK", reply = "Then go home and cower.", fx = { align = { order = -1 } } },
-        { text = "Why stay, after so much loss?", next = "xstay" },
+        { text = "How do you stay, after so much loss?", next = "xstay" },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xstay = {
-      lines = { { id = "xstay_default", text = "Because if I go, their deaths bought nothing. The wood goes to Orgrimmar, the city stands, and my brothers are in its walls. That is how I think of it, and it helps." } },
+      lines = { { id = "xstay_default", text = "My brothers are in the walls of Orgrimmar. The wood goes there and the city stands, and if I walk away now, their deaths bought nothing. That is how I think of it, and it helps." } },
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     xtauren = {
@@ -1865,11 +1865,11 @@ P:NPC {
       lines = { { id = "xend_default", text = "Either the elves give us the wood, or we take enough that we stop needing it. Neither will happen soon. Some of the younger ones say we should talk to the elves. Would you?" } },
       choices = {
         { text = "Yes. Talking costs fewer lives than raiding.", next = "BACK", reply = "Maybe. But the elves have to want to talk as well.", fx = { align = { honor = -1 } } },
-        { text = "No. They answer only to strength.", next = "BACK", reply = "That's what I believe too. Today, we show them.", fx = { align = { honor = 1 } } },
+        { text = "No. They answer only to strength.", next = "BACK", reply = "I believe it too. Today, we show them.", fx = { align = { honor = 1 } } },
       },
     },
     xother = {
-      lines = { { id = "xother_default", text = "Then you're of the Horde, and that's enough for me. Keep your blade high and your head low, and don't chase the elves into the trees; that's where their cats are waiting." } },
+      lines = { { id = "xother_default", text = "Horde is Horde, and that's enough for me. Keep your blade high and your head low, and don't chase the elves into the trees; that's where their cats are waiting." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
 
@@ -2162,7 +2162,7 @@ P:NPC {
     },
     ywsc_ancient = {
       lines = {
-        { id = "yywsc_ancient_d", text = "Because they would laugh, or they would send a party to cut it down, and I do not want either. It looked at me the way an elder looks at a child, and I felt that it knew my name, though I do not know how." },
+        { id = "yywsc_ancient_d", text = "It looked at me the way an elder looks at a child, and I felt that it knew my name. Tell the camp, and they would laugh, or send a party to cut it down, and I want neither." },
       },
       choices = {
         { text = "Do you think it was a warning?", next = "ywsc_warning" },
@@ -2272,7 +2272,7 @@ P:NPC {
     xredeem = {
       lines = { { id = "xredeem_default", text = "The priestesses say Elune's mercy has no edge. I have seen what a satyr leaves of a scouting party, and my own mercy has a very sharp edge indeed. What do you think, stranger?" } },
       choices = {
-        { text = "Elune's mercy should reach even them.", next = "BACK", reply = "Then you are a gentler soul than I am. Keep it, while you can.", fx = { align = { light = 1 } } },
+        { text = "Elune's mercy should reach even them.", next = "BACK", reply = "A gentler soul than I am. Keep it, while you can.", fx = { align = { light = 1 } } },
         { text = "They chose the demons. Let them answer for it.", next = "BACK", reply = "That is the Sentinel's answer, and it is mine as well.", fx = { align = { light = -1 } } },
       },
     },

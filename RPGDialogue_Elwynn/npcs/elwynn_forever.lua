@@ -54,7 +54,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm in no hurry to go back up those stairs, I'll tell you that." },
-        { id = "h_again2", text = "Ask away! Talking takes my mind off the gnolls." },
+        { id = "h_again2", text = "Talking takes my mind off the gnolls, so please, keep going!" },
       },
       choices = {
         { text = "What happened to your supplies?", next = "ambush" },
@@ -99,7 +99,7 @@ P:NPC {
     },
     ambush_ran = {
       lines = {
-        { id = "ar_default", text = "That's what I keep telling myself! A gnome against five gnolls isn't a battle, it's a snack. Still, I keep thinking a braver servant would have held on to the parcel." },
+        { id = "ar_default", text = "I keep telling myself the same thing! A gnome against five gnolls isn't a battle, it's a snack. Still, I keep thinking a braver servant would have held on to the parcel." },
       },
       choices = {
         { text = "A braver servant would be dead. You're alive.", next = "BACK", reply = "That's a very kind way of putting it, and I'm going to write it down so I can read it to myself later. Alive is good, alive I can work with!", fx = { affinity = 2, align = { honor = -1 } } },
@@ -239,8 +239,8 @@ P:NPC {
           text = "You've tamed three beasts now, each harder than the last, and you're still in one piece. The next lesson is about keeping one, and that one's called Training the Beast." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick; I've a pupil coming at the hour." },
-        { id = "h_again2", text = "Go on, then, and say it like you'd loose an arrow: once, and straight." },
+        { id = "h_again", text = "Be quick about it; I've a pupil coming at the hour." },
+        { id = "h_again2", text = "Say it like you'd loose an arrow, then: once, and straight." },
       },
       choices = {
         { text = "What makes someone a real hunter?", next = "real" },
@@ -263,7 +263,7 @@ P:NPC {
         { id = "hp_default", text = "The keeping, which is harder. You feed the beast, you mend it, you don't let it die for your mistakes, and over the seasons it decides you're worth staying with. Meanwhile you learn your aspects, your traps and, at thirty, how to drop and play dead, which you'll hate until the day it saves you." },
         { id = "hp_high", when = { minLevel = 40 }, text = "You're past most of what I teach, by the look of that mail. I'll answer what I can, but the road you're on now runs past Goldshire by a long way." },
       },
-      again = { { id = "hp_again", text = "What else? Quickly, now." } },
+      again = { { id = "hp_again", text = "Quickly now, if there's more. My next pupil won't wait." } },
       choices = {
         { text = "How do I keep my beast from leaving?", next = "hp_loyal" },
         { text = "Which aspect should I use?", next = "hp_aspect" },
@@ -283,7 +283,7 @@ P:NPC {
     hp_aspect = {
       lines = { { id = "hpa_default", text = "The Hawk when you're shooting, which is always, and the Monkey when something's on you and you can't get away. The Cheetah comes at twenty, and it's lovely on the road from here to Stormwind, but if you forget to drop it before a fight you'll be dazed and on your back in the dirt." } },
       choices = {
-        { text = "I'll stay in the Hawk and hit hard.", next = "BACK", reply = "That's what most do, and most of them are fine, until they aren't.", fx = { align = { order = -1 } } },
+        { text = "I'll stay in the Hawk and hit hard.", next = "BACK", reply = "Most do, and most of them are fine, until they aren't.", fx = { align = { order = -1 } } },
         { text = "I'll switch as the fight changes.", next = "BACK", reply = "That's the harder habit and the better one, so practise it on wolves first.", fx = { align = { order = 1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -361,14 +361,14 @@ P:NPC {
         { id = "ta_done", when = { questDone = TODO_QUEST("Taming the Beast") }, text = "You've done it three times now, and you've learned how a beast's will bends without breaking. Keeping one is the next thing, and that's a longer lesson than the taming." },
       },
       choices = {
-        { text = "Why let them go again?", next = "taming_go" },
+        { text = "You let them go again? That seems a waste.", next = "taming_go" },
         { text = "What if it turns on me?", next = "taming_turn" },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     taming_go = {
       lines = {
-        { id = "tg_default", text = "Because a hunter's first beast should be chosen, not grabbed. Taming three teaches your hands what to do, and then when you find the one you mean to keep, you'll not fumble it." },
+        { id = "tg_default", text = "Chosen, not grabbed; that's how a hunter's first beast should come to her. Taming three teaches your hands what to do, so that when you find the one you mean to keep, you'll not fumble it." },
       },
       choices = {
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -376,7 +376,7 @@ P:NPC {
     },
     taming_turn = {
       lines = {
-        { id = "tt_default", text = "Then you weren't ready, and you'll have learned something the hard way, as most of us do. Every hunter I know has a scar from that lesson, and I've two." },
+        { id = "tt_default", text = "Ah, it bit, did it? Every hunter I know has a scar from that lesson, and I've two. You'll have learned something the hard way, as most of us do." },
       },
       choices = {
         { text = "I'll take the risk. Fear never trained anything.", next = "BACK", reply = "Brave words, and I've heard them from every recruit who ever lost a finger. Go on, then, but don't come crying to me with your arm in a sling.", fx = { align = { order = -1 } } },
@@ -386,7 +386,7 @@ P:NPC {
 
     hard = {
       lines = {
-        { id = "hd_default", text = "Because I get farmhands and tavern boys in here every week wanting to be hunters for an afternoon, and they waste my time and frighten the animals. If you've another trainer, go and see them; they'll teach you better than I would." },
+        { id = "hd_default", text = "Farmhands and tavern boys, every week, wanting to be hunters for an afternoon. They waste my time and frighten the animals. If you've another trainer, go and see them; they'll teach you better than I would." },
       },
       choices = {
         { text = "That's rude to people who only want to learn.", next = "hard_rude" },
@@ -580,7 +580,7 @@ P:NPC {
 
     road = {
       lines = {
-        { id = "ro_default", text = "Because Ironforge has a gunsmith on every corner an' Goldshire has me. Every young fighter headin' south or west comes through this crossroads, an' most of 'em have never held a proper weapon in their lives." },
+        { id = "ro_default", text = "Look around ye, lad: every young fighter headin' south or west comes through this crossroads, an' most of 'em have never held a proper weapon. Ironforge has a gunsmith on every corner, an' Goldshire has me." },
       },
       choices = {
         { text = "Do you miss the mountain?", next = "road_miss" },
@@ -607,7 +607,7 @@ P:NPC {
     },
     buyers_defias = {
       lines = {
-        { id = "bd_default", text = "Because I'll not have my guns pointed at the folk who buy my guns, that's why. Business is business, but a dwarf has his limits, an' I'll not arm bandits." },
+        { id = "bd_default", text = "Aye, an' I'd do it again tomorrow. A dwarf has his limits, an' pointin' my own guns at the folk who buy 'em is past mine. Business is business, but I'll not arm bandits." },
       },
       choices = {
         { text = "Some of them are just hungry men.", next = "BACK", reply = "Hungry men can buy bread, an' I'll not sell a hungry man a rifle so he can rob the baker. Pity's fine, but it doesnae belong behind a trigger.", fx = { align = { light = 1 } } },
@@ -686,8 +686,8 @@ P:NPC {
           text = "Thanks to you I can see the whole of it now, the ridge and the seams and where the kobolds are tunnelling. That's the first proper plan this mine has had in a year." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a seam waiting, kobolds permitting." },
-        { id = "h_again2", text = "Go on, I'm listening, though I'm watching the tunnel too." },
+        { id = "h_again", text = "I've a seam waiting, kobolds permitting, so let's have it." },
+        { id = "h_again2", text = "I'm listening, though I'm watching the tunnel too." },
       },
       choices = {
         { text = "What's the trouble with the kobolds?", next = "kobolds" },
@@ -784,7 +784,7 @@ P:NPC {
     },
     big_why = {
       lines = {
-        { id = "bw_default", text = "Because last time I went past the first bend, a kobold with a candle on its head hit me on the knee with a pick, and I limped for a week. I know rock, not fighting." },
+        { id = "bw_default", text = "Ever been hit on the knee with a pick by a kobold with a candle on its head? I have, just past the first bend, and I limped for a week. I know rock, not fighting, so I'd sooner pay someone who knows the other thing." },
       },
       choices = {
         { text = "Then I'll do the fighting for you.", next = "BACK", fx = { affinity = 1 } },
@@ -833,7 +833,7 @@ P:NPC {
         { id = "q7_rec_l0", text = "Did they? Then tell me true, are you one of Marshal McBride's new recruits, or only passing through Northshire?" },
       },
       choices = {
-        { text = "A recruit, fresh from the Abbey.", next = "q7_rec2", when = { maxLevel = 10 }, reply = "Then you'll be up and down that ridge all week, so you may as well learn it properly." },
+        { text = "A recruit, fresh from the Abbey.", next = "q7_rec2", when = { maxLevel = 10 }, reply = "A recruit! You'll be up and down that ridge all week, so you may as well learn it properly." },
         { text = "A miner, looking for honest stone.", next = "q7_rec2", when = { profession = "Mining" }, reply = "A miner! Oh, thank the stone, somebody who knows which end of the pick goes in." },
         { text = "Passing through, nothing more.", next = "q7_rec2", reply = "Nobody passes through Northshire, they only think they do." },
       },
@@ -919,7 +919,7 @@ P:NPC {
     d6_abbey2 = {
       lines = {
         { id = "d6_abbey2_a", text = "You crush the peacebloom with a little earthroot and a drop of water, and you wrap it in clean linen, and you tell the recruit to stop picking at it. That last part's the hardest, and none of them ever listen." },
-        { id = "d6_abbey2_priest", when = { class = "PRIEST" }, text = "Because you get tired, dear, even if you won't say so, and Brother Paxton says a priest who's spent all his Light on scraped knees has nothing left when someone's really hurt. A bit of peacebloom does for the knees, and you can keep yourself for the rest." },
+        { id = "d6_abbey2_priest", when = { class = "PRIEST" }, text = "You get tired, dear, even if you won't say so. Brother Paxton says a priest who's spent all his Light on scraped knees has nothing left when someone's really hurt, so a bit of peacebloom does for the knees, and you keep yourself for the rest." },
       },
       choices = {
         { text = "Do the brothers ever come to you for teaching?", next = "d6_abbey3" },
@@ -943,7 +943,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm happy to chat while I sort these." },
-        { id = "h_again2", text = "Go on, I love a question." },
+        { id = "h_again2", text = "Oh, ask away. I do love a question." },
       },
       choices = {
         { text = "Learn each herb by hand; there's no faster honest way.", next = "BACK", reply = "There isn't, and that's the joy of it! Every patch teaches you something new.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1119,7 +1119,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Ask, but I'm scraping while you do, so stand upwind." },
-        { id = "h_again2", text = "Go on, then. Ask." },
+        { id = "h_again2", text = "Well, then? Ask your question, and stand upwind of the hides." },
       },
       choices = {
         { text = "A good skinner wastes nothing from a beast he's killed.", next = "BACK", reply = "Nothing at all. That's respect for the wolf and sense for your purse.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -1256,11 +1256,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Aye? Wot else?" },
-        { id = "h_again2", text = "Go on, I'm listenin'. Quietly, mind." },
+        { id = "h_again2", text = "Spit it out, then, but keep it quiet, mind." },
       },
       choices = {
         { text = "What brings a dwarf to Northshire?", next = "dwarf" },
-        { text = "Why hunt kobolds quietly?", next = "quiet" },
+        { text = "What's the use of hunting kobolds quietly?", next = "quiet" },
         { text = "What's the first thing a hunter learns?", next = "lesson" },
         { text = "What do you make of the kobolds?", next = "kobolds" },
         { text = "What do you think of my {pet}?", next = "pet", when = { class = "HUNTER", pet = { type = "Beast" } } },
@@ -1291,7 +1291,7 @@ P:NPC {
       },
     },
     hp_why = {
-      lines = { { id = "hpw_default", text = "Because ye cannae shoot an' be bitten at the same time, an' a beast will take the bitin' for ye. In return ye feed it an' mend it an' never leave it behind, an' that's the bargain, an' the ones who break it dinnae stay hunters long." } },
+      lines = { { id = "hpw_default", text = "Ye cannae shoot an' be bitten at the same time, can ye? A beast takes the bitin' for ye. In return ye feed it an' mend it an' never leave it behind; that's the bargain, an' the ones who break it dinnae stay hunters long." } },
       choices = {
         { text = "That's a fair bargain. I'll keep it.", next = "BACK", reply = "Aye, I believe ye will.", fx = { align = { light = 1 } } },
         { text = "Sounds like the beast gets the worse end.", next = "BACK", reply = "Sometimes it does, an' that's why ye owe it so much.", fx = { align = { light = -1 } } },
@@ -1338,7 +1338,7 @@ P:NPC {
 
     quiet = {
       lines = {
-        { id = "qu_default", text = "Because a kobold that sees ye will yell, an' a kobold that yells brings twenty more. But a kobold that doesn't see ye will walk straight back to its friends, an' show ye exactly where they're hidin'." },
+        { id = "qu_default", text = "Think on it, lad. A kobold that sees ye will yell, an' a kobold that yells brings twenty more. But one that doesnae see ye will walk straight back to its friends, an' show ye exactly where they're hidin'." },
       },
       choices = {
         { text = "So we follow it home.", next = "quiet_follow" },
@@ -1456,7 +1456,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm in no hurry to face the camp." },
-        { id = "h_again2", text = "Ask away. It's better than standing here staring at the water." },
+        { id = "h_again2", text = "Sorry, it's better than standing here staring at the water. What is it?" },
       },
       choices = {
         { text = "How did the wagon tip over?", next = "wagon" },
@@ -1550,7 +1550,7 @@ P:NPC {
     },
     post_road = {
       lines = {
-        { id = "pr_default", text = "More than it used to be. There's wolves and gnolls, and the odd fellow in a red bandana watching from the trees. I keep my head down and my horse moving, and most days that's enough." },
+        { id = "pr_default", text = "Worse every season. There's wolves and gnolls, and the odd fellow in a red bandana watching from the trees. I keep my head down and my horse moving, and most days that's enough." },
       },
       choices = {
         { text = "Stormwind should patrol these roads.", next = "BACK", reply = "They should, and I'll say so to anybody who'll listen. A few more guards on the road would do more good than all the posters in Goldshire.", fx = { align = { order = 1 } } },

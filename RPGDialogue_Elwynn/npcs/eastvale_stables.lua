@@ -98,7 +98,7 @@ P:NPC {
       },
       choices = {
         { text = "Your mare comes first. I'll leave my companion at the gate.", next = "BACK", reply = "Thank you, that's more than most of your sort would do. In time, we'll see about a riding horse.", fx = { align = { light = 1 } } },
-        { text = "A horse that can't stand my company isn't worth riding.", next = "BACK", reply = "Then you'll not be riding mine, and that's an end of it. They're worth more than that.", fx = { align = { light = -1 } } },
+        { text = "A horse that can't stand my company isn't worth riding.", next = "BACK", reply = "You'll not be riding mine, and that's an end of it. They're worth more than that.", fx = { align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -169,7 +169,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
     only = {
-      lines = { { id = "o_default", text = "Because good horses in the wrong hands are a cavalry charge waiting to happen. I'm not saying you're the wrong hands, only that you'll need to prove you're the right ones." } },
+      lines = { { id = "o_default", text = "We didn't breed them for a cavalry charge, and that's what good horses become in the wrong hands. I'm not saying you're the wrong hands, only that you'll need to prove you're the right ones." } },
       choices = { { text = "That's fair.", next = "BACK", fx = { affinity = 1 } } },
     },
     names = {
@@ -224,7 +224,7 @@ P:NPC {
         { text = "A good rider earns the horse's trust slowly.", next = "BACK", reply = "Slowly, and every day. A horse forgets nothing, kind or otherwise.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A sharp spur teaches a horse faster than kindness.", next = "BACK", reply = "Faster, yes, and it teaches him to throw you at the first chance he gets.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Patience and proper form, Randal. I'll learn it right.", next = "BACK", reply = "That's a good start, and the horse will thank you for it. Heels down, back straight, and we'll begin.", fx = { align = { order = 1 } } },
-        { text = "My spirits will keep me on. I'll skip the drills.", next = "BACK", reply = "Then you'll be on the ground by the first fence, spirits or not. Come back when you want to learn.", fx = { align = { order = -1 } } },
+        { text = "My spirits will keep me on. I'll skip the drills.", next = "BACK", reply = "On the ground by the first fence, spirits or not. Come back when you want to learn.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -233,13 +233,13 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "I can teach you to ride well, which is quieter than riding badly, but a horse is a horse and it'll whinny when it pleases. If you need to slip away from someone, get off, tie it somewhere dry and walk, and come back for it after." } },
       choices = {
         { text = "Sound advice. The horse comes first.", next = "BACK", reply = "It does, and you'll get on fine with my horses. Come for your first lesson when you're ready.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Or I'll leave it behind if I'm being chased.", next = "BACK", reply = "Then you'll be walking home, and I'll be the one who has to fetch it. Tie it up, at least.", fx = { align = { order = -1 } } },
+        { text = "Or I'll leave it behind if I'm being chased.", next = "BACK", reply = "And walk home, I suppose, and I'll be the one who has to fetch it. Tie it up, at least.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Randal?", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because a cat tires and a horse is bred not to, and you'll want your strength for whatever's waiting at the end of the road. Though I'd pay good coin to see a horse's face when you do it." } },
+      lines = { { id = "xdruid_default", text = "Simple, friend: a cat tires, and a horse is bred not to. You'll want your strength for whatever's waiting at the end of the road. Though I'd pay good coin to see a horse's face when you change in front of it." } },
       choices = {
         { text = "Then I'll learn the saddle properly. Your way has its reasons.", next = "BACK", reply = "That's sense, and I'll teach you gladly. Still, I'd love to see you try it the other way once.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "I'll run as I please. The road doesn't care how I travel.", next = "BACK", reply = "It doesn't, but your legs might, and the horse won't mind carrying you. Think on it.", fx = { align = { order = -1 } } },
@@ -251,7 +251,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Stormwind's knights do, but they train for years, and the horse trains longer. Most warriors ride to the fight and get down for it, and that's no shame; it's sense." } },
       choices = {
         { text = "I'll ride to the fight and stand for it.", next = "BACK", reply = "That's how most do it, and there's no shame in it. You'll do well enough.", fx = { align = { order = 1 } } },
-        { text = "I'd rather learn to fight from the saddle.", next = "BACK", reply = "Then you'll need years, and a good horse, and a lot of bruises. I'll start you on the first.", fx = { align = { order = -1 } } },
+        { text = "I'd rather learn to fight from the saddle.", next = "BACK", reply = "Years, it'll take, and a good horse, and a lot of bruises. I'll start you on the first.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -269,10 +269,10 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a horse won't sit still while you think, and every mage I've taught tries to think in the saddle. Learn to ride first and work your spells second, and you'll get further than the ones who try it backwards." } },
+      lines = { { id = "xmage_default", text = "Every mage I've taught tries to think in the saddle, and a horse won't sit still while you think. Learn to ride first and work your spells second, and you'll get further than the ones who try it backwards." } },
       choices = {
         { text = "First things first. I'll learn to ride properly.", next = "BACK", reply = "First things first, and you'll get there quicker. Come for a lesson when you're ready.", fx = { align = { order = 1 } } },
-        { text = "I'll ride however I like and think while I'm doing it.", next = "BACK", reply = "Then you'll think yourself right off the horse. I'll be here to help you back on.", fx = { align = { order = -1 } } },
+        { text = "I'll ride however I like and think while I'm doing it.", next = "BACK", reply = "You'll think yourself right off the horse. I'll be here to help you back on.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },

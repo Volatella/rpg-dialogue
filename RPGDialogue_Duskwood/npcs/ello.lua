@@ -246,8 +246,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. I've asked Stormwind for soldiers more times than I can count. Will your spirits answer where they won't?" },
       },
       again = {
-        { id = "h_again", text = "Go on. The council can wait, as the council always waits." },
-        { id = "h_again2", text = "What else? Be brief if you can, because I've a letter to finish." },
+        { id = "h_again", text = "The council can wait, as the council always waits." },
+        { id = "h_again2", text = "Is there more? Be brief if you can, because I've a letter to finish." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask away. Nobody in Darkshire sleeps before the howling stops anyway." },
       },
       choices = {
@@ -281,7 +281,7 @@ P:NPC {
         { id = "n_default", text = "Soldiers, walls, and a light that lasts past noon. Failing those, we have the Night Watch and whatever adventurers wander in out of the fog." },
       },
       choices = {
-        { text = "Then I'll help the Night Watch.", next = "BACK", reply = "Then you'll find Commander Althea at the town hall, and she'll be glad of another sword. The Watch is mostly farmers with spears, so a true fighter will be worth half a dozen of them.", fx = { affinity = 2, standing = { darkshire = 1 }, align = { order = 1 } } },
+        { text = "Then I'll help the Night Watch.", next = "BACK", reply = "The Watch could use you. Commander Althea is at the town hall, and she'll be glad of another sword. The Watch is mostly farmers with spears, so a true fighter will be worth half a dozen of them.", fx = { affinity = 2, standing = { darkshire = 1 }, align = { order = 1 } } },
         { text = "I'd sooner hunt these woods alone than march with the Watch.", next = "BACK", reply = "Then hunt them, and I'll not stop you, though the woods have swallowed hunters before you. The Watch would welcome you if you change your mind.", fx = { align = { order = -1 } } },
         { text = "I saw no walls around Darkshire.", next = "need_walls" },
         { text = "Sounds grim.", next = "BACK" },
@@ -299,7 +299,7 @@ P:NPC {
     need_stay = {
       big = true,
       lines = {
-        { id = "ns_default", text = "Because this was Grand Hamlet long before it was Darkshire, and our graves are here. And because I'm the mayor, and mayors who leave are called something else." },
+        { id = "ns_default", text = "Our graves are here. This was Grand Hamlet long before it was Darkshire. Besides, I'm the mayor, and mayors who leave are called something else." },
       },
       choices = {
         { text = "That's courage, my lord.", next = "BACK", fx = { affinity = 2, trait = { kind = 1 } } },
@@ -310,7 +310,7 @@ P:NPC {
     army = {
       big = true,
       lines = {
-        { id = "a_default", text = "Because Duskwood is far from the Keep and close to everything that frightens it. So they leave the fog to us and send letters of support instead; I could paper the Town Hall with them." },
+        { id = "a_default", text = "Letters of support are what Stormwind sends instead; I could paper the Town Hall with them. Duskwood is far from the Keep and close to everything that frightens it, so they leave the fog to us." },
       },
       choices = {
         { text = "Darkshire deserves better.", next = "BACK", fx = { affinity = 2, opinion = { stormwind = "abandoned_its_own" } } },
@@ -452,7 +452,7 @@ P:NPC {
     },
     noble = {
       lines = {
-        { id = "nb_default", text = "Then you've sat in that chamber yourself. When my letters are read aloud, does anyone actually listen, or do they wait politely for luncheon?" },
+        { id = "nb_default", text = "Ah, you've sat in that chamber yourself. When my letters are read aloud, does anyone actually listen, or do they wait politely for luncheon?" },
       },
       choices = {
         { text = "They wait for luncheon.", next = "BACK", reply = "I suspected as much, though it stings to hear it said so plainly. I'll keep writing all the same, because one day the luncheon may run late and someone may be bored enough to listen.", fx = { affinity = 1, trait = { witty = 1 }, align = { honor = -1 } } },

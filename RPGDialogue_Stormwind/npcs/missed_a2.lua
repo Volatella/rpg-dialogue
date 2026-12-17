@@ -51,7 +51,7 @@ P:NPC {
       },
       choices = {
         { text = "Be a soldier. Honour your father's memory.", next = "BACK", reply = "Maybe. I'd want a sword with a red handle, though.", fx = { align = { honor = 1 } } },
-        { text = "Do what you like. That's what he fought for.", next = "BACK", reply = "That's what Mum says too. I think I'd like to make boats.", fx = { align = { honor = -1 } } },
+        { text = "Do what you like. That's what he fought for.", next = "BACK", reply = "Mum says that too. I think I'd like to make boats.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -60,7 +60,7 @@ P:NPC {
         { id = "h_default", text = "I'm Brandon, and that's Justin and that's Roman, and we fish here nearly every day. Justin knows a lot of stories, but I don't think all of them really happened." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm not catching anything anyway." },
+        { id = "h_again", text = "Fish aren't biting anyway. Do you want to know something else?" },
         { id = "h_again2", text = "You can ask another one." },
       },
       choices = {
@@ -109,7 +109,7 @@ P:NPC {
       },
       choices = {
         { text = "Trust your friends, even when the story's tall.", next = "BACK", reply = "All right, but only the stories that don't have thirty-six orcs.", fx = { align = { order = -1 } } },
-        { text = "Your mum's right. Ask for proof.", next = "BACK", reply = "That's what I keep saying, and Justin keeps saying I'm no fun.", fx = { align = { order = 1 } } },
+        { text = "Your mum's right. Ask for proof.", next = "BACK", reply = "I keep saying so, and Justin keeps saying I'm no fun.", fx = { align = { order = 1 } } },
       },
     },
     x_mage = {
@@ -131,7 +131,7 @@ P:NPC {
     },
     e3_bait2 = {
       lines = {
-        { id = "e3_bait2_l0", text = "That's what I said! Justin says canal fish are different because they're city fish, and city fish have fancy tastes. I think he just wants us to buy cheese so he can eat it." },
+        { id = "e3_bait2_l0", text = "Me too, I said exactly that! Justin says canal fish are different because they're city fish, and city fish have fancy tastes. I think he just wants us to buy cheese so he can eat it." },
         { id = "e3_bait2_l1", when = { profession = "Fishing" }, text = "That's what I said, and you'd know, because you've got a real rod and everything. Justin says canal fish are city fish and have fancy tastes, but I think he just wants us to buy cheese so he can eat it." },
       },
       choices = {
@@ -194,7 +194,7 @@ P:NPC {
     jt_wa_see = {
       lines = { { id = "jt_wa_see_l", text = "The Westfall windmills, because my cousin says they're as tall as the Cathedral, and a gnoll, from very far away, and the sea. I've never seen the sea properly, only the harbour, and the harbour doesn't count because it's got ships in it." } },
       choices = {
-        { text = "The open sea is worth the wait.", next = "BACK", reply = "That's what grown-ups always say about everything." },
+        { text = "The open sea is worth the wait.", next = "BACK", reply = "Grown-ups always say that about everything." },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -206,7 +206,7 @@ P:NPC {
       },
     },
     jt_wa_go = {
-      lines = { { id = "jt_wa_go_l", text = "That's what I said! Brandon's scared of the wolves, but I'll carry a big stick, and I know how to whistle for a guard. Only, if we get caught, you mustn't tell anyone it was your idea, and I won't either." } },
+      lines = { { id = "jt_wa_go_l", text = "I knew it! Brandon's scared of the wolves, but I'll carry a big stick, and I know how to whistle for a guard. Only, if we get caught, you mustn't tell anyone it was your idea, and I won't either." } },
       choices = {
         { text = "On second thought, maybe ask your cousin first.", next = "BACK", reply = "Hmm. Maybe. He does have a sword." },
         { text = "Tell me something else instead.", next = "BACK" },
@@ -300,7 +300,7 @@ P:NPC {
         { id = "x_stance_l0", text = "My cousin says a good story is how you get people to listen, and then you tell them the true part. Roman says I never get to the true part." },
       },
       choices = {
-        { text = "Tell it big. People remember the big ones.", next = "BACK", reply = "That's what I say! Roman, did you hear that?", fx = { align = { honor = -1 } } },
+        { text = "Tell it big. People remember the big ones.", next = "BACK", reply = "See? I told you! Roman, did you hear that?", fx = { align = { honor = -1 } } },
         { text = "Stick to the truth, Justin, or nobody will trust you.", next = "BACK", reply = "Oh. Well, I'll try, only the true ones are shorter.", fx = { align = { honor = 1 } } },
       },
     },
@@ -364,8 +364,8 @@ P:NPC {
         { id = "h_default", text = "Corbett Schneider, of the Canal Tailor and Fit Shop, though it's my Rema who does the sewing. I do the carrying and the bookkeeping, and I reward myself with a little cheese on the way back." },
       },
       again = {
-        { id = "h_again", text = "What else, friend? I can spare a moment more." },
-        { id = "h_again2", text = "Go on, but don't tell Rema I dawdled." },
+        { id = "h_again", text = "I can spare a moment more, friend, before Rema misses me." },
+        { id = "h_again2", text = "Quick, though, and don't tell Rema I dawdled." },
       },
       choices = {
         { text = "What are you delivering?", next = "delivery" },
@@ -401,7 +401,7 @@ P:NPC {
     },
     x_why = {
       lines = {
-        { id = "x_why_l0", text = "Because the roads aren't safe, friend, and a farmer from Westfall who comes to market wants a coat that'll turn a knife. I've seen men buy a padded jerkin and wear it under their Sunday best." },
+        { id = "x_why_l0", text = "Have you travelled the roads lately, friend? A farmer from Westfall who comes to market wants a coat that'll turn a knife. I've seen men buy a padded jerkin and wear it under their Sunday best." },
       },
       choices = {
         { text = "Is it that bad out there?", next = "x_why2" },
@@ -471,7 +471,7 @@ P:NPC {
     },
     q7_harlan2 = {
       lines = {
-        { id = "q7_harlan2_l0", text = "That's what Rema said, until Harlan told her the mail goes out on recruits marching to Redridge, and a crooked seam rubs a lad raw by the second day. She unpicked the whole crate herself without a word, and she's checked every stitch twice since." },
+        { id = "q7_harlan2_l0", text = "Rema said the same, until Harlan told her the mail goes out on recruits marching to Redridge, and a crooked seam rubs a lad raw by the second day. She unpicked the whole crate herself without a word, and she's checked every stitch twice since." },
       },
       choices = {
         { text = "Then Harlan was right to send it back.", next = "BACK" },
@@ -534,12 +534,12 @@ P:NPC {
         { id = "h_default", text = "Erich Lohan, friend to the thirsty! I walk the quarter and tell good people about the Blue Recluse, because a tavern that hides behind a tower needs somebody with lungs." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you on the way to the Recluse?" },
-        { id = "h_again2", text = "Ask, ask, and then go and drink!" },
+        { id = "h_again", text = "One more question on the way to the Recluse?" },
+        { id = "h_again2", text = "Questions first, and then go and drink!" },
       },
       choices = {
         { text = "I heard you shouting about free drinks.", next = "free" },
-        { text = "Why do you do this?", next = "why" },
+        { text = "Shouting at passers-by all day? Is that the job?", next = "why" },
         { text = "What's good at the Blue Recluse?", next = "good" },
         { text = "How long have you been walking these lawns?", next = "x_long" },
         { text = "Stretching the truth is harmless if it fills a tavern.", next = "x_stance" },
@@ -562,7 +562,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "w_default", text = "Because Steven Lohan is my kin and he works inside, and I've no patience for standing behind a counter. He pours and I shout, and each of us thinks he has the better half of the arrangement." } },
+      lines = { { id = "w_default", text = "Somebody's got to shout, and Steven won't. He's my kin and he works inside, and I've no patience for standing behind a counter. He pours and I shout, and each of us thinks he has the better half of the arrangement." } },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
     good = {
@@ -600,7 +600,7 @@ P:NPC {
         { id = "x_stance_l0", text = "Harmless? I like to think so, though Joachim reckons each free drink I promise costs him a customer's good temper." },
       },
       choices = {
-        { text = "Your promises bring people in. There's no harm in that.", next = "BACK", reply = "That's what I tell him, and he never listens.", fx = { align = { honor = -1 } } },
+        { text = "Your promises bring people in. There's no harm in that.", next = "BACK", reply = "I tell him that, and he never listens.", fx = { align = { honor = -1 } } },
         { text = "You shouldn't promise what isn't yours to give.", next = "BACK", reply = "Ah, a stern one, and my brother would like you.", fx = { align = { honor = 1 } } },
       },
     },

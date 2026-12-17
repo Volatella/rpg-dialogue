@@ -27,7 +27,7 @@ P:NPC {
       lines = { { id = "xpt_grezz_default", text = "One of you holds the line and the other breaks it, and you take turns, because nobody can do either all day. The best pair I ever trained were a brother and sister from the Frostwolf clan, and they never once argued over glory, and both of them are still alive." } },
       choices = {
         { text = "Glory can be shared. We fight as one shield.", next = "BACK", reply = "Spoken like a Frostwolf, and I'll train you both gladly. One shield, two arms, and nobody counting.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "The stronger warrior leads, and glory goes to whoever earns it.", next = "BACK", reply = "Then you'll argue every fight, and one of you will die arguing. Learn to share it, or train somewhere else.", fx = { align = { honor = -1 } } },
+        { text = "The stronger warrior leads, and glory goes to whoever earns it.", next = "BACK", reply = "Glory to whoever earns it means a quarrel every fight, and one of you will die arguing. Learn to share it, or train somewhere else.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Grezz.", next = "BACK" },
       },
     },
@@ -35,7 +35,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I train anyone who can take a bruise and get back up. The humans' paladins never fought fair with my people; they fought us chained and starving. Show me you can fight fair for the Horde, and I'll call you a warrior like any other." } },
       choices = {
-        { text = "I'll fight fair, and for the Horde.", next = "BACK", reply = "Then you're a warrior like any other in my yard, and nobody here will ask where you came from. Pick up a shield.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll fight fair, and for the Horde.", next = "BACK", reply = "Fair, and for the Horde, is all I ask. Nobody in my yard will ask where you came from, so pick up a shield.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "Fairness is for training yards. War is different.", next = "BACK", reply = "War is different, aye, and it's why the yard matters. Learn fair here, and you'll know when to break it out there.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -74,7 +74,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "If you call it to your hand and look your enemy in the eye, yes, and I'll fight anyone who says otherwise. What I won't have is a shaman hiding behind a totem while the grunts bleed for him, because that isn't a fight, it's a hiding place." } },
       choices = {
-        { text = "I'll call the storm face to face, never from cover.", next = "BACK", reply = "Then you're a shaman I'll fight beside any day. Nobody ever called lightning sneaky.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll call the storm face to face, never from cover.", next = "BACK", reply = "A shaman I'll fight beside any day, that is. Nobody ever called lightning sneaky.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A wise shaman fights from wherever he's safest.", next = "BACK", reply = "Wise, maybe, but not honorable. Hide behind your totems, and don't expect the grunts to love you for it.", fx = { align = { honor = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -116,7 +116,7 @@ P:NPC {
         { id = "xmage_default", text = "They think you hide behind them, and they're right, but a good mage makes it worth their while. Burn whatever's hitting them, and they'll stand in front of you until they drop, because that's what warriors are for." },
       },
       choices = {
-        { text = "I'll guard their backs as they guard mine.", next = "BACK", reply = "Then you're a mage they'll die for, and you'll deserve it. Burn well, and burn the right side.", fx = { align = { light = 1 } } },
+        { text = "I'll guard their backs as they guard mine.", next = "BACK", reply = "They'll die for a mage like that, and you'll deserve it. Burn well, and burn the right side.", fx = { align = { light = 1 } } },
         { text = "They're there to bleed. I'm there to win.", next = "BACK", reply = "They'll bleed for you, mage, but they'll remember who stood behind them. Win, and thank them.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -130,8 +130,8 @@ P:NPC {
         { id = "wr_high", when = { minLevel = 30 }, text = "You've walked most of the road already, and the rest of it is steeper. I'll tell you where it goes, though you'll have heard half of it in the inns." },
       },
       again = {
-        { id = "wr_again", text = "What else about the road? Ask now, because out there nobody stops to explain." },
-        { id = "wr_again2", text = "Go on. I've sent a thousand grunts down that road, so I know where it bends." },
+        { id = "wr_again", text = "Out there nobody stops to explain, so get your answers about the road now." },
+        { id = "wr_again2", text = "I've sent a thousand grunts down that road, so I know where it bends." },
       },
       choices = {
         { text = "What did my charge and rend teach me?", next = "w_charge" },
@@ -150,7 +150,7 @@ P:NPC {
       },
       choices = {
         { text = "I charge first so my brothers don't have to.", next = "w_road", reply = "That's the right reason, and it's rarer than you'd think. Most charge first because they want the songs.", fx = { align = { honor = 1 } } },
-        { text = "I charge first because the first kill is mine.", next = "w_road", reply = "Then you'll be first into every ambush too. Learn to want the right thing before the wrong one kills you.", fx = { align = { honor = -1 } } },
+        { text = "I charge first because the first kill is mine.", next = "w_road", reply = "First into every ambush too, I'd wager. Learn to want the right thing before the wrong one kills you.", fx = { align = { honor = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
     },
@@ -166,10 +166,10 @@ P:NPC {
       },
     },
     w_taunt = {
-      lines = { { id = "wt_default", text = "Because the healer behind you can't take three blows, and you can, so you shout until they come for you and you sunder their armor while they're busy hating you. A warrior who lets the shaman die has failed, however many he killed." } },
+      lines = { { id = "wt_default", text = "The healer behind you can't take three blows, and you can. So you shout until they come for you, and you sunder their armor while they're busy hating you. A warrior who lets the shaman die has failed, however many he killed." } },
       choices = {
         { text = "Then every blow meant for them is mine to take.", next = "w_road", reply = "Good. That's the oath the Warchief's guard swears, though they say it louder than you.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "If they can't take a blow, they shouldn't be fighting.", next = "w_road", reply = "Then you'll fight alone soon enough, because nobody heals a warrior who lets them bleed.", fx = { align = { light = -1 } } },
+        { text = "If they can't take a blow, they shouldn't be fighting.", next = "w_road", reply = "Hah. Nobody heals a warrior who lets them bleed, so you'll fight alone soon enough.", fx = { align = { light = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
     },
@@ -177,7 +177,7 @@ P:NPC {
       big = true,
       lines = { { id = "wtl_default", text = "Arms is the old way, the great axe and the killing stroke, and fury is two blades and no patience, and the shield is for the ones who'd rather the Horde come home than be remembered. I've trained all three, and I'll not tell you which is best, so tell me which one you are." } },
       choices = {
-        { text = "The shield. I'd rather my brothers live.", next = "w_road", reply = "Then you'll be the one everybody wants beside them and nobody thanks. I'll thank you, at least.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The shield. I'd rather my brothers live.", next = "w_road", reply = "Everybody will want you beside them and nobody will thank you. I'll thank you, at least.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Fury. Let them see the Horde's rage coming.", next = "w_road", reply = "Then keep the rage on a short chain, because it's the same rage that put our fathers in the camps.", fx = { align = { order = -1 } } },
         { text = "I haven't chosen yet.", next = "w_road", reply = "Then fight a season with each, and the one you miss most is yours." },
       },
@@ -210,8 +210,8 @@ P:NPC {
     w_sixty = {
       lines = { { id = "ws_default", text = "Now you go where the trainers can't follow, into Blackrock Spire and the Plaguelands and the deep places, and you come back and tell the grunts what you saw. That's the last lesson of the Valley of Honor: the ones who make it teach the ones who don't yet." } },
       choices = {
-        { text = "I'll come back and teach them, Grezz.", next = "w_road", reply = "Then you'll have repaid me, and you'll learn how much shouting it takes.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I fight for myself now, not for recruits.", next = "w_road", reply = "Then you've grown strong and forgotten why, and I've seen that before. It ended in a demon's cup.", fx = { align = { honor = -1 } } },
+        { text = "I'll come back and teach them, Grezz.", next = "w_road", reply = "Do that and you'll have repaid me, and you'll learn how much shouting it takes.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I fight for myself now, not for recruits.", next = "w_road", reply = "Strong, and forgotten why. I've seen that before, and it ended in a demon's cup.", fx = { align = { honor = -1 } } },
         { text = "Back to the road.", next = "w_road" },
       },
     },
@@ -298,7 +298,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Still standing there? Then ask, and ask loudly." },
-        { id = "h_again2", text = "What else? Speak up, because I've got recruits to bruise." },
+        { id = "h_again2", text = "Make it quick. I've got recruits to bruise, and they won't bruise themselves." },
         { id = "h_again_war", when = { class = "WARRIOR" }, text = "Something else, warrior? Ask it with your feet set, and I'll answer it." },
       },
     },
@@ -377,7 +377,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Patience, and how to read the ground before you charge across it. I've seen grunts run straight into a scorpid nest in the Barrens because they never looked down, so watch the tracks and the wind, and you'll pick your fights instead of falling into them." } },
       choices = {
-        { text = "I'll learn to read the ground before I charge.", next = "BACK", reply = "Then you'll never charge into a scorpid nest, which is how I lost my first boar.", fx = { align = { order = 1 } } },
+        { text = "I'll learn to read the ground before I charge.", next = "BACK", reply = "Smart. Reading the ground keeps you out of scorpid nests, which is how I lost my first boar.", fx = { align = { order = 1 } } },
         { text = "A fast charge beats any amount of tracking.", next = "BACK", reply = "Until you charge into one, and then you'll wish you'd looked down. Learn the tracks anyway.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
@@ -409,7 +409,7 @@ P:NPC {
         { id = "xrogue_default", text = "A hunter tracks prey to feed someone and a rogue tracks prey to rob it, so I'd say the hunter's better, though I've seen rogues track as well as any of mine. Durotar is hard ground, and anyone who can follow a trail across it has my respect." },
       },
       choices = {
-        { text = "Then I'll track to protect, not to rob.", next = "BACK", reply = "Then you're a hunter at heart, whatever you call yourself. Durotar will teach you the rest.", fx = { align = { light = 1 } } },
+        { text = "Then I'll track to protect, not to rob.", next = "BACK", reply = "A hunter at heart, whatever you call yourself. Durotar will teach you the rest.", fx = { align = { light = 1 } } },
         { text = "Prey is prey, whatever the reason.", next = "BACK", reply = "It is, and I can't argue with that. Track well, rogue.", fx = { align = { light = -1 } } },
         { text = "Where's the best hunting near Orgrimmar?", next = "hunt" },
       },
@@ -430,7 +430,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "We both want it to go on feeding us, and few in this city ever spare it a thought. But I take the beast and you become it, so I suspect you feel every kill a little more than I do." } },
       choices = {
         { text = "A clean kill honours the beast. I won't take a sloppy one.", next = "BACK", reply = "The beast's spirit will thank you for it. Clean kills, always, and the land keeps feeding us.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Prey is prey. I don't spare it a thought once it's down.", next = "BACK", reply = "Then you're more hunter than druid, I think. Strange, but I'll not argue.", fx = { align = { honor = -1 } } },
+        { text = "Prey is prey. I don't spare it a thought once it's down.", next = "BACK", reply = "More hunter than druid, I think. Strange, but I'll not argue.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -455,8 +455,8 @@ P:NPC {
         { id = "or_high", when = { minLevel = 55 }, text = "There's not much road left that I've walked myself. I'll tell you what the hunters who came back have told me, which is the best a trainer can do at the end." },
       },
       again = {
-        { id = "or_again", text = "What else? The wolves can wait a little longer, though they'll tell you otherwise." },
-        { id = "or_again2", text = "Go on. Every hunter who stood where you are asked me something I'd not heard before." },
+        { id = "or_again", text = "The wolves can wait a little longer, though they'll tell you otherwise. Something else on your mind?" },
+        { id = "or_again2", text = "Every hunter who stood where you are asked me something I'd not heard before. Your turn." },
       },
       choices = {
         { text = "Thotar sent me to learn to train my beast.", next = "o_train", when = { minLevel = 10 } },
@@ -494,7 +494,7 @@ P:NPC {
         { id = "ok_wolf", when = { pet = { family = "Wolf" } }, text = "You've chosen a wolf, which pleases the old orc in me. He'll run with you and howl you into the next fight, and he'll never forgive you for leaving him in the stables." },
       },
       choices = {
-        { text = "I'll keep one beast for life.", next = "o_road", reply = "Then you'll know it better than any hunter knows a bow. That's how my first boar and I lived.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll keep one beast for life.", next = "o_road", reply = "One beast for life is how my first boar and I lived. You'll know it better than any hunter knows a bow.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep whatever beast suits the hunt.", next = "o_road", reply = "The stable master will be glad of the work. Just don't let the one at your heel see you eyeing the next.", fx = { align = { order = -1 } } },
         { text = "Back to the road.", next = "o_road" },
       },
@@ -553,7 +553,7 @@ P:NPC {
     },
     o_bow2 = {
       big = true,
-      lines = { { id = "obw2_default", text = "Because the ancients want to know the hunter, not {g:his|her} friends. Any warrior can win with a shaman behind him, but a hunter is meant to be enough alone, with a beast that trusts the hand that feeds it and nothing else. I'd like to think I trained one who could do it." } },
+      lines = { { id = "obw2_default", text = "Any warrior can win with a shaman behind him. The ancients want to know the hunter, not {g:his|her} friends, and a hunter is meant to be enough alone, with a beast that trusts the hand that feeds it and nothing else. I'd like to think I trained one who could do it." } },
       choices = {
         { text = "Then I'll go alone, with my beast, and prove it.", next = "o_road", reply = "Then I've trained you well. Come back and show me the bow, and I'll show it to every recruit in this valley.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A bow isn't worth dying alone for.", next = "o_road", reply = "Maybe it isn't, and you're alive to say so. Still, think on it when you've nothing left to hunt.", fx = { align = { honor = -1 } } },
@@ -697,10 +697,10 @@ P:NPC {
     },
     xcl_mc = {
       big = true,
-      lines = { { id = "xcl_mc_default", text = "Then you did not kill him, because nobody can kill an elemental lord, but you sent him back to the realm of fire where he belongs, and that is a great thing. The Dark Iron dwarves tore him into this world centuries ago, and fire torn from its place goes mad, which is what you faced." } },
+      lines = { { id = "xcl_mc_default", text = "You did not kill him, because nobody can kill an elemental lord, but you sent him back to the realm of fire where he belongs, and that is a great thing. The Dark Iron dwarves tore him into this world centuries ago, and fire torn from its place goes mad, which is what you faced." } },
       choices = {
         { text = "Every element has its place, and his isn't here.", next = "BACK", reply = "It isn't, and you've done the world a great service. The fire is back in the deep places where it belongs.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Places change, Kardris. Let the strong elements take what they can.", next = "BACK", reply = "Then you'd let Ragnaros burn the world, and call it change. The spirits would not forgive you.", fx = { align = { order = -1 } } },
+        { text = "Places change, Kardris. Let the strong elements take what they can.", next = "BACK", reply = "Change? Ragnaros would burn the world and you'd call it change. The spirits would not forgive you.", fx = { align = { order = -1 } } },
         { text = "Ragnaros may return one day.", next = "xcl_mc2" },
       },
     },
@@ -762,7 +762,7 @@ P:NPC {
       },
       choices = {
         { text = "I'll remember. The world is more than power.", next = "BACK", reply = "The spirits will thank you for remembering. Not many warlocks do.", fx = { align = { order = 1 } } },
-        { text = "What I can grasp is what I'll use.", next = "BACK", reply = "That's what the first warlocks said, and the spirits went silent. Be careful what you grasp.", fx = { align = { order = -1 } } },
+        { text = "What I can grasp is what I'll use.", next = "BACK", reply = "The first warlocks said the same, and the spirits went silent. Be careful what you grasp.", fx = { align = { order = -1 } } },
         { text = "What were the orcs before the demons?", next = "before" },
       },
     },
@@ -829,7 +829,7 @@ P:NPC {
         { text = "My grandmother says your teaching made me forget the loa.", next = "xorig_tsham", when = { origin = "troll_orgrimmar_shaman" } },
         { text = "Farewell.", next = "END" },
       },
-      again = { { id = "h_again", text = "Ask what you wish. Wisdom grows by sharing it." } },
+      again = { { id = "h_again", text = "Wisdom grows by sharing it. What more would you know?" } },
     },
     before = {
       lines = { { id = "b_default", text = "Clans who honored the land and its spirits, and shaman who listened rather than commanded. The warlocks taught us to take, and the Warchief is teaching us again to ask." } },
@@ -903,7 +903,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Every use, I assure you, though most warriors don't care for the answer. A demon guards the front of a fight well enough, but a warrior beside us keeps the enemy's eyes off the caster, and a warlock who isn't being stabbed is a warlock who wins." } },
       choices = {
-        { text = "I'd never fight beside a demon. The Horde learned that lesson.", next = "BACK", reply = "Then you'll fight alone, and the demon will win the fight anyway. That's your loss, warrior.", fx = { align = { light = 1 } } },
+        { text = "I'd never fight beside a demon. The Horde learned that lesson.", next = "BACK", reply = "The demon will win the fight anyway, warrior, and you'll be standing there alone. That's your loss.", fx = { align = { light = 1 } } },
         { text = "If a demon wins the fight, I'll fight beside it.", next = "BACK", reply = "Now there's a practical warrior, rarer than a quiet imp. We'll work well together.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
@@ -925,7 +925,7 @@ P:NPC {
       lines = { { id = "xhsham_default", text = "It burned a world and carried us through the Dark Portal, and it cost us everything else, so I suppose that depends on how you count. The Warchief keeps us on a short chain, and I teach my students to remember why, which is more than the Shadow Council ever did." } },
       choices = {
         { text = "Nothing the demons gave was worth what it cost us.", next = "BACK", reply = "Perhaps, and I won't argue it with a shaman. But the power was real, and so were the victories.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Power is power, and only fools refuse a weapon.", next = "BACK", reply = "Then you've understood the Cleft better than most of the Valley. Welcome, shaman.", fx = { align = { light = -1 } } },
+        { text = "Power is power, and only fools refuse a weapon.", next = "BACK", reply = "Spoken like one of us. You've understood the Cleft better than most of the Valley, so welcome, shaman.", fx = { align = { light = -1 } } },
         { text = "Let's talk about something else.", next = "BACK" },
       },
     },
@@ -974,8 +974,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Curiosity is the first step to power, after all." },
-        { id = "h_again2", text = "Go on, I'm in no hurry. Nobody in the Cleft is ever in a hurry, except to leave before the guards change." },
-        { id = "h_again3", text = "Ask, my friend. I'll answer, and you can decide later how much of it to believe." },
+        { id = "h_again2", text = "I'm in no hurry. Nobody in the Cleft is ever in a hurry, except to leave before the guards change." },
+        { id = "h_again3", text = "I'll answer, my friend, and you can decide later how much of it to believe." },
       },
       choices = {
         { text = "Teach me, Zevrost.", next = "BUSINESS", when = { class = "WARLOCK" } },

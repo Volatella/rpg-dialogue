@@ -47,7 +47,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The cask's not going anywhere." },
-        { id = "h_again2", text = "Go on, friend. I've time for a chat; it's a good part of the job." },
+        { id = "h_again2", text = "I've time for a chat, friend; it's a good part of the job." },
       },
       choices = {
         { text = "Soldiers here should get a fair measure, not a short pour.", next = "BACK", reply = "Every one of them, friend, and the full pour. These lads hold the line for coppers.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -134,7 +134,7 @@ P:NPC {
       choices = { { text = "I have another question for you.", next = "BACK", fx = { affinity = 1 } } },
     },
     prayers = {
-      lines = { { id = "pr_default", text = "More than they'd admit, {class}. They come to me because I'm here and the chapel in Goldshire's a walk, and I do my best, but I'm a sergeant with a cask, not a priest. If you've a blessing to spare for the lads, they'd be glad of it." } },
+      lines = { { id = "pr_default", text = "Aye, and they'd never admit it, {class}. They come to me because I'm here and the chapel in Goldshire's a walk, and I do my best, but I'm a sergeant with a cask, not a priest. If you've a blessing to spare for the lads, they'd be glad of it." } },
       choices = {
         { text = "I'll say a word for them before I go.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } },
           reply = "Thank you. I'll let them think it was my idea; it's good for my reputation." },

@@ -57,7 +57,7 @@ P:NPC {
       },
       choices = {
         { text = "Burn them. Stop the sickness spreading.", next = "BACK", reply = "Hm. It's a hard thing, but you might be right.", fx = { align = { light = 1 } } },
-        { text = "Leave them. The sea will heal in time.", next = "BACK", reply = "That's what I hope. I'll go on throwing them back.", fx = { align = { light = -1 } } },
+        { text = "Leave them. The sea will heal in time.", next = "BACK", reply = "I hope so. I'll go on throwing them back.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -91,7 +91,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The fish aren't biting anyway." },
-        { id = "h_again2", text = "Ask away. I've nowhere to be." },
+        { id = "h_again2", text = "I'm in no rush, so I'm glad of the company." },
       },
       choices = {
         { text = "How long have you fished this shore?", next = "xlong" },
@@ -104,7 +104,7 @@ P:NPC {
         { text = "Tell me about your sister.", next = "y_sister" },
         { text = "Caught anything strange lately?", next = "y_strange" },
         { text = "What should be done with corrupted fish?", next = "y_stance" },
-        { text = "I'm a fisher too.", next = "BACK", when = { profession = "Fishing" }, reply = "Then you know the hardest part is waiting. Sit, and let's wait together." },
+        { text = "I'm a fisher too.", next = "BACK", when = { profession = "Fishing" }, reply = "A fisher! You know the hardest part is waiting. Sit, and let's wait together." },
         { text = "What do you do with the fish you can't name?", next = "w_name" },
         { text = "Good fishing, Heldan.", next = "END" },
       },
@@ -262,8 +262,8 @@ P:NPC {
         { id = "h_done", when = { questDone = TODO_QUEST("Fiora Longears") }, text = "Red Jack never misjudges a character, and he didn't misjudge you. You'll do well in Kalimdor, {name}." },
       },
       again = {
-        { id = "h_again", text = "What else can I tell you? Ask before the next boat comes in." },
-        { id = "h_again2", text = "Go on. I like talking to someone who isn't a sailor." },
+        { id = "h_again", text = "Before the next boat comes in, what more can I tell you?" },
+        { id = "h_again2", text = "I like talking to someone who isn't a sailor." },
       },
       choices = {
         { text = "Where should I go next?", next = "astranaar" },
@@ -290,7 +290,7 @@ P:NPC {
     astranaar2 = {
       lines = { { id = "a2_default", text = "Orcs with axes, satyrs in the woods, and furbolgs gone mad. It isn't pretty, but you'll learn more there in a week than you would in a year on this pier." } },
       choices = {
-        { text = "Good. I want a real fight.", next = "BACK", reply = "Then you'll find one. Try not to find two at once.", fx = { align = { honor = 1 } } },
+        { text = "Good. I want a real fight.", next = "BACK", reply = "You'll find one there. Try not to find two at once.", fx = { align = { honor = 1 } } },
         { text = "I'd rather find work that pays than fights.", next = "BACK", reply = "Astranaar has both, if you're clever about it.", fx = { align = { honor = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -498,7 +498,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Starweave, and once I wove the starlight into songs for the Sisters of Elune. Now each year the moon lets me return to these shores I loved." } },
       again = {
-        { id = "h_again", text = "Speak, child. The tide is patient, and so am I." },
+        { id = "h_again", text = "The tide is patient, child, and so am I." },
         { id = "h_again2", text = "What more would you ask an elder who has seen so many festivals?" },
       },
       choices = {
@@ -629,7 +629,7 @@ P:NPC {
       choices = { { text = "I'll lend mine. Something else.", next = "BACK" } },
     },
     priest = {
-      lines = { { id = "p_default", text = "Then you know her light does not fade, even for the dead. Carry it gently, and she will carry you." } },
+      lines = { { id = "p_default", text = "You know her light does not fade, even for the dead. Carry it gently, and she will carry you." } },
       choices = { { text = "Thank you, Elder. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
     w_song = {

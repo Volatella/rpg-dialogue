@@ -190,8 +190,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Be quick, Niko's eyeing my notes, and I've only got two copies of each, which is one fewer than I'd like." },
-        { id = "h_again2", text = "What else? I've three things half-mended and a fourth looking at me funny." },
-        { id = "h_again3", text = "Go on, ask away, I can talk and tighten at the same time." },
+        { id = "h_again2", text = "I've three things half-mended and a fourth looking at me funny. Ask." },
+        { id = "h_again3", text = "I can talk and tighten at the same time, so don't stop on my account." },
       },
       choices = {
         { text = "I didn't expect to find a gnome in the Kirin Tor.", next = "gnome" },
@@ -358,8 +358,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Zara's waiting for her share of my attention." },
-        { id = "h_again2", text = "What else, friend? Walk with me, if you like, for I've the north stretch still to look over." },
-        { id = "h_again3", text = "Go on. Zara won't mind, so long as you don't stand in her sun." },
+        { id = "h_again2", text = "Walk with me, if you like, for I've the north stretch still to look over." },
+        { id = "h_again3", text = "Zara won't mind, so long as you don't stand in her sun." },
       },
       choices = {
         { text = "Why call it the Path of Renewal?", next = "name" },
@@ -373,7 +373,7 @@ P:NPC {
     },
     name = {
       lines = {
-        { id = "na_default", text = "Because every stone on it was laid after the fall, I'd say, and because someone on the council likes grand names. Every one of us who walks it lost something when the city broke." },
+        { id = "na_default", text = "Someone on the council is fond of grand names, I'd say, and every stone on it was laid after the fall. Every one of us who walks it lost something when the city broke." },
       },
       choices = {
         { text = "What did you lose?", next = "name_lost" },
@@ -382,7 +382,7 @@ P:NPC {
     },
     name_lost = {
       lines = {
-        { id = "nl_default", text = "More than I'd tell a stranger, and less than many. That's why I walk it every day; it's a good street for remembering and then getting on with things." },
+        { id = "nl_default", text = "I lost more than I'd tell a stranger, and less than many. That's why I walk it every day; it's a good street for remembering and then getting on with things." },
       },
       choices = { { text = "Then I'll leave you to it.", next = "BACK", fx = { affinity = 1, trait = { kind = 1 } } } },
     },
@@ -401,7 +401,7 @@ P:NPC {
         { id = "sc_default", text = "Nine of them are crooked, and I've reported every one to the council, who sent it to the masons, who sent it back to me. I've started to wonder whether a few crooked stones are simply what a city looks like when it's lived in again." },
       },
       choices = {
-        { text = "Leave them crooked. A living street needn't be perfect.", next = "BACK", reply = "That's what I've started to think too, and Zara agrees, though she agrees with anything that lets her sleep on the warm stones.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "Leave them crooked. A living street needn't be perfect.", next = "BACK", reply = "I've started to think so too, and Zara agrees, though she agrees with anything that lets her sleep on the warm stones.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Keep reporting them. Rebuild it properly or not at all.", next = "BACK", reply = "You'd get along with the masons, then, though I'm not sure they'd get along with you, because properly is a word they've grown tired of hearing.", fx = { align = { order = 1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -427,13 +427,13 @@ P:NPC {
     },
     ba_dome = {
       lines = {
-        { id = "bad_default", text = "Then you saw what most of the world saw, a violet bubble and a cloud of rumour. I'm glad you've come inside it at last, even if the inside is still mostly scaffolding." },
+        { id = "bad_default", text = "Ah, you saw what most of the world saw, a violet bubble and a cloud of rumour. I'm glad you've come inside it at last, even if the inside is still mostly scaffolding." },
       },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     ba_first = {
       lines = {
-        { id = "baf_default", text = "Then you're seeing it as it will be, rather than as it was, and that's no bad thing. Walk the Path slowly, and you'll be the first person this month who has." },
+        { id = "baf_default", text = "So you're seeing it as it will be, rather than as it was, and that's no bad thing. Walk the Path slowly, and you'll be the first person this month who has." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },

@@ -84,7 +84,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, huh? Look, pal, I don't cut down any trees myself, I just want the plans for the machine that does, and that's a whole different thing." },
       },
       again = {
-        { id = "h_again1", text = "What else, pal? Make it quick, because the shift changes soon and those goons count heads." },
+        { id = "h_again1", text = "Make it quick, pal, because the shift changes soon and those goons count heads." },
         { id = "h_again2", text = "Anything else, pal? Talk's cheap, but I'm still on the clock." },
       },
       choices = {
@@ -155,7 +155,7 @@ P:NPC {
     },
     xhrogue = {
       big = true,
-      lines = { { id = "xhrogue_default", text = "More than they need and fewer than they think, pal, which is the Venture Company all over, cutting wages and cutting corners. The operators knock off for lunch at the same time every day like clockwork, so if you were a clever sort, that's when you'd go in." } },
+      lines = { { id = "xhrogue_default", text = "Fewer than they think and more than they need, pal, which is the Venture Company all over, cutting wages and cutting corners. The operators knock off for lunch at the same time every day like clockwork, so if you were a clever sort, that's when you'd go in." } },
       choices = {
         { text = "I'll take whatever else isn't nailed down too.", next = "BACK", reply = "Ha! A sticky-fingered partner, my favourite kind, pal. Just make sure the plans come back first, and the rest is your business.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I'll take the plans and leave the workers alone.", next = "BACK", reply = "A {g:gentleman|lady} thief, pal, how refreshing. The workers will never know they were robbed, and that's the best kind of job.", fx = { align = { honor = 1 } } },
@@ -257,7 +257,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "Speak, mortal; the tide is patient, though the fire is not." },
-        { id = "h_again2", text = "Ask what you will, while I keep one eye on that campfire." },
+        { id = "h_again2", text = "I keep one eye on that campfire while you talk." },
       },
       choices = {
         { text = "What brings a water spirit to Sun Rock?", next = "seeds" },
@@ -320,7 +320,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Frost would help, and shadow would not hurt, but fire only makes the flame spirits stronger, for they drink it the way I drink rain. Whatever you cast, cast it at them and not near the trees." } },
       choices = {
         { text = "Then I'll fight them with frost and steel, not fire.", next = "BACK", reply = "Good, for a spark thrown at a flame spirit is only a gift to it. You learn quickly, mortal.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Fire's what I know. I'll burn them anyway.", next = "BACK", reply = "Then you will feed them, and I will have to drown what you fed. Do not expect my thanks for that.", fx = { align = { honor = -1 } } },
+        { text = "Fire's what I know. I'll burn them anyway.", next = "BACK", reply = "You will feed them, and I will have to drown what you fed. Do not expect my thanks for that.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -427,7 +427,7 @@ P:NPC {
       },
       again = {
         { id = "h_again1", text = "I'll answer anything you like, if it means we're closer to leaving." },
-        { id = "h_again2", text = "Ask, but please, let's not wait too long." },
+        { id = "h_again2", text = "Please, let's not wait too long." },
       },
       choices = {
         { text = "Why did the Grimtotem attack?", next = "grimtotem" },
@@ -457,7 +457,7 @@ P:NPC {
         { id = "grimtotem2_default", text = "Some of the elders say we must make peace with them for the sake of the shu'halo, and others say they've earned a war. I'm too tired to know which is right." },
       },
       choices = {
-        { text = "Peace, if they'll take it. They're still tauren.", next = "BACK", reply = "That's what my uncle says, and I want to believe him. Maybe one day they'll come home to the tribes.", fx = { align = { order = 1 }, affinity = 1 } },
+        { text = "Peace, if they'll take it. They're still tauren.", next = "BACK", reply = "My uncle says so, and I want to believe him. Maybe one day they'll come home to the tribes.", fx = { align = { order = 1 }, affinity = 1 } },
         { text = "They attacked sleeping people. They've earned a war.", next = "BACK", reply = "They did, and I can't forget their torches. But I'm too tired to want anything but my bed.", fx = { align = { order = -1 }, trait = { fierce = 1 } } },
       },
     },
@@ -507,7 +507,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "I think so, because I heard them chanting before the braves came over the ridge. I don't understand how anyone can ask the Earth Mother's spirits to help them kill other tauren." } },
       choices = {
-        { text = "The spirits don't belong to killers. They'll answer someone better.", next = "BACK", reply = "That's what I hope too, and I'll ask the Earth Mother tonight. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "The spirits don't belong to killers. They'll answer someone better.", next = "BACK", reply = "I hope so too, and I'll ask the Earth Mother tonight. Thank you for saying it.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "The spirits answer strength, and the Grimtotem simply have more.", next = "BACK", reply = "I don't want to believe that, because then the spirits would be on their side. Please don't say it again.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },

@@ -94,7 +94,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because the captain would have me down those stairs faster than I could carry the vials. Antidotes I'll sell to anyone, though, since a single scorpid out there could kill a soldier before he made it back to the gate." } },
+      lines = { { id = "xrogue_default", text = "The captain would have me down those stairs faster than I could carry the vials. Antidotes I'll sell to anyone, though. A single scorpid out there could kill a soldier before he made it back to the gate." } },
       choices = {
         { text = "Antidotes save lives. That's the better trade.", next = "BACK", reply = "It is, and it lets me sleep at night. Poisons are for people who don't mind the captain's temper.", fx = { align = { light = 1 } } },
         { text = "Poison wins fights. Antidotes only lose them slower.", next = "BACK", reply = "Maybe, but a soldier who loses slower lives to fight again. I'll stick with antidotes, thank you.", fx = { align = { light = -1 } } },
@@ -106,7 +106,7 @@ P:NPC {
       lines = { { id = "xdruid_default", text = "Blindweed, firebloom, and a twisted thistle that grows only near the Tainted Scar, and each is stronger and stranger than it should be. The mages want to know if it's the fel magic doing it, and I want to know if it's useful, so we're both very busy." } },
       choices = {
         { text = "Twisted plants should be destroyed, Nina, not brewed into potions.", next = "BACK", reply = "Destroyed? They're the only things that grow here, and they make the best fire ward in Azeroth. I'll take the risk.", fx = { align = { light = 1 } } },
-        { text = "If they're useful, use them. Something good should come of this place.", next = "BACK", reply = "That's what I keep telling myself. Last month a fire ward made from Blasted Lands firebloom kept a whole patrol alive in the Scar, and I'll keep brewing for that.", fx = { affinity = 1, align = { light = -1 } } },
+        { text = "If they're useful, use them. Something good should come of this place.", next = "BACK", reply = "I keep telling myself so. Last month a fire ward made from Blasted Lands firebloom kept a whole patrol alive in the Scar, and I'll keep brewing for that.", fx = { affinity = 1, align = { light = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -118,7 +118,7 @@ P:NPC {
       },
       choices = {
         { text = "It stays downstairs, Nina. Rules are rules.", next = "BACK", reply = "Thank you, the Watchers will be grateful, and so will my stomach. The stairs are narrow enough without that thing on them.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "What's mine stays with me, Watchers or no Watchers.", next = "BACK", reply = "Then you'll have to drink your potions on the stairs, I'm afraid. The Watchers have rules, and so do I.", fx = { align = { order = -1 } } },
+        { text = "What's mine stays with me, Watchers or no Watchers.", next = "BACK", reply = "You'll have to drink your potions on the stairs, I'm afraid. The Watchers have rules, and so do I.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -157,7 +157,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've a flask of something cooling on the sill, and it mustn't boil over." },
-        { id = "h_again2", text = "Ask away, I'm not going anywhere. Those stairs are terrible, and I've climbed them nine times today already." },
+        { id = "h_again2", text = "I'm not going anywhere. Those stairs are terrible, and I've climbed them nine times today already." },
       },
       choices = {
         { text = "You disapprove of the bloodmages?", next = "dd_bloodmages", when = { questDone = TODO_QUEST("The Basilisk's Bite") } },
@@ -178,7 +178,7 @@ P:NPC {
       },
     },
     tower = {
-      lines = { { id = "t_default", text = "Because the mages buy more from me than anyone else, and they won't come down unless the keep's on fire. Besides, the fumes from a bad batch go straight out the window up here, instead of through the barracks." } },
+      lines = { { id = "t_default", text = "Up here I'm closest to my best customers. The mages buy more from me than anyone else, and they won't come down unless the keep's on fire. Besides, the fumes from a bad batch go straight out the window, instead of through the barracks." } },
       choices = { { text = "I have another question for you.", next = "BACK", fx = { trait = { witty = 1 } } } },
     },
     plants = {
@@ -189,7 +189,7 @@ P:NPC {
       },
     },
     plants_gloves = {
-      lines = { { id = "pg_default", text = "Because anything that grows in soil the Dark Portal poisoned might be poison itself. Most of it isn't, but I'd rather find that out with a test than with my own fingers." } },
+      lines = { { id = "pg_default", text = "Would you eat a mushroom from the Portal's shadow? Anything that grows in soil it poisoned might be poison itself. Most of it isn't, but I'd rather find that out with a test than with my own fingers." } },
       choices = {
         { text = "Better safe than sorry.", next = "BACK", reply = "Exactly, and two pairs of gloves are cheaper than a funeral. I learned that from a dwarf who didn't wear any.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "You'd learn more by taking risks.", next = "BACK", reply = "More, perhaps, and quicker, but I'd like to keep my fingers. Risks are for people with spare hands.", fx = { affinity = -1, align = { order = -1 } } },

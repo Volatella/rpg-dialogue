@@ -58,8 +58,8 @@ P:NPC {
           text = "Good evening, rather, though I keep saying good day out o' habit. The lamps are lit on the Bloodsail ships out past the heads, so I'm watching them while I can." },
       },
       again = {
-        { id = "h_again", text = "What else, then? Ask while the tide's slack, for I'll be busy when it turns." },
-        { id = "h_again2", text = "Go on, I've time for one more question, and maybe two if ye're quick about it." },
+        { id = "h_again", text = "The tide's slack, so I've a moment, but I'll be busy when it turns." },
+        { id = "h_again2", text = "I've time for one more question, and maybe two if ye're quick about it." },
         { id = "h_again_done", when = { questDone = Q_REWARD }, text = "Ask what ye like. Anyone who brought Wendel home can have my ear as long as they want it." },
       },
       choices = {
@@ -106,7 +106,7 @@ P:NPC {
     who_ship = {
       lines = { { id = "ws_default", text = "I won her in a wager with a goblin in Ratchet, who swore a gull could outfly a cannonball, and it couldn't. He's still sore about it, and he still says the gull wasn't trying." } },
       choices = {
-        { text = "Winning a ship on a bet is good seamanship.", next = "BACK", reply = "That's what I told him, though he called it robbery and a few other words besides. A captain who knows her cannon knows her odds, and that's seamanship enough.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "Winning a ship on a bet is good seamanship.", next = "BACK", reply = "I told him the same, though he called it robbery and a few other words besides. A captain who knows her cannon knows her odds, and that's seamanship enough.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Taking a man's ship over a silly bet? You should give it back.", next = "BACK", reply = "Give it back? He bet her fair, and he'd have taken my boots and my sword if the gull had won. Goblins understand a lost wager better than anyone.", fx = { align = { honor = 1 } } },
         { text = "Ha! Did the gull survive?", next = "BACK", fx = { affinity = 1, trait = { witty = 1 } } },
       },
@@ -135,8 +135,8 @@ P:NPC {
         { id = "cr_missing", when = { ["not"] = { questDone = Q_REWARD } }, text = "Ten hands aboard and one missing, which is one too many for my liking. They're good sailors, but they're quiet these days, and a quiet crew is a worried one." },
       },
       again = {
-        { id = "cr_again", text = "What else would ye know about my lot? I can talk about them till the tide comes in." },
-        { id = "cr_again2", text = "Ask on. They're a rough crowd, but they're mine." },
+        { id = "cr_again", text = "My lot? I can talk about them till the tide comes in." },
+        { id = "cr_again2", text = "They're a rough crowd, but they're mine, and I'll tell you more." },
       },
       choices = {
         { text = "Who's the man that's missing?", next = "crew_mathers", when = { ["not"] = { questDone = Q_REWARD } } },
@@ -293,8 +293,8 @@ P:NPC {
     },
     kurzen_quiet = {
       lines = {
-        { id = "kq_default", text = "Because a mercenary with a sword would only get Wendel's throat cut before the gate came down. What that camp needs is somebody quiet, who can slip in by night, open a lock and slip out again, and that sort is harder to find than gold." },
-        { id = "kq_rogue", when = { class = "ROGUE", ["not"] = { questDone = Q_REWARD } }, text = "Because a mercenary with a sword would only get Wendel's throat cut before the gate came down. What that camp needs is somebody quiet, and I'll say it plainly, {class}: someone very like you." },
+        { id = "kq_default", text = "Send a mercenary with a sword, and Wendel's throat is cut before the gate comes down. What that camp needs is somebody quiet, who can slip in by night, open a lock and slip out again. That sort's harder to find than gold." },
+        { id = "kq_rogue", when = { class = "ROGUE", ["not"] = { questDone = Q_REWARD } }, text = "Send a mercenary with a sword, and Wendel's throat is cut before the gate comes down. What that camp needs is somebody quiet, and I'll say it plainly, {class}: someone very like you." },
       },
       choices = { { text = "Let me ask you about something else, Captain.", next = "BACK", fx = { learn = { "kurzen" } } } },
     },
@@ -312,7 +312,7 @@ P:NPC {
     },
     q_offer2 = {
       big = true,
-      lines = { { id = "qo2_default", text = "Because a rogue's the only one who'll come back with him rather than a story about how brave they were. So tell me, {class}, would ye do this for coin, or because a man's in a cage?" } },
+      lines = { { id = "qo2_default", text = "Others come back with a story about how brave they were; a rogue comes back with the man. So tell me, {class}: would ye do this for coin, or because a man's in a cage?" } },
       choices = {
         { text = "A man's in a cage. That's reason enough.", next = "BACK", reply = "That's all I needed to hear, {class}. Get Wendel out and the whole crew will drink to ye for a month.", fx = { affinity = 2, align = { honor = 1 } } },
         { text = "For coin, Captain, and plenty of it.", next = "BACK", reply = "Coin I can manage, within reason, and the Raiders pay their debts. Just bring him back with all his fingers, because he needs them for the stew.", fx = { align = { honor = -1 } } },

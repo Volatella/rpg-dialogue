@@ -56,7 +56,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Someone who'll hold the ground while the rest of us do the burning. Skeletons and ghouls come in numbers out of Raven Hill, and they don't tire, so I need a fighter who doesn't either." } },
       choices = {
-        { text = "I'll hold the ground. Nothing gets past me to your people.", next = "BACK", reply = "Then you'll have a place in my household, and I'll trust you with the line. Don't make me regret it.", fx = { align = { honor = 1 } } },
+        { text = "I'll hold the ground. Nothing gets past me to your people.", next = "BACK", reply = "There's a place in my household for that, and I'll trust you with the line. Don't make me regret it.", fx = { align = { honor = 1 } } },
         { text = "I'll fight, but I won't die covering anyone's retreat.", next = "BACK", reply = "That's honest, and I'll remember it when I'm choosing who stands where. Fight, then, and we'll see.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind, Jonathan.", next = "BACK" },
       },
@@ -68,7 +68,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Living things, yes, and the worgs leave tracks a child could follow, while the dead all wander back toward Raven Hill sooner or later. Keep your {pet} on the near side of the lamps after dark, because the things out there take a beast first and its master after." },
       },
       choices = {
-        { text = "I'll track them to their lairs and finish them there.", next = "BACK", reply = "Then you'll be useful, and I'll put you on the long nights. Raven Hill first.", fx = { align = { honor = 1 } } },
+        { text = "I'll track them to their lairs and finish them there.", next = "BACK", reply = "Hunters are what I need. I'll put you on the long nights. Raven Hill first.", fx = { align = { honor = 1 } } },
         { text = "I'll track them, but I'll choose my own fights.", next = "BACK", reply = "That's fair, and I'll not force you. But some fights choose you, out there.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else, Jonathan.", next = "BACK" },
       },
@@ -118,7 +118,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Well? I haven't all night, and nobody in this house has." },
-        { id = "h_again2", text = "Ask, then, but be brief about it." },
+        { id = "h_again2", text = "Be brief about it, if there's more." },
       },
       choices = {
         { text = "What does your household do?", next = "hunt" },
@@ -165,7 +165,7 @@ P:NPC {
       },
       choices = {
         { text = "Including me.", next = "BACK", fx = { trait = { curious = 1 }, learn = { "worgen" } } },
-        { text = "I'll help you find out.", next = "BACK", reply = "Then you'll be one of the few I trust, and I'll not forget it. Start by watching.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll help you find out.", next = "BACK", reply = "Few earn my trust, and you'll be one of them, and I'll not forget it. Start by watching.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Hunting for traitors will tear Darkshire apart faster than any worgen.", next = "BACK", reply = "Maybe it will, but not knowing will do it slower and worse. I'll keep my list.", fx = { affinity = -1, align = { order = -1 } } },
         { text = "Who would help such things?", next = "wary_aid" },
       },
@@ -226,7 +226,7 @@ P:NPC {
     },
     priest_test = {
       lines = {
-        { id = "pt_default", text = "Then you'll have learned what the woods are, which is worth something, and Calor will say the words over you. He's better at it than he looks." },
+        { id = "pt_default", text = "At worst you'll have learned what the woods are, which is worth something, and Calor will say the words over you. He's better at it than he looks." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } } },
     },
@@ -239,7 +239,7 @@ P:NPC {
     paladin = {
       lines = { { id = "pa_default", text = "Many wear it, and few keep it on once the dead come close enough to smell. Ride out past Raven Hill with my household one night, and then tell me what you wear." } },
       choices = {
-        { text = "I'll ride, and the Light will ride with me.", next = "BACK", reply = "Then you'll find out what the Light does when the dead come close. I'll be watching.", fx = { affinity = 2, align = { light = 1 } } },
+        { text = "I'll ride, and the Light will ride with me.", next = "BACK", reply = "We'll see what the Light does when the dead come close. I'll be watching.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Faith or no faith, the dead fall to a hammer.", next = "BACK", reply = "They do, and I'll not argue. Come anyway, and bring the hammer.", fx = { align = { light = -1 } } },
       },
     },
@@ -247,7 +247,7 @@ P:NPC {
       big = true,
       lines = { { id = "wl_default", text = "My hunt is for the things your sort call up, so no, I don't think it could. Leave Darkshire with the same shadow you came in with, and we'll have no quarrel." } },
       choices = {
-        { text = "You fight fire with water. I fight it with fire.", next = "BACK", reply = "Then you'll burn more than the dead, warlock, and I'll be watching. Leave as you came.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "You fight fire with water. I fight it with fire.", next = "BACK", reply = "Fire burns more than the dead, warlock, and I'll be watching. Leave as you came.", fx = { affinity = -1, align = { light = -1 } } },
         { text = "Fair. I'll stay out of your way.", next = "BACK", reply = "That's all I ask, and we'll have no quarrel. Good evening.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -302,7 +302,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "I saw years of them, standing my post, and they don't stop coming. A shaman with steady nerves would be welcome on the line." } },
       choices = {
-        { text = "I'll stand on the line with you, Calor. I won't freeze.", next = "BACK", reply = "Then you'll be welcome, and I'll stand next to you. We hold together or not at all.", fx = { align = { honor = 1 } } },
+        { text = "I'll stand on the line with you, Calor. I won't freeze.", next = "BACK", reply = "Welcome, and I'll stand next to you. We hold together or not at all.", fx = { align = { honor = 1 } } },
         { text = "I'll hang back and strike from range. That's smarter.", next = "BACK", reply = "Smarter, aye, until the line breaks and you've nobody in front of you. Think on that.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -314,13 +314,13 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "That the worgs circle a post three times before they rush it, and the spiders hang their webs just above head height. Your {pet} watches the trees the way I used to, so trust it, because a beast's nose is better than any watchman's eyes out here." },
       },
       choices = {
-        { text = "I'll put those lessons to use and keep the roads safe.", next = "BACK", reply = "Then you'll be the first hunter I've told who listened. The roads need you.", fx = { align = { honor = 1 } } },
-        { text = "I'll put them to use for myself first.", next = "BACK", reply = "Then you'll keep yourself alive, at least. That's something.", fx = { align = { honor = -1 } } },
+        { text = "I'll put those lessons to use and keep the roads safe.", next = "BACK", reply = "You're the first hunter I've told who listened. The roads need you.", fx = { align = { honor = 1 } } },
+        { text = "I'll put them to use for myself first.", next = "BACK", reply = "Yourself first. Well, that keeps you alive, at least, and that's something.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else, Calor?", next = "BACK" },
       },
     },
     xrogue = {
-      lines = { { id = "xro_default", text = "Then you've the sense to stay alive, which puts you ahead of a fair few watchmen I've buried. Just know the dead at Raven Hill don't turn their backs, so you'll need another trick." } },
+      lines = { { id = "xro_default", text = "Smart. The sense to stay alive puts you ahead of a fair few watchmen I've buried. Just know the dead at Raven Hill don't turn their backs, so you'll need another trick." } },
       choices = {
         { text = "Then I'll face them like a soldier.", next = "BACK", reply = "Good, and you'll learn quick what that means. The dead don't play fair.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "There's always another trick.", next = "BACK", reply = "Maybe so, but you'll need one I haven't seen. Good luck to you.", fx = { align = { honor = -1 } } },
@@ -339,7 +339,7 @@ P:NPC {
       lines = { { id = "xlo_default", text = "Say that again in front of Jonathan and you'll have an arrow for an answer, friend. We lay the dead down, and we don't take them up again for ourselves, whatever they teach you in the cellars of Stormwind." } },
       choices = {
         { text = "You're right. The dead deserve their rest.", next = "BACK", reply = "That's right, and you'll stay welcome here for saying it. Keep whatever you practise away from them.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "Laid down or taken up, they're useful.", next = "BACK", reply = "Then you'd best leave Darkshire before Jonathan hears it. I'll not stop him.", fx = { align = { light = -1 } } },
+        { text = "Laid down or taken up, they're useful.", next = "BACK", reply = "Useful? You'd best leave Darkshire before Jonathan hears that. I'll not stop him.", fx = { align = { light = -1 } } },
         { text = "Have you seen anything strange out there?", next = "ravenhill" },
       },
     },
@@ -347,7 +347,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "When I was a boy it was Brightwood, and we picked mushrooms under trees that let the sun through. Something came over it years ago, and the old hands in the Watch will tell you the trees went dark first and the dead followed after." } },
       choices = {
-        { text = "Then the Watch must hold until the forest can be healed.", next = "BACK", reply = "That's what we're doing, and it's slow work. I'm glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then the Watch must hold until the forest can be healed.", next = "BACK", reply = "We're holding, and it's slow work. I'm glad you see it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "Burn the dark trees out and let something new grow.", next = "BACK", reply = "Burn the forest? Half the town would go with it. I'll hold the line.", fx = { align = { order = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -372,8 +372,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Have you ever swung a blade at something that swung back? Spirits won't save you if you freeze when the dead come." },
       },
       again = {
-        { id = "h_again", text = "What else? Talk fast, because I'm due back out." },
-        { id = "h_again2", text = "Go on; I'm sharpening, and I can listen and sharpen at the same time." },
+        { id = "h_again", text = "Talk fast, because I'm due back out." },
+        { id = "h_again2", text = "I'm sharpening, but I can listen and sharpen at the same time." },
       },
       choices = {
         { text = "They say you left the Night Watch.", next = "watch" },
@@ -395,7 +395,7 @@ P:NPC {
       },
     },
     cl_beast = {
-      lines = { { id = "clb_default", text = "Because it knows what they are better than we do. I've seen hounds of the Night Watch whine and hide under the carts when the worgen howled, and I've never seen a beast that wanted to fight one, so keep your {pet} close and don't send it into the trees ahead of you." } },
+      lines = { { id = "clb_default", text = "Watch the Night Watch hounds when the worgen howl: they whine and crawl under the carts. Your beast knows what those things are better than we do, and I've never seen one that wanted to fight them. Keep your {pet} close, and don't send it into the trees ahead of you." } },
       choices = {
         { text = "Then I'll trust my beast's instincts.", next = "BACK", reply = "Good. In Duskwood the beast's nose is worth more than any watchman's eyes.", fx = { align = { order = -1 } } },
         { text = "It'll fight when I tell it to.", next = "BACK", reply = "It will, I expect, but it won't thank you for it, and neither will its hide.", fx = { align = { order = 1 } } },
@@ -506,7 +506,7 @@ P:NPC {
       choices = { { text = "Lead on.", next = "BACK", fx = { affinity = 2, standing = { darkshire = 1 }, learn = { "carevins" } } } },
     },
     warrior = {
-      lines = { { id = "wa_default", text = "Then you know the difference between standing a post and walking into the trees after what's beyond it. I did the first for six years, and the Carevins taught me the second in a month." } },
+      lines = { { id = "wa_default", text = "You know the difference between standing a post and walking into the trees after what's beyond it. I did the first for six years, and the Carevins taught me the second in a month." } },
       choices = {
         { text = "Which was harder?", next = "watch" },
         { text = "I would rather hear about something else.", next = "BACK" },
@@ -573,7 +573,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Oh, plenty, and I've read each family's papers twice over. The Ebonlockes held this town against trolls long before the Watch existed, and most of them died with a sword in their hand, which the records consider very proper." } },
       choices = {
         { text = "Then I'll try to earn a line in your histories.", next = "BACK", reply = "Then do something proper and memorable, and I'll write it neatly. A sword in hand, ideally.", fx = { align = { order = 1 } } },
-        { text = "Histories are for the dead. I'd rather stay out of them.", next = "BACK", reply = "Then you'll be a footnote at best, and I'll spell your name wrong. Suit yourself.", fx = { align = { order = -1 } } },
+        { text = "Histories are for the dead. I'd rather stay out of them.", next = "BACK", reply = "A footnote at best, and I'll spell your name wrong. Suit yourself.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Sirra.", next = "BACK" },
       },
     },
@@ -593,14 +593,14 @@ P:NPC {
       lines = { { id = "xro_default", text = "Easy to take and impossible to find again, since I'm the only one who knows where anything is. If you steal a page from this pile, you'll have stolen the one thing in Darkshire nobody else wants." } },
       choices = {
         { text = "Your papers are safe. Knowledge belongs to its keeper.", next = "BACK", reply = "Thank you. I'll note that you said so, in ink, in case you ever forget.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "Knowledge is always worth stealing, scholar.", next = "BACK", reply = "Then you'll steal the one thing in Darkshire nobody else wants. Good luck selling it.", fx = { align = { honor = -1 } } },
+        { text = "Knowledge is always worth stealing, scholar.", next = "BACK", reply = "Steal away, then. Good luck selling the one thing in Darkshire nobody else wants.", fx = { align = { honor = -1 } } },
         { text = "What's the oldest thing you have?", next = "oldest" },
       },
     },
     xlock = {
       lines = { { id = "xlo_default", text = "Morbent Fel isn't history yet, more's the pity; he's current events. But the older records speak of others who meddled with the dark in these woods long before Darkshire had a council, and none of them ended well." } },
       choices = {
-        { text = "Their mistakes were ignorance. I'll do better.", next = "BACK", reply = "That's what they all wrote, my dear, and I've their last entries. Do read them first.", fx = { align = { light = -1 } } },
+        { text = "Their mistakes were ignorance. I'll do better.", next = "BACK", reply = "They all wrote that, my dear, and I've their last entries. Do read them first.", fx = { align = { light = -1 } } },
         { text = "Then I'll learn from their ends and stay careful.", next = "BACK", reply = "Wise, and I'll show you the ends, if you like. They're instructive.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Tell me Darkshire's history.", next = "history" },
       },
@@ -648,7 +648,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes? Another question? Splendid, since questions are the only thing in this town that keep." },
-        { id = "h_again2", text = "Go on; I've lost my place anyway." },
+        { id = "h_again2", text = "I've lost my place anyway, so carry on." },
       },
       choices = {
         { text = "What's the saddest story in your books?", next = "morgan" },
@@ -784,7 +784,7 @@ P:NPC {
     },
     lordaeron = {
       lines = {
-        { id = "lo_default", text = "Then you came home the way Morgan Ladimore did, from a war in the north to a town full of graves. Did you come home to anything?" },
+        { id = "lo_default", text = "You came home the way Morgan Ladimore did, from a war in the north to a town full of graves. Did you come home to anything?" },
       },
       choices = {
         { text = "Nothing that was still standing.", next = "BACK", fx = { affinity = 2 } },
@@ -927,8 +927,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, out in the dark with me! Do your spirits ever look at the stars? Twenty minutes of open sky here is a gift." },
       },
       again = {
-        { id = "h_again", text = "What else? Be quick, if there's cloud coming." },
-        { id = "h_again2", text = "Go on, go on, I'm only polishing a lens, and I'm always polishing a lens." },
+        { id = "h_again", text = "Be quick, if there's cloud coming." },
+        { id = "h_again2", text = "I'm only polishing a lens, and I'm always polishing a lens." },
       },
       choices = {
         { text = "That contraption looks half built.", next = "device" },
@@ -1124,7 +1124,7 @@ P:NPC {
       lines = { { id = "xro_default", text = "Ah, now that's a secret, my favourite, and even a quiet one like you won't sneak it out of my kitchen. Let's say it's mostly meat and a little bit of courage, and leave it there." } },
       choices = {
         { text = "Keep your secret, Grual. I'd rather eat it than know it.", next = "BACK", reply = "Bless you, my favourite, and I'll let you guess at the courage part. Most get it wrong.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I'll find out the next time you're asleep.", next = "BACK", reply = "Then you'll find me asleep on the recipe, and I snore. Good luck, my favourite.", fx = { align = { honor = -1 } } },
+        { text = "I'll find out the next time you're asleep.", next = "BACK", reply = "Try it. I sleep on the recipe, and I snore. Good luck, my favourite.", fx = { align = { honor = -1 } } },
         { text = "Is there a secret, then?", next = "secret" },
       },
     },
@@ -1174,8 +1174,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! My favourite customer! Sit down, eat; my kitchen's the warmest place in Darkshire, spirits or no." },
       },
       again = {
-        { id = "h_again", text = "What else? Taste this while you think, and no, don't ask what it is." },
-        { id = "h_again2", text = "Go on! The pot needs stirring, and I need talking to." },
+        { id = "h_again", text = "Taste this while you think, and no, don't ask what it is." },
+        { id = "h_again2", text = "The pot needs stirring, and I need talking to!" },
       },
       choices = {
         { text = "What's in the crab cakes?", next = "secret" },
@@ -1391,7 +1391,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Stand in the square where people can see you, for a start, so they believe Stormwind still remembers them. Then go and do something about Raven Hill, so they've a reason to go on believing it." } },
       choices = {
-        { text = "I'll stand for Stormwind, even if Stormwind's been slow.", next = "BACK", reply = "Then you'll do more for Stormwind's name than the House has. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll stand for Stormwind, even if Stormwind's been slow.", next = "BACK", reply = "That's more than the House has done for Stormwind's name. Thank you.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'm not here for Stormwind. I'm here for Darkshire.", next = "BACK", reply = "That's all Darkshire wants, and it's more than Stormwind gives. Thank you.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Councilman?", next = "BACK" },
       },
@@ -1427,7 +1427,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Next item, then, and you understand I'm putting all this in the minutes." },
-        { id = "h_again2", text = "Go on. The council's in recess, as it always seems to be, lately." },
+        { id = "h_again2", text = "Council's in recess, as it always seems to be lately." },
       },
       choices = {
         { text = "You don't sound fond of Stormwind.", next = "stormwind" },
@@ -1495,7 +1495,7 @@ P:NPC {
         { id = "ws_default", text = "Jurisdiction, they said. He eats their bread in their Stockade, while the families here still can't stand at a grave without wondering if it's empty." },
       },
       choices = {
-        { text = "Someone should finish what you started.", next = "BACK", reply = "Then you'll have my blessing, and my letters, for whatever they're worth. Mind the law.", fx = { affinity = 2, align = { order = -1 } } },
+        { text = "Someone should finish what you started.", next = "BACK", reply = "My blessing goes with you, and my letters, for whatever they're worth. Mind the law.", fx = { affinity = 2, align = { order = -1 } } },
         { text = "The law is the law.", next = "BACK", reply = "It is, and I've read it twice. It still feels like a lie.", fx = { affinity = -1, align = { order = 2 } } },
       },
     },
@@ -1598,7 +1598,7 @@ P:NPC {
   nodes = {
     dd_stitches_t = {
       lines = {
-        { id = "dd_stitches_t_a", text = "Then you saw it closer than I ever want to, and I'm glad it was you and not me. I heard it once from the window, walking past in the fog and dragging that great hook, and I didn't sleep for three nights afterwards." },
+        { id = "dd_stitches_t_a", text = "You saw it closer than I ever want to, and I'm glad it was you and not me. I heard it once from the window, walking past in the fog and dragging that great hook, and I didn't sleep for three nights afterwards." },
       },
       choices = {
         { text = "Whoever stitched it together is still out there somewhere.", next = "dd_stitches_t2" },
@@ -1615,7 +1615,7 @@ P:NPC {
 
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because things outside can see you framed in it, and they come. Your spirits might see them coming, but I'd still rather you stepped inside." } },
+      lines = { { id = "xdsham_default", text = "Close those shutters, would you? Things outside can see you framed in a lit window, and they come. Your spirits might see them coming, but I'd still rather you stepped inside." } },
       choices = {
         { text = "Then I'll keep away from the door, Trelayne. Caution is wise.", next = "BACK", reply = "Wise of you. The last guest who stood at that door to listen came away with a scar he still won't talk about.", fx = { align = { order = 1 } } },
         { text = "Let them come. I'm not afraid of the dark.", next = "BACK", reply = "Then don't stand in my doorway while you're not afraid. Sit by the fire, please.", fx = { align = { order = -1 } } },
@@ -1678,10 +1678,10 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because the worgen come right up to the edge of town on a clear night, and the dead walk the road from Raven Hill, and neither one knocks first. I've lost two guests who thought the stars were worth looking at, and I'll not lose a third." } },
+      lines = { { id = "xdruid_default", text = "I've lost two guests who thought the stars were worth looking at, and I'll not lose a third. On a clear night the worgen come right up to the edge of town, and the dead walk the road from Raven Hill, and neither one knocks first." } },
       choices = {
         { text = "Your rules keep people alive. I'll keep to them.", next = "BACK", reply = "Thank you, and you'll be welcome back. Not everyone listens.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "A night elf belongs under the stars, whatever walks.", next = "BACK", reply = "Then you'll belong under them alone, I'm afraid. Mind the worgen.", fx = { align = { order = -1 } } },
+        { text = "A night elf belongs under the stars, whatever walks.", next = "BACK", reply = "Under them alone, I'm afraid, out here. Mind the worgen.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1731,7 +1731,7 @@ P:NPC {
     },
     sleep_shutters = {
       lines = {
-        { id = "ss_default", text = "Because something out there calls names on some nights. Never open a shutter because you heard yours, because nobody you'd want is calling." },
+        { id = "ss_default", text = "Some nights, something out there calls names. Never open a shutter because you heard yours. Nobody you'd want is calling." },
       },
       choices = { { text = "I'll remember that.", next = "BACK", fx = { trait = { cautious = 1 } } } },
     },
@@ -1823,7 +1823,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "You oil it every night, because Duskwood's damp eats steel faster than the ghouls eat flesh, and you sharpen it after every fight whether it needs it or not. Gavin will sell you the blade and Morg the plate, but the care is on you." } },
       choices = {
-        { text = "I'll oil it every night, Clarise. My life hangs on it.", next = "BACK", reply = "That's what I like to hear, and your gear will last for it. Oil every night.", fx = { align = { order = 1 } } },
+        { text = "I'll oil it every night, Clarise. My life hangs on it.", next = "BACK", reply = "Exactly right, and your gear will last for it. Oil every night.", fx = { align = { order = 1 } } },
         { text = "I'll just buy new when it rusts. Oiling's a bore.", next = "BACK", reply = "Coin runs out faster than you'd think, friend. Look after your steel.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Clarise?", next = "BACK" },
       },
@@ -1836,7 +1836,7 @@ P:NPC {
       },
       choices = {
         { text = "One good arrow, cleanly placed. That's how I hunt.", next = "BACK", reply = "That's how it's done, and the worgs will learn to fear your quiver. Right behind the shoulder, every time.", fx = { align = { honor = 1 } } },
-        { text = "I'll take three soft ones. Quantity wins most fights.", next = "BACK", reply = "Then you'll be back for more, and I'll be glad of the custom. Mind the worgs.", fx = { align = { honor = -1 } } },
+        { text = "I'll take three soft ones. Quantity wins most fights.", next = "BACK", reply = "Three soft ones it is. You'll be back for more, and I'll be glad of the custom. Mind the worgs.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you, Clarise.", next = "BACK" },
       },
     },
@@ -1844,12 +1844,12 @@ P:NPC {
       lines = { { id = "xro_default", text = "Every blade needs the hammer, whatever size it ends up, and a dagger you didn't beat out properly will snap in a worgen's ribs. Stand back from the sparks and watch how it's done." } },
       choices = {
         { text = "I'll learn it properly, then.", next = "BACK", reply = "Good. Stand back from the sparks, and watch my hands, not the blade.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll take whatever's sharp and go.", next = "BACK", reply = "Then you'll snap it in a worgen's ribs and come limping back to my bench, and I'll say I told you so.", fx = { align = { order = -1 } } },
+        { text = "I'll take whatever's sharp and go.", next = "BACK", reply = "Go on, then. You'll snap it in a worgen's ribs and come limping back to my bench, and I'll say I told you so.", fx = { align = { order = -1 } } },
         { text = "How's the work these days?", next = "work" },
       },
     },
     xmage = {
-      lines = { { id = "xma_default", text = "Then you need a carpenter, not a Gnarltree, though if you've any sense you'll wear a bit of mail under that robe. The worgen don't care how clever you are when they're chewing on you." } },
+      lines = { { id = "xma_default", text = "You need a carpenter, not a Gnarltree, though if you've any sense you'll wear a bit of mail under that robe. The worgen don't care how clever you are when they're chewing on you." } },
       choices = {
         { text = "Robes are the discipline of my craft.", next = "BACK", reply = "Discipline won't stop a bite. Mail under the robe, or don't come crying.", fx = { align = { order = 1 } } },
         { text = "Fine, mail under the robe. Survival comes first.", next = "BACK", reply = "Now you're talking sense. I've mended too many robes with holes where the teeth went in.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1870,7 +1870,7 @@ P:NPC {
       lines = { { id = "xapala_default", text = "I could, and better you learn than walk in here every week with a cracked haft. The dead are hard on a mace, harder than living bone, and a hammer that breaks out past the lamps is no use to anyone." } },
       choices = {
         { text = "Teach me properly, then, the slow way.", next = "BACK", reply = "Good. Patience first, then, and we'll start with the whetstone before the steel.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "I'll just buy a new one when it breaks.", next = "BACK", reply = "Then you'll keep buying and I'll keep selling, and only one of us will be happy about it.", fx = { align = { order = -1 } } },
+        { text = "I'll just buy a new one when it breaks.", next = "BACK", reply = "Fine by me. I'll keep selling and you'll keep buying, and only one of us will be happy about it.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else, Clarise?", next = "BACK" },
       },
     },

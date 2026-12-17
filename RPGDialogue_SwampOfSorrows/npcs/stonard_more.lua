@@ -38,14 +38,14 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Stones don't think much, but the people who built them did, and they'd have been as puzzled as I am. Still, the Horde's made a home out of stranger things than you, so I'd not worry about the stones." } },
       choices = {
-        { text = "The Horde's my home too. I'll serve it.", next = "BACK", reply = "Then you're home, and welcome. There's plenty to serve here, and most of it's wet.", fx = { align = { order = 1 } } },
+        { text = "The Horde's my home too. I'll serve it.", next = "BACK", reply = "You're home, and welcome. There's plenty to serve here, and most of it's wet.", fx = { align = { order = 1 } } },
         { text = "I serve the Light first. The Horde comes second.", next = "BACK", reply = "The Light first, is it? Then I'll hope the two never pull different ways while you're on my walls.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because we're close enough to the Blasted Lands to smell them, and the demons that still wander out there don't care whose stones these are. These old walls were built to hold, and a warrior on top of them makes them hold a good deal better." } },
+      lines = { { id = "xwarcl_default", text = "Smell that on the south wind? That's the Blasted Lands, and the demons that still wander out there don't care whose stones these are. These old walls were built to hold. A warrior on top of them makes them hold a good deal better." } },
       choices = {
         { text = "I'll stand on the walls and keep them safe.", next = "BACK", reply = "Good. A wall's only as good as the grunt on it, and I've too few.", fx = { align = { order = 1 } } },
         { text = "I'd rather go out and meet the demons than wait for them.", next = "BACK", reply = "Meet them, then, and I'll keep the gate open for whatever's left of you. Bring back word, at least.", fx = { align = { order = -1 } } },
@@ -134,7 +134,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I've got the time, which is the one thing Stonard has more of than mud and honor." },
-        { id = "h_again2", text = "Go on, ask. The mud isn't going anywhere, and neither am I." },
+        { id = "h_again2", text = "The mud isn't going anywhere, and neither am I." },
       },
       choices = {
         { text = "What would these old stones say, if they could speak?", next = "xhsham", when = { class = "SHAMAN" } },
@@ -177,7 +177,7 @@ P:NPC {
     },
     tokkar_beach = {
       lines = {
-        { id = "tb_default", text = "Because something keeps coming up out of the sea at that beach, and every soldier he has is watching the water. A cook who has to stand guard doesn't have time to wrestle crocolisks too." },
+        { id = "tb_default", text = "Go down to that beach and see for yourself. Something keeps coming up out of the sea, and every soldier he has is watching the water. A cook who has to stand guard doesn't have time to wrestle crocolisks too." },
       },
       choices = { { text = "Then I'll bring his meat.", next = "BACK", fx = { affinity = 2, standing = { stonard = 1 } } } },
     },
@@ -337,7 +337,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhcast_default", text = "Mostly crates for Greshka that rattle when nobody's touching them, and the riders hate every one. I fly them anyway, wrapped in oilcloth against the wet, though I sometimes wonder whether it's the wet I'm keeping out or whatever's in there." } },
       choices = {
-        { text = "Rules are rules. Fly them and don't ask.", next = "BACK", reply = "That's what I do, mostly, and I sleep fine. The crates are Greshka's business.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Rules are rules. Fly them and don't ask.", next = "BACK", reply = "I do, mostly, and I sleep fine. The crates are Greshka's business.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'd open one and look, rules or no rules.", next = "BACK", reply = "Open one? Then you'll answer to Greshka, and I'd not wish that on anyone. Leave them shut.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
@@ -474,7 +474,7 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "I think you're a contradiction with a hammer. Your Light burned the dead when they first rose, and now it lives in one of them, and my books have nothing to say about that, which is rare and annoying." } },
       choices = {
-        { text = "Even a pact with a demon should be honoured to the letter.", next = "BACK", reply = "Then you understand demons better than most. They keep every word, and they expect the same.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Even a pact with a demon should be honoured to the letter.", next = "BACK", reply = "You understand demons better than most. They keep every word, and they expect the same.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "A bargain with a demon is only for fools who keep it.", next = "BACK", reply = "Break one and see what comes to collect. I will not be standing near you when it does.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Contradiction or not, the Light chose me.", next = "BACK", reply = "Chose you, did it? Then it has stranger taste than I thought. I'll be watching.", fx = { align = { light = 1 } } },
         { text = "The Light's just power, like your books. I use it.", next = "BACK", reply = "Power, aye, and you're the first paladin to admit it. We'll get along, I think.", fx = { align = { light = -1 } } },
@@ -504,7 +504,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because the Warchief allows it, and because warlocks know things your elements never will. Thrall's people can talk to the wind all they like, but when a demon walks out of the Blasted Lands, it's my customers who'll know its name." } },
+      lines = { { id = "xhsham_default", text = "The Warchief allows it, shaman, and warlocks know things your elements never will. Thrall's people can talk to the wind all they like, but when a demon walks out of the Blasted Lands, it's my customers who'll know its name." } },
       choices = {
         { text = "The Warchief allows it, so I'll respect his word.", next = "BACK", reply = "Respect it, then, and I'll respect you. The Warchief's word is enough for now.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "The Warchief is wrong to allow it, and someone should say so.", next = "BACK", reply = "Say it, then, to his face. I'll be here selling books when you come back.", fx = { align = { order = -1 } } },
@@ -543,7 +543,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because every word in them is about binding something that never asked to be bound, and your people spend their lives letting things go. I don't apologize for it, druid, but I don't pretend it's kind, either." } },
+      lines = { { id = "xdruid_default", text = "Read one of them, druid. Every word is about binding something that never asked to be bound, and your people spend their lives letting things go. I don't apologize for it, but I don't pretend it's kind, either." } },
       choices = {
         { text = "Binding the unwilling is a crime against nature, Greshka.", next = "BACK", reply = "A crime? Maybe, druid, but the Horde lives because of crimes like it. I don't apologise.", fx = { align = { light = 1 } } },
         { text = "Power is power. A warlock knows it, even if a druid won't.", next = "BACK", reply = "A warlock knows it, aye. Druids let things go; we hold on. Both have their uses.", fx = { affinity = 1, align = { light = -1 } } },
@@ -567,7 +567,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "You're no warlock, and the Light on you makes my books itch. A Forsaken paladin, of all things, so what do you want?" },
       },
       again = {
-        { id = "h_again", text = "What else? Be brief, because my patience is shorter than the swamp's summer." },
+        { id = "h_again", text = "Be brief, because my patience is shorter than the swamp's summer." },
         { id = "h_again2", text = "You're still here, so ask your question." },
       },
       choices = {
@@ -594,13 +594,13 @@ P:NPC {
       },
       choices = {
         { text = "Demons should be mastered, not taught.", next = "BACK", reply = "Mastered, aye, and taught to be mastered. That's what the books are for.", fx = { align = { light = -1 } } },
-        { text = "Demons shouldn't be in Horde hands at all.", next = "BACK", reply = "Then you'll not like my shop, and I'll not like you. The Warchief allows it.", fx = { align = { light = 1 }, affinity = -2 } },
+        { text = "Demons shouldn't be in Horde hands at all.", next = "BACK", reply = "You'll not like my shop, and I'll not like you. The Warchief allows it.", fx = { align = { light = 1 }, affinity = -2 } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     why = {
       lines = {
-        { id = "wh_default", text = "Because the Dark Portal is just south of here, and the warlocks who come to study it need what I sell. They all want to stand where the old Horde opened the way, as if the stones would teach them something." },
+        { id = "wh_default", text = "Look south, friend. The Dark Portal is just down the road, and the warlocks who come to study it need what I sell. They all want to stand where the old Horde opened the way, as if the stones would teach them something." },
       },
       choices = {
         { text = "Do the stones teach them anything?", next = "why_stones" },
@@ -770,7 +770,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "More questions? Swing a blade while you ask them, because deeds count here, not words." },
-        { id = "h_again2", text = "What else? The yard's waiting." },
+        { id = "h_again2", text = "The yard's waiting. Speak." },
       },
       choices = {
         { text = "You've fought the Alliance yourself, then?", next = "dd_honor", when = { faction = "Horde", honorKills = { min = 100 } } },
@@ -816,7 +816,7 @@ P:NPC {
     },
     mud = {
       lines = {
-        { id = "mu_default", text = "Because the enemy won't wait for dry ground. Ogres from the Blasted Lands, trolls from the temple, crocolisks from everywhere, and all of them come at you when you're up to your knees." },
+        { id = "mu_default", text = "Dry ground? The enemy won't wait for it. Ogres from the Blasted Lands, trolls from the temple, crocolisks from everywhere, and all of them come at you when you're up to your knees." },
       },
       choices = {
         { text = "That's harsh training.", next = "mud_harsh" },

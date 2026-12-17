@@ -66,8 +66,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quietly." },
-        { id = "h_again2", text = "Go on. I've a student waiting, but she can practise patience." },
-        { id = "h_again3", text = "What else do you want to know? I'll tell you what I can and nothing that would cost me." },
+        { id = "h_again2", text = "I've a student waiting, but she can practise patience." },
+        { id = "h_again3", text = "Want to know more? I'll tell you what I can and nothing that would cost me." },
       },
       choices = {
         { text = "What is it you send your students to Stormwind for?", next = "behest" },
@@ -96,7 +96,7 @@ P:NPC {
     },
     behest_why = {
       lines = {
-        { id = "bw_default", text = "Because the Alliance is the humans' table, and if we don't sit at it, they'll carve the meal without us. So I send my best to sit there, and I tell each one to smile and to count the spoons." },
+        { id = "bw_default", text = "An empty chair at the humans' table is a meal carved without us, and the Alliance is very much their table. So I send my best to sit there, and I tell each one to smile and to count the spoons." },
       },
       choices = {
         { text = "That's wise. Watch your allies as closely as your enemies.", next = "BACK", reply = "Now you're thinking like one of mine. Smile at the table, count the knives on it, and never sit with your back to the door.", fx = { align = { honor = -1 } } },
@@ -336,8 +336,8 @@ P:NPC {
           text = "I've been thinking about what you said, and I've started telling the dwarves who come here where the roots run, so they can go around them. Two of them listened, which is two more than I expected." },
       },
       again = {
-        { id = "h_again", text = "What else? Speak up; the ferns don't mind." },
-        { id = "h_again2", text = "Go on, then. I've a tray of seedlings that wants turning, but it can wait." },
+        { id = "h_again", text = "Louder is fine; the ferns don't mind." },
+        { id = "h_again2", text = "I've a tray of seedlings that wants turning, but it can wait." },
         { id = "h_again3", text = "Something more? Ask while I'm in a patient mood." },
       },
       choices = {
@@ -381,7 +381,7 @@ P:NPC {
       choices = {
         { text = "What did they do to you?", next = "dwarves_grove" },
         { text = "They're our allies. You'd do well to remember it.", next = "BACK", reply = "I remember it every time I see their lanterns in Darkshore. Remembering it does not mean I have to like what they do with their spades.", fx = { align = { order = 1 } } },
-        { text = "The land should come before any alliance.", next = "BACK", reply = "Then you understand what Tyrande sometimes forgets in the war council. Alliances end, but the land is still there after them.", fx = { align = { order = -1 } } },
+        { text = "The land should come before any alliance.", next = "BACK", reply = "Tyrande sometimes forgets that in the war council. Alliances end, but the land is still there after them.", fx = { align = { order = -1 } } },
       },
     },
     dwarves_grove = {

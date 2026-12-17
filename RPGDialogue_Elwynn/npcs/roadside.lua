@@ -119,8 +119,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! I've odds and ends in my pack, and I know every danger on every road. Want to hear about them?" },
       },
       again = {
-        { id = "h_again", text = "What else? My feet need the rest anyway." },
-        { id = "h_again2", text = "Ask away, ask away. Talking's free, even if the goods aren't." },
+        { id = "h_again", text = "Sit a spell and ask, then. My feet need the rest anyway." },
+        { id = "h_again2", text = "Talking's free, my friend, even if the goods aren't." },
       },
       choices = {
         { text = "Let's see what you carry.", next = "BUSINESS" },

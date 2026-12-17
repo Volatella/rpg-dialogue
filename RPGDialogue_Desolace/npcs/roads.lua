@@ -24,7 +24,7 @@ P:NPC {
         { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "From the ridges on the north side, mostly, where the ground's high and the sun's at their backs. And keep {pet} away from the kodos' heels, friend, because a kodo spooked by a beast can kick a wagon over, and I've the bills to prove it." },
       },
       choices = {
-        { text = "I'll warn you first and fight second. The caravan comes first.", next = "BACK", reply = "That's what I want to hear, friend, because a warning on time saves more kodos than any arrow ever has.", fx = { align = { honor = 1 } } },
+        { text = "I'll warn you first and fight second. The caravan comes first.", next = "BACK", reply = "Spoken like a caravan hand, friend, because a warning on time saves more kodos than any arrow ever has.", fx = { align = { honor = 1 } } },
         { text = "I'd rather pick off centaurs than mind your wagons.", next = "BACK", reply = "Pick off all you like, friend, but if the wagons burn while you're up on the ridge, you'll walk to Feralas.", fx = { align = { honor = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -59,7 +59,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapriest_default", text = "Stubbornness and pay, mostly, and knowing that the caravan doesn't stop for anybody. The Kolkar and the Magram both reckon a kodo train is a gift on legs, so my folk pray in their own fashion, which is loudly and with a crossbow handy." } },
       choices = {
-        { text = "Faith steadies the hand better than coin. I'll pray with them.", next = "BACK", reply = "Then you'll be welcome at the evening fire, friend, because the drivers could use a bit of steadying.", fx = { align = { light = 1 } } },
+        { text = "Faith steadies the hand better than coin. I'll pray with them.", next = "BACK", reply = "You'll be welcome at the evening fire, friend, because the drivers could use a bit of steadying.", fx = { align = { light = 1 } } },
         { text = "A crossbow answers faster than any prayer. Keep them armed.", next = "BACK", reply = "They're armed, believe me, but a crossbow and a prayer together never hurt anybody on this road.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else, Cork.", next = "BACK" },
       },
@@ -89,7 +89,7 @@ P:NPC {
         { id = "h_roguecl", when = { class = "ROGUE" }, text = "You've got a rogue's way of walking, friend, and I'll say this once: the cargo's counted, so if anything goes missing, I'll know whose boots to check." },
         { id = "h_magecl", when = { class = "MAGE" }, text = "A mage on the road! If you can freeze a centaur in its tracks, you can walk at the front with me, and I'll even let you pick the song." },
       },
-      again = { { id = "h_again", text = "What else? Talk fast, the next ridge is a bad one." }, { id = "h_again2", text = "Ask away, but keep one eye on the hills." } },
+      again = { { id = "h_again", text = "Talk fast; the next ridge is a bad one." }, { id = "h_again2", text = "Keep one eye on the hills while we talk." } },
       choices = {
         { text = "Are your kodos treated well, Cork?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Someone's been hitting this caravan hard.", next = "b1_1" },
@@ -185,10 +185,10 @@ P:NPC {
   nodes = {
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because the back is where the slow kodos walk and the cargo's heaviest, and they've worked that out as well as I have. A warrior at the tail who doesn't chase them into the hills is worth more to me than three who do." } },
+      lines = { { id = "xwarcl_default", text = "Slow kodos, heavy cargo, that's the tail of any caravan, and they've worked that out as well as I have. A warrior at the back who doesn't chase them into the hills is worth more to me than three who do." } },
       choices = {
         { text = "I'll hold the tail. Chasing them is what they want.", next = "BACK", reply = "That's the guard I've been looking for, and the drivers at the back will sleep easier knowing you're there.", fx = { align = { order = 1 } } },
-        { text = "If they run, I'll run them down. Let them learn.", next = "BACK", reply = "Then you'll leave the tail open while you're gone, and that's when the next band hits us, every time.", fx = { align = { order = -1 } } },
+        { text = "If they run, I'll run them down. Let them learn.", next = "BACK", reply = "And leave the tail open while you're gone? That's when the next band hits us, every time.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -226,7 +226,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "We do, from the Kolkar mostly, and from the odd pack of hyenas that think the kodos are dinner. Cork wants me to pay guards by the centaur killed, but I'd rather pay by the wagon that arrives whole, because that's the number that matters." } },
       choices = {
-        { text = "Pay by the wagon. Protecting people is the point.", next = "BACK", reply = "That's what I've been telling Cork, and it's nice to have someone say it back to me.", fx = { align = { light = 1 } } },
+        { text = "Pay by the wagon. Protecting people is the point.", next = "BACK", reply = "I've been telling Cork so, and it's nice to have someone say it back to me.", fx = { align = { light = 1 } } },
         { text = "Pay by the kill. Fewer centaur means safer roads.", next = "BACK", reply = "Fewer centaur, maybe, but a guard paid by the kill wanders off chasing ears, and the wagons pay for it.", fx = { align = { light = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -242,7 +242,7 @@ P:NPC {
     },
     xapriest = {
       big = true,
-      lines = { { id = "xapriest_default", text = "More than Cork admits, because he's taken two arrows on this route and called both of them scratches. I keep bandages on the ledger as an expense, and every time I use one, I write the reason beside it, so I can prove to him later that I was right." } },
+      lines = { { id = "xapriest_default", text = "Oh, he'll say never, but he's taken two arrows on this route and called both of them scratches. I keep bandages on the ledger as an expense, and every time I use one, I write the reason beside it, so I can prove to him later that I was right." } },
       choices = {
         { text = "I'll patch up anyone on the caravan, guard or kodo.", next = "BACK", reply = "Thank you, friend, and you'll find the drivers are very good patients, unlike my brother.", fx = { align = { light = 1 } } },
         { text = "If Cork wants to bleed, that's his choice to make.", next = "BACK", reply = "It's his choice, but I'm the one who writes it down, so I'll keep the bandages close all the same.", fx = { align = { light = -1 } } },
@@ -253,7 +253,7 @@ P:NPC {
       big = true,
       lines = { { id = "xmage_default", text = "It would! I'd have to write it in, and then who paid for it, and then what it's worth, and conjured water is worth nothing once it's gone. Still, if a kodo's dying of thirst halfway to Feralas, I'll take the ruined page." } },
       choices = {
-        { text = "Then the kodos come first, and your ledger second.", next = "BACK", reply = "Then you'll get along with the drivers just fine, because they'd say the same and never mind the book.", fx = { align = { light = 1 } } },
+        { text = "Then the kodos come first, and your ledger second.", next = "BACK", reply = "The drivers would say the same and never mind the book, so you'll get along with them just fine.", fx = { align = { light = 1 } } },
         { text = "Conjured water is worth something. Charge for it.", next = "BACK", reply = "I'll try, but Cork would say it's priceless and refuse to charge, so we'll argue about it on the road.", fx = { align = { light = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -276,7 +276,7 @@ P:NPC {
         { id = "h_apriest", when = { class = "PRIEST", faction = "Alliance" }, text = "A priest! Good, because if anything goes wrong between here and Feralas, you're the closest thing to a healer this caravan has ever had." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage. Don't conjure anything into my wagons, please, because I count every crate and a crate of water that wasn't there yesterday ruins a whole page of the ledger." },
       },
-      again = { { id = "h_again", text = "Anything else, friend? Make it quick, the ledger's open and every minute it sits there it's losin' me money." }, { id = "h_again2", text = "Go on, I'm listening, and counting." } },
+      again = { { id = "h_again", text = "Anything else, friend? Make it quick, the ledger's open and every minute it sits there it's losin' me money." }, { id = "h_again2", text = "I'm listening, and counting." } },
       choices = {
         { text = "What's it like working with Cork?", next = "b1_1" },
         { text = "That ledger looks heavier than the cargo.", next = "b2_1" },
@@ -317,7 +317,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     x_1 = {
-      lines = { { id = "x_1_l", text = "Then you'll know the worst sound in the world is a sum that won't come out even. Mine hasn't balanced since the spring raids." } },
+      lines = { { id = "x_1_l", text = "You'll know the worst sound in the world is a sum that won't come out even. Mine hasn't balanced since the spring raids." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     s_1 = {
@@ -376,7 +376,7 @@ P:NPC {
       lines = { { id = "xwarcl_default", text = "Very, but only if you're doing it wrong, and you're doing it wrong if you get kicked. The Kombobulator makes them docile, mostly, but an old bull can still flatten a fella, so you'll want plate and a cheerful attitude." } },
       choices = {
         { text = "I'll do it, but the old kodos deserve better than a sale.", next = "BACK", reply = "Deserve? Pal, they get grass, water and a job, which is more than most goblins get, so I call that a good home.", fx = { align = { honor = 1 } } },
-        { text = "A job's a job, Smeed. Point me at the kodos.", next = "BACK", reply = "That's what I like to hear, pal, and the Kombobulator's on the cart, so mind the bull with the bent horn.", fx = { align = { honor = -1 } } },
+        { text = "A job's a job, Smeed. Point me at the kodos.", next = "BACK", reply = "Now we're talkin', pal, and the Kombobulator's on the cart, so mind the bull with the bent horn.", fx = { align = { honor = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -438,7 +438,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because a full-grown kodo eats its own weight in grass every week, and there's no grass between here and anywhere. If you mages ever invent a spell to make a kodo small and quiet, you come and find me first, because we'd both be rich." } },
+      lines = { { id = "xmage_default", text = "Do you know what a full-grown kodo eats? Its own weight in grass every week, and there's no grass between here and anywhere! If you mages ever invent a spell to make a kodo small and quiet, you come and find me first, and we'll both be rich." } },
       choices = {
         { text = "Some magic shouldn't be sold, Smeed.", next = "BACK", reply = "Some magic, sure, pal, but a pocket-sized kodo would sell like hot cakes, and I'd hate to miss that.", fx = { align = { order = 1 } } },
         { text = "Find me the gold and I'll find the spell.", next = "BACK", reply = "Now that's a partner with vision, pal, and I'll start saving the gold right now.", fx = { align = { order = -1 } } },
@@ -464,7 +464,7 @@ P:NPC {
         { id = "h_apaladin", when = { class = "PALADIN" }, text = "Uh oh, a paladin. Now before you say anything, every kodo I take out of here is old, sick, or just plain lost, and I'm basically running a retirement home." },
         { id = "h_magecl", when = { class = "MAGE", faction = "Alliance" }, text = "A mage! Can you shrink a kodo, by any chance? Because the shipping costs on these things would make a trade prince weep." },
       },
-      again = { { id = "h_again", text = "Another question? Fine, but make it quick, buddy, because time's money out here." }, { id = "h_again2", text = "Ask, ask! Every question's free, for now." } },
+      again = { { id = "h_again", text = "Another question? Fine, but make it quick, buddy, because time's money out here." }, { id = "h_again2", text = "Every question's free, for now!" } },
       choices = {
         { text = "What happens to the kodos you tame?", next = "druid_q", when = { class = "DRUID" } },
         { text = "You picked kodos, of all beasts.", next = "b1_1" },
@@ -523,7 +523,7 @@ P:NPC {
     },
     xhsham = {
       big = true,
-      lines = { { id = "xhsham_default", text = "Because live kodos fetch a fine price, pal, and the dead ones fetch nothing. Your elders can sing over the bones all they like, but the live ones need a buyer, and I've got the buyers." } },
+      lines = { { id = "xhsham_default", text = "Business is business, pal. Live kodos fetch a fine price, and the dead ones fetch nothing. Your elders can sing over the bones all they like, but the live ones need a buyer, and I've got the buyers." } },
       choices = {
         { text = "The Graveyard is sacred, and its kodos should be left in peace.", next = "BACK", reply = "Sacred, sure, pal, but the live ones are walking out of it on their own, so I'm just helping them along.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Live kodos are fair game. Money is money.", next = "BACK", reply = "Now you're talkin' like a true goblin, pal, and I'll put you on the payroll if you ever need work.", fx = { align = { light = -1 } } },
@@ -601,7 +601,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "More than I could count from my cell, and they practice on anything that moves, which includes their own people when they get careless. They summon things in the deep chambers too, and the walls go hot when they do." } },
+      lines = { { id = "xmage_default", text = "Too many to count from my cell, and they practice on anything that moves, which includes their own people when they get careless. They summon things in the deep chambers too, and the walls go hot when they do." } },
       choices = {
         { text = "I'll fight their fire carefully, and only as much as I must.", next = "BACK", reply = "Thank you, because I've seen what happens when their fire meets fire, and the whole hall shakes.", fx = { align = { order = 1 } } },
         { text = "Then I'll burn the whole cult out of this fortress.", next = "BACK", reply = "Then burn it, and I'll watch from outside, but get me out of here before you start.", fx = { align = { order = -1 } } },
@@ -640,7 +640,7 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID", faction = "Alliance" }, text = "A druid! I've not seen anything green in weeks, and you look like you might remember what it was like." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Whatever the Burning Blade did with fel in here, I hope your spirits can still hear you, because I'd rather not walk out of this fortress alone." },
       },
-      again = { { id = "h_again", text = "What else? Speak quickly, please." }, { id = "h_again2", text = "Ask, but softly." } },
+      again = { { id = "h_again", text = "If there's more, speak quickly, please." }, { id = "h_again2", text = "Softly, if you would." } },
       choices = {
         { text = "What happened to you?", next = "b1_1" },
         { text = "Who is Vahlarriel Demonslayer?", next = "b2_1" },
@@ -772,7 +772,7 @@ P:NPC {
       lines = { { id = "xrogue_default", text = "Patience, mostly, and a good look at the walls before the sun goes down. The cult changes its watch at dusk, and for a few breaths the north side of the fortress is looking the wrong way, which is how Dalinda's trail came back to me at all." } },
       choices = {
         { text = "Then I'll slip in at dusk and leave no one alive.", next = "BACK", reply = "Kill if you must, but bring Dalinda out first, because she is the reason I wait here.", fx = { align = { honor = -1 } } },
-        { text = "I'll go in quietly and bring her out alive. Nothing more.", next = "BACK", reply = "Then you are the one I have been waiting for, and I will be ready at the wall when you come out.", fx = { affinity = 1, align = { honor = 1 } } },
+        { text = "I'll go in quietly and bring her out alive. Nothing more.", next = "BACK", reply = "You are the one I have been waiting for, and I will be ready at the wall when you come out.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -820,7 +820,7 @@ P:NPC {
         { id = "h_kills", tags = { "news" }, when = { killed = { name = "Burning Blade", min = 30 } }, text = "I've been counting the Burning Blade's patrols, and they're thinner than they were before you came. Whatever you've been doing out at Thunder Axe, don't stop." },
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A dwarf shaman. Our druids say the elements were wounded when the Well of Eternity fell, and I wonder whether you can hear them still aching." },
       },
-      again = { { id = "h_again", text = "Ask, but quickly; the Burning Blade does not rest while we talk, any more than the Legion did in my grandmother's day." }, { id = "h_again2", text = "Speak, then, but briefly; the Burning Blade won't hunt themselves down." } },
+      again = { { id = "h_again", text = "Be brief; the Burning Blade does not rest while we talk, any more than the Legion did in my grandmother's day." }, { id = "h_again2", text = "The Burning Blade won't hunt themselves down, so let's not linger." } },
       choices = {
         { text = "What have the demon-worshippers done to this land?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Tell me about the Burning Blade.", next = "b1_1" },
@@ -852,7 +852,7 @@ P:NPC {
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b2_1 = {
-      lines = { { id = "b2_1_l", text = "Because that is what I do, and I have done it longer than your kingdoms have had names. The name was earned, not given." } },
+      lines = { { id = "b2_1_l", text = "I have done this longer than your kingdoms have had names. It is what I do, and the name was earned, not given." } },
       choices = { { text = "Let me ask something else.", next = "BACK" } },
     },
     b3_1 = {
@@ -901,7 +901,7 @@ P:NPC {
   nodes = {
     xpt_rexxar = {
       big = true,
-      lines = { { id = "xpt_rexxar_default", text = "Because people ask things of you when you stay among them, and I've given the Horde all I mean to give. Misha asks for nothing but meat and quiet, and the wilds are honest in a way that cities never are." } },
+      lines = { { id = "xpt_rexxar_default", text = "Stay among people and they ask things of you. I've given the Horde all I mean to give. Misha asks for nothing but meat and quiet, and the wilds are honest in a way that cities never are." } },
       choices = {
         { text = "A pack is stronger than a lone wolf, Rexxar.", next = "BACK", reply = "It is, for some, and the Horde is proof of it, but Misha and I have always hunted better alone.", fx = { align = { order = 1 } } },
         { text = "I understand. Some of us are meant to walk alone.", next = "BACK", reply = "You know the wilds, and you know Misha, and that is more than most who ask me questions.", fx = { affinity = 1, align = { order = -1 } } },
@@ -1044,8 +1044,8 @@ P:NPC {
         { id = "rb_pet", when = { pet = { type = "Beast" } }, text = "Misha has looked at {pet} and decided it is worth her time, which is more than she decides about most hunters. Ask what you would, and I will answer as one who walks with beasts to another." },
       },
       again = {
-        { id = "rb_again", text = "What else? Misha is patient, and I am learning to be." },
-        { id = "rb_again2", text = "Ask. The wind is from the south, and nothing is coming." },
+        { id = "rb_again", text = "Misha is patient, and I am learning to be." },
+        { id = "rb_again2", text = "The wind is from the south, and nothing is coming." },
       },
       choices = {
         { text = "How did you come to walk with beasts?", next = "r_mok" },
@@ -1062,7 +1062,7 @@ P:NPC {
     r_many = {
       lines = { { id = "rmy_default", text = "Let them say it, for they train hunters by the hundred and must teach what works for most. I have tamed many and kept one, and if you ask Misha, she will tell you that is the right number." } },
       choices = {
-        { text = "One companion, for life. That's my way too.", next = "r_beast", reply = "Then you and Misha would get along, and you will learn things about your beast that the trainers never will.", fx = { affinity = 1, align = { order = -1 } } },
+        { text = "One companion, for life. That's my way too.", next = "r_beast", reply = "Misha would like you, and you will learn things about your beast that the trainers never will.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "The trainers know their craft. I'll heed them.", next = "r_beast", reply = "They do, and you should. Only do not let the halls teach you that a beast is a set of tricks.", fx = { align = { order = 1 } } },
         { text = "Back to the beasts.", next = "r_beast" },
       },
@@ -1076,7 +1076,7 @@ P:NPC {
       },
     },
     r_feign = {
-      lines = { { id = "rf_default", text = "Then you have never watched a possum outlive a wolf. Misha has played dead beside me in the Stonemaul hills with ogres stamping past, and she is the proudest creature I know. Pride that kills you is not pride, it is only a hurry to be buried." } },
+      lines = { { id = "rf_default", text = "You have never watched a possum outlive a wolf. Misha has played dead beside me in the Stonemaul hills with ogres stamping past, and she is the proudest creature I know. Pride that kills you is not pride, it is only a hurry to be buried." } },
       choices = { { text = "Back to the beasts.", next = "r_beast" } },
     },
     lonely = {
@@ -1159,8 +1159,8 @@ P:NPC {
       hub = true,
       lines = { { id = "war_default", text = "I fought for the Horde twice, once when it was a plague on the land and once when it was worth fighting for. Ask what you want to know, and I'll answer what I can stand to." } },
       again = {
-        { id = "war_again", text = "What else? Make it quick, Misha's getting restless." },
-        { id = "war_again2", text = "Ask the rest, then, while I'm in the mood to answer." },
+        { id = "war_again", text = "Make it quick; Misha's getting restless." },
+        { id = "war_again2", text = "I'm in the mood to answer, so have the rest." },
       },
       choices = {
         { text = "Why did you leave the old Horde?", next = "war_old" },
@@ -1171,7 +1171,7 @@ P:NPC {
       },
     },
     war_old = {
-      lines = { { id = "wo_default", text = "Because it was rotten, and everyone in it could smell it, and they fought harder so they wouldn't have to say so. I was young and strong and they used me like an axe, and one day I looked at what the axe had done and put it down." } },
+      lines = { { id = "wo_default", text = "It was rotten, and everyone in it could smell it, and they fought harder so they wouldn't have to say so. I was young and strong and they used me like an axe. One day I looked at what the axe had done, and I put it down." } },
       choices = {
         { text = "What did you see that day?", tag = "Persuade", next = "war_left",
           check = { pass = { any = { { disposition = { min = 65 } }, { class = "HUNTER" }, { origin = "orc_frostwolf" } } } },
@@ -1247,7 +1247,7 @@ P:NPC {
       },
     },
     ally_why = {
-      lines = { { id = "aw_default", text = "Because Misha hasn't growled at you, and she's a better judge than any banner. I fought for the Horde when it needed me, but I've no quarrel with a stranger on the road who keeps their blade sheathed, Alliance or not." } },
+      lines = { { id = "aw_default", text = "Misha hasn't growled at you, and she judges better than any banner. I fought for the Horde when it needed me, but I've no quarrel with a stranger on the road who keeps their blade sheathed, Alliance or not." } },
       choices = {
         { text = "Then we understand each other.", next = "BACK", fx = { affinity = 1 } },
         { text = "Banners still matter to me, Rexxar.", next = "BACK", fx = { trait = { stern = 1 } } },

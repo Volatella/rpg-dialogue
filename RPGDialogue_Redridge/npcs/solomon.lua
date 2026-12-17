@@ -214,7 +214,7 @@ P:NPC {
     hu_sol = {
       lines = {
         { id = "hus_default", key = true,
-          text = "Because it is ours, and because that is what our people do, for better and for worse. Blackhand's raiders burned this town in the first war, Turalyon brought the families home after the second, and they laid the same stones by the same lake, which a wiser people might not have done." },
+          text = "It is ours, and that is what our people do, for better and for worse. Blackhand's raiders burned this town in the first war, Turalyon brought the families home after the second, and they laid the same stones by the same lake. A wiser people might not have." },
         { id = "hus_redridge", when = { origin = "human_redridge_born" },
           text = "You of all people know the answer, since your own family walked back to this lake after the second war and laid its stones again. That is what our people do, for better and for worse, and a wiser people might not have done it." },
       },
@@ -316,8 +316,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, and I'll ask you to be brief. I've another letter to write that nobody will answer, so tell me, do your spirits carry letters?" },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, if you would; the docket is long and the day is not." },
-        { id = "h_again2", text = "Go on. You have the court's attention, which is more than Stormwind gives it." },
+        { id = "h_again", text = "Quickly, if you would; the docket is long and the day is not." },
+        { id = "h_again2", text = "You have the court's attention, which is more than Stormwind gives it." },
         { id = "h_again3", when = { timeOfDay = "night" }, text = "Ask what you like. The letters will keep, as they always do." },
       },
       choices = {
@@ -405,7 +405,7 @@ P:NPC {
       },
       choices = {
         { text = "What's the worst of it?", next = "need_worst" },
-        { text = "I'll help where I can.", next = "BACK", reply = "Then you're more help than the Crown has been this season. Report to Marshal Marris, if you would.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
+        { text = "I'll help where I can.", next = "BACK", reply = "That's more help than the Crown has been this season. Report to Marshal Marris, if you would.", fx = { affinity = 2, align = { order = 1 }, standing = { lakeshire = 1 } } },
         { text = "That's a lot to ask.", next = "BACK", reply = "It is, and I've been asking for a year. I'll keep asking until someone says yes.", fx = { align = { order = -1 }, affinity = -1 } },
       },
     },
@@ -462,7 +462,7 @@ P:NPC {
       },
       choices = {
         { text = "What about the throne?", next = "amiss" },
-        { text = "Then soldiers are coming.", next = "BACK", reply = "That's what the letter says, at least. I've learned not to hold my breath for the marching.", fx = { align = { order = 1 } } },
+        { text = "Then soldiers are coming.", next = "BACK", reply = "The letter says so, at least. I've learned not to hold my breath for the marching.", fx = { align = { order = 1 } } },
         { text = "Soldiers won't come, and Lakeshire should stop waiting for them.", next = "BACK", reply = "I'd agree, and then I'd write another letter, because it's what I do. You'll forgive me the habit.", fx = { align = { order = -1 } } },
       },
     },
@@ -632,8 +632,8 @@ P:NPC {
     paladin = {
       lines = { { id = "pl_default", text = "I asked for a regiment and the Light sends one paladin. I've learned not to argue with the Light; it doesn't answer letters either. Stand where the guards can see you." } },
       choices = {
-        { text = "I'll stand on the walls.", next = "BACK", reply = "Then you'll have the court's thanks, and Marris will be glad of you. The east wall, if you please.", fx = { affinity = 2, align = { light = 1, order = 1 } } },
-        { text = "I'll go where I'm needed, not where I'm posted.", next = "BACK", reply = "That's what everyone says, and then I can't find them. Tell the Marshal where you are, at least.", fx = { align = { order = -1 } } },
+        { text = "I'll stand on the walls.", next = "BACK", reply = "The east wall, if you please, and Marris will be glad of you.", fx = { affinity = 2, align = { light = 1, order = 1 } } },
+        { text = "I'll go where I'm needed, not where I'm posted.", next = "BACK", reply = "Everyone says that, and then I can't find them. Tell the Marshal where you are, at least.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -661,10 +661,10 @@ P:NPC {
       },
     },
     dwarf = {
-      lines = { { id = "dw_default", text = "That's what I reasoned too, so we sent envoys to King Magni months ago, asking for help against the Blackrock. No dwarves have come over the mountains yet." } },
+      lines = { { id = "dw_default", text = "I reasoned the same, so we sent envoys to King Magni months ago, asking for help against the Blackrock. No dwarves have come over the mountains yet." } },
       choices = {
         { text = "Ironforge keeps its word. Give it time.", next = "BACK", reply = "I'll give it time, then, though time is what Lakeshire has least of. Thank you for the reassurance.", fx = { affinity = 1, align = { honor = 1 } } },
-        { text = "I wouldn't count on Ironforge keeping that promise.", next = "BACK", reply = "That's what I feared, and I'll write that down too. Another letter for the pile.", fx = { align = { honor = -1 } } },
+        { text = "I wouldn't count on Ironforge keeping that promise.", next = "BACK", reply = "I feared as much, and I'll write that down too. Another letter for the pile.", fx = { align = { honor = -1 } } },
         { text = "They came. Princess Moira was taken on the road.", next = "dwarf_moira", when = { questDone = TODO_QUEST("Kharan's Tale") } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -722,7 +722,7 @@ P:NPC {
       },
     },
     warrior_east = {
-      lines = { { id = "we_default", text = "Because the Blackrock come down from Render's Valley and the east wall is the one they test, every time, the way a man worries a loose tooth. The day it gives, the court will be holding session in the lake." } },
+      lines = { { id = "we_default", text = "Like a man worrying a loose tooth, the Blackrock test the east wall every time they come down from Render's Valley. The day it gives, the court will be holding session in the lake." } },
       choices = {
         { text = "Then it won't give.", next = "BACK", fx = { affinity = 1, trait = { brave = 1 } } },
         { text = "I have another question for you.", next = "BACK" },

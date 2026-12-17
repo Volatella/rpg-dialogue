@@ -71,8 +71,8 @@ P:NPC {
           text = "A Darkspear, good. Sit with me, mon, because my wife be out past the mountains and I could use a voice that sound like home." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I still be standing here." },
-        { id = "h_again2", text = "Go on, I be listening, with one eye on the road." },
+        { id = "h_again", text = "I still be standing here, mon." },
+        { id = "h_again2", text = "I be listening, with one eye on the road." },
       },
       choices = {
         { text = "Tell me about your wife.", next = "shani" },
@@ -150,7 +150,7 @@ P:NPC {
 
     post = {
       lines = {
-        { id = "po_default", text = "Because the Warlord say I can't leave my post, mon, and if every soldier in Kargath went running after someone they love, there be no Kargath. I know that, I just don't like it." },
+        { id = "po_default", text = "De Warlord say I hold my post, mon. Every soldier in Kargath run after someone they love, and soon there be no Kargath at all. I know that. Knowing it don't make me like it." },
       },
       choices = {
         { text = "Is the Warlord right to keep you here?", next = "op_post" },

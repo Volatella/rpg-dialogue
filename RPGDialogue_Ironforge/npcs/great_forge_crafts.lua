@@ -208,7 +208,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Louder, an' keep yer soft hands off my anvil while ye do it." },
-        { id = "h_again2", text = "What else? Mind the sparks off the Great Anvil, for they'll singe a beard." },
+        { id = "h_again2", text = "Mind the sparks off the Great Anvil, for they'll singe a beard. Now, what is it?" },
       },
       choices = {
         { text = "Teach me the craft.", next = "BUSINESS" },
@@ -399,7 +399,7 @@ P:NPC {
       choices = {
         { text = "A miner should never jump another's claim, however rich the vein.", next = "BACK", reply = "That's the first rule o' Deepmountain, an' the one I'd carve over the door if carvin' did any good.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Whoever swings first owns the vein. That's how tunnels work.", next = "BACK", reply = "That's how tunnel fights start, an' I've buried dwarves over less.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Keep Deepmountain's methods, and add the listening on top.", next = "BACK", reply = "That's what I'd do, an' it's what I've told the lads, for the old teachin' kept them alive an' the listenin' might keep them alive longer.", fx = { align = { order = 1 } } },
+        { text = "Keep Deepmountain's methods, and add the listening on top.", next = "BACK", reply = "I'd do the same, an' it's what I've told the lads, for the old teachin' kept them alive an' the listenin' might keep them alive longer.", fx = { align = { order = 1 } } },
         { text = "Throw out the old teaching. Listen to the stone first.", next = "BACK", reply = "Bold, an' maybe right, but Deepmountain's way has kept generations o' miners alive, so I'll no' throw it out tomorrow.", fx = { align = { order = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -504,7 +504,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? I've a seam map tae finish." },
-        { id = "h_again2", text = "Ask away, so long as it's no' about troggs. I've had my fill o' troggs." },
+        { id = "h_again2", text = "Anything ye like, so long as it's no' about troggs. I've had my fill o' troggs." },
       },
       choices = {
         { text = "Teach me what you can.", next = "BUSINESS" },
@@ -602,7 +602,7 @@ P:NPC {
       choices = {
         { text = "A cook should never pass off spoiled meat, however good the sauce.", next = "BACK", reply = "Never, an' I'll swear it on my ladle, for a cook's word is what keeps the Kettle full.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Enough pepper hides anything. Nobody needs to know what's underneath.", next = "BACK", reply = "Out o' my kitchen wi' that talk, though I'll admit my brother's said the same after a pint.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "Saying a word to the fire is only good manners.", next = "BACK", reply = "That's what I thought, an' I've started doin' it myself, an' my bread's never burned since, though that might be the new oven.", fx = { align = { honor = 1 } } },
+        { text = "Saying a word to the fire is only good manners.", next = "BACK", reply = "I thought so too, an' I've started doin' it myself, an' my bread's never burned since, though that might be the new oven.", fx = { align = { honor = 1 } } },
         { text = "The fire doesn't care. Just don't burn the meat.", next = "BACK", reply = "Fair enough, an' I'll keep the meat safe, but I'll still mutter at the fire now an' then, just tae keep it in good humour.", fx = { align = { honor = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -611,7 +611,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdruid_default", text = "I could, though my brother Emrul would charge me double for the mushrooms, the old thief. Night elves aren't all fussy about meat, mind, but a good cook asks before he serves, an' that's the first thing I teach." } },
       choices = {
-        { text = "Always ask your guest first. That's simple courtesy.", next = "BACK", reply = "That's what I've always said, an' I'll have a mushroom stew ready for ye next time, if Emrul ever gives me a fair price.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "Always ask your guest first. That's simple courtesy.", next = "BACK", reply = "I've always said so, an' I'll have a mushroom stew ready for ye next time, if Emrul ever gives me a fair price.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "Serve what you have. Travellers can't afford to be choosy.", next = "BACK", reply = "Sometimes they cannae. But a guest who's asked is a guest who comes back, an' that's good for business.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -648,7 +648,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because conjured food tastes like nothin' an' cooks like nothin', an' I've tried. Real cookin' starts wi' real meat an' honest fire, an' I'll make a cook o' ye yet if ye let me." } },
+      lines = { { id = "xmage_default", text = "Conjured food? Tastes like nothin' an' cooks like nothin', an' I've tried it. Real cookin' starts wi' real meat an' honest fire, an' I'll make a cook o' ye yet if ye let me." } },
       choices = {
         { text = "Real food from real fire. You've convinced me, Daryl.", next = "BACK", reply = "Ha, that's what I like tae hear, an' I'll make a cook o' ye yet, for there's nothin' like a real meal after a long day.", fx = { align = { order = 1 } } },
         { text = "Conjured food fills the belly. Taste is a luxury.", next = "BACK", reply = "Fills it, aye, but it doesnae warm yer heart, an' I'd hate tae see ye go through life without a decent stew.", fx = { align = { order = -1 } } },
@@ -702,7 +702,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman at the Bronze Kettle! Ye'll know a good fire, then, so tell me true if mine's any good." },
       },
       again = {
-        { id = "h_again", text = "What else would ye like tae know? Ask while the pot's on." },
+        { id = "h_again", text = "The pot's on, so we've a minute. What would ye like tae know?" },
         { id = "h_again2", text = "Another question? Ye'll make a cook yet." },
       },
       choices = {
@@ -735,10 +735,10 @@ P:NPC {
     },
     first_why = {
       lines = {
-        { id = "fw_default", text = "Because ye'll heal faster wi' a full belly, an' ye'll fight better wi' a good one. I've seen hearty stew do more for a tired company than any speech from a captain." },
+        { id = "fw_default", text = "I've seen hearty stew do more for a tired company than any speech from a captain. Ye'll heal faster wi' a full belly, an' ye'll fight better wi' a good one." },
       },
       choices = {
-        { text = "A good meal is worth sharing with the whole company.", next = "BACK", reply = "That's what I like tae hear, for a shared meal is a full company, an' a full company comes home more often than an empty one.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A good meal is worth sharing with the whole company.", next = "BACK", reply = "Spoken like a cook! A shared meal is a full company, an' a full company comes home more often than an empty one.", fx = { align = { honor = 1 }, affinity = 1 } },
         { text = "I'll keep the best food for myself.", next = "BACK", reply = "Fair enough, but ye'll find a company that eats together fights together, an' ye might want them on yer side someday.", fx = { align = { honor = -1 } } },
       },
     },
@@ -845,7 +845,7 @@ P:NPC {
     },
     xwarcl = {
       big = true,
-      lines = { { id = "xwarcl_default", text = "Because a warrior on the march eats the same boar every night, an' a pinch o' the right spice turns it from a chore intae a reason tae come home. Daryl will tell ye otherwise, but Daryl puts nutmeg in everythin'." } },
+      lines = { { id = "xwarcl_default", text = "Daryl will tell ye otherwise, but Daryl puts nutmeg in everythin'. A warrior on the march eats the same boar every night, an' a pinch o' the right spice turns it from a chore intae a reason tae come home." } },
       choices = {
         { text = "Salt's enough for me. I'll not waste coin on spice.", next = "BACK", reply = "Fair enough, an' salt's honest, but ye'll be eatin' the same boar every night, an' ye'll come back for a pinch o' somethin' eventually.", fx = { align = { order = 1 } } },
         { text = "Give me the spice. A soldier deserves a little joy.", next = "BACK", reply = "Ha, that's the spirit, an' I'll find ye a wee pouch that'll make every supper on the march a celebration.", fx = { align = { order = -1 } } },
@@ -931,8 +931,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Daryl's goin' tae want ye for his fire, but come tae me first, for I'll pay ye more for a kind word tae my spice chest." },
       },
       again = {
-        { id = "h_again", text = "What else, then? I've a customer behind ye, I think." },
-        { id = "h_again2", text = "Go on, ask." },
+        { id = "h_again", text = "There's a customer behind ye, I think, but carry on." },
+        { id = "h_again2", text = "Get on with it, then; I've Daryl's prices tae grumble at." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS" },
@@ -1067,7 +1067,7 @@ P:NPC {
     },
     xmage = {
       big = true,
-      lines = { { id = "xmage_default", text = "Because ye stand at the back throwin' fire an' forget the trolls can throw spears. Learn tae wrap a wound, an' ye'll live long enough tae get good at the rest." } },
+      lines = { { id = "xmage_default", text = "Trolls can throw spears too, ye know, an' mages at the back throwin' fire always seem tae forget it. Learn tae wrap a wound, an' ye'll live long enough tae get good at the rest." } },
       choices = {
         { text = "Then I'll learn properly and help the others too.", next = "BACK", reply = "The others will thank ye. Ye'll find they stand a wee bit closer when they know ye can patch them up.", fx = { align = { honor = 1 } } },
         { text = "I'll learn it for myself. Others can look after themselves.", next = "BACK", reply = "Then ye'll be patched up an' alone, an' I've seen that end badly, so learn it for them too, if only for yer own sake.", fx = { align = { honor = -1 } } },
@@ -1107,7 +1107,7 @@ P:NPC {
     xrogue = {
       big = true,
       lines = {
-        { id = "xrogue_default", text = "Because ye work alone, an' there's nobody comin' tae patch ye up when a job goes wrong in some dark corner. Learn tae wrap a wound tight an' quick, an' ye'll walk out o' places other folk get carried out of." },
+        { id = "xrogue_default", text = "Who's comin' tae patch ye up when a job goes wrong in some dark corner? Nobody, that's who. Learn tae wrap a wound tight an' quick, an' ye'll walk out o' places other folk get carried out of." },
       },
       choices = {
         { text = "Teach me, then. I'll learn it properly.", next = "BACK", reply = "I'll teach ye tight an' quick. A rogue who can bandage a wound in the dark is a rogue who comes home.", fx = { align = { order = 1 } } },
@@ -1134,7 +1134,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anythin' else? I've a patient upstairs." },
-        { id = "h_again2", text = "Ask quickly, then." },
+        { id = "h_again2", text = "Quickly, then; I've wounds waiting." },
       },
       choices = {
         { text = "Teach me first aid.", next = "BUSINESS" },
@@ -1156,7 +1156,7 @@ P:NPC {
 
     why = {
       lines = {
-        { id = "wh_default", text = "Because priests get tired, an' priests get killed, an' some days there isnae one for a day's walk. A roll o' linen in yer pack never runs out o' mana." },
+        { id = "wh_default", text = "A roll o' linen in yer pack never runs out o' mana. Priests get tired, an' priests get killed, an' some days there isnae one for a day's walk." },
       },
       choices = {
         { text = "The Light provides, but it's wise to be ready.", next = "BACK", reply = "That's it exactly. Trust the Light all ye like, so long as ye carry the linen as well.", fx = { align = { light = 1 } } },
@@ -1175,7 +1175,7 @@ P:NPC {
     },
     beyond_theramore = {
       lines = {
-        { id = "bt_default", text = "Because VanHowzen sees more wounded in a week than I see in a season, wi' Theramore holdin' the line in Dustwallow Marsh. He'll test ye on real soldiers, no' practice dummies, an' if ye pass, there's no better healer wi' a bandage in the Alliance." },
+        { id = "bt_default", text = "Theramore's holdin' the line in Dustwallow Marsh, an' VanHowzen sees more wounded there in a week than I see in a season. He'll test ye on real soldiers, no' practice dummies, an' if ye pass, there's no better healer wi' a bandage in the Alliance." },
       },
       choices = { { text = "Let's speak of something else for a moment.", next = "BACK" } },
     },
@@ -1318,8 +1318,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Oh, splendid. Enchanting binds magic into things, and you seem to persuade things to do magic on their own. I'd love to compare notes." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, before someone else comes up the stairs and trips the ward again; the recalibration takes me an hour." },
-        { id = "h_again2", text = "Go on, then, but close the door first, if you please, and all the way, because a door left a hair open bleeds arcane residue like a cracked steam pipe." },
+        { id = "h_again", text = "Quickly, before someone else comes up the stairs and trips the ward again; the recalibration takes me an hour." },
+        { id = "h_again2", text = "By all means, but close the door first, if you please, and all the way, because a door left a hair open bleeds arcane residue like a cracked steam pipe." },
       },
       choices = {
         { text = "Teach me enchanting.", next = "BUSINESS" },

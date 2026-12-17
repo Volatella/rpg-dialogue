@@ -105,7 +105,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something further? I'm in no hurry; the book certainly isn't going anywhere." },
-        { id = "h_again2", text = "Go on. I enjoy a conversation in a language I already speak." },
+        { id = "h_again2", text = "I enjoy a conversation in a language I already speak, so please, continue." },
       },
       choices = {
         { text = "The Dawn should keep its oaths to every kingdom that aids it.", next = "BACK", reply = "Oaths matter, my friend, and I've kept every one I swore, even to men who are dead now.", fx = { align = { order = 1 } } }, -- dp_stance
@@ -245,7 +245,7 @@ P:NPC {
       },
     },
     runes_neat = {
-      lines = { { id = "rn_default", text = "Because madmen burn out, {class}, and clerks don't. Whoever taught the Cult to raise the dead taught them to keep accounts of it, and that's a patience the living rarely match." } },
+      lines = { { id = "rn_default", text = "Whoever taught the Cult to raise the dead taught them to keep accounts of it, {class}, and that's a patience the living rarely match. Madmen burn out; clerks don't." } },
       choices = {
         { text = "Then we'll have to be more patient still.", next = "BACK", fx = { affinity = 1, trait = { patient = 1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },

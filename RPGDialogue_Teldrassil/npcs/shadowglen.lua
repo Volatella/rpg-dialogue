@@ -123,7 +123,7 @@ P:NPC {
       big = true,
       lines = { { id = "xapala_default", text = "Evil is a big word for a small glade, and I won't spend it here. The grells are a nuisance and the Webwood spiders are worse, but they're only creatures out of balance, so cull them cleanly and don't make a crusade of it." } },
       choices = {
-        { text = "I'll do what the balance needs and nothing more.", next = "BACK", reply = "Then you are exactly the help the glade needs. I am grateful for it.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "I'll do what the balance needs and nothing more.", next = "BACK", reply = "That is exactly the help the glade needs. I am grateful for it.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If it threatens your young ones, I'll judge it myself.", next = "BACK", reply = "Then judge carefully, and come to me first if you are unsure. The young ones are my charge as well as yours.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Conservator.", next = "BACK" },
       },
@@ -132,7 +132,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "Too many young nightsabers and too many grell, mostly, for the balance here tips quickly when it tips at all. A warrior's blade can set it right, so long as you remember that the cats are part of the glade too, and take only what you must." } },
       choices = {
-        { text = "Only what I must. I'll keep the balance.", next = "BACK", reply = "Then you will be welcome in Shadowglen for as long as you like. The balance is fragile here.", fx = { align = { light = 1 } } },
+        { text = "Only what I must. I'll keep the balance.", next = "BACK", reply = "You will be welcome in Shadowglen for as long as you like. The balance is fragile here.", fx = { align = { light = 1 } } },
         { text = "If they threaten the glade, I'll clear them out.", next = "BACK", reply = "Clear only what I ask, warrior, for the glade is not a battlefield. The balance tips both ways.", fx = { align = { light = -1 } } },
         { text = "I had another question.", next = "BACK" },
       },
@@ -149,7 +149,7 @@ P:NPC {
     },
     xrogue = {
       lines = {
-        { id = "xro_default", text = "Then you would do well to remember they are not your enemies, only the glade's overflow. Thin the young nightsabers and the grell only as much as the balance needs, and no more." },
+        { id = "xro_default", text = "Remember that they are not your enemies, only the glade's overflow. Thin the young nightsabers and the grell only as much as the balance needs, and no more." },
         { id = "xro_nightelf", when = { race = "NightElf" }, text = "You have the stillness of a hunter, child, and Shadowglen's creatures are not your enemies, only the glade's overflow. Thin them as much as the balance needs, and no more." },
       },
       choices = {
@@ -220,8 +220,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman! The morning light delights me every day, and one who speaks with spirits delights me too. Ishnu-alah, and welcome to Shadowglen." },
       },
       again = {
-        { id = "h_again", text = "What else? The light's moving; walk with me a little." },
-        { id = "h_again2", text = "Ask away. I'll keep counting cubs while you do." },
+        { id = "h_again", text = "The light's moving; walk with me a little, and ask as we go." },
+        { id = "h_again2", text = "I'll keep counting cubs while you talk." },
       },
       choices = {
         { text = "Iverron should have known better than to go near that cave.", next = "dd_iverron", when = { questDone = TODO_QUEST("Iverron's Antidote") } },
@@ -286,7 +286,7 @@ P:NPC {
     },
     ne_why_tree = {
       lines = {
-        { id = "nwt_default", text = "Because Nordrassil gave up its strength to end Archimonde, and our long years went with it, and a people suddenly mortal will reach for anything that might give them back. The Archdruid reached highest, and here we stand on what he grew." },
+        { id = "nwt_default", text = "Think what it is to be suddenly mortal. Nordrassil gave up its strength to end Archimonde, and our long years went with it, and a people in that state will reach for anything that might give them back. The Archdruid reached highest, and here we stand on what he grew." },
       },
       choices = {
         { text = "You sound unsure of it.", next = "ne_why_tree2" },
@@ -370,7 +370,7 @@ P:NPC {
       lines = { { id = "xdsham_default", text = "I believe so, with all my heart. The old tree is wiser than we know. Your spirits might hear its answer." } },
       choices = {
         { text = "Then I will speak with respect, Melithar.", next = "BACK", reply = "Thank you, and Aldrassil will be glad of it, I think. It has been listening for a very long time.", fx = { align = { order = 1 } } },
-        { text = "A tree is a tree. It does not listen.", next = "BACK", reply = "Then you have not sat with it long enough. Come back in a few hundred years and tell me so again.", fx = { align = { order = -1 } } },
+        { text = "A tree is a tree. It does not listen.", next = "BACK", reply = "You have not sat with it long enough. Come back in a few hundred years and tell me so again.", fx = { align = { order = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
@@ -467,7 +467,7 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman. Speak softly near the roots, for I believe Aldrassil hears every word, as the old forests of Ashenvale did. Do your spirits hear it too?" },
       },
       again = {
-        { id = "h_again", text = "Ask on. Aldrassil's in no hurry." },
+        { id = "h_again", text = "Aldrassil's in no hurry, and neither am I." },
         { id = "h_again2", text = "Something else? The roots can wait a moment." },
       },
       choices = {
@@ -616,7 +616,7 @@ P:NPC {
       choices = { { text = "I'll think on it.", next = "BACK" } },
     },
     op_r4 = {
-      lines = { { id = "op_r4_default", text = "Then you'll wait a long while, and kindly. I hope he wakes to find that we kept his house in order." } },
+      lines = { { id = "op_r4_default", text = "A long wait, and a kind one. I hope he wakes to find that we kept his house in order." } },
       choices = { { text = "I'll think on it.", next = "BACK" } },
     },
     xdsham = {
@@ -704,8 +704,8 @@ P:NPC {
           text = "Someone has trained you who doesn't usually train children, I think, and I won't ask who. Just remember the glade raised you before they did." },
       },
       choices = {
-        { text = "I'll use the shadows to protect the glade.", next = "BACK", reply = "Then you will be welcome in Shadowglen, rogue, and the glade will be safer for it. Quiet feet are a gift.", fx = { align = { honor = 1 }, affinity = 1 } },
-        { text = "A heart is a weakness in my line of work.", next = "BACK", reply = "Then you will never have anything worth protecting, and I am sorry for it. A heart is what makes the shadows worth walking in.", fx = { align = { honor = -1 } } },
+        { text = "I'll use the shadows to protect the glade.", next = "BACK", reply = "Quiet feet are a gift, rogue, and the glade will be safer for yours. You will be welcome in Shadowglen.", fx = { align = { honor = 1 }, affinity = 1 } },
+        { text = "A heart is a weakness in my line of work.", next = "BACK", reply = "I am sorry for that, for you will never have anything worth protecting. A heart is what makes the shadows worth walking in.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -737,8 +737,8 @@ P:NPC {
         { id = "h_dshaman", when = { class = "SHAMAN", faction = "Alliance" }, text = "A shaman, come to the crown of Aldrassil! I have watched every young one walk down to Dolanaar for longer than your mountains have had names, and your path is unusual, but welcome." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask? The view will keep." },
-        { id = "h_again2", text = "Go on. I've been up here a long while; I can listen a while longer." },
+        { id = "h_again", text = "The view will keep. What would you ask?" },
+        { id = "h_again2", text = "I've been up here a long while; I can listen a while longer." },
       },
       choices = {
         { text = "What was it like, to lose your immortality?", next = "tn_mortal" },
@@ -883,7 +883,7 @@ P:NPC {
       choices = { { text = "I will. Thank you.", next = "BACK", fx = { affinity = 1, standing = { shadowglen = 1 } } } },
     },
     story = {
-      lines = { { id = "so_default", text = "Then you know about the dragons' refusal, and the furbolgs. It is better that you hear it from us than learn it from the sickness itself." } },
+      lines = { { id = "so_default", text = "So you know about the dragons' refusal, and the furbolgs. It is better that you hear it from us than learn it from the sickness itself." } },
       choices = { { text = "Can we turn to something else?", next = "BACK", fx = { affinity = 1 } } },
     },
     view_names = {
@@ -1191,8 +1191,8 @@ P:NPC {
         { id = "h_dshaman", when = { ["not"] = { questDone = TODO_QUEST("Iverron's Antidote") }, class = "SHAMAN", faction = "Alliance" }, text = "A shaman! Forgive me, my friend is in the spider cave again and I keep looking for him, so if your spirits can see further than I can, please ask them." },
       },
       again = {
-        { id = "h_again", text = "What else? Sorry, I keep looking toward the cave." },
-        { id = "h_again2", text = "Ask. It helps to talk while I wait." },
+        { id = "h_again", text = "Sorry, I keep looking toward the cave. What were you saying?" },
+        { id = "h_again2", text = "It helps to talk while I wait." },
       },
       choices = {
         { text = "Gilshalan seems pleased about that Webwood egg.", next = "dd_egg", when = { questDone = TODO_QUEST("Webwood Egg") } },
@@ -1279,7 +1279,7 @@ P:NPC {
   nodes = {
     xdsham = {
       big = true,
-      lines = { { id = "xdsham_default", text = "Because they bite, and I prefer to keep my distance. Your spirits might not mind the bites." } },
+      lines = { { id = "xdsham_default", text = "Distance, mostly, since the cubs bite. I prefer to keep it. Your spirits might not mind the bites." } },
       choices = {
         { text = "Study them carefully, Gilshalan. Caution is wise.", next = "BACK", reply = "Thank you, and I will be careful, I promise. The bites are very unpleasant.", fx = { align = { honor = 1 } } },
         { text = "Get closer. You will learn more.", next = "BACK", reply = "Easy for you to say, but I would rather learn from a distance than from a bite. Perhaps you could go closer for me.", fx = { align = { honor = -1 } } },
@@ -1387,7 +1387,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? I'm only sitting, after all." },
-        { id = "h_again2", text = "Ask away. The spiders aren't going anywhere, which is rather the problem." },
+        { id = "h_again2", text = "Those spiders aren't going anywhere, which is rather the problem." },
       },
       choices = {
         { text = "Why study spiders?", next = "why" },
@@ -1440,7 +1440,7 @@ P:NPC {
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     alch = {
-      lines = { { id = "a_default", text = "Then you know a venom that kills can cure, measured right. Dirania's antidote uses their ichor for exactly that reason." } },
+      lines = { { id = "a_default", text = "You know, then, that a venom that kills can cure, measured right. Dirania's antidote uses their ichor for exactly that reason." } },
       choices = { { text = "I'll keep a sac or two.", next = "BACK", fx = { affinity = 1, trait = { curious = 1 } } } },
     },
     ne_study = {

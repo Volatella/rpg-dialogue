@@ -83,8 +83,8 @@ P:NPC {
           text = "A night elf who isn't a druid, or perhaps you are, I can never tell until you turn into something. Either way, welcome to the archive, such as it is." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask quickly, before I forget what we were talking about." },
-        { id = "h_again2", text = "Go on, go on. I'm listening, mostly." },
+        { id = "h_again", text = "Quickly, before I forget what we were talking about." },
+        { id = "h_again2", text = "I'm listening, mostly. Mostly." },
       },
       choices = {
         { text = "How much news reaches you from the human kingdoms?", next = "op_ask" },
@@ -120,7 +120,7 @@ P:NPC {
         { id = "hr_default", text = "All the time, it's the best part of the job! Though I'll admit some of the older writings here are things I'd rather not have read, and I put them back very carefully afterward." },
       },
       choices = {
-        { text = "Knowledge should be read, whatever it holds.", next = "BACK", reply = "That's what I always say, and the druids look at me as if I'd suggested setting the shelves on fire. Knowledge doesn't bite, mostly, though a few of these books have tried.", fx = { align = { order = -1 } } },
+        { text = "Knowledge should be read, whatever it holds.", next = "BACK", reply = "I always say so, and the druids look at me as if I'd suggested setting the shelves on fire. Knowledge doesn't bite, mostly, though a few of these books have tried.", fx = { align = { order = -1 } } },
         { text = "Some books are best left closed.", next = "BACK", reply = "You may be right, and I've a little stack of exactly those under my desk with a paperweight on top. I keep meaning to ask the Archdruid what to do with them.", fx = { align = { order = 1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -162,7 +162,7 @@ P:NPC {
     },
     rabine = {
       lines = {
-        { id = "r_default", text = "Because this village is a little bear camp, and Rabine keeps us all fed and in line and out of the Keeper's way. He doesn't seem to mind the name, or if he does, he's too polite to say." },
+        { id = "r_default", text = "Have you seen how this village runs? It's a little bear camp, and Rabine keeps us all fed and in line and out of the Keeper's way. He doesn't seem to mind the name, or if he does, he's too polite to say." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -238,8 +238,8 @@ P:NPC {
           text = "Horde and Alliance both come to the festival, and for these few days I ask only that you leave the war at the edge of the glade. Moonglade has always been neutral ground." },
       },
       again = {
-        { id = "h_again", text = "What else would you know of the festival? It honours elders whose memories reach back further than most kingdoms." },
-        { id = "h_again2", text = "Ask what you like. This is a time for talking." },
+        { id = "h_again", text = "The festival honours elders whose memories reach back further than most kingdoms. What more would you know?" },
+        { id = "h_again2", text = "This is a time for talking, so talk." },
       },
       choices = {
         { text = "What is the Lunar Festival?", next = "festival" },
@@ -263,7 +263,7 @@ P:NPC {
     },
     festival_why = {
       lines = {
-        { id = "fw_default", text = "Because Moonglade belongs to no one side, and because this is where the old hero Omen was finally laid to rest. A festival for remembering ought to be held where there's something worth remembering." },
+        { id = "fw_default", text = "A festival for remembering ought to be held where there's something worth remembering. Moonglade belongs to no one side, and this is where the old hero Omen was finally laid to rest." },
       },
       choices = {
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -339,7 +339,7 @@ P:NPC {
       },
       choices = {
         { text = "Fariel does. Elune's blessing is a kindness.", next = "BACK", reply = "She'll be pleased to hear it, and I'll try to believe it too. Elune's kindness is the one thing I've never doubted.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "You do. Some things should be allowed to end.", next = "BACK", reply = "Then you've sided with my doubts, and they'll be glad of the company. I'll carry them a little more lightly, knowing I'm not alone.", fx = { align = { order = -1 } } },
+        { text = "You do. Some things should be allowed to end.", next = "BACK", reply = "My doubts will be glad of the company. I'll carry them a little more lightly, knowing I'm not alone.", fx = { align = { order = -1 } } },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
@@ -359,14 +359,14 @@ P:NPC {
         { id = "oea_scourge", when = { race = "Scourge" }, text = "That's for you to say, friend, and I know the question may be harder for you than for most. Is there someone from your first life whose lessons you still carry? The festival welcomes that memory as gladly as any other." },
       },
       choices = {
-        { text = "There is. I'll speak their name tonight.", next = "BACK", reply = "Then you've found your elder already, and they'll hear you, I'm sure of it. That's all the festival really asks of us.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "There is. I'll speak their name tonight.", next = "BACK", reply = "You've found your elder already, and they'll hear you, I'm sure of it. That's all the festival really asks of us.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "I've no use for the past. I look ahead.", next = "BACK", reply = "Then I hope the road ahead is kind to you, friend. If you ever change your mind, the elders will still be here, and so will the cakes.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
     },
     xtauren = {
       lines = {
-        { id = "xt_default", text = "Then you already know what this festival is for, better than many of my own people do. The elders here will be glad of you, and you of them." },
+        { id = "xt_default", text = "Already you know what this festival is for, better than many of my own people do. The elders here will be glad of you, and you of them." },
       },
       choices = {
         { text = "The Earth Mother keeps them all.", next = "BACK", fx = { affinity = 1 } },
@@ -454,7 +454,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, before you fly? Elune's light will guide the bird, so you need only hold on." },
-        { id = "h_again2", text = "Ask, if you like. The birds won't mind waiting a little longer." },
+        { id = "h_again2", text = "Birds won't mind waiting a little longer." },
       },
       choices = {
         { text = "What do you make of the Horde, sharing this field?", next = "op_ask" },
@@ -470,7 +470,7 @@ P:NPC {
     },
     edge = {
       lines = {
-        { id = "e_default", text = "Because the druids like their quiet, and hippogryphs are noisy, whatever the songs say. From here the birds can see the lake, and that keeps them calm." },
+        { id = "e_default", text = "Have you ever heard a hippogryph at dawn? Noisy creatures, whatever the songs say, and the druids like their quiet. Out here the birds can see the lake, and that keeps them calm." },
       },
       choices = {
         { text = "Why should the lake calm them?", next = "edge_lake" },
@@ -511,7 +511,7 @@ P:NPC {
         { id = "rs_default", text = "Burned, or healed? The druids would say healed, and they'd say it slowly, over a hundred years. I only know that I'd like my birds to cross that forest without their feathers standing on end, and I'm not patient enough to wait a century for it." },
       },
       choices = {
-        { text = "Heal it, however long it takes. Burning only spreads the ruin.", next = "BACK", reply = "That's what the Circle says, and my birds would agree, I think. A hundred years is a long time to wait, but not to a forest.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "Heal it, however long it takes. Burning only spreads the ruin.", next = "BACK", reply = "The Circle says so, and my birds would agree, I think. A hundred years is a long time to wait, but not to a forest.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Burn out the worst of it. Some things can't be saved.", next = "BACK", reply = "That's a hard road, and the druids would wince to hear it. Still, I can't say my birds haven't wished for it, crossing that rot.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -653,7 +653,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else, before you go? Speak plainly; I'm an orc, not a druid." },
-        { id = "h_again2", text = "Ask, then. The beasts aren't going anywhere without me." },
+        { id = "h_again2", text = "Beasts aren't going anywhere without me, so stay." },
       },
       choices = {
         { text = "How do you get on with the kaldorei here?", next = "op_ask" },

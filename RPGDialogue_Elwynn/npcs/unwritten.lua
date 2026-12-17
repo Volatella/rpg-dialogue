@@ -33,7 +33,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Rob Bridenbecker, and this is our place, such as it is. My wife Kim keeps it running, and the children keep it loud." } },
       again = {
         { id = "h_again", text = "Anything else? I've a fence post waiting, but it won't run off." },
-        { id = "h_again2", text = "Go on, I'm listening. The post can wait a bit longer." },
+        { id = "h_again2", text = "The post can wait a bit longer. What's on your mind?" },
       },
       choices = {
         { text = "How do you make a living out here?", next = "living" },
@@ -160,8 +160,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Kim, Rob's wife, and the one who actually knows where everything is kept. If you've come about eggs, I've a dozen spare this week." } },
       again = {
-        { id = "h_again", text = "What else, then? Talk while I hang this washing." },
-        { id = "h_again2", text = "Go on, I've two hands free and one ear." },
+        { id = "h_again", text = "Talk while I hang this washing, then." },
+        { id = "h_again2", text = "I've two hands free and one ear, so try me." },
       },
       choices = {
         { text = "What's a day like for you?", next = "day" },
@@ -194,7 +194,7 @@ P:NPC {
       lines = { { id = "k_default", text = "She could, and I'd be proud, but I've seen the boys come home from the wars. I'd rather she baked bread for the knights than rode out beside them, though I'll never tell her so." } },
       choices = {
         { text = "Let her choose her own path, when it's time.", next = "BACK", reply = "I will, when it's time, and I'll cry about it in the kitchen where she can't see.", fx = { align = { order = -1 } } },
-        { text = "A good mother steers her daughter right.", next = "BACK", reply = "That's what my mother said, and look where it got me, wed to a man who can't mend a fence. Still, I'm happy.", fx = { align = { order = 1 } } },
+        { text = "A good mother steers her daughter right.", next = "BACK", reply = "My mother said the same, and look where it got me, wed to a man who can't mend a fence. Still, I'm happy.", fx = { align = { order = 1 } } },
       },
     },
     market = {
@@ -217,7 +217,7 @@ P:NPC {
       lines = { { id = "ytr_default", text = "My sister in Goldshire keeps writing that we should move into the city, for the children. She says the Defias burned a farm two lanes over last spring. She isn't wrong, but this is our home, and I'll not be frightened off it." } },
       choices = {
         { text = "Your children's safety comes first.", next = "ytrouble2", reply = "I know, I know. Don't think I don't lie awake on it.", fx = { align = { order = 1 } } },
-        { text = "Stand your ground. It's your home.", next = "ytrouble2", reply = "That's what I tell her, and she calls me a mule.", fx = { align = { order = -1 } } },
+        { text = "Stand your ground. It's your home.", next = "ytrouble2", reply = "I tell her so, and she calls me a mule.", fx = { align = { order = -1 } } },
       },
     },
     ytrouble2 = {
@@ -321,8 +321,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I'm Ashley, and I'm guarding the house from kobolds. Bradford is meant to be guarding it too, but he keeps stopping to dig for worms." } },
       again = {
-        { id = "h_again", text = "What else? I can talk and guard at the same time." },
-        { id = "h_again2", text = "Ask me anything. I know nearly everything about this house." },
+        { id = "h_again", text = "I can talk and guard at the same time, you know." },
+        { id = "h_again2", text = "I know nearly everything about this house, so try me." },
       },
       choices = {
         { text = "Have you ever seen a kobold?", next = "kobold" },
@@ -481,8 +481,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Homer Stonefield, of the Stonefields, as you might guess. Ma runs the farm, Gramma runs Ma, and I sell the fruit, which is the only job nobody else wanted." } },
       again = {
-        { id = "h_again", text = "What else? Have an apple while you think about it, though I'll want paying for it." },
-        { id = "h_again2", text = "Go on, the fruit's not going anywhere, more's the pity." },
+        { id = "h_again", text = "Have an apple while you think about it, though I'll want paying for it." },
+        { id = "h_again2", text = "The fruit's not going anywhere, more's the pity, and neither am I." },
       },
       choices = {
         { text = "A farmer should never hide the bruised fruit under the good.", next = "BACK", reply = "Never, and Ma'd tan my hide if I tried. Stonefield fruit's honest fruit.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -510,7 +510,7 @@ P:NPC {
     tommy = {
       lines = { { id = "t_default", text = "Popular as a kobold at a harvest feast, and you didn't hear it from me. If Ma catches him she'll have his hide, and if Pa Maclure catches him there won't be a hide left to have." } },
       choices = {
-        { text = "Love doesn't care about old feuds.", next = "BACK", reply = "That's what Tommy Joe says, and I'll tell you what Ma says when you've a free afternoon.", fx = { align = { order = -1 } } },
+        { text = "Love doesn't care about old feuds.", next = "BACK", reply = "Tommy Joe says the same, and I'll tell you what Ma says when you've a free afternoon.", fx = { align = { order = -1 } } },
         { text = "Some feuds are there for good reason.", next = "BACK", reply = "Aye, and most of ours are about a fence nobody remembers building. Still, family's family.", fx = { align = { order = 1 } } },
       },
     },
@@ -547,7 +547,7 @@ P:NPC {
     },
     ycook = {
       lines = {
-        { id = "yc_default", text = "Then you'll want the bruised ones, cheap, for pies and preserves, since you're cooking them down anyway. Ma says never sell a cook the pretty fruit, because they'll only cut it up and the pretty's wasted." },
+        { id = "yc_default", text = "Cooking them down? You'll want the bruised ones, cheap, for pies and preserves. Ma says never sell a cook the pretty fruit, because they'll only cut it up and the pretty's wasted." },
         { id = "yc_dwarf", when = { race = "Dwarf" }, text = "A dwarf cook! Then you'll want the bruised ones cheap for pies, and Ma says dwarves make a fine apple ale, so take a sack of the sour ones home to Ironforge for brewing." },
       },
       choices = { { text = "Sound advice. Something else.", next = "BACK" } },
@@ -642,8 +642,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "Rinling, of de Darkmoon Faire, and I be buildin' somethin' grand for de tent. I need modulators, gizmos, widgets and repair kits, and I pay in Faire tickets, which be better than gold here." } },
       again = {
-        { id = "h_again", text = "What else you want to know? Rinling got all day, mon." },
-        { id = "h_again2", text = "Ask away, but de Faire packs up soon, so don't be slow about it." },
+        { id = "h_again", text = "Rinling got all day, mon. What you want to know?" },
+        { id = "h_again2", text = "De Faire packs up soon, so don't be slow about it." },
       },
       choices = {
         { text = "What are you building?", next = "building" },
@@ -771,8 +771,8 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Stamp, of the Thunderhorn clan, and I feed the Faire and all who visit it. There is no Horde or Alliance at a cook's grill, only the hungry and the fed." } },
       again = {
-        { id = "h_again", text = "What else would you know? The meat needs turning, but I can listen." },
-        { id = "h_again2", text = "Speak, friend. The fire is patient, and so am I." },
+        { id = "h_again", text = "The meat needs turning, but I can listen while I turn it." },
+        { id = "h_again2", text = "Sit by the fire, friend; it is patient, and so am I." },
       },
       choices = {
         { text = "Food should be sold fairly, for hunger touches everyone.", next = "BACK", reply = "Yes. The Earth Mother feeds the herd without counting, and I try to count kindly.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -885,7 +885,7 @@ P:NPC {
       },
       choices = {
         { text = "Bread, stew and a little ale.", next = "q7_home2", when = { race = "Human" }, reply = "Plain and warm, like the people of this forest. I would eat it gladly." },
-        { text = "Roast boar and a great deal of ale.", next = "q7_home2", when = { race = "Dwarf" }, reply = "Then your people and mine would get along, at least until the ale ran out." },
+        { text = "Roast boar and a great deal of ale.", next = "q7_home2", when = { race = "Dwarf" }, reply = "Your people and mine would get along, at least until the ale ran out." },
         { text = "Fruit and fish, under the moon.", next = "q7_home2", when = { race = "NightElf" }, reply = "That sounds like a meal for a quiet heart, and I envy it." },
         { text = "Mushrooms and machine oil, honestly.", next = "q7_home2", when = { race = "Gnome" }, reply = "Then I will not ask for the recipe, little one, but I am glad you are fed now." },
         { text = "Whatever's in my pack.", next = "q7_home2", fx = { trait = { practical = 1 } }, reply = "The traveller's meal, and the Earth Mother blesses that one too." },
@@ -939,7 +939,7 @@ P:NPC {
       narr = "He taps a long grey finger on a ledger crowded with tiny, careful script.",
       again = {
         { id = "h_again", text = "Something more? I have all the time in the world, which is rather the point of being dead." },
-        { id = "h_again2", text = "Go on, ask, and I'll remember the question long after you've forgotten it." },
+        { id = "h_again2", text = "I'll remember the question long after you've forgotten it." },
       },
       choices = {
         { text = "What work do you have for me?", next = "work" },
@@ -962,7 +962,7 @@ P:NPC {
       },
     },
     carnies = {
-      lines = { { id = "c_default", text = "Because they dance on stilts, wrestle crocolisks and run from angry customers, and leather is the first thing to give. Last season the Crocolisk Boy wore out four jerkins in a week, and the Bearded Murloc chewed a fifth." } },
+      lines = { { id = "c_default", text = "Stilts, crocolisks and angry customers, friend, and leather is the first thing to give. Last season the Crocolisk Boy wore out four jerkins in a week, and the Bearded Murloc chewed a fifth." } },
       choices = {
         { text = "Hard work deserves good gear, paid fairly.", next = "BACK", reply = "Spoken like an honest tradesman. Silas would like you; he pays fairly too, after his fashion.", fx = { align = { honor = 1 } } },
         { text = "Fools who wrestle crocolisks deserve what they get.", next = "BACK", reply = "Perhaps, but fools fill the tents, and full tents keep me in ledgers.", fx = { align = { honor = -1 } } },
@@ -1375,7 +1375,7 @@ P:NPC {
         { text = "Defias moving goods near the Fargodeep Mine.", next = "q7_seen2", fx = { learn = { "defias" } }, reply = "Fargodeep again. I'll pass it to the Marshal at Goldshire." },
         { text = "Murlocs coming up from the lake.", next = "q7_seen2", fx = { learn = { "murlocs_east" } }, reply = "Further every week, the farmers say, and now you say it too." },
         { text = "Kobolds in the mines, by the hundred.", next = "q7_seen2", fx = { learn = { "kobolds" } }, reply = "By the hundred, aye, and they breed faster than we can count." },
-        { text = "Nothing worth reporting, honestly.", next = "q7_seen2", reply = "Then you've been lucky, or you've not been looking." },
+        { text = "Nothing worth reporting, honestly.", next = "q7_seen2", reply = "Lucky, or not looking, one or the other." },
       },
     },
     q7_seen2 = {

@@ -61,7 +61,7 @@ P:NPC {
       lines = { { id = "h_default", text = "Graw Cornerstone, mail smith an' merchant, late o' Ironforge an' now, Light help me, a guest o' the Thorium Brotherhood. They pay good coin for news from home, an' I sell armor to whoever's brave enough to walk the Gorge." } },
       again = {
         { id = "h_again", text = "Aye, what else? Mind the rivets on the counter; they roll, an' I count every one." },
-        { id = "h_again2", text = "Ask away, {g:lad|lass}, the rivets'll keep." },
+        { id = "h_again2", text = "The rivets'll keep, {g:lad|lass}." },
       },
       choices = {
         { text = "I'd rather pay fair for good work, even out here.", next = "BACK", reply = "Aye, that's the Ironforge way, an' it's why my links hold when the Dark Irons' don't.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -126,7 +126,7 @@ P:NPC {
       lines = { { id = "ywo_default", text = "Some days I think so. Other days Lokhtos asks me what the guards on Ironforge's gates wear, an' how many, an' I start to wonder what I'm really sellin'. Should a smith care where his news goes, if the coin's honest?" } },
       choices = {
         { text = "Care. Don't sell out your own city.", next = "BACK", reply = "Aye. I've been tellin' Lokhtos less an' less. He's noticed.", fx = { align = { honor = 1 } } },
-        { text = "Coin is coin. Pay the debt and go home.", next = "BACK", reply = "That's what my lender would say, an' he's a cold one.", fx = { align = { honor = -1 } } },
+        { text = "Coin is coin. Pay the debt and go home.", next = "BACK", reply = "My lender would say so, an' he's a cold one.", fx = { align = { honor = -1 } } },
       },
     },
     ynews = {
@@ -205,7 +205,7 @@ P:NPC {
       again = { { id = "h_again", text = "Anything else? Be quick, I'm meant to be watching." } },
       choices = {
         { text = "The Brotherhood's rules keep Thorium Point standing. I'll follow them.", next = "BACK", reply = "Good. Every Dark Iron here broke one law to leave the Emperor, so we hold the rest of ours tight.", fx = { align = { order = 1 } } }, -- dp_stance
-        { text = "Rules are for Thaurissan's people. Out here, I make my own.", next = "BACK", reply = "That's what the Emperor's spies say too, right before I put a bolt through them.", fx = { align = { order = -1 } } }, -- dp_stance
+        { text = "Rules are for Thaurissan's people. Out here, I make my own.", next = "BACK", reply = "The Emperor's spies say so too, right before I put a bolt through them.", fx = { align = { order = -1 } } }, -- dp_stance
         { text = "What are you watching for?", next = "watch" },
         { text = "Why did the Brotherhood leave Thaurissan?", next = "why" },
         { text = "You don't trust outsiders much.", next = "trust" },
@@ -231,7 +231,7 @@ P:NPC {
     },
 
     w9_worst2 = {
-      lines = { { id = "w9_worst2_d", text = "Because one bolt from Thorium Point and Thaurissan's whole army comes up this cliff, and the Brotherhood dies with them. Oilfist says we save more by surviving, and I believe him most days, but not on the days I remember that road." } },
+      lines = { { id = "w9_worst2_d", text = "Fire one bolt from Thorium Point and Thaurissan's whole army comes up this cliff, and the Brotherhood dies with them. Oilfist says we save more by surviving, and I believe him most days, but not on the days I remember that road." } },
       choices = {
         { text = "Survival is how you save them.", next = "BACK", fx = { align = { order = 1 } }, reply = "That's the Brotherhood's word, aye. I'm still learning to believe it." },
         { text = "Some days you should loose the bolt.", next = "BACK", fx = { align = { order = -1 } }, reply = "Some days I nearly do. Don't tell Oilfist you said that." },
@@ -243,7 +243,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     why = {
-      lines = { { id = "y_default", text = "Because a smith wants to make things, not bow to a lord of fire who'd burn the whole world for his own glory. Ragnaros owns the Emperor body and soul, and we decided we'd rather own ourselves." } },
+      lines = { { id = "y_default", text = "We'd rather own ourselves, friend. Ragnaros owns the Emperor body and soul, and a smith wants to make things, not bow to a lord of fire who'd burn the whole world for his own glory." } },
       choices = {
         { text = "Breaking from your own people took real courage.", next = "BACK", reply = "Courage, or stubbornness. Among Dark Irons there's not much difference.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "A traitor once is a traitor always.", next = "BACK", reply = "Say that a little louder and see how far you get up these stairs.", fx = { affinity = -1, align = { order = 1 } } },
@@ -399,11 +399,11 @@ P:NPC {
       choices = {
         { text = "The Dark Irons will pay for this.", next = "BACK", fx = { align = { order = 1 } } },
         { text = "Keep your head down and live. Revenge can wait.", next = "BACK", fx = { align = { order = -1 } } },
-        { text = "They're dwarves too. Why do this?", next = "why" },
+        { text = "They're dwarves too. How could they do this?", next = "why" },
       },
     },
     why = {
-      lines = { { id = "w_default", text = "Because they've hated us since the War of the Three Hammers, and Ragnaros has their ear now. Whatever's down in the mountain has turned them crueller than they ever were." } },
+      lines = { { id = "w_default", text = "Since the War of the Three Hammers they've hated us, and now Ragnaros has their ear. Old hate, and new masters. Whatever's down in the mountain has turned them crueller than they ever were." } },
       choices = { { text = "Then someone must stop them.", next = "BACK" } },
     },
     captured = {

@@ -80,7 +80,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Keep it short; strings don't wax themselves." },
-        { id = "h_again2", text = "Go on, but briefly; the Highborne talked too much, and look what became of them." },
+        { id = "h_again2", text = "Briefly, please. The Highborne talked too much, and look what became of them." },
       },
       choices = {
         { text = "Do the Highborne spirits trouble you?", next = "dd_spirits", when = { questDone = TODO_QUEST("Spiritual Unrest") } },

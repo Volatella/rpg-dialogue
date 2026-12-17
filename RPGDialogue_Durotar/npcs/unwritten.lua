@@ -60,7 +60,7 @@ P:NPC {
       },
       choices = {
         { text = "Keep what's useful. The chains are gone.", next = "BACK", reply = "That is my view. A tool doesn't remember who handed it to you.", fx = { align = { order = 1 } } },
-        { text = "Throw it all away. Build something new.", next = "BACK", reply = "Then you'll have a lot of leaky roofs, but I understand the feeling.", fx = { align = { order = -1 } } },
+        { text = "Throw it all away. Build something new.", next = "BACK", reply = "A lot of leaky roofs, that way, but I understand the feeling.", fx = { align = { order = -1 } } },
         { text = "I'd have to think on it.", next = "BACK" },
       },
     },
@@ -79,12 +79,12 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Yelnagi, and I count what comes into Razor Hill and what goes out of it again. Most of it goes to Orgrimmar, and most of what comes back is complaints." } },
       again = {
-        { id = "h_again", text = "What else? Make it quick, the wagon from the city is due." },
-        { id = "h_again2", text = "Speak up, {class}. My ears are not what they were before the camps." },
+        { id = "h_again", text = "The wagon from the city is due, so make it quick." },
+        { id = "h_again2", text = "Louder, {class}. My ears are not what they were before the camps." },
       },
       choices = {
         { text = "Counting supplies keeps the Horde fed.", next = "BACK", reply = "It does. Every crate matters.", fx = { align = { order = 1 } } },
-        { text = "Counting crates is busywork.", next = "BACK", reply = "Then you'd starve without it.", fx = { align = { order = -1 } } },
+        { text = "Counting crates is busywork.", next = "BACK", reply = "You'd starve without it.", fx = { align = { order = -1 } } },
         { text = "What does Razor Hill need most?", next = "need" },
         { text = "Your arm is black as a smith's anvil.", next = "arm" },
         { text = "Who causes trouble around here?", next = "trouble" },
@@ -512,7 +512,7 @@ P:NPC {
     w2grunts2 = {
       lines = {
         { id = "w2gt2_scourge", when = { race = "Scourge" }, text = "Because, cousin, he is the only living thing in this country who speaks to me as though I were still a man. You will know how rare that is. I would not trade it for the truth." },
-        { id = "w2gt2_default", text = "Because he is the only living thing in this country who speaks to me as though I were still a man, living one. I would not trade that for the truth about my elbow." },
+        { id = "w2gt2_default", text = "Strange, isn't it? He is the only living thing in this country who speaks to me as though I were still a man, living one, and I would not trade that for the truth about my elbow." },
       },
       choices = { { text = "Keep declining, then.", next = "BACK" }, { text = "I have another question for you.", next = "BACK" } },
     },
@@ -560,7 +560,7 @@ P:NPC {
       lines = { { id = "h_default", text = "I am of the Deathguard's elite, and I keep the ruins of Lordaeron so that nothing reaches the Undercity unseen. The orcs are allies, but an ally is not the same as a friend." } },
       again = {
         { id = "h_again", text = "Something more? I have nowhere to be, and all the time in the world." },
-        { id = "h_again2", text = "Speak. Standing still is the one thing I am never tired of." },
+        { id = "h_again2", text = "Standing still is the one thing I am never tired of, so talk." },
       },
       choices = {
         { text = "What are you guarding against?", next = "why" },
@@ -694,8 +694,8 @@ P:NPC {
       narr = "Pale light gathers about her horns, and she waits a long moment before speaking.",
       lines = { { id = "h_default", text = "I am Runetotem, an elder of my tribe, and while the Lunar Festival lasts I stand here as the ancestors ask. Those who come to me carry the year's honour from one elder to the next." } },
       again = {
-        { id = "h_again", text = "Ask what you will. The moon is in no hurry, and neither am I." },
-        { id = "h_again2", text = "Speak, young one. An elder's ears are the last thing to grow old." },
+        { id = "h_again", text = "The moon is in no hurry, and neither am I." },
+        { id = "h_again2", text = "An elder's ears are the last thing to grow old, young one." },
       },
       choices = {
         { text = "What does a druid elder make of the orc shamans here?", next = "rt_shaman" },
@@ -875,7 +875,7 @@ P:NPC {
     hello = {
       lines = { { id = "h_default", text = "I am Holgar Stormaxe, and I see to the recruits who come up this road to join the Warchief's Horde. Some of them become warriors, some go home, and a few end up feeding the vultures." } },
       again = {
-        { id = "h_again", text = "Speak, then. The road is quiet for now." },
+        { id = "h_again", text = "Road's quiet for now, so say what you need." },
         { id = "h_again2", text = "More questions? A good soldier asks them before the battle, not after." },
       },
       choices = {
@@ -1137,10 +1137,10 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "They call me Manslayer, and I earned the name in the wars. Now I walk the city and the roads around it and report what I see to the Warchief's officers." } },
-      again = { { id = "h_again", text = "Out with it, then. I've a long loop to walk before dark." }, { id = "h_again2", text = "Ask, then. I can listen and walk at the same time." } },
+      again = { { id = "h_again", text = "Out with it, then. I've a long loop to walk before dark." }, { id = "h_again2", text = "I can listen and walk at the same time." } },
       choices = {
         { text = "Scouting saves more lives than fighting.", next = "BACK", reply = "It does. Few understand.", fx = { align = { order = 1 } } },
-        { text = "A scout should fight, not just watch.", next = "BACK", reply = "Then you'll fight once, loudly, and nobody will ever read your report.", fx = { align = { order = -1 } } },
+        { text = "A scout should fight, not just watch.", next = "BACK", reply = "Fight once, loudly, and nobody will ever read your report.", fx = { align = { order = -1 } } },
         { text = "How did you earn that name?", next = "name" },
         { text = "What do you watch for?", next = "watch" },
         { text = "Do you trust everyone in Orgrimmar?", next = "xtrust" },
@@ -1290,7 +1290,7 @@ P:NPC {
     hello = {
       narr = "The figure flickers like a flame in wind, but its eyes hold steady on yours.",
       lines = { { id = "h_default", text = "I was a warrior once, as you are, and I fell so that others could stand where you stand now. While the harvest is gathered and the fallen remembered, we are allowed to look upon the land again." } },
-      again = { { id = "h_again", text = "Ask, while I am here to answer." } },
+      again = { { id = "h_again", text = "While I am here, I will answer." } },
       choices = {
         { text = "The ancestors should always be honored.", next = "BACK", reply = "They should. We watch over you still.", fx = { align = { honor = 1 } } },
         { text = "The dead are gone. The living matter more.", next = "BACK", reply = "Perhaps. But we remember you, too.", fx = { align = { honor = -1 } } },

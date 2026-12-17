@@ -52,7 +52,7 @@ P:NPC {
   start = "hello",
   nodes = {
     prej = {
-      lines = { { id = "prej_default", text = "Because the Syndicate wear the same dark leathers and the same soft boots, and they've cut the throats of three of my lookouts this season. I can't read a man's heart, so I read his boots." } },
+      lines = { { id = "prej_default", text = "Three of my lookouts had their throats cut this season by men in dark leathers and soft boots, and that's how the Syndicate dress. I can't read a man's heart, so I read his boots." } },
       choices = {
         { text = "Judge me by what I do, Captain, not by my boots.", next = "BACK", reply = "Fair, and I'll try, though three dead lookouts make it hard. Earn it in the field and I'll not mention your boots again.", fx = { align = { honor = 1 } } },
         { text = "You're right to be wary. I'd watch me too.", next = "BACK", reply = "Honest, at least, which is more than the Syndicate ever gave me. I will watch you, then, and hope I've nothing to see.", fx = { align = { honor = -1 } } },
@@ -147,7 +147,7 @@ P:NPC {
       big = true,
       lines = { { id = "xdsham_default", text = "Stromgarde will fight beside anyone who'll help us take back the keep, for I can't afford the luxury of choosing. The Syndicate and the ogres hold our walls, and if the stones of Arathor answer a dwarf before they answer us, then I'll thank you and ask them to answer faster." } },
       choices = {
-        { text = "Then I'll fight under your command, Captain.", next = "BACK", reply = "Then you're welcome in Stromgarde's ranks, and I'll see you're fed and armed.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "Then I'll fight under your command, Captain.", next = "BACK", reply = "Welcome to Stromgarde's ranks, {class}. I'll see you're fed and armed before the week is out.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll fight, but the spirits come before your orders.", next = "BACK", reply = "Your spirits don't hold the line at night, {class}. Still, I'll take your blade, and argue about the rest later.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind, Captain.", next = "BACK" },
       },
@@ -181,7 +181,7 @@ P:NPC {
           reply = "Then they'll have watched Stromgarde fall too, and I'll thank them not to mention it.",
           fx = { align = { honor = 1 }, opinion = { night_elves = "admire" } } },
         { text = "Contempt. They think the young races are children.", next = "BACK",
-          reply = "That's what I fear, and I'd sooner be called a child to my face than smiled at from a tree.",
+          reply = "I fear the same, and I'd sooner be called a child to my face than smiled at from a tree.",
           fx = { align = { honor = -1 }, opinion = { night_elves = "arrogant" } } },
         { text = "Let me take this another way, Captain.", next = "BACK" },
       },
@@ -248,7 +248,7 @@ P:NPC {
       },
       choices = {
         { text = "Arathor's children owe Stromgarde. I'd fight to retake it.", next = "BACK",
-          reply = "Then you're worth more than the last forty southerners put together, and I'll hold you to it when the order comes.",
+          reply = "You're worth the last forty southerners put together, and I'll hold you to that when the order comes.",
           fx = { align = { honor = 1 }, opinion = { stromgarde = "retake" }, affinity = 1 } },
         { text = "Stromgarde walked out on the Alliance. It reaped what it sowed.", next = "BACK",
           reply = "Say that once more in this camp and you'll be saying it to my sergeant, who lost two brothers on those walls. Then go home, southerner.",
@@ -339,7 +339,7 @@ P:NPC {
         { id = "h_dd_plague", when = { questDone = TODO_QUEST("Hints of a New Plague?") },
           text = "Quae tells me you helped her chase the Forsaken courier across the Highlands. I don't like to think what the Undercity's brewing, but I'd rather know than not." },
       },
-      again = { { id = "h_again", text = "What else? Keep it brief." }, { id = "h_again2", text = "Go on; the tent can wait, though the hills can't." } },
+      again = { { id = "h_again", text = "Keep it brief. Refuge Pointe doesn't run itself." }, { id = "h_again2", text = "The tent can wait, though the hills can't." } },
       choices = {
         { text = "Why do the Witherbark know these hills so well, Captain?", next = "druid_q", when = { class = "DRUID" } },
         { text = "Why not leave and regroup?", next = "leave" },
@@ -380,8 +380,8 @@ P:NPC {
     xlock = {
       big = true,
       lines = {
-        { id = "xlock_default", text = "Because Stromgarde was built by the men who stood beside the elves against the Amani, and I'll not see its banner carried on the kind of fire the orcs once brought here. Fight the Syndicate with whatever you must, but keep it out of my soldiers' sight." },
-        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Because Stromgarde was built by the men who stood beside the elves against the Amani, and I'll not see its banner carried on demon fire, nor see that creature standing beside it. Fight the Syndicate with whatever you must, but take it out of my soldiers' sight, for half of them have stopped work to stare." },
+        { id = "xlock_default", text = "Not under my banner. Stromgarde was built by the men who stood beside the elves against the Amani, and I'll not see it carried on the kind of fire the orcs once brought here. Fight the Syndicate with whatever you must, but keep it out of my soldiers' sight." },
+        { id = "xlock_demon", when = { pet = { type = "Demon" } }, text = "Stromgarde was built by the men who stood beside the elves against the Amani. I'll not see its banner carried on demon fire, nor see that creature standing beside it. Fight the Syndicate with whatever you must, but take it out of my soldiers' sight, for half of them have stopped work to stare." },
       },
       choices = {
         { text = "Then I'll keep it out of sight, as you ask.", next = "BACK", reply = "Thank you. My soldiers have enough to fear without wondering who stands beside them.", fx = { affinity = 1, align = { order = 1 } } },
@@ -392,7 +392,7 @@ P:NPC {
     leave = {
       big = true,
       lines = {
-        { id = "l_default", text = "Because if we leave, nobody comes back. Others have asked me to send soldiers to guard the bridges and the passes, and I said no, because duty keeps us here." },
+        { id = "l_default", text = "Nobody comes back from a retreat in Arathi. Others have asked me to send soldiers to guard the bridges and the passes, and I said no. Duty keeps us here, and so does the wall." },
       },
       choices = {
         { text = "The bridges matter too.", next = "leave_bridge", fx = { align = { order = 1 } } },
@@ -443,7 +443,7 @@ P:NPC {
       },
     },
     lordaeron = {
-      lines = { { id = "lo_default", text = "Then you know the worst part isn't losing it; it's the people who tell you to stop looking at what you lost. Don't stop, not yet." } },
+      lines = { { id = "lo_default", text = "I know. The worst part isn't losing it; it's the people who tell you to stop looking at what you lost. Don't stop, not yet." } },
       choices = { { text = "I won't.", next = "BACK", fx = { affinity = 3, trait = { brave = 1 } } } },
     },
     line = {
@@ -715,7 +715,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Hammerfall trusts anyone who bleeds for it, or whatever it is your people do instead. The orcs who were chained here saw the Light in the hands of their jailers, so some will glare, but I will tell them to judge you by your deeds." } },
       choices = {
         { text = "I'll prove myself in Hammerfall's fights.", next = "BACK", reply = "Good. Bleed for it, and the orcs will forget what you look like.", fx = { align = { honor = 1 } } },
-        { text = "Let them glare. I didn't come here for their trust.", next = "BACK", reply = "Then you'll stand alone at the wall, and the ogres won't care either way. Your choice.", fx = { align = { honor = -1 } } },
+        { text = "Let them glare. I didn't come here for their trust.", next = "BACK", reply = "Suit yourself. You'll stand alone at the wall, and the ogres won't care either way.", fx = { align = { honor = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
     },
@@ -782,7 +782,7 @@ P:NPC {
         { id = "h_fpaladin", when = { class = "PALADIN", faction = "Horde" }, text = "One of the Dark Lady's people, and a paladin as well. Hammerfall will take any strong arm against the Boulderfist and the Witherbark, and if yours carries the Light, so much the better." },
       },
       again = {
-        { id = "h_again", text = "What else? Say it plain; Hammerfall has no time for riddles." },
+        { id = "h_again", text = "Say it plain. Hammerfall has no time for riddles." },
         { id = "h_again2", text = "Say your piece, but keep it low; there are too many ears in these hills." },
       },
       choices = {
@@ -821,7 +821,7 @@ P:NPC {
     },
     df_ba_why = {
       lines = {
-        { id = "dfbw_default", text = "Because an army eats, and Hammerfall eats more than these rocks can grow. Whoever holds the basin holds the grain and the iron of Arathi. Give it to Stromgarde, and they march on us next spring with full bellies." },
+        { id = "dfbw_default", text = "An army eats, and Hammerfall eats more than these rocks can grow. Whoever holds the basin holds the grain and the iron of Arathi. Give it to Stromgarde, and they march on us next spring with full bellies." },
       },
       choices = {
         { text = "That's sound reasoning.", next = "BACK", reply = "I didn't come up with it. I've just had to go hungry enough times to learn it.", fx = { affinity = 1 } },
@@ -946,7 +946,7 @@ P:NPC {
 
     orc = {
       lines = {
-        { id = "o_default", text = "Then you've come to the right fortress, {g:brother|sister}. Rest tonight, because tomorrow I'll have more fighting for you than your arms can carry." },
+        { id = "o_default", text = "You've come to the right fortress, {g:brother|sister}. Rest tonight, because tomorrow I'll have more fighting for you than your arms can carry." },
       },
       choices = { { text = "Lok'tar!", next = "BACK", fx = { affinity = 2, trait = { brave = 1 } } } },
     },
@@ -1181,7 +1181,7 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "The humans lock it with the sigil, and that be magic of a sort, mon, old Arathor magic. The witch doctors say a tomb like that got a chill on it too, the kind a dead king leave behind when he still be angry, so walk soft in there." } },
       choices = {
         { text = "Respect the dead king. Take the sword and touch nothing else.", next = "BACK", reply = "Respect, ya, and a quick hand. Old kings get angry slow, and you be gone by then.", fx = { align = { honor = 1 } } },
-        { text = "A dead human king can stay angry. I'll take whatever I like.", next = "BACK", reply = "Then you be the one he come lookin' for, mon, not Zengu. Remember that when the candles go out.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "A dead human king can stay angry. I'll take whatever I like.", next = "BACK", reply = "Den he come lookin' for you, mon, not Zengu. Remember dat when the candles go out.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -1248,7 +1248,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "Because a sword made to kill trolls know where a troll keep his heart, and the Gurubashi got plenty of hearts. Takin' it from Stromgarde be easy enough, mon; the hard part be keepin' Trol'kalar from turnin' on the hand that hold it." } },
+      lines = { { id = "xrogue_default", text = "A sword made to kill trolls know where a troll keep his heart, and the Gurubashi got plenty of hearts. Takin' it from Stromgarde be easy enough, mon; the hard part be keepin' Trol'kalar from turnin' on the hand that hold it." } },
       choices = {
         { text = "Using their own weapon against them? Clever. I like it.", next = "BACK", reply = "Ya, it be clever, and Zengu wish it be his own idea. Maybe it was, mon.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "Stolen blades bring bad luck, Zengu. Forge your own.", next = "BACK", reply = "Bad luck for the Gurubashi, maybe. Zengu take his chances, mon.", fx = { align = { honor = 1 } } },
@@ -1346,7 +1346,7 @@ P:NPC {
     },
     nimboya = {
       lines = {
-        { id = "ni_default", text = "Then you know he carry a heavy load for de chief, mon, and this sword be going to him when we done. Tell him Zengu say the hunt go well, if you see him first." },
+        { id = "ni_default", text = "Ah, you know him too, mon. He carry a heavy load for de chief, and this sword be going to him when we done. Tell him Zengu say the hunt go well, if you see him first." },
       },
       choices = { { text = "Let me ask you about something else.", next = "BACK", fx = { learn = { "yenniku" } } } },
     },
@@ -1471,7 +1471,7 @@ P:NPC {
       big = true,
       lines = { { id = "xhsham_default", text = "Angry and grieving both, I think, because men have fought over these hills longer than any tauren can remember. The grunts say elementals walk inside the old stone circles out in the Highlands, so I leave a cup of water by the door at night, in case the gentler spirits come calling." } },
       choices = {
-        { text = "I'll soothe them where I can, as the Earth Mother would ask.", next = "BACK", reply = "Then you walk the Earth Mother's road, and these hills will thank you in time.", fx = { affinity = 1, align = { light = 1 } } },
+        { text = "I'll soothe them where I can, as the Earth Mother would ask.", next = "BACK", reply = "The Earth Mother hears that, and these hills will thank you in time.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Grieving spirits make dangerous neighbours. I'll put them down if I must.", next = "BACK", reply = "If you must, then do it gently, as one would put down a wounded kodo. They were once like us.", fx = { align = { light = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
@@ -1531,7 +1531,7 @@ P:NPC {
     },
     xrogue = {
       big = true,
-      lines = { { id = "xrogue_default", text = "More than the grunts notice, for a fort on the edge of the Highlands draws those who watch and those who are watched. I give them all the same bread and ask nothing, because a hearth that asks questions soon loses its guests." } },
+      lines = { { id = "xrogue_default", text = "The grunts notice less than they think, for a fort on the edge of the Highlands draws those who watch and those who are watched. I give them all the same bread and ask nothing, because a hearth that asks questions soon loses its guests." } },
       choices = {
         { text = "Asking a guest nothing is the kind thing to do.", next = "BACK", reply = "I think so too, and the Earth Mother would agree. Whoever comes to my fire wet and tired gets a bowl first, and the questions can wait for morning.", fx = { affinity = 1, align = { order = -1 } } },
         { text = "Some guests ought to be questioned, innkeeper.", next = "BACK", reply = "Perhaps, but not by me. I keep the hearth, and let the warriors keep the questions.", fx = { align = { order = 1 } } },
@@ -1586,7 +1586,7 @@ P:NPC {
       choices = { { text = "I would rather hear about something else.", next = "BACK", fx = { affinity = 2 } } },
     },
     xskyborne = {
-      lines = { { id = "xsk_default", text = "Then you are welcome twice, once for the Horde and once for the Bluff. I have not met your people before, so if my eyes linger, it is curiosity and nothing worse; sit by the fire, and the grunts will soon find someone else to look at." } },
+      lines = { { id = "xsk_default", text = "Welcome twice, then, once for the Horde and once for the Bluff. I have not met your people before, so if my eyes linger, it is curiosity and nothing worse; sit by the fire, and the grunts will soon find someone else to look at." } },
       choices = {
         { text = "Winds be with you, innkeeper.", next = "BACK", fx = { affinity = 2 } },
         { text = "A tauren must stand out among all these orcs.", next = "among" },

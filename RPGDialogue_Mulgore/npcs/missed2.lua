@@ -37,7 +37,7 @@ P:NPC {
         { id = "h_default", text = "I am Magrin Rivermane. I have no stall and no post, only this seat, and from it I have watched most of the Horde come through Bloodhoof at one time or another." },
       },
       again = {
-        { id = "h_again", text = "What else would you talk of? The fire has a while left in it." },
+        { id = "h_again", text = "The fire has a while left in it. What shall we talk of?" },
         { id = "h_again2", text = "I am listening, as I usually am." },
       },
       choices = {

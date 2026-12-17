@@ -160,13 +160,13 @@ P:NPC {
       lines = { { id = "xhcast_default", text = "Inelegant but serviceable, rather like a hammer beside a scalpel. The Highborne studied every kind of power on this coast, shadow included, and you can see from the ruins below how well that ended for them." } },
       choices = {
         { text = "Then I'll keep my power simple, and honest.", next = "BACK", reply = "Simple is underrated, and honest even more so. You'll live longer than most of my colleagues.", fx = { align = { honor = 1 } } },
-        { text = "The Highborne lacked caution. I'll take what they left.", next = "BACK", reply = "Then you'll find the ruins very generous, {class}, and very unforgiving. Take carefully.", fx = { affinity = 1, align = { honor = -1 } } },
+        { text = "The Highborne lacked caution. I'll take what they left.", next = "BACK", reply = "The ruins will be very generous, {class}, and very unforgiving. Take carefully.", fx = { affinity = 1, align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because ignorance doesn't keep anyone safe, druid. The Highborne's work lies all along this coast whether I study it or not, and I would rather understand it than let some fool of a satyr stumble onto it first. Your Circle buries what frightens it, and I write it down, and one day you'll be glad someone did." } },
+      lines = { { id = "xdruid_default", text = "Your Circle buries what frightens it, druid. I write it down. The Highborne's work lies all along this coast whether I study it or not, and I would rather understand it than let some fool of a satyr stumble onto it first; one day you'll be glad someone did." } },
       choices = {
         { text = "Some things should stay buried. You play with old fire.", next = "BACK", reply = "Old fire warms as well as burns, druid, and I've been very careful with my matches. Mostly.", fx = { align = { order = 1 } } },
         { text = "Better a scholar holds it than a satyr. Study on.", next = "BACK", reply = "Thank you, and I'll quote you to the next druid who comes up those stairs. Better a scholar than a satyr indeed.", fx = { affinity = 1, align = { order = -1 } } },
@@ -207,8 +207,8 @@ P:NPC {
         { id = "h_druidcl", when = { class = "DRUID" }, text = "A druid, at my tower? I suppose you've come to scold me for studying the Highborne, as your Circle so loves to do, so let's have it over quickly." },
       },
       again = {
-        { id = "h_again", text = "What else? Quickly, please; a thought is cooling on my desk." },
-        { id = "h_again2", text = "Go on. I can listen and calculate at the same time, which is more than Sanath can manage." },
+        { id = "h_again", text = "Quickly, please; a thought is cooling on my desk." },
+        { id = "h_again2", text = "I can listen and calculate at the same time, which is more than Sanath can manage." },
         { id = "h_again3", when = { disposition = { min = 70 } }, text = "Ask me anything, {name}. Within reason, and the reason is mine." },
       },
       choices = {
@@ -378,7 +378,7 @@ P:NPC {
       choices = { { text = "Let me take this in another direction.", next = "BACK", fx = { trait = { curious = 1 } } } },
     },
     naga_tower = {
-      lines = { { id = "nt_default", text = "Because my work can't be left, and because young people with swords are plentiful while archmages are not. I pay well, I keep my bargains to the letter, and I never send anyone where I wouldn't go myself, given forty years less and a stronger back." } },
+      lines = { { id = "nt_default", text = "My work can't be left, and young people with swords are plentiful, while archmages are not. I pay well, I keep my bargains to the letter, and I never send anyone where I wouldn't go myself, given forty years less and a stronger back." } },
       choices = {
         { text = "That's honest, at least.", next = "BACK", fx = { affinity = 1 } },
         { text = "You'd rather risk my neck than yours.", next = "BACK", fx = { affinity = -1, trait = { skeptical = 1 } } },
@@ -403,7 +403,7 @@ P:NPC {
       },
     },
     past_why = {
-      lines = { { id = "py_default", text = "Because the Highborne lived here, and nobody else wants it. Ten thousand years of magic lying in the grass, and the only competition is naga, elves who should know better, and a blue dragon who thinks he owns the place." } },
+      lines = { { id = "py_default", text = "Ten thousand years of magic lying in the grass, and the only competition is naga, elves who should know better, and a blue dragon who thinks he owns the place! The Highborne lived here, and nobody else wants it." } },
       choices = {
         { text = "A blue dragon?", next = "past_dragon" },
         { text = "I had something else on my mind.", next = "BACK" },
@@ -441,7 +441,7 @@ P:NPC {
 
     mage = {
       big = true,
-      lines = { { id = "ma_default", text = "Then you've come to the right cliff. Prove your skill against the elves' dust and the sirens' coral, and then against something worthy of it, and I'll give you something no library in Stormwind has." } },
+      lines = { { id = "ma_default", text = "You've come to the right cliff. Prove your skill against the elves' dust and the sirens' coral, and then against something worthy of it, and I'll give you something no library in Stormwind has." } },
       choices = {
         { text = "Power is what I came for.", next = "BACK", reply = "Honest, at least, and power is what most of them come for, though few admit it. Prove yourself and you'll have it.", fx = { affinity = 1, align = { light = -1 }, trait = { proud = 1 } } },
         { text = "I came for understanding, not power.", next = "BACK", reply = "Understanding, {g:he|she} says, as if the two were different things. Come back when you've learned they're not.", fx = { affinity = 1, align = { light = 1 }, trait = { curious = 1 } } },
@@ -653,7 +653,7 @@ P:NPC {
   nodes = {
     xapala = {
       big = true,
-      lines = { { id = "xapala_default", text = "Because they interfere with his experiments, or so he claims, and I never second-guess what he commands. If you must pray, do it quietly, and do it outside, because the last paladin who prayed in the tower set off three wards, and I had to clean the scorch marks." } },
+      lines = { { id = "xapala_default", text = "The last paladin who prayed in the tower set off three wards, and I had to clean the scorch marks. Prayers interfere with his experiments, or so he claims, and I never second-guess what he commands, so if you must pray, do it quietly, and do it outside." } },
       choices = {
         { text = "I'll keep my prayers to myself, then. It's his tower.", next = "BACK", reply = "Very sensible of you, and you'll find my master far more pleasant for it. Well, less unpleasant.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll pray where I like. The Light doesn't ask permission.", next = "BACK", reply = "The Light may not, but my master certainly does. Pray outside, or I'll be the one asking you to leave.", fx = { align = { order = -1 } } },
@@ -707,7 +707,7 @@ P:NPC {
       },
       choices = {
         { text = "Some knowledge should stay locked away.", next = "BACK", reply = "Wise, and my master would agree, though he'd never say so. He's not always as reckless as he looks.", fx = { affinity = 1, align = { light = 1 } } },
-        { text = "I'd like to read those tablets myself.", next = "BACK", reply = "Then you'll have to get past my master, and then past me, and I'm much less pleasant. I'd not try it.", fx = { align = { light = -1 } } },
+        { text = "I'd like to read those tablets myself.", next = "BACK", reply = "You'll have to get past my master, and then past me, and I'm much less pleasant. I'd not try it.", fx = { align = { light = -1 } } },
         { text = "Your master sounds tiresome.", next = "BACK" },
       },
     },
@@ -764,7 +764,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Still here? What else, then?" },
-        { id = "h_again2", text = "Go on. Bore me a little more; I'm almost asleep." },
+        { id = "h_again2", text = "Bore me a little more; I'm almost asleep." },
       },
       choices = {
         { text = "Do these cliffs hold anything the spirits care for?", next = "xhsham", when = { class = "SHAMAN" } },

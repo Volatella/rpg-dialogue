@@ -38,7 +38,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you have more stories than I do, and I am jealous of every one. Someday I will have a story like that, and I'll tell it to every young grunt who'll listen." },
+        { id = "x5_ask2_default", text = "You have more stories than I do, and I am jealous of every one. Someday I will have a story like that, and I'll tell it to every young grunt who'll listen." },
       },
       choices = {
         { text = "You will, Fahrak.", next = "BACK" },
@@ -68,8 +68,8 @@ P:NPC {
         { id = "h_default", text = "I am Fahrak. I came to Ashenvale to fight elves, and instead I guard wagons and count logs, so forgive me if I am poor company." },
       },
       again = {
-        { id = "h_again", text = "What else? Better talk than another hour counting logs." },
-        { id = "h_again2", text = "Speak. The axe is sharp enough for now." },
+        { id = "h_again", text = "Better talk than another hour counting logs." },
+        { id = "h_again2", text = "The axe is sharp enough for now, so I can talk." },
       },
       choices = {
         { text = "Guarding the wagons keeps Splintertree alive.", next = "BACK", reply = "Hm. Maybe it does. Still, I'd rather fight.", fx = { align = { order = 1 } } },
@@ -235,8 +235,8 @@ P:NPC {
         { id = "h_default", text = "I be Framnali of the Darkspear. The orcs came here for the wood, and I came because where the orcs go, somebody ought to be listening for what they stir up." },
       },
       again = {
-        { id = "h_again", text = "What else you want, mon?" },
-        { id = "h_again2", text = "Ask, ya. I got de whole day and a good patch of shade." },
+        { id = "h_again", text = "You want somethin' more, mon?" },
+        { id = "h_again2", text = "I got de whole day and a good patch of shade, ya." },
       },
       choices = {
         { text = "The Darkspear belong in the Horde, same as the orcs.", next = "BACK", reply = "Dat be right. Thrall said so himself.", fx = { align = { order = 1 } } },
@@ -392,7 +392,7 @@ P:NPC {
     },
     x5_senani2 = {
       lines = {
-        { id = "x5_senani2_default", text = "Because Cairne's word holds us here, and because if we leave, there will be no one to plant behind the saws. The Earth Mother does not ask us to run from sorrow, only to tend it." },
+        { id = "x5_senani2_default", text = "Cairne's word holds us here. And who would plant behind the saws, if we left? The Earth Mother does not ask us to run from sorrow, only to tend it." },
       },
       choices = {
         { text = "Then you're doing good work.", next = "BACK" },
@@ -405,8 +405,8 @@ P:NPC {
         { id = "h_default", text = "I am Har'alen. I came north with the Horde because Cairne gave his word to Thrall, and a tauren's word binds the whole herd, though this forest has given me a great deal to think about since." },
       },
       again = {
-        { id = "h_again", text = "What else would you ask, friend?" },
-        { id = "h_again2", text = "Speak when you are ready. I am in no hurry." },
+        { id = "h_again", text = "Is there more on your mind, friend?" },
+        { id = "h_again2", text = "Take your time; I am in no hurry." },
       },
       choices = {
         { text = "The Earth Mother watches over even this forest.", next = "BACK", reply = "She does. I take comfort in that.", fx = { align = { light = 1 } } },
@@ -477,7 +477,7 @@ P:NPC {
     },
     yhra_tauren = {
       lines = {
-        { id = "yyhra_tauren_d", text = "Because Cairne gave his word, and I am of the Bloodhoof. But also because someone must coax the seedlings up behind the saws, and the orcs will not. If I left, there would be only stumps, and no hope at all." },
+        { id = "yyhra_tauren_d", text = "The Earth Mother does not regrow a forest in a season. Cairne gave his word, and I am of the Bloodhoof, but someone must coax the seedlings up behind the saws, and the orcs will not. Were I gone, there would be only stumps, and no hope at all." },
       },
       choices = {
         { text = "I have another question for you.", next = "BACK" },
@@ -564,7 +564,7 @@ P:NPC {
     },
     x5_kaylisk2 = {
       lines = {
-        { id = "x5_kaylisk2_default", text = "Because it reminds me of a kitchen I used to sit in, a long time ago, with a daughter who would never finish her soup. I don't feel it, but I remember that I would have." },
+        { id = "x5_kaylisk2_default", text = "A daughter who would never finish her soup, a long time ago, in a kitchen I used to sit in: that's what she reminds me of. I don't feel it. I only remember that I would have." },
       },
       choices = {
         { text = "That's kind of Kaylisk.", next = "BACK" },
@@ -750,8 +750,8 @@ P:NPC {
         { id = "h_default", text = "I am Feran Strongwind. Splintertree lies up the road, and this camp is its eyes on the southern trees, so I sit, and I watch, and I keep Gurda Ragescar from taking her shredder apart with a rock." },
       },
       again = {
-        { id = "h_again", text = "What else would you know, stranger? The wind is good for talking today." },
-        { id = "h_again2", text = "Ask, friend. The fire has a while to burn yet." },
+        { id = "h_again", text = "The wind is good for talking today, stranger." },
+        { id = "h_again2", text = "This fire has a while to burn yet, friend." },
       },
       choices = {
         { text = "Honoring the ancestors keeps us strong.", next = "BACK", reply = "It does. They watch over us still.", fx = { align = { honor = 1 } } },
@@ -884,7 +884,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Yes, what else? My reagents are oxidising." },
-        { id = "h_again2", text = "Ask it, and be concise." },
+        { id = "h_again2", text = "I have reagents curing, so keep it concise." },
       },
       choices = {
         { text = "What did the night elves bury here?", next = "fa_buried" },
@@ -1067,7 +1067,7 @@ P:NPC {
     },
     x5_ask2 = {
       lines = {
-        { id = "x5_ask2_default", text = "Then you're wiser than most of the living who walk past here. Fear keeps you alert, and alert keeps you alive, which is more than I can say for myself." },
+        { id = "x5_ask2_default", text = "Wiser than most of the living who walk past here. Fear keeps you alert, and alert keeps you alive, which is more than I can say for myself." },
       },
       choices = {
         { text = "Fear is useful, then.", next = "BACK" },
@@ -1097,7 +1097,7 @@ P:NPC {
         { id = "h_default", text = "I am Darkslayer Mordenthal. The apothecaries work, and I see that nothing living interrupts them, which in this forest means elves by day and worse things by night." },
       },
       again = {
-        { id = "h_again", text = "What else? Be brief, for the dead do not wait and neither do I." },
+        { id = "h_again", text = "Be brief, for the dead do not wait and neither do I." },
         { id = "h_again2", text = "Speak, then, and be brief about it." },
       },
       choices = {
@@ -1184,7 +1184,7 @@ P:NPC {
     },
     w_forest2 = {
       lines = {
-        { id = "w_forest2_default", text = "Because I remember without feeling, and that is a theft the Scourge made from me. I see a tree and know it is beautiful, the way I know a sum is correct. The apothecaries tell me this is clarity. I am not sure that clarity is a gift." },
+        { id = "w_forest2_default", text = "I remember without feeling. That is a theft the Scourge made from me. I see a tree and know it is beautiful, the way I know a sum is correct. The apothecaries tell me this is clarity. I am not sure clarity is a gift." },
         { id = "w_forest2_w1", when = { race = "Scourge" }, text = "You will understand me, I think. Tell me, when you see something lovely now, what do you feel? I ask out of curiosity, not hope." },
       },
       choices = {

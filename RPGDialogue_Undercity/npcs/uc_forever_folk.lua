@@ -45,8 +45,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? The water's slow tonight, so I've time." },
-        { id = "h_again2", text = "Ask away, I'm only watching the green go by." },
-        { id = "h_again3", text = "Go on, I'm listening. Something's coming down from the Apothecarium end, but it's slow." },
+        { id = "h_again2", text = "Watching the green go by is all I'm doing." },
+        { id = "h_again3", text = "The canal's slow tonight. Something's coming down from the Apothecarium end, but it's in no hurry, so talk away." },
       },
       choices = {
         { text = "What do you find in there?", next = "finds" },
@@ -204,8 +204,8 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? Hand me that hoop while you're asking." },
-        { id = "h_again2", text = "Go on, I can talk and drive a hoop at the same time." },
-        { id = "h_again3", text = "Ask, then, but mind your fingers near that mallet." },
+        { id = "h_again2", text = "I can talk and drive a hoop at the same time." },
+        { id = "h_again3", text = "Mind your fingers near that mallet while you think." },
       },
       choices = {
         { text = "Who buys your barrels?", next = "buyers" },
@@ -367,7 +367,7 @@ P:NPC {
 
     why = {
       big = true,
-      lines = { { id = "wh_default", text = "Because when I stop, I start remembering, and when I walk, I only have to remember the next corner. The apothecaries say it's a habit of the flesh, and maybe so, but it's the one habit I've got left that I like." } },
+      lines = { { id = "wh_default", text = "The next corner is all I have to remember while I walk; stop, and the rest comes back. The apothecaries say it's a habit of the flesh, and maybe so, but it's the one habit I've got left that I like." } },
       choices = {
         { text = "Old duties are worth keeping, even now.", next = "why_after", fx = { align = { order = 1 } } },
         { text = "You're free now. You could walk anywhere you like.", next = "why_after", fx = { align = { order = -1 } } },
@@ -441,7 +441,7 @@ P:NPC {
       lines = { { id = "so_default", text = "I knew it. Where did they post you? No, don't say, it'll be a wall that isn't there now. I only ask whether you still wake at the hour your watch began, because I do, every night, and I don't even sleep." } },
       choices = {
         { text = "Every night, at the second bell.", next = "BACK", reply = "Aye. Then walk a lap with me when it takes you, and we'll call it a relief of the guard.", fx = { affinity = 1 } },
-        { text = "No. I left that life in the ground.", next = "BACK", reply = "Then you're the wiser of us. I couldn't leave it if I tried." },
+        { text = "No. I left that life in the ground.", next = "BACK", reply = "The wiser of us, then. I couldn't leave it if I tried." },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
     },
@@ -536,7 +536,7 @@ P:NPC {
     },
 
     bags = {
-      lines = { { id = "ba_default", text = "Because the mages in this quarter carry their reagents loose in their robes like children with sweets, and then wonder why they can't find a pinch of anything in a fight. A proper bag with proper pockets saves lives, and I'll not hear otherwise." } },
+      lines = { { id = "ba_default", text = "Loose in their robes, like children with sweets: that's how the mages in this quarter carry their reagents, and then they wonder why they can't find a pinch of anything in a fight. A proper bag with proper pockets saves lives, and I'll not hear otherwise." } },
       choices = {
         { text = "How many pockets does a mage need?", next = "bags_pockets" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -646,9 +646,9 @@ P:NPC {
         { id = "h_living", when = { race = { "Orc", "Tauren", "Troll" } }, text = "One of our living friends from across the sea. Welcome, and please don't take Rakkamar's glare personally, because he glares at everybody." },
       },
       again = {
-        { id = "h_again", text = "What else? I'm in a talking mood, which you've probably noticed." },
-        { id = "h_again2", text = "Ask away. Rakkamar's not listening, or he's pretending not to." },
-        { id = "h_again3", text = "Go on, I've an hour before the next lecture upstairs, and nobody's asked me anything interesting all night." },
+        { id = "h_again", text = "I'm in a talking mood, which you've probably noticed." },
+        { id = "h_again2", text = "Rakkamar's not listening, or he's pretending not to." },
+        { id = "h_again3", text = "There's an hour before the next lecture upstairs, and nobody's asked me anything interesting all night." },
       },
       choices = {
         { text = "Why keep your old name?", next = "name" },
@@ -818,7 +818,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Is there more? Then say it, and briefly." },
-        { id = "h_again2", text = "Go on. I'm listening, against my better judgement." },
+        { id = "h_again2", text = "I'm listening, against my better judgement." },
         { id = "h_again3", text = "You are persistent. That is not a compliment, though it is not quite a complaint." },
       },
       choices = {
@@ -834,7 +834,7 @@ P:NPC {
     },
 
     name = {
-      lines = { { id = "na_default", text = "Because the man who had the old one died screaming in a farmhouse while the grain rotted, and I see no reason to drag his name about with me. Whoever woke up afterwards was someone new, so I named him something that doesn't flinch." } },
+      lines = { { id = "na_default", text = "Someone new woke up afterwards, so I named him something that doesn't flinch. The man who had the old name died screaming in a farmhouse while the grain rotted, and I see no reason to drag it about with me." } },
       choices = {
         { text = "Faith thinks you're wrong about that.", next = "faith" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -958,7 +958,7 @@ P:NPC {
       },
       choices = {
         { text = "And nobody blamed you?", next = "w3_blame" },
-        { text = "An hour without looking? I couldn't.", next = "BACK", reply = "Then you'd not keep this post a week. The not looking is the whole of the job; the walking is the easy part." },
+        { text = "An hour without looking? I couldn't.", next = "BACK", reply = "You'd not keep this post a week. The not looking is the whole of the job; the walking is the easy part." },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -1167,7 +1167,7 @@ P:NPC {
     },
 
     polish = {
-      lines = { { id = "po_default", text = "Because a soldier who looks like a corpse will fight like one, and we have quite enough of those wandering the ruins above us. A shine on the boots reminds a man he was a man, and I'm told it frightens the Scarlets, which is a pleasant bonus." } },
+      lines = { { id = "po_default", text = "A shine on the boots reminds a man he was a man. A soldier who looks like a corpse will fight like one, and we have quite enough of those wandering the ruins above us. I'm told it frightens the Scarlets, too, which is a pleasant bonus." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -1285,8 +1285,8 @@ P:NPC {
         { id = "h_default", key = true, text = "Zeglo Kruptorr, acolyte of the dark arts, which in practice means I feed the trainers' imps and redraw the circles they scorch. One day I'll have a pact of my own, and then we'll see who's scrubbing chalk." },
       },
       again = {
-        { id = "h_again", text = "What else? The imps need feeding at the bell, and they bite if I'm late." },
-        { id = "h_again2", text = "Go on, I've a minute before something catches fire." },
+        { id = "h_again", text = "The imps need feeding at the bell, and they bite if I'm late. Quickly." },
+        { id = "h_again2", text = "One minute, maybe, before something catches fire. Ask." },
         { id = "h_again3", text = "Well? Ask it before the felhound wakes up, because he's my job too." },
       },
       choices = {
@@ -1308,7 +1308,7 @@ P:NPC {
     },
 
     pact = {
-      lines = { { id = "pa_default", text = "Because the trainers say I'm too eager, which is a strange complaint to make of a warlock. They want me to learn patience first, and I keep telling them I've been dead for a year and I'm patient enough." } },
+      lines = { { id = "pa_default", text = "Too eager, they tell me, which is a strange complaint to make of a warlock. The trainers want me to learn patience first, and I keep telling them I've been dead for a year and I'm patient enough." } },
       choices = {
         { text = "Maybe they're right to make you wait.", next = "pact_wait" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1328,7 +1328,7 @@ P:NPC {
     },
 
     why = {
-      lines = { { id = "wh_default", text = "Because nothing I was in life did me any good when the plague came, and the Light certainly didn't. When I woke up I wanted a power that answers back, and the fel answers, loudly and at once." } },
+      lines = { { id = "wh_default", text = "The Light didn't answer when the plague came, and nothing else I was in life did me any good either. When I woke up I wanted a power that answers back, and the fel answers, loudly and at once." } },
       choices = { { text = "Let me ask you about something else.", next = "BACK" } },
     },
     masters = {

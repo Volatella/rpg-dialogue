@@ -2,6 +2,9 @@
 
 The pack's own version is `version` in `pack.lua`; bump both together.
 
+## 1.37.0 (2026-12-17): Small Hours
+- New branches for quieter NPCs.
+
 ## 1.36.0 (2026-12-17): Hearth and Hinterland
 - New branches for quieter NPCs.
 

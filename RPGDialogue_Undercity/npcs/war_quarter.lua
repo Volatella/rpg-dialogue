@@ -56,7 +56,7 @@ P:NPC {
     dd_deaths = {
       lines = { { id = "dd_deaths_default", text = "The spirit healers would say it is because your work is unfinished, and the Scarlet priests would say it is a curse. I think the Light is less tidy than either of them, and that it simply does not let go of what it once touched." } },
       choices = {
-        { text = "Then I'll use every return to serve it better.", next = "BACK", reply = "Then you'll be a stranger priest than most in this city, and a better one. Go gently.", fx = { align = { light = 1 } } },
+        { text = "Then I'll use every return to serve it better.", next = "BACK", reply = "A stranger priest than most in this city, then, and a better one. Go gently.", fx = { align = { light = 1 } } },
         { text = "I come back because I refuse to stay down. That's all.", next = "BACK", reply = "Spite is a power too, and the Forsaken run on it more than they'd admit. Just don't mistake it for grace.", fx = { align = { light = -1 } } },
         { text = "I'd like to talk about something else.", next = "BACK" },
       },
@@ -71,7 +71,7 @@ P:NPC {
           text = "You've walked back from the spirit healers more often than most, and each time the Light let you go again. I wonder whether you ever ask it why." },
       },
       again = {
-        { id = "h_again", text = "Ask what you came to ask. There's no shame here that hasn't already been confessed by someone worse." },
+        { id = "h_again", text = "There's no shame here that hasn't already been confessed by someone worse." },
         { id = "h_again2", text = "Something more? The candles have plenty of wax left." },
         { id = "h_again3", when = { class = "PRIEST" }, text = "Go on, priest. We've time, and little else." },
       },
@@ -93,7 +93,7 @@ P:NPC {
         { id = "xsh_default", text = "Many of my students say the same, and they say it as though it were a victory. The shadow answers, yes, and it never asks what you deserve, which is exactly why you must ask yourself. Do you still call on the Light at all?" },
       },
       choices = {
-        { text = "No. It left us, and I won't beg it to return.", next = "BACK", reply = "Then you'll make a hard priest, and perhaps a strong one, but anger runs out sooner than you'd think. Come back when it does.", fx = { align = { light = -1 } } },
+        { text = "No. It left us, and I won't beg it to return.", next = "BACK", reply = "You'll make a hard priest, and perhaps a strong one, but anger runs out sooner than you'd think. Come back when it does.", fx = { align = { light = -1 } } },
         { text = "Sometimes, when I'm too tired to be angry with it.", next = "BACK", reply = "That's the most honest answer I've heard this year. Keep calling, tired or not, and see what answers.", fx = { affinity = 2, align = { light = 1 } } },
         { text = "Why do you teach both, Aelthalyste?", next = "shadow" },
       },
@@ -159,7 +159,7 @@ P:NPC {
     },
 
     chapel = {
-      lines = { { id = "ch_default", text = "Then you remember the bells at evening, and the smell of wax and wet wool. I won't ask which chapel, since some of them are Scarlet now, and some of them are only ash, and neither answer is worth saying aloud." } },
+      lines = { { id = "ch_default", text = "Ah. You remember the bells at evening, then, and the smell of wax and wet wool. I won't ask which chapel, since some of them are Scarlet now, and some of them are only ash, and neither answer is worth saying aloud." } },
       choices = {
         { text = "I still say the old prayers.", next = "BACK", fx = { affinity = 1, trait = { pious = 1 } } },
         { text = "I've left those prayers behind.", next = "BACK", fx = { trait = { stern = 1 } } },
@@ -282,7 +282,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Another question? Ask, and I'll try to answer before I lose another finger. I've only nine." },
-        { id = "h_again2", text = "Go on, child. I've nothing but time, and a little less of me than yesterday." },
+        { id = "h_again2", text = "I've nothing but time, child, and a little less of me than yesterday." },
       },
       choices = {
         { text = "The Light still answers us, and we ought to keep faith with it.", next = "BACK", reply = "It answers, slowly and with complaint, much like me. I keep the faith.", fx = { align = { light = 1 } } }, -- dp_stance
@@ -301,7 +301,7 @@ P:NPC {
     believe = {
       lines = { { id = "be_default", text = "I believe in what I can still do, which is mend the hurt and see off the Scourge. Whether that's faith or stubbornness, I've stopped trying to tell the two apart." } },
       choices = {
-        { text = "Faith is the stubbornness that matters.", next = "BACK", reply = "Then you're a better priest than I am, because I've never managed to tell them apart. Bless you for it.", fx = { align = { light = 1 } } },
+        { text = "Faith is the stubbornness that matters.", next = "BACK", reply = "A better priest than I am, because I've never managed to tell them apart. Bless you for it.", fx = { align = { light = 1 } } },
         { text = "Stubbornness, Father. Faith had its chance.", next = "BACK", reply = "Stubbornness has kept me standing longer than faith ever did. I'll take your word, and keep laughing.", fx = { align = { light = -1 } } },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
@@ -447,7 +447,7 @@ P:NPC {
       },
       choices = {
         { text = "Who is the blessing for, then?", next = "w3_theresa" },
-        { text = "Why not refuse to receive her at all?", next = "BACK", reply = "Because then she would walk back to him having heard no kind word in this city, and I will not allow that. Not while I have breath to give one, which I do not." },
+        { text = "Why not refuse to receive her at all?", next = "BACK", reply = "She would walk back to him having heard no kind word in this city, and I will not allow that. Not while I have breath to give one, which I do not." },
         { text = "Let's speak of something else for a moment.", next = "BACK" },
       },
     },
@@ -467,7 +467,7 @@ P:NPC {
         { id = "h_scourge", when = { race = "Scourge", class = "PRIEST" }, text = "A priest of our people. Hold your head up; the Scarlets call us abominations, but the Light still answers us, and it does not answer them any louder." },
       },
       again = {
-        { id = "h_again", text = "Speak. I have a sermon to finish, but it will keep, as it has for some years." },
+        { id = "h_again", text = "I have a sermon to finish, but it will keep, as it has for some years." },
         { id = "h_again2", text = "Consider your next question carefully, child. Idle words are a small sin, but they add up." },
       },
       choices = {
@@ -498,7 +498,7 @@ P:NPC {
     tested = {
       lines = { { id = "te_default", text = "By the plague, by the Lich King's chains, and now by the hatred of the living. Every trial strips away something we didn't need, and what remains is purer for it." } },
       choices = {
-        { text = "Suffering has a purpose. I believe that.", next = "BACK", reply = "Then you've already passed the hardest trial, which is believing it. Hold on to that.", fx = { align = { light = 1 } } },
+        { text = "Suffering has a purpose. I believe that.", next = "BACK", reply = "You've already passed the hardest trial, which is believing it. Hold on to that.", fx = { align = { light = 1 } } },
         { text = "Suffering is just suffering, Father.", next = "BACK", reply = "Then it will strip you bare and leave nothing behind. I pray you find the purpose in it before then.", fx = { align = { light = -1 } } },
         { text = "Let me ask you about something else.", next = "BACK" },
       },
@@ -524,7 +524,7 @@ P:NPC {
       },
     },
     pray_yes = {
-      lines = { { id = "py_default", text = "Then you have a place in my third part, as an example of constancy, and you will not be told which page. Keep at it, child, especially on the days it feels like talking to a wall." } },
+      lines = { { id = "py_default", text = "There's a place for you in my third part, as an example of constancy, and you will not be told which page. Keep at it, child, especially on the days it feels like talking to a wall." } },
       choices = { { text = "I had something else on my mind.", next = "BACK" } },
     },
     pray_no = {
@@ -646,11 +646,11 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Quick, I've a recruit out there holding his shield upside down." },
-        { id = "h_again2", text = "Go on, I'm still on shift. I'm always on shift." },
+        { id = "h_again2", text = "I'm still on shift. I'm always on shift. What is it?" },
       },
       choices = {
         { text = "A warrior keeps the shield up for the one beside them.", next = "BACK", reply = "Exactly. The shield isn't for you. It's for whoever stands next to you.", fx = { align = { honor = 1 } } }, -- dp_stance
-        { text = "Look after your own hide first. The line can manage.", next = "BACK", reply = "Then you'll be standing alone in the line, and not for long.", fx = { align = { honor = -1 } } }, -- dp_stance
+        { text = "Look after your own hide first. The line can manage.", next = "BACK", reply = "Alone in the line, then, and not for long.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What do you think of the Deathguard, Angela?", next = "ac_guard" },
         { text = "So you held a gate here, in life.", next = "gate" },
         { text = "What makes a good warrior?", next = "good" },
@@ -674,7 +674,7 @@ P:NPC {
       lines = { { id = "gl_default", text = "I don't count it lost, because I'm back at it, in a manner of speaking, and the same enemy's on the other side. Few watchmen ever get a second shift." } },
       choices = {
         { text = "Then hold the line this time.", next = "BACK", reply = "This time and every time, as long as I've got the legs for it. Come and stand with me.", fx = { affinity = 1, align = { order = 1 } } },
-        { text = "Forget the line. Take the fight to them.", next = "BACK", reply = "Then you'll leave the gate open behind you. Fight where you like, but someone has to hold.", fx = { align = { order = -1 } } },
+        { text = "Forget the line. Take the fight to them.", next = "BACK", reply = "And leave the gate open behind you? Fight where you like, but someone has to hold.", fx = { align = { order = -1 } } },
       },
     },
     good = {
@@ -683,7 +683,7 @@ P:NPC {
     },
 
     shield = {
-      lines = { { id = "sh_default", text = "Because a shield's a door you carry about with you, and I was a gatekeeper for twelve years. Your face tells me who you are, but your shield tells me whether you'll still be here tomorrow, and that's the bit I need for the roster." } },
+      lines = { { id = "sh_default", text = "Twelve years a gatekeeper, and a shield's just a door you carry about with you. Your face tells me who you are, but your shield tells me whether you'll still be here tomorrow, and that's the bit I need for the roster." } },
       choices = {
         { text = "The roster?", next = "roster" },
         { text = "I have another question for you.", next = "BACK" },
@@ -706,7 +706,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     post_none = {
-      lines = { { id = "pn_default", text = "Then you're unassigned, and I'll leave the space beside your name blank for now. Come back and tell me when you've found something worth standing in front of." } },
+      lines = { { id = "pn_default", text = "Unassigned, then, and I'll leave the space beside your name blank for now. Come back and tell me when you've found something worth standing in front of." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
 
@@ -730,9 +730,9 @@ P:NPC {
     },
     w_hold2 = {
       big = true,
-      lines = { { id = "wh2_default", text = "Then you hold anyway, because that's the post, and you shout at them afterwards, which is my favourite part. The watch never got to pick who we guarded, and neither will you." } },
+      lines = { { id = "wh2_default", text = "You hold anyway, because that's the post, and you shout at them afterwards, which is my favourite part. The watch never got to pick who we guarded, and neither will you." } },
       choices = {
-        { text = "The post comes first. Always.", next = "BACK", reply = "That's what I'll write next to your name, then: holds.", fx = { affinity = 1, align = { order = 1 } } },
+        { text = "The post comes first. Always.", next = "BACK", reply = "I'll write that next to your name, then: holds.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "If they're careless, they can fend for themselves.", next = "BACK", reply = "Fine, until you're the careless one. I'll write down 'learning'.", fx = { align = { order = -1 } } },
         { text = "I would rather hear about something else.", next = "BACK" },
       },
@@ -742,7 +742,7 @@ P:NPC {
       choices = { { text = "I'll keep it up. Something else.", next = "BACK" } },
     },
     noshield = {
-      lines = { { id = "ns_default", text = "Then you're your own door, and a thin one, so you'd better be quick on your feet. Stand behind someone who does carry one, and buy them a drink afterwards; that's how the watch did it." } },
+      lines = { { id = "ns_default", text = "Your own door, and a thin one, so you'd better be quick on your feet. Stand behind someone who does carry one, and buy them a drink afterwards; that's how the watch did it." } },
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
   },
@@ -840,7 +840,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something more? I've time, if not much patience." },
-        { id = "h_again2", text = "Go on. Short questions get short answers, and long ones get the same." },
+        { id = "h_again2", text = "Short questions get short answers, and long ones get the same." },
       },
       choices = {
         { text = "An enemy who keeps his word deserves your respect, even an orc.", next = "BACK", reply = "Thrall's orcs kept theirs with us. I didn't expect that, and I respect it.", fx = { align = { honor = 1 } } }, -- dp_stance
@@ -865,7 +865,7 @@ P:NPC {
       },
       choices = {
         { text = "Old enemies can learn to stand together.", next = "BACK", reply = "Learn, aye, slowly and with a great deal of grumbling. I'm still learning myself.", fx = { align = { honor = 1 } } },
-        { text = "Alliances of need last only as long as the need.", next = "BACK", reply = "That's what I tell myself when I see an orc in the Trade Quarter. Keep your pike close anyway.", fx = { align = { honor = -1 } } },
+        { text = "Alliances of need last only as long as the need.", next = "BACK", reply = "I tell myself that when I see an orc in the Trade Quarter. Keep your pike close anyway.", fx = { align = { honor = -1 } } },
         { text = "I have another question for you.", next = "BACK" },
       },
     },
@@ -875,7 +875,7 @@ P:NPC {
     },
 
     pike = {
-      lines = { { id = "pi_default", text = "Because a pike won the Second War, whatever the knights tell you. Twenty of us in a line with ten feet of ash apiece, and the wolf riders broke on us like water, and not one of us ever spun his weapon round his head to impress a girl." } },
+      lines = { { id = "pi_default", text = "Twenty of us in a line with ten feet of ash apiece, and the wolf riders broke on us like water. Whatever the knights tell you, a pike won the Second War, and not one of us ever spun his weapon round his head to impress a girl." } },
       choices = {
         { text = "You don't think much of flourishes.", next = "pike_flourish" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -933,7 +933,7 @@ P:NPC {
       },
     },
     soldier = {
-      lines = { { id = "so_default", text = "Then you'll remember the drill-yards outside the capital, and the sergeants, and the porridge, which was worse than anything the plague did. Whatever regiment you were, you're in mine now, and I'll expect you to stand like it." } },
+      lines = { { id = "so_default", text = "You'll remember the drill-yards outside the capital, and the sergeants, and the porridge, which was worse than anything the plague did. Whatever regiment you were, you're in mine now, and I'll expect you to stand like it." } },
       choices = { { text = "I have another question for you.", next = "BACK" } },
     },
     troll = {
@@ -1044,7 +1044,7 @@ P:NPC {
         { text = "Kick a man when he's down. That's how you stay standing.", next = "BACK", reply = "You'll stand, I'm sure, but nobody will stand beside you.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "What did you do before the plague, Baltus?", next = "bf_fairs" },
         { text = "You look like you've taken some hard hits.", next = "worst" },
-        { text = "Why are you so cheerful?", next = "cheer" },
+        { text = "You're the cheeriest corpse in the city, Baltus.", next = "cheer" },
         { text = "Why does every dent in your shield have a name?", next = "dents" },
         { text = "What does Christoph Walker think of you?", next = "walker" },
         { text = "I'd rather not get hit at all, Baltus.", next = "dodge", when = { class = { "ROGUE", "HUNTER" } } },
@@ -1060,7 +1060,7 @@ P:NPC {
       choices = { { text = "Can we turn to something else?", next = "BACK" } },
     },
     cheer = {
-      lines = { { id = "ch_default", text = "Because I was dead, mate, properly dead, and now I'm not, and I can still swing a sword! Everybody down here's so gloomy about it, and I can't see why." } },
+      lines = { { id = "ch_default", text = "Can you blame me, mate? I was dead, properly dead, and now I'm not, and I can still swing a sword! Everybody down here's so gloomy about it, and I can't see why." } },
       choices = {
         { text = "You're right. Every day is a gift.", next = "BACK", reply = "It is, mate, and nobody down here sees it! Come and swing a sword with me, and you'll see what I mean.", fx = { affinity = 1, align = { light = 1 } } },
         { text = "Some of us remember what we lost, Baltus.", next = "BACK", reply = "I do too, mate, I just remember it differently. Grief can sit in the corner while I train.", fx = { align = { light = -1 } } },
@@ -1069,7 +1069,7 @@ P:NPC {
     },
 
     dents = {
-      lines = { { id = "dn_default", text = "Because they earned it, mate! That big one's Old Pumpkin, from the abomination, that little one's Gerald, from a Scarlet with a hammer, and the one on the rim is Walker, because he hit me in practice and I've never let him forget it." } },
+      lines = { { id = "dn_default", text = "Look here, that big one's Old Pumpkin, from the abomination! That little one's Gerald, from a Scarlet with a hammer, and the one on the rim is Walker, because he hit me in practice and I've never let him forget it. They earned their names, mate." } },
       choices = {
         { text = "Does yours have a name for me yet?", next = "dents_you" },
         { text = "Let's speak of something else for a moment.", next = "BACK" },

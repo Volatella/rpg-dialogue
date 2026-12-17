@@ -55,9 +55,9 @@ P:NPC {
           text = "There's talk Dalaran will open its gates again once the rebuilding's done. If it does, I'll close the shop for a month and go and stand in the Citadel's library till they throw me out." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a page drying, so I've a minute." },
-        { id = "h_again2", text = "Go on. Questions are the only thing in here that don't crumble." },
-        { id = "h_again3", text = "Ask away; the ink's in no hurry." },
+        { id = "h_again", text = "I've a page drying, so I've a minute." },
+        { id = "h_again2", text = "Questions are the only thing in here that don't crumble, so let's have another." },
+        { id = "h_again3", text = "The ink's in no hurry, and nor am I." },
       },
       choices = {
         { text = "Do you have a favorite book, Master Gilroy?", next = "gi_fav" },
@@ -86,7 +86,7 @@ P:NPC {
     },
     gi_fav_why = {
       lines = {
-        { id = "gifw_default", text = "Because it is a record of ordinary things, and ordinary things are the first to vanish when a kingdom falls. Kings get their histories written. Nobody writes down what the baker in Andorhal put in his rye." },
+        { id = "gifw_default", text = "Nobody writes down what the baker in Andorhal put in his rye. Kings get their histories written, but ordinary things are the first to vanish when a kingdom falls, and this is a record of them." },
       },
       choices = {
         { text = "Now somebody remembers.", next = "BACK", reply = "Yes. I suppose that is why I keep it on the top shelf, where the damp can't get it.", fx = { affinity = 1 } },
@@ -122,7 +122,7 @@ P:NPC {
     },
     librarian = {
       lines = {
-        { id = "l_default", text = "Because a library is a place where knowledge waits for someone to need it. Mine just waits a shorter time, and then it's used, and then it's gone, and I make another." },
+        { id = "l_default", text = "A library is a place where knowledge waits for someone to need it. Mine just waits a shorter time, and then it's used, and then it's gone, and I make another." },
       },
       choices = {
         { text = "Doesn't it bother you, watching your work crumble?", next = "librarian_crumble" },
@@ -252,14 +252,14 @@ P:NPC {
         { id = "d_default", text = "In Dalaran, in the lower stacks of the Violet Citadel, copying out lesson-scrolls for apprentices who never once said thank you. I came south after the Second War with a satchel of ink and a letter from a master who's dead now." },
       },
       choices = {
-        { text = "Why leave Dalaran?", next = "dalaran_why" },
+        { text = "What brought you away from Dalaran?", next = "dalaran_why" },
         { text = "What was the Citadel's library like?", next = "dalaran_library" },
         { text = "Can we turn to something else?", next = "BACK" },
       },
     },
     dalaran_why = {
       lines = {
-        { id = "dw_default", text = "Because Stormwind was rebuilding and had no one to write for it, and Dalaran had more scribes than it had ink. I meant to stay two years. That was a long time ago, and the city kept needing scrolls." },
+        { id = "dw_default", text = "Ink, mostly. Stormwind was rebuilding and had no one to write for it, and Dalaran had more scribes than it had ink. I meant to stay two years. That was a long time ago, and the city kept needing scrolls." },
       },
       choices = {
         { text = "Stormwind's lucky you stayed.", next = "BACK", fx = { affinity = 1 } },
@@ -364,7 +364,7 @@ P:NPC {
       },
       choices = {
         { text = "That's wise of you. Some things shouldn't be copied.", next = "BACK", reply = "Precisely, and I'm glad someone in this Quarter understands it. Go to the trainer for your Intellect, and leave my wax and quills clean.", fx = { align = { light = 1 } } },
-        { text = "Your loss. Power's only dangerous in weak hands.", next = "BACK", reply = "Then you'll forgive me if I'm not willing to bet my own hands on yours being the strong ones. Good evening.", fx = { affinity = -1, align = { light = -1 } } },
+        { text = "Your loss. Power's only dangerous in weak hands.", next = "BACK", reply = "Forgive me if I'm not willing to bet my own hands on yours being the strong ones. Good evening.", fx = { affinity = -1, align = { light = -1 } } },
       },
     },
   },

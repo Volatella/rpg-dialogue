@@ -43,7 +43,7 @@ P:NPC {
     },
     x8_scout2 = {
       lines = {
-        { id = "x8_scout2_1", text = "Because I got proud, mon, and proud scouts get close. The chanting up here was so strange dat I wanted to see it with my own eyes and not just tell Kargath I'd heard it, and dat be de last mistake I made in dis body." },
+        { id = "x8_scout2_1", text = "Proud scouts get close, mon, and I be proud. De chanting up here was so strange dat I wanted to see it with my own eyes and not just tell Kargath I'd heard it, and dat be de last mistake I made in dis body." },
       },
       choices = {
         { text = "A scout's curiosity cost you dearly.", next = "BACK", reply = "It did, mon, so you learn from me and stay a little farther back." },
@@ -60,7 +60,7 @@ P:NPC {
     },
     x8_ring2 = {
       lines = {
-        { id = "x8_ring2_1", text = "Because ogres take what shines from de dead and wear it to look important, mon, and Krom'Grul be very fond of looking important. When you take it back, give it to Thal'trak, not to me, 'cause I can't wear nothin' now, and he needs somethin' to hold." },
+        { id = "x8_ring2_1", text = "Ogres take what shines from de dead and wear it to look important, mon, and Krom'Grul be very fond of lookin' important. When you take it back, give it to Thal'trak, not to me. I can't wear nothin' now, and he needs somethin' to hold." },
       },
       choices = {
         { text = "I'll put it in his hand myself.", next = "BACK", reply = "Den I can rest easier, mon, knowin' dat.", fx = { affinity = 1 } },
@@ -79,8 +79,8 @@ P:NPC {
           text = "Alliance, on dis rock? The dead don't keep sides, I find, so if you came to see the ogres die, you be welcome to my grave." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? I got time now, more than I ever wanted." },
-        { id = "h_again2", text = "Ask, mon. The fire doesn't hurt anymore, so I can talk." },
+        { id = "h_again", text = "I got time now, mon, more than I ever wanted." },
+        { id = "h_again2", text = "The fire doesn't hurt anymore, mon, so I can talk." },
       },
       choices = {
         { text = "Your platoon never came home, Sha'ni.", next = "platoon" },
@@ -162,7 +162,7 @@ P:NPC {
     },
     thaltrak_lie = {
       lines = {
-        { id = "tl_default", text = "Then you decide what to tell him, mon, because I can't. If he asks, and you think de truth will break him, I won't haunt you for a kind lie." },
+        { id = "tl_default", text = "You decide what to tell him, mon, because I can't. If he asks, and you think de truth will break him, I won't haunt you for a kind lie." },
       },
       choices = {
         { text = "He deserves the truth, all of it.", next = "BACK", reply = "Then tell him all of it, and tell him I didn't beg. He grieve hard, dat one, but he never forgive a lie, and neither would I.", fx = { align = { order = 1 } } },

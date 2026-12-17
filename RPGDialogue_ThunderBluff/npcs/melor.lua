@@ -45,8 +45,8 @@ P:NPC {
           text = "In defeating Steelsnap, you've cleansed Thousand Needles of a terrible taint. That is the lesson, {name}: some hunts are not taking, but giving back." },
       },
       again = {
-        { id = "h_again", text = "What else would you know of the hunt, young one?" },
-        { id = "h_again2", text = "Ask, and I'll answer as a hunter would, slowly and with the wind in mind." },
+        { id = "h_again", text = "Is there more you would know of the hunt, young one?" },
+        { id = "h_again2", text = "I'll answer as a hunter would, slowly and with the wind in mind." },
       },
       choices = {
         { text = "Tell me about the three kinds of hunt.", next = "three" },
@@ -110,7 +110,7 @@ P:NPC {
       },
       again = {
         { id = "mh_again", text = "Which hunt would you hear of next? The hide is long." },
-        { id = "mh_again2", text = "Ask on. I would rather you knew the beast before you met it." },
+        { id = "mh_again2", text = "Better you know the beast before you meet it, so keep asking." },
       },
       choices = {
         { text = "Why must the young go first to Sergra?", next = "m_way" },
@@ -123,7 +123,7 @@ P:NPC {
     },
     m_way = {
       lines = {
-        { id = "mw_default", text = "Because the hunter's way begins with the beasts that feed us, and Sergra Darkthorn knows them better than any orc I have met. She will teach you the plainstrider and the zhevra and the great white cat, and Jorn Skyseer at Taurajo will teach you the four elders of the Barrens. Only after that do I send you farther." },
+        { id = "mw_default", text = "Sergra Darkthorn first. She knows the beasts that feed us better than any orc I have met, and she will teach you the plainstrider, the zhevra and the great white cat. Then Jorn Skyseer at Taurajo will teach you the four elders of the Barrens. Only after that do I send you farther." },
         { id = "mw_done", when = { questDone = TODO_QUEST("The Hunter's Way") }, text = "You have walked the hunter's way already, so you know why. A hunter who has not learned the beasts that feed us cannot be trusted to judge the beasts that have gone astray." },
       },
       choices = { { text = "Back to the hunts.", next = "m_hunts" } },
@@ -162,7 +162,7 @@ P:NPC {
       },
     },
     m_troll = {
-      lines = { { id = "mt_default", text = "Then you know already that some beasts must be hunted for the good of the rest. Your people hunted the Echo Isles with care, I am told, for an island hunted bare does not grow back. Tell me, do the Darkspear thank the beast, as we do?" } },
+      lines = { { id = "mt_default", text = "Your people already know that some beasts must be hunted for the good of the rest. They hunted the Echo Isles with care, I am told, for an island hunted bare does not grow back. Tell me, do the Darkspear thank the beast, as we do?" } },
       choices = {
         { text = "We thank the loa who sent it.", next = "m_hunts", reply = "Then the thanks goes where it is due, I think. The Earth Mother and the loa must know each other well by now.", fx = { affinity = 1 } },
         { text = "We thank it by wasting nothing.", next = "m_hunts", reply = "That is the best thanks of all, and the one most hunters forget. Hunt well, friend.", fx = { trait = { practical = 1 } } },

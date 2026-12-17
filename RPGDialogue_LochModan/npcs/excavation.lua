@@ -55,8 +55,8 @@ P:NPC {
           text = "A human, this far up the loch? Ye're welcome, an' if ye've got a strong back, ye're very welcome." },
       },
       again = {
-        { id = "h_again", text = "What else? I've a crate count tae finish, but it'll keep a moment longer." },
-        { id = "h_again2", text = "Go on, ask away. Talkin' keeps my hands from shakin' when the ground rumbles." },
+        { id = "h_again", text = "That crate count can keep a moment longer. What's on yer mind?" },
+        { id = "h_again2", text = "Talkin' keeps my hands from shakin' when the ground rumbles, so keep on." },
         { id = "h_again3", text = "Anythin' else, friend? Mind the ledger, for that wet patch is a trogg's footprint an' I've no' had the heart tae wipe it off." },
       },
       choices = {
@@ -99,7 +99,7 @@ P:NPC {
           text = "Between you an' me, I told the Prospector the fitted wall meant somethin' was sealed behind it, an' he said that's exactly why we should open it. I dinnae blame him, but I wrote down that I'd said it." },
       },
       choices = {
-        { text = "Knowledge is worth the risk. Keep digging.", next = "BACK", reply = "That's what Ironband says every mornin', an' I write it down like a good second. I only wish I could make the troggs read it.", fx = { align = { order = -1 }, affinity = 1 } },
+        { text = "Knowledge is worth the risk. Keep digging.", next = "BACK", reply = "Ironband says so every mornin', an' I write it down like a good second. I only wish I could make the troggs read it.", fx = { align = { order = -1 }, affinity = 1 } },
         { text = "Some doors should stay shut. Seal the deep shaft.", next = "BACK", reply = "I've drafted that order three times an' never sent it. Maybe ye're right, an' maybe I'm just too curious tae sign it.", fx = { align = { order = 1 } } },
         { text = "Can we turn to something else?", next = "BACK", fx = { learn = { "troggs" } } },
       },
@@ -126,7 +126,7 @@ P:NPC {
     },
     dig_who = {
       lines = {
-        { id = "dw_default", text = "That's what the League's here tae find out, an' I'll no' guess in front o' a stranger. The Prospector has his notions an' Ironforge has its own, an' I keep the crates an' let them argue." },
+        { id = "dw_default", text = "The League's here tae find out, an' I'll no' guess in front o' a stranger. The Prospector has his notions an' Ironforge has its own, an' I keep the crates an' let them argue." },
         { id = "dw_league", when = { origin = "dwarf_explorers_league" },
           text = "Ye're League, ye know how it goes: every carvin' starts three arguments in Ironforge an' settles none. The Prospector reckons there's a hand in it older than ours, an' Prospector Stormpike tells him tae bring proof an' no' poetry." },
       },
@@ -278,8 +278,8 @@ P:NPC {
           text = "A night elf on the loch road? Ye're a long way from yer trees, an' ye're tall enough tae see an ambush comin', so stay near the front." },
       },
       again = {
-        { id = "h_again", text = "What else? The mules need a rest anyway, an' so do I." },
-        { id = "h_again2", text = "Ask away. Talkin' keeps my eyes off the hills, an' my eyes need the rest." },
+        { id = "h_again", text = "The mules need a rest anyway, an' so do I. What's next?" },
+        { id = "h_again2", text = "Talkin' keeps my eyes off the hills, an' my eyes need the rest." },
       },
       choices = {
         { text = "Tell me about the road to the dig.", next = "road" },
@@ -388,7 +388,7 @@ P:NPC {
     },
     self_stay = {
       lines = {
-        { id = "sst_default", text = "Because the dig still needs powder an' I still know the road. If I stopped every time somethin' went wrong, I'd have stopped twenty years back, an' I'd be a poorer dwarf an' a duller one." },
+        { id = "sst_default", text = "Stop? Lad, I'd have stopped twenty years back if every ambush counted. The dig still needs powder, an' I still know the road, an' I'd be a poorer dwarf an' a duller one sittin' at home." },
       },
       choices = {
         { text = "That's a stubborn sort of courage.", next = "BACK", fx = { affinity = 1 } },

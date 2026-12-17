@@ -72,7 +72,7 @@ P:NPC {
           text = "Hmmm. I am Vartrus, an Ancient of Lore, or what remains of one. My tasks are for those who hunt, small one, but I will speak with you, for I have stood a long time without speaking, and my words have grown moss." },
       },
       again = {
-        { id = "h_again", text = "Ask, small one. Hmmm. I have had ten thousand winters to think of answers, and I have thought of a few." },
+        { id = "h_again", text = "Hmmm. I have had ten thousand winters to think of answers, small one, and I have thought of a few." },
         { id = "h_again2", text = "Hmmm. What else? The wind has time, and so do I, and so do the roots." },
       },
       choices = {
@@ -181,7 +181,7 @@ P:NPC {
       choices = {
         { text = "Why must I face them alone?", next = "corrupters_how" },
         { text = "I will be worthy of it.", next = "BACK", reply = "You will be, or you will not be anything at all. That is how the Ancients test.", fx = { align = { honor = 1 }, trait = { brave = 1 } } },
-        { text = "A weapon is a weapon. I'll take it however I must.", next = "BACK", reply = "Then you have not understood, and the bark will know it. Think on it longer before you come back.", fx = { align = { honor = -1 } } },
+        { text = "A weapon is a weapon. I'll take it however I must.", next = "BACK", reply = "You have not understood, and the bark will know it. Think on it longer before you come back.", fx = { align = { honor = -1 } } },
       },
     },
     hnt_leaf = {
@@ -242,7 +242,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Hm. Ask on. The quiver will not make itself while we talk, but neither will it make itself if we do not." },
-        { id = "h_again2", text = "What else, small one? Hm, hm. I have time, a great deal of it, more rings than you could count." },
+        { id = "h_again2", text = "Hm, hm. I have time, small one, a great deal of it, more rings than you could count." },
       },
       choices = {
         { text = "What do you make for hunters, Hastat?", next = "quiver" },
@@ -267,7 +267,7 @@ P:NPC {
       lines = { { id = "q2_d", text = "Hm. Because the forest is dying and the Legion's agents are not, and because a gift kept by a ghost is no gift at all. I would rather it go to a hunter of any people who has earned it than rot in my memory for another ten thousand years." } },
       choices = {
         { text = "Then I'll earn it.", next = "BACK", reply = "Good. Earning is the part I enjoy watching.", fx = { align = { honor = 1 } } },
-        { text = "I'll take it however it comes to me.", next = "BACK", reply = "Then you will take nothing, because it does not come any way but one.", fx = { align = { honor = -1 } } },
+        { text = "I'll take it however it comes to me.", next = "BACK", reply = "You will take nothing, because it does not come any way but one.", fx = { align = { honor = -1 } } },
       },
     },
     sinew = {
@@ -426,7 +426,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Hrm. Ask, then, and ask it plainly." },
-        { id = "h_again2", text = "What else, small one? The forest is quiet enough to hear you, and so am I." },
+        { id = "h_again2", text = "The forest is quiet enough to hear you, small one, and so am I." },
       },
       choices = {
         { text = "Why a black dragon's sinew?", next = "sinew", when = { class = "HUNTER" } },
@@ -443,7 +443,7 @@ P:NPC {
     },
     sinew = {
       big = true,
-      lines = { { id = "s_d", text = "Because the black dragons are the Legion's cousins in cruelty, and the strongest of them nests in a cave in the swamps of Dustwallow, far to the south, and a string made from her own sinew will never forget whom it was made to defeat. You will need many friends for that hunt, and you will not all come home." } },
+      lines = { { id = "s_d", text = "The black dragons are the Legion's cousins in cruelty. The strongest of them nests in a cave in the swamps of Dustwallow, far to the south, and a string made from her own sinew will never forget whom it was made to defeat. Gather many friends for that hunt. Not all of you will come home." } },
       choices = {
         { text = "Then the bow is worth the risk.", next = "BACK", reply = "Every bow worth having is worth some risk. Whether it is worth theirs is for your friends to say.", fx = { align = { honor = -1 }, trait = { brave = 1 } } },
         { text = "I won't ask friends to die for my bow.", next = "BACK", reply = "Then ask them to fight for the world, which she would burn, and let the bow be what is left over.", fx = { align = { honor = 1 } } },

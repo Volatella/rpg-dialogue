@@ -40,8 +40,8 @@ P:NPC {
           text = "Every bundle you bring warms a few goblin toes and cools a few goblin tempers, and that's what I call a healthy return. Booty Bay and Gadgetzan hear about it too, ya know." },
       },
       again = {
-        { id = "h_again", text = "What else? Time's money, and my feet are ice." },
-        { id = "h_again2", text = "Go on, go on, I'm listenin'. Talk fast, though." },
+        { id = "h_again", text = "Time's money, and my feet are ice, so spill it." },
+        { id = "h_again2", text = "I'm listenin', I'm listenin'. Talk fast, though." },
       },
       choices = {
         { text = "What do you want from me?", next = "price" },
@@ -140,7 +140,7 @@ P:NPC {
     runs2 = {
       lines = { { id = "rn2_default", text = "Fur trappers, ore hunters, folks lookin' for the Winterfall furbolgs or the frostsabers, and lately some real strange types askin' about Darkwhisper Gorge, which nobody sensible goes near. They all pay, though, pal. Everlook don't ask questions, it just counts." } },
       choices = {
-        { text = "I'm a goblin's friend. Everlook knows my name.", next = "BACK", reply = "Then you're one of the good ones, pal, and you'll never need me. Keep it that way, will ya?", when = { reputation = { faction = "Everlook", min = "honored" } } },
+        { text = "I'm a goblin's friend. Everlook knows my name.", next = "BACK", reply = "One of the good ones, pal, and you'll never need me. Keep it that way, will ya?", when = { reputation = { faction = "Everlook", min = "honored" } } },
         { text = "I had something else on my mind, Bronn.", next = "BACK" },
       },
     },
@@ -222,9 +222,9 @@ P:NPC {
         { id = "hello_2", when = { class = { "WARRIOR", "PALADIN" } }, text = "A plate wearer, in Winterspring! Friend, you're gonna need the fur lining, and I ain't just saying that because it costs extra, though it does." },
       },
       again = {
-        { id = "hello_again1", text = "What else, pal? Talk fast, the forge's the only warm spot and I'm standing in it." },
-        { id = "hello_again2", text = "Go on, buddy. I got time, and you got coin, so we'll get along." },
-        { id = "hello_again3", text = "Ask! Just don't ask for a discount." },
+        { id = "hello_again1", text = "Talk fast, pal, the forge's the only warm spot and I'm standing in it." },
+        { id = "hello_again2", text = "I got time, buddy, and you got coin, so we'll get along." },
+        { id = "hello_again3", text = "Sure, just don't ask for a discount." },
       },
       choices = {
         { text = "Show me the heavy stuff.", next = "BUSINESS" },
@@ -413,7 +413,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else, friend? Ask, ask, I worry when it's quiet." },
-        { id = "hello_again2", text = "Go on, pal. I'm listening and I'm restocking." },
+        { id = "hello_again2", text = "I'm listening and I'm restocking, pal, so don't mind the boxes." },
         { id = "hello_again3", text = "Yeah? What else, pal? Gloves, a hood, a scarf? Ya look cold just standin' there." },
       },
       choices = {
@@ -442,7 +442,7 @@ P:NPC {
     w9_timber2 = {
       lines = { { id = "w9_timber2_d", text = "They look very distinguished, too, I won't hear a word against it! I asked Nixxrak to forge me a bigger mannequin so I could cut furbolg patterns, and he laughed so hard he burned his own apron, so now it's a family matter." } },
       choices = {
-        { text = "Keep at it. They'll come around.", next = "BACK", reply = "That's what I keep tellin' myself, pal, and my ledger agrees." },
+        { text = "Keep at it. They'll come around.", next = "BACK", reply = "I keep tellin' myself the same, pal, and my ledger agrees." },
         { text = "I had something else on my mind.", next = "BACK" },
       },
     },
@@ -599,7 +599,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Something else, pal? Ask, but don't touch the red crate." },
-        { id = "hello_again2", text = "Go on, friend, I'm all ears, and I've still got both of 'em." },
+        { id = "hello_again2", text = "I'm all ears, friend, and I've still got both of 'em." },
         { id = "hello_again3", text = "Yeah? Make it quick, something back there's ticking." },
       },
       choices = {
@@ -786,7 +786,7 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Is there something further? I am in no haste." },
-        { id = "hello_again2", text = "Ask, by all means. The scales will keep." },
+        { id = "hello_again2", text = "The scales will keep, by all means." },
         { id = "hello_again3", text = "Yes? I am listening, though I will keep to my weighing as you speak; the scales do not rest." },
       },
       choices = {
@@ -830,7 +830,7 @@ P:NPC {
     },
     far_why = {
       lines = {
-        { id = "far_why_default", text = "Because it is as far from that as a ship and a road could carry me, and because the goblins do not ask where one is from, provided that one pays. I found that restful." },
+        { id = "far_why_default", text = "Distance, chiefly. No place lies further from all that, by ship and road, and the goblins do not ask where one is from, provided that one pays. I found that restful." },
       },
       choices = {
         { text = "And is it still restful?", next = "far_still" },
@@ -839,7 +839,7 @@ P:NPC {
     },
     far_still = {
       lines = {
-        { id = "far_still_default", text = "More than I expected it to be. The cold is clean, and the work is exact, and nobody here has ever asked me to explain what my people did or failed to do. I have built a small life out of not being asked." },
+        { id = "far_still_default", text = "Better than I expected it to be. The cold is clean, and the work is exact, and nobody here has ever asked me to explain what my people did or failed to do. I have built a small life out of not being asked." },
       },
       choices = {
         { text = "Can we turn to something else?", next = "BACK" },
@@ -971,8 +971,8 @@ P:NPC {
       },
       again = {
         { id = "hello_again1", text = "Is there something more? The afternoons are long here." },
-        { id = "hello_again2", text = "Ask, if you wish. I see few enough faces." },
-        { id = "hello_again3", text = "Speak. The snow is not going anywhere." },
+        { id = "hello_again2", text = "I see few enough faces out here, so I'm glad of the company." },
+        { id = "hello_again3", text = "Stay a while; the snow is not going anywhere." },
       },
       choices = {
         { text = "Show me your supplies.", next = "BUSINESS", when = { faction = "Alliance" } },
@@ -1006,7 +1006,7 @@ P:NPC {
     },
     shop = {
       lines = {
-        { id = "shop_default", text = "Because the Sentinels here patrol in snow to the knee, and a torn strap in this cold is a lost foot. I am not here for the travellers, though they are welcome. I am here for the patrols." },
+        { id = "shop_default", text = "A torn strap in this cold is a lost foot, and the Sentinels here patrol in snow to the knee. I am not here for the travellers, though they are welcome. I am here for the patrols." },
       },
       choices = {
         { text = "How many patrol from here?", next = "shop_patrol" },
@@ -1118,8 +1118,8 @@ P:NPC {
         { id = "hello_2", when = { faction = "Horde" }, text = "I may not sell to you, traveler, for the Sentinels would not have it. But I will not see anyone freeze on my doorstep, so stand by the brazier a moment before you go." },
       },
       again = {
-        { id = "hello_again1", text = "What else, dear? The broth can simmer by itself." },
-        { id = "hello_again2", text = "Ask away. I talk while I stir." },
+        { id = "hello_again1", text = "Something more, dear? The broth can simmer by itself." },
+        { id = "hello_again2", text = "I talk while I stir, so don't mind me." },
         { id = "hello_again3", text = "Yes? Go on, I am listening." },
       },
       choices = {
@@ -1208,7 +1208,7 @@ P:NPC {
       },
       choices = {
         { text = "Go and see it. Kaldorei have hidden from the world too long.", next = "BACK",
-          reply = "That's what I tell myself over the kettle, and it's lovely to hear someone else say it. One spring, when Starfall can spare me, I'll take the boat from Auberdine.",
+          reply = "I tell myself so over the kettle, and it's lovely to hear someone else say it. One spring, when Starfall can spare me, I'll take the boat from Auberdine.",
           fx = { affinity = 1, align = { order = -1 }, opinion = { kaldorei_immortality = "freed" } } },
         { text = "The elders have a point. Your place is here, with your people.", next = "BACK",
           reply = "Perhaps it is, and the Sentinels would go hungry without me, which I take very seriously. I'll stay, for now, but I'll keep the wanting.",

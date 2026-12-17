@@ -60,7 +60,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I keep watch over Light's Hope Chapel, where the Scourge can't tread, though they test it every night. Stratholme lies to the north and the Plaguewood to the west, and both are full of things that never sleep." } },
-      again = { { id = "h_again", text = "What else? I'm on watch." } },
+      again = { { id = "h_again", text = "Make it brief; I'm on watch." } },
       choices = {
         { text = "The Dawn's watch rules keep Light's Hope alive. I'll respect them.", next = "BACK", reply = "Good. One sleeping sentry, and the dead would be inside the walls by morning.", fx = { align = { order = 1 } } }, -- dp_stance
         { text = "Rules won't stop the Scourge. I fight however I like.", next = "BACK", reply = "Then fight outside the walls, friend, and leave the gate to those who'll keep it.", fx = { align = { order = -1 } } }, -- dp_stance
@@ -120,7 +120,7 @@ P:NPC {
     },
     xknight = {
       lines = {
-        { id = "xk1", text = "That's what the field marshal called it, and he went pale saying it. Whatever it was, it didn't cross the line, and it left before the sun came up." },
+        { id = "xk1", text = "The field marshal called it that, and he went pale saying it. Whatever it was, it didn't cross the line, and it left before the sun came up." },
       },
       choices = {
         { text = "Let's speak of something else for a moment.", next = "BACK" },
@@ -200,7 +200,7 @@ P:NPC {
       },
     },
     fc_troops2 = {
-      lines = { { id = "fct2_1", text = "Because a tower sees an army coming a day before it arrives, and a day is the difference between a defended chapel and a burned one. The Scourge never moves without being seen from one of them, and that's the only advantage we have." } },
+      lines = { { id = "fct2_1", text = "A day, {class}. That's the difference between a defended chapel and a burned one, and a tower sees an army coming a day before it arrives. The Scourge never moves without being seen from one of them; it's the only advantage we have." } },
       choices = {
         { text = "Then the towers are worth every tired soldier.", next = "BACK" },
         { text = "Let me ask you about something else.", next = "BACK" },
@@ -208,7 +208,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Field Marshal Chambers, and I coordinate the Argent Dawn's forces here in the east, which is a grand way of saying I send good people out to die against the Scourge. The Scourge has more soldiers than we ever will, so every one of ours must count." } },
-      again = { { id = "h_again", text = "What else? Out with it; the maps won't redraw themselves while we talk." } },
+      again = { { id = "h_again", text = "Out with it; the maps won't redraw themselves while we talk." } },
       choices = {
         { text = "A commander owes his soldiers the truth, however grim.", next = "BACK", reply = "He does, and I've given it to them every morning since Darrowshire fell.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Lie to the troops. Hope wins more battles than truth.", next = "BACK", reply = "False hope gets soldiers killed. I'll give them truth and let them find their own courage.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -286,7 +286,7 @@ P:NPC {
     },
     xpal = {
       lines = {
-        { id = "xp1", text = "Then you know what the Order lost at Stratholme, and after. What's left of the Silver Hand is scattered, but a good many of them wear the Dawn's colours now, and we'd welcome you among them." },
+        { id = "xp1", text = "You know what the Order lost at Stratholme, and after. What's left of the Silver Hand is scattered, but a good many of them wear the Dawn's colours now, and we'd welcome you among them." },
       },
       choices = {
         { text = "I'll think on it.", next = "BACK" },
@@ -355,7 +355,7 @@ P:NPC {
     },
     x3_carry2 = {
       lines = {
-        { id = "x3_carry2_1", text = "Because a soldier who plucks a leaf for himself learns a little of what the land is, and one who knows the land fights harder for it. The Dawn's captains laugh at that, though I notice they still buy my moss." },
+        { id = "x3_carry2_1", text = "The Dawn's captains laugh at me for it, and I notice they still buy my moss. A soldier who plucks a leaf for himself learns a little of what the land is, and one who knows the land fights harder for it." },
       },
       choices = {
         { text = "Then perhaps I'll learn. Something else, Rayne.", next = "BACK" },
@@ -364,7 +364,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I am Rayne of the Cenarion Circle, and I have come to aid the Argent Dawn against the Scourge. The plague is a poison not just to the living but to the land itself, and the Circle cannot stand by while it spreads." } },
-      again = { { id = "h_again", text = "What else? Ask, and I will listen as the earth listens, slowly and with care." } },
+      again = { { id = "h_again", text = "I will listen as the earth listens, slowly and with care." } },
       choices = {
         { text = "We should heal this land honestly, however long it takes.", next = "BACK", reply = "Patience is the oldest of the druid's tools. The land will thank you, though not soon.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Tell the Circle the land is healing, even if it isn't.", next = "BACK", reply = "Comforting lies let a wound fester unseen. I will tell them the truth, however hard.", fx = { align = { honor = -1 } } }, -- dp_stance
@@ -445,7 +445,7 @@ P:NPC {
     },
     xdruid = {
       lines = {
-        { id = "xd1", text = "Then you feel it too, the land crying beneath your feet. Walk lightly here, and if you take any form, take one that does not touch the ground for long." },
+        { id = "xd1", text = "You feel it too, the land crying beneath your feet. Walk lightly here, and if you take any form, take one that does not touch the ground for long." },
       },
       choices = {
         { text = "I will. Something else.", next = "BACK" },
@@ -532,7 +532,7 @@ P:NPC {
     },
     hello = {
       lines = { { id = "h_default", text = "I'm Wilhelm, smith o' the Brotherhood o' the Light, an' I forge armor for those brave enough tae face the Scourge. Bring me the right materials from the dead lands, an' I'll make ye armor no ghoul can tear." } },
-      again = { { id = "h_again", text = "What else, {g:lad|lass}? The forge is hot." } },
+      again = { { id = "h_again", text = "The forge is hot, {g:lad|lass}, so let's have it." } },
       choices = {
         { text = "What materials do you need?", next = "xmat" },
         { text = "Where's your forge from?", next = "xforge" },
@@ -651,7 +651,7 @@ P:NPC {
         { id = "h_default", text = "I am Angela Dosantos, archmage of the Brotherhood of the Light. Kel'Thuzad has raised Naxxramas above the Plaguewood, and I mean to learn how to break its doors." },
         { id = "yh_mage", when = { class = "MAGE" }, text = "A mage. Good. Then you'll understand why I watch that citadel day and night. There is more power in Naxxramas than in all of Dalaran's libraries." },
       },
-      again = { { id = "h_again", text = "What else would you ask? Be brief; my notes will not write themselves." } },
+      again = { { id = "h_again", text = "Be brief; my notes will not write themselves." } },
       choices = {
         { text = "What is Naxxramas?", next = "naxx" },
         { text = "Who are the Brotherhood of the Light?", next = "brotherhood" },
@@ -708,7 +708,7 @@ P:NPC {
       },
     },
     trust = {
-      lines = { { id = "t_default", text = "Because whatever goes into that place and comes back changed, comes back here, to the only safe ground in the Plaguelands. I will not hand the key to someone who might be the next Kel'Thuzad." } },
+      lines = { { id = "t_default", text = "I will not hand the key to someone who might be the next Kel'Thuzad. Whatever goes into that place and comes back changed comes back here, to the only safe ground in the Plaguelands." } },
       choices = {
         { text = "That's wise. Caution has kept this chapel standing.", next = "BACK", reply = "It has, and so has the blood of a good many people braver than I am.", fx = { align = { order = 1 } } },
         { text = "Fear wastes time the living don't have.", next = "BACK", reply = "Perhaps. But a mistake here would waste far more than time.", fx = { align = { order = -1 } } },
@@ -753,7 +753,7 @@ P:NPC {
   nodes = {
     hello = {
       lines = { { id = "h_default", text = "I am Eligor Dawnbringer, and I command the Brotherhood of the Light. We are the Argent Dawn's spear against Naxxramas, and we are always short of spears." } },
-      again = { { id = "h_again", text = "Speak, then. The Scourge does not rest, and neither do I." } },
+      again = { { id = "h_again", text = "The Scourge does not rest, and neither do I, so keep it short." } },
       choices = {
         { text = "How can I help against the citadel?", next = "echoes" },
         { text = "You fought in the Third War?", next = "war" },
@@ -779,7 +779,7 @@ P:NPC {
     },
 
     w9_vow2 = {
-      lines = { { id = "w9_vow2_d", text = "Because I watched the Light fail to carry Mograine's son, and Stratholme, and half my brothers, and I still believe in it, but I no longer ask it to do my work for me. A knight who swears to silence has at least sworn something he can keep." } },
+      lines = { { id = "w9_vow2_d", text = "A knight who swears to silence has at least sworn something he can keep. I watched the Light fail to carry Mograine's son, and Stratholme, and half my brothers; I still believe in it, but I no longer ask it to do my work for me." } },
       choices = {
         { text = "Faith should be absolute.", next = "BACK", fx = { align = { light = 1 } }, reply = "Perhaps once. I keep mine now with my eyes open." },
         { text = "You're right. Trust the blade, not promises.", next = "BACK", fx = { align = { light = -1 } }, reply = "Not quite. Trust both, but carry the blade yourself." },
@@ -794,7 +794,7 @@ P:NPC {
       },
     },
     stronger = {
-      lines = { { id = "s_default", text = "Because Kel'Thuzad has his citadel back, and with it the full strength of his necromancy. Scourge activity has grown tenfold, and there are reports from as far away as Kalimdor." } },
+      lines = { { id = "s_default", text = "Tenfold, {class}. Scourge activity has grown tenfold since Kel'Thuzad took back his citadel, and with it the full strength of his necromancy, and there are reports from as far away as Kalimdor." } },
       choices = {
         { text = "Then we strike the citadel itself, and soon.", next = "BACK", reply = "Soon, but not blindly. We will lose the best we have if we rush.", fx = { align = { light = -1 } } },
         { text = "First we protect the villages he threatens.", next = "BACK", reply = "Aye. A soldier who forgets the people he guards is only a man with a sword.", fx = { align = { light = 1 } } },
@@ -839,7 +839,7 @@ P:NPC {
     },
     lordaeron = {
       narr = "For a moment his stern face softens.",
-      lines = { { id = "lo_default", text = "Then you know what was taken from us. Every town between here and the Thondroril was full of good people once, and the Scourge wears their faces now. Fight for them, and you fight for your own blood." } },
+      lines = { { id = "lo_default", text = "You know what was taken from us. Every town between here and the Thondroril was full of good people once, and the Scourge wears their faces now. Fight for them, and you fight for your own blood." } },
       choices = {
         { text = "I will see it reclaimed one day.", next = "BACK", reply = "Hold to that. Hope is a weapon too, though it is a heavy one.", fx = { align = { light = 1 } } },
         { text = "I'll see it burned clean first.", next = "BACK", reply = "Fire may come to that, but remember there were homes in those ruins.", fx = { align = { light = -1 } } },
@@ -977,9 +977,9 @@ P:NPC {
         { id = "h_default", text = "I am Windrun, an elder of my people. At the turning of the year we come back among the living, and those who seek us out are honored in turn." },
         { id = "yh_nelf", when = { race = "NightElf" }, text = "Child of the Kaldorei. Even here, in the blight, you shine like the moon on still water. Sit with me, if you will." },
       },
-      again = { { id = "h_again", text = "Ask what you will. The night is long." } },
+      again = { { id = "h_again", text = "The night is long, and I have nowhere to be." } },
       choices = {
-        { text = "Why stand here, of all places?", next = "here" },
+        { text = "An odd place to stand, elder.", next = "here" },
         { text = "What is the Lunar Festival?", next = "festival" },
         { text = "I've come to honor you, Elder.", next = "honor" },
         { text = "Does Elune still watch the Kaldorei?", next = "elune", when = { race = "NightElf" } },
@@ -1008,7 +1008,7 @@ P:NPC {
       },
     },
     here = {
-      lines = { { id = "he_default", text = "Because the living who come here need hope more than any. An elder in a garden reminds no one of anything; an elder in the blight reminds them the world was not always like this." } },
+      lines = { { id = "he_default", text = "An elder in a garden reminds no one of anything. An elder in the blight reminds them the world was not always like this, and the living who come here need that hope more than any." } },
       choices = {
         { text = "This land is lost. Better to burn it clean.", next = "BACK", reply = "Fire is quick, and the healing after it is slow. I have seen both.", fx = { align = { light = -1 } } },
         { text = "Then it can be healed, one day.", next = "BACK", reply = "One day. The elders measure in long days.", fx = { align = { light = 1 } } },
@@ -1124,7 +1124,7 @@ P:NPC {
     },
 
     w9_wait2 = {
-      lines = { { id = "w9_wait2_d", text = "Because an emissary who leaves his post to fight is an orc who does not trust his warriors, and I trust them. So I wait, and I send others, and when they come back with Scourge blood on them, I am proud, and I am also jealous." } },
+      lines = { { id = "w9_wait2_d", text = "An emissary who leaves his post to fight is an orc who does not trust his warriors, and I trust mine. So I wait, and I send others. When they come back with Scourge blood on them, I am proud. I am also jealous." } },
       choices = {
         { text = "Your warriors will make you proud.", next = "BACK", reply = "They already do. Go, and be one of them." },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1327,7 +1327,7 @@ P:NPC {
       choices = { { text = "I'd like to talk about something else.", next = "BACK" } },
     },
     yrefuse = {
-      lines = { { id = "yrefuse_x", text = "Because what I'd make would kill thousands. My life is one life. Some would say a craftsman should make what he must and live to fight again. What would you say?" } },
+      lines = { { id = "yrefuse_x", text = "Thousands would die by what I'd make, and my life is one life. Some would say a craftsman should make what he must and live to fight again. What would you say?" } },
       choices = {
         { text = "You're right. No life is worth that.", next = "BACK", reply = "Thank you. I needed to hear someone say it. Take the handbook.", fx = { align = { light = 1 } } },
         { text = "Make the armor, then sabotage it. Live.", next = "BACK", reply = "Clever. Too clever for them, perhaps. They'd know. They always know.", fx = { align = { light = -1 } } },
@@ -1343,7 +1343,7 @@ P:NPC {
         { id = "h_default", text = "Omarion, master craftsman of the Brotherhood of the Light. They took me to make armor for the dead, and I refused. I'm dying for it, but I'm not done yet." },
         { id = "yh_smith", when = { profession = "Blacksmithing" }, text = "A smith! Your hands, show me your hands. Yes. Burn scars in the right places. You'll understand what I've written. Listen closely." },
       },
-      again = { { id = "h_again", text = "Ask. Every breath is borrowed." } },
+      again = { { id = "h_again", text = "Every breath is borrowed, so let us not waste them." } },
       choices = {
         { text = "Can I free you?", next = "free" },
         { text = "What do you want me to know?", next = "teach" },
@@ -1623,7 +1623,7 @@ P:NPC {
       choices = { { text = "Thank you for your work.", next = "BACK" } },
     },
     trust = {
-      lines = { { id = "t_default", text = "The cures are scarce, and they go to those who've fought beside us. Harsh, but there's only so much to go round." } },
+      lines = { { id = "t_default", text = "Harsh, I know. But there's only so much to go round, and the cures go to those who've fought beside us." } },
       choices = {
         { text = "Healing should go to anyone who needs it.", next = "BACK", reply = "In a better world, aye. This one's not.", fx = { align = { light = 1 } } },
         { text = "Fair. Those who fight should come first.", next = "BACK", reply = "That's how the Dawn sees it.", fx = { align = { light = -1 } } },
@@ -1693,7 +1693,7 @@ P:NPC {
     ycomrades = {
       lines = { { id = "ycomrades_x", text = "A squad from Southshore, mostly, and a Forsaken scout named Gerard who knew the Plaguewood paths. The Southshore lads didn't like him. He saved three of them when the abomination came. They like him a bit more now." } },
       choices = {
-        { text = "Gerard kept his word to that squad. That makes him one of us.", next = "BACK", reply = "That's what I told the Southshore lads, and they'll believe it, given time.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Gerard kept his word to that squad. That makes him one of us.", next = "BACK", reply = "I told the Southshore lads so, and they'll believe it, given time.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "Gerard's still Forsaken. Thank him, then never trust him again.", next = "BACK", reply = "Maybe, but he carried me out of the Plaguewood, and I'll not speak against him.", fx = { align = { honor = -1 } } }, -- dp_stance
         { text = "Where is Gerard now?", next = "ygerard" },
         { text = "Let me take this in another direction.", next = "BACK" },
@@ -1786,7 +1786,7 @@ P:NPC {
       },
       choices = {
         { text = "The Crusade has gone mad. He's lost to you.", next = "BACK", reply = "Maybe. But I'll keep hoping, Light help me.", fx = { align = { light = -1 } } },
-        { text = "Maybe he'll come back to the Light one day.", next = "BACK", reply = "That's what I pray for, every night.", fx = { align = { light = 1 } } },
+        { text = "Maybe he'll come back to the Light one day.", next = "BACK", reply = "I pray for it, every night.", fx = { align = { light = 1 } } },
       },
     },
     xback = {
@@ -1981,7 +1981,7 @@ P:NPC {
       },
     },
     yangry = {
-      lines = { { id = "yangry_x", text = "Because the ghouls still feed on us! On our bones! Every night I watch them. Every night I can't stop them. Do you know what that's like, to be a ghost who can't even throw a stone?" } },
+      lines = { { id = "yangry_x", text = "Do you know what it's like to be a ghost who can't even throw a stone? The ghouls still feed on us, on our bones, and every night I watch them, and every night I can't stop them!" } },
       choices = {
         { text = "What would you have me do?", next = "ywant" },
         { text = "Can we turn to something else?", next = "BACK" },

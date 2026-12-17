@@ -41,7 +41,7 @@ P:NPC {
       lines = { { id = "xfpala_default", text = "Among my scouts, no, because you're a lantern in a tin can. On the road, though, when the Blackrock come down in force, a Forsaken who heals and doesn't die easily is worth three of my best, and I'll admit that to nobody but you." } },
       choices = {
         { text = "I'll hold the road wherever you need me, Neeka.", next = "BACK", reply = "Good, then I'll put you on the Gorge road, where the Blackrock hit hardest. Keep your back to the rock.", fx = { align = { order = 1 } } },
-        { text = "I'll fight how I please, not where you send me.", next = "BACK", reply = "Then you'll fight alone, and the Blackrock will thank you for it. My scouts work together or not at all.", fx = { align = { order = -1 } } },
+        { text = "I'll fight how I please, not where you send me.", next = "BACK", reply = "Alone, then, and the Blackrock will thank you for it. My scouts work together or not at all.", fx = { align = { order = -1 } } },
         { text = "Let me take this in another direction.", next = "BACK" },
       },
     },
@@ -49,7 +49,7 @@ P:NPC {
       big = true,
       lines = { { id = "xwarcl_default", text = "The ones the ogres have taken, mostly, out past Dustwind Gulch, and the Dark Iron camps near Angor. My scouts can find them, but a scout who fights is a scout I have to replace, so I'd rather send someone built for it." } },
       choices = {
-        { text = "Send me where you need me, Neeka. I'll follow the plan.", next = "BACK", reply = "That's what I like to hear. I'll have a scout mark the ogre camps for you by sundown.", fx = { align = { order = 1 } } },
+        { text = "Send me where you need me, Neeka. I'll follow the plan.", next = "BACK", reply = "Good. I'll have a scout mark the ogre camps for you by sundown.", fx = { align = { order = 1 } } },
         { text = "Point me at the ogres, and I'll decide how to clear them.", next = "BACK", reply = "Decide how, by all means, but tell me where you've been after. A plan nobody shares is just a guess.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Neeka.", next = "BACK" },
       },
@@ -96,7 +96,7 @@ P:NPC {
       },
       choices = {
         { text = "Use what works. A few burned sacks are worth it.", next = "BACK", reply = "Worth it until it's my storehouse, maybe. I'll think about it again when Goretooth's in a better mood.", fx = { align = { order = -1 } } },
-        { text = "You're right. A guard you can't trust is no guard.", next = "BACK", reply = "That's what I told myself, and it's good to hear someone agree. Coyotes I can shoot; demons I can't.", fx = { align = { order = 1 } } },
+        { text = "You're right. A guard you can't trust is no guard.", next = "BACK", reply = "I told myself so, and it's good to hear someone agree. Coyotes I can shoot; demons I can't.", fx = { align = { order = 1 } } },
         { text = "Let's talk of something else.", next = "BACK" },
       },
     },
@@ -140,7 +140,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Something else? Ask it quickly, because the light's going and I scout at dusk." },
-        { id = "h_again2", text = "Go on, then. I'm listening, and I'm watching the ridge while I do it." },
+        { id = "h_again2", text = "I'm listening, and I'm watching the ridge while I do it." },
         { id = "h_again3", text = "More questions? You'd make a poor scout, but a decent clerk, and the Horde needs both, I suppose." },
       },
       choices = {
@@ -205,7 +205,7 @@ P:NPC {
     },
     coyotes_jaws = {
       lines = {
-        { id = "cj_default", text = "Because a pelt can be bought off a goblin, but a fresh jaw means you stood in the gullies with the beast and walked out again. I don't want proof of your purse, I want proof of your legs." },
+        { id = "cj_default", text = "Any fool with a purse can buy a pelt off a goblin. A fresh jaw means you stood in the gullies with the beast and walked out again. I don't want proof of your purse. I want proof of your legs." },
       },
       choices = { { text = "Then I'll bring jaws. Something else.", next = "BACK", fx = { affinity = 1 } } },
     },
@@ -266,7 +266,7 @@ P:NPC {
     },
     k_tauren = {
       lines = {
-        { id = "xta_default", text = "Then you know about running, but Helgrum would tell you that running is all there is to it, and he's wrong. A runner who doesn't stop to look at the ground runs straight into the ogres." },
+        { id = "xta_default", text = "You know about running, but Helgrum would tell you that running is all there is to it, and he's wrong. A runner who doesn't stop to look at the ground runs straight into the ogres." },
         { id = "xta_runner", when = { origin = "tauren_plains_runner" },
           text = "A plains runner! Then you'll race Helgrum one day, and I'd pay good silver to see his face when he loses. Bring me word of it if you do." },
       },
@@ -344,7 +344,7 @@ P:NPC {
       },
     },
     druid_q = {
-      lines = { { id = "dq_default", text = "Because what grows here be tough, and tough plants make strong potions, mon. I take only what I need, mostly, but de Expeditionary Force, dey drink potions like water." } },
+      lines = { { id = "dq_default", text = "What grows here be tough, mon, and tough plants make strong potions. Jarkal take only what he need, mostly. De Expeditionary Force, though, dey drink potions like water." } },
       choices = {
         { text = "The Force's needs come first. Gather what it takes.", next = "BACK", reply = "The Force first, ya, and Jarkal gather as much as they need. The land here be tough enough to bear it.", fx = { align = { order = 1 } } },
         { text = "Take only what the land can spare.", next = "BACK", reply = "Only what it can spare, mon, that be the old way, and Jarkal try. The Force make it hard sometimes.", fx = { align = { order = -1 } } },
@@ -391,7 +391,7 @@ P:NPC {
     },
     xcl_ulda = {
       big = true,
-      lines = { { id = "xcl_ulda_default", text = "Then you be seeing the dwarves' lost temple and the stone things that walk in it, and you be coming back with your head on. The Explorers' League be wanting that place badly, and Jarkal says better the Horde be knowing what's down there than the dwarves be keeping it secret." } },
+      lines = { { id = "xcl_ulda_default", text = "You be seeing the dwarves' lost temple and the stone things that walk in it, and you be coming back with your head on. The Explorers' League be wanting that place badly, and Jarkal says better the Horde be knowing what's down there than the dwarves be keeping it secret." } },
       choices = {
         { text = "Old places belong to nobody. Leave Uldaman to the dead.", next = "BACK", reply = "Jarkal not argue with that, mon. That place got too many ghosts for a troll's liking, and the ghosts be made of stone.", fx = { align = { honor = 1 } } },
         { text = "The Horde should take what's down there before the dwarves do.", next = "BACK", reply = "Take it before the dwarves, mon? Ya, that be the Horde way. Just watch out for the stone things.", fx = { affinity = 1, align = { honor = -1 } } },
@@ -431,8 +431,8 @@ P:NPC {
           text = "Thunderheart say the fire spirits under the mountain be a little quieter since you went down there for him. Good, mon, because my flasks crack every time they shout." },
       },
       again = {
-        { id = "h_again", text = "What else, mon? Jarkal be listening while he stirs." },
-        { id = "h_again2", text = "Ask, ask. The potion don't mind waiting, but the customers do." },
+        { id = "h_again", text = "Jarkal be listening while he stirs, mon." },
+        { id = "h_again2", text = "De potion don't mind waiting, but the customers do." },
       },
       choices = {
         { text = "Why gather in a land this poor, Jarkal?", next = "druid_q", when = { class = "DRUID" } },
@@ -508,7 +508,7 @@ P:NPC {
 
     upstairs = {
       lines = {
-        { id = "up_default", text = "Because the innkeeper Shul'kar's floor be the only one in Kargath that don't shake when the grunts march by, and the potions don't like shaking. And the stew come up the stairs every night, mon, which be the real reason." },
+        { id = "up_default", text = "Shul'kar's floor be the only one in Kargath that don't shake when de grunts march by, and potions don't like shaking. That be the reason Jarkal give. De real reason be the stew coming up the stairs every night, mon." },
       },
       choices = {
         { text = "Shul'kar can't be fond of that smell.", next = "upstairs_smell" },
@@ -524,7 +524,7 @@ P:NPC {
 
     k_alchemy = {
       lines = {
-        { id = "xal_default", text = "Then you know the gizzards be the key, not the fangs, though everybody thinks the fangs! Bring me the Badlands reagents a second time, mon, and Jarkal will make it worth your while as one alchemist to another." },
+        { id = "xal_default", text = "Ah, an alchemist! The gizzards be the key, not the fangs, though everybody thinks the fangs! Bring me the Badlands reagents a second time, mon, and Jarkal will make it worth your while as one alchemist to another." },
         { id = "xal_done", when = { questDone = TODO_QUEST("Badlands Reagent Run II") },
           text = "You brought the second run already, so you know the trade as well as Jarkal does. Careful, mon, or I be needing to watch you for competition." },
       },
@@ -619,7 +619,7 @@ P:NPC {
       },
       choices = {
         { text = "Proud beasts deserve respect. I'll keep mine out of their way.", next = "BACK", reply = "Good. They'll notice, and next time they might carry you without trying to bite your ear off.", fx = { align = { light = 1 } } },
-        { text = "My beast goes where it likes. Your riders can learn manners.", next = "BACK", reply = "Then your beast will learn manners from a rider's beak. Keep it on a leash near the roost.", fx = { align = { light = -1 } } },
+        { text = "My beast goes where it likes. Your riders can learn manners.", next = "BACK", reply = "Your beast will learn manners from a rider's beak. Keep it on a leash near the roost.", fx = { align = { light = -1 } } },
         { text = "Let me take this another way, Gorrik.", next = "BACK" },
       },
     },
@@ -664,7 +664,7 @@ P:NPC {
     },
     xdruid = {
       big = true,
-      lines = { { id = "xdruid_default", text = "Because one moment they're carrying a tauren and the next they're carrying a bear, and the weight's all wrong, and a wind rider remembers that sort of thing. They're proud beasts, and they don't like surprises any more than I do." } },
+      lines = { { id = "xdruid_default", text = "One moment they're carrying a tauren and the next they're carrying a bear, and the weight's all wrong. A wind rider remembers that sort of thing. Proud beasts, and they like surprises about as much as I do." } },
       choices = {
         { text = "Respect the riders. They're not pack animals.", next = "BACK", reply = "Exactly, and they'll carry you better for knowing it. Treat one like a pack mule and it'll drop you in a canyon.", fx = { affinity = 1, align = { honor = 1 } } },
         { text = "A beast does what it's told, proud or not.", next = "BACK", reply = "Told, aye, until it decides otherwise. A rider who forgets that walks home.", fx = { align = { honor = -1 } } },
@@ -694,7 +694,7 @@ P:NPC {
       },
       again = {
         { id = "h_again", text = "Anything else? The riders are waiting." },
-        { id = "h_again2", text = "Ask fast, before that rider bites somebody." },
+        { id = "h_again2", text = "Be fast, before that rider bites somebody." },
       },
       choices = {
         { text = "Why do your riders dislike a druid's changes?", next = "xdruid", when = { class = "DRUID", faction = "Horde" } },
@@ -795,9 +795,9 @@ P:NPC {
       big = true,
       lines = { { id = "xfpala_default", text = "Less than most, which suits me. You don't eat much, you don't drink much and you heal yourself, so you're the cheapest soldier in Kargath to keep, and I like you better for it than I like the Light." } },
       choices = {
-        { text = "Water should go to whoever needs it most, coin or not.", next = "BACK", reply = "Then you've never had to choose between two dying grunts. I give where I can.", fx = { align = { honor = 1 } } }, -- dp_stance
+        { text = "Water should go to whoever needs it most, coin or not.", next = "BACK", reply = "You've never had to choose between two dying grunts. I give where I can.", fx = { align = { honor = 1 } } }, -- dp_stance
         { text = "In the Badlands, water is worth whatever you can squeeze for it.", next = "BACK", reply = "Hmph. A goblin would agree, and I don't sell to goblins.", fx = { align = { honor = -1 } } }, -- dp_stance
-        { text = "I'll take only what I need. Supplies belong to the outpost.", next = "BACK", reply = "That's what I like to hear, and what I'll write in my ledger. Kargath thanks you.", fx = { align = { order = 1 } } },
+        { text = "I'll take only what I need. Supplies belong to the outpost.", next = "BACK", reply = "I'll write that in my ledger. Kargath thanks you.", fx = { align = { order = 1 } } },
         { text = "I'll take what I please. I've earned it.", next = "BACK", reply = "Earned it, have you? Then show me the ledger that says so, and I'll hand it over.", fx = { align = { order = -1 } } },
         { text = "I had something else on my mind.", next = "BACK" },
       },
@@ -805,11 +805,11 @@ P:NPC {
     xhuntcl = {
       big = true,
       lines = {
-        { id = "xhuntcl_default", text = "Because a buzzard's worth nothing but a gizzard for Jarkal the alchemist, and an arrow's better spent on a coyote that's been at the grain sacks. Out here every shot should feed somebody or save something, or it shouldn't be fired at all." },
-        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "Because a buzzard's worth nothing but a gizzard for Jarkal the alchemist, and an arrow's better spent on a coyote that's been at the grain sacks. Your {pet} eats too, I suppose, so hunt its meat yourself, because I've nothing to spare for a beast." },
+        { id = "xhuntcl_default", text = "A buzzard's worth a gizzard to Jarkal the alchemist and nothing else, while a coyote at the grain sacks is worth an arrow. Out here every shot should feed somebody or save something. Anything else is waste." },
+        { id = "xhuntcl_pet", when = { pet = { type = "Beast" } }, text = "A buzzard's worth a gizzard to Jarkal the alchemist and nothing else, while a coyote at the grain sacks is worth an arrow. Your {pet} eats too, I suppose. Hunt its meat yourself; I've nothing to spare for a beast." },
       },
       choices = {
-        { text = "Every arrow should count. I'll hunt only what Kargath needs.", next = "BACK", reply = "That's what I like to hear. I'll mark you down as one of the few hunters who listens.", fx = { align = { order = 1 } } },
+        { text = "Every arrow should count. I'll hunt only what Kargath needs.", next = "BACK", reply = "Hah! I'll mark you down as one of the few hunters who listens.", fx = { align = { order = 1 } } },
         { text = "I'll shoot what I please. Arrows can be recovered or replaced.", next = "BACK", reply = "Recovered or replaced? Replaced costs me, and recovered means walking into a basilisk nest. Shoot carefully.", fx = { align = { order = -1 } } },
         { text = "Let's speak of something else, Grawl.", next = "BACK" },
       },
@@ -879,7 +879,7 @@ P:NPC {
           text = "Jarkal's shelves are full again, and he says you filled them. A full shelf means fewer grunts coming to me begging for something to put on a burn." },
       },
       again = {
-        { id = "h_again", text = "What else? Ask, and watch the shelves while you do; I know every waterskin on them." },
+        { id = "h_again", text = "Watch the shelves while you talk; I know every waterskin on them." },
         { id = "h_again2", text = "Still here? Then buy something, or ask something." },
       },
       choices = {
@@ -934,7 +934,7 @@ P:NPC {
     },
     xhwar = {
       big = true,
-      lines = { { id = "xhwar_default", text = "Then you need more plate and less hope, warrior, and the smith sells plate, not me. The advice comes free, though: keep your shield up and your helmet on." } },
+      lines = { { id = "xhwar_default", text = "More plate and less hope, warrior, and the smith sells plate, not me. The advice comes free, though: keep your shield up and your helmet on." } },
       choices = {
         { text = "I'll take the advice, and thank you for it.", next = "BACK", reply = "Good, and keep your shield up while you're at it. The advice is the best thing I sell.", fx = { affinity = 1, align = { order = 1 } } },
         { text = "I'll keep my own counsel, thanks.", next = "BACK", reply = "Your own counsel, then, and the plate besides. Just don't come back dented.", fx = { align = { order = -1 } } },
